@@ -396,7 +396,7 @@ Animated explainer reel on an amber background with a "Beer · Level 1" badge an
 ---
 
 ## 12 · Bordeaux: Left Bank vs Right Bank
-Files: `reels/lesson-wine-bordeaux-banks.mp4` + `reels/lesson-wine-bordeaux-banks_cover.png` · Wine · Level 2 · 65.4 s
+Files: `reels/lesson-wine-bordeaux-banks.mp4` + `reels/lesson-wine-bordeaux-banks_cover.png` · Wine · Level 2 · 65.4 s · 8.51 MB · -15 LUFS, true peak -1.7 dBTP
 **Music:** swing · **Voice:** bm_george · caption 1141/2200 characters
 
 **Caption** (copy as is: full voiceover text, credits, hashtags, closing CTA line)

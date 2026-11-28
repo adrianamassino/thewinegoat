@@ -39,12 +39,13 @@ function words(lang, meta, ui) {
 }
 
 // scene object for build.js (dark = burgundy/course background)
-function closingScene(w, { dark = false, storesLive = STORES_LIVE } = {}) {
+// course !== 'wine': no logo goat (it holds a wine glass), only the wordmark: no wine imagery on spirits/beer/sake reels
+function closingScene(w, { dark = false, storesLive = STORES_LIVE, course = 'wine' } = {}) {
   if (storesLive && (!w.voStores || !w.lineStores)) throw new Error('STORES_LIVE is on: the closing words need voStores and lineStores');
   const wm = dark ? 'img/wordmark-light.webp' : 'img/wordmark.webp';
   const vis = `<div class="closing" style="display:flex;flex-direction:column;align-items:center;gap:30px;margin-top:20px">
-    <img src="img/logo-emblem.webp" alt="" style="width:250px;height:250px;border-radius:50%;background:#fff;box-shadow:0 18px 40px rgba(0,0,0,.25)">
-    <img src="${wm}" alt="" style="height:96px">
+    ${course === 'wine' ? '<img src="img/logo-emblem.webp" alt="" style="width:250px;height:250px;border-radius:50%;background:#fff;box-shadow:0 18px 40px rgba(0,0,0,.25)">' : ''}
+    <img src="${wm}" alt="" style="height:${course === 'wine' ? 96 : 150}px;margin-top:${course === 'wine' ? 0 : 60}px">
     <div style="font:800 96px/1 var(--serif);letter-spacing:-.01em;color:${dark ? '#f3d58c' : '#6e1532'}">${w.url}</div>
     ${storesLive ? `<div style="display:flex;gap:26px;justify-content:center;flex-wrap:wrap;margin-top:10px">${badge(w.appStore[0], w.appStore[1], PHONE)}${badge(w.googlePlay[0], w.googlePlay[1], PLAY)}</div>` : ''}
   </div>`;

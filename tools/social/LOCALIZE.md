@@ -109,7 +109,7 @@ as a Python package. Listen to a few clips (or check `voice-check.md`) after cha
 ## Closing call-to-action scene (every reel, every language)
 
 `build.js` appends the **same closing scene** to every voiceover reel (`tools/social/lib/closing.js`). It shows The
-Wine Goat logo and wordmark and the URL in large type, and it is voiced. The Instagram caption **ends with the same CTA
+Wine Goat logo and wordmark (wordmark only on spirits, beer and sake reels: the logo goat holds a wine glass) and the URL in large type, and it is voiced. The Instagram caption **ends with the same CTA
 line**. Do not write your own CTA in the lesson scripts: the last lesson scene ends with the recap, and the closing scene
 follows it.
 

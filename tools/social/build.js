@@ -52,7 +52,7 @@ if (batch.voiceover && batch.closing !== false) {
   for (const r of batch.reels) {
     if (r.scenes.some((s) => s.closing)) continue;
     const w = r.closingWords || batch.closingWords || CL.words(LANG || 'en', null, LANG ? R.UI : null);
-    r.scenes.push(CL.closingScene(w, { dark: (r.bg || 'cream') !== 'cream' }));
+    r.scenes.push(CL.closingScene(w, { dark: (r.bg || 'cream') !== 'cream', course: r.course }));
   }
 }
 const OUT = process.env.SOCIAL_OUT ? path.resolve(process.env.SOCIAL_OUT) : path.join(R.ROOT, batch.out);
