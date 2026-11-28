@@ -225,6 +225,8 @@ def build_page(l, g, base, region, tr, lm, miss=None):
     if l == 'pt-br': doc = pt_br_local.apply(g, doc)   # Brazil: own sections, title, H1, FAQ
     code = C.HOME_HREF.get(l, l) if g == '_home' else C.href(l)
     doc = re.sub(r'<html\b[^>]*>', f'<html lang="{code}"' + (' dir="rtl"' if l in C.RTL else '') + '>', doc, count=1)
+    if g == '_home' and l in C.RTL:   # the home's mirrored rules (.rtl .g3 …), as on the Arabic home
+        doc = re.sub(r'<body class="([^"]*)"', lambda m: f'<body class="{m.group(1)} rtl"' if 'rtl' not in m.group(1).split() else m.group(0), doc, count=1)
     doc = re.sub(r'(<link rel="canonical" href=")[^"]*(">)', lambda m: m.group(1) + SITE + url + m.group(2), doc, count=1)
     doc = re.sub(r'(<meta property="og:url" content=")[^"]*(">)', lambda m: m.group(1) + SITE + url + m.group(2), doc, count=1)
     doc = re.sub(r'<meta property="og:locale:alternate" content="[^"]*">\s*', '', doc)
