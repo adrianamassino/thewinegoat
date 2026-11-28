@@ -12,7 +12,7 @@ tools/social/lib/illus6.js                    layout kit (figure, steps, versus,
 tools/social/lessons/text/en/<id>.json        English master text (on-screen words, voiceover, caption fields)
 tools/social/lessons/text/<lang>/<id>.json    translation of the same file
 tools/social/lessons/text/<lang>/meta.json    voices, speed, respellings, caption intro for that language
-social/instagram/lessons-01/<lang>/           output: reels/*.mp4 + _cover.png, captions.md, voice-check.md, preview.png, contact-sheet.png
+social/instagram/<lang>/lessons-01/           output (English: social/instagram/lessons-01/en/): reels/*.mp4 + _cover.png, captions.md, voice-check.md, preview.png, contact-sheet.png
 ```
 
 ## Build

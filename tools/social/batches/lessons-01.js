@@ -3,7 +3,7 @@
 // Visual structure (language-neutral): tools/social/lessons/defs/<id>.js
 // Words (on-screen text + voiceover + caption fields): tools/social/lessons/text/<lang>/<id>.json, plus meta.json
 // (voices, speed, respellings). English is the master. See tools/social/LOCALIZE.md.
-// Output: social/instagram/lessons-01/<lang>/ (reels/, captions.md, voice-check.md, preview.png, contact-sheet.png).
+// Output: English social/instagram/lessons-01/en/, other languages social/instagram/<lang>/lessons-01/ (reels/, captions.md, voice-check.md, preview.png, contact-sheet.png).
 'use strict';
 const fs = require('fs');
 const path = require('path');
@@ -55,7 +55,7 @@ module.exports = function lessons(lang) {
     };
   }).filter(Boolean);
   return {
-    id: 'lessons-01', lang: lang === 'en' ? '' : lang, out: `social/instagram/lessons-01/${lang}`, v2: true, reelTemplate: 'reel-viral.html',
+    id: 'lessons-01', lang: lang === 'en' ? '' : lang, out: lang === 'en' ? 'social/instagram/lessons-01/en' : `social/instagram/${lang}/lessons-01`, v2: true, reelTemplate: 'reel-viral.html',
     maxMB: 9.0, preset: 'veryfast', voiceover: true, explainer: true, minDur: 45, maxDur: 90, loudness: -15, duckDb: 16, bedLufs: -23,
     uniqueMusic: false, coverGrid: true, coverCols: 4, photoWord: U ? U.photo : 'Photo',
     coverNote: `Lessons 01 · ${lang} · ${reels.length} explainer reels in posting order (2–3 per day).`,
