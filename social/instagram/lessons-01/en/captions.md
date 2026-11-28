@@ -145,7 +145,7 @@ Animated explainer reel on a deep green background with a "Wine · Level 1" badg
 ---
 
 ## 5 · Where do the bubbles come from?
-Files: `reels/lesson-wine-sparkling-methods.mp4` + `reels/lesson-wine-sparkling-methods_cover.png` · Wine · Level 2 · 73.9 s
+Files: `reels/lesson-wine-sparkling-methods.mp4` + `reels/lesson-wine-sparkling-methods_cover.png` · Wine · Level 2 · 73.9 s · 8.55 MB · -15.1 LUFS, true peak -1.8 dBTP
 **Music:** pop · **Voice:** af_heart · caption 1465/2200 characters
 
 **Caption** (copy as is: full voiceover text, CTA, credits, hashtags)

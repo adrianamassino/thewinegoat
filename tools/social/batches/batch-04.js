@@ -214,7 +214,8 @@ for (const r of reels) for (const s of r.scenes) if (s.tone && s.pop) { s.pop.to
 
 module.exports = {
   id: 'batch-04', out: 'social/instagram/batch-04', v2: true, reelTemplate: 'reel-viral.html', maxMB: 9.5, preset: 'veryfast',
-  voiceover: true, voice: 'bf_emma', speed: 1.12, loudness: -15, uniqueMusic: true, coverGrid: true, coverCols: 3,
+  voiceover: true, explainer: false, // quiz-style reels from before the explainer rule (kept rebuildable)
+  voice: 'bf_emma', speed: 1.12, loudness: -15, uniqueMusic: true, coverGrid: true, coverCols: 3,
   coverNote: 'Six voiceover reels in posting order. Each has its own voice (rotated) and its own music style. The dashed band is the 4:5 crop shown on the profile grid.',
   posts: [], stories: [], reels,
 };
