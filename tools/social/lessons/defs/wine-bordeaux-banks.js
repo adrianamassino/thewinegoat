@@ -19,7 +19,7 @@ function map(L, { rivers = null, left = null, right = null, hlLeft = false, hlRi
     ${K.TB(255, 130, L.gironde, { size: 24, fill: '#3a6a90', italic: true, weight: 700, max: 14 })}${K.TB(640, 470, L.garonne, { size: 24, fill: '#3a6a90', italic: true, weight: 700, max: 14 })}${K.TB(720, 330, L.dordogne, { size: 24, fill: '#3a6a90', italic: true, weight: 700, max: 14 })}
     <g${left ? ` data-at="${left}"` : ''}>${K.TB(230, 470, L.leftBank, { size: 36, serif: true, fill: '#6a4a10', max: 12 })}${lab(220, 230, L.medoc, null)}${lab(380, 420, L.graves, null)}${lab(520, 520, L.sauternes, null)}</g>
     <g${right ? ` data-at="${right}"` : ''}>${K.TB(640, 120, L.rightBank, { size: 36, serif: true, fill: '#7a1430', max: 12 })}${lab(520, 230, L.pomerol, null)}${lab(640, 260, L.stemilion, null)}</g>
-    <circle cx="470" cy="345" r="11" fill="#2a1b20"/>${K.TB(488, 360, L.bordeaux, { size: 24, anchor: 'start', max: 12 })}`, 560);
+    <circle cx="470" cy="345" r="11" fill="#2a1b20"/>${K.TB(488, 360, L.bordeaux, { size: 24, anchor: 'start', max: 12 })}`, 560, { w: 760 });
 }
 module.exports = {
   course: 'wine', level: 2, bg: 'burgundy', music: 'swing',

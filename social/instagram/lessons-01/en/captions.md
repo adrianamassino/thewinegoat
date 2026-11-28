@@ -112,7 +112,7 @@ Animated explainer reel on a cream background with a "Wine · Level 2" badge and
 ---
 
 ## 4 · How climate shapes a wine
-Files: `reels/lesson-wine-climate.mp4` + `reels/lesson-wine-climate_cover.png` · Wine · Level 1 · 45.8 s
+Files: `reels/lesson-wine-climate.mp4` + `reels/lesson-wine-climate_cover.png` · Wine · Level 1 · 45.8 s · 8.54 MB · -15.1 LUFS, true peak -1.7 dBTP
 **Music:** synthwave · **Voice:** bf_emma · caption 980/2200 characters
 
 **Caption** (copy as is: full voiceover text, CTA, credits, hashtags)
@@ -427,3 +427,75 @@ Practise free on thewinegoat.com
 Animated explainer reel on a deep burgundy background with a "Wine · Level 2" badge and a voiceover. A schematic map of Bordeaux, not to scale: the Gironde estuary draws itself where the Garonne and Dordogne meet. The Left Bank lights up with the Médoc, Graves and Sauternes, where Cabernet Sauvignon usually leads. Gravel soil and a sun: gravel drains quickly after heavy rain and gives heat back in the evening. The Right Bank lights up with Pomerol and Saint-Émilion, Merlot country. Two columns with a deep red and a ruby glass: Pauillac and Margaux on the Left Bank; full-bodied Merlots with intense black fruit on the Right Bank. Recap map and "Practise free on thewinegoat.com". Captions match the voice; original jazz swing music.
 
 **Imagery:** Schematic map of Bordeaux (Gironde, Garonne, Dordogne, Left Bank and Right Bank districts); drawings: gravel soil, sun, glasses of deep red and ruby wine
+
+---
+
+## 13 · Riesling and its acidity
+Files: `reels/lesson-wine-riesling-acidity.mp4` + `reels/lesson-wine-riesling-acidity_cover.png` · Wine · Level 2 · 59.6 s
+**Music:** ukulele · **Voice:** bf_emma · caption 1181/2200 characters
+
+**Caption** (copy as is: full voiceover text, CTA, credits, hashtags)
+```
+WINE · LEVEL 2
+Riesling and its acidity
+
+Riesling can be dry or lusciously sweet, light or full, and it can age for decades. The secret is its acidity.
+
+Riesling is an aromatic grape, with pronounced fruity and floral aromas, and high acidity. It prefers cool to moderate climates.
+
+It is usually made in inert vessels, like stainless steel. They add no oak flavours, and protect the fruit.
+
+Its natural acidity, and its susceptibility to noble rot, let Riesling make outstanding wines at every sweetness level, from dry to sweet.
+
+In the sweetest styles, the high acidity balances the sugar, so the wines stay fresh.
+
+Light, medium-sweet styles are typical of the Mosel. Alsace Riesling is dry, floral and unoaked. In Australia’s Clare and Eden Valleys, it is dry, with lime and lemon.
+
+The finest Rieslings can age for years, even decades. High acidity keeps them fresh while they develop honey and petrol aromas.
+
+High acidity means every sweetness level, and decades of life. Practise the Riesling questions free on thewinegoat.com.
+
+Practise free on thewinegoat.com
+
+#wset #wset2 #winestudent #riesling #mosel #alsace #clarevalley #whitewine #acidity #learnwine #wineeducation
+```
+
+**Alt text**
+Animated explainer reel on a cream background with a "Wine · Level 2" badge and a voiceover. Three glasses from pale to golden white wine: the secret is high acidity. A bunch of white grapes and a lemon: aromatic, high acidity, cool to moderate climates. A steel tank and a pale glass: inert vessels, no oak flavours. Four glasses from pale to golden: dry to sweet, also suits noble rot. A golden glass: high acidity balances the sweetness. A list: Mosel, light medium-sweet styles; Alsace, dry, floral, unoaked; Clare and Eden Valley, dry with lime and lemon. A pale glass turning golden: ages for years, honey and petrol. Recap and "Practise free on thewinegoat.com". Captions match the voice; original ukulele music.
+
+**Imagery:** Drawings: glasses of pale to golden white wine, white grapes, lemon, steel tank, sun
+
+---
+
+## 14 · Joven, Crianza, Reserva, Gran Reserva
+Files: `reels/lesson-wine-spanish-ageing.mp4` + `reels/lesson-wine-spanish-ageing_cover.png` · Wine · Level 3 · 64.9 s
+**Music:** cinematic · **Voice:** af_heart · caption 1237/2200 characters
+
+**Caption** (copy as is: full voiceover text, CTA, credits, hashtags)
+```
+WINE · LEVEL 3
+Joven, Crianza, Reserva, Gran Reserva
+
+Spanish labels tell you how long a wine has aged before release. There are four terms: Joven, Crianza, Reserva and Gran Reserva.
+
+Joven means young. There is no minimum ageing, and the wine shows fresh, primary fruit. In Rioja, the same category is called Genérico.
+
+For red wines, Spanish law sets minimums. Crianza: twenty-four months in total, at least six in barrel. Reserva: thirty-six months, with twelve in barrel. Gran Reserva: sixty months, with eighteen in barrel.
+
+Crianza is the first level with compulsory oak, which adds vanilla, smoke and coconut. With longer ageing, the tannins soften.
+
+Reservas and Gran Reservas also develop tertiary notes, like dried fruit and mushroom. So on release, they are already developing.
+
+Some regions, like Rioja, require even longer ageing, in total and in barrel. And Gran Reservas are made only in exceptional vintages.
+
+Remember twenty-four, thirty-six and sixty months in total, and six, twelve and eighteen in barrel. Practise the Spanish wine questions free on thewinegoat.com.
+
+Practise free on thewinegoat.com
+
+#wset #wset3 #winestudent #rioja #tempranillo #crianza #reserva #granreserva #spanishwine #learnwine #wineeducation
+```
+
+**Alt text**
+Animated explainer reel on a deep green background with a "Wine · Level 3" badge and a voiceover. A red-wine bottle with a generic Rioja label and an oak barrel: Joven, Crianza, Reserva, Gran Reserva. A ruby glass: Joven, no minimum ageing, fresh primary fruit, called Genérico in Rioja. Bars of total ageing with the barrel part shaded: Crianza 24 months (6 in barrel), Reserva 36 (12), Gran Reserva 60 (18), the legal minimums for reds. A barrel and a ruby glass: oak adds vanilla, smoke and coconut, longer ageing softens tannins. A garnet glass: tertiary dried fruit and mushroom, already developing on release. A list: Rioja requires longer ageing; Gran Reserva only in exceptional vintages. Recap bars and "Practise free on thewinegoat.com". Captions match the voice; original cinematic strings music.
+
+**Imagery:** Drawings: red-wine bottle with a generic Rioja label, glasses of ruby and garnet-red wine, oak barrel, ageing bars (total time and time in barrel)

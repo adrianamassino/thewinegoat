@@ -87,16 +87,16 @@ function versus(left, right, { artH = 250, rowAt = [[], []], colAt = [null, null
 
 // horizontal bars, e.g. ageing months: rows [{ label, total, part, at }], max, partLabel, totalUnit
 function bars(rows, { max, partLabel = '', unit = '', partCol = '#8e5a2c', totCol = '#e2b552' } = {}) {
-  const H = rows.length * 110 + 70;
+  const H = rows.length * 110 + 70, X0 = 250, W = 430;
   const out = rows.map((r, i) => {
-    const y = 20 + i * 110, w = 520 * (r.total / max), pw = 520 * ((r.part || 0) / max);
-    return `<g${at(r.at)}>${TB(150, y + 46, r.label, { size: 30, serif: true, anchor: 'end', max: 12 })}
-      <rect x="170" y="${y + 10}" width="${Math.max(w, 6)}" height="56" rx="14" fill="${totCol}"/>
-      ${pw ? `<rect x="170" y="${y + 10}" width="${pw}" height="56" rx="14" fill="${partCol}"/><rect x="170" y="${y + 10}" width="${pw}" height="56" rx="14" fill="url(#oakpat6)" opacity=".35"/>` : ''}
-      ${TB(180 + Math.max(w, 6), y + 48, r.value || '', { size: 26, anchor: 'start', fill: INK, max: 30 })}</g>`;
+    const y = 20 + i * 110, w = W * (r.total / max), pw = W * ((r.part || 0) / max);
+    return `<g${at(r.at)}>${TB(X0 - 18, y + 46, r.label, { size: 28, serif: true, anchor: 'end', max: 14 })}
+      <rect x="${X0}" y="${y + 10}" width="${Math.max(w, 6)}" height="56" rx="14" fill="${totCol}"/>
+      ${pw ? `<rect x="${X0}" y="${y + 10}" width="${pw}" height="56" rx="14" fill="${partCol}"/>` : ''}
+      ${TB(X0 + 10 + Math.max(w, 6), y + 48, r.value || '', { size: 24, anchor: 'start', fill: INK, max: 16 })}</g>`;
   }).join('');
-  const legend = partLabel ? `<rect x="170" y="${H - 44}" width="34" height="26" rx="6" fill="${partCol}"/>${TB(214, H - 23, partLabel, { size: 24, anchor: 'start', weight: 700, fill: MUTED, max: 40 })}` : '';
-  return card(`<defs><pattern id="oakpat6" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="7" height="14" fill="#000"/></pattern></defs>${out}${legend}`, H);
+  const legend = partLabel ? `<rect x="${X0}" y="${H - 44}" width="34" height="26" rx="6" fill="${partCol}"/>${TB(X0 + 44, H - 23, partLabel, { size: 24, anchor: 'start', weight: 700, fill: MUTED, max: 40 })}` : '';
+  return card(`${out}${legend}`, H);
 }
 
 // vertical checklist with icons: items [{ icon(svg), title, sub, at }]
