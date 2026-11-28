@@ -252,7 +252,7 @@ Animated explainer reel on a cream background with a "Wine · Level 3" badge and
 ---
 
 ## 8 · Chablis vs Californian Chardonnay
-Files: `reels/lesson-wine-chablis-vs-california.mp4` + `reels/lesson-wine-chablis-vs-california_cover.png` · Wine · Level 2 · 46.9 s
+Files: `reels/lesson-wine-chablis-vs-california.mp4` + `reels/lesson-wine-chablis-vs-california_cover.png` · Wine · Level 2 · 46.9 s · 8.55 MB · -15.2 LUFS, true peak -1.7 dBTP
 **Music:** funk · **Voice:** af_heart · caption 982/2200 characters
 
 **Caption** (copy as is: full voiceover text, CTA, credits, hashtags)
