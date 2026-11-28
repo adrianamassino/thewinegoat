@@ -40,7 +40,7 @@ Animated explainer reel on a cream background with a "Wine · Level 1" badge and
 ---
 
 ## 2 · Malolactic conversion, explained
-Files: `reels/lesson-wine-malolactic.mp4` + `reels/lesson-wine-malolactic_cover.png` · Wine · Level 2 · 55 s · 8.54 MB · -15.1 LUFS, true peak -1.8 dBTP
+Files: `reels/lesson-wine-malolactic.mp4` + `reels/lesson-wine-malolactic_cover.png` · Wine · Level 2 · 54.5 s · 8.54 MB · -15.2 LUFS, true peak -1.5 dBTP
 **Music:** lofi · **Voice:** af_heart · caption 1058/2200 characters
 
 **Caption** (copy as is: full voiceover text, credits, hashtags, closing CTA line)
