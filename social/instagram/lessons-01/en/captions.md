@@ -287,7 +287,7 @@ Animated explainer reel on a cream background with a "Wine · Level 2" badge and
 ---
 
 ## 9 · How Port is made
-Files: `reels/lesson-wine-port.mp4` + `reels/lesson-wine-port_cover.png` · Wine · Level 2 · 75.3 s
+Files: `reels/lesson-wine-port.mp4` + `reels/lesson-wine-port_cover.png` · Wine · Level 2 · 75.3 s · 8.5 MB · -15 LUFS, true peak -1.7 dBTP
 **Music:** cinematic · **Voice:** bm_george · caption 1371/2200 characters
 
 **Caption** (copy as is: full voiceover text, CTA, credits, hashtags)

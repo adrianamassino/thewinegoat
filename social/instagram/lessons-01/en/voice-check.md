@@ -5,7 +5,7 @@ Targets: voice about −16 LUFS, music about 14 dB under the voice while it spea
 
 | # | Reel | Course | Music style | Voice | Duration | Size | Final I (LUFS) | True peak (dBTP) | LRA (LU) | Voice (LUFS) | Music under voice (LUFS) | Music bed, no voice (LUFS) | Min short-term (LUFS) | Silent gaps |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | lesson-wine-chablis-vs-california | Wine · Level 2 | funk | af_heart | 46.9 s | 8.55 MB | -15.2 | -1.7 | 1.7 | -16 | -31.8 (−15.8 dB) | – | -17.4 | 0 |
+| 1 | lesson-wine-port | Wine · Level 2 | cinematic | bm_george | 75.3 s | 8.5 MB | -15 | -1.7 | 1.3 | -16 | -31.7 (−15.7 dB) | – | -16.8 | 0 |
 
 Voices: bf_emma = British female (en-gb), af_heart = American female (en-us), bm_george = British male (en-gb). One voice per reel, rotated so neighbouring reels never share one.
 Change a voice: set `voice` on the reel (or `voice` on the batch / `TWG_VOICE` for all) in tools/social/batches/lessons-01.js and rebuild that reel with `--reels=<id>`.
@@ -18,6 +18,6 @@ Music library (tools/social/lib/music.py, original, synthesised in code). ✔ = 
 - · **synthwave**: synthwave · 100 BPM · A minor · detuned saw pads, gated arps, driving bass
 - · **swing**: jazz swing · 168 BPM · B-flat major · piano comping, walking bass, swung ride
 - · **house**: minimal house · 124 BPM · F minor · organ stabs, offbeat hats, sub bass
-- · **cinematic**: cinematic strings · 70 BPM · C minor · string ensemble, spiccato ostinato, low drums
+- ✔ **cinematic**: cinematic strings · 70 BPM · C minor · string ensemble, spiccato ostinato, low drums
 - · **ukulele**: ukulele · 112 BPM · C major · uke strums, glockenspiel, finger snaps
-- ✔ **funk**: funk · 104 BPM · E minor · slap bass, muted guitar scratch, brass stabs
+- · **funk**: funk · 104 BPM · E minor · slap bass, muted guitar scratch, brass stabs
