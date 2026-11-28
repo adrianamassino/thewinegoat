@@ -86,7 +86,8 @@ bash tools/seo_tech/check_site.sh                              # must print ALL 
 Same workflow, same group files and publishing rules as above (`python3 tools/site_i18n/build.py vi --check` …).
 - Folders `/vi/ /id/ /uk/ /he/ /bg/ /sr/ /mk/ /lt/ /lv/ /et/ /ka/ /hy/ /ms/ /hi/ /dv/`.
 - **Serbian** is written in **Latin script** (ekavian) in `/sr/`: `<html lang="sr-Latn">`, listed in every hreflang
-  cluster as `sr-Latn`, `sr` and `sr-ME` (same URL; Latin is what Serbian readers use online and what Montenegro reads).
+  cluster as `sr-Latn` and `sr` (same URL; Latin is what Serbian readers use online and what Montenegro reads; plain
+  `sr` already serves Montenegro, so no `sr-ME`: the site removes country codes that duplicate their language code).
 - **Hebrew and Dhivehi are right-to-left** (`dir="rtl"`, like Arabic). Write them as plain text: the page handles the
   direction; Latin words (WSET, Pass, grape names) can stay inside the sentence as they are.
 - Slugs: localised in the Latin-script languages (vi id ms lt lv et sr), English under the folder for the others (as ru/ar).

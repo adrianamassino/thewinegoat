@@ -172,7 +172,7 @@ BANNED = r'officiel|offisiell|virallinen|virallis|hivatalos|opinber|oficiáln|of
 
 
 # the 15 languages of the second wave (tools/site_i18n/newlangs15.py): same tables, appended here so that every builder
-# that reads newlangs sees them (RTL: he, dv; Serbian in Latin script, lang sr-Latn, also listed as sr and sr-ME)
+# that reads newlangs sees them (RTL: he, dv; Serbian in Latin script, lang sr-Latn, also listed as sr)
 import newlangs15 as _W
 LANGS += [l for l in _W.LANGS if l not in LANGS]
 HREF.update(_W.HREF); ALSO.update(_W.ALSO); RTL = set(_W.RTL)

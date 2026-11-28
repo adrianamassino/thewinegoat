@@ -3,11 +3,12 @@
 Same tables as newlangs.py (which appends these to its own, so every builder sees one list of languages added later).
 
 Codes and scripts
-- Serbian is published in Latin script in /sr/: <html lang="sr-Latn">, listed in every hreflang cluster as sr-Latn,
-  sr and sr-ME (same URL). Latin is the script most Serbian readers use online and the one shared with Montenegro,
-  where the same language is read in Latin; sr alone catches browsers that send only the language, sr-ME the readers
-  in Montenegro (Montenegrin has no separate hreflang that search engines support). A Cyrillic edition can be added
-  later as its own folder (sr-cyrl) without changing these URLs.
+- Serbian is published in Latin script in /sr/: <html lang="sr-Latn">, listed in every hreflang cluster as sr-Latn
+  and sr (same URL). Latin is the script most Serbian readers use online and the one shared with Montenegro, where
+  the same language is read in Latin. The plain sr code already matches Serbian readers in every country, Montenegro
+  included, so no sr-ME is added: the site's hreflang policy (tools/seo_tech/internal_links.py hreflang_regions)
+  removes a country code that points to the same URL as its language code. A Cyrillic edition can be added later as
+  its own folder (sr-cyrl) without changing these URLs.
 - Hebrew (he) and Dhivehi (dv, Thaana script) are right-to-left: <html dir="rtl"> like Arabic (RTL below).
 - Ukrainian, Bulgarian, Macedonian (Cyrillic), Hebrew, Georgian, Armenian, Hindi and Dhivehi use the English slugs
   under their folder (as ru/el/ar/ja… do); the Latin-script languages (vi id ms lt lv et sr) have localised ASCII slugs.
@@ -17,7 +18,7 @@ Register: informal "you" where learning apps use it, never gendered forms addres
 
 LANGS = ['vi', 'id', 'uk', 'he', 'bg', 'sr', 'mk', 'lt', 'lv', 'et', 'ka', 'hy', 'ms', 'hi', 'dv']
 HREF = {'sr': 'sr-Latn'}
-ALSO = {'sr': ['sr', 'sr-ME']}
+ALSO = {'sr': ['sr']}
 RTL = {'he', 'dv'}
 
 LNAME = {'vi': 'Tiếng Việt', 'id': 'Bahasa Indonesia', 'uk': 'Українська', 'he': 'עברית', 'bg': 'Български', 'sr': 'Srpski',
