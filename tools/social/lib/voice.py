@@ -15,10 +15,14 @@
       voice level. Gives the music a gentle presence dip (2-5 kHz) so words stay clear, sums, normalises the mix to
       target_lufs and applies a 4x-oversampled true-peak limiter at tp dBTP. Prints a JSON report.
 
-Voices (Kokoro, kokoro-onnx; model files live OUTSIDE the repo, default /home/claude/tts-models, or $TWG_TTS_DIR):
-  bf_emma (British female, en-gb) · af_heart (American female, en-us) · bm_george (British male, en-gb).
-  The language is derived from the voice prefix (b* = en-gb, a* = en-us).
-Pronunciation: SAY maps on-screen words to respellings for the TTS only (captions keep the real spelling).
+Voices: one string per reel, three forms:
+  bf_emma / af_heart / bm_george ...      Kokoro voice; language from the prefix (a=en-us, b=en-gb, e=es, f=fr-fr, i=it,
+                                          p=pt-br, j=ja, z=cmn/zh, h=hi)
+  kokoro:<voice>:<lang>                   Kokoro with an explicit espeak language code (e.g. kokoro:ff_siwis:fr-fr)
+  piper:<model dir>[:<speaker id>]        sherpa-onnx VITS/Piper model in $TWG_TTS_DIR (e.g. piper:vits-piper-de_DE-thorsten-high)
+Model files live OUTSIDE the repo (default /home/claude/tts-models, or $TWG_TTS_DIR). See tools/social/LOCALIZE.md.
+Pronunciation: for English voices SAY maps on-screen words to respellings for the TTS only (captions keep the real
+spelling); any language can pass its own "respell" map in the job (from the language's meta.json).
 """
 import hashlib
 import json
@@ -35,6 +39,22 @@ SR = 44100
 TTS_DIR = os.environ.get('TWG_TTS_DIR', '/home/claude/tts-models')
 CACHE = os.path.join(tempfile.gettempdir(), 'twg-tts-cache')
 VOICES = {'bf_emma': 'en-gb', 'af_heart': 'en-us', 'bm_george': 'en-gb', 'bf_isabella': 'en-gb', 'am_michael': 'en-us'}
+KOKORO_LANG = {'a': 'en-us', 'b': 'en-gb', 'e': 'es', 'f': 'fr-fr', 'i': 'it', 'p': 'pt-br', 'j': 'ja', 'z': 'cmn', 'h': 'hi'}
+
+
+def parse_voice(v):
+    """-> (engine, name, lang_or_speaker)"""
+    if v.startswith('piper:'):
+        parts = v.split(':')
+        return 'piper', parts[1], int(parts[2]) if len(parts) > 2 else 0
+    if v.startswith('kokoro:'):
+        parts = v.split(':')
+        return 'kokoro', parts[1], parts[2] if len(parts) > 2 else KOKORO_LANG[parts[1][0]]
+    if v in VOICES:
+        return 'kokoro', v, VOICES[v]
+    if len(v) > 3 and v[2] == '_' and v[0] in KOKORO_LANG:
+        return 'kokoro', v, KOKORO_LANG[v[0]]
+    raise SystemExit(f'unknown voice {v}')
 
 # On-screen spelling -> respelling for the TTS (case-insensitive, whole words). Keep the list short and tested.
 SAY = {
@@ -44,15 +64,23 @@ SAY = {
     'daiginjō': 'dye-ghin-joe', 'daiginjo': 'dye-ghin-joe', 'ginjō': 'ghin-joe', 'ginjo': 'ghin-joe', 'junmai': 'joon-my',
     'honjōzō': 'hon-joe-zoh', 'honjozo': 'hon-joe-zoh', 'futsū-shu': 'foot-sue-shoo', 'nama': 'nah-mah',
     'tokkuri': 'toe-koo-ree', 'sake': 'sah-keh', 'sakes': 'sah-kehs', 'umami': 'oo-mah-mee', 'Alsace': 'Al-zass',
+    'Les Cazetiers': 'Lay Kaz-tee-yay', 'Tokaji Aszú': 'Toe-kai-ee Ah-soo', 'Tokaji': 'Toe-kai-ee', 'Tokaj': 'Toe-kai',
+    'Furmint': 'Fur-mint', 'Muscat de Beaumes-de-Venise': 'Moo-skah de Bohm de Veneez', 'Recioto di Soave': 'Reh-chotto dee Soh-ah-veh',
+    'appassimento': 'ap-pass-ee-men-toe', 'Clos de Vougeot': 'Clo de Voh-zhoh', 'Vougeot': 'Voh-zhoh', 'Vosne-Romanée': 'Vohn Roh-mah-nay',
+    'Nuits-Saint-Georges': 'New Sahn Zhorzh', 'Santenay': 'Sahn-teh-nay', 'Dijon': 'Dee-zhon', 'Gamay': 'Gah-may',
+    "Côte d'Or": 'Coat dor', 'Côte de Nuits': 'Coat de New',
     'thewinegoat.com': 'the wine goat dot com', '°C': ' degrees', 'abv': 'A B V', 'vs': 'versus', '×': 'times',
 }
 
 
-def say(text):
+def say(text, lang='en-gb', respell=None):
     out = text
-    for k in sorted(SAY, key=len, reverse=True):
-        out = re.sub(r'(?<![\w-])' + re.escape(k) + r'(?![\w-])', SAY[k], out, flags=re.I) if k[0].isalnum() else out.replace(k, SAY[k])
-    out = re.sub(r'(\d+)\s*–\s*(\d+)', r'\1 to \2', out)  # 6–13 -> 6 to 13
+    table = dict(SAY) if str(lang).startswith('en') else {}
+    table.update(respell or {})
+    for k in sorted(table, key=len, reverse=True):
+        out = re.sub(r'(?<![\w-])' + re.escape(k) + r'(?![\w-])', table[k], out, flags=re.I) if k[0].isalnum() else out.replace(k, table[k])
+    if str(lang).startswith('en'):
+        out = re.sub(r'(\d+)\s*–\s*(\d+)', r'\1 to \2', out)  # 6–13 -> 6 to 13
     return out
 
 
@@ -71,26 +99,57 @@ def trim(a, sr, thr_db=-45, pad=0.03):
     return out
 
 
+_engines = {}
+
+
+def _kokoro():
+    if 'kokoro' not in _engines:
+        from kokoro_onnx import Kokoro
+        _engines['kokoro'] = Kokoro(os.path.join(TTS_DIR, 'kokoro.onnx'), os.path.join(TTS_DIR, 'voices.bin'))
+    return _engines['kokoro']
+
+
+def _piper(name):
+    key = 'piper:' + name
+    if key not in _engines:
+        import glob
+        import sherpa_onnx
+        d = os.path.join(TTS_DIR, name)
+        model = [f for f in glob.glob(os.path.join(d, '*.onnx'))][0]
+        cfg = sherpa_onnx.OfflineTtsConfig(model=sherpa_onnx.OfflineTtsModelConfig(
+            vits=sherpa_onnx.OfflineTtsVitsModelConfig(model=model, tokens=os.path.join(d, 'tokens.txt'),
+                                                       data_dir=os.path.join(d, 'espeak-ng-data')),
+            num_threads=2, provider='cpu'), max_num_sentences=1)
+        _engines[key] = sherpa_onnx.OfflineTts(cfg)
+    return _engines[key]
+
+
+def tts(spoken, voice, speed):
+    eng, name, extra = parse_voice(voice)
+    if eng == 'kokoro':
+        a, sr = _kokoro().create(spoken, voice=name, speed=speed, lang=extra)
+        return np.asarray(a, dtype=np.float32), sr
+    out = _piper(name).generate(spoken, sid=extra, speed=speed)
+    return np.asarray(out.samples, dtype=np.float32), out.sample_rate
+
+
 def synth(jobs_path, out_path):
     jobs = json.load(open(jobs_path))
     os.makedirs(CACHE, exist_ok=True)
     res, todo = {}, []
     for j in jobs:
         v = j.get('voice', 'bf_emma')
-        if v not in VOICES:
-            raise SystemExit(f'unknown voice {v}')
-        spoken = say(j['text'])
+        eng, name, extra = parse_voice(v)
+        lang = extra if eng == 'kokoro' else name
+        spoken = j.get('spoken') or say(j['text'], lang, j.get('respell'))
         h = hashlib.sha1(f"{spoken}|{v}|{j.get('speed', 1.05)}".encode()).hexdigest()[:16]
         wav = os.path.join(CACHE, h + '.wav')
         res[j['id']] = {'wav': wav, 'spoken': spoken}
         if not os.path.exists(wav):
             todo.append((j, spoken, v, wav))
-    if todo:
-        from kokoro_onnx import Kokoro
-        k = Kokoro(os.path.join(TTS_DIR, 'kokoro.onnx'), os.path.join(TTS_DIR, 'voices.bin'))
-        for j, spoken, v, wav in todo:
-            a, sr = k.create(spoken, voice=v, speed=j.get('speed', 1.05), lang=VOICES[v])
-            sf.write(wav, trim(np.asarray(a, dtype=np.float32), sr), sr)
+    for j, spoken, v, wav in todo:
+        a, sr = tts(spoken, v, j.get('speed', 1.05))
+        sf.write(wav, trim(a, sr), sr)
     for r in res.values():
         info = sf.info(r['wav'])
         r['dur'] = info.frames / info.samplerate

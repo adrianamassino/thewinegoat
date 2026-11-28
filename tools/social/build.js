@@ -170,6 +170,10 @@ function planVoice(reel) {
     marks.v = lt;
     const at = (x) => (typeof x === 'string' ? (x in marks ? marks[x] : (() => { const m = /^(s\d+|e\d+|v)([+-][\d.]+)$/.exec(x); if (!m || !(m[1] in marks)) throw new Error(`${reel.id} scene ${i}: bad time ${x}`); return marks[m[1]] + parseFloat(m[2]); })()) : x);
     (s.lines || []).forEach((l) => { if (typeof l === 'object' && l.at != null) l.at = at(l.at); });
+    // diagram animation hooks inside the scene HTML (lib/illus5.js): data-at / data-draw take voice marks too
+    const res = (h) => (typeof h === 'string' ? h.replace(/data-(at|draw)="([^"]+)"/g, (m, k, x) => `data-${k}="${(+at(/^-?[\d.]+$/.test(x) ? +x : x)).toFixed(3)}"`) : h);
+    s.vis = res(s.vis); s.title = res(s.title); s.sub = res(s.sub);
+    if (s.art && s.art.svg) s.art.svg = res(s.art.svg);
     if (s.pop) s.pop.at = at(s.pop.at);
     if (s.art && s.art.at != null) s.art.at = at(s.art.at);
     if (s.goat && s.goat.at != null) s.goat.at = at(s.goat.at);
@@ -216,13 +220,38 @@ function makeMusic(reel, dur, dir) {
 }
 
 
+
+// Voice reels are EXPLANATORY mini-lessons (owner rule, Nov 2026): no multiple choice, no A/B/C options, no
+// guess/rank/match quizzes or countdowns (quizzes live in the app); every scene shows a visual of what is being said;
+// the last line sends people to practise in the app. Opt out only with batch.explainer = false.
+function lintExplainer() {
+  const bad = [];
+  for (const r of batch.reels) {
+    planVoice(r);
+    r.scenes.forEach((s, i) => {
+      const where = `${r.id} scene ${i + 1}`;
+      if (s.timer) bad.push(`${where}: countdown timer (quiz device) not allowed in explainer reels`);
+      const txt = `${s.vo || ''} ${s.title || ''} ${(s.lines || []).map((l) => (typeof l === 'string' ? l : l.html)).join(' ')}`;
+      if (/\b(guess|rank (them|these)|match them|which one is|lock (it|in)|comment your (order|score))\b/i.test(txt)) bad.push(`${where}: quiz wording ("${txt.match(/\b(guess|rank (them|these)|match them|which one is|lock (it|in)|comment your (order|score))\b/i)[0]}")`);
+      if (/(^|<b>|\s)[A-D]\s*·/.test(txt) || /\b[A-D],\s+[A-Z]/.test(s.vo || '')) bad.push(`${where}: lettered answer options`);
+      if (!s.vis && !s.photo && !s.art && !s.goat) bad.push(`${where}: no visual for this step (vis, photo or art)`);
+    });
+    const last = r.scenes[r.scenes.length - 1];
+    if (!/thewinegoat\.com/.test(last.vo || '')) bad.push(`${r.id}: last scene must end with the app CTA (practise free on thewinegoat.com)`);
+    const dur = r.scenes[r.scenes.length - 1].end;
+    if (batch.minDur && dur < batch.minDur) bad.push(`${r.id}: ${dur.toFixed(1)} s, shorter than ${batch.minDur} s`);
+    if (batch.maxDur && dur > batch.maxDur) bad.push(`${r.id}: ${dur.toFixed(1)} s, longer than ${batch.maxDur} s`);
+  }
+  if (bad.length) throw new Error('explainer rules:\n - ' + bad.join('\n - '));
+}
+
 // Voiceover reels: music in the reel's style (lib/music.py), voice clips placed on the timeline, ducked mix (lib/voice.py).
 function makeVoiceMix(reel, dur, dir) {
   const style = reel.music;
   const raw = path.join(dir, 'music-raw.wav');
   execFileSync('python3', [path.join(__dirname, 'lib', 'music.py'), style, String(dur + 0.5), raw]);
   const cfg = path.join(dir, 'mix.json'), out = path.join(dir, 'mix.wav');
-  fs.writeFileSync(cfg, JSON.stringify({ dur, music: raw, clips: reel.clips, out, voice_lufs: -16, duck_db: 14, bed_lufs: -22,
+  fs.writeFileSync(cfg, JSON.stringify({ dur, music: raw, clips: reel.clips, out, voice_lufs: -16, duck_db: batch.duckDb || 14, bed_lufs: batch.bedLufs || -22,
     target_lufs: batch.loudness || -15, tp: -1.5, fade_out: reel.fadeOut || 0.6 }));
   const rep = JSON.parse(execFileSync('python3', [path.join(__dirname, 'lib', 'voice.py'), 'mix', cfg], { encoding: 'utf8' }).trim().split('\n').pop());
   return { wav: out, rep };
@@ -245,10 +274,12 @@ async function buildReels(browser) {
     const seen = {};
     for (const r of batch.reels) {
       if (!styles.includes(r.music)) throw new Error(`${r.id}: music style "${r.music}" not in the library (${styles.join(', ')})`);
+      if ((batch.avoidMusic || []).includes(r.music)) throw new Error(`${r.id}: music style "${r.music}" is excluded for this batch (${batch.avoidMusic.join(', ')})`);
       if (seen[r.music]) throw new Error(`music style "${r.music}" used twice: ${seen[r.music]} and ${r.id}`);
       seen[r.music] = r.id;
     }
   }
+  if (batch.voiceover && batch.explainer !== false) lintExplainer();
   if (batch.voiceover) batch.reels.forEach((r, i) => { if (i && voiceOf(r) === voiceOf(batch.reels[i - 1])) warnings.push(`${r.id}: same voice as the previous reel (${voiceOf(r)})`); });
   for (const reel of batch.reels.filter((r) => !pick.length || pick.includes(r.id))) {
     const page = await openReel(browser, reel);
@@ -416,9 +447,60 @@ h1{font:800 40px/1 var(--serif);color:#6e1532;margin-bottom:8px}p.m{color:#5c4a5
   console.log('preview.png (grid)');
 }
 
+
+// captions.md for explainer/lesson reels: the Instagram caption carries the FULL voiceover text (SEO), then the CTA,
+// photo credits and hashtags; refused if over Instagram's 2,200-character limit. Reel fields: hashtags, alt, title.
+function captionText(r) {
+  const vo = r.scenes.map((s) => String(s.vo || '').trim()).filter(Boolean);
+  const credits = (r.photos || []).filter((p) => p.needsCredit).map((p) => p.credit);
+  const head = `${(r.badge || R.badgeText(r)).toUpperCase()}\n${r.title}`;
+  const parts = [head, vo.join('\n\n'), r.cta || batch.cta || 'Practise free on thewinegoat.com'];
+  if (credits.length) parts.push(`${batch.photoWord || 'Photo'}: ${credits.join('; ')}`);
+  parts.push((r.hashtags || []).join(' '));
+  return parts.join('\n\n');
+}
+function writeCaptions() {
+  mk(TMP);
+  const store = path.join(os.tmpdir(), `twg-voice-check-${batch.id}${batch.lang ? '-' + batch.lang : ''}.json`);
+  let all = {};
+  try { all = JSON.parse(fs.readFileSync(store, 'utf8')); } catch (e) { /* none yet */ }
+  const blocks = batch.reels.map((r, i) => {
+    if (!r._planned) planVoice(r);
+    const txt = captionText(r);
+    if (txt.length > 2200) throw new Error(`${r.id}: caption ${txt.length} characters (Instagram limit 2,200): shorten the script`);
+    const n = (r.hashtags || []).length;
+    if (n < (batch.minTags || 8) || n > (batch.maxTags || 13)) warnings.push(`${r.id}: ${n} hashtags`);
+    const x = all[r.id];
+    const meta = x ? `${x.dur} s · ${x.mb} MB · ${x.final.I} LUFS, true peak ${x.final.TP} dBTP` : `${r.scenes[r.scenes.length - 1].end.toFixed(1)} s`;
+    return `## ${i + 1} · ${r.title}
+Files: \`reels/${r.id}.mp4\` + \`reels/${r.id}_cover.png\` · ${r.badge || R.badgeText(r)} · ${meta}
+**Music:** ${r.music} · **Voice:** ${voiceOf(r)} · caption ${txt.length}/2200 characters
+
+**Caption** (copy as is: full voiceover text, CTA, credits, hashtags)
+\`\`\`
+${txt}
+\`\`\`
+
+**Alt text**
+${r.alt || ''}
+
+**Imagery:** ${r.imagery || ''}
+`;
+  });
+  const md = `# @the.winegoat · ${batch.id}${batch.lang ? ` · ${batch.lang}` : ''} · explainer reels
+
+${batch.captionIntro || ''}
+
+Rules for every voice reel: explanatory mini-lesson (no multiple choice, no A/B/C, no guess/rank/match), a matching visual for every step at the moment it is said, mostly wine, captions = full voiceover text + "Practise free on thewinegoat.com" + credits + hashtags (≤ 2,200 characters). See tools/social/README.md.
+
+${blocks.join('\n---\n\n')}`;
+  fs.writeFileSync(path.join(OUT, 'captions.md'), md);
+  console.log('captions.md');
+}
+
 // voice-check.md: per reel music style, voice, duration, size and measured loudness (merged across partial rebuilds).
 function writeVoiceCheck() {
-  const store = path.join(os.tmpdir(), `twg-voice-check-${batch.id}.json`);
+  const store = path.join(os.tmpdir(), `twg-voice-check-${batch.id}${batch.lang ? '-' + batch.lang : ''}.json`);
   let all = {};
   try { all = JSON.parse(fs.readFileSync(store, 'utf8')); } catch (e) { /* first run */ }
   Object.assign(all, report);
@@ -461,6 +543,7 @@ ${lib.map(([k, d]) => `- ${used.includes(k) ? '✔' : '·'} **${k}**: ${d}`).joi
   }
   fs.rmSync(TMP, { recursive: true, force: true });
   if (batch.voiceover && Object.keys(report).length) writeVoiceCheck();
+  if (batch.explainer && (only.includes('reels') || only.includes('captions'))) writeCaptions();
   if (warnings.length) {
     console.log(`\n${warnings.length} layout warning(s):`);
     warnings.forEach((w) => console.log(' - ' + w));
