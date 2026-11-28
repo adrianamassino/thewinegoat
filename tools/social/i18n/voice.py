@@ -32,13 +32,13 @@ VOICES = {
     'it': ('kokoro', 'if_sara', 'it', 1.05),
     'fr': ('kokoro', 'ff_siwis', 'fr-fr', 1.05),
     'es': ('kokoro', 'ef_dora', 'es', 1.05),
-    'es-ar': ('kokoro', 'em_alex', 'es', 1.05),
+    'es-ar': ('piper', 'es_AR-daniela-high', None, 1.0),   # Argentine Spanish (Piper daniela-high, OpenSLR 61)
     'pt-br': ('kokoro', 'pf_dora', 'pt-br', 1.05),
     'de': ('piper', 'de_DE-thorsten-high', None, 1.0),
     'ru': ('piper', 'ru_RU-irina-medium', None, 1.0),
     'pl': ('piper', 'pl_PL-gosia-medium', None, 1.0),
     'nl': ('piper', 'nl_NL-pim-medium', None, 1.0),
-    'pt': ('piper', 'pt_PT-tugao-medium', None, 1.0),        # European Portuguese
+    'pt': ('piper', 'pt_PT-tugao-medium', None, 1.0),        # European Portuguese (pt-br: Kokoro pf_dora)
     'el': ('piper', 'el_GR-rapunzelina-low', None, 1.0),     # only Greek Piper voice (low quality tier)
     'tr': ('piper', 'tr_TR-fahrettin-medium', None, 1.0),
     'ja': ('kokoro-g2p', 'jf_alpha', 'ja', 1.0),             # Kokoro + misaki Japanese G2P (pip install "misaki[ja,zh]")
