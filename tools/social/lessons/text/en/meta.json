@@ -1,7 +1,36 @@
 {
   "lang": "en",
-  "voices": ["bf_emma", "af_heart", "bm_george"],
+  "voices": [
+    "bf_emma",
+    "af_heart",
+    "bm_george"
+  ],
   "speed": 1.1,
-  "respell": {},
+  "respell": {
+    "Sanlúcar de Barrameda": "San-loo-kar de Bar-ra-meh-dah",
+    "Manzanilla": "Man-tha-nee-ya",
+    "Amontillado": "Ah-mon-tee-ya-doh",
+    "Genérico": "Heh-neh-ree-koh",
+    "Crianza": "Kree-an-tha",
+    "Reserva": "Reh-sair-va",
+    "Gran Reserva": "Gran Reh-sair-va",
+    "Joven": "Ho-ven",
+    "Médoc": "May-dock",
+    "Graves": "Grahv",
+    "Saint-Émilion": "Sant Ay-mee-lee-on",
+    "Pomerol": "Pom-er-ol",
+    "Pauillac": "Poh-yak",
+    "Margaux": "Mar-go",
+    "Haut-Médoc": "Oh May-dock",
+    "Gironde": "Zhee-rond",
+    "Garonne": "Ga-ron",
+    "Dordogne": "Dor-doyn",
+    "Mosel": "Moh-zel",
+    "Eden Valley": "Eden Valley",
+    "Glera": "Gleh-ra",
+    "Cava": "Kah-va",
+    "Douro": "Doo-roo",
+    "Riesling": "Reez-ling"
+  },
   "captionIntro": "English master set. Post 2–3 lessons a day in this order. Each caption already contains the full voiceover text, the call to action, photo credits and hashtags."
 }

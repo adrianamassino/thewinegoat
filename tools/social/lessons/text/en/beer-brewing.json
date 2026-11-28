@@ -1,0 +1,22 @@
+{
+  "title": "How beer is brewed",
+  "cover": { "arc": "How beer is brewed", "sub": "Malt, mash, boil, ferment" },
+  "scenes": [
+    { "kicker": "How it’s made", "title": "How beer <em>is brewed</em>", "labels": { "four": "Malt, water, hops and yeast" },
+      "vo": "Beer needs four ingredients: malt, water, hops and yeast. Here is how they become beer." },
+    { "kicker": "Step 1 · Malting", "title": "Wake up <em>the grain</em>", "labels": { "steep": "Steeping in water", "germ": "Germination: enzymes form", "kiln": "Kilning: dried with warm air" },
+      "vo": "First comes malting. The grains are steeped in water and start to germinate, which forms enzymes inside the grain. Then they are dried with warm air in a kiln, which also creates colour and aromas." },
+    { "kicker": "Step 2 · Mashing", "title": "Starch <em>into sugar</em>", "labels": { "grist": "Milled malt", "mash": "Mixed with hot water: the mash", "wort": "Sugary liquid: the wort" },
+      "vo": "Next, the malt is milled and mixed with hot water to make the mash. The malt enzymes turn the starch into sugars. The sugary liquid is separated from the spent grains: this is the wort." },
+    { "kicker": "Step 3 · Boiling", "title": "Add <em>the hops</em>", "labels": { "boil": "The wort is boiled with hops", "early": "Early hops: bitterness", "late": "Late hops: aroma" },
+      "vo": "The wort is then boiled with hops. Hops added early give bitterness, while hops added late keep more aroma. Then the wort is cooled quickly." },
+    { "kicker": "Step 4 · Fermentation", "title": "Ale <em>or lager?</em>", "labels": { "leftT": "Ale yeast", "l1": "Fast, fairly warm", "l2": "Fruity, spicy aromas", "rightT": "Lager yeast", "r1": "Slower, cooler", "r2": "Less aroma" },
+      "vo": "Yeast now turns the sugar into alcohol and carbon dioxide. Ale yeast works fast and fairly warm, and creates fruity and spicy aromas. Lager yeast ferments more slowly and cooler, and gives less aroma." },
+    { "kicker": "Step 5 · Packaging", "title": "Bubbles <em>and bottles</em>", "labels": { "carb": "Carbonation: from fermentation or added CO2", "pack": "Bottles, cans or kegs" },
+      "vo": "Finally, the beer is carbonated, from fermentation or with added carbon dioxide, and packaged in bottles, cans or kegs." },
+    { "kicker": "Recap", "title": "Malt, mash, <em>boil, ferment</em>", "labels": { "a": "Malting", "b": "Mashing", "c": "Boiling with hops", "d": "Fermentation" },
+      "vo": "Malt, mash, boil, ferment. Practise the beer questions free on thewinegoat.com." }
+  ],
+  "hashtags": ["#wsetbeer", "#wset", "#beer", "#brewing", "#homebrew", "#craftbeer", "#malt", "#hops", "#beereducation", "#learnbeer", "#beerlover"],
+  "alt": "Animated explainer reel on an amber background with a \"Beer · Level 1\" badge and a voiceover. A barley ear, a pint of golden beer and hop pellets: malt, water, hops and yeast. Malting in three steps: steeping in water, germination as enzymes form, kilning with warm air. Mashing in three steps: milled malt, mixed with hot water in a kettle, the sugary wort. A brew kettle and hop pellets: boiled with hops, early hops for bitterness, late hops for aroma. Two columns: ale yeast, fast, fairly warm, fruity and spicy; lager yeast, slower, cooler, less aroma. Bubbles and a brown bottle: carbonation, then bottles, cans or kegs. Recap and \"Practise free on thewinegoat.com\". Captions match the voice; original acoustic folk music."
+}

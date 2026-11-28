@@ -68,7 +68,7 @@ function steps(items, { cols = items.length <= 3 ? items.length : (items.length 
     return `${arrow}<g${at(it.at)}><rect x="${x + 14}" y="${y}" width="${cw - 28}" height="${rowH - 24}" rx="26" fill="${it.fill || '#fbf3ea'}" stroke="#ead9c8" stroke-width="2"/>
       ${it.art ? fit(it.art, x + 30, y + 14, cw - 60, artH - 20) : ''}
       ${it.n != null ? `<circle cx="${x + 44}" cy="${y + 34}" r="22" fill="${BURG}"/><text x="${x + 44}" y="${y + 43}" style="font-family:var(--sans)" font-size="26" font-weight="800" fill="#fff" text-anchor="middle">${it.n}</text>` : ''}
-      ${TB(x + cw / 2, y + artH + 30, it.label, { size: cols === 3 ? 28 : 32, max: cols === 3 ? 15 : 22 })}</g>`;
+      ${TB(x + cw / 2, y + artH + 30, it.label, { size: cols >= 4 ? 24 : cols === 3 ? 28 : 32, max: cols >= 4 ? 12 : cols === 3 ? 15 : 22 })}</g>`;
   }).join('');
   return card(out, rows * rowH - 24);
 }

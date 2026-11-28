@@ -75,7 +75,7 @@ Animated explainer reel on a deep green background with a "Wine · Level 2" badg
 ---
 
 ## 3 · New oak vs old oak
-Files: `reels/lesson-wine-oak-new-old.mp4` + `reels/lesson-wine-oak-new-old_cover.png` · Wine · Level 2 · 76.8 s
+Files: `reels/lesson-wine-oak-new-old.mp4` + `reels/lesson-wine-oak-new-old_cover.png` · Wine · Level 2 · 76.8 s · 8.56 MB · -15 LUFS, true peak -1.7 dBTP
 **Music:** folk · **Voice:** bm_george · caption 1309/2200 characters
 
 **Caption** (copy as is: full voiceover text, CTA, credits, hashtags)
@@ -145,7 +145,7 @@ Animated explainer reel on a deep green background with a "Wine · Level 1" badg
 ---
 
 ## 5 · Where do the bubbles come from?
-Files: `reels/lesson-wine-sparkling-methods.mp4` + `reels/lesson-wine-sparkling-methods_cover.png` · Wine · Level 2 · 73.8 s
+Files: `reels/lesson-wine-sparkling-methods.mp4` + `reels/lesson-wine-sparkling-methods_cover.png` · Wine · Level 2 · 73.9 s
 **Music:** pop · **Voice:** af_heart · caption 1465/2200 characters
 
 **Caption** (copy as is: full voiceover text, CTA, credits, hashtags)
@@ -287,7 +287,7 @@ Animated explainer reel on a cream background with a "Wine · Level 2" badge and
 ---
 
 ## 9 · How Port is made
-Files: `reels/lesson-wine-port.mp4` + `reels/lesson-wine-port_cover.png` · Wine · Level 2 · 75.4 s
+Files: `reels/lesson-wine-port.mp4` + `reels/lesson-wine-port_cover.png` · Wine · Level 2 · 75.3 s
 **Music:** cinematic · **Voice:** bm_george · caption 1371/2200 characters
 
 **Caption** (copy as is: full voiceover text, CTA, credits, hashtags)
@@ -320,3 +320,110 @@ Photo: Jakub Hałun, CC BY 4.0, via Wikimedia Commons
 Animated explainer reel on a deep burgundy background with a "Wine · Level 2" badge and a voiceover. Opens on a photo of traditional rabelo boats on the Douro with Porto behind. Three steps: black grapes, a fermenting tank with a cap of skins for quick extraction by foot treading or machines, a deep red glass. Three steps: fermenting wine, grape spirit added, the yeast die and the wine stays sweet and strong. A large oak vat and a ruby glass: large vessels, little oxygen, deep colour, black cherry and blackberry. A small barrel and a tawny glass: small barrels, more oxygen, brown colour, walnut, coffee and caramel. A list: Late Bottled Vintage and Vintage Port. Recap comparing ruby and tawny and "Practise free on thewinegoat.com". Captions match the voice; original cinematic strings music.
 
 **Imagery:** Photo: traditional rabelo boats on the Douro with Porto behind; drawings: black grapes, fermenting tank with a cap of skins, spirit drop, glasses of ruby and tawny wine, large oak vat, small barrel
+
+---
+
+## 10 · Sherry and flor, explained
+Files: `reels/lesson-wine-sherry-flor.mp4` + `reels/lesson-wine-sherry-flor_cover.png` · Wine · Diploma · 73.3 s
+**Music:** bossa · **Voice:** bf_emma · caption 1462/2200 characters
+
+**Caption** (copy as is: full voiceover text, CTA, credits, hashtags)
+```
+WINE · DIPLOMA
+Sherry and flor, explained
+
+Why can two Sherries from the same vineyards look and taste completely different? It comes down to a layer of yeast called flor.
+
+After fermentation, the dry wines are classified. The lightest are fortified to fifteen to fifteen and a half percent. Fuller wines go up to seventeen percent.
+
+Flor is a thick layer of yeast that grows on the wine’s surface. It feeds on alcohol, other nutrients, and oxygen from the air. And it protects the wine from oxidation.
+
+Wines aged only under flor become Fino and Manzanilla. They are pale, with almond, herb and bread-dough notes. Manzanilla is matured in Sanlúcar de Barrameda, where the flor stays thick all year.
+
+At seventeen percent, flor cannot grow. These wines age with oxygen and become Oloroso: brown and full-bodied, with toffee, leather, spice and walnut.
+
+Amontillado does both. It starts under flor, is refortified to seventeen percent to kill the flor, and then finishes its ageing with oxygen.
+
+Sherry ages in a solera. Wine is drawn from the oldest level, which is topped up from the next, younger level, and so on. So every bottling is consistent, and only an average age can be given.
+
+Flor for Fino, oxygen for Oloroso, and both for Amontillado. Practise the fortified wine questions free on thewinegoat.com.
+
+Practise free on thewinegoat.com
+
+#wsetdiploma #wset #winestudent #sherry #jerez #fino #manzanilla #oloroso #fortifiedwine #learnwine #wineeducation
+```
+
+**Alt text**
+Animated explainer reel on a cream background with a "Wine · Diploma" badge and a voiceover. A pale glass, a solera of stacked casks and a brown glass: it comes down to a layer of yeast called flor. Three steps: dry base wine, lightest wines fortified to 15–15.5%, fuller wines to 17%. A cask cut open, with a white layer of flor appearing on pale wine: a thick layer of yeast that feeds on alcohol, nutrients and oxygen and protects the wine from oxidation. A pale glass: Fino and Manzanilla, aged only under flor, almond, herbs and bread dough, Manzanilla in Sanlúcar de Barrameda. A brown glass: Oloroso, 17%, no flor, aged with oxygen, toffee, leather, spice and walnut. Three steps for Amontillado: under flor, refortified to 17%, then aged with oxygen. A solera: drawn from the oldest level, topped up from the next, only an average age. Recap and "Practise free on thewinegoat.com". Captions match the voice; original bossa nova music.
+
+**Imagery:** Drawings: a solera of stacked casks, a cask cut open with a white layer of flor on pale wine, glasses of pale, amber and brown wine, a drop of spirit
+
+---
+
+## 11 · How beer is brewed
+Files: `reels/lesson-beer-brewing.mp4` + `reels/lesson-beer-brewing_cover.png` · Beer · Level 1 · 62.6 s
+**Music:** folk · **Voice:** af_heart · caption 1190/2200 characters
+
+**Caption** (copy as is: full voiceover text, CTA, credits, hashtags)
+```
+BEER · LEVEL 1
+How beer is brewed
+
+Beer needs four ingredients: malt, water, hops and yeast. Here is how they become beer.
+
+First comes malting. The grains are steeped in water and start to germinate, which forms enzymes inside the grain. Then they are dried with warm air in a kiln, which also creates colour and aromas.
+
+Next, the malt is milled and mixed with hot water to make the mash. The malt enzymes turn the starch into sugars. The sugary liquid is separated from the spent grains: this is the wort.
+
+The wort is then boiled with hops. Hops added early give bitterness, while hops added late keep more aroma. Then the wort is cooled quickly.
+
+Yeast now turns the sugar into alcohol and carbon dioxide. Ale yeast works fast and fairly warm, and creates fruity and spicy aromas. Lager yeast ferments more slowly and cooler, and gives less aroma.
+
+Finally, the beer is carbonated, from fermentation or with added carbon dioxide, and packaged in bottles, cans or kegs.
+
+Malt, mash, boil, ferment. Practise the beer questions free on thewinegoat.com.
+
+Practise free on thewinegoat.com
+
+#wsetbeer #wset #beer #brewing #homebrew #craftbeer #malt #hops #beereducation #learnbeer #beerlover
+```
+
+**Alt text**
+Animated explainer reel on an amber background with a "Beer · Level 1" badge and a voiceover. A barley ear, a pint of golden beer and hop pellets: malt, water, hops and yeast. Malting in three steps: steeping in water, germination as enzymes form, kilning with warm air. Mashing in three steps: milled malt, mixed with hot water in a kettle, the sugary wort. A brew kettle and hop pellets: boiled with hops, early hops for bitterness, late hops for aroma. Two columns: ale yeast, fast, fairly warm, fruity and spicy; lager yeast, slower, cooler, less aroma. Bubbles and a brown bottle: carbonation, then bottles, cans or kegs. Recap and "Practise free on thewinegoat.com". Captions match the voice; original acoustic folk music.
+
+**Imagery:** Drawings: pint of golden beer, barley ear, grain pile, water drop, warm kiln air, brew kettle, hop pellets, yeast cells, bubbles, brown beer bottle
+
+---
+
+## 12 · Bordeaux: Left Bank vs Right Bank
+Files: `reels/lesson-wine-bordeaux-banks.mp4` + `reels/lesson-wine-bordeaux-banks_cover.png` · Wine · Level 2 · 65.9 s
+**Music:** swing · **Voice:** bm_george · caption 1200/2200 characters
+
+**Caption** (copy as is: full voiceover text, CTA, credits, hashtags)
+```
+WINE · LEVEL 2
+Bordeaux: Left Bank vs Right Bank
+
+In Bordeaux, everyone talks about the Left Bank and the Right Bank. Here is what it means in the glass.
+
+Bordeaux is split by the Gironde estuary, where the Garonne and Dordogne rivers meet.
+
+West and south of the Gironde and the Garonne lies the Left Bank, with the Médoc, Graves and Sauternes. Here, Cabernet Sauvignon usually leads the blend.
+
+Many Left Bank soils are full of stones, called gravel. After heavy rain they drain quickly, and they soak up heat in the day and give it back into the evening, helping Cabernet ripen.
+
+North and east of the Gironde and the Dordogne lies the Right Bank, with Saint-Émilion and Pomerol. This is Merlot country.
+
+On the Left Bank, look for names like Pauillac and Margaux, in the Haut-Médoc. On the Right Bank, Saint-Émilion and Pomerol give the most famous Merlots: full-bodied, with intense black fruit, and able to age for many years.
+
+Left Bank: Cabernet on gravel. Right Bank: Merlot. Practise the Bordeaux questions free on thewinegoat.com.
+
+Practise free on thewinegoat.com
+
+#wset #wset2 #winestudent #bordeaux #leftbank #rightbank #cabernetsauvignon #merlot #saintemilion #learnwine #wineeducation
+```
+
+**Alt text**
+Animated explainer reel on a deep burgundy background with a "Wine · Level 2" badge and a voiceover. A schematic map of Bordeaux, not to scale: the Gironde estuary draws itself where the Garonne and Dordogne meet. The Left Bank lights up with the Médoc, Graves and Sauternes, where Cabernet Sauvignon usually leads. Gravel soil and a sun: gravel drains quickly after heavy rain and gives heat back in the evening. The Right Bank lights up with Pomerol and Saint-Émilion, Merlot country. Two columns with a deep red and a ruby glass: Pauillac and Margaux on the Left Bank; full-bodied Merlots with intense black fruit on the Right Bank. Recap map and "Practise free on thewinegoat.com". Captions match the voice; original jazz swing music.
+
+**Imagery:** Schematic map of Bordeaux (Gironde, Garonne, Dordogne, Left Bank and Right Bank districts); drawings: gravel soil, sun, glasses of deep red and ruby wine
