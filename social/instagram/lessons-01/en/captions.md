@@ -431,7 +431,7 @@ Animated explainer reel on a deep burgundy background with a "Wine · Level 2" b
 ---
 
 ## 13 · Riesling and its acidity
-Files: `reels/lesson-wine-riesling-acidity.mp4` + `reels/lesson-wine-riesling-acidity_cover.png` · Wine · Level 2 · 59.6 s
+Files: `reels/lesson-wine-riesling-acidity.mp4` + `reels/lesson-wine-riesling-acidity_cover.png` · Wine · Level 2 · 59.6 s · 8.57 MB · -15.1 LUFS, true peak -1.6 dBTP
 **Music:** ukulele · **Voice:** bf_emma · caption 1122/2200 characters
 
 **Caption** (copy as is: full voiceover text, credits, hashtags, closing CTA line)
