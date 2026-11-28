@@ -1,0 +1,84 @@
+{
+  "title": "Como o clima molda um vinho",
+  "cover": {
+    "head": "Mesma uva, <em>dois climas</em>",
+    "sub": "Como o clima molda um vinho"
+  },
+  "scenes": [
+    {
+      "kicker": "Clima",
+      "title": "Mesma uva, <em>dois climas</em>",
+      "labels": {
+        "cool": "Clima frio",
+        "warm": "Clima quente"
+      },
+      "vo": "Plante a mesma uva num lugar frio e num lugar quente, e você vai ter dois vinhos bem diferentes. Veja por quê."
+    },
+    {
+      "kicker": "Maturação",
+      "title": "Tudo começa <em>na uva</em>",
+      "labels": {
+        "cool": "Mais frio: menos açúcar, mais acidez",
+        "warm": "Mais quente: mais açúcar, menos acidez"
+      },
+      "vo": "O clima decide o quanto as uvas amadurecem. Quanto mais frio, menos açúcar e mais acidez elas mantêm. Quanto mais quente, mais açúcar e menos acidez."
+    },
+    {
+      "kicker": "Fermentação",
+      "title": "O açúcar <em>vira álcool</em>",
+      "labels": {
+        "sugar": "Açúcar nas uvas",
+        "yeast": "As leveduras transformam em álcool",
+        "full": "Quente: vinhos mais alcoólicos e encorpados"
+      },
+      "vo": "Na fermentação, as leveduras transformam esse açúcar em álcool. Por isso os vinhos de clima quente costumam ser mais alcoólicos e encorpados."
+    },
+    {
+      "kicker": "Aromas",
+      "title": "A fruta <em>muda</em>",
+      "labels": {
+        "leftT": "Chardonnay de clima frio",
+        "left1": "Fruta verde: maçã",
+        "left2": "Cítricos: limão-siciliano",
+        "rightT": "Chardonnay de clima quente",
+        "right1": "Fruta de caroço: pêssego",
+        "right2": "Tropical: abacaxi"
+      },
+      "vo": "A fruta também muda. Um Chardonnay de clima frio tem aroma de maçã verde e limão-siciliano. Um de clima quente mostra pêssego e abacaxi."
+    },
+    {
+      "kicker": "Na boca",
+      "title": "Sinta <em>a diferença</em>",
+      "labels": {
+        "cool": "Frio: acidez alta",
+        "coolSub": "Corpo leve a médio",
+        "warm": "Quente: acidez média",
+        "warmSub": "Corpo médio a encorpado"
+      },
+      "vo": "Na boca, um Chardonnay de clima frio tem acidez alta e corpo leve a médio. Um de clima quente tem acidez média e corpo médio a encorpado."
+    },
+    {
+      "kicker": "Resumo",
+      "title": "Mais fresco <em>ou mais encorpado</em>",
+      "labels": {
+        "cool": "Frio: mais fresco, mais leve",
+        "warm": "Quente: mais maduro, mais encorpado"
+      },
+      "vo": "Frio significa mais fresco e mais leve. Quente significa mais maduro e mais encorpado. Pratique grátis as questões sobre clima em thewinegoat.com."
+    }
+  ],
+  "hashtags": [
+    "#wset",
+    "#wset1",
+    "#vinho",
+    "#clima",
+    "#climafrio",
+    "#chardonnay",
+    "#terroir",
+    "#degustacao",
+    "#enologia",
+    "#aprendervinho",
+    "#vinhobranco"
+  ],
+  "alt": "Reel animado em fundo verde-escuro com o selo “Vinho · Nível 1” e narração em português do Brasil. Uma nuvem para o clima frio e um sol para o quente. Uma baga verde e outra dourada mais madura: mais frio, menos açúcar e mais acidez; mais quente, o contrário. Três passos: açúcar, leveduras que viram álcool, vinhos de clima quente mais encorpados. Duas colunas: Chardonnay de clima frio com maçã e limão-siciliano, quente com pêssego e abacaxi. Na boca: acidez e corpo comparados. Resumo. Legendas iguais à voz; música original."
+}

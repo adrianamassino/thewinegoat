@@ -1,0 +1,106 @@
+{
+  "title": "Carvalho novo ou usado",
+  "cover": {
+    "head": "Carvalho novo <em>ou usado?</em>",
+    "sub": "O que a barrica faz de verdade com o vinho"
+  },
+  "scenes": [
+    {
+      "kicker": "Vinificação",
+      "title": "Carvalho novo <em>ou usado?</em>",
+      "labels": {
+        "newO": "Carvalho novo: sabor",
+        "oldO": "Carvalho usado: oxigênio"
+      },
+      "vo": "Por que as vinícolas pagam por barricas novas e mesmo assim guardam as velhas? Porque o carvalho novo dá sabor. O carvalho usado dá principalmente oxigênio."
+    },
+    {
+      "kicker": "Como nasce uma barrica",
+      "title": "Fogo <em>e tosta</em>",
+      "labels": {
+        "staves": "Aduelas de carvalho",
+        "flame": "Aquecidas no fogo e curvadas",
+        "toast": "Tosta: especiarias doces, madeira queimada"
+      },
+      "vo": "Para fazer uma barrica, as aduelas de carvalho são aquecidas sobre uma chama e curvadas. Quanto mais longo e forte o aquecimento, maior a tosta, que pode dar notas de especiarias doces e de madeira queimada."
+    },
+    {
+      "kicker": "Uma barrica nova",
+      "title": "Muito <em>sabor</em>",
+      "labels": {
+        "c1": "Baunilha",
+        "c2": "Coco",
+        "c3": "Madeira queimada",
+        "c4": "Especiarias"
+      },
+      "vo": "Uma barrica nova, nunca usada, dá muito sabor. Pense em baunilha, coco, madeira queimada e especiarias."
+    },
+    {
+      "kicker": "A cada uso",
+      "title": "Cada vez <em>menos sabor</em>",
+      "labels": {
+        "r1": "Nova",
+        "v1": "muito sabor de carvalho",
+        "r2": "2º uso",
+        "v2": "menos",
+        "r3": "3º uso",
+        "v3": "muito pouco: carvalho usado"
+      },
+      "vo": "Cada vez que uma barrica é enchida, ela entrega parte do seu sabor. Depois de dois ou três usos sobra muito pouco: isso é carvalho usado."
+    },
+    {
+      "kicker": "Carvalho usado",
+      "title": "A força <em>do oxigênio</em>",
+      "labels": {
+        "tannin": "O oxigênio amacia os taninos dos tintos",
+        "notes": "Caramelo, frutas secas, nozes"
+      },
+      "vo": "As barricas velhas continuam úteis. Entra um pouco de oxigênio, que amacia os taninos dos tintos. Com o tempo podem surgir sabores de caramelo, frutas secas e nozes."
+    },
+    {
+      "kicker": "O tamanho importa",
+      "title": "Pequena <em>ou grande</em>",
+      "labels": {
+        "leftT": "Barrica pequena",
+        "left1": "Mais vinho toca a madeira",
+        "left2": "As mudanças são mais rápidas",
+        "rightT": "Tonel grande",
+        "right1": "Raramente dá sabor de carvalho"
+      },
+      "vo": "O tamanho também importa. Numa barrica pequena, mais vinho toca a madeira, então essas mudanças acontecem mais rápido. Tonéis grandes de carvalho raramente dão sabor de carvalho."
+    },
+    {
+      "kicker": "O caminho mais barato",
+      "title": "Chips <em>e aduelas</em>",
+      "labels": {
+        "tank": "Vinho num tanque inerte",
+        "staves": "Chips ou aduelas: sabor de carvalho, custo menor"
+      },
+      "vo": "Para vinhos mais baratos, chips ou aduelas de carvalho vão no vinho guardado num tanque inerte. Eles dão sabor de carvalho por um custo bem menor."
+    },
+    {
+      "kicker": "Resumo",
+      "title": "Sabor, <em>oxigênio, velocidade</em>",
+      "labels": {
+        "a": "Carvalho novo: sabor",
+        "b": "Carvalho usado: oxigênio",
+        "c": "Barrica pequena: mais rápido"
+      },
+      "vo": "Carvalho novo para o sabor, carvalho usado para o oxigênio, barricas pequenas para a velocidade. Pratique grátis as questões de vinificação em thewinegoat.com."
+    }
+  ],
+  "hashtags": [
+    "#wset",
+    "#wset2",
+    "#vinho",
+    "#barrica",
+    "#carvalho",
+    "#amadurecimento",
+    "#vinificacao",
+    "#vinicola",
+    "#enologia",
+    "#aprendervinho",
+    "#degustacao"
+  ],
+  "alt": "Reel animado em fundo creme com o selo “Vinho · Nível 2” e narração em português do Brasil. Uma barrica desenhada: o carvalho novo dá sabor, o usado principalmente oxigênio. Três passos: aduelas, aquecidas no fogo e curvadas, tosta com especiarias doces e madeira queimada. Barrica nova: baunilha, coco, madeira queimada, especiarias. Barras que diminuem do primeiro ao terceiro uso. Barrica e taça de tinto: o oxigênio amacia os taninos. Barrica pequena contra tonel grande. Tanque com chips ou aduelas. Resumo. Legendas iguais à voz; música original."
+}
