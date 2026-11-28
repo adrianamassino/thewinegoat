@@ -25,10 +25,10 @@ module.exports = function lessons(lang) {
   const pick = (process.argv.find((a) => a.startsWith('--reels=')) || '').slice(8).split(',').filter(Boolean);
   const reels = LESSONS.map((id, i) => {
     if (pick.length && !pick.includes(`lesson-${id}`)) return null; // --reels=lesson-<id>: build only those
-    const def = require(`../lessons/defs/${id}.js`);
     const file = path.join(TEXT, lang, `${id}.json`);
     if (!fs.existsSync(file)) { if (pick.length) throw new Error(`missing ${file}`); console.warn(`lessons-01/${lang}: ${id} not written yet, skipped`); return null; }
     const t = JSON.parse(fs.readFileSync(file, 'utf8'));
+    const def = require(`../lessons/defs/${id}.js`);
     if (lang !== 'en') { // cue safety: diagrams are timed on sentence numbers, so every scene keeps the English sentence count
       const en = JSON.parse(fs.readFileSync(path.join(TEXT, 'en', `${id}.json`), 'utf8'));
       en.scenes.forEach((s, j) => {

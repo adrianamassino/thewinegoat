@@ -36,3 +36,287 @@ Practise free on thewinegoat.com
 Animated explainer reel on a cream background with a "Wine · Level 1" badge and a voiceover. A bunch of black grapes and a glass of pale juice show that the juice is colourless and the colour lives in the skins. Three steps for red wine: black grapes crushed, juice and skins fermenting together in a tank with a cap of skins, colour and tannin moving into a glass of ruby wine. A glass of ruby wine and a mouth: tannin comes from the skins and feels drying. A tank and a basket press: the new wine is drained off, then the skins are pressed. A clock and a glass of pink wine: rosé has a few hours of skin contact. A press, a tank of pale juice and a glass of white wine: white grapes are pressed first, so only the juice ferments. Recap with white, rosé and red glasses and "Practise free on thewinegoat.com". Captions match the voice; original ukulele music.
 
 **Imagery:** Drawings: bunch of black grapes, glasses of pale juice, ruby, pink and pale white wine, fermenting tank with a cap of skins, basket press, clock
+
+---
+
+## 2 · Malolactic conversion, explained
+Files: `reels/lesson-wine-malolactic.mp4` + `reels/lesson-wine-malolactic_cover.png` · Wine · Level 2 · 55 s · 8.54 MB · -15.1 LUFS, true peak -1.8 dBTP
+**Music:** lofi · **Voice:** af_heart · caption 1119/2200 characters
+
+**Caption** (copy as is: full voiceover text, CTA, credits, hashtags)
+```
+WINE · LEVEL 2
+Malolactic conversion, explained
+
+Why do some white wines taste of butter, while others stay sharp and fresh? The answer is malolactic conversion.
+
+It happens after the alcoholic fermentation. And it is not done by yeast, but by bacteria.
+
+It has two main effects. It lowers the wine’s acidity, and it can add buttery flavours. The result is a softer, rounder wine.
+
+In red wines, malolactic conversion nearly always takes place. Their buttery notes are not really noticeable.
+
+In whites, it is a choice. For aromatic grapes like Riesling, it is usually prevented, to keep their lively fruit and acidity. Certain styles of Chardonnay benefit from it, gaining softness and buttery notes.
+
+When you taste, a very fresh, lively white with no butter has probably not gone through it. A soft white with buttery notes probably has.
+
+Bacteria, after fermentation: less acidity, and maybe butter. Practise the winemaking questions free on thewinegoat.com.
+
+Practise free on thewinegoat.com
+
+#wset #wset2 #winestudent #malolactic #chardonnay #riesling #winemaking #whitewine #learnwine #wineeducation #winetasting
+```
+
+**Alt text**
+Animated explainer reel on a deep green background with a "Wine · Level 2" badge and a voiceover. A glass of golden wine and a block of butter introduce malolactic conversion. Two steps: yeast make the alcohol, then bacteria get to work. Bacteria, a golden glass and butter with chips: lower acidity, can add buttery flavours, a softer, rounder wine. A glass of ruby wine: nearly always in reds, buttery notes hardly noticeable. Two columns: Riesling (pale glass), usually prevented to keep fruit and acidity; some Chardonnay (golden glass), benefits from it. A tasting checklist: fresh and lively with no butter means probably no malolactic conversion; soft with buttery notes means probably yes. Recap and "Practise free on thewinegoat.com". Captions match the voice; original lo-fi hip hop music.
+
+**Imagery:** Drawings: glasses of golden, pale and ruby wine, a block of butter, yeast cells, rod-shaped bacteria
+
+---
+
+## 3 · New oak vs old oak
+Files: `reels/lesson-wine-oak-new-old.mp4` + `reels/lesson-wine-oak-new-old_cover.png` · Wine · Level 2 · 76.8 s
+**Music:** folk · **Voice:** bm_george · caption 1309/2200 characters
+
+**Caption** (copy as is: full voiceover text, CTA, credits, hashtags)
+```
+WINE · LEVEL 2
+New oak vs old oak
+
+Why do winemakers pay for new oak barrels, and still keep the old ones? Because new oak gives flavour. Old oak mostly gives oxygen.
+
+To make a barrel, oak staves are heated over an open flame and bent into shape. The longer and hotter the heating, the higher the toast level, which can give sweet-spice and charred-wood notes.
+
+A new barrel, never used before, gives a lot of flavour. Think vanilla, coconut, charred wood and spice.
+
+Every time a barrel is filled, it gives up some of its flavour. After two or three uses it has very little left: that is old oak.
+
+Old barrels are still useful. A little oxygen gets in and softens the tannins in red wines. Over time it can develop caramel, dried fruit and nut flavours.
+
+Size matters too. In a small barrel, more of the wine touches the wood, so these changes happen faster. Large oak vessels rarely add oak flavour.
+
+For less expensive wines, oak chips or staves go into wine stored in an inert tank. They give oak flavour at a much lower cost.
+
+New oak for flavour, old oak for oxygen, small barrels for speed. Practise the winemaking questions free on thewinegoat.com.
+
+Practise free on thewinegoat.com
+
+#wset #wset2 #winestudent #oak #oakbarrel #winemaking #barrelaged #winecellar #learnwine #wineeducation #winetasting
+```
+
+**Alt text**
+Animated explainer reel on a cream background with a "Wine · Level 2" badge and a voiceover. A drawn oak barrel: new oak gives flavour, old oak mostly oxygen. Three steps: oak staves, heated over a flame and bent, toast giving sweet spice and charred wood. A new barrel with chips: vanilla, coconut, charred wood, spice. Bars shrinking from new to second and third use: very little left, old oak. A barrel and a glass of ruby wine: oxygen softens red tannins and can develop caramel, dried fruit and nuts. A small barrel compared with a large oak vat: more wine touches the wood and changes happen faster; large vessels rarely add oak flavour. A tank and oak staves: chips or staves give oak flavour at lower cost. Recap and "Practise free on thewinegoat.com". Captions match the voice; original acoustic folk music.
+
+**Imagery:** Drawings: oak barrel, flame, small barrel, large oak vat, oak staves, steel tank
+
+---
+
+## 4 · How climate shapes a wine
+Files: `reels/lesson-wine-climate.mp4` + `reels/lesson-wine-climate_cover.png` · Wine · Level 1 · 45.8 s
+**Music:** synthwave · **Voice:** bf_emma · caption 980/2200 characters
+
+**Caption** (copy as is: full voiceover text, CTA, credits, hashtags)
+```
+WINE · LEVEL 1
+How climate shapes a wine
+
+Plant the same grape in a cool place and in a warm place, and you get two very different wines. Here is why.
+
+Climate decides how ripe the grapes get. The cooler it is, the less sugar and the more acidity they keep. The warmer it is, the more sugar and the less acidity.
+
+During fermentation, yeast turn that sugar into alcohol. So warm-climate wines tend to be stronger and fuller.
+
+The fruit changes too. Cool-climate Chardonnay smells of green apple and lemon. Warm-climate Chardonnay shows peach and pineapple.
+
+On the palate, a cool-climate Chardonnay has high acidity and a light to medium body. A warm-climate one has medium acidity and a medium to full body.
+
+Cool means fresher and lighter. Warm means riper and fuller. Practise the climate questions free on thewinegoat.com.
+
+Practise free on thewinegoat.com
+
+#wset #wset1 #winestudent #climate #coolclimate #chardonnay #terroir #winetasting #learnwine #wineeducation #whitewine
+```
+
+**Alt text**
+Animated explainer reel on a deep green background with a "Wine · Level 1" badge and a voiceover. A cloud for the cool climate and a sun for the warm climate. A green grape berry and a riper golden berry: cooler means less sugar and more acidity, warmer means more sugar and less acidity. Three steps: sugar, yeast turning it into alcohol, warm-climate wines stronger and fuller (golden glass). Two columns: cool Chardonnay with an apple and a lemon, warm Chardonnay with a peach and a pineapple. A checklist: cool, high acidity and light to medium body; warm, medium acidity and medium to full body. Recap with a pale and a golden glass and "Practise free on thewinegoat.com". Captions match the voice; original synthwave music.
+
+**Imagery:** Drawings: cloud and sun, a green grape berry and a riper golden one, sugar cubes, yeast, glasses of pale and golden wine, apple, lemon, peach, pineapple
+
+---
+
+## 5 · Where do the bubbles come from?
+Files: `reels/lesson-wine-sparkling-methods.mp4` + `reels/lesson-wine-sparkling-methods_cover.png` · Wine · Level 2 · 73.8 s
+**Music:** pop · **Voice:** af_heart · caption 1465/2200 characters
+
+**Caption** (copy as is: full voiceover text, CTA, credits, hashtags)
+```
+WINE · LEVEL 2
+Where do the bubbles come from?
+
+Where do the bubbles in sparkling wine come from? From a second fermentation.
+
+Sugar and yeast are added to a still base wine. This starts a second fermentation, which makes a little more alcohol, and carbon dioxide. To keep the gas in the wine, it must happen in a closed vessel: a bottle, or a tank.
+
+In the traditional method, the second fermentation happens in the bottle you buy. The dead yeast, called lees, slowly break down, and give notes of bread, biscuit and toast.
+
+Riddling slowly turns the bottle upside down, so the lees slide into the neck. The neck is frozen, and the plug of lees is shot out: that is disgorgement. Then the dosage, wine plus usually sugar, tops it up and sets the sweetness.
+
+Champagne and Cava are the most famous traditional-method wines. In South Africa, the same method is called Cap Classique.
+
+In the tank method, base wine, sugar and yeast ferment in a sealed tank. The lees are filtered out, and the wine is bottled under pressure. It is much cheaper, and keeps the fresh aromas of the base wine.
+
+Prosecco is usually made this way, from the Glera grape. Its pear, melon and blossom aromas stay fresh.
+
+Bottle for toasty complexity, tank for fresh fruit. Practise the sparkling wine questions free on thewinegoat.com.
+
+Practise free on thewinegoat.com
+
+#wset #wset2 #winestudent #sparklingwine #champagne #cava #prosecco #traditionalmethod #bubbles #learnwine #wineeducation
+```
+
+**Alt text**
+Animated explainer reel on a deep burgundy background with a "Wine · Level 2" badge and a voiceover. A flute of pale sparkling wine and rising bubbles: a second fermentation. Three steps: still base wine, sugar and yeast added, a little more alcohol plus CO2. A bottle with yeast sediment: in the traditional method the second fermentation happens in the bottle, and the lees give bread, biscuit and toast. Three steps: riddling rack (lees slide into the neck), bottle upside down (frozen neck, plug shot out), flute (dosage sets the sweetness). Two flutes: Champagne, Cava, Cap Classique. Three steps for the tank method: sealed tank, lees filtered out, bottled under pressure. A flute: Prosecco, made from Glera, pear, melon, blossom. Recap comparing bottle and tank and "Practise free on thewinegoat.com". Captions match the voice; original upbeat pop music.
+
+**Imagery:** Drawings: flutes of pale sparkling wine, rising bubbles, sugar cubes, yeast, bottles with yeast sediment, riddling rack, steel tank
+
+---
+
+## 6 · How spirits are made
+Files: `reels/lesson-spirits-four-stages.mp4` + `reels/lesson-spirits-four-stages_cover.png` · Spirits · Level 1 · 73.7 s
+**Music:** swing · **Voice:** bm_george · caption 1270/2200 characters
+
+**Caption** (copy as is: full voiceover text, CTA, credits, hashtags)
+```
+SPIRITS · LEVEL 1
+How spirits are made
+
+Every spirit, from vodka to whisky, goes through the same four stages. Here they are.
+
+Stage one: a raw material is processed into a sugary liquid. Grapes and sugar cane already contain sugar. Grains and potatoes store starch, which has to be converted into sugar first.
+
+Stage two is fermentation. Yeast turn the sugar into alcohol and carbon dioxide, plus flavour compounds called congeners.
+
+Stage three is distillation. It relies on one simple fact: alcohol boils at a lower temperature than water. So the vapours are richer in alcohol, and once cooled, the liquid is stronger.
+
+In a pot still, the liquid boils in the pot. The vapours climb the still head and pass into the condenser, where cold water turns them back into liquid.
+
+Stage four covers the post-distillation operations. A newly made spirit is colourless. The producer can age it in oak, add flavours, sugar or colour, and finally dilute it with water before bottling.
+
+Raw material, fermentation, distillation, and the finishing touches. Practise the spirits questions free on thewinegoat.com.
+
+Practise free on thewinegoat.com
+
+#wsetspirits #wset #spirits #distillation #potstill #whisky #spiritseducation #learnspirits #bartender #craftspirits #spiritsstudent
+```
+
+**Alt text**
+Animated explainer reel on a whisky-brown background with a "Spirits · Level 1" badge and a voiceover. A copper pot still and a tasting glass of amber spirit: four stages, every spirit. Stage 1: sugar cubes and a pile of grain, sugar-rich and starch-rich raw materials. Stage 2: sugary liquid, yeast, then alcohol, CO2 and congeners. Stage 3: a pot still over a flame, alcohol boils before water, so the vapours are stronger. Inside a pot still: liquid boils in the pot, vapours climb the still head, the condenser turns them back into liquid. Stage 4: oak barrel, flavours, sugar or colour, dilution with water, bottling. Recap of the four stages and "Practise free on thewinegoat.com". Captions match the voice; original jazz swing music.
+
+**Imagery:** Drawings: copper pot still, tasting glass of amber spirit, pile of grain, sugar cubes, yeast cells, bubbles, kettle, cloud of vapour, drop, column still, oak barrel, spirit bottle
+
+---
+
+## 7 · How to taste like a pro
+Files: `reels/lesson-wine-systematic-tasting.mp4` + `reels/lesson-wine-systematic-tasting_cover.png` · Wine · Level 3 · 61.8 s
+**Music:** house · **Voice:** bf_emma · caption 1226/2200 characters
+
+**Caption** (copy as is: full voiceover text, CTA, credits, hashtags)
+```
+WINE · LEVEL 3
+How to taste like a pro
+
+Wine exams use a systematic approach to tasting. Same steps, same words, every glass. Here is how it works.
+
+First, appearance. Check the clarity: clear or hazy. Then the intensity: tilt the glass and see how far the colour reaches from the core to the rim. Then the colour itself, like ruby or garnet.
+
+Next, the nose. Is it clean, or unclean? How intense is it, from light to pronounced? Which aromas do you find? And how developed is it, from youthful to tired?
+
+Then the palate. Assess the sweetness, acidity, tannin, alcohol and body. Then the flavour intensity, the flavours themselves, and the finish.
+
+Pick one term for each line. A range like ruby to garnet is not specific enough. For many lines, decide low, medium or high first, then refine with a plus or a minus.
+
+Finally, the conclusions. Quality is judged on four criteria: balance, intensity, length and complexity. When all four are met, the wine is outstanding.
+
+Appearance, nose, palate, conclusions. Practise the tasting questions free on thewinegoat.com.
+
+Practise free on thewinegoat.com
+
+#wset #wset3 #winestudent #winetasting #blindtasting #tastingnotes #sommelier #learnwine #wineeducation #wineexam #winelover
+```
+
+**Alt text**
+Animated explainer reel on a cream background with a "Wine · Level 3" badge and a voiceover. A glass of ruby wine with an eye, a nose and a mouth: same steps, same words, every glass. Appearance: clarity, intensity from core to rim, colour such as ruby or garnet. Nose: a checklist of condition, intensity, aroma characteristics and development. Palate: chips for sweetness, acidity, tannin, alcohol, body, flavour and finish. Exam tip: "ruby to garnet" marked too vague, "ruby" marked as one clear term, low, medium or high first then plus or minus. Conclusions: four stars for balance, intensity, length and complexity. Recap of the four steps and "Practise free on thewinegoat.com". Captions match the voice; original minimal house music.
+
+**Imagery:** Drawings: glasses of ruby wine, an eye, a nose, a mouth, a star
+
+---
+
+## 8 · Chablis vs Californian Chardonnay
+Files: `reels/lesson-wine-chablis-vs-california.mp4` + `reels/lesson-wine-chablis-vs-california_cover.png` · Wine · Level 2 · 46.9 s
+**Music:** funk · **Voice:** af_heart · caption 982/2200 characters
+
+**Caption** (copy as is: full voiceover text, CTA, credits, hashtags)
+```
+WINE · LEVEL 2
+Chablis vs Californian Chardonnay
+
+Chablis and Californian Chardonnay come from the same grape. So why do they taste so different?
+
+Chablis is the coolest part of Burgundy. The grapes ripen less, so the wine has high acidity and a light to medium body. Expect apple, lemon and wet stones.
+
+Chablis is almost always made in inert vessels. So there is almost never any detectable oak, and the fruit stays pure.
+
+In the warmer, sunnier parts of Napa Valley, the grapes ripen fully. The wine is full-bodied, with pronounced tropical fruit.
+
+The best are often aged in new oak, which adds vanilla and spice.
+
+Not all of California is hot, though. Los Carneros and Sonoma are cooler, thanks to fog and breezes.
+
+Same grape, different climate and winemaking. Practise the Chardonnay questions free on thewinegoat.com.
+
+Practise free on thewinegoat.com
+
+#wset #wset2 #winestudent #chardonnay #chablis #napavalley #californiawine #burgundy #whitewine #learnwine #wineeducation
+```
+
+**Alt text**
+Animated explainer reel on a cream background with a "Wine · Level 2" badge and a voiceover. A pale glass for Chablis and a golden glass for California. Chablis: a cloud, a pale glass, an apple and a lemon, the coolest part of Burgundy, high acidity, light to medium body, apple, lemon and wet stones; a steel tank, made in inert vessels with almost no detectable oak. California: a sun, a golden glass and a pineapple, warmer parts of Napa Valley, full body, pronounced tropical fruit; an oak barrel, new oak adding vanilla and spice. Clouds: Los Carneros and Sonoma are cooler, with fog and breezes. Recap table and "Practise free on thewinegoat.com". Captions match the voice; original funk music.
+
+**Imagery:** Drawings: glasses of pale and golden white wine, cloud, sun, steel tank, oak barrel, apple, lemon, pineapple
+
+---
+
+## 9 · How Port is made
+Files: `reels/lesson-wine-port.mp4` + `reels/lesson-wine-port_cover.png` · Wine · Level 2 · 75.4 s
+**Music:** cinematic · **Voice:** bm_george · caption 1371/2200 characters
+
+**Caption** (copy as is: full voiceover text, CTA, credits, hashtags)
+```
+WINE · LEVEL 2
+How Port is made
+
+Port is a sweet, fortified red wine from Portugal’s Douro Valley. These are traditional rabelo boats on the Douro, in front of Porto. Here is how Port is made.
+
+Port is fortified during fermentation, so the fermentation is short. To get deep colour and tannin quickly, the skins are worked hard: traditionally by foot treading, today often by machines.
+
+Grape spirit is added to the fermenting wine, and the alcohol kills the yeast. The natural sugar stays, so the wine is sweet and high in alcohol.
+
+Ruby styles spend some time in large vessels, with little oxygen. They keep their deep colour and fruit, like black cherry and blackberry.
+
+The best tawnies age for a long time in small barrels, where contact with oxygen is greater. The colour turns brown, and notes of walnut, coffee and caramel develop.
+
+Late Bottled Vintage comes from a single year, but is deep and fruity, like a Reserve Ruby. Vintage Port is made only in declared exceptional years, and is much more tannic and long-lived.
+
+Fortified during fermentation, then large vessels for ruby, small barrels for tawny. Practise the Port questions free on thewinegoat.com.
+
+Practise free on thewinegoat.com
+
+Photo: Jakub Hałun, CC BY 4.0, via Wikimedia Commons
+
+#wset #wset2 #winestudent #port #portwine #douro #fortifiedwine #tawnyport #vintageport #learnwine #wineeducation
+```
+
+**Alt text**
+Animated explainer reel on a deep burgundy background with a "Wine · Level 2" badge and a voiceover. Opens on a photo of traditional rabelo boats on the Douro with Porto behind. Three steps: black grapes, a fermenting tank with a cap of skins for quick extraction by foot treading or machines, a deep red glass. Three steps: fermenting wine, grape spirit added, the yeast die and the wine stays sweet and strong. A large oak vat and a ruby glass: large vessels, little oxygen, deep colour, black cherry and blackberry. A small barrel and a tawny glass: small barrels, more oxygen, brown colour, walnut, coffee and caramel. A list: Late Bottled Vintage and Vintage Port. Recap comparing ruby and tawny and "Practise free on thewinegoat.com". Captions match the voice; original cinematic strings music.
+
+**Imagery:** Photo: traditional rabelo boats on the Douro with Porto behind; drawings: black grapes, fermenting tank with a cap of skins, spirit drop, glasses of ruby and tawny wine, large oak vat, small barrel
