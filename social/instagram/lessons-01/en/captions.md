@@ -217,7 +217,7 @@ Animated explainer reel on a whisky-brown background with a "Spirits · Level 1"
 ---
 
 ## 7 · How to taste like a pro
-Files: `reels/lesson-wine-systematic-tasting.mp4` + `reels/lesson-wine-systematic-tasting_cover.png` · Wine · Level 3 · 61.8 s
+Files: `reels/lesson-wine-systematic-tasting.mp4` + `reels/lesson-wine-systematic-tasting_cover.png` · Wine · Level 3 · 61.8 s · 8.54 MB · -15.1 LUFS, true peak -1.7 dBTP
 **Music:** house · **Voice:** bf_emma · caption 1226/2200 characters
 
 **Caption** (copy as is: full voiceover text, CTA, credits, hashtags)
