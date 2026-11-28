@@ -324,7 +324,7 @@ Animated explainer reel on a deep burgundy background with a "Wine · Level 2" b
 ---
 
 ## 10 · Sherry and flor, explained
-Files: `reels/lesson-wine-sherry-flor.mp4` + `reels/lesson-wine-sherry-flor_cover.png` · Wine · Diploma · 73.3 s
+Files: `reels/lesson-wine-sherry-flor.mp4` + `reels/lesson-wine-sherry-flor_cover.png` · Wine · Diploma · 73.3 s · 8.57 MB · -15.1 LUFS, true peak -1.4 dBTP
 **Music:** bossa · **Voice:** bf_emma · caption 1462/2200 characters
 
 **Caption** (copy as is: full voiceover text, CTA, credits, hashtags)
