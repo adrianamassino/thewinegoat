@@ -182,7 +182,7 @@ Animated explainer reel on a deep burgundy background with a "Wine · Level 2" b
 ---
 
 ## 6 · How spirits are made
-Files: `reels/lesson-spirits-four-stages.mp4` + `reels/lesson-spirits-four-stages_cover.png` · Spirits · Level 1 · 73.7 s
+Files: `reels/lesson-spirits-four-stages.mp4` + `reels/lesson-spirits-four-stages_cover.png` · Spirits · Level 1 · 73.7 s · 8.51 MB · -15 LUFS, true peak -1.7 dBTP
 **Music:** swing · **Voice:** bm_george · caption 1270/2200 characters
 
 **Caption** (copy as is: full voiceover text, CTA, credits, hashtags)
