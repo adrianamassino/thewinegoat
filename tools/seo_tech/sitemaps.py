@@ -81,7 +81,7 @@ def locale_dirs():
     return out
 
 
-CHROME = re.compile(r'<header\b.*?</header>|<footer\b.*?</footer>|<nav class="seolangs".*?</nav>|<details class="lg3">.*?</details>|<nav class="seolinks wrap intl-links".*?</nav>', re.S)
+CHROME = re.compile(r'<header\b.*?</header>|<footer\b.*?</footer>|<nav class="seolangs".*?</nav>|<details class="lg3">.*?</details>|<nav class="seolinks wrap intl-links".*?</nav>|<p class="tverif">.*?</p>', re.S)   # tverif: site-wide trust badge (tools/geo/sitewide.py)
 
 
 def fingerprint(s):

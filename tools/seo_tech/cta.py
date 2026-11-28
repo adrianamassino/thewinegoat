@@ -233,8 +233,13 @@ def process(doc, l, fam, key):
         doc = re.sub(r'<section class="seocta".*?</section>', box, doc, flags=re.S)
     a = doc.find('<article'); m_ = doc.find('</main>', a); z = doc.rfind('</article>', a, m_ if m_ > 0 else len(doc))   # the outer article (question cards are articles too)
     if a < 0 or z < 0: return doc, []
-    art = doc[a:z]; n = len(art)
+    art = doc[a:z]
+    # the trust badge under the H1 (tools/geo/sitewide.py) is left out of the measurements, so it never moves a button
+    vb = re.search(r'<p class="tverif">.*?</p>', art, re.S); badge = vb.group(0) if vb else ''
+    if vb: bpos = vb.start(); art = art[:bpos] + art[vb.end():]
+    n = len(art)
     first = art.find('<section class="seosec')
+    if first < 0 and badge: art = art[:bpos] + badge + art[bpos:]
     if first < 0: return doc, []
     rel = art.find('<section class="seosec rel"')
     endpos = rel if rel > 0 else n
@@ -256,6 +261,7 @@ def process(doc, l, fam, key):
         if best: ins['mid'] = best[1]
     for pos, x in sorted(ins.items(), key=lambda kv: -kv[1]):
         art = art[:x] + block(pos, l, lvl, dipl) + art[x:]
+    if badge: art = art[:bpos] + badge + art[bpos:]   # (every insertion point is after it)
     return doc[:a] + art + doc[z:], sorted(ins)
 
 

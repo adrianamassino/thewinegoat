@@ -11,6 +11,11 @@ Run from the repo root after any page generator:   python3 tools/geo/sitewide.py
    touched the file, ignoring commits whose subject contains "[seo-meta]" = pure metadata/template passes like this one,
    and the commits listed in tools/geo/seo_meta_commits.txt).
    The visible "Updated YYYY-MM-DD" in the footer is aligned with dateModified.
+3. Trust line "Content verified and regularly updated to the current exam specifications." in the page language
+   (VERIFIED below + tools/site_i18n/newlangs.py VERIFIED): one <p class="fverif"> in both footer templates, and on the
+   guides / practice / core pages (class="foot" pages, not About, photo credits or schools) a small badge
+   <p class="tverif"> right under the H1; one <style id="twg-verif"> in <head>. Never "official", never an affiliation claim.
+   The badge is page chrome for the sitemap lastmod fingerprint (tools/seo_tech/sitemaps.py CHROME), so it moves no date.
 --check: change nothing, exit 1 if a page would change (used by tools/seo_tech/audit.py-style checks)."""
 import glob, json, os, re, subprocess, sys
 SITE = 'https://thewinegoat.com'; ORG = SITE + '/#organization'; WEB = SITE + '/#website'
@@ -26,9 +31,31 @@ PH_LABEL = {'en': 'Photo credits', 'it': 'Crediti fotografici', 'fr': 'Crédits 
             'ru': 'Авторы фотографий', 'el': 'Πηγές φωτογραφιών', 'ja': '写真のクレジット', 'ko': '사진 출처', 'zh-hans': '图片来源', 'zh-hant': '圖片來源',
             'ar': 'حقوق الصور', 'th': 'เครดิตภาพ', 'tr': 'Fotoğraf künyesi'}
 
+VERIFIED = {
+ 'en': 'Content verified and regularly updated to the current exam specifications.',
+ 'it': "Contenuti verificati e aggiornati regolarmente secondo le specifiche d'esame in vigore.",
+ 'fr': "Contenu vérifié et mis à jour régulièrement selon les spécifications d'examen en vigueur.",
+ 'es': 'Contenido verificado y actualizado periódicamente según las especificaciones vigentes del examen.',
+ 'es-ar': 'Contenido verificado y actualizado periódicamente según las especificaciones vigentes del examen.',
+ 'de': 'Inhalte geprüft und regelmäßig an die aktuellen Prüfungsspezifikationen angepasst.',
+ 'nl': 'Inhoud gecontroleerd en regelmatig bijgewerkt volgens de actuele examenspecificaties.',
+ 'pl': 'Treści zweryfikowane i regularnie aktualizowane zgodnie z aktualną specyfikacją egzaminu.',
+ 'pt': 'Conteúdo verificado e atualizado regularmente de acordo com as especificações de exame em vigor.',
+ 'pt-br': 'Conteúdo verificado e atualizado regularmente conforme as especificações atuais do exame.',
+ 'ru': 'Материалы проверены и регулярно обновляются в соответствии с актуальной спецификацией экзамена.',
+ 'el': 'Περιεχόμενο ελεγμένο και τακτικά ενημερωμένο σύμφωνα με τις ισχύουσες προδιαγραφές της εξέτασης.',
+ 'ja': '内容は検証済みで、最新の試験仕様に合わせて定期的に更新しています。',
+ 'ko': '최신 시험 사양에 맞춰 검증하고 정기적으로 업데이트하는 콘텐츠입니다.',
+ 'zh-hans': '内容经过核实，并根据最新考试大纲定期更新。',
+ 'zh-hant': '內容經過核實，並依最新考試大綱定期更新。',
+ 'ar': 'محتوى تم التحقق منه ويُحدَّث بانتظام وفق مواصفات الامتحان الحالية.',
+ 'th': 'เนื้อหาผ่านการตรวจสอบและอัปเดตอย่างสม่ำเสมอตามข้อกำหนดการสอบฉบับปัจจุบัน',
+ 'tr': 'İçerikler doğrulanmış olup güncel sınav spesifikasyonlarına göre düzenli olarak güncellenir.',
+}
+
 # the 11 languages added later (tools/site_i18n/newlangs.py)
 import sys as _sys, os as _os; _sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '../site_i18n')); import newlangs as NL
-LANGS += [l for l in NL.LANGS if l not in LANGS]; NL.merge(LABEL, NL.ABOUT); NL.merge(PH_LABEL, NL.PH_LABEL)
+LANGS += [l for l in NL.LANGS if l not in LANGS]; NL.merge(LABEL, NL.ABOUT); NL.merge(PH_LABEL, NL.PH_LABEL); NL.merge(VERIFIED, NL.VERIFIED)
 ORG_NODE = {"@type": "Organization", "@id": ORG, "name": "The Wine Goat", "url": SITE + "/",
             "logo": {"@type": "ImageObject", "@id": SITE + "/#logo", "url": SITE + "/img/logo.png", "width": 1655, "height": 848, "caption": "The Wine Goat"},
             "image": {"@id": SITE + "/#logo"}, "email": "hello@thewinegoat.com", "sameAs": ["https://www.instagram.com/the.winegoat/"],
@@ -85,6 +112,41 @@ def footer(s, lang):
                 f = m.group(0)
                 f2 = re.sub(r'(<a class="fabout"[^>]*>[^<]*</a>)', lambda x: x.group(1) + ' · ' + b, f, count=1)
                 if f2 != f: s = s[:m.start()] + f2 + s[m.end():]
+    return verified(s, lang)
+
+
+VERIF_CSS = ('<style id="twg-verif">.tverif{display:inline-flex;align-items:flex-start;gap:7px;margin:4px 0 16px;padding:5px 12px;'
+             'border-radius:999px;background:#f5f8f2;border:1px solid rgba(47,93,58,.22);color:#3d4a3f;font-size:13.5px;line-height:1.4;max-width:100%;box-sizing:border-box}'
+             '.tverif .vck,.fverif .vck{flex:none;font-weight:700;color:#2f7d4c}.fverif .vck{color:#9fd8ae}'
+             '.fverif{display:flex;align-items:flex-start;gap:6px;font-size:13px;margin:8px 0}'
+             '@media(max-width:600px){.tverif{border-radius:14px;font-size:13px}}</style>')
+VERIF_P = re.compile(r'<p class="[ft]verif">.*?</p>(\n )?', re.S)   # (the homes' footer has one element per line)
+NO_BADGE = re.compile(r'class="[^"]*\b(pcred|bhero)\b')       # photo credits, schools pages
+ABOUT_URLS = {SITE + u for u in SL.values()}     # About pages: no badge (footer line only)
+
+
+def verified(s, lang):
+    """trust line in the footer(s) of every page + badge under the H1 of the guides (idempotent, rewrites stale text)"""
+    if '<footer class="foot' not in s: return s
+    txt = VERIFIED.get(lang, VERIFIED['en']).replace('&', '&amp;').replace('<', '&lt;')
+    s = VERIF_P.sub('', s)
+    fp = f'<p class="fverif"><span class="vck" aria-hidden="true">✓</span><span>{txt}</span></p>'
+    m = re.search(r'<footer class="foot">.*?</footer>', s, re.S)
+    if m:
+        f = m.group(0); i = f.rfind('<p>©')
+        if i < 0: i = f.rfind('</div></footer>')
+        if i >= 0: f = f[:i] + fp + f[i:]; s = s[:m.start()] + f + s[m.end():]
+        can = re.search(r'<link rel="canonical" href="([^"]+)"', s)
+        if not NO_BADGE.search(s) and not (can and can.group(1) in ABOUT_URLS):
+            s = re.sub(r'(<h1[^>]*>.*?</h1>)', lambda x: x.group(1) + f'<p class="tverif"><span class="vck" aria-hidden="true">✓</span><span>{txt}</span></p>', s, count=1, flags=re.S)
+    m = re.search(r'<footer class="foot3">.*?</footer>', s, re.S)
+    if m:
+        f = m.group(0)
+        f2 = f.replace(' <p class="fc3">', ' ' + fp + '\n <p class="fc3">', 1)
+        if f2 != f: s = s[:m.start()] + f2 + s[m.end():]
+    # right after <title> (other passes append their own styles just before </head>: keeps both idempotent)
+    s = re.sub(r'<style id="twg-verif">.*?</style>', '', s, flags=re.S)
+    s = s.replace('</title>', '</title>' + VERIF_CSS, 1) if '</title>' in s[:s.find('</head>')] else s.replace('</head>', VERIF_CSS + '</head>', 1)
     return s
 
 

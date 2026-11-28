@@ -143,6 +143,29 @@ CTA = {
         'c': 'Začnemo? Ustvari račun in sledi učnemu načrtu, prilagojenemu datumu tvojega izpita.',
         'unit': 'Izberi modul', 'd': 'Izberi modul Diploma, na katerega se pripravljaš, in ga študiraj z lekcijami, vprašanji in pisnimi odgovori.'},
 }
+# trust line (tools/geo/sitewide.py: footer of every page + badge under the H1 of the guides): never "official",
+# never a claim of affiliation; full form, then the short form for tight spaces (app header, video captions)
+VERIFIED = {
+ 'sv': 'Innehållet är granskat och uppdateras regelbundet enligt de aktuella provspecifikationerna.',
+ 'da': 'Indholdet er kontrolleret og opdateres løbende efter de gældende eksamensspecifikationer.',
+ 'no': 'Innholdet er kontrollert og oppdateres jevnlig etter gjeldende eksamensspesifikasjoner.',
+ 'fi': 'Sisältö on tarkistettu, ja sitä päivitetään säännöllisesti ajantasaisten koevaatimusten mukaan.',
+ 'ro': 'Conținut verificat și actualizat periodic conform specificațiilor actuale ale examenului.',
+ 'hu': 'Ellenőrzött tartalom, amelyet rendszeresen frissítünk az aktuális vizsgakövetelmények szerint.',
+ 'is': 'Efnið er yfirfarið og uppfært reglulega í samræmi við gildandi prófkröfur.',
+ 'cs': 'Obsah je ověřený a pravidelně aktualizovaný podle platných specifikací zkoušky.',
+ 'sk': 'Obsah je overený a pravidelne aktualizovaný podľa platných špecifikácií skúšky.',
+ 'hr': 'Sadržaj je provjeren i redovito se ažurira prema važećim specifikacijama ispita.',
+ 'sl': 'Vsebina je preverjena in redno posodobljena v skladu z veljavnimi specifikacijami izpita.',
+}
+VERIFIED_SHORT = {
+ 'sv': 'Granskat · uppdaterat enligt aktuella provspecifikationer', 'da': 'Kontrolleret · opdateret efter gældende eksamensspecifikationer',
+ 'no': 'Kontrollert · oppdatert etter gjeldende eksamensspesifikasjoner', 'fi': 'Tarkistettu · ajantasaiset koevaatimukset',
+ 'ro': 'Verificat · actualizat conform specificațiilor actuale', 'hu': 'Ellenőrzött · az aktuális vizsgakövetelmények szerint',
+ 'is': 'Yfirfarið · uppfært að gildandi prófkröfum', 'cs': 'Ověřeno · podle platných specifikací zkoušky',
+ 'sk': 'Overené · podľa platných špecifikácií skúšky', 'hr': 'Provjereno · prema važećim specifikacijama ispita',
+ 'sl': 'Preverjeno · po veljavnih specifikacijah izpita',
+}
 # "official" in these languages, for the banned-wording checks
 BANNED = r'officiel|offisiell|virallinen|virallis|hivatalos|opinber|oficiáln|oficiáln|službeni|služben|uradn'
 
