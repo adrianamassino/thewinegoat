@@ -42,6 +42,7 @@ for (const it of items) {
   out.push(`## ${it.kind === 'reel' ? 'Reel' : 'Carousel'} · ${c.name}`, `Files: ${files}`, '', '**Caption**');
   out.push(R.badgeText(it).toUpperCase() + (it.levelNote ? ` · ${it.levelNote.toUpperCase()}` : ''));
   out.push(c.cap.trim(), '');
+  out.push(require('../lib/closing').verified(lang)[0]);   // trust line, before the CTA
   out.push(U.cta);
   const cr = credit(it.photos);
   if (cr) out.push('', cr);

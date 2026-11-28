@@ -138,6 +138,12 @@ Words per language go in `meta.json` → `"closing"` (all keys optional except a
 the language's `cta` from `i18n/ui.js` is used for the website-only version. Keep "thewinegoat.com" written exactly
 like this (respell it in `respell` if the voice needs it).
 
+**Trust line** (not voiced): the closing scene shows the short form under the URL ("✓ Verified · updated to the current
+exam specs") and the caption carries the full line ("Content verified and regularly updated to the current exam
+specifications.") just before the CTA line. Wording per language: `VERIFIED` in `lib/closing.js` (30 languages, same as
+the site and the app); a language may override it with `"verified"` / `"verifiedShort"` in its `"closing"` block. Never
+"official", never an affiliation claim. Existing videos are not re-rendered: it appears in the next renders.
+
 ## How the timing works (why the sentence rule matters)
 
 `build.js` speaks every sentence separately, places them on the timeline and makes each scene last

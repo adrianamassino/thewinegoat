@@ -470,7 +470,8 @@ function captionText(r) {
   const parts = [head, vo.join('\n\n')];
   if (credits.length) parts.push(`${batch.photoWord || 'Photo'}: ${credits.join('; ')}`);
   parts.push((r.hashtags || []).join(' '));
-  // the caption ENDS with the same CTA line as the closing scene (owner rule)
+  // trust line (lib/closing.js VERIFIED), then the caption ENDS with the same CTA line as the closing scene (owner rule)
+  parts.push(close && close.verifiedLine ? close.verifiedLine : CL.verified(LANG || batch.lang || 'en')[0]);
   parts.push(close ? close.ctaLine : (r.cta || batch.cta || 'Practise free on thewinegoat.com'));
   return parts.join('\n\n');
 }
