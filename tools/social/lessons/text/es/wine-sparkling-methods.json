@@ -1,0 +1,102 @@
+{
+  "title": "¿De dónde salen las burbujas?",
+  "cover": {
+    "arc": "¿De dónde salen las burbujas?",
+    "sub": "Método tradicional frente a método de tanque"
+  },
+  "scenes": [
+    {
+      "kicker": "Vino espumoso",
+      "title": "¿De dónde salen <em>las burbujas</em>?",
+      "labels": {
+        "second": "Una segunda fermentación"
+      },
+      "vo": "¿De dónde salen las burbujas del vino espumoso? De una segunda fermentación."
+    },
+    {
+      "kicker": "Segunda fermentación",
+      "title": "Atrapar <em>el gas</em>",
+      "labels": {
+        "base": "Vino base tranquilo",
+        "add": "Se añaden azúcar y levaduras",
+        "co2": "Algo más de alcohol, y CO2"
+      },
+      "vo": "A un vino base tranquilo se le añaden azúcar y levaduras. Así empieza una segunda fermentación, que produce algo más de alcohol, y dióxido de carbono. Para que el gas se quede en el vino, tiene que ocurrir en un recipiente cerrado: una botella o un depósito."
+    },
+    {
+      "kicker": "Método tradicional",
+      "title": "En <em>la botella</em>",
+      "labels": {
+        "bottle": "Segunda fermentación en botella",
+        "lees": "Lías: pan, galleta, tostado"
+      },
+      "vo": "En el método tradicional, la segunda fermentación ocurre en la misma botella que compras. Las levaduras muertas, llamadas lías, se descomponen poco a poco y aportan notas de pan, galleta y tostado."
+    },
+    {
+      "kicker": "Método tradicional",
+      "title": "Removido, <em>degüelle, licor</em>",
+      "labels": {
+        "riddle": "Removido: las lías bajan al cuello",
+        "disgorge": "Cuello congelado, el tapón de lías sale disparado",
+        "dosage": "El licor de expedición fija el dulzor"
+      },
+      "vo": "El removido gira la botella poco a poco hasta dejarla boca abajo, y las lías se deslizan hacia el cuello. Se congela el cuello y el tapón de lías sale disparado: es el degüelle. Después, el licor de expedición, vino y normalmente azúcar, rellena la botella y fija el dulzor."
+    },
+    {
+      "kicker": "Ejemplos famosos",
+      "title": "Hechos <em>en botella</em>",
+      "labels": {
+        "champagne": "Champagne",
+        "cava": "Cava",
+        "cap": "Cap Classique, Sudáfrica"
+      },
+      "vo": "El champagne y el cava son los vinos de método tradicional más famosos. En Sudáfrica, el mismo método se llama Cap Classique."
+    },
+    {
+      "kicker": "Método de tanque",
+      "title": "En <em>un depósito cerrado</em>",
+      "labels": {
+        "tank": "Segunda fermentación en depósito cerrado",
+        "filter": "Se filtran las lías",
+        "bottle": "Embotellado a presión"
+      },
+      "vo": "En el método de tanque, el vino base, el azúcar y las levaduras fermentan en un depósito cerrado. Se filtran las lías y el vino se embotella a presión. Es mucho más barato y conserva los aromas frescos del vino base."
+    },
+    {
+      "kicker": "Método de tanque",
+      "title": "Prosecco",
+      "labels": {
+        "glera": "Elaborado con glera",
+        "aromas": "Pera, melón, flores"
+      },
+      "vo": "El prosecco suele elaborarse así, con la uva glera. Sus aromas de pera, melón y flores se mantienen frescos."
+    },
+    {
+      "kicker": "Repaso",
+      "title": "¿Botella <em>o depósito?</em>",
+      "labels": {
+        "leftT": "Tradicional",
+        "left1": "En botella",
+        "left2": "Pan, galleta, tostado",
+        "rightT": "Tanque",
+        "right1": "En depósito cerrado",
+        "right2": "Fruta fresca, menor coste"
+      },
+      "vo": "Botella para la complejidad tostada, depósito para la fruta fresca."
+    }
+  ],
+  "hashtags": [
+    "#wset",
+    "#wset2",
+    "#vinoespumoso",
+    "#cava",
+    "#champagne",
+    "#burbujas",
+    "#metodotradicional",
+    "#prosecco",
+    "#vino",
+    "#catadevinos",
+    "#aprendevino"
+  ],
+  "alt": "Reel animado sobre fondo granate con la insignia «Vino · Nivel 2» y voz en off en español. Una copa flauta de espumoso pálido y burbujas que suben: una segunda fermentación. Tres pasos: vino base tranquilo, se añaden azúcar y levaduras, algo más de alcohol y CO2. Una botella con poso de levaduras: en el método tradicional la segunda fermentación ocurre en botella y las lías aportan pan, galleta y tostado. Tres pasos: pupitre (las lías bajan al cuello), botella boca abajo (cuello congelado, tapón de lías expulsado), copa (el licor de expedición fija el dulzor). Dos copas: champagne, cava, Cap Classique. Tres pasos del método de tanque: depósito cerrado, lías filtradas, embotellado a presión. Una copa: prosecco, de glera, pera, melón, flores. Repaso botella frente a depósito y, al final, la tarjeta de cierre con el logo de The Wine Goat y «thewinegoat.com/es». Subtítulos iguales a la voz; música pop original."
+}
