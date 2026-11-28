@@ -1,0 +1,84 @@
+{
+  "title": "Como o clima molda um vinho",
+  "cover": {
+    "head": "A mesma casta, <em>dois climas</em>",
+    "sub": "Como o clima molda um vinho"
+  },
+  "scenes": [
+    {
+      "kicker": "Clima",
+      "title": "Mesma casta, <em>dois climas</em>",
+      "labels": {
+        "cool": "Clima fresco",
+        "warm": "Clima quente"
+      },
+      "vo": "Plante a mesma casta num local fresco e num local quente, e terá dois vinhos muito diferentes. Veja porquê."
+    },
+    {
+      "kicker": "Maturação",
+      "title": "Tudo começa <em>na uva</em>",
+      "labels": {
+        "cool": "Mais fresco: menos açúcar, mais acidez",
+        "warm": "Mais quente: mais açúcar, menos acidez"
+      },
+      "vo": "O clima decide o grau de maturação das uvas. Quanto mais fresco, menos açúcar e mais acidez elas guardam. Quanto mais quente, mais açúcar e menos acidez."
+    },
+    {
+      "kicker": "Fermentação",
+      "title": "O açúcar <em>vira álcool</em>",
+      "labels": {
+        "sugar": "Açúcar nas uvas",
+        "yeast": "As leveduras transformam-no em álcool",
+        "full": "Quente: vinhos mais alcoólicos e encorpados"
+      },
+      "vo": "Durante a fermentação, as leveduras transformam esse açúcar em álcool. Por isso, os vinhos de clima quente tendem a ser mais alcoólicos e encorpados."
+    },
+    {
+      "kicker": "Aromas",
+      "title": "A fruta <em>muda</em>",
+      "labels": {
+        "leftT": "Chardonnay de clima fresco",
+        "left1": "Fruta verde: maçã",
+        "left2": "Citrinos: limão",
+        "rightT": "Chardonnay de clima quente",
+        "right1": "Fruta de caroço: pêssego",
+        "right2": "Tropical: ananás"
+      },
+      "vo": "A fruta também muda. Um Chardonnay de clima fresco cheira a maçã verde e limão. Um de clima quente mostra pêssego e ananás."
+    },
+    {
+      "kicker": "Na boca",
+      "title": "Sinta <em>a diferença</em>",
+      "labels": {
+        "cool": "Fresco: acidez alta",
+        "coolSub": "Corpo leve a médio",
+        "warm": "Quente: acidez média",
+        "warmSub": "Corpo médio a encorpado"
+      },
+      "vo": "Na boca, um Chardonnay de clima fresco tem acidez alta e corpo leve a médio. Um de clima quente tem acidez média e corpo médio a encorpado."
+    },
+    {
+      "kicker": "Resumo",
+      "title": "Mais fresco <em>ou mais encorpado</em>",
+      "labels": {
+        "cool": "Fresco: mais vivo, mais leve",
+        "warm": "Quente: mais maduro, mais encorpado"
+      },
+      "vo": "Fresco quer dizer mais vivo e mais leve. Quente quer dizer mais maduro e mais encorpado."
+    }
+  ],
+  "hashtags": [
+    "#wset",
+    "#wset1",
+    "#vinho",
+    "#clima",
+    "#climafresco",
+    "#chardonnay",
+    "#terroir",
+    "#provadevinhos",
+    "#enologia",
+    "#vinhosdeportugal",
+    "#vinhobranco"
+  ],
+  "alt": "Reel animado em fundo verde-escuro com o selo “Vinho · Nível 1” e narração em português europeu. Uma nuvem para o clima fresco e um sol para o quente. Um bago verde e outro dourado mais maduro: mais fresco, menos açúcar e mais acidez; mais quente, o contrário. Três passos: açúcar, leveduras que o transformam em álcool, vinhos de clima quente mais encorpados. Duas colunas: Chardonnay fresco com maçã e limão, quente com pêssego e ananás. Na boca: acidez e corpo comparados. Resumo. Legendas iguais à voz; música original."
+}

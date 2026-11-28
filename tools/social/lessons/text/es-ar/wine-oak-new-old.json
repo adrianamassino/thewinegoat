@@ -1,0 +1,106 @@
+{
+  "title": "Roble nuevo o roble usado",
+  "cover": {
+    "head": "Roble nuevo <em>o roble usado</em>",
+    "sub": "Qué le hace de verdad una barrica al vino"
+  },
+  "scenes": [
+    {
+      "kicker": "Elaboración",
+      "title": "Roble nuevo <em>o usado</em>",
+      "labels": {
+        "newO": "Roble nuevo: sabor",
+        "oldO": "Roble usado: oxígeno"
+      },
+      "vo": "¿Por qué las bodegas pagan barricas nuevas y igual se quedan con las viejas? Porque el roble nuevo aporta sabor. El roble usado aporta, más que nada, oxígeno."
+    },
+    {
+      "kicker": "Cómo se arma una barrica",
+      "title": "Fuego <em>y tostado</em>",
+      "labels": {
+        "staves": "Duelas de roble",
+        "flame": "Calentadas al fuego y curvadas",
+        "toast": "Tostado: especias dulces, madera quemada"
+      },
+      "vo": "Para armar una barrica, las duelas de roble se calientan sobre el fuego y se curvan. Cuanto más largo y fuerte es el calentamiento, más alto es el tostado, que puede dar notas de especias dulces y de madera quemada."
+    },
+    {
+      "kicker": "Una barrica nueva",
+      "title": "Mucho <em>sabor</em>",
+      "labels": {
+        "c1": "Vainilla",
+        "c2": "Coco",
+        "c3": "Madera quemada",
+        "c4": "Especias"
+      },
+      "vo": "Una barrica nueva, sin uso, aporta mucho sabor. Pensá en vainilla, coco, madera quemada y especias."
+    },
+    {
+      "kicker": "En cada uso",
+      "title": "Cada vez <em>menos sabor</em>",
+      "labels": {
+        "r1": "Nueva",
+        "v1": "mucho sabor a roble",
+        "r2": "2.º uso",
+        "v2": "menos",
+        "r3": "3.er uso",
+        "v3": "muy poco: roble usado"
+      },
+      "vo": "Cada vez que se llena una barrica, entrega parte de su sabor. Después de dos o tres usos le queda muy poco: eso es roble usado."
+    },
+    {
+      "kicker": "Roble usado",
+      "title": "El poder <em>del oxígeno</em>",
+      "labels": {
+        "tannin": "El oxígeno suaviza los taninos del tinto",
+        "notes": "Caramelo, fruta seca, nueces"
+      },
+      "vo": "Las barricas viejas siguen siendo útiles. Entra un poco de oxígeno, que suaviza los taninos de los tintos. Con el tiempo pueden aparecer sabores a caramelo, fruta seca y nueces."
+    },
+    {
+      "kicker": "El tamaño importa",
+      "title": "Chica <em>o grande</em>",
+      "labels": {
+        "leftT": "Barrica chica",
+        "left1": "Más vino toca la madera",
+        "left2": "Los cambios son más rápidos",
+        "rightT": "Tonel grande",
+        "right1": "Casi nunca aporta sabor a roble"
+      },
+      "vo": "El tamaño también importa. En una barrica chica, más vino toca la madera, así que estos cambios pasan más rápido. Los toneles grandes de roble casi nunca aportan sabor a roble."
+    },
+    {
+      "kicker": "La opción económica",
+      "title": "Chips <em>y duelas</em>",
+      "labels": {
+        "tank": "Vino en una pileta inerte",
+        "staves": "Chips o duelas: sabor a roble, menor costo"
+      },
+      "vo": "Para los vinos más económicos, se agregan chips o duelas de roble al vino guardado en una pileta inerte. Dan sabor a roble a un costo mucho menor."
+    },
+    {
+      "kicker": "Repaso",
+      "title": "Sabor, <em>oxígeno, velocidad</em>",
+      "labels": {
+        "a": "Roble nuevo: sabor",
+        "b": "Roble usado: oxígeno",
+        "c": "Barrica chica: más rápido"
+      },
+      "vo": "Roble nuevo para el sabor, roble usado para el oxígeno, barricas chicas para la velocidad."
+    }
+  ],
+  "hashtags": [
+    "#wset",
+    "#wset2",
+    "#vino",
+    "#vinoargentino",
+    "#barrica",
+    "#roble",
+    "#crianza",
+    "#bodega",
+    "#malbec",
+    "#sommelier",
+    "#aprendersobrevino"
+  ],
+  "alt": "Reel animado sobre fondo crema con la etiqueta «Vino · Nivel 2» y voz en off en español rioplatense. Una barrica dibujada: el roble nuevo aporta sabor y el usado, más que nada, oxígeno. Tres pasos: duelas, calentadas al fuego y curvadas, tostado con especias dulces y madera quemada. Barrica nueva: vainilla, coco, madera quemada, especias. Barras que bajan del primer al tercer uso. Barrica y copa de tinto: el oxígeno suaviza los taninos. Barrica chica frente a un tonel grande. Pileta con chips o duelas. Repaso. Subtítulos iguales a la voz; música original."
+}

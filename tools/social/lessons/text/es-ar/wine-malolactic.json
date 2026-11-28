@@ -1,0 +1,92 @@
+{
+  "title": "La fermentación maloláctica, explicada",
+  "cover": {
+    "head": "Por qué algunos vinos <em>tienen gusto a manteca</em>",
+    "sub": "La maloláctica, explicada"
+  },
+  "scenes": [
+    {
+      "kicker": "Elaboración",
+      "title": "Por qué algunos vinos <em>saben a manteca</em>",
+      "labels": {
+        "mlf": "Fermentación maloláctica"
+      },
+      "vo": "¿Por qué algunos blancos tienen gusto a manteca, y otros siguen frescos y vibrantes? La respuesta es la fermentación maloláctica."
+    },
+    {
+      "kicker": "¿Quién la hace?",
+      "title": "No las levaduras: <em>las bacterias</em>",
+      "labels": {
+        "yeast": "Primero: las levaduras hacen el alcohol",
+        "bacteria": "Después: laburan las bacterias"
+      },
+      "vo": "Pasa después de la fermentación alcohólica. Y no la hacen las levaduras, sino las bacterias."
+    },
+    {
+      "kicker": "Qué hace",
+      "title": "Dos <em>efectos</em>",
+      "labels": {
+        "acid": "Menos acidez",
+        "butter": "Puede sumar notas de manteca",
+        "soft": "Un vino más suave y redondo"
+      },
+      "vo": "Tiene dos efectos principales. Baja la acidez del vino y puede sumar notas de manteca. El resultado es un vino más suave y redondo."
+    },
+    {
+      "kicker": "Tintos",
+      "title": "Casi <em>siempre</em>",
+      "labels": {
+        "always": "Casi siempre en los tintos",
+        "hidden": "La manteca casi no se nota"
+      },
+      "vo": "En los tintos, la maloláctica casi siempre se hace. Sus notas de manteca casi no se notan."
+    },
+    {
+      "kicker": "Blancos",
+      "title": "Una <em>decisión</em>",
+      "labels": {
+        "leftT": "Riesling",
+        "left1": "Normalmente se evita",
+        "left2": "Conserva fruta y acidez",
+        "rightT": "Algunos Chardonnay",
+        "right1": "Les suma",
+        "right2": "Más suaves, notas de manteca"
+      },
+      "vo": "En los blancos es una decisión del enólogo. En cepas aromáticas como el Riesling normalmente se evita, para conservar la fruta y la acidez vibrantes. A algunos estilos de Chardonnay les suma, con más suavidad y notas de manteca."
+    },
+    {
+      "kicker": "En la cata",
+      "title": "Descubrila <em>en la copa</em>",
+      "labels": {
+        "fresh": "Fresco, vibrante, sin manteca",
+        "freshSub": "Probablemente sin maloláctica",
+        "soft": "Suave, con notas de manteca",
+        "softSub": "Probablemente con maloláctica"
+      },
+      "vo": "Cuando catás, un blanco muy fresco y vibrante, sin manteca, probablemente no la hizo. Un blanco suave con notas de manteca, probablemente sí."
+    },
+    {
+      "kicker": "Repaso",
+      "title": "Bacterias, <em>después de fermentar</em>",
+      "labels": {
+        "a": "Bacterias, después de fermentar",
+        "b": "Menos acidez, quizás manteca"
+      },
+      "vo": "Bacterias, después de la fermentación: menos acidez, y quizás manteca."
+    }
+  ],
+  "hashtags": [
+    "#wset",
+    "#wset2",
+    "#vino",
+    "#vinoargentino",
+    "#maloláctica",
+    "#chardonnay",
+    "#malbec",
+    "#elaboracion",
+    "#vinoblanco",
+    "#sommelier",
+    "#aprendersobrevino"
+  ],
+  "alt": "Reel animado sobre fondo verde oscuro con la etiqueta «Vino · Nivel 2» y voz en off en español rioplatense. Una copa de vino dorado y un pan de manteca presentan la fermentación maloláctica. Dos pasos: las levaduras hacen el alcohol y después trabajan las bacterias. Efectos: menos acidez, posibles notas de manteca, vino más suave. En los tintos casi siempre, con la manteca casi imperceptible. Dos columnas: Riesling, normalmente se evita; algunos Chardonnay, les suma. Pistas de cata y repaso. Subtítulos iguales a la voz; música original."
+}

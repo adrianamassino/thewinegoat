@@ -7,5 +7,22 @@
   "respell": {
     "thewinegoat.com": "the wine goat 點 com"
   },
-  "captionIntro": "繁體中文系列。請依此順序每天發布 2–3 支。"
+  "captionIntro": "繁體中文系列。請依此順序每天發布 2–3 支。",
+  "closing": {
+    "kicker": "The Wine Goat",
+    "title": "<em>免費</em>試試看",
+    "vo": "到 thewinegoat.com 免費練習。",
+    "line": "到 thewinegoat.com/zh-hant 免費練習",
+    "voStores": "到 thewinegoat.com 免費練習，或在 App Store 和 Google Play 下載 App。",
+    "lineStores": "到 thewinegoat.com/zh-hant 免費練習，或在 App Store 和 Google Play 下載 App",
+    "url": "thewinegoat.com/zh-hant",
+    "appStore": [
+      "下載於",
+      "App Store"
+    ],
+    "googlePlay": [
+      "立即下載",
+      "Google Play"
+    ]
+  }
 }

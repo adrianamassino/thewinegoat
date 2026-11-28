@@ -4,6 +4,25 @@
     "ff_siwis"
   ],
   "speed": 1.05,
-  "respell": {},
-  "captionIntro": "Série française. Publiez 2 à 3 leçons par jour dans cet ordre."
+  "respell": {
+    "thewinegoat.com": "the wine goat point com"
+  },
+  "captionIntro": "Série française. Publiez 2 à 3 leçons par jour dans cet ordre.",
+  "closing": {
+    "kicker": "The Wine Goat",
+    "title": "Essayez <em>gratuitement</em>",
+    "vo": "Entraînez-vous gratuitement sur thewinegoat.com.",
+    "line": "Entraînez-vous gratuitement sur thewinegoat.com/fr",
+    "voStores": "Entraînez-vous gratuitement sur thewinegoat.com, ou téléchargez l’app sur l’App Store et Google Play.",
+    "lineStores": "Entraînez-vous gratuitement sur thewinegoat.com/fr, ou téléchargez l’app sur l’App Store et Google Play",
+    "url": "thewinegoat.com/fr",
+    "appStore": [
+      "Télécharger dans l’",
+      "App Store"
+    ],
+    "googlePlay": [
+      "DISPONIBLE SUR",
+      "Google Play"
+    ]
+  }
 }

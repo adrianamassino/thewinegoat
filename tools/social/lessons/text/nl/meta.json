@@ -7,5 +7,22 @@
   "respell": {
     "thewinegoat.com": "the wine goat punt com"
   },
-  "captionIntro": "Nederlandse reeks. Post 2–3 lessen per dag in deze volgorde."
+  "captionIntro": "Nederlandse reeks. Post 2–3 lessen per dag in deze volgorde.",
+  "closing": {
+    "kicker": "The Wine Goat",
+    "title": "Probeer het <em>gratis</em>",
+    "vo": "Oefen gratis op thewinegoat.com.",
+    "line": "Oefen gratis op thewinegoat.com/nl",
+    "voStores": "Oefen gratis op thewinegoat.com, of download de app in de App Store en Google Play.",
+    "lineStores": "Oefen gratis op thewinegoat.com/nl, of download de app in de App Store en Google Play",
+    "url": "thewinegoat.com/nl",
+    "appStore": [
+      "Download in de",
+      "App Store"
+    ],
+    "googlePlay": [
+      "ONTDEK HET OP",
+      "Google Play"
+    ]
+  }
 }

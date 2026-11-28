@@ -7,5 +7,22 @@
   "respell": {
     "thewinegoat.com": "the wine goat punkt com"
   },
-  "captionIntro": "Deutsche Serie. 2–3 Lektionen pro Tag in dieser Reihenfolge posten."
+  "captionIntro": "Deutsche Serie. 2–3 Lektionen pro Tag in dieser Reihenfolge posten.",
+  "closing": {
+    "kicker": "The Wine Goat",
+    "title": "Kostenlos <em>ausprobieren</em>",
+    "vo": "Üb kostenlos auf thewinegoat.com.",
+    "line": "Üb kostenlos auf thewinegoat.com/de",
+    "voStores": "Üb kostenlos auf thewinegoat.com, oder lad dir die App im App Store und bei Google Play.",
+    "lineStores": "Üb kostenlos auf thewinegoat.com/de, oder lad dir die App im App Store und bei Google Play",
+    "url": "thewinegoat.com/de",
+    "appStore": [
+      "Laden im",
+      "App Store"
+    ],
+    "googlePlay": [
+      "JETZT BEI",
+      "Google Play"
+    ]
+  }
 }

@@ -1,0 +1,92 @@
+{
+  "title": "La fermentazione malolattica, spiegata",
+  "cover": {
+    "head": "Perché alcuni vini <em>sanno di burro</em>",
+    "sub": "La malolattica, spiegata"
+  },
+  "scenes": [
+    {
+      "kicker": "Vinificazione",
+      "title": "Perché alcuni vini <em>sanno di burro</em>",
+      "labels": {
+        "mlf": "Fermentazione malolattica"
+      },
+      "vo": "Perché alcuni bianchi sanno di burro, mentre altri restano tesi e freschi? La risposta è la fermentazione malolattica."
+    },
+    {
+      "kicker": "Chi la fa?",
+      "title": "Non i lieviti: <em>i batteri</em>",
+      "labels": {
+        "yeast": "Prima: i lieviti fanno l’alcol",
+        "bacteria": "Poi: entrano in gioco i batteri"
+      },
+      "vo": "Avviene dopo la fermentazione alcolica. E non la fanno i lieviti, ma i batteri."
+    },
+    {
+      "kicker": "Cosa fa",
+      "title": "Due <em>effetti</em>",
+      "labels": {
+        "acid": "Meno acidità",
+        "butter": "Può dare note di burro",
+        "soft": "Un vino più morbido e rotondo"
+      },
+      "vo": "Ha due effetti principali. Abbassa l’acidità del vino e può aggiungere note di burro. Il risultato è un vino più morbido e rotondo."
+    },
+    {
+      "kicker": "Vini rossi",
+      "title": "Quasi <em>sempre</em>",
+      "labels": {
+        "always": "Quasi sempre nei rossi",
+        "hidden": "Note di burro poco percettibili"
+      },
+      "vo": "Nei vini rossi la malolattica avviene quasi sempre. Le loro note di burro non si percepiscono davvero."
+    },
+    {
+      "kicker": "Vini bianchi",
+      "title": "Una <em>scelta</em>",
+      "labels": {
+        "leftT": "Riesling",
+        "left1": "Di solito evitata",
+        "left2": "Conserva frutto e acidità",
+        "rightT": "Alcuni Chardonnay",
+        "right1": "Ne traggono vantaggio",
+        "right2": "Più morbidi, note di burro"
+      },
+      "vo": "Nei bianchi è una scelta. Per le uve aromatiche come il Riesling di solito si evita, per conservare frutto vivace e acidità. Alcuni stili di Chardonnay ne traggono vantaggio, guadagnando morbidezza e note di burro."
+    },
+    {
+      "kicker": "In degustazione",
+      "title": "Riconoscila <em>nel bicchiere</em>",
+      "labels": {
+        "fresh": "Fresco, vivace, niente burro",
+        "freshSub": "Probabilmente niente malolattica",
+        "soft": "Morbido, con note di burro",
+        "softSub": "Probabilmente malolattica"
+      },
+      "vo": "In degustazione, un bianco molto fresco e vivace, senza burro, probabilmente non l’ha fatta. Un bianco morbido con note di burro probabilmente sì."
+    },
+    {
+      "kicker": "Ripasso",
+      "title": "Batteri, <em>dopo la fermentazione</em>",
+      "labels": {
+        "a": "Batteri, dopo la fermentazione",
+        "b": "Meno acidità, forse burro"
+      },
+      "vo": "Batteri, dopo la fermentazione: meno acidità, e forse burro."
+    }
+  ],
+  "hashtags": [
+    "#wset",
+    "#wset2",
+    "#vino",
+    "#malolattica",
+    "#chardonnay",
+    "#riesling",
+    "#vinificazione",
+    "#vinobianco",
+    "#corsosommelier",
+    "#imparailvino",
+    "#degustazione"
+  ],
+  "alt": "Reel animato su fondo verde scuro con il badge “Vino · Livello 2” e voce narrante in italiano. Un bicchiere di vino dorato e un panetto di burro introducono la fermentazione malolattica. Due passaggi: i lieviti fanno l’alcol, poi lavorano i batteri. Effetti: meno acidità, possibili note di burro, vino più morbido. Nei rossi quasi sempre, con note di burro poco percettibili. Due colonne: Riesling, di solito evitata; alcuni Chardonnay, ne traggono vantaggio. Indizi in degustazione e ripasso. Sottotitoli uguali alla voce; musica originale."
+}

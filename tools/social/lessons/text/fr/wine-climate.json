@@ -1,0 +1,84 @@
+{
+  "title": "Comment le climat façonne un vin",
+  "cover": {
+    "head": "Même cépage, <em>deux climats</em>",
+    "sub": "Comment le climat façonne un vin"
+  },
+  "scenes": [
+    {
+      "kicker": "Climat",
+      "title": "Même cépage, <em>deux climats</em>",
+      "labels": {
+        "cool": "Climat frais",
+        "warm": "Climat chaud"
+      },
+      "vo": "Plantez le même cépage dans un endroit frais et dans un endroit chaud, et vous obtenez deux vins très différents. Voici pourquoi."
+    },
+    {
+      "kicker": "Maturité",
+      "title": "Tout commence <em>dans le raisin</em>",
+      "labels": {
+        "cool": "Plus frais : moins de sucre, plus d’acidité",
+        "warm": "Plus chaud : plus de sucre, moins d’acidité"
+      },
+      "vo": "Le climat décide de la maturité du raisin. Plus il fait frais, moins il garde de sucre et plus il garde d’acidité. Plus il fait chaud, plus il y a de sucre et moins d’acidité."
+    },
+    {
+      "kicker": "Fermentation",
+      "title": "Le sucre <em>devient alcool</em>",
+      "labels": {
+        "sugar": "Le sucre du raisin",
+        "yeast": "Les levures le changent en alcool",
+        "full": "Chaud : vins plus forts, plus amples"
+      },
+      "vo": "Pendant la fermentation, les levures transforment ce sucre en alcool. Les vins de climat chaud sont donc souvent plus alcoolisés et plus amples."
+    },
+    {
+      "kicker": "Arômes",
+      "title": "Le fruit <em>change</em>",
+      "labels": {
+        "leftT": "Chardonnay climat frais",
+        "left1": "Fruits verts : pomme",
+        "left2": "Agrumes : citron",
+        "rightT": "Chardonnay climat chaud",
+        "right1": "Fruits à noyau : pêche",
+        "right2": "Exotiques : ananas"
+      },
+      "vo": "Le fruit change aussi. Un chardonnay de climat frais sent la pomme verte et le citron. Un chardonnay de climat chaud montre la pêche et l’ananas."
+    },
+    {
+      "kicker": "En bouche",
+      "title": "Sentez <em>la différence</em>",
+      "labels": {
+        "cool": "Frais : acidité élevée",
+        "coolSub": "Corps léger à moyen",
+        "warm": "Chaud : acidité moyenne",
+        "warmSub": "Corps moyen à ample"
+      },
+      "vo": "En bouche, un chardonnay de climat frais a une acidité élevée et un corps léger à moyen. Celui de climat chaud a une acidité moyenne et un corps moyen à ample."
+    },
+    {
+      "kicker": "Récap",
+      "title": "Plus frais <em>ou plus ample</em>",
+      "labels": {
+        "cool": "Frais : plus vif, plus léger",
+        "warm": "Chaud : plus mûr, plus ample"
+      },
+      "vo": "Frais, c’est plus vif et plus léger. Chaud, c’est plus mûr et plus ample."
+    }
+  ],
+  "hashtags": [
+    "#wset",
+    "#wset1",
+    "#vin",
+    "#climat",
+    "#climatfrais",
+    "#chardonnay",
+    "#terroir",
+    "#degustation",
+    "#oenologie",
+    "#apprendrelevin",
+    "#vinblanc"
+  ],
+  "alt": "Reel animé sur fond vert profond avec le badge « Vin · Niveau 1 » et une voix off en français. Un nuage pour le climat frais, un soleil pour le climat chaud. Une baie verte et une baie dorée plus mûre : plus frais, moins de sucre et plus d’acidité ; plus chaud, l’inverse. Trois étapes : sucre, levures qui le changent en alcool, vins de climat chaud plus amples. Deux colonnes : chardonnay frais avec pomme et citron, chaud avec pêche et ananas. En bouche : acidité et corps comparés. Récapitulatif. Sous-titres identiques à la voix ; musique originale."
+}

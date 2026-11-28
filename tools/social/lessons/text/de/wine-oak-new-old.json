@@ -1,0 +1,106 @@
+{
+  "title": "Neues Holz oder altes Holz",
+  "cover": {
+    "head": "Neues Holz <em>oder altes Holz?</em>",
+    "sub": "Was ein Fass wirklich mit Wein macht"
+  },
+  "scenes": [
+    {
+      "kicker": "Weinbereitung",
+      "title": "Neues <em>oder altes Holz?</em>",
+      "labels": {
+        "newO": "Neues Holz: Aroma",
+        "oldO": "Altes Holz: Sauerstoff"
+      },
+      "vo": "Warum bezahlen Winzer für neue Barriques und behalten trotzdem die alten? Weil neues Holz Aroma gibt. Altes Holz gibt vor allem Sauerstoff."
+    },
+    {
+      "kicker": "Ein Fass entsteht",
+      "title": "Feuer <em>und Toasting</em>",
+      "labels": {
+        "staves": "Eichendauben",
+        "flame": "Über der Flamme erhitzt und gebogen",
+        "toast": "Toasting: süße Gewürze, verkohltes Holz"
+      },
+      "vo": "Für ein Fass werden Eichendauben über offener Flamme erhitzt und in Form gebogen. Je länger und heißer das Erhitzen, desto stärker das Toasting, das Noten von süßen Gewürzen und verkohltem Holz geben kann."
+    },
+    {
+      "kicker": "Ein neues Fass",
+      "title": "Viel <em>Aroma</em>",
+      "labels": {
+        "c1": "Vanille",
+        "c2": "Kokos",
+        "c3": "Verkohltes Holz",
+        "c4": "Gewürze"
+      },
+      "vo": "Ein neues, nie benutztes Fass gibt viel Aroma. Denk an Vanille, Kokos, verkohltes Holz und Gewürze."
+    },
+    {
+      "kicker": "Mit jeder Belegung",
+      "title": "Immer <em>weniger Aroma</em>",
+      "labels": {
+        "r1": "Neu",
+        "v1": "viel Holzaroma",
+        "r2": "2. Belegung",
+        "v2": "weniger",
+        "r3": "3. Belegung",
+        "v3": "sehr wenig: altes Holz"
+      },
+      "vo": "Jedes Mal, wenn ein Fass befüllt wird, gibt es einen Teil seines Aromas ab. Nach zwei oder drei Belegungen ist kaum noch etwas übrig: Das ist altes Holz."
+    },
+    {
+      "kicker": "Altes Holz",
+      "title": "Die Kraft <em>des Sauerstoffs</em>",
+      "labels": {
+        "tannin": "Sauerstoff macht Rotwein-Tannine weicher",
+        "notes": "Karamell, Trockenfrüchte, Nüsse"
+      },
+      "vo": "Alte Fässer sind trotzdem nützlich. Etwas Sauerstoff dringt ein und macht die Tannine von Rotweinen weicher. Mit der Zeit können Aromen von Karamell, Trockenfrüchten und Nüssen entstehen."
+    },
+    {
+      "kicker": "Die Größe zählt",
+      "title": "Klein <em>oder groß</em>",
+      "labels": {
+        "leftT": "Kleines Fass",
+        "left1": "Mehr Wein berührt das Holz",
+        "left2": "Veränderungen gehen schneller",
+        "rightT": "Großes Holzfass",
+        "right1": "Gibt selten Holzaroma"
+      },
+      "vo": "Auch die Größe zählt. In einem kleinen Fass berührt mehr Wein das Holz, deshalb laufen diese Veränderungen schneller ab. Große Holzfässer geben selten Holzaroma ab."
+    },
+    {
+      "kicker": "Der günstige Weg",
+      "title": "Chips <em>und Dauben</em>",
+      "labels": {
+        "tank": "Wein im neutralen Tank",
+        "staves": "Eichenchips oder Dauben: Holzaroma, geringere Kosten"
+      },
+      "vo": "Bei günstigeren Weinen kommen Eichenchips oder Dauben in Wein, der in einem neutralen Tank lagert. Sie geben Holzaroma zu viel geringeren Kosten."
+    },
+    {
+      "kicker": "Zusammenfassung",
+      "title": "Aroma, <em>Sauerstoff, Tempo</em>",
+      "labels": {
+        "a": "Neues Holz: Aroma",
+        "b": "Altes Holz: Sauerstoff",
+        "c": "Kleines Fass: schneller"
+      },
+      "vo": "Neues Holz für Aroma, altes Holz für Sauerstoff, kleine Fässer für Tempo."
+    }
+  ],
+  "hashtags": [
+    "#wset",
+    "#wset2",
+    "#wein",
+    "#barrique",
+    "#holzfass",
+    "#eiche",
+    "#weinbereitung",
+    "#fassausbau",
+    "#weinwissen",
+    "#weinlernen",
+    "#weinkeller"
+  ],
+  "alt": "Animiertes Erklär-Reel auf cremefarbenem Hintergrund mit dem Badge „Wein · Level 2“ und deutschem Voiceover. Ein gezeichnetes Fass: neues Holz gibt Aroma, altes vor allem Sauerstoff. Drei Schritte: Eichendauben, über der Flamme erhitzt und gebogen, Toasting mit süßen Gewürzen und verkohltem Holz. Neues Fass: Vanille, Kokos, verkohltes Holz, Gewürze. Balken, die von der ersten bis zur dritten Belegung schrumpfen. Fass und Rotweinglas: Sauerstoff macht Tannine weicher. Kleines Fass gegen großes Holzfass. Tank mit Chips oder Dauben. Zusammenfassung. Untertitel wie gesprochen; eigene Musik."
+}

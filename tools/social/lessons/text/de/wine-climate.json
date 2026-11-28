@@ -1,0 +1,84 @@
+{
+  "title": "Wie das Klima einen Wein prägt",
+  "cover": {
+    "head": "Gleiche Rebsorte, <em>zwei Klimas</em>",
+    "sub": "Wie das Klima einen Wein prägt"
+  },
+  "scenes": [
+    {
+      "kicker": "Klima",
+      "title": "Gleiche Sorte, <em>zwei Klimas</em>",
+      "labels": {
+        "cool": "Kühles Klima",
+        "warm": "Warmes Klima"
+      },
+      "vo": "Pflanz dieselbe Rebsorte an einem kühlen und an einem warmen Ort, und du bekommst zwei sehr unterschiedliche Weine. Hier ist der Grund."
+    },
+    {
+      "kicker": "Reife",
+      "title": "Alles beginnt <em>in der Traube</em>",
+      "labels": {
+        "cool": "Kühler: weniger Zucker, mehr Säure",
+        "warm": "Wärmer: mehr Zucker, weniger Säure"
+      },
+      "vo": "Das Klima entscheidet, wie reif die Trauben werden. Je kühler es ist, desto weniger Zucker und desto mehr Säure behalten sie. Je wärmer es ist, desto mehr Zucker und desto weniger Säure."
+    },
+    {
+      "kicker": "Gärung",
+      "title": "Zucker <em>wird Alkohol</em>",
+      "labels": {
+        "sugar": "Zucker in den Trauben",
+        "yeast": "Hefen machen daraus Alkohol",
+        "full": "Warm: kräftigere, vollere Weine"
+      },
+      "vo": "Bei der Gärung verwandeln Hefen diesen Zucker in Alkohol. Deshalb sind Weine aus warmem Klima oft alkoholreicher und voller."
+    },
+    {
+      "kicker": "Aromen",
+      "title": "Die Frucht <em>verändert sich</em>",
+      "labels": {
+        "leftT": "Chardonnay, kühles Klima",
+        "left1": "Grüne Frucht: Apfel",
+        "left2": "Zitrus: Zitrone",
+        "rightT": "Chardonnay, warmes Klima",
+        "right1": "Steinobst: Pfirsich",
+        "right2": "Tropisch: Ananas"
+      },
+      "vo": "Auch die Frucht verändert sich. Chardonnay aus kühlem Klima riecht nach grünem Apfel und Zitrone. Chardonnay aus warmem Klima zeigt Pfirsich und Ananas."
+    },
+    {
+      "kicker": "Am Gaumen",
+      "title": "Spür <em>den Unterschied</em>",
+      "labels": {
+        "cool": "Kühl: hohe Säure",
+        "coolSub": "Leichter bis mittlerer Körper",
+        "warm": "Warm: mittlere Säure",
+        "warmSub": "Mittlerer bis voller Körper"
+      },
+      "vo": "Am Gaumen hat ein Chardonnay aus kühlem Klima hohe Säure und einen leichten bis mittleren Körper. Einer aus warmem Klima hat mittlere Säure und einen mittleren bis vollen Körper."
+    },
+    {
+      "kicker": "Zusammenfassung",
+      "title": "Frischer <em>oder voller</em>",
+      "labels": {
+        "cool": "Kühl: frischer, leichter",
+        "warm": "Warm: reifer, voller"
+      },
+      "vo": "Kühl heißt frischer und leichter. Warm heißt reifer und voller."
+    }
+  ],
+  "hashtags": [
+    "#wset",
+    "#wset1",
+    "#wein",
+    "#klima",
+    "#coolclimate",
+    "#chardonnay",
+    "#terroir",
+    "#weinverkostung",
+    "#weinwissen",
+    "#weinlernen",
+    "#weisswein"
+  ],
+  "alt": "Animiertes Erklär-Reel auf tiefgrünem Hintergrund mit dem Badge „Wein · Level 1“ und deutschem Voiceover. Eine Wolke für kühles, eine Sonne für warmes Klima. Eine grüne und eine reifere goldene Beere: kühler heißt weniger Zucker und mehr Säure, wärmer das Gegenteil. Drei Schritte: Zucker, Hefen machen Alkohol daraus, Weine aus warmem Klima voller. Zwei Spalten: kühler Chardonnay mit Apfel und Zitrone, warmer mit Pfirsich und Ananas. Am Gaumen: Säure und Körper im Vergleich. Zusammenfassung. Untertitel wie gesprochen; eigene Musik."
+}

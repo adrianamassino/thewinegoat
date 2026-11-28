@@ -4,6 +4,25 @@
     "if_sara"
   ],
   "speed": 1.05,
-  "respell": {},
-  "captionIntro": "Set italiano. Pubblica 2–3 lezioni al giorno in questo ordine."
+  "respell": {
+    "thewinegoat.com": "the wine goat punto com"
+  },
+  "captionIntro": "Set italiano. Pubblica 2–3 lezioni al giorno in questo ordine.",
+  "closing": {
+    "kicker": "The Wine Goat",
+    "title": "Provalo <em>gratis</em>",
+    "vo": "Allenati gratis su thewinegoat.com.",
+    "line": "Allenati gratis su thewinegoat.com/it",
+    "voStores": "Allenati gratis su thewinegoat.com, oppure scarica l’app su App Store e Google Play.",
+    "lineStores": "Allenati gratis su thewinegoat.com/it, oppure scarica l’app su App Store e Google Play",
+    "url": "thewinegoat.com/it",
+    "appStore": [
+      "Scarica su",
+      "App Store"
+    ],
+    "googlePlay": [
+      "DISPONIBILE SU",
+      "Google Play"
+    ]
+  }
 }

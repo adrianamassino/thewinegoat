@@ -1,0 +1,92 @@
+{
+  "title": "La fermentation malolactique, expliquée",
+  "cover": {
+    "head": "Pourquoi certains vins <em>ont un goût de beurre</em>",
+    "sub": "La malolactique, expliquée"
+  },
+  "scenes": [
+    {
+      "kicker": "Vinification",
+      "title": "Pourquoi certains vins <em>sentent le beurre</em>",
+      "labels": {
+        "mlf": "Fermentation malolactique"
+      },
+      "vo": "Pourquoi certains blancs ont-ils un goût de beurre, alors que d’autres restent vifs et frais ? La réponse : la fermentation malolactique."
+    },
+    {
+      "kicker": "Qui s’en charge ?",
+      "title": "Pas les levures : <em>les bactéries</em>",
+      "labels": {
+        "yeast": "D’abord : les levures font l’alcool",
+        "bacteria": "Ensuite : les bactéries entrent en jeu"
+      },
+      "vo": "Elle a lieu après la fermentation alcoolique. Et ce ne sont pas les levures qui la font, mais des bactéries."
+    },
+    {
+      "kicker": "Ce qu’elle change",
+      "title": "Deux <em>effets</em>",
+      "labels": {
+        "acid": "Moins d’acidité",
+        "butter": "Parfois des notes beurrées",
+        "soft": "Un vin plus souple et rond"
+      },
+      "vo": "Elle a deux effets principaux. Elle baisse l’acidité du vin et peut apporter des notes beurrées. Résultat : un vin plus souple et plus rond."
+    },
+    {
+      "kicker": "Vins rouges",
+      "title": "Presque <em>toujours</em>",
+      "labels": {
+        "always": "Presque toujours dans les rouges",
+        "hidden": "Notes beurrées peu perceptibles"
+      },
+      "vo": "Dans les vins rouges, la malolactique a presque toujours lieu. Leurs notes beurrées ne se remarquent pas vraiment."
+    },
+    {
+      "kicker": "Vins blancs",
+      "title": "Un <em>choix</em>",
+      "labels": {
+        "leftT": "Riesling",
+        "left1": "En général évitée",
+        "left2": "Garde le fruit et l’acidité",
+        "rightT": "Certains Chardonnay",
+        "right1": "En profitent",
+        "right2": "Plus souples, notes beurrées"
+      },
+      "vo": "Dans les blancs, c’est un choix. Pour les cépages aromatiques comme le riesling, on l’évite en général, pour garder un fruit et une acidité vifs. Certains styles de chardonnay en profitent, et gagnent en souplesse et en notes beurrées."
+    },
+    {
+      "kicker": "À la dégustation",
+      "title": "Repérez-la <em>dans le verre</em>",
+      "labels": {
+        "fresh": "Frais, vif, sans beurre",
+        "freshSub": "Sans doute pas de malolactique",
+        "soft": "Souple, notes beurrées",
+        "softSub": "Sans doute une malolactique"
+      },
+      "vo": "À la dégustation, un blanc très frais et vif, sans beurre, ne l’a probablement pas faite. Un blanc souple aux notes beurrées l’a probablement faite."
+    },
+    {
+      "kicker": "Récap",
+      "title": "Des bactéries, <em>après la fermentation</em>",
+      "labels": {
+        "a": "Bactéries, après la fermentation",
+        "b": "Moins d’acidité, parfois du beurre"
+      },
+      "vo": "Des bactéries, après la fermentation : moins d’acidité, et parfois du beurre."
+    }
+  ],
+  "hashtags": [
+    "#wset",
+    "#wset2",
+    "#vin",
+    "#malolactique",
+    "#chardonnay",
+    "#riesling",
+    "#vinification",
+    "#vinblanc",
+    "#oenologie",
+    "#apprendrelevin",
+    "#degustation"
+  ],
+  "alt": "Reel animé sur fond vert profond avec le badge « Vin · Niveau 2 » et une voix off en français. Un verre de vin doré et une plaquette de beurre présentent la fermentation malolactique. Deux étapes : les levures font l’alcool, puis les bactéries entrent en jeu. Effets : moins d’acidité, notes beurrées possibles, vin plus souple. Presque toujours dans les rouges, notes beurrées peu perceptibles. Deux colonnes : riesling, en général évitée ; certains chardonnays, en profitent. Indices de dégustation et récapitulatif. Sous-titres identiques à la voix ; musique originale."
+}

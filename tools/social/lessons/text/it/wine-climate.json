@@ -1,0 +1,84 @@
+{
+  "title": "Come il clima cambia un vino",
+  "cover": {
+    "head": "Stessa uva, <em>due climi</em>",
+    "sub": "Come il clima cambia un vino"
+  },
+  "scenes": [
+    {
+      "kicker": "Clima",
+      "title": "Stessa uva, <em>due climi</em>",
+      "labels": {
+        "cool": "Clima fresco",
+        "warm": "Clima caldo"
+      },
+      "vo": "Pianta la stessa uva in un luogo fresco e in uno caldo, e otterrai due vini molto diversi. Ecco perché."
+    },
+    {
+      "kicker": "Maturazione",
+      "title": "Tutto parte <em>dall’uva</em>",
+      "labels": {
+        "cool": "Più fresco: meno zucchero, più acidità",
+        "warm": "Più caldo: più zucchero, meno acidità"
+      },
+      "vo": "Il clima decide quanto maturano le uve. Più fa fresco, meno zucchero e più acidità conservano. Più fa caldo, più zucchero e meno acidità."
+    },
+    {
+      "kicker": "Fermentazione",
+      "title": "Lo zucchero <em>diventa alcol</em>",
+      "labels": {
+        "sugar": "Zucchero nell’uva",
+        "yeast": "I lieviti lo trasformano in alcol",
+        "full": "Caldo: vini più alcolici e pieni"
+      },
+      "vo": "Durante la fermentazione, i lieviti trasformano quello zucchero in alcol. Per questo i vini dei climi caldi tendono a essere più alcolici e pieni."
+    },
+    {
+      "kicker": "Aromi",
+      "title": "Il frutto <em>cambia</em>",
+      "labels": {
+        "leftT": "Chardonnay da clima fresco",
+        "left1": "Frutta verde: mela",
+        "left2": "Agrumi: limone",
+        "rightT": "Chardonnay da clima caldo",
+        "right1": "Frutta a nocciolo: pesca",
+        "right2": "Tropicale: ananas"
+      },
+      "vo": "Cambia anche il frutto. Lo Chardonnay di clima fresco profuma di mela verde e limone. Quello di clima caldo mostra pesca e ananas."
+    },
+    {
+      "kicker": "Al palato",
+      "title": "Senti <em>la differenza</em>",
+      "labels": {
+        "cool": "Fresco: acidità alta",
+        "coolSub": "Corpo da leggero a medio",
+        "warm": "Caldo: acidità media",
+        "warmSub": "Corpo da medio a pieno"
+      },
+      "vo": "Al palato, uno Chardonnay di clima fresco ha acidità alta e corpo da leggero a medio. Uno di clima caldo ha acidità media e corpo da medio a pieno."
+    },
+    {
+      "kicker": "Ripasso",
+      "title": "Più fresco <em>o più pieno</em>",
+      "labels": {
+        "cool": "Fresco: più vivace, più leggero",
+        "warm": "Caldo: più maturo, più pieno"
+      },
+      "vo": "Clima fresco vuol dire vino più vivace e leggero. Clima caldo vuol dire più maturo e più pieno."
+    }
+  ],
+  "hashtags": [
+    "#wset",
+    "#wset1",
+    "#vino",
+    "#clima",
+    "#climafresco",
+    "#chardonnay",
+    "#terroir",
+    "#degustazione",
+    "#corsosommelier",
+    "#imparailvino",
+    "#vinobianco"
+  ],
+  "alt": "Reel animato su fondo verde scuro con il badge “Vino · Livello 1” e voce narrante in italiano. Una nuvola per il clima fresco e un sole per quello caldo. Un acino verde e uno dorato più maturo: più fresco, meno zucchero e più acidità; più caldo, più zucchero e meno acidità. Tre passaggi: zucchero, lieviti che lo trasformano in alcol, vini di clima caldo più pieni. Due colonne: Chardonnay fresco con mela e limone, caldo con pesca e ananas. Al palato: acidità e corpo a confronto. Ripasso. Sottotitoli uguali alla voce; musica originale."
+}

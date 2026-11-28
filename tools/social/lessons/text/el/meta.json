@@ -7,5 +7,22 @@
   "respell": {
     "thewinegoat.com": "δε γουάιν γκόουτ ντοτ κομ"
   },
-  "captionIntro": "Ελληνική σειρά. Δημοσιεύστε 2–3 μαθήματα την ημέρα με αυτή τη σειρά."
+  "captionIntro": "Ελληνική σειρά. Δημοσιεύστε 2–3 μαθήματα την ημέρα με αυτή τη σειρά.",
+  "closing": {
+    "kicker": "The Wine Goat",
+    "title": "Δοκιμάστε <em>δωρεάν</em>",
+    "vo": "Εξασκηθείτε δωρεάν στο thewinegoat.com.",
+    "line": "Εξασκηθείτε δωρεάν στο thewinegoat.com/el",
+    "voStores": "Εξασκηθείτε δωρεάν στο thewinegoat.com, ή κατεβάστε την εφαρμογή από το App Store και το Google Play.",
+    "lineStores": "Εξασκηθείτε δωρεάν στο thewinegoat.com/el, ή κατεβάστε την εφαρμογή από το App Store και το Google Play",
+    "url": "thewinegoat.com/el",
+    "appStore": [
+      "Λήψη από το",
+      "App Store"
+    ],
+    "googlePlay": [
+      "ΔΙΑΘΕΣΙΜΟ ΣΤΟ",
+      "Google Play"
+    ]
+  }
 }

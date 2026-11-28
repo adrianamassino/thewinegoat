@@ -5,7 +5,25 @@
   ],
   "speed": 1.0,
   "respell": {
-    "thewinegoat.com": "ザ・ワイン・ゴート・ドットコム"
+    "thewinegoat.com": "ザ・ワイン・ゴート・ドットコム",
+    "thewinegoat.comで": "ザ・ワイン・ゴート・ドットコムで"
   },
-  "captionIntro": "日本語シリーズ。この順番で1日2〜3本投稿してください。"
+  "captionIntro": "日本語シリーズ。この順番で1日2〜3本投稿してください。",
+  "closing": {
+    "kicker": "The Wine Goat",
+    "title": "<em>無料</em>で試そう",
+    "vo": "thewinegoat.comで、無料で練習しましょう。",
+    "line": "thewinegoat.com/jaで、無料で練習しましょう",
+    "voStores": "thewinegoat.comで無料で練習するか、App StoreとGoogle Playでアプリをダウンロードしましょう。",
+    "lineStores": "thewinegoat.com/jaで無料で練習するか、App StoreとGoogle Playでアプリをダウンロードしましょう",
+    "url": "thewinegoat.com/ja",
+    "appStore": [
+      "ダウンロード",
+      "App Store"
+    ],
+    "googlePlay": [
+      "今すぐ手に入れよう",
+      "Google Play"
+    ]
+  }
 }

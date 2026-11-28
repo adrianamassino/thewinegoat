@@ -1,0 +1,84 @@
+{
+  "title": "Cómo el clima moldea un vino",
+  "cover": {
+    "head": "Misma uva, <em>dos climas</em>",
+    "sub": "Cómo el clima moldea un vino"
+  },
+  "scenes": [
+    {
+      "kicker": "Clima",
+      "title": "Misma uva, <em>dos climas</em>",
+      "labels": {
+        "cool": "Clima fresco",
+        "warm": "Clima cálido"
+      },
+      "vo": "Planta la misma uva en un lugar fresco y en uno cálido, y tendrás dos vinos muy distintos. Te explicamos por qué."
+    },
+    {
+      "kicker": "Madurez",
+      "title": "Todo empieza <em>en la uva</em>",
+      "labels": {
+        "cool": "Más fresco: menos azúcar, más acidez",
+        "warm": "Más cálido: más azúcar, menos acidez"
+      },
+      "vo": "El clima decide cuánto maduran las uvas. Cuanto más fresco, menos azúcar y más acidez conservan. Cuanto más cálido, más azúcar y menos acidez."
+    },
+    {
+      "kicker": "Fermentación",
+      "title": "El azúcar <em>se vuelve alcohol</em>",
+      "labels": {
+        "sugar": "Azúcar en la uva",
+        "yeast": "Las levaduras lo convierten en alcohol",
+        "full": "Cálido: vinos con más alcohol y cuerpo"
+      },
+      "vo": "Durante la fermentación, las levaduras convierten ese azúcar en alcohol. Por eso los vinos de clima cálido suelen tener más alcohol y más cuerpo."
+    },
+    {
+      "kicker": "Aromas",
+      "title": "La fruta <em>cambia</em>",
+      "labels": {
+        "leftT": "Chardonnay de clima fresco",
+        "left1": "Fruta verde: manzana",
+        "left2": "Cítricos: limón",
+        "rightT": "Chardonnay de clima cálido",
+        "right1": "Fruta de hueso: melocotón",
+        "right2": "Tropical: piña"
+      },
+      "vo": "La fruta también cambia. Un Chardonnay de clima fresco huele a manzana verde y limón. Uno de clima cálido muestra melocotón y piña."
+    },
+    {
+      "kicker": "En boca",
+      "title": "Nota <em>la diferencia</em>",
+      "labels": {
+        "cool": "Fresco: acidez alta",
+        "coolSub": "Cuerpo ligero a medio",
+        "warm": "Cálido: acidez media",
+        "warmSub": "Cuerpo medio a pleno"
+      },
+      "vo": "En boca, un Chardonnay de clima fresco tiene acidez alta y cuerpo ligero a medio. Uno de clima cálido tiene acidez media y cuerpo medio a pleno."
+    },
+    {
+      "kicker": "Repaso",
+      "title": "Más fresco <em>o más pleno</em>",
+      "labels": {
+        "cool": "Fresco: más vivo, más ligero",
+        "warm": "Cálido: más maduro, más pleno"
+      },
+      "vo": "Fresco significa más vivo y más ligero. Cálido significa más maduro y más pleno."
+    }
+  ],
+  "hashtags": [
+    "#wset",
+    "#wset1",
+    "#vino",
+    "#clima",
+    "#climafresco",
+    "#chardonnay",
+    "#terroir",
+    "#catadevinos",
+    "#enologia",
+    "#aprenderdevino",
+    "#vinoblanco"
+  ],
+  "alt": "Reel animado sobre fondo verde oscuro con la etiqueta «Vino · Nivel 1» y voz en off en español. Una nube para el clima fresco y un sol para el cálido. Una baya verde y otra dorada más madura: más fresco, menos azúcar y más acidez; más cálido, al revés. Tres pasos: azúcar, levaduras que lo convierten en alcohol, vinos de clima cálido con más cuerpo. Dos columnas: Chardonnay fresco con manzana y limón, cálido con melocotón y piña. En boca: acidez y cuerpo comparados. Repaso. Subtítulos iguales a la voz; música original."
+}

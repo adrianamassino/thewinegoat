@@ -1,0 +1,106 @@
+{
+  "title": "Fût neuf ou fût ancien",
+  "cover": {
+    "head": "Fût neuf <em>ou fût ancien ?</em>",
+    "sub": "Ce que le bois fait vraiment au vin"
+  },
+  "scenes": [
+    {
+      "kicker": "Vinification",
+      "title": "Fût neuf <em>ou ancien ?</em>",
+      "labels": {
+        "newO": "Bois neuf : arômes",
+        "oldO": "Bois ancien : oxygène"
+      },
+      "vo": "Pourquoi les vignerons paient-ils des fûts neufs, tout en gardant les anciens ? Parce que le bois neuf donne des arômes. Le bois ancien apporte surtout de l’oxygène."
+    },
+    {
+      "kicker": "Fabriquer un fût",
+      "title": "Le feu <em>et la chauffe</em>",
+      "labels": {
+        "staves": "Douelles de chêne",
+        "flame": "Chauffées sur une flamme, cintrées",
+        "toast": "Chauffe : épices douces, bois brûlé"
+      },
+      "vo": "Pour fabriquer un fût, les douelles de chêne sont chauffées sur une flamme vive et cintrées. Plus la chauffe est longue et forte, plus elle est marquée, et elle peut donner des notes d’épices douces et de bois brûlé."
+    },
+    {
+      "kicker": "Un fût neuf",
+      "title": "Beaucoup <em>d’arômes</em>",
+      "labels": {
+        "c1": "Vanille",
+        "c2": "Noix de coco",
+        "c3": "Bois brûlé",
+        "c4": "Épices"
+      },
+      "vo": "Un fût neuf, jamais utilisé, donne beaucoup d’arômes. Pensez vanille, noix de coco, bois brûlé et épices."
+    },
+    {
+      "kicker": "À chaque vin",
+      "title": "De moins <em>en moins</em>",
+      "labels": {
+        "r1": "Neuf",
+        "v1": "beaucoup d’arômes boisés",
+        "r2": "2e vin",
+        "v2": "moins",
+        "r3": "3e vin",
+        "v3": "très peu : fût ancien"
+      },
+      "vo": "Chaque fois qu’un fût est rempli, il cède une partie de ses arômes. Après deux ou trois vins, il ne lui en reste presque plus : c’est un fût ancien."
+    },
+    {
+      "kicker": "Fût ancien",
+      "title": "La force <em>de l’oxygène</em>",
+      "labels": {
+        "tannin": "L’oxygène assouplit les tanins des rouges",
+        "notes": "Caramel, fruits secs, noix"
+      },
+      "vo": "Les fûts anciens restent utiles. Un peu d’oxygène entre et assouplit les tanins des vins rouges. Avec le temps, des arômes de caramel, de fruits secs et de noix peuvent se développer."
+    },
+    {
+      "kicker": "La taille compte",
+      "title": "Petit <em>ou grand</em>",
+      "labels": {
+        "leftT": "Petit fût",
+        "left1": "Plus de vin touche le bois",
+        "left2": "Les changements vont plus vite",
+        "rightT": "Grand contenant",
+        "right1": "Apporte rarement du boisé"
+      },
+      "vo": "La taille compte aussi. Dans un petit fût, une plus grande part du vin touche le bois, donc ces changements vont plus vite. Les grands contenants en chêne apportent rarement des arômes boisés."
+    },
+    {
+      "kicker": "La voie économique",
+      "title": "Copeaux <em>et douelles</em>",
+      "labels": {
+        "tank": "Vin en cuve inerte",
+        "staves": "Copeaux ou douelles : boisé, coût réduit"
+      },
+      "vo": "Pour les vins moins chers, on ajoute des copeaux ou des douelles de chêne au vin conservé en cuve inerte. Ils donnent un goût boisé pour un coût bien plus bas."
+    },
+    {
+      "kicker": "Récap",
+      "title": "Arômes, <em>oxygène, vitesse</em>",
+      "labels": {
+        "a": "Bois neuf : arômes",
+        "b": "Bois ancien : oxygène",
+        "c": "Petit fût : plus rapide"
+      },
+      "vo": "Le bois neuf pour les arômes, le bois ancien pour l’oxygène, les petits fûts pour la vitesse."
+    }
+  ],
+  "hashtags": [
+    "#wset",
+    "#wset2",
+    "#vin",
+    "#futdechene",
+    "#elevage",
+    "#barrique",
+    "#vinification",
+    "#tonnellerie",
+    "#oenologie",
+    "#apprendrelevin",
+    "#cave"
+  ],
+  "alt": "Reel animé sur fond crème avec le badge « Vin · Niveau 2 » et une voix off en français. Un fût dessiné : le bois neuf donne des arômes, l’ancien surtout de l’oxygène. Trois étapes : douelles, chauffées sur une flamme et cintrées, chauffe aux notes d’épices douces et de bois brûlé. Fût neuf : vanille, noix de coco, bois brûlé, épices. Barres qui diminuent du premier au troisième vin. Fût et verre de rouge : l’oxygène assouplit les tanins. Petit fût face à un grand foudre. Cuve avec copeaux ou douelles. Récapitulatif. Sous-titres identiques à la voix ; musique originale."
+}

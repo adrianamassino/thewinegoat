@@ -5,6 +5,25 @@
     "em_alex"
   ],
   "speed": 1.05,
-  "respell": {},
-  "captionIntro": "Serie en español (España). Publica 2–3 lecciones al día en este orden."
+  "respell": {
+    "thewinegoat.com": "the wine goat punto com"
+  },
+  "captionIntro": "Serie en español (España). Publica 2–3 lecciones al día en este orden.",
+  "closing": {
+    "kicker": "The Wine Goat",
+    "title": "Pruébalo <em>gratis</em>",
+    "vo": "Practica gratis en thewinegoat.com.",
+    "line": "Practica gratis en thewinegoat.com/es",
+    "voStores": "Practica gratis en thewinegoat.com, o descarga la app en App Store y Google Play.",
+    "lineStores": "Practica gratis en thewinegoat.com/es, o descarga la app en App Store y Google Play",
+    "url": "thewinegoat.com/es",
+    "appStore": [
+      "Descárgalo en el",
+      "App Store"
+    ],
+    "googlePlay": [
+      "DISPONIBLE EN",
+      "Google Play"
+    ]
+  }
 }

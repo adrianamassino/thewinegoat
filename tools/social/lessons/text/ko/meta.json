@@ -5,7 +5,25 @@
   ],
   "speed": 1.0,
   "respell": {
-    "thewinegoat.com": "더 와인 고트 닷컴"
+    "thewinegoat.com": "더 와인 고트 닷컴",
+    "thewinegoat.com에서": "더 와인 고트 닷컴에서"
   },
-  "captionIntro": "한국어 시리즈. 이 순서로 하루 2~3개씩 올리세요."
+  "captionIntro": "한국어 시리즈. 이 순서로 하루 2~3개씩 올리세요.",
+  "closing": {
+    "kicker": "The Wine Goat",
+    "title": "<em>무료로</em> 시작하세요",
+    "vo": "thewinegoat.com에서 무료로 연습하세요.",
+    "line": "thewinegoat.com/ko에서 무료로 연습하세요",
+    "voStores": "thewinegoat.com에서 무료로 연습하거나, App Store와 Google Play에서 앱을 내려받으세요.",
+    "lineStores": "thewinegoat.com/ko에서 무료로 연습하거나, App Store와 Google Play에서 앱을 내려받으세요",
+    "url": "thewinegoat.com/ko",
+    "appStore": [
+      "다운로드하기",
+      "App Store"
+    ],
+    "googlePlay": [
+      "다운로드하기",
+      "Google Play"
+    ]
+  }
 }

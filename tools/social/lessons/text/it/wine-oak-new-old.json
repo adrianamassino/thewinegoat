@@ -1,0 +1,106 @@
+{
+  "title": "Legno nuovo o legno vecchio",
+  "cover": {
+    "head": "Legno nuovo <em>o legno vecchio?</em>",
+    "sub": "Cosa fa davvero una botte al vino"
+  },
+  "scenes": [
+    {
+      "kicker": "Vinificazione",
+      "title": "Legno nuovo <em>o vecchio?</em>",
+      "labels": {
+        "newO": "Legno nuovo: aromi",
+        "oldO": "Legno vecchio: ossigeno"
+      },
+      "vo": "Perché i produttori pagano barrique nuove e tengono comunque quelle vecchie? Perché il legno nuovo dà aromi. Il legno vecchio dà soprattutto ossigeno."
+    },
+    {
+      "kicker": "Come nasce una botte",
+      "title": "Fuoco <em>e tostatura</em>",
+      "labels": {
+        "staves": "Doghe di rovere",
+        "flame": "Scaldate sulla fiamma e piegate",
+        "toast": "Tostatura: spezie dolci, legno bruciato"
+      },
+      "vo": "Per fare una botte, le doghe di rovere vengono scaldate su una fiamma viva e piegate. Più il riscaldamento è lungo e forte, più alta è la tostatura, che può dare note di spezie dolci e di legno bruciato."
+    },
+    {
+      "kicker": "Una botte nuova",
+      "title": "Tanti <em>aromi</em>",
+      "labels": {
+        "c1": "Vaniglia",
+        "c2": "Cocco",
+        "c3": "Legno bruciato",
+        "c4": "Spezie"
+      },
+      "vo": "Una botte nuova, mai usata, dà molti aromi. Pensa a vaniglia, cocco, legno bruciato e spezie."
+    },
+    {
+      "kicker": "A ogni uso",
+      "title": "Sempre <em>meno aromi</em>",
+      "labels": {
+        "r1": "Nuova",
+        "v1": "molto aroma di legno",
+        "r2": "2° uso",
+        "v2": "meno",
+        "r3": "3° uso",
+        "v3": "pochissimo: legno vecchio"
+      },
+      "vo": "Ogni volta che una botte viene riempita, cede una parte dei suoi aromi. Dopo due o tre usi ne resta pochissimo: è il legno vecchio."
+    },
+    {
+      "kicker": "Legno vecchio",
+      "title": "La forza <em>dell’ossigeno</em>",
+      "labels": {
+        "tannin": "L’ossigeno ammorbidisce i tannini dei rossi",
+        "notes": "Caramello, frutta secca, noci"
+      },
+      "vo": "Le botti vecchie restano utili. Entra un po’ di ossigeno, che ammorbidisce i tannini dei vini rossi. Con il tempo possono svilupparsi aromi di caramello, frutta secca e noci."
+    },
+    {
+      "kicker": "Conta la misura",
+      "title": "Piccola <em>o grande</em>",
+      "labels": {
+        "leftT": "Botte piccola",
+        "left1": "Più vino tocca il legno",
+        "left2": "I cambiamenti sono più rapidi",
+        "rightT": "Botte grande",
+        "right1": "Raramente dà aromi di legno"
+      },
+      "vo": "Conta anche la misura. In una botte piccola, più vino è a contatto con il legno, quindi questi cambiamenti sono più rapidi. Le grandi botti di rovere raramente danno aromi di legno."
+    },
+    {
+      "kicker": "La via economica",
+      "title": "Trucioli <em>e doghe</em>",
+      "labels": {
+        "tank": "Vino in una vasca inerte",
+        "staves": "Trucioli o doghe: aroma di legno, costo minore"
+      },
+      "vo": "Per i vini meno costosi, trucioli o doghe di rovere vengono messi nel vino conservato in una vasca inerte. Danno aroma di legno a un costo molto più basso."
+    },
+    {
+      "kicker": "Ripasso",
+      "title": "Aromi, <em>ossigeno, velocità</em>",
+      "labels": {
+        "a": "Legno nuovo: aromi",
+        "b": "Legno vecchio: ossigeno",
+        "c": "Botte piccola: più veloce"
+      },
+      "vo": "Legno nuovo per gli aromi, legno vecchio per l’ossigeno, botti piccole per la velocità."
+    }
+  ],
+  "hashtags": [
+    "#wset",
+    "#wset2",
+    "#vino",
+    "#barrique",
+    "#legno",
+    "#botte",
+    "#vinificazione",
+    "#affinamento",
+    "#corsosommelier",
+    "#imparailvino",
+    "#cantina"
+  ],
+  "alt": "Reel animato su fondo crema con il badge “Vino · Livello 2” e voce narrante in italiano. Una botte disegnata: il legno nuovo dà aromi, quello vecchio soprattutto ossigeno. Tre passaggi: doghe di rovere, scaldate sulla fiamma e piegate, tostatura con spezie dolci e legno bruciato. Botte nuova: vaniglia, cocco, legno bruciato, spezie. Barre che calano dal primo al terzo uso. Botte e bicchiere di rosso: l’ossigeno ammorbidisce i tannini. Botte piccola contro grande botte. Vasca con trucioli o doghe. Ripasso. Sottotitoli uguali alla voce; musica originale."
+}

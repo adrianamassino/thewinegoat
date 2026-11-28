@@ -5,6 +5,25 @@
     "pm_alex"
   ],
   "speed": 1.05,
-  "respell": {},
-  "captionIntro": "Série em português do Brasil. Publique 2–3 aulas por dia nesta ordem."
+  "respell": {
+    "thewinegoat.com": "the wine goat ponto com"
+  },
+  "captionIntro": "Série em português do Brasil. Publique 2–3 aulas por dia nesta ordem.",
+  "closing": {
+    "kicker": "The Wine Goat",
+    "title": "Experimente <em>grátis</em>",
+    "vo": "Pratique grátis em thewinegoat.com.",
+    "line": "Pratique grátis em thewinegoat.com/pt-br",
+    "voStores": "Pratique grátis em thewinegoat.com, ou baixe o app na App Store e no Google Play.",
+    "lineStores": "Pratique grátis em thewinegoat.com/pt-br, ou baixe o app na App Store e no Google Play",
+    "url": "thewinegoat.com/pt-br",
+    "appStore": [
+      "Baixar na",
+      "App Store"
+    ],
+    "googlePlay": [
+      "DISPONÍVEL NO",
+      "Google Play"
+    ]
+  }
 }

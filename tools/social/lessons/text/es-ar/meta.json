@@ -4,6 +4,25 @@
     "piper:vits-piper-es_AR-daniela-high"
   ],
   "speed": 1.0,
-  "respell": {},
-  "captionIntro": "Serie en español rioplatense (Argentina). Publicá 2–3 lecciones por día en este orden."
+  "respell": {
+    "thewinegoat.com": "the wine goat punto com"
+  },
+  "captionIntro": "Serie en español rioplatense (Argentina). Publicá 2–3 lecciones por día en este orden.",
+  "closing": {
+    "kicker": "The Wine Goat",
+    "title": "Probalo <em>gratis</em>",
+    "vo": "Practicá gratis en thewinegoat.com.",
+    "line": "Practicá gratis en thewinegoat.com/es-ar",
+    "voStores": "Practicá gratis en thewinegoat.com, o bajate la app en App Store y Google Play.",
+    "lineStores": "Practicá gratis en thewinegoat.com/es-ar, o bajate la app en App Store y Google Play",
+    "url": "thewinegoat.com/es-ar",
+    "appStore": [
+      "Descargalo en el",
+      "App Store"
+    ],
+    "googlePlay": [
+      "DISPONIBLE EN",
+      "Google Play"
+    ]
+  }
 }

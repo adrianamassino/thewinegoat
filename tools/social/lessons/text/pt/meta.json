@@ -4,6 +4,25 @@
     "piper:vits-piper-pt_PT-tugao-medium"
   ],
   "speed": 1.0,
-  "respell": {},
-  "captionIntro": "Série em português europeu. Publique 2–3 lições por dia por esta ordem."
+  "respell": {
+    "thewinegoat.com": "the wine goat ponto com"
+  },
+  "captionIntro": "Série em português europeu. Publique 2–3 lições por dia por esta ordem.",
+  "closing": {
+    "kicker": "The Wine Goat",
+    "title": "Experimente <em>grátis</em>",
+    "vo": "Pratique grátis em thewinegoat.com.",
+    "line": "Pratique grátis em thewinegoat.com/pt",
+    "voStores": "Pratique grátis em thewinegoat.com, ou descarregue a app na App Store e no Google Play.",
+    "lineStores": "Pratique grátis em thewinegoat.com/pt, ou descarregue a app na App Store e no Google Play",
+    "url": "thewinegoat.com/pt",
+    "appStore": [
+      "Descarregar na",
+      "App Store"
+    ],
+    "googlePlay": [
+      "DISPONÍVEL NO",
+      "Google Play"
+    ]
+  }
 }
