@@ -40,6 +40,7 @@ def arg(name, default=None):
     return sys.argv[sys.argv.index(name) + 1] if name in sys.argv else default
 
 
+VERIF = re.compile(r'<p class="[ft]verif">.*?</p>(\n )?', re.S)   # trust line (tools/geo/sitewide.py): re-added in the page's language, never translated here
 FALLBACK = arg('--fallback', 'en')
 DATE = arg('--date', datetime.date.today().isoformat())
 SL = C.load_slugs()
@@ -120,6 +121,7 @@ def jobs_for(l, only=None):
             # (python3 tools/site_i18n/realign.py todo <group>), or pass --allow-english to rebuild anyway.
             d0 = open(base, encoding='utf8').read()
             d0 = re.sub(r'<!--(lvseries|gcta)-->.*?<!--/\1-->', '', d0, flags=re.S)
+            d0 = VERIF.sub('', d0)
             allseg = seg.segments(d0, region); new = [x['t'] for x in allseg if x['t'] not in M]
             if len(new) > max(20, len(allseg) // 10): print(f'  = {l}/{g}: published page kept, {len(new)} segment(s) of the English page are not translated yet (realign.py todo {g} {l})'); continue
         if l in C.NL.LANGS and '--allow-english' not in sys.argv:
@@ -127,6 +129,7 @@ def jobs_for(l, only=None):
             # (as it is now) must have its translation, else the page is not written (and stays out of hreflang/sitemaps)
             d0 = open(base, encoding='utf8').read()
             d0 = re.sub(r'<!--(lvseries|gcta)-->.*?<!--/\1-->', '', d0, flags=re.S)
+            d0 = VERIF.sub('', d0)
             if g == '_home': d0 = absolutize(d0)
             new = [x['t'] for x in seg.segments(d0, region) if x['t'] not in M and re.search(r'[A-Za-z]', x['t'])]
             if new: print(f'  = {l}/{g}: not published, {len(new)} segment(s) of the English page have no translation, e.g. {new[0][:70]!r}'); continue
@@ -208,6 +211,7 @@ def build_page(l, g, base, region, tr, lm, miss=None):
     doc = open(base, encoding='utf8').read()
     doc = re.sub(r'<!--lvseries-->.*?<!--/lvseries-->', '', doc, flags=re.S)   # language-specific: re-added by tools/lvseries.py in the sync step
     doc = re.sub(r'<!--gcta-->.*?<!--/gcta-->', '', doc, flags=re.S)   # conversion blocks: language-specific, re-added by tools/seo_tech/cta.py
+    doc = VERIF.sub('', doc)   # trust line: re-added in the page's language by tools/geo/sitewide.py (sync step)
     if g == '_home': doc = absolutize(doc)
     doc = seg.process(doc, tr, region, ld_post=ld_post(l, lm), data_post=data_post(l))
     # mobile table labels (data-l repeats the column heading, which is a translated segment; never counted as missing)
