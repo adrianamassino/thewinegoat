@@ -382,6 +382,8 @@ def main():
         os.system(f'{sys.executable} tools/seo_tech/cta.py --quiet')
     if os.path.exists('tools/seo_tech/internal_links.py'):  # links to another language → the page's own language; every home links its guides
         os.system(f'{sys.executable} tools/seo_tech/internal_links.py --quiet')
+    if os.path.exists('tools/site_i18n/script_fonts.py'):  # fonts for the scripts the brand fonts lack (vi lt lv et sr hi ka hy he dv), after every other pass
+        os.system(f'{sys.executable} tools/site_i18n/script_fonts.py --quiet')
     print(f'sync: {len(homes)} homes, {n} guide pages updated (hreflang/switcher); llms.txt: {nl} links')
     # LAST: sitemap index + one sitemap per language, from the pages as they now are (the only writer of the sitemaps)
     rc = os.system(f'{sys.executable} tools/seo_tech/sitemaps.py --quiet')   # refuses to write invalid sitemaps

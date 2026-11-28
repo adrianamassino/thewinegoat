@@ -53,7 +53,7 @@ Re-run `build.py` (no arguments) after `tools/seo2/build.py` / `expand.py`, whic
 If an English page changes, re-run `extract.py`: older translations keep building (the previous source is kept in `src/_old/`),
 but new English text stays in English until the file is updated against the new `src/<group>.json` (the build reports it).
 
-## Languages added later: sv da no fi ro hu is cs sk hr sl (tools/site_i18n/newlangs.py)
+## Languages added later: sv da no fi ro hu is cs sk hr sl (tools/site_i18n/newlangs.py), then 15 more (below)
 Folders `/sv/ /da/ /no/ /fi/ /ro/ /hu/ /is/ /cs/ /sk/ /hr/ /sl/`. Norwegian is Bokmål in `/no/`: `<html lang="nb">`, listed in
 every hreflang cluster as both `nb` and `no` (same URL). Register and neutral wording per language: `LANG_NOTES.json`.
 Localised slugs of all 68 pages already exist in the three slug files: never edit `slugs.json` for these languages.
@@ -82,6 +82,20 @@ python3 tools/site_i18n/build.py sv --check --group wset-level-2
 python3 tools/site_i18n/build.py sv                            # publish sv (home + guides + core/spirits when complete) and sync the site
 bash tools/seo_tech/check_site.sh                              # must print ALL CHECKS PASSED before any push
 ```
+### Second wave: vi id uk he bg sr mk lt lv et ka hy ms hi dv (tools/site_i18n/newlangs15.py)
+Same workflow, same group files and publishing rules as above (`python3 tools/site_i18n/build.py vi --check` …).
+- Folders `/vi/ /id/ /uk/ /he/ /bg/ /sr/ /mk/ /lt/ /lv/ /et/ /ka/ /hy/ /ms/ /hi/ /dv/`.
+- **Serbian** is written in **Latin script** (ekavian) in `/sr/`: `<html lang="sr-Latn">`, listed in every hreflang
+  cluster as `sr-Latn`, `sr` and `sr-ME` (same URL; Latin is what Serbian readers use online and what Montenegro reads).
+- **Hebrew and Dhivehi are right-to-left** (`dir="rtl"`, like Arabic). Write them as plain text: the page handles the
+  direction; Latin words (WSET, Pass, grape names) can stay inside the sentence as they are.
+- Slugs: localised in the Latin-script languages (vi id ms lt lv et sr), English under the folder for the others (as ru/ar).
+  They exist for all 68 pages: never edit the slug files for these languages.
+- Fonts: nothing to do. `script_fonts.py` (sync step) adds the fonts for letters/scripts the brand fonts lack.
+- Register, level naming, scripts for grape names: `LANG_NOTES.json` (read it before the first file of a language).
+- The FAQ answer "Which languages is it available in?" says the site is in that language but the **app interface is
+  not yet** (it is in 14 languages, which are named); the home quiz shows its questions in English (interface translated).
+
 Optional per-language translation memory (strings repeated across pages translated once): `tools/site_i18n/tm/tm.py`
 (`next / add / emit / stat`); `emit` writes the group files above. Romanian has a started memory in `tm/ro.json`.
 The home quiz shows English questions for these languages (its interface is translated in `assets/homequiz.js`).

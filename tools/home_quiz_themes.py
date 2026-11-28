@@ -10,10 +10,11 @@ Also run by tools/site_i18n/build.py (sync step), so the Thai/Turkish homes rebu
 Usage from repo root:  python3 tools/home_quiz_themes.py [--quiet] [home.html ...]   (default: the 19 homes)"""
 import os, re, sys
 
-V = 8
+V = 9
 TAG = f'<script src="/assets/homequiz.js?v={V}" defer></script>'
 HOMES = ['index.html'] + [f'{l}/index.html' for l in
-         'it fr es es-ar de nl pl pt pt-br ru el ja ko zh-hans zh-hant ar th tr sv da no fi ro hu is cs sk hr sl'.split()]
+         'it fr es es-ar de nl pl pt pt-br ru el ja ko zh-hans zh-hant ar th tr sv da no fi ro hu is cs sk hr sl'.split()
+          + 'vi id uk he bg sr mk lt lv et ka hy ms hi dv'.split()]
 OLD = re.compile(r'<script src="/assets/homequiz\.js(?:\?v=\d+)?" defer></script>\n?')
 
 

@@ -1,0 +1,16 @@
+Fonts in this folder
+
+fraunces-*.woff2, dmsans-*.woff2, cormorant-*.woff2
+  Fraunces, DM Sans, Cormorant Garamond: SIL Open Font License 1.1 (Google Fonts).
+
+Subsets for the scripts and letters the brand fonts lack (tools/site_i18n/make_script_fonts.py, used by
+tools/site_i18n/script_fonts.py on the pages of those languages only):
+  dmsans-ext-*.woff2   DM Sans, Latin Extended letters. SIL Open Font License 1.1. Copyright 2014 The DM Sans Project Authors.
+  serif-vi.woff2       Lora, Latin + Vietnamese. SIL Open Font License 1.1. Copyright 2011 The Lora Project Authors.
+  deva-*.woff2         Poppins, Devanagari. SIL Open Font License 1.1. Copyright 2020 The Poppins Project Authors.
+  geor-*.woff2, armn-*.woff2, hebr-*.woff2
+                       DejaVu Sans, Georgian / Armenian / Hebrew. Bitstream Vera Fonts licence (Copyright (c) 2003 by
+                       Bitstream, Inc.) and DejaVu changes in the public domain: https://dejavu-fonts.github.io/License.html
+  thaa-*.woff2         GNU FreeSerif, Thaana. GNU General Public License v3 with the font exception (unaltered portions
+                       of the font embedded in a document do not make the document GPL): https://www.gnu.org/software/freefont/
+The full SIL Open Font License text: https://openfontlicense.org

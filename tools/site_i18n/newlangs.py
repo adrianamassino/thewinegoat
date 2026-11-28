@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
-"""The 11 site languages added after the first 19 (Nordic, Finnish, Romanian, Hungarian, Central European):
-sv da no fi ro hu is cs sk hr sl. One place for their codes and the short interface strings that every builder
+"""The site languages added after the first 19: the 11 of the first wave (Nordic, Finnish, Romanian, Hungarian,
+Central European: sv da no fi ro hu is cs sk hr sl, below) and the 15 of the second wave (vi id uk he bg sr mk lt lv et
+ka hy ms hi dv: tools/site_i18n/newlangs15.py, appended to every table at the end of this file). One place for their codes and the short interface strings that every builder
 needs (language names, buttons, labels); the builders merge these into their own tables with `merge()`.
 
 Norwegian: the folder is /no/ (the country/macrolanguage code people recognise in a URL) and the content is Bokmål,
@@ -168,6 +169,17 @@ VERIFIED_SHORT = {
 }
 # "official" in these languages, for the banned-wording checks
 BANNED = r'officiel|offisiell|virallinen|virallis|hivatalos|opinber|oficiáln|oficiáln|službeni|služben|uradn'
+
+
+# the 15 languages of the second wave (tools/site_i18n/newlangs15.py): same tables, appended here so that every builder
+# that reads newlangs sees them (RTL: he, dv; Serbian in Latin script, lang sr-Latn, also listed as sr and sr-ME)
+import newlangs15 as _W
+LANGS += [l for l in _W.LANGS if l not in LANGS]
+HREF.update(_W.HREF); ALSO.update(_W.ALSO); RTL = set(_W.RTL)
+for _t in ('LNAME', 'OGLOC', 'START', 'UPDATED', 'LANGNAV', 'UI', 'MORE', 'GUIDEDIR', 'SCHOOL_LABEL', 'LV_HEAD', 'LV_N', 'ABOUT',
+           'PH_LABEL', 'PHOTO', 'PARTNER', 'CTA', 'VERIFIED', 'VERIFIED_SHORT'):
+    globals()[_t].update(getattr(_W, _t))
+BANNED = BANNED + '|' + _W.BANNED
 
 
 def merge(table, extra):

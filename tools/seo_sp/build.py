@@ -146,7 +146,7 @@ def page(key, l):
     rel = [(SL[k2][l], CONTENT[l][k2]['h1']) for k2 in KEYS if k2 != key]
     body += f'<section class="seosec rel"><h2>{e(U[2])}</h2><ul class="rel-l">' + ''.join(f'<li><a href="{h}">{e(t)}</a></li>' for h, t in rel) + '</ul></section>'
     crumbs = f'<li><a href="{HOME[l]}">{e(U[0])}</a></li>' + (f'<li><a href="{SL["hub"][l]}">{e(CONTENT[l]["hub"]["h1"])}</a></li>' if key != 'hub' else '') + f'<li aria-current="page">{e(C["h1"])}</li>'
-    dirattr = ' dir="rtl"' if l == 'ar' else ''
+    dirattr = ' dir="rtl"' if l == 'ar' or l in NL.RTL else ''   # ar, he, dv
     doc = f'''<!DOCTYPE html>
 <html lang="{HREF.get(l, l)}"{dirattr}>
 <head>
