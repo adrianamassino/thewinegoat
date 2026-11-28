@@ -1,0 +1,84 @@
+{
+  "title": "İklim bir şarabı nasıl şekillendirir",
+  "cover": {
+    "head": "Aynı üzüm, <em>iki iklim</em>",
+    "sub": "İklim bir şarabı nasıl şekillendirir"
+  },
+  "scenes": [
+    {
+      "kicker": "İklim",
+      "title": "Aynı üzüm, <em>iki iklim</em>",
+      "labels": {
+        "cool": "Serin iklim",
+        "warm": "Sıcak iklim"
+      },
+      "vo": "Aynı üzümü serin bir yere ve sıcak bir yere dikin, birbirinden çok farklı iki şarap elde edersiniz. Nedeni şu."
+    },
+    {
+      "kicker": "Olgunluk",
+      "title": "Her şey <em>üzümde başlar</em>",
+      "labels": {
+        "cool": "Daha serin: daha az şeker, daha çok asit",
+        "warm": "Daha sıcak: daha çok şeker, daha az asit"
+      },
+      "vo": "Üzümlerin ne kadar olgunlaşacağına iklim karar verir. Hava ne kadar serinse üzüm o kadar az şeker ve o kadar çok asit korur. Ne kadar sıcaksa o kadar çok şeker ve o kadar az asit olur."
+    },
+    {
+      "kicker": "Fermantasyon",
+      "title": "Şeker <em>alkole dönüşür</em>",
+      "labels": {
+        "sugar": "Üzümdeki şeker",
+        "yeast": "Maya onu alkole çevirir",
+        "full": "Sıcak: daha güçlü, dolgun şaraplar"
+      },
+      "vo": "Fermantasyon sırasında maya bu şekeri alkole çevirir. Bu yüzden sıcak iklim şarapları genelde daha güçlü ve daha dolgundur."
+    },
+    {
+      "kicker": "Aromalar",
+      "title": "Meyve <em>değişir</em>",
+      "labels": {
+        "leftT": "Serin iklim Chardonnay",
+        "left1": "Yeşil meyve: elma",
+        "left2": "Narenciye: limon",
+        "rightT": "Sıcak iklim Chardonnay",
+        "right1": "Çekirdekli meyve: şeftali",
+        "right2": "Tropikal: ananas"
+      },
+      "vo": "Meyve de değişir. Serin iklim Chardonnay’si yeşil elma ve limon kokar. Sıcak iklim Chardonnay’si şeftali ve ananas gösterir."
+    },
+    {
+      "kicker": "Damakta",
+      "title": "Farkı <em>hissedin</em>",
+      "labels": {
+        "cool": "Serin: yüksek asitlik",
+        "coolSub": "Hafif ile orta gövde",
+        "warm": "Sıcak: orta asitlik",
+        "warmSub": "Orta ile dolgun gövde"
+      },
+      "vo": "Damakta, serin iklim Chardonnay’sinin asitliği yüksek, gövdesi hafif ile orta arasıdır. Sıcak iklimdekinin asitliği orta, gövdesi orta ile dolgun arasıdır."
+    },
+    {
+      "kicker": "Özet",
+      "title": "Daha taze <em>ya da daha dolgun</em>",
+      "labels": {
+        "cool": "Serin: daha taze, daha hafif",
+        "warm": "Sıcak: daha olgun, daha dolgun"
+      },
+      "vo": "Serin demek daha taze ve daha hafif demek. Sıcak demek daha olgun ve daha dolgun demek. İklim sorularını thewinegoat.com’da ücretsiz çalışın."
+    }
+  ],
+  "hashtags": [
+    "#wset",
+    "#wset1",
+    "#şarap",
+    "#iklim",
+    "#chardonnay",
+    "#terroir",
+    "#şaraptadımı",
+    "#şarapeğitimi",
+    "#sommelier",
+    "#beyazşarap",
+    "#bağcılık"
+  ],
+  "alt": "Koyu yeşil arka planda “Şarap · Seviye 1” rozeti ve Türkçe seslendirmeli animasyonlu anlatım videosu. Serin iklim için bir bulut, sıcak iklim için bir güneş. Yeşil bir tane ve daha olgun altın bir tane: daha serin daha az şeker ve daha çok asit, daha sıcak tersi. Üç adım: şeker, mayanın onu alkole çevirmesi, sıcak iklim şaraplarının daha dolgun olması. İki sütun: serin Chardonnay elma ve limonla, sıcak olan şeftali ve ananasla. Damakta asitlik ve gövde karşılaştırması. Özet. Altyazılar seslendirmeyle aynı; özgün müzik."
+}
