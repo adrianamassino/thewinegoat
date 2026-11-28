@@ -30,6 +30,10 @@ Q = {
  'tasting': ['wine tasting', 'sommelier', 'wine and cheese', 'wine bar'],
  'spirits': ['whisky glass', 'whisky distillery', 'copper still distillery', 'cocktail bar', 'gin tonic', 'rum barrel', 'tequila agave', 'cognac glass'],
  'beer': ['craft beer glasses', 'brewery tanks', 'hops field', 'beer pint pub'],
+ 'barrels': ['oak wine barrels row', 'barrel room winery', 'cooper making barrel', 'wine barrel close up'],
+ 'winemaking': ['grape crushing winery', 'wine fermentation tank', 'wine press grapes', 'wine bottling line', 'cork stopper bottles'],
+ 'regions': ['Burgundy vineyard village', 'Rioja vineyard', 'Barolo Langhe hills', 'Alsace vineyard village', 'Loire valley chateau vineyard', 'Port wine Porto boats', 'Marlborough vineyard New Zealand', 'Barossa valley vineyard', 'Stellenbosch vineyard', 'Santorini vineyard'],
+ 'sake': ['sake bottles japan', 'sake brewery', 'rice field japan'],
 }
 def slug(s, n=60):
     s = unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode().lower()
