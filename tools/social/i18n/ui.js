@@ -31,9 +31,30 @@ const UI = {
   nl: { handle: '@thewinegoat.nl', swipe: 'Swipe', cta: 'Oefen gratis op thewinegoat.com', mistake: 'Fout', myth: 'Mythe', fact: 'Feit',
     weak: 'Zwak antwoord', strong: 'Sterk antwoord', photo: 'Foto', aOrB: 'A of B?', vote: 'Stem en tik voor het antwoord', answer: 'Het antwoord',
     watch: 'Bekijk', level: 'Level', course: { wine: 'Wijn', spirits: 'Spirits', sake: 'Sake', beer: 'Bier' } },
+  pt: { handle: '@thewinegoat.pt', swipe: 'Deslize', cta: 'Pratique grátis em thewinegoat.com', mistake: 'Erro', myth: 'Mito', fact: 'Facto',
+    weak: 'Resposta fraca', strong: 'Resposta forte', photo: 'Foto', aOrB: 'A ou B?', vote: 'Vote e toque para ver a resposta', answer: 'A resposta',
+    watch: 'Ver', level: 'Nível', course: { wine: 'Vinho', spirits: 'Destilados', sake: 'Saké', beer: 'Cerveja' } },
+  el: { handle: '@thewinegoat.gr', swipe: 'Σύρετε', cta: 'Εξασκηθείτε δωρεάν στο thewinegoat.com', mistake: 'Λάθος', myth: 'Μύθος', fact: 'Γεγονός',
+    weak: 'Αδύναμη απάντηση', strong: 'Δυνατή απάντηση', photo: 'Φωτογραφία', aOrB: 'Α ή Β;', vote: 'Ψηφίστε και πατήστε για την απάντηση', answer: 'Η απάντηση',
+    watch: 'Δείτε', level: 'Επίπεδο', course: { wine: 'Κρασί', spirits: 'Αποστάγματα', sake: 'Σάκε', beer: 'Μπίρα' } },
+  tr: { handle: '@thewinegoat.tr', swipe: 'Kaydır', cta: 'thewinegoat.com’da ücretsiz çalış', mistake: 'Hata', myth: 'Efsane', fact: 'Gerçek',
+    weak: 'Zayıf cevap', strong: 'Güçlü cevap', photo: 'Fotoğraf', aOrB: 'A mı B mi?', vote: 'Oy ver, cevap için dokun', answer: 'Cevap',
+    watch: 'İzle', level: 'Seviye', course: { wine: 'Şarap', spirits: 'Distile içkiler', sake: 'Sake', beer: 'Bira' } },
+  ja: { handle: '@thewinegoat.jp', swipe: 'スワイプ', cta: 'thewinegoat.comで無料で練習', mistake: 'ミス', myth: '誤解', fact: '事実',
+    weak: '弱い答え', strong: '強い答え', photo: '写真', aOrB: 'AかBか?', vote: '投票してタップで答え', answer: '答え',
+    watch: '見る', level: 'レベル', course: { wine: 'ワイン', spirits: 'スピリッツ', sake: '日本酒', beer: 'ビール' } },
+  ko: { handle: '@thewinegoat.kr', swipe: '넘겨보기', cta: 'thewinegoat.com에서 무료로 연습하세요', mistake: '실수', myth: '오해', fact: '사실',
+    weak: '약한 답', strong: '좋은 답', photo: '사진', aOrB: 'A 아니면 B?', vote: '투표하고 탭해서 정답 확인', answer: '정답',
+    watch: '보기', level: '레벨', course: { wine: '와인', spirits: '증류주', sake: '사케', beer: '맥주' } },
+  'zh-hant': { handle: '@thewinegoat.tw', swipe: '滑動', cta: '到 thewinegoat.com 免費練習', mistake: '錯誤', myth: '迷思', fact: '事實',
+    weak: '較弱的答案', strong: '較好的答案', photo: '照片', aOrB: 'A 還是 B?', vote: '投票後點一下看答案', answer: '答案',
+    watch: '觀看', level: '級', badge: (c, l) => `${({ wine: '葡萄酒', spirits: '烈酒', sake: '清酒', beer: '啤酒' })[c]} · 第 ${l} 級`, course: { wine: '葡萄酒', spirits: '烈酒', sake: '清酒', beer: '啤酒' } },
+  th: { handle: '@thewinegoat.th', swipe: 'ปัดดู', cta: 'ฝึกฟรีที่ thewinegoat.com', mistake: 'ข้อผิดพลาด', myth: 'ความเชื่อผิด', fact: 'ความจริง',
+    weak: 'คำตอบที่อ่อน', strong: 'คำตอบที่ดี', photo: 'ภาพ', aOrB: 'A หรือ B?', vote: 'โหวตแล้วแตะดูคำตอบ', answer: 'คำตอบ',
+    watch: 'ดู', level: 'ระดับ', course: { wine: 'ไวน์', spirits: 'สุรากลั่น', sake: 'สาเก', beer: 'เบียร์' } },
 };
 // html lang attribute (hyphenation, quotes) and the site path of each language (README bio link)
-const HTML_LANG = { it: 'it', fr: 'fr', de: 'de', ru: 'ru', pl: 'pl', es: 'es', 'es-ar': 'es-AR', 'pt-br': 'pt-BR', nl: 'nl' };
+const HTML_LANG = { it: 'it', fr: 'fr', de: 'de', ru: 'ru', pl: 'pl', es: 'es', 'es-ar': 'es-AR', 'pt-br': 'pt-BR', nl: 'nl', pt: 'pt-PT', el: 'el', tr: 'tr', ja: 'ja', ko: 'ko', 'zh-hant': 'zh-Hant', th: 'th' };
 
 module.exports = function ui(lang) {
   const t = UI[lang];

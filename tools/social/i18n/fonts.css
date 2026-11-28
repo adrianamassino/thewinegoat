@@ -6,20 +6,20 @@
 @font-face{font-family:"Fraunces";font-weight:600;font-style:normal;src:url(../fonts/i18n/fraunces-600.woff2) format("woff2")}
 @font-face{font-family:"Fraunces";font-weight:600;font-style:italic;src:url(../fonts/i18n/fraunces-600i.woff2) format("woff2")}
 @font-face{font-family:"Fraunces";font-weight:800;font-style:normal;src:url(../fonts/i18n/fraunces-800.woff2) format("woff2")}
-@font-face{font-family:"Fraunces";font-weight:600;font-style:normal;src:url(../fonts/i18n/literata-600.woff2) format("woff2");unicode-range:U+0400-04FF,U+2190-2199}
-@font-face{font-family:"Fraunces";font-weight:600;font-style:italic;src:url(../fonts/i18n/literata-600i.woff2) format("woff2");unicode-range:U+0400-04FF,U+2190-2199}
-@font-face{font-family:"Fraunces";font-weight:800;font-style:normal;src:url(../fonts/i18n/literata-800.woff2) format("woff2");unicode-range:U+0400-04FF,U+2190-2199}
-@font-face{font-family:"Fraunces";font-weight:800;font-style:italic;src:url(../fonts/i18n/literata-600i.woff2) format("woff2");unicode-range:U+0400-04FF,U+2190-2199}
+@font-face{font-family:"Fraunces";font-weight:600;font-style:normal;src:url(../fonts/i18n/literata-600.woff2) format("woff2");unicode-range:U+0370-03FF,U+1F00-1FFF,U+0400-04FF,U+2190-2199}
+@font-face{font-family:"Fraunces";font-weight:600;font-style:italic;src:url(../fonts/i18n/literata-600i.woff2) format("woff2");unicode-range:U+0370-03FF,U+1F00-1FFF,U+0400-04FF,U+2190-2199}
+@font-face{font-family:"Fraunces";font-weight:800;font-style:normal;src:url(../fonts/i18n/literata-800.woff2) format("woff2");unicode-range:U+0370-03FF,U+1F00-1FFF,U+0400-04FF,U+2190-2199}
+@font-face{font-family:"Fraunces";font-weight:800;font-style:italic;src:url(../fonts/i18n/literata-600i.woff2) format("woff2");unicode-range:U+0370-03FF,U+1F00-1FFF,U+0400-04FF,U+2190-2199}
 @font-face{font-family:"DM Sans";font-weight:400;src:url(../fonts/i18n/dmsans-400.woff2) format("woff2")}
 @font-face{font-family:"DM Sans";font-weight:500;src:url(../fonts/i18n/dmsans-500.woff2) format("woff2")}
 @font-face{font-family:"DM Sans";font-weight:600;src:url(../fonts/i18n/dmsans-700.woff2) format("woff2")}
 @font-face{font-family:"DM Sans";font-weight:700;src:url(../fonts/i18n/dmsans-700.woff2) format("woff2")}
 @font-face{font-family:"DM Sans";font-weight:800;src:url(../fonts/i18n/dmsans-800.woff2) format("woff2")}
-@font-face{font-family:"DM Sans";font-weight:400;src:url(../fonts/i18n/manrope-400.woff2) format("woff2");unicode-range:U+0400-04FF}
-@font-face{font-family:"DM Sans";font-weight:500;src:url(../fonts/i18n/manrope-500.woff2) format("woff2");unicode-range:U+0400-04FF}
-@font-face{font-family:"DM Sans";font-weight:600;src:url(../fonts/i18n/manrope-700.woff2) format("woff2");unicode-range:U+0400-04FF}
-@font-face{font-family:"DM Sans";font-weight:700;src:url(../fonts/i18n/manrope-700.woff2) format("woff2");unicode-range:U+0400-04FF}
-@font-face{font-family:"DM Sans";font-weight:800;src:url(../fonts/i18n/manrope-800.woff2) format("woff2");unicode-range:U+0400-04FF}
+@font-face{font-family:"DM Sans";font-weight:400;src:url(../fonts/i18n/manrope-400.woff2) format("woff2");unicode-range:U+0370-03FF,U+1F00-1FFF,U+0400-04FF}
+@font-face{font-family:"DM Sans";font-weight:500;src:url(../fonts/i18n/manrope-500.woff2) format("woff2");unicode-range:U+0370-03FF,U+1F00-1FFF,U+0400-04FF}
+@font-face{font-family:"DM Sans";font-weight:600;src:url(../fonts/i18n/manrope-700.woff2) format("woff2");unicode-range:U+0370-03FF,U+1F00-1FFF,U+0400-04FF}
+@font-face{font-family:"DM Sans";font-weight:700;src:url(../fonts/i18n/manrope-700.woff2) format("woff2");unicode-range:U+0370-03FF,U+1F00-1FFF,U+0400-04FF}
+@font-face{font-family:"DM Sans";font-weight:800;src:url(../fonts/i18n/manrope-800.woff2) format("woff2");unicode-range:U+0370-03FF,U+1F00-1FFF,U+0400-04FF}
 @font-face{font-family:"TWG Condensed";font-weight:800;src:url(../fonts/i18n/robotocondensed-800.woff2) format("woff2")}
 @font-face{font-family:"TWG Condensed";font-weight:700;src:url(../fonts/i18n/robotocondensed-700.woff2) format("woff2")}
 /* hyphenation off (titles are balanced, not hyphenated); keep long words from overflowing narrow cards */
@@ -29,3 +29,26 @@
 .acts span{line-height:1.15}
 /* long CTAs wrap on the left instead of running under the art/goat on the right of the last slide */
 .cta-line{max-width:620px;border-radius:44px;text-wrap:balance}
+
+/* Thai: Noto Serif Thai for the serif family, Noto Sans Thai for the sans and condensed families (unicode-range) */
+@font-face{font-family:"Fraunces";font-weight:600;font-style:normal;src:url(../fonts/i18n/notoserifthai-600.woff2) format("woff2");unicode-range:U+0E00-0E7F}
+@font-face{font-family:"Fraunces";font-weight:600;font-style:italic;src:url(../fonts/i18n/notoserifthai-600.woff2) format("woff2");unicode-range:U+0E00-0E7F}
+@font-face{font-family:"Fraunces";font-weight:800;src:url(../fonts/i18n/notoserifthai-800.woff2) format("woff2");unicode-range:U+0E00-0E7F}
+@font-face{font-family:"DM Sans";font-weight:400;src:url(../fonts/i18n/notosansthai-500.woff2) format("woff2");unicode-range:U+0E00-0E7F}
+@font-face{font-family:"DM Sans";font-weight:500;src:url(../fonts/i18n/notosansthai-500.woff2) format("woff2");unicode-range:U+0E00-0E7F}
+@font-face{font-family:"DM Sans";font-weight:600;src:url(../fonts/i18n/notosansthai-700.woff2) format("woff2");unicode-range:U+0E00-0E7F}
+@font-face{font-family:"DM Sans";font-weight:700;src:url(../fonts/i18n/notosansthai-700.woff2) format("woff2");unicode-range:U+0E00-0E7F}
+@font-face{font-family:"DM Sans";font-weight:800;src:url(../fonts/i18n/notosansthai-800.woff2) format("woff2");unicode-range:U+0E00-0E7F}
+@font-face{font-family:"TWG Condensed";font-weight:800;src:url(../fonts/i18n/notosansthai-800.woff2) format("woff2");unicode-range:U+0E00-0E7F}
+@font-face{font-family:"TWG Condensed";font-weight:700;src:url(../fonts/i18n/notosansthai-700.woff2) format("woff2");unicode-range:U+0E00-0E7F}
+/* CJK: the system Noto Serif CJK / Noto Sans CJK (fonts-noto-cjk), chosen per language so Han characters take the
+   Japanese, Traditional Chinese or Korean glyph forms. Latin stays Fraunces / DM Sans (first in the list). */
+html:lang(ja){--serif:"Fraunces","Noto Serif CJK JP",serif;--sans:"DM Sans","Noto Sans CJK JP",sans-serif}
+html:lang(zh-Hant){--serif:"Fraunces","Noto Serif CJK TC",serif;--sans:"DM Sans","Noto Sans CJK TC",sans-serif}
+html:lang(ko){--serif:"Fraunces","Noto Serif CJK KR",serif;--sans:"DM Sans","Noto Sans CJK KR",sans-serif}
+html:lang(ja) .tl-head,html:lang(ja) .tl-arc text{font-family:"TWG Condensed","Noto Sans CJK JP",sans-serif}
+html:lang(zh-Hant) .tl-head,html:lang(zh-Hant) .tl-arc text{font-family:"TWG Condensed","Noto Sans CJK TC",sans-serif}
+html:lang(ko) .tl-head,html:lang(ko) .tl-arc text{font-family:"TWG Condensed","Noto Sans CJK KR",sans-serif}
+html:lang(ja) body{word-break:auto-phrase}
+html:lang(ko) body{word-break:keep-all}
+html:lang(ja) em,html:lang(zh-Hant) em,html:lang(ko) em,html:lang(th) em{font-style:normal !important}

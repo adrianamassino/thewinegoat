@@ -38,6 +38,13 @@ VOICES = {
     'ru': ('piper', 'ru_RU-irina-medium', None, 1.0),
     'pl': ('piper', 'pl_PL-gosia-medium', None, 1.0),
     'nl': ('piper', 'nl_NL-pim-medium', None, 1.0),
+    'pt': ('piper', 'pt_PT-tugao-medium', None, 1.0),        # European Portuguese
+    'el': ('piper', 'el_GR-rapunzelina-low', None, 1.0),     # only Greek Piper voice (low quality tier)
+    'tr': ('piper', 'tr_TR-fahrettin-medium', None, 1.0),
+    'ja': ('kokoro-g2p', 'jf_alpha', 'ja', 1.0),             # Kokoro + misaki Japanese G2P (pip install "misaki[ja,zh]")
+    'zh-hant': ('kokoro-g2p', 'zf_xiaoxiao', 'zh', 1.0),     # Kokoro + misaki Mandarin G2P (reads Traditional characters)
+    'ko': ('vits', 'vits-mimic3-ko_KO-kss_low/ko_KO-kss_low.onnx', 'espeak', 1.0),  # Mimic 3 KSS (sherpa-onnx release)
+    'th': ('vits', 'vits-mms-tha/model.onnx', None, 1.0),    # Meta MMS Thai (sherpa-onnx release, character input)
 }
 LEAD = 0.25  # voice starts this long after the scene starts (the title punches in first)
 
@@ -53,6 +60,28 @@ def engine(lang):
         def say(text):
             a, sr = k.create(text, voice=voice, speed=speed, lang=elang)
             return np.asarray(a, dtype=np.float32), sr
+    elif kind == 'kokoro-g2p':
+        from kokoro_onnx import Kokoro
+        from misaki import ja, zh
+        k = Kokoro(os.path.join(MODELS, 'kokoro.onnx'), os.path.join(MODELS, 'voices.bin'))
+        g2p = ja.JAG2P() if elang == 'ja' else zh.ZHG2P()
+        def say(text):
+            r = g2p(text)
+            a, sr = k.create(r[0] if isinstance(r, tuple) else r, voice=voice, speed=speed, is_phonemes=True)
+            return np.asarray(a, dtype=np.float32), sr
+    elif kind == 'vits':
+        import sherpa_onnx
+        mp = os.path.join(MODELS, voice); d = os.path.dirname(mp)
+        cfg = sherpa_onnx.OfflineTtsConfig(model=sherpa_onnx.OfflineTtsModelConfig(
+            vits=sherpa_onnx.OfflineTtsVitsModelConfig(model=mp, tokens=os.path.join(d, 'tokens.txt'),
+                                                       data_dir=os.path.join(d, 'espeak-ng-data') if elang == 'espeak' else '', length_scale=1.0 / speed),
+            num_threads=4), max_num_sentences=1)
+        t = sherpa_onnx.OfflineTts(cfg)
+        def say(text):
+            if lang == 'th':  # MMS Thai knows SARA AM only decomposed (NIKHAHIT + SARA AA)
+                text = text.replace('\u0e33', '\u0e4d\u0e32')
+            g = t.generate(text, sid=0, speed=1.0)
+            return np.asarray(g.samples, dtype=np.float32), g.sample_rate
     else:
         import sherpa_onnx
         d = os.path.join(MODELS, f'vits-piper-{voice}')
