@@ -142,7 +142,13 @@ def apply(doc, lang):
     doc2 = BLOCK.sub('', doc)
     if lang not in L or '</head>' not in doc2: return doc2
     css = ''.join(L[lang][0]) + overrides(doc2, lang)
-    return doc2.replace('</head>', f'<style id="twg-sfonts">{css}</style></head>', 1)
+    block = f'<style id="twg-sfonts">{css}</style>'
+    # right after the stylesheet that declares the brand fonts: the extra faces must come after those @font-face rules,
+    # and a fixed place keeps this pass and the others that append their own <style> before </head> idempotent
+    head = doc2[:doc2.find('</head>')]
+    for m in re.finditer(r'<style\b[^>]*>.*?</style>', head, re.S):
+        if '@font-face' in m.group(0): return doc2[:m.end()] + block + doc2[m.end():]
+    return doc2.replace('</head>', block + '</head>', 1)
 
 
 def main():
