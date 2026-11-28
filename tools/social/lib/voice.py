@@ -19,7 +19,10 @@ Voices: one string per reel, three forms:
   bf_emma / af_heart / bm_george ...      Kokoro voice; language from the prefix (a=en-us, b=en-gb, e=es, f=fr-fr, i=it,
                                           p=pt-br, j=ja, z=cmn/zh, h=hi)
   kokoro:<voice>:<lang>                   Kokoro with an explicit espeak language code (e.g. kokoro:ff_siwis:fr-fr)
-  piper:<model dir>[:<speaker id>]        sherpa-onnx VITS/Piper model in $TWG_TTS_DIR (e.g. piper:vits-piper-de_DE-thorsten-high)
+  piper:<model dir>[:<speaker id>]        sherpa-onnx VITS/Piper model in $TWG_TTS_DIR (e.g. piper:vits-piper-de_DE-thorsten-high);
+                                          also Mimic 3 / MMS VITS dirs (no espeak-ng-data: character input, e.g. vits-mms-tha)
+  g2p:<kokoro voice>:<ja|zh>              Kokoro fed with misaki G2P phonemes (Japanese / Mandarin incl. Traditional characters),
+                                          much better than espeak for ja/zh (pip install "misaki[ja,zh]")
 Model files live OUTSIDE the repo (default /home/claude/tts-models, or $TWG_TTS_DIR). See tools/social/LOCALIZE.md.
 Pronunciation: for English voices SAY maps on-screen words to respellings for the TTS only (captions keep the real
 spelling); any language can pass its own "respell" map in the job (from the language's meta.json).
@@ -47,6 +50,9 @@ def parse_voice(v):
     if v.startswith('piper:'):
         parts = v.split(':')
         return 'piper', parts[1], int(parts[2]) if len(parts) > 2 else 0
+    if v.startswith('g2p:'):
+        parts = v.split(':')
+        return 'g2p', parts[1], parts[2]
     if v.startswith('kokoro:'):
         parts = v.split(':')
         return 'kokoro', parts[1], parts[2] if len(parts) > 2 else KOKORO_LANG[parts[1][0]]
@@ -118,7 +124,7 @@ def _piper(name):
         model = [f for f in glob.glob(os.path.join(d, '*.onnx'))][0]
         cfg = sherpa_onnx.OfflineTtsConfig(model=sherpa_onnx.OfflineTtsModelConfig(
             vits=sherpa_onnx.OfflineTtsVitsModelConfig(model=model, tokens=os.path.join(d, 'tokens.txt'),
-                                                       data_dir=os.path.join(d, 'espeak-ng-data')),
+                                                       data_dir=os.path.join(d, 'espeak-ng-data') if os.path.isdir(os.path.join(d, 'espeak-ng-data')) else ''),
             num_threads=2, provider='cpu'), max_num_sentences=1)
         _engines[key] = sherpa_onnx.OfflineTts(cfg)
     return _engines[key]
@@ -129,6 +135,15 @@ def tts(spoken, voice, speed):
     if eng == 'kokoro':
         a, sr = _kokoro().create(spoken, voice=name, speed=speed, lang=extra)
         return np.asarray(a, dtype=np.float32), sr
+    if eng == 'g2p':
+        if 'g2p:' + extra not in _engines:
+            from misaki import ja, zh
+            _engines['g2p:' + extra] = ja.JAG2P() if extra == 'ja' else zh.ZHG2P()
+        r = _engines['g2p:' + extra](spoken)
+        a, sr = _kokoro().create(r[0] if isinstance(r, tuple) else r, voice=name, speed=speed, is_phonemes=True)
+        return np.asarray(a, dtype=np.float32), sr
+    if 'mms-tha' in name:  # MMS Thai only knows SARA AM decomposed (NIKHAHIT + SARA AA)
+        spoken = spoken.replace('\u0e33', '\u0e4d\u0e32')
     out = _piper(name).generate(spoken, sid=extra, speed=speed)
     return np.asarray(out.samples, dtype=np.float32), out.sample_rate
 
@@ -140,7 +155,7 @@ def synth(jobs_path, out_path):
     for j in jobs:
         v = j.get('voice', 'bf_emma')
         eng, name, extra = parse_voice(v)
-        lang = extra if eng == 'kokoro' else name
+        lang = extra if eng in ('kokoro', 'g2p') else name
         spoken = j.get('spoken') or say(j['text'], lang, j.get('respell'))
         h = hashlib.sha1(f"{spoken}|{v}|{j.get('speed', 1.05)}".encode()).hexdigest()[:16]
         wav = os.path.join(CACHE, h + '.wav')
