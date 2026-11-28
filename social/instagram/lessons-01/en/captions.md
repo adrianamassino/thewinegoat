@@ -5,7 +5,7 @@ English master set. Post 2–3 lessons a day in this order. Each caption already
 Rules for every voice reel: explanatory mini-lesson (no multiple choice, no A/B/C, no guess/rank/match), a matching visual for every step at the moment it is said, mostly wine, captions = full voiceover text + "Practise free on thewinegoat.com" + credits + hashtags (≤ 2,200 characters). See tools/social/README.md.
 
 ## 1 · Why red wine is red
-Files: `reels/lesson-wine-skins-colour-tannin.mp4` + `reels/lesson-wine-skins-colour-tannin_cover.png` · Wine · Level 1 · 60.3 s · 8.59 MB · -15 LUFS, true peak -1.7 dBTP
+Files: `reels/lesson-wine-skins-colour-tannin.mp4` + `reels/lesson-wine-skins-colour-tannin_cover.png` · Wine · Level 1 · 60.3 s · 8.58 MB · -15 LUFS, true peak -1.7 dBTP
 **Music:** ukulele · **Voice:** bf_emma · caption 1231/2200 characters
 
 **Caption** (copy as is: full voiceover text, credits, hashtags, closing CTA line)
