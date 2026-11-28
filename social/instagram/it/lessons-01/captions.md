@@ -5,10 +5,10 @@ Set italiano. Pubblica 2–3 lezioni al giorno in questo ordine.
 Rules for every voice reel: explanatory mini-lesson (no multiple choice, no A/B/C, no guess/rank/match), a matching visual for every step at the moment it is said, mostly wine, captions = full voiceover text + "Practise free on thewinegoat.com" + credits + hashtags (≤ 2,200 characters). See tools/social/README.md.
 
 ## 1 · Perché il vino rosso è rosso
-Files: `reels/lesson-wine-skins-colour-tannin.mp4` + `reels/lesson-wine-skins-colour-tannin_cover.png` · Vino · Livello 1 · 69.4 s · 8.59 MB · -14.9 LUFS, true peak -1.8 dBTP
-**Music:** ukulele · **Voice:** if_sara · caption 1363/2200 characters
+Files: `reels/lesson-wine-skins-colour-tannin.mp4` + `reels/lesson-wine-skins-colour-tannin_cover.png` · Vino · Livello 1 · 68.9 s · 8.57 MB · -14.9 LUFS, true peak -1.7 dBTP
+**Music:** ukulele · **Voice:** if_sara · caption 1299/2200 characters
 
-**Caption** (copy as is: full voiceover text, CTA, credits, hashtags)
+**Caption** (copy as is: full voiceover text, credits, hashtags, closing CTA line)
 ```
 VINO · LIVELLO 1
 Perché il vino rosso è rosso
@@ -25,11 +25,11 @@ Il rosato comincia allo stesso modo, ma il contatto con le bucce è breve: solo 
 
 Per il vino bianco, le uve vengono pigiate e pressate prima, così fermenta solo il mosto. Ecco perché i bianchi sono pallidi e senza un tannino significativo. Si può persino fare un bianco da uve nere, se le bucce vengono tolte subito.
 
-Bianco: pressato prima di fermentare. Rosato: qualche ora sulle bucce. Rosso: fermentato con le bucce. Allenati gratis sulle domande di vinificazione su thewinegoat.com.
-
-Allenati gratis su thewinegoat.com
+Bianco: pressato prima di fermentare. Rosato: qualche ora sulle bucce. Rosso: fermentato con le bucce.
 
 #wset #wset1 #vino #vinorosso #vinorosato #vinobianco #vinificazione #tannino #corsosommelier #imparailvino #sommelier
+
+Allenati gratis su thewinegoat.com/it
 ```
 
 **Alt text**
