@@ -43,7 +43,9 @@ const FFMPEG = fs.existsSync('/usr/local/bin/ffmpeg') ? '/usr/local/bin/ffmpeg' 
 
 const LANG = (args.find((a) => a.startsWith('--lang=')) || '').slice(7);
 if (LANG) R.setLang(require('./i18n/ui.js')(LANG));
-const batch = LANG ? require('./i18n/load.js')(batchName, LANG) : require(`./batches/${batchName}.js`);
+// lessons-NN: data-driven lesson reels; the same batch file builds any language from tools/social/lessons/text/<lang>/
+const batch = batchName.startsWith('lessons-') ? require(`./batches/${batchName}.js`)(LANG || 'en')
+  : LANG ? require('./i18n/load.js')(batchName, LANG) : require(`./batches/${batchName}.js`);
 const OUT = process.env.SOCIAL_OUT ? path.resolve(process.env.SOCIAL_OUT) : path.join(R.ROOT, batch.out);
 const TMP = fs.mkdtempSync(path.join(os.tmpdir(), 'twg-social-'));
 const warnings = [];
@@ -139,7 +141,8 @@ async function buildStories(browser) {
 
 const DEFAULT_VOICE = process.env.TWG_VOICE || batch.voice || 'bf_emma';
 const voiceOf = (reel) => reel.voice || DEFAULT_VOICE;
-const splitSentences = (t) => String(t).replace(/\s+/g, ' ').trim().split(/(?<=[.!?…])\s+(?=[A-Z0-9“"‘'(])/).filter(Boolean);
+// sentence split shared with batches/lessons-*.js: after . ! ? … followed by a space, or after 。！？ (CJK)
+const splitSentences = (t) => String(t).replace(/\s+/g, ' ').trim().split(/(?<=[.!?…])\s+|(?<=[。！？])\s*/).filter(Boolean);
 const report = {}; // per reel: style, voice, duration, size, mix numbers
 
 // Voiceover plan: synthesise every sentence (cached), then time the scenes to the voice.
@@ -147,7 +150,7 @@ function planVoice(reel) {
   if (reel._planned) return;
   const voice = voiceOf(reel);
   const jobs = [];
-  reel.scenes.forEach((s, i) => splitSentences(s.vo || '').forEach((t, j) => jobs.push({ id: `${i}.${j}`, text: t, voice, speed: reel.speed || batch.speed || 1.08 })));
+  reel.scenes.forEach((s, i) => splitSentences(s.vo || '').forEach((t, j) => jobs.push({ id: `${i}.${j}`, text: t, voice, speed: reel.speed || batch.speed || 1.08, respell: reel.respell || {} })));
   const jf = path.join(TMP, `${reel.id}-jobs.json`), of = path.join(TMP, `${reel.id}-vo.json`);
   fs.writeFileSync(jf, JSON.stringify(jobs));
   execFileSync('python3', [path.join(__dirname, 'lib', 'voice.py'), 'synth', jf, of], { stdio: ['ignore', 'ignore', 'inherit'] });
@@ -194,7 +197,7 @@ async function openReel(browser, reel) {
   for (const s of reel.scenes) if (s.goat && R.FORBIDDEN_GOATS.includes(s.goat.src)) throw new Error('logo goat used in reel ' + reel.id);
   if (batch.v2) for (const s of reel.scenes) if (s.goat && reel.course !== 'wine' && !R.NEUTRAL_GOATS.includes(s.goat.src)) throw new Error(`wine goat on ${reel.course} reel ${reel.id}`);
   const tpl = fs.readFileSync(path.join(__dirname, 'templates', batch.reelTemplate || 'reel.html'), 'utf8');
-  const { clips, ...rest } = reel;
+  const { clips, respell, ...rest } = reel;
   const data = batch.v2 ? { ...rest, badge: R.badgeText(reel), bgc: R.bgClass(reel) } : rest;
   const html = safeOverlay(tpl.replace('<html lang="en">', `<html lang="${R.UI.lang}">`).replace('<!--BASE-->', `<base href="file://${R.ROOT}/">${R.UI.head}<script>window.REEL=${JSON.stringify(data)};</script>`));
   const page = await open(browser, html, 1080, 1920);
