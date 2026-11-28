@@ -211,6 +211,7 @@ def build_page(l, g, base, region, tr, lm, miss=None):
     doc = open(base, encoding='utf8').read()
     doc = re.sub(r'<!--lvseries-->.*?<!--/lvseries-->', '', doc, flags=re.S)   # language-specific: re-added by tools/lvseries.py in the sync step
     doc = re.sub(r'<!--gcta-->.*?<!--/gcta-->', '', doc, flags=re.S)   # conversion blocks: language-specific, re-added by tools/seo_tech/cta.py
+    doc = re.sub(r'<!--fguides-->.*?<!--/fguides-->', '', doc, flags=re.S)   # footer guide directory: language-specific, re-added by tools/seo_tech/internal_links.py
     doc = VERIF.sub('', doc)   # trust line: re-added in the page's language by tools/geo/sitewide.py (sync step)
     if g == '_home': doc = absolutize(doc)
     doc = seg.process(doc, tr, region, ld_post=ld_post(l, lm), data_post=data_post(l))

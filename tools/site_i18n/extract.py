@@ -31,6 +31,7 @@ def extract(g, url):
     doc = open(src, encoding='utf8').read()
     doc = re.sub(r'<!--lvseries-->.*?<!--/lvseries-->', '', doc, flags=re.S)   # added per language by tools/lvseries.py, never translated
     doc = re.sub(r'<!--gcta-->.*?<!--/gcta-->', '', doc, flags=re.S)   # conversion blocks: language-specific, re-added by tools/seo_tech/cta.py
+    doc = re.sub(r'<!--fguides-->.*?<!--/fguides-->', '', doc, flags=re.S)   # footer guide directory: language-specific, re-added by tools/seo_tech/internal_links.py
     doc = re.sub(r'<p class="[ft]verif">.*?</p>(\n )?', '', doc, flags=re.S)   # trust line: added per language by tools/geo/sitewide.py
     segs = seg.segments(doc, region)
     for s in segs:

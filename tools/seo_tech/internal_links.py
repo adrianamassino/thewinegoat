@@ -26,7 +26,11 @@ pages themselves carry, and the pages come from the built site (same inventory a
 5. Meta descriptions of regional versions (es-ar) from tools/seo_tech/regional_meta.json (the builders copy them
    from the base language otherwise).
 4. Regional hreflang codes follow one policy on every page (see hreflang_regions): es-UY → the Argentine page,
-   redundant country codes removed."""
+   redundant country codes removed.
+6. Every guide gets the complete "All WSET guides" directory of its language in its footer (<!--fguides--> … <!--/fguides-->,
+   see footer_guides): every guide links to every other guide of the same language, so every link has its backlink.
+   Grouped (Level 1, 2, 3, Level 3 by region, Diploma, Spirits, practice questions, mock exams, study guides, more);
+   link text = the target's <h1> without its subtitle; labels from T. Inside the footer = page chrome: no lastmod change."""
 import html, json, os, re, sys
 from collections import Counter, OrderedDict
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -257,6 +261,92 @@ def guide_list(S, locale):
     return S.html[home]
 
 
+# ---------------------------------------------------------------- "All WSET guides" directory at the bottom of every guide
+# Every guide of a language links to every other guide of the same language, from its footer (<!--fguides--> … <!--/fguides-->,
+# inside <footer class="foot">, rebuilt on every run; styles: .fguides in assets/seo.css). The block is the same on all the
+# guides of a language (the current page is plain text with aria-current), so every link has its backlink by construction.
+# Guides = the indexable pages of the language that have the guide footer (class="foot"), except the home (it has its own
+# directory in <main>, above), About and photo credits. Links only within the language, never to noindex pages.
+# It sits inside <footer>, which is page chrome for the sitemap lastmod fingerprint (tools/seo_tech/sitemaps.py CHROME), so it
+# moves no date; commit it with "[seo-meta]" in the subject so the JSON-LD dateModified (tools/geo/sitewide.py) does not move either.
+F0, F1 = '<!--fguides-->', '<!--/fguides-->'
+FRX = re.compile(re.escape(F0) + '.*?' + re.escape(F1), re.S)
+FOOT = '<footer class="foot"><div class="wrap">'
+FGROUPS = [('l1', 1), ('l2', 2), ('l3', 3), ('region', None), ('dip', 4), ('sp', 9), ('qs', 5), ('mock', 6), ('study', 7), ('more', 11)]  # (group, label index in T)
+NOT_GUIDE = re.compile(r'class="[^"]*\bpcred\b')   # photo credits pages
+try: ABOUT = {SITE + u for u in json.load(open(os.path.join(SM.ROOT, 'tools/geo/slugs.json'), encoding='utf8'))['about'].values()}
+except Exception: ABOUT = set()
+
+
+def fgroup(k):
+    if k is None: return 'study'                     # pages outside the slug files (wine maps, level test…)
+    if k.startswith('wset-3-questions__'): return 'region'
+    if k in ('core:how', 'core:faq'): return 'more'
+    c = cat_of(k)
+    return {'pass': 'study', 'school': 'more', None: 'more'}.get(c, c)
+
+
+def guides(S, locale):
+    """the pages of one language that carry (and are listed in) the footer directory"""
+    home = home_of(locale); out = []
+    for p in S.members(locale):
+        if p == home or S.pages[p]['url'] in ABOUT: continue
+        s = S.read(p)
+        if FOOT not in s or NOT_GUIDE.search(s): continue
+        out.append(p)
+    return out
+
+
+def footer_dir(S, locale, ps):
+    """{group: (label, [(path, link text)])} for the guides ps of one language, in a stable order"""
+    lab = T[locale]; key = {}
+    order = {k: i for c, ks in CATS for i, k in enumerate(ks)}
+    for k, v in families():
+        p = v.get(locale)
+        if p: key.setdefault(p, k)
+    groups = OrderedDict((g, []) for g, _ in FGROUPS)
+    for p in ps: groups[fgroup(key.get(p))].append((order.get(key.get(p), 99), p))
+    hub = next((p for p in ps if key.get(p) == 'wset-3-questions-by-region'), None)
+    names = {g: lab[i] if i is not None else (short(h1_of(S, hub)) if hub else lab[3]) for g, i in FGROUPS}
+    def fshort(p):
+        if key.get(p) == 'schools': return lab[10]      # the schools page's <h1> is a pitch, not a title
+        if key.get(p) == 'core:faq': return h1_of(S, p)  # 'WSET Preparation: Frequently Asked Questions': the subtitle is the point
+        t = short(h1_of(S, p))
+        if t == h1_of(S, p) and ':' in t and len(t.split(':')[0]) >= 8: t = t.split(':')[0].strip()   # 'WSETレベル3 南アフリカ:練習問題と解答'
+        return t or h1_of(S, p)
+    lst = OrderedDict((g, [p for _, p in sorted(items)]) for g, items in groups.items() if items)
+    labels = {p: fshort(p) for ps2 in lst.values() for p in ps2}
+    seen = Counter(labels.values())   # a short form shared by two pages → their full <h1>
+    return OrderedDict((g, (names[g], [(p, labels[p] if seen[labels[p]] == 1 else h1_of(S, p)) for p in ps2])) for g, ps2 in lst.items())
+
+
+def footer_block(locale, D, cur):
+    e = lambda x: html.escape(x, quote=True)
+    parts = []
+    for g, (name, items) in D.items():
+        li = ''.join(f'<li><span aria-current="page">{e(t)}</span></li>' if p == cur else f'<li><a href="{e(p)}">{e(t)}</a></li>' for p, t in items)
+        parts.append(f'<details class="fg fg-{g}"{"" if g == "region" else " open"}><summary>{e(name)}</summary><ul>{li}</ul></details>')
+    return (f'{F0}<nav class="fguides" aria-labelledby="fguides-h"><h2 id="fguides-h">{e(T[locale][0])}</h2><div class="fg-grid">{"".join(parts)}</div></nav>'
+            '<script>if(matchMedia("(max-width:640px)").matches)document.querySelectorAll(".fguides details[open]").forEach(function(d){d.open=false})</script>' + F1)
+
+
+def footer_guides(S):
+    """adds / refreshes the footer directory on every guide; returns {locale: number of guides}"""
+    stats = {}
+    for l in S.locales():
+        ps = guides(S, l) if l in T else []
+        for p in S.members(l):   # a page that is no longer a guide loses its stale block
+            s = S.html.get(p) or S.read(p)
+            if F0 in s and p not in ps: S.html[p] = FRX.sub('', s)
+        if len(ps) < 2: continue
+        D = footer_dir(S, l, ps)
+        for p in ps:
+            s = FRX.sub('', S.html.get(p) or S.read(p))
+            S.html[p] = s.replace(FOOT, FOOT + footer_block(l, D, p), 1)
+        stats[l] = len(ps)
+    return stats
+
+
 # ---------------------------------------------------------------- regional hreflang codes (one policy on every page)
 ALT = re.compile(r'(\s*)<link rel="alternate" hreflang="([^"]+)" href="([^"]+)">')
 SAME_AS = {'es-UY': 'es-AR'}   # Uruguay reads the Argentine (rioplatense) version; every other Spanish-speaking country gets generic es
@@ -347,6 +437,7 @@ def main():
         if p in M:
             s, n = regional_meta(S.html.get(p) or S.read(p), p, M)
             if n: S.html[p] = s; nm += 1
+    fg = footer_guides(S)
     homes = []
     for l in S.locales():
         if home_of(l) not in S.pages: continue
@@ -356,7 +447,8 @@ def main():
         for p in changed: open(S.pages[p]['path'], 'w', encoding='utf8').write(S.html[p])
     if not quiet or check:
         print(f'internal links: {len(changed)} page(s) {"would change" if check else "updated"} ({nl} link(s) pointed to the page\'s own language; '
-              + (f'{nh} regional hreflang tag(s) normalised; ' if nh else '') + f'"All WSET guides" section on {len(homes)} home(s): {", ".join(homes) or "none"})')
+              + (f'{nh} regional hreflang tag(s) normalised; ' if nh else '') + f'"All WSET guides" section on {len(homes)} home(s): {", ".join(homes) or "none"}; '
+              + f'footer guide directory on {sum(fg.values())} guide(s) in {len(fg)} language(s))')
     return 1 if check and changed else 0
 
 
