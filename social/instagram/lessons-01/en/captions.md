@@ -112,7 +112,7 @@ Animated explainer reel on a cream background with a "Wine · Level 2" badge and
 ---
 
 ## 4 · How climate shapes a wine
-Files: `reels/lesson-wine-climate.mp4` + `reels/lesson-wine-climate_cover.png` · Wine · Level 1 · 45.8 s · 8.54 MB · -15.1 LUFS, true peak -1.7 dBTP
+Files: `reels/lesson-wine-climate.mp4` + `reels/lesson-wine-climate_cover.png` · Wine · Level 1 · 46 s · 8.57 MB · -15.1 LUFS, true peak -1.7 dBTP
 **Music:** synthwave · **Voice:** bf_emma · caption 922/2200 characters
 
 **Caption** (copy as is: full voiceover text, credits, hashtags, closing CTA line)
