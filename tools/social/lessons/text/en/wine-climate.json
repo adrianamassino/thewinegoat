@@ -1,20 +1,84 @@
 {
   "title": "How climate shapes a wine",
-  "cover": { "head": "Same grape, <em>two climates</em>", "sub": "How climate shapes a wine" },
+  "cover": {
+    "head": "Same grape, <em>two climates</em>",
+    "sub": "How climate shapes a wine"
+  },
   "scenes": [
-    { "kicker": "Climate", "title": "Same grape, <em>two climates</em>", "labels": { "cool": "Cool climate", "warm": "Warm climate" },
-      "vo": "Plant the same grape in a cool place and in a warm place, and you get two very different wines. Here is why." },
-    { "kicker": "Ripeness", "title": "It starts <em>in the grape</em>", "labels": { "cool": "Cooler: less sugar, more acidity", "warm": "Warmer: more sugar, less acidity" },
-      "vo": "Climate decides how ripe the grapes get. The cooler it is, the less sugar and the more acidity they keep. The warmer it is, the more sugar and the less acidity." },
-    { "kicker": "Fermentation", "title": "Sugar <em>becomes alcohol</em>", "labels": { "sugar": "Sugar in the grapes", "yeast": "Yeast turn it into alcohol", "full": "Warm: stronger, fuller wines" },
-      "vo": "During fermentation, yeast turn that sugar into alcohol. So warm-climate wines tend to be stronger and fuller." },
-    { "kicker": "Aromas", "title": "The fruit <em>changes</em>", "labels": { "leftT": "Cool Chardonnay", "left1": "Green fruit: apple", "left2": "Citrus: lemon", "rightT": "Warm Chardonnay", "right1": "Stone fruit: peach", "right2": "Tropical: pineapple" },
-      "vo": "The fruit changes too. Cool-climate Chardonnay smells of green apple and lemon. Warm-climate Chardonnay shows peach and pineapple." },
-    { "kicker": "On the palate", "title": "Feel <em>the difference</em>", "labels": { "cool": "Cool: high acidity", "coolSub": "Light to medium body", "warm": "Warm: medium acidity", "warmSub": "Medium to full body" },
-      "vo": "On the palate, a cool-climate Chardonnay has high acidity and a light to medium body. A warm-climate one has medium acidity and a medium to full body." },
-    { "kicker": "Recap", "title": "Fresher <em>or fuller</em>", "labels": { "cool": "Cool: fresher, lighter", "warm": "Warm: riper, fuller" },
-      "vo": "Cool means fresher and lighter. Warm means riper and fuller. Practise the climate questions free on thewinegoat.com." }
+    {
+      "kicker": "Climate",
+      "title": "Same grape, <em>two climates</em>",
+      "labels": {
+        "cool": "Cool climate",
+        "warm": "Warm climate"
+      },
+      "vo": "Plant the same grape in a cool place and in a warm place, and you get two very different wines. Here is why."
+    },
+    {
+      "kicker": "Ripeness",
+      "title": "It starts <em>in the grape</em>",
+      "labels": {
+        "cool": "Cooler: less sugar, more acidity",
+        "warm": "Warmer: more sugar, less acidity"
+      },
+      "vo": "Climate decides how ripe the grapes get. The cooler it is, the less sugar and the more acidity they keep. The warmer it is, the more sugar and the less acidity."
+    },
+    {
+      "kicker": "Fermentation",
+      "title": "Sugar <em>becomes alcohol</em>",
+      "labels": {
+        "sugar": "Sugar in the grapes",
+        "yeast": "Yeast turn it into alcohol",
+        "full": "Warm: stronger, fuller wines"
+      },
+      "vo": "During fermentation, yeast turn that sugar into alcohol. So warm-climate wines tend to be stronger and fuller."
+    },
+    {
+      "kicker": "Aromas",
+      "title": "The fruit <em>changes</em>",
+      "labels": {
+        "leftT": "Cool Chardonnay",
+        "left1": "Green fruit: apple",
+        "left2": "Citrus: lemon",
+        "rightT": "Warm Chardonnay",
+        "right1": "Stone fruit: peach",
+        "right2": "Tropical: pineapple"
+      },
+      "vo": "The fruit changes too. Cool-climate Chardonnay smells of green apple and lemon. Warm-climate Chardonnay shows peach and pineapple."
+    },
+    {
+      "kicker": "On the palate",
+      "title": "Feel <em>the difference</em>",
+      "labels": {
+        "cool": "Cool: high acidity",
+        "coolSub": "Light to medium body",
+        "warm": "Warm: medium acidity",
+        "warmSub": "Medium to full body"
+      },
+      "vo": "On the palate, a cool-climate Chardonnay has high acidity and a light to medium body. A warm-climate one has medium acidity and a medium to full body."
+    },
+    {
+      "kicker": "Recap",
+      "title": "Fresher <em>or fuller</em>",
+      "labels": {
+        "cool": "Cool: fresher, lighter",
+        "warm": "Warm: riper, fuller"
+      },
+      "vo": "Cool means fresher and lighter. Warm means riper and fuller."
+    }
   ],
-  "hashtags": ["#wset", "#wset1", "#winestudent", "#climate", "#coolclimate", "#chardonnay", "#terroir", "#winetasting", "#learnwine", "#wineeducation", "#whitewine"],
-  "alt": "Animated explainer reel on a deep green background with a \"Wine · Level 1\" badge and a voiceover. A cloud for the cool climate and a sun for the warm climate. A green grape berry and a riper golden berry: cooler means less sugar and more acidity, warmer means more sugar and less acidity. Three steps: sugar, yeast turning it into alcohol, warm-climate wines stronger and fuller (golden glass). Two columns: cool Chardonnay with an apple and a lemon, warm Chardonnay with a peach and a pineapple. A checklist: cool, high acidity and light to medium body; warm, medium acidity and medium to full body. Recap with a pale and a golden glass and \"Practise free on thewinegoat.com\". Captions match the voice; original synthwave music."
+  "hashtags": [
+    "#wset",
+    "#wset1",
+    "#winestudent",
+    "#climate",
+    "#coolclimate",
+    "#chardonnay",
+    "#terroir",
+    "#winetasting",
+    "#learnwine",
+    "#wineeducation",
+    "#whitewine"
+  ],
+  "alt": "Animated explainer reel on a deep green background with a \"Wine · Level 1\" badge and a voiceover. A cloud for the cool climate and a sun for the warm climate. A green grape berry and a riper golden berry: cooler means less sugar and more acidity, warmer means more sugar and less acidity. Three steps: sugar, yeast turning it into alcohol, warm-climate wines stronger and fuller (golden glass). Two columns: cool Chardonnay with an apple and a lemon, warm Chardonnay with a peach and a pineapple. A checklist: cool, high acidity and light to medium body; warm, medium acidity and medium to full body. Recap with a pale and a golden glass, then a closing card with The Wine Goat logo and \"thewinegoat.com\". Captions match the voice; original synthwave music."
 }

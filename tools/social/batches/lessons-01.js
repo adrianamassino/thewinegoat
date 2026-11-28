@@ -8,6 +8,7 @@
 const fs = require('fs');
 const path = require('path');
 const R = require('../lib/render');
+const CL = require('../lib/closing');
 
 const LESSONS = [
   'wine-skins-colour-tannin', 'wine-malolactic', 'wine-oak-new-old', 'wine-climate', 'wine-sparkling-methods',
@@ -50,7 +51,7 @@ module.exports = function lessons(lang) {
       music: def.music, voice: def.voice?.[lang] || meta.voices[i % meta.voices.length], speed: meta.speed,
       respell: meta.respell || {}, photos: def.photos || [], imagery: t.imagery || def.imagery || '',
       hashtags: t.hashtags, alt: t.alt, cta: U ? U.cta : 'Practise free on thewinegoat.com',
-      tile: def.tile(t), scenes,
+      tile: def.tile(t), scenes, closingWords: CL.words(lang, meta, U),
     };
   }).filter(Boolean);
   return {

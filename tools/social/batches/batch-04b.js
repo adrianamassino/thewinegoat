@@ -30,7 +30,7 @@ const reels = [
   { id: 'reel-wine-how-sweet-wines-are-made', title: 'How sweet wines are made', bg: 'cream', course: 'wine', level: 2, badge: 'Wine · Levels 2–3',
     music: 'folk', voice: 'af_heart',
     hashtags: ['#wset', '#wset2', '#wset3', '#winestudent', '#sweetwine', '#noblerot', '#sauternes', '#tokaji', '#icewine', '#winemaking', '#learnwine', '#wineeducation'],
-    alt: 'Animated explainer reel on a cream background with a "Wine · Levels 2–3" badge and a voiceover. A bunch of green-white grapes and a glass of golden wine introduce five ways to make sweet wine. Noble rot: a diagram of a misty morning and a warm, dry afternoon over a riverside vineyard, then a grape berry pierced by the Botrytis fungus losing water and shrivelling, then a photo of a vineyard near Tokaj with Sauternes and Tokaji Aszú named. Icewine: a frozen bunch below 0 °C and a press where the ice stays behind and a little rich juice runs out. Late harvest: a timeline of a berry ripening and shrivelling on the vine (Vendanges Tardives). Drying: bunches drying indoors on racks (appassimento, Recioto di Soave). Fortification: a fermenting tank, 96% spirit added, the yeast die and the sugar stays (Muscat de Beaumes-de-Venise). Recap of the five methods and "Practise free on thewinegoat.com". Captions match the voice; original acoustic folk music.',
+    alt: 'Animated explainer reel on a cream background with a "Wine · Levels 2–3" badge and a voiceover. A bunch of green-white grapes and a glass of golden wine introduce five ways to make sweet wine. Noble rot: a diagram of a misty morning and a warm, dry afternoon over a riverside vineyard, then a grape berry pierced by the Botrytis fungus losing water and shrivelling, then a photo of a vineyard near Tokaj with Sauternes and Tokaji Aszú named. Icewine: a frozen bunch below 0 °C and a press where the ice stays behind and a little rich juice runs out. Late harvest: a timeline of a berry ripening and shrivelling on the vine (Vendanges Tardives). Drying: bunches drying indoors on racks (appassimento, Recioto di Soave). Fortification: a fermenting tank, 96% spirit added, the yeast die and the sugar stays (Muscat de Beaumes-de-Venise). Recap of the five methods, then a closing card with The Wine Goat logo and "thewinegoat.com". Captions match the voice; original acoustic folk music.',
     imagery: 'Cut-out bunch of green-white grapes and drawn glasses of golden and pale wine; diagrams: misty morning and warm afternoon over a riverside vineyard, a grape berry pierced by the fungus losing water and shrivelling, a frozen bunch below 0 °C and a press keeping the ice back, a ripening timeline, bunches drying on racks indoors, fermenting tank + 96% spirit; photo: a vineyard near Tokaj',
     photos: [P.grapes, P.tokaj],
     tile: { variant: 'edit', head: 'How sweet wines <em>are made</em>', headSize: 122, sub: 'Five methods, explained step by step', gap: 40, reelHint: true,
@@ -62,15 +62,15 @@ const reels = [
         vis: X.fortify().replace('grape spirit', 'strong spirit'),
         vo: 'Method five stops the fermentation early. Strong spirit at about ninety-six percent goes into the fermenting juice, lifting it to fifteen to twenty percent alcohol. The yeast die, so the natural sugar stays. That is how Muscat de Beaumes-de-Venise is made.' },
       { kicker: 'Recap', title: 'Five ways <em>to sweetness</em>', titleSize: 110,
-        vis: X.sweetRecap() + `<div data-at="s2" style="margin-top:34px;display:flex;justify-content:center"><span class="cta-pill">Practise free on thewinegoat.com</span></div>`,
-        vo: 'Noble rot, ice, time on the vine, drying, or a dose of spirit. Practise the sweet wine questions free on thewinegoat.com.' },
+        vis: X.sweetRecap(),
+        vo: 'Noble rot, ice, time on the vine, drying, or a dose of spirit.' },
     ] },
 
   /* E2 · Wine L3 · Burgundy classification explained (cinematic strings, bm_george) */
   { id: 'reel-wine-burgundy-labels-explained', title: 'Burgundy labels, explained', bg: 'burgundy', course: 'wine', level: 3,
     music: 'cinematic', voice: 'bm_george',
     hashtags: ['#wset', '#wset3', '#winestudent', '#burgundy', '#bourgogne', '#pinotnoir', '#grandcru', '#premiercru', '#gevreychambertin', '#winelabel', '#learnwine', '#wineeducation'],
-    alt: 'Animated explainer reel on a deep burgundy background with a "Wine · Level 3" badge and a voiceover. Opens on a photo of vine rows leading to the Château de la Tour in the Clos de Vougeot. A four-level pyramid builds up: regional, village, premier cru, grand cru. A Bourgogne label with callouts (region name only; Gamay in some regionals). A schematic map of the Côte d\'Or with the Côte de Nuits villages from north to south: Gevrey-Chambertin, Vougeot, Vosne-Romanée, Nuits-Saint-Georges. A slope cross-section: village vineyards on the flat, premier and grand crus mid-slope on shallow, well-drained soil, frost on the flat, east-facing slope sheltered from westerly winds. Labels with callouts for Gevrey-Chambertin Premier Cru Les Cazetiers and Chambertin Grand Cru (no village name), then Gevrey-Chambertin (village) next to Chambertin (grand cru). Recap pyramid and "Practise free on thewinegoat.com". Captions match the voice; original cinematic strings music.',
+    alt: 'Animated explainer reel on a deep burgundy background with a "Wine · Level 3" badge and a voiceover. Opens on a photo of vine rows leading to the Château de la Tour in the Clos de Vougeot. A four-level pyramid builds up: regional, village, premier cru, grand cru. A Bourgogne label with callouts (region name only; Gamay in some regionals). A schematic map of the Côte d\'Or with the Côte de Nuits villages from north to south: Gevrey-Chambertin, Vougeot, Vosne-Romanée, Nuits-Saint-Georges. A slope cross-section: village vineyards on the flat, premier and grand crus mid-slope on shallow, well-drained soil, frost on the flat, east-facing slope sheltered from westerly winds. Labels with callouts for Gevrey-Chambertin Premier Cru Les Cazetiers and Chambertin Grand Cru (no village name), then Gevrey-Chambertin (village) next to Chambertin (grand cru). Recap pyramid, then a closing card with The Wine Goat logo and "thewinegoat.com". Captions match the voice; original cinematic strings music.',
     imagery: 'Photo: vine rows leading to the Château de la Tour in the Clos de Vougeot; diagrams: four-level quality pyramid, generic Burgundy front labels with callouts (Bourgogne; Gevrey-Chambertin Premier Cru Les Cazetiers; Chambertin Grand Cru), schematic map of the Côte d\'Or from Dijon to Santenay with the Côte de Nuits villages, slope cross-section',
     photos: [P.vougeot],
     tile: { variant: 'arch', photo: P.vougeot.src, pos: 'center 40%', tone: 'burgundy', head: 'Burgundy labels, <em>explained</em>', headSize: 88, sub: 'Regional, village, premier cru, grand cru', archH: 640 },
@@ -112,14 +112,14 @@ const reels = [
         vis: X.trap(),
         vo: 'Now the trap. Many villages added the name of their famous grand cru. So Gevrey-Chambertin is a village wine. Chambertin alone is the grand cru.' },
       { kicker: 'Recap', title: 'Read it <em>bottom to top</em>', titleSize: 108,
-        vis: X.pyramid(740, { build: false, examples: true }) + `<div data-at="s2" style="margin-top:30px;display:flex;justify-content:center"><span class="cta-pill">Practise free on thewinegoat.com</span></div>`,
-        vo: 'Region, village, village plus vineyard, and the vineyard alone. Practise the Burgundy questions free on thewinegoat.com.' },
+        vis: X.pyramid(740, { build: false, examples: true }),
+        vo: 'Region, village, village plus vineyard, and the vineyard alone.' },
     ] },
 ];
 
 module.exports = {
   id: 'batch-04b', out: 'social/instagram/batch-04b', v2: true, reelTemplate: 'reel-viral.html', maxMB: 9.5, preset: 'veryfast',
-  voiceover: true, explainer: true, minDur: 50, maxDur: 90, speed: 1.12, loudness: -15, duckDb: 16, bedLufs: -23,
+  voiceover: true, explainer: true, minDur: 50, maxDur: 90, speed: 1.15, loudness: -15, duckDb: 16, bedLufs: -23,
   uniqueMusic: true, avoidMusic: ['bossa', 'swing', 'funk', 'pop'], // published batch-04 reels
   coverGrid: true, coverCols: 2,
   captionIntro: 'Two explainer reels replacing the two batch-04 quiz reels that were removed. Post them one or two days apart. Each caption below already contains the full voiceover text.',

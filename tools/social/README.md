@@ -13,9 +13,11 @@ Build: `NODE_PATH=$(npm root -g) node tools/social/build.js <batch> [--lang=xx] 
    detailed illustration, a diagram, map or label. Diagrams animate with the narration (`data-at="s2"`,
    `data-draw="s1"`, see `lib/illus5.js` / `lib/illus6.js`). Clean typography with on-screen key terms (chips, tags).
 3. **Mostly wine** (Levels 1–3 and Diploma). Spirits, beer and sake only occasionally.
-4. ★ **The last line sends people to the app**: "Practise … free on thewinegoat.com".
-5. ★ **The caption = the full voiceover text** (SEO), then "Practise free on thewinegoat.com", photo credits and 8–13
-   hashtags, ≤ 2,200 characters. `captions.md` is written by the build (`--only=captions`).
+4. ★ **Every reel ends with the standard closing CTA scene** (`lib/closing.js`, appended by the build): logo, URL in
+   large type, voiced "Try it free on thewinegoat.com". The App Store / Google Play line and badges appear only when
+   `STORES_LIVE` is true (default false until the apps are published). Lesson scripts do not add their own CTA.
+5. ★ **The caption = the full voiceover text** (SEO), then photo credits and 8–13 hashtags, and it **ends with the same
+   CTA line** as the closing scene; ≤ 2,200 characters. `captions.md` is written by the build (`--only=captions`).
 6. ★ Length 45–90 s (`minDur` / `maxDur`). One voice per reel. Voices rotate across a batch: en bf_emma, af_heart,
    bm_george. ★ Music: original styles from `lib/music.py` (`python3 tools/social/lib/music.py --list`), soft under
    the voice. Neighbouring reels use different styles (`uniqueMusic` refuses repeats inside a batch,

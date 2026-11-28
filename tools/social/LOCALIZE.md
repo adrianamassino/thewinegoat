@@ -41,6 +41,7 @@ Lessons whose text file does not exist yet are skipped (with a warning) unless y
    `respell` maps written words to how the TTS should pronounce them (whole words, case-insensitive). Captions and
    on-screen text keep the real spelling.
 3. **Translate each lesson**: copy `text/en/<id>.json` to `text/<lang>/<id>.json` and translate the **values** only:
+   - Do not add a CTA sentence at the end: the standard closing scene (below) does it.
    - `title`, `cover` (`head` + `sub`, or `arc` + `sub`), every scene's `kicker`, `title`, `sub`, `tag`, `lines`,
      `labels.*`, `vo`, plus `mapLabels` (Bordeaux), `hashtags`, `alt`, and `imagery` if present.
    - Keep every key and keep the inline markup (`<em>…</em>` = italic accent in titles, `<b>…</b>` in lines).
@@ -52,7 +53,7 @@ Lessons whose text file does not exist yet are skipped (with a warning) unless y
      numbers where the TTS needs it ("dreißig" rather than "30" if the voice misreads it), or add a `respell`.
    - Facts must stay **exactly** as in English: translate, never add. No prices, no claim of WSET affiliation, never
      call questions official, no school names; Pass / Merit / Distinction stay in English.
-   - The caption on Instagram = badge line + title + the full voiceover text + CTA + photo credits + hashtags. It must
+   - The caption on Instagram = badge line + title + the full voiceover text + photo credits + hashtags + the closing CTA line. It must
      stay **≤ 2,200 characters**: the build refuses longer ones (captions.md shows the count). Keep 8–13 hashtags.
    - Labels in diagrams wrap automatically. Latin scripts wrap on spaces, while CJK and Thai wrap by character count.
      Keep labels about as short as the English ones, and check the contact sheet.
@@ -104,6 +105,38 @@ All engines run through `tools/social/lib/voice.py`. Model files live **outside 
 Kokoro: `kokoro.onnx` + `voices.bin`. Piper / Mimic 3 / MMS: the `vits-*` folders from the k2-fsa/sherpa-onnx GitHub
 release "tts-models" (each holds `*.onnx`, `tokens.txt`, and `espeak-ng-data/` for Piper). sherpa-onnx 1.12 is installed
 as a Python package. Listen to a few clips (or check `voice-check.md`) after changing a voice.
+
+## Closing call-to-action scene (every reel, every language)
+
+`build.js` appends the **same closing scene** to every voiceover reel (`tools/social/lib/closing.js`). It shows The
+Wine Goat logo and wordmark and the URL in large type, and it is voiced. The Instagram caption **ends with the same CTA
+line**. Do not write your own CTA in the lesson scripts: the last lesson scene ends with the recap, and the closing scene
+follows it.
+
+**`STORES_LIVE`** (one setting, in `tools/social/lib/closing.js`, default `false`; or run with `TWG_STORES_LIVE=1`):
+- `false` (now: the apps are not in the stores yet): only the website. The voice and caption say e.g.
+  "Try it free on thewinegoat.com".
+- `true` (after the iOS/Android launch): the voice and caption add "or download the app on the App Store and Google Play",
+  and generic "Download on the App Store" / "Get it on Google Play" style badges appear. Rebuild the reels after flipping it.
+
+Words per language go in `meta.json` → `"closing"` (all keys optional except as noted):
+```json
+"closing": {
+  "kicker": "The Wine Goat",
+  "title": "Essayez <em>gratuitement</em>",
+  "vo": "Essayez gratuitement sur thewinegoat.com.",
+  "line": "Essayez gratuitement sur thewinegoat.com",
+  "voStores": "Essayez gratuitement sur thewinegoat.com, ou téléchargez l’app sur l’App Store et Google Play.",
+  "lineStores": "Essayez gratuitement sur thewinegoat.com ou téléchargez l’app sur l’App Store et Google Play",
+  "url": "thewinegoat.com",
+  "appStore": ["Télécharger dans l’", "App Store"],
+  "googlePlay": ["DISPONIBLE SUR", "Google Play"]
+}
+```
+`vo` is ONE sentence (it is the voice line and the burned-in caption); `line` is the caption's last line. `voStores` and
+`lineStores` are required before `STORES_LIVE` is turned on (the build refuses otherwise). Without a `"closing"` block
+the language's `cta` from `i18n/ui.js` is used for the website-only version. Keep "thewinegoat.com" written exactly
+like this (respell it in `respell` if the voice needs it).
 
 ## How the timing works (why the sentence rule matters)
 

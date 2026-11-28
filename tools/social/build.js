@@ -46,6 +46,15 @@ if (LANG) R.setLang(require('./i18n/ui.js')(LANG));
 // lessons-NN: data-driven lesson reels; the same batch file builds any language from tools/social/lessons/text/<lang>/
 const batch = batchName.startsWith('lessons-') ? require(`./batches/${batchName}.js`)(LANG || 'en')
   : LANG ? require('./i18n/load.js')(batchName, LANG) : require(`./batches/${batchName}.js`);
+// Standard closing CTA scene on every voiceover reel (lib/closing.js; STORES_LIVE adds the app-store line and badges)
+const CL = require('./lib/closing');
+if (batch.voiceover && batch.closing !== false) {
+  for (const r of batch.reels) {
+    if (r.scenes.some((s) => s.closing)) continue;
+    const w = r.closingWords || batch.closingWords || CL.words(LANG || 'en', null, LANG ? R.UI : null);
+    r.scenes.push(CL.closingScene(w, { dark: (r.bg || 'cream') !== 'cream' }));
+  }
+}
 const OUT = process.env.SOCIAL_OUT ? path.resolve(process.env.SOCIAL_OUT) : path.join(R.ROOT, batch.out);
 const TMP = fs.mkdtempSync(path.join(os.tmpdir(), 'twg-social-'));
 const warnings = [];
@@ -454,12 +463,15 @@ h1{font:800 40px/1 var(--serif);color:#6e1532;margin-bottom:8px}p.m{color:#5c4a5
 // captions.md for explainer/lesson reels: the Instagram caption carries the FULL voiceover text (SEO), then the CTA,
 // photo credits and hashtags; refused if over Instagram's 2,200-character limit. Reel fields: hashtags, alt, title.
 function captionText(r) {
-  const vo = r.scenes.map((s) => String(s.vo || '').trim()).filter(Boolean);
+  const close = r.scenes.find((s) => s.closing);
+  const vo = r.scenes.filter((s) => !s.closing).map((s) => String(s.vo || '').trim()).filter(Boolean);
   const credits = (r.photos || []).filter((p) => p.needsCredit).map((p) => p.credit);
   const head = `${(r.badge || R.badgeText(r)).toUpperCase()}\n${r.title}`;
-  const parts = [head, vo.join('\n\n'), r.cta || batch.cta || 'Practise free on thewinegoat.com'];
+  const parts = [head, vo.join('\n\n')];
   if (credits.length) parts.push(`${batch.photoWord || 'Photo'}: ${credits.join('; ')}`);
   parts.push((r.hashtags || []).join(' '));
+  // the caption ENDS with the same CTA line as the closing scene (owner rule)
+  parts.push(close ? close.ctaLine : (r.cta || batch.cta || 'Practise free on thewinegoat.com'));
   return parts.join('\n\n');
 }
 function writeCaptions() {
@@ -479,7 +491,7 @@ function writeCaptions() {
 Files: \`reels/${r.id}.mp4\` + \`reels/${r.id}_cover.png\` · ${r.badge || R.badgeText(r)} · ${meta}
 **Music:** ${r.music} · **Voice:** ${voiceOf(r)} · caption ${txt.length}/2200 characters
 
-**Caption** (copy as is: full voiceover text, CTA, credits, hashtags)
+**Caption** (copy as is: full voiceover text, credits, hashtags, closing CTA line)
 \`\`\`
 ${txt}
 \`\`\`

@@ -1,24 +1,106 @@
 {
   "title": "New oak vs old oak",
-  "cover": { "head": "New oak <em>vs old oak</em>", "sub": "What a barrel really does to wine" },
+  "cover": {
+    "head": "New oak <em>vs old oak</em>",
+    "sub": "What a barrel really does to wine"
+  },
   "scenes": [
-    { "kicker": "Winemaking", "title": "New oak <em>vs old oak</em>", "labels": { "newO": "New oak: flavour", "oldO": "Old oak: oxygen" },
-      "vo": "Why do winemakers pay for new oak barrels, and still keep the old ones? Because new oak gives flavour. Old oak mostly gives oxygen." },
-    { "kicker": "Making a barrel", "title": "Fire <em>and toast</em>", "labels": { "staves": "Oak staves", "flame": "Heated over a flame, bent into shape", "toast": "Toast: sweet spice, charred wood" },
-      "vo": "To make a barrel, oak staves are heated over an open flame and bent into shape. The longer and hotter the heating, the higher the toast level, which can give sweet-spice and charred-wood notes." },
-    { "kicker": "A new barrel", "title": "Lots of <em>flavour</em>", "labels": { "c1": "Vanilla", "c2": "Coconut", "c3": "Charred wood", "c4": "Spice" },
-      "vo": "A new barrel, never used before, gives a lot of flavour. Think vanilla, coconut, charred wood and spice." },
-    { "kicker": "Every use", "title": "Less and <em>less flavour</em>", "labels": { "r1": "New", "v1": "lots of oak flavour", "r2": "2nd use", "v2": "less", "r3": "3rd use", "v3": "very little: old oak" },
-      "vo": "Every time a barrel is filled, it gives up some of its flavour. After two or three uses it has very little left: that is old oak." },
-    { "kicker": "Old oak", "title": "The power <em>of oxygen</em>", "labels": { "tannin": "Oxygen softens red tannins", "notes": "Caramel, dried fruit, nuts" },
-      "vo": "Old barrels are still useful. A little oxygen gets in and softens the tannins in red wines. Over time it can develop caramel, dried fruit and nut flavours." },
-    { "kicker": "Size matters", "title": "Small <em>vs large</em>", "labels": { "leftT": "Small barrel", "left1": "More wine touches the wood", "left2": "Changes happen faster", "rightT": "Large vessel", "right1": "Rarely adds oak flavour" },
-      "vo": "Size matters too. In a small barrel, more of the wine touches the wood, so these changes happen faster. Large oak vessels rarely add oak flavour." },
-    { "kicker": "The cheaper route", "title": "Chips <em>and staves</em>", "labels": { "tank": "Wine in an inert tank", "staves": "Oak chips or staves added: oak flavour, lower cost" },
-      "vo": "For less expensive wines, oak chips or staves go into wine stored in an inert tank. They give oak flavour at a much lower cost." },
-    { "kicker": "Recap", "title": "Flavour, <em>oxygen, speed</em>", "labels": { "a": "New oak: flavour", "b": "Old oak: oxygen", "c": "Small barrel: faster" },
-      "vo": "New oak for flavour, old oak for oxygen, small barrels for speed. Practise the winemaking questions free on thewinegoat.com." }
+    {
+      "kicker": "Winemaking",
+      "title": "New oak <em>vs old oak</em>",
+      "labels": {
+        "newO": "New oak: flavour",
+        "oldO": "Old oak: oxygen"
+      },
+      "vo": "Why do winemakers pay for new oak barrels, and still keep the old ones? Because new oak gives flavour. Old oak mostly gives oxygen."
+    },
+    {
+      "kicker": "Making a barrel",
+      "title": "Fire <em>and toast</em>",
+      "labels": {
+        "staves": "Oak staves",
+        "flame": "Heated over a flame, bent into shape",
+        "toast": "Toast: sweet spice, charred wood"
+      },
+      "vo": "To make a barrel, oak staves are heated over an open flame and bent into shape. The longer and hotter the heating, the higher the toast level, which can give sweet-spice and charred-wood notes."
+    },
+    {
+      "kicker": "A new barrel",
+      "title": "Lots of <em>flavour</em>",
+      "labels": {
+        "c1": "Vanilla",
+        "c2": "Coconut",
+        "c3": "Charred wood",
+        "c4": "Spice"
+      },
+      "vo": "A new barrel, never used before, gives a lot of flavour. Think vanilla, coconut, charred wood and spice."
+    },
+    {
+      "kicker": "Every use",
+      "title": "Less and <em>less flavour</em>",
+      "labels": {
+        "r1": "New",
+        "v1": "lots of oak flavour",
+        "r2": "2nd use",
+        "v2": "less",
+        "r3": "3rd use",
+        "v3": "very little: old oak"
+      },
+      "vo": "Every time a barrel is filled, it gives up some of its flavour. After two or three uses it has very little left: that is old oak."
+    },
+    {
+      "kicker": "Old oak",
+      "title": "The power <em>of oxygen</em>",
+      "labels": {
+        "tannin": "Oxygen softens red tannins",
+        "notes": "Caramel, dried fruit, nuts"
+      },
+      "vo": "Old barrels are still useful. A little oxygen gets in and softens the tannins in red wines. Over time it can develop caramel, dried fruit and nut flavours."
+    },
+    {
+      "kicker": "Size matters",
+      "title": "Small <em>vs large</em>",
+      "labels": {
+        "leftT": "Small barrel",
+        "left1": "More wine touches the wood",
+        "left2": "Changes happen faster",
+        "rightT": "Large vessel",
+        "right1": "Rarely adds oak flavour"
+      },
+      "vo": "Size matters too. In a small barrel, more of the wine touches the wood, so these changes happen faster. Large oak vessels rarely add oak flavour."
+    },
+    {
+      "kicker": "The cheaper route",
+      "title": "Chips <em>and staves</em>",
+      "labels": {
+        "tank": "Wine in an inert tank",
+        "staves": "Oak chips or staves added: oak flavour, lower cost"
+      },
+      "vo": "For less expensive wines, oak chips or staves go into wine stored in an inert tank. They give oak flavour at a much lower cost."
+    },
+    {
+      "kicker": "Recap",
+      "title": "Flavour, <em>oxygen, speed</em>",
+      "labels": {
+        "a": "New oak: flavour",
+        "b": "Old oak: oxygen",
+        "c": "Small barrel: faster"
+      },
+      "vo": "New oak for flavour, old oak for oxygen, small barrels for speed."
+    }
   ],
-  "hashtags": ["#wset", "#wset2", "#winestudent", "#oak", "#oakbarrel", "#winemaking", "#barrelaged", "#winecellar", "#learnwine", "#wineeducation", "#winetasting"],
-  "alt": "Animated explainer reel on a cream background with a \"Wine · Level 2\" badge and a voiceover. A drawn oak barrel: new oak gives flavour, old oak mostly oxygen. Three steps: oak staves, heated over a flame and bent, toast giving sweet spice and charred wood. A new barrel with chips: vanilla, coconut, charred wood, spice. Bars shrinking from new to second and third use: very little left, old oak. A barrel and a glass of ruby wine: oxygen softens red tannins and can develop caramel, dried fruit and nuts. A small barrel compared with a large oak vat: more wine touches the wood and changes happen faster; large vessels rarely add oak flavour. A tank and oak staves: chips or staves give oak flavour at lower cost. Recap and \"Practise free on thewinegoat.com\". Captions match the voice; original acoustic folk music."
+  "hashtags": [
+    "#wset",
+    "#wset2",
+    "#winestudent",
+    "#oak",
+    "#oakbarrel",
+    "#winemaking",
+    "#barrelaged",
+    "#winecellar",
+    "#learnwine",
+    "#wineeducation",
+    "#winetasting"
+  ],
+  "alt": "Animated explainer reel on a cream background with a \"Wine · Level 2\" badge and a voiceover. A drawn oak barrel: new oak gives flavour, old oak mostly oxygen. Three steps: oak staves, heated over a flame and bent, toast giving sweet spice and charred wood. A new barrel with chips: vanilla, coconut, charred wood, spice. Bars shrinking from new to second and third use: very little left, old oak. A barrel and a glass of ruby wine: oxygen softens red tannins and can develop caramel, dried fruit and nuts. A small barrel compared with a large oak vat: more wine touches the wood and changes happen faster; large vessels rarely add oak flavour. A tank and oak staves: chips or staves give oak flavour at lower cost. Recap, then a closing card with The Wine Goat logo and \"thewinegoat.com\". Captions match the voice; original acoustic folk music."
 }

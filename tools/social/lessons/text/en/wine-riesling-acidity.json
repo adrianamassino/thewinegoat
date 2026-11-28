@@ -1,24 +1,99 @@
 {
   "title": "Riesling and its acidity",
-  "cover": { "head": "Riesling’s <em>secret weapon</em>", "sub": "Why acidity makes it so versatile" },
+  "cover": {
+    "head": "Riesling’s <em>secret weapon</em>",
+    "sub": "Why acidity makes it so versatile"
+  },
   "scenes": [
-    { "kicker": "Grape focus", "title": "Riesling’s <em>secret weapon</em>", "labels": { "secret": "The secret: high acidity" },
-      "vo": "Riesling can be dry or lusciously sweet, light or full, and it can age for decades. The secret is its acidity." },
-    { "kicker": "The grape", "title": "Aromatic <em>and fresh</em>", "labels": { "aromatic": "Aromatic: pronounced fruit and flowers", "acid": "High acidity", "climate": "Cool to moderate climates" },
-      "vo": "Riesling is an aromatic grape, with pronounced fruity and floral aromas, and high acidity. It prefers cool to moderate climates." },
-    { "kicker": "In the winery", "title": "No oak, <em>pure fruit</em>", "labels": { "steel": "Inert vessels like stainless steel", "fruit": "No oak flavours, the fruit stays intact" },
-      "vo": "It is usually made in inert vessels, like stainless steel. They add no oak flavours, and protect the fruit." },
-    { "kicker": "Every style", "title": "From dry <em>to sweet</em>", "labels": { "dry": "Dry", "sweet": "…to sweet", "botrytis": "Also suits noble rot" },
-      "vo": "Its natural acidity, and its susceptibility to noble rot, let Riesling make outstanding wines at every sweetness level, from dry to sweet." },
-    { "kicker": "Sweet styles", "title": "Never <em>heavy</em>", "labels": { "balance": "High acidity balances the sweetness" },
-      "vo": "In the sweetest styles, the high acidity balances the sugar, so the wines stay fresh." },
-    { "kicker": "Where", "title": "Three <em>classic styles</em>", "labels": { "mosel": "Mosel", "moselSub": "Light, medium-sweet styles are typical", "alsace": "Alsace", "alsaceSub": "Dry, floral, unoaked", "clare": "Clare and Eden Valley", "clareSub": "Dry, with lime and lemon" },
-      "vo": "Light, medium-sweet styles are typical of the Mosel. Alsace Riesling is dry, floral and unoaked. In Australia’s Clare and Eden Valleys, it is dry, with lime and lemon." },
-    { "kicker": "With age", "title": "Honey <em>and petrol</em>", "labels": { "years": "Ages for years, even decades", "notes": "Honey and petrol aromas" },
-      "vo": "The finest Rieslings can age for years, even decades. High acidity keeps them fresh while they develop honey and petrol aromas." },
-    { "kicker": "Recap", "title": "Acidity <em>does it all</em>", "labels": { "a": "Every sweetness level", "b": "Decades of life" },
-      "vo": "High acidity means every sweetness level, and decades of life. Practise the Riesling questions free on thewinegoat.com." }
+    {
+      "kicker": "Grape focus",
+      "title": "Riesling’s <em>secret weapon</em>",
+      "labels": {
+        "secret": "The secret: high acidity"
+      },
+      "vo": "Riesling can be dry or lusciously sweet, light or full, and it can age for decades. The secret is its acidity."
+    },
+    {
+      "kicker": "The grape",
+      "title": "Aromatic <em>and fresh</em>",
+      "labels": {
+        "aromatic": "Aromatic: pronounced fruit and flowers",
+        "acid": "High acidity",
+        "climate": "Cool to moderate climates"
+      },
+      "vo": "Riesling is an aromatic grape, with pronounced fruity and floral aromas, and high acidity. It prefers cool to moderate climates."
+    },
+    {
+      "kicker": "In the winery",
+      "title": "No oak, <em>pure fruit</em>",
+      "labels": {
+        "steel": "Inert vessels like stainless steel",
+        "fruit": "No oak flavours, the fruit stays intact"
+      },
+      "vo": "It is usually made in inert vessels, like stainless steel. They add no oak flavours, and protect the fruit."
+    },
+    {
+      "kicker": "Every style",
+      "title": "From dry <em>to sweet</em>",
+      "labels": {
+        "dry": "Dry",
+        "sweet": "…to sweet",
+        "botrytis": "Also suits noble rot"
+      },
+      "vo": "Its natural acidity, and its susceptibility to noble rot, let Riesling make outstanding wines at every sweetness level, from dry to sweet."
+    },
+    {
+      "kicker": "Sweet styles",
+      "title": "Never <em>heavy</em>",
+      "labels": {
+        "balance": "High acidity balances the sweetness"
+      },
+      "vo": "In the sweetest styles, the high acidity balances the sugar, so the wines stay fresh."
+    },
+    {
+      "kicker": "Where",
+      "title": "Three <em>classic styles</em>",
+      "labels": {
+        "mosel": "Mosel",
+        "moselSub": "Light, medium-sweet styles are typical",
+        "alsace": "Alsace",
+        "alsaceSub": "Dry, floral, unoaked",
+        "clare": "Clare and Eden Valley",
+        "clareSub": "Dry, with lime and lemon"
+      },
+      "vo": "Light, medium-sweet styles are typical of the Mosel. Alsace Riesling is dry, floral and unoaked. In Australia’s Clare and Eden Valleys, it is dry, with lime and lemon."
+    },
+    {
+      "kicker": "With age",
+      "title": "Honey <em>and petrol</em>",
+      "labels": {
+        "years": "Ages for years, even decades",
+        "notes": "Honey and petrol aromas"
+      },
+      "vo": "The finest Rieslings can age for years, even decades. High acidity keeps them fresh while they develop honey and petrol aromas."
+    },
+    {
+      "kicker": "Recap",
+      "title": "Acidity <em>does it all</em>",
+      "labels": {
+        "a": "Every sweetness level",
+        "b": "Decades of life"
+      },
+      "vo": "High acidity means every sweetness level, and decades of life."
+    }
   ],
-  "hashtags": ["#wset", "#wset2", "#winestudent", "#riesling", "#mosel", "#alsace", "#clarevalley", "#whitewine", "#acidity", "#learnwine", "#wineeducation"],
-  "alt": "Animated explainer reel on a cream background with a \"Wine · Level 2\" badge and a voiceover. Three glasses from pale to golden white wine: the secret is high acidity. A bunch of white grapes and a lemon: aromatic, high acidity, cool to moderate climates. A steel tank and a pale glass: inert vessels, no oak flavours. Four glasses from pale to golden: dry to sweet, also suits noble rot. A golden glass: high acidity balances the sweetness. A list: Mosel, light medium-sweet styles; Alsace, dry, floral, unoaked; Clare and Eden Valley, dry with lime and lemon. A pale glass turning golden: ages for years, honey and petrol. Recap and \"Practise free on thewinegoat.com\". Captions match the voice; original ukulele music."
+  "hashtags": [
+    "#wset",
+    "#wset2",
+    "#winestudent",
+    "#riesling",
+    "#mosel",
+    "#alsace",
+    "#clarevalley",
+    "#whitewine",
+    "#acidity",
+    "#learnwine",
+    "#wineeducation"
+  ],
+  "alt": "Animated explainer reel on a cream background with a \"Wine · Level 2\" badge and a voiceover. Three glasses from pale to golden white wine: the secret is high acidity. A bunch of white grapes and a lemon: aromatic, high acidity, cool to moderate climates. A steel tank and a pale glass: inert vessels, no oak flavours. Four glasses from pale to golden: dry to sweet, also suits noble rot. A golden glass: high acidity balances the sweetness. A list: Mosel, light medium-sweet styles; Alsace, dry, floral, unoaked; Clare and Eden Valley, dry with lime and lemon. A pale glass turning golden: ages for years, honey and petrol. Recap, then a closing card with The Wine Goat logo and \"thewinegoat.com\". Captions match the voice; original ukulele music."
 }

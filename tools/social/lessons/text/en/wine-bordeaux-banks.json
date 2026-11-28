@@ -1,23 +1,95 @@
 {
   "title": "Bordeaux: Left Bank vs Right Bank",
-  "cover": { "arc": "Left Bank vs Right Bank", "sub": "Bordeaux, explained in a minute" },
-  "mapLabels": { "ocean": "Atlantic", "gironde": "Gironde", "garonne": "Garonne", "dordogne": "Dordogne", "leftBank": "Left Bank", "rightBank": "Right Bank", "medoc": "Médoc", "graves": "Graves", "sauternes": "Sauternes", "pomerol": "Pomerol", "stemilion": "Saint-Émilion", "bordeaux": "Bordeaux" },
+  "cover": {
+    "arc": "Left Bank vs Right Bank",
+    "sub": "Bordeaux, explained in a minute"
+  },
+  "mapLabels": {
+    "ocean": "Atlantic",
+    "gironde": "Gironde",
+    "garonne": "Garonne",
+    "dordogne": "Dordogne",
+    "leftBank": "Left Bank",
+    "rightBank": "Right Bank",
+    "medoc": "Médoc",
+    "graves": "Graves",
+    "sauternes": "Sauternes",
+    "pomerol": "Pomerol",
+    "stemilion": "Saint-Émilion",
+    "bordeaux": "Bordeaux"
+  },
   "scenes": [
-    { "kicker": "Bordeaux", "title": "Left Bank <em>vs Right Bank</em>", "labels": {},
-      "vo": "In Bordeaux, everyone talks about the Left Bank and the Right Bank. Here is what it means in the glass." },
-    { "kicker": "The rivers", "title": "Where <em>two rivers meet</em>", "labels": {},
-      "vo": "Bordeaux is split by the Gironde estuary, where the Garonne and Dordogne rivers meet." },
-    { "kicker": "Left Bank", "title": "Médoc, Graves, <em>Sauternes</em>", "labels": {}, "lines": ["<b>Cabernet Sauvignon</b> usually leads"],
-      "vo": "West and south of the Gironde and the Garonne lies the Left Bank, with the Médoc, Graves and Sauternes. Here, Cabernet Sauvignon usually leads the blend." },
-    { "kicker": "Why Cabernet?", "title": "The secret <em>is gravel</em>", "labels": { "drain": "Drains quickly after heavy rain", "heat": "Soaks up heat, gives it back in the evening" },
-      "vo": "Many Left Bank soils are full of stones, called gravel. After heavy rain they drain quickly, and they soak up heat in the day and give it back into the evening, helping Cabernet ripen." },
-    { "kicker": "Right Bank", "title": "Saint-Émilion <em>and Pomerol</em>", "labels": {}, "lines": ["<b>Merlot</b> country"],
-      "vo": "North and east of the Gironde and the Dordogne lies the Right Bank, with Saint-Émilion and Pomerol. This is Merlot country." },
-    { "kicker": "In the glass", "title": "Names <em>to know</em>", "labels": { "leftT": "Left Bank", "l1": "Cabernet Sauvignon leads", "l2": "Pauillac, Margaux", "rightT": "Right Bank", "r1": "Merlot leads", "r2": "Full-bodied, intense black fruit" },
-      "vo": "On the Left Bank, look for names like Pauillac and Margaux, in the Haut-Médoc. On the Right Bank, Saint-Émilion and Pomerol give the most famous Merlots: full-bodied, with intense black fruit, and able to age for many years." },
-    { "kicker": "Recap", "title": "Cabernet <em>or Merlot?</em>", "labels": {},
-      "vo": "Left Bank: Cabernet on gravel. Right Bank: Merlot. Practise the Bordeaux questions free on thewinegoat.com." }
+    {
+      "kicker": "Bordeaux",
+      "title": "Left Bank <em>vs Right Bank</em>",
+      "labels": {},
+      "vo": "In Bordeaux, everyone talks about the Left Bank and the Right Bank. Here is what it means in the glass."
+    },
+    {
+      "kicker": "The rivers",
+      "title": "Where <em>two rivers meet</em>",
+      "labels": {},
+      "vo": "Bordeaux is split by the Gironde estuary, where the Garonne and Dordogne rivers meet."
+    },
+    {
+      "kicker": "Left Bank",
+      "title": "Médoc, Graves, <em>Sauternes</em>",
+      "labels": {},
+      "lines": [
+        "<b>Cabernet Sauvignon</b> usually leads"
+      ],
+      "vo": "West and south of the Gironde and the Garonne lies the Left Bank, with the Médoc, Graves and Sauternes. Here, Cabernet Sauvignon usually leads the blend."
+    },
+    {
+      "kicker": "Why Cabernet?",
+      "title": "The secret <em>is gravel</em>",
+      "labels": {
+        "drain": "Drains quickly after heavy rain",
+        "heat": "Soaks up heat, gives it back in the evening"
+      },
+      "vo": "Many Left Bank soils are full of stones, called gravel. After heavy rain they drain quickly, and they soak up heat in the day and give it back into the evening, helping Cabernet ripen."
+    },
+    {
+      "kicker": "Right Bank",
+      "title": "Saint-Émilion <em>and Pomerol</em>",
+      "labels": {},
+      "lines": [
+        "<b>Merlot</b> country"
+      ],
+      "vo": "North and east of the Gironde and the Dordogne lies the Right Bank, with Saint-Émilion and Pomerol. This is Merlot country."
+    },
+    {
+      "kicker": "In the glass",
+      "title": "Names <em>to know</em>",
+      "labels": {
+        "leftT": "Left Bank",
+        "l1": "Cabernet Sauvignon leads",
+        "l2": "Pauillac, Margaux",
+        "rightT": "Right Bank",
+        "r1": "Merlot leads",
+        "r2": "Full-bodied, intense black fruit"
+      },
+      "vo": "On the Left Bank, look for names like Pauillac and Margaux, in the Haut-Médoc. On the Right Bank, Saint-Émilion and Pomerol give the most famous Merlots: full-bodied, with intense black fruit, and able to age for many years."
+    },
+    {
+      "kicker": "Recap",
+      "title": "Cabernet <em>or Merlot?</em>",
+      "labels": {},
+      "vo": "Left Bank: Cabernet on gravel. Right Bank: Merlot."
+    }
   ],
-  "hashtags": ["#wset", "#wset2", "#winestudent", "#bordeaux", "#leftbank", "#rightbank", "#cabernetsauvignon", "#merlot", "#saintemilion", "#learnwine", "#wineeducation"],
-  "alt": "Animated explainer reel on a deep burgundy background with a \"Wine · Level 2\" badge and a voiceover. A schematic map of Bordeaux, not to scale: the Gironde estuary draws itself where the Garonne and Dordogne meet. The Left Bank lights up with the Médoc, Graves and Sauternes, where Cabernet Sauvignon usually leads. Gravel soil and a sun: gravel drains quickly after heavy rain and gives heat back in the evening. The Right Bank lights up with Pomerol and Saint-Émilion, Merlot country. Two columns with a deep red and a ruby glass: Pauillac and Margaux on the Left Bank; full-bodied Merlots with intense black fruit on the Right Bank. Recap map and \"Practise free on thewinegoat.com\". Captions match the voice; original jazz swing music."
+  "hashtags": [
+    "#wset",
+    "#wset2",
+    "#winestudent",
+    "#bordeaux",
+    "#leftbank",
+    "#rightbank",
+    "#cabernetsauvignon",
+    "#merlot",
+    "#saintemilion",
+    "#learnwine",
+    "#wineeducation"
+  ],
+  "alt": "Animated explainer reel on a deep burgundy background with a \"Wine · Level 2\" badge and a voiceover. A schematic map of Bordeaux, not to scale: the Gironde estuary draws itself where the Garonne and Dordogne meet. The Left Bank lights up with the Médoc, Graves and Sauternes, where Cabernet Sauvignon usually leads. Gravel soil and a sun: gravel drains quickly after heavy rain and gives heat back in the evening. The Right Bank lights up with Pomerol and Saint-Émilion, Merlot country. Two columns with a deep red and a ruby glass: Pauillac and Margaux on the Left Bank; full-bodied Merlots with intense black fruit on the Right Bank. Recap map, then a closing card with The Wine Goat logo and \"thewinegoat.com\". Captions match the voice; original jazz swing music."
 }
