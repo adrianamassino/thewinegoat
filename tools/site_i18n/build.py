@@ -230,6 +230,9 @@ def build_page(l, g, base, region, tr, lm, miss=None):
         doc = doc.replace('<meta property="og:url"', f'<meta property="og:locale" content="{C.OGLOC[l]}"><meta property="og:url"', 1)
     if g == '_home':
         doc = re.sub(r'(<details class="lg3"><summary>)[^<]*(</summary>)', r'\1🌍\2', doc, count=1)
+        if l in C.NL.LANGS:   # 'answers saved to your profile' note of returning app users: the home's own table only has it/fr/en/es
+            row = json.dumps([tr('{n} answers saved to your profile', 'data'), tr('Continue', 'data')], ensure_ascii=False)
+            doc = doc.replace("var K='wset3-progress-v1',PT={", "var K='wset3-progress-v1',PT={" + ''.join(f"'{c}':{row}," for c in {l, C.href(l)}), 1)
     if g != '_home':
         # header: brand → language home, switcher, button; footer of that language
         hm = C.home(l) if lm.ok(C.home(l)) else '/'
