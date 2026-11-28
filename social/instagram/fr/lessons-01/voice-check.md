@@ -5,7 +5,7 @@ Targets: voice about −16 LUFS, music about 14 dB under the voice while it spea
 
 | # | Reel | Course | Music style | Voice | Duration | Size | Final I (LUFS) | True peak (dBTP) | LRA (LU) | Voice (LUFS) | Music under voice (LUFS) | Music bed, no voice (LUFS) | Min short-term (LUFS) | Silent gaps |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | lesson-wine-skins-colour-tannin | Vin · Niveau 1 | ukulele | ff_siwis | 65.7 s | 8.57 MB | -15 | -1.6 | 1.7 | -16 | -31.8 (−15.8 dB) | – | -17.4 | 0 |
+| 1 | lesson-wine-skins-colour-tannin | Vin · Niveau 1 | ukulele | ff_siwis | 64.8 s | 8.56 MB | -15 | -1.6 | 1.7 | -16 | -31.7 (−15.7 dB) | – | -17.4 | 0 |
 
 Voices: bf_emma = British female (en-gb), af_heart = American female (en-us), bm_george = British male (en-gb). One voice per reel, rotated so neighbouring reels never share one.
 Change a voice: set `voice` on the reel (or `voice` on the batch / `TWG_VOICE` for all) in tools/social/batches/lessons-01.js and rebuild that reel with `--reels=<id>`.

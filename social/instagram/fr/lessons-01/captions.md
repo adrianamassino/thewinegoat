@@ -5,10 +5,10 @@ Série française. Publiez 2 à 3 leçons par jour dans cet ordre.
 Rules for every voice reel: explanatory mini-lesson (no multiple choice, no A/B/C, no guess/rank/match), a matching visual for every step at the moment it is said, mostly wine, captions = full voiceover text + "Practise free on thewinegoat.com" + credits + hashtags (≤ 2,200 characters). See tools/social/README.md.
 
 ## 1 · Pourquoi le vin rouge est rouge
-Files: `reels/lesson-wine-skins-colour-tannin.mp4` + `reels/lesson-wine-skins-colour-tannin_cover.png` · Vin · Niveau 1 · 65.7 s · 8.57 MB · -15 LUFS, true peak -1.6 dBTP
-**Music:** ukulele · **Voice:** ff_siwis · caption 1436/2200 characters
+Files: `reels/lesson-wine-skins-colour-tannin.mp4` + `reels/lesson-wine-skins-colour-tannin_cover.png` · Vin · Niveau 1 · 64.8 s · 8.56 MB · -15 LUFS, true peak -1.6 dBTP
+**Music:** ukulele · **Voice:** ff_siwis · caption 1356/2200 characters
 
-**Caption** (copy as is: full voiceover text, CTA, credits, hashtags)
+**Caption** (copy as is: full voiceover text, credits, hashtags, closing CTA line)
 ```
 VIN · NIVEAU 1
 Pourquoi le vin rouge est rouge
@@ -25,11 +25,11 @@ Le rosé commence de la même façon, mais le contact avec les peaux reste court
 
 Pour le vin blanc, les raisins sont foulés et pressés d’abord, si bien que seul le jus fermente. C’est pour cela que les blancs sont pâles et sans tanins notables. On peut même faire un vin blanc avec des raisins noirs, si l’on retire les peaux tout de suite.
 
-Blanc : pressé avant la fermentation. Rosé : quelques heures sur les peaux. Rouge : fermenté avec les peaux. Entraînez-vous gratuitement sur les questions de vinification sur thewinegoat.com.
-
-Entraînez-vous gratuitement sur thewinegoat.com
+Blanc : pressé avant la fermentation. Rosé : quelques heures sur les peaux. Rouge : fermenté avec les peaux.
 
 #wset #wset1 #vin #vinrouge #vinrose #vinblanc #vinification #tanins #oenologie #apprendrelevin #sommelier
+
+Entraînez-vous gratuitement sur thewinegoat.com/fr
 ```
 
 **Alt text**
