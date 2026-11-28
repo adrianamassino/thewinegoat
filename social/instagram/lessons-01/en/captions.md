@@ -75,7 +75,7 @@ Animated explainer reel on a deep green background with a "Wine · Level 2" badg
 ---
 
 ## 3 · New oak vs old oak
-Files: `reels/lesson-wine-oak-new-old.mp4` + `reels/lesson-wine-oak-new-old_cover.png` · Wine · Level 2 · 76.8 s · 8.56 MB · -15 LUFS, true peak -1.7 dBTP
+Files: `reels/lesson-wine-oak-new-old.mp4` + `reels/lesson-wine-oak-new-old_cover.png` · Wine · Level 2 · 76.1 s · 8.54 MB · -15 LUFS, true peak -1.5 dBTP
 **Music:** folk · **Voice:** bm_george · caption 1248/2200 characters
 
 **Caption** (copy as is: full voiceover text, credits, hashtags, closing CTA line)
