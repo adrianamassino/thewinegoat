@@ -1,0 +1,165 @@
+{
+ "about": "Translation work units for the languages of the second wave (TRANSLATE.md, section \"Work units\"). One unit = one language x the groups listed; each group is one file tools/site_i18n/<lang>/<group>.json written by one translator. Order = recommended order per language.",
+ "langs": [
+  "vi",
+  "id",
+  "uk",
+  "he",
+  "bg",
+  "sr",
+  "mk",
+  "lt",
+  "lv",
+  "et",
+  "ka",
+  "hy",
+  "ms",
+  "hi",
+  "dv"
+ ],
+ "done": [
+  "_home",
+  "_images"
+ ],
+ "order": [
+  "C",
+  "G01",
+  "G02",
+  "G03",
+  "S",
+  "G04",
+  "G05",
+  "G06",
+  "G07",
+  "G08",
+  "P",
+  "G09",
+  "G10",
+  "G11",
+  "G12",
+  "G13",
+  "G14",
+  "G15",
+  "G16",
+  "G17"
+ ],
+ "units": {
+  "C": [
+   "_core"
+  ],
+  "S": [
+   "_spirits"
+  ],
+  "P": [
+   "_photos"
+  ],
+  "G01": [
+   "wset-level-1",
+   "wset-level-2",
+   "wset-level-3"
+  ],
+  "G02": [
+   "wset-levels-explained",
+   "how-to-pass-wset-level-2",
+   "how-to-pass-wset-level-3"
+  ],
+  "G03": [
+   "wset-level-1-practice-questions",
+   "wset-level-2-practice-questions",
+   "wset-level-3-practice-questions"
+  ],
+  "G04": [
+   "wset-level-3-mock-exam",
+   "wset-level-3-exam-format",
+   "wset-level-3-short-answer-questions"
+  ],
+  "G05": [
+   "wset-level-1-study-guide",
+   "wset-level-2-grapes-and-regions",
+   "wset-level-3-grape-varieties"
+  ],
+  "G06": [
+   "wset-level-3-flashcards",
+   "wset-systematic-approach-to-tasting",
+   "wset-level-2-vs-level-3"
+  ],
+  "G07": [
+   "is-wset-worth-it",
+   "wset-diploma-level-4",
+   "wset-diploma-study-tips"
+  ],
+  "G08": [
+   "wset-vs-court-of-master-sommeliers",
+   "schools",
+   "wset-3-questions-by-region"
+  ],
+  "G09": [
+   "wset-3-questions__alsace-loire",
+   "wset-3-questions__australia-new-zealand",
+   "wset-3-questions__austria-hungary"
+  ],
+  "G10": [
+   "wset-3-questions__bordeaux",
+   "wset-3-questions__burgundy-beaujolais",
+   "wset-3-questions__chile-argentina"
+  ],
+  "G11": [
+   "wset-3-questions__climate-and-environment",
+   "wset-3-questions__food-and-wine-pairing",
+   "wset-3-questions__germany"
+  ],
+  "G12": [
+   "wset-3-questions__greece",
+   "wset-3-questions__italy",
+   "wset-3-questions__port-fortified-wines"
+  ],
+  "G13": [
+   "wset-3-questions__portugal",
+   "wset-3-questions__red-and-rose-winemaking",
+   "wset-3-questions__rhone"
+  ],
+  "G14": [
+   "wset-3-questions__sherry",
+   "wset-3-questions__south-africa",
+   "wset-3-questions__southern-france"
+  ],
+  "G15": [
+   "wset-3-questions__spain",
+   "wset-3-questions__sparkling-wines-champagne",
+   "wset-3-questions__storage-and-service"
+  ],
+  "G16": [
+   "wset-3-questions__tasting-sat",
+   "wset-3-questions__usa-canada",
+   "wset-3-questions__vine-and-grape-varieties"
+  ],
+  "G17": [
+   "wset-3-questions__vineyard-management",
+   "wset-3-questions__white-winemaking",
+   "wset-3-questions__wine-business-and-pricing",
+   "wset-3-questions__winemaking"
+  ]
+ },
+ "segment_words": {
+  "C": 26329,
+  "S": 28874,
+  "P": 6242,
+  "G01": 10765,
+  "G02": 10301,
+  "G03": 10458,
+  "G04": 11182,
+  "G05": 10635,
+  "G06": 12022,
+  "G07": 11969,
+  "G08": 10329,
+  "G09": 11182,
+  "G10": 11185,
+  "G11": 11342,
+  "G12": 11322,
+  "G13": 11145,
+  "G14": 11202,
+  "G15": 11324,
+  "G16": 12014,
+  "G17": 14366
+ }
+}

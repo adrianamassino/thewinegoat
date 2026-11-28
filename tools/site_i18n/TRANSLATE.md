@@ -97,6 +97,45 @@ Same workflow, same group files and publishing rules as above (`python3 tools/si
 - The FAQ answer "Which languages is it available in?" says the site is in that language but the **app interface is
   not yet** (it is in 14 languages, which are named); the home quiz shows its questions in English (interface translated).
 
+### Work units (second wave: vi id uk he bg sr mk lt lv et ka hy ms hi dv)
+Done for all 15: `_home`, `_images` (the homes are live). Left per language: 20 units, about 254,000 words. One unit =
+**one language × the groups below**, one translator, one commit; the same list is in `tools/site_i18n/workunits.json`
+(`order` = recommended order: the core hub first, because the home's guide directory links to it, then the level
+guides and practice questions, which get the most search traffic).
+
+| unit | groups (files `tools/site_i18n/<lang>/<group>.json`) | words |
+|---|---|---|
+| C | _core | 26,329 |
+| G01 | wset-level-1 wset-level-2 wset-level-3 | 10,765 |
+| G02 | wset-levels-explained how-to-pass-wset-level-2 how-to-pass-wset-level-3 | 10,301 |
+| G03 | wset-level-1-practice-questions wset-level-2-practice-questions wset-level-3-practice-questions | 10,458 |
+| S | _spirits | 28,874 |
+| G04 | wset-level-3-mock-exam wset-level-3-exam-format wset-level-3-short-answer-questions | 11,182 |
+| G05 | wset-level-1-study-guide wset-level-2-grapes-and-regions wset-level-3-grape-varieties | 10,635 |
+| G06 | wset-level-3-flashcards wset-systematic-approach-to-tasting wset-level-2-vs-level-3 | 12,022 |
+| G07 | is-wset-worth-it wset-diploma-level-4 wset-diploma-study-tips | 11,969 |
+| G08 | wset-vs-court-of-master-sommeliers schools wset-3-questions-by-region | 10,329 |
+| P | _photos | 6,242 |
+| G09 | wset-3-questions__alsace-loire wset-3-questions__australia-new-zealand wset-3-questions__austria-hungary | 11,182 |
+| G10 | wset-3-questions__bordeaux wset-3-questions__burgundy-beaujolais wset-3-questions__chile-argentina | 11,185 |
+| G11 | wset-3-questions__climate-and-environment wset-3-questions__food-and-wine-pairing wset-3-questions__germany | 11,342 |
+| G12 | wset-3-questions__greece wset-3-questions__italy wset-3-questions__port-fortified-wines | 11,322 |
+| G13 | wset-3-questions__portugal wset-3-questions__red-and-rose-winemaking wset-3-questions__rhone | 11,145 |
+| G14 | wset-3-questions__sherry wset-3-questions__south-africa wset-3-questions__southern-france | 11,202 |
+| G15 | wset-3-questions__spain wset-3-questions__sparkling-wines-champagne wset-3-questions__storage-and-service | 11,324 |
+| G16 | wset-3-questions__tasting-sat wset-3-questions__usa-canada wset-3-questions__vine-and-grape-varieties | 12,014 |
+| G17 | wset-3-questions__vineyard-management wset-3-questions__white-winemaking wset-3-questions__wine-business-and-pricing wset-3-questions__winemaking | 14,366 |
+
+How a translator works on one unit (repo root, own worktree per language, e.g. `wt-tr-vi`):
+1. Read `LANG_NOTES.json` for the language and the rules above (Writing rules, Format rules); open the published
+   English page of each group for context, and the language's home (`/<lang>/`) for its terminology.
+2. Write the files (directly, or with `tm/tm.py next|add|emit <lang>` so repeated strings are translated once).
+   `_core` and `_spirits` are single files of 26k/29k words: one translator each, all-or-nothing.
+3. `python3 tools/site_i18n/build.py <lang> --check --group <g1,g2,…>` until it prints the pages as ready and no `✗`
+   (asset groups print `ok`); then `python3 tools/site_i18n/build.py <lang>` and `bash tools/seo_tech/check_site.sh`.
+4. Commit only `tools/site_i18n/<lang>/…` plus the pages and sitemaps the build changed; rebase, check again, push.
+A page appears only when its whole English page is translated; hreflang, switchers, sitemaps and llms.txt follow.
+
 Optional per-language translation memory (strings repeated across pages translated once): `tools/site_i18n/tm/tm.py`
 (`next / add / emit / stat`); `emit` writes the group files above. Romanian has a started memory in `tm/ro.json`.
 The home quiz shows English questions for these languages (its interface is translated in `assets/homequiz.js`).
