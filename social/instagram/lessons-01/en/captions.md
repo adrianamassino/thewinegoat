@@ -468,7 +468,7 @@ Animated explainer reel on a cream background with a "Wine · Level 2" badge and
 ---
 
 ## 14 · Joven, Crianza, Reserva, Gran Reserva
-Files: `reels/lesson-wine-spanish-ageing.mp4` + `reels/lesson-wine-spanish-ageing_cover.png` · Wine · Level 3 · 64.5 s
+Files: `reels/lesson-wine-spanish-ageing.mp4` + `reels/lesson-wine-spanish-ageing_cover.png` · Wine · Level 3 · 64.5 s · 8.55 MB · -15.1 LUFS, true peak -1.7 dBTP
 **Music:** cinematic · **Voice:** af_heart · caption 1174/2200 characters
 
 **Caption** (copy as is: full voiceover text, credits, hashtags, closing CTA line)
