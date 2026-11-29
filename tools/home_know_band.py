@@ -26,8 +26,10 @@ T = {
          ('Desafiá a otros expertos del vino', 'Desafiá a un amigo y subí en la clasificación.')]),
 }
 CSS = ('<style id="know3-css">.know3{position:relative;overflow:hidden;background:linear-gradient(135deg,#8c1d40,#5a1029);color:#fff;padding:54px 20px;text-align:center}'
+       '.knowq{font-family:Fraunces,Georgia,serif;font-weight:800;font-size:clamp(30px,4.6vw,54px);line-height:1.05;margin:0 0 10px}.knowq a{color:#8c1d40;text-decoration:none;background:linear-gradient(transparent 72%,rgba(212,162,58,.5) 72% 92%,transparent 92%)}'
+       '.hero3 h1{font-size:clamp(30px,4.2vw,50px)!important}'
        '.know3 h2{font-family:Fraunces,Georgia,serif;font-weight:800;font-size:clamp(34px,6vw,64px);line-height:1.05;margin:0 0 10px;color:#fff}'
-       '.know3 .ks{font-size:19px;color:#f8e9ee;margin:0 0 26px}.know3 ul{list-style:none;margin:0 auto 28px;padding:0;max-width:1040px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;text-align:left}'
+       '.know3 .ks{font-family:Fraunces,Georgia,serif;font-weight:800;font-size:clamp(24px,3.4vw,36px);color:#fff;margin:0 0 26px}.know3 ul{list-style:none;margin:0 auto 28px;padding:0;max-width:1040px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;text-align:left}'
        '.know3 li{border:1px solid rgba(255,255,255,.28);border-radius:10px;padding:18px 20px}.know3 li b{display:block;font-family:Fraunces,Georgia,serif;font-size:21px;margin-bottom:4px;color:#f3d48a}'
        '.know3 li span{font-size:15.5px;line-height:1.5;color:#f8e9ee}.know3 .kb{display:inline-flex;align-items:center;min-height:52px;padding:12px 28px;border-radius:999px;background:#d4a23a;color:#2a1b20;font-weight:800;text-decoration:none;font-size:17px}'
        '.know3>*{position:relative;z-index:1}.know3 .kz{position:absolute;inset:0;z-index:0;pointer-events:none}'
@@ -49,8 +51,12 @@ for lang, (d, h, sub, btn, pts) in T.items():
     j = s2.index('</section>', i) + len('</section>')
     href = re.search(r'href="([^"]+)"[^>]*>[^<]*10\s*min', s2[i:j]) or re.search(r'href="([^"]*/app/[^"]*)"', s2[i:j])
     href = href.group(1) if href else '/app/'
-    band = (f'\n<section class="know3" id="know">{BUB}<h2>{h}</h2><p class="ks">{sub}</p><ul>'
+    band = (f'\n<section class="know3" id="know">{BUB}<p class="ks">{sub}</p><ul>'
             + ''.join(f'<li><b>{a}</b><span>{b}</span></li>' for a, b in pts) + f'</ul><a class="kb" href="{href}">{btn} →</a></section>')
+    # the question itself sits in the hero, right above the main title
+    s2 = re.sub(r'<p class="knowq">.*?</p>', '', s2)
+    hero = s2[i:j]; hero2 = re.sub(r'(<h1[ >])', f'<p class="knowq"><a href="{href}">{h}</a></p>' + r'\1', hero, count=1)
+    s2 = s2[:i] + hero2 + s2[j:]; j = i + len(hero2)
     s2 = s2[:j] + band + s2[j:]
     s2 = s2.replace('</head>', CSS + '</head>', 1)
     if s2 != s: open(p, 'w', encoding='utf8').write(s2); n += 1
