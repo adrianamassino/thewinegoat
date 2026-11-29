@@ -72,14 +72,38 @@ def img(m, lang, eager=False, sizes="(max-width:700px) 46vw, 300px"):
     return (f'<img src="/img/founder/{m["file"]}-s.webp" srcset="/img/founder/{m["file"]}-s.webp {w2}w, /img/founder/{m["file"]}.webp {w1}w" '
             f'sizes="{sizes}" width="{w2}" height="{h2}" alt="{e(m[lang])}" {load}>')
 
+def rows_of(items, target):
+    """Split photos into rows whose summed aspect ratios are as even as possible (every row fills its width exactly)."""
+    ars = [m["w"] / m["h"] for m in items]; n = len(ars); tot = sum(ars)
+    if not n: return []
+    k = max(1, min(n, round(tot / target + 0.25)))
+    INF = 1e9; best = [[INF] * (k + 1) for _ in range(n + 1)]; cut = [[0] * (k + 1) for _ in range(n + 1)]; best[0][0] = 0
+    pre = [0]
+    for a in ars: pre.append(pre[-1] + a)
+    for i in range(1, n + 1):
+        for j in range(1, min(i, k) + 1):
+            for c in range(j - 1, i):
+                v = max(best[c][j - 1], abs((pre[i] - pre[c]) - tot / k))
+                if v < best[i][j]: best[i][j] = v; cut[i][j] = c
+    out = []; i = n; j = k
+    while j > 0:
+        c = cut[i][j]; out.append(items[c:i]); i = c; j -= 1
+    return out[::-1]
+
 def strip(g, lang, L):
-    """A place as one filmstrip: photos at one height in their own proportions, the founder's first, bleeding off the right edge."""
+    """A place as one still composition (no carousel): the lead photo large on one side, the others in rows that fill the rest,
+    every photo in its own proportions; one caption line under it."""
     items = sorted(BY[g], key=lambda m: (not m["star"], not m["me"])); places = []
     for m in items:
         if m["pl"][lang] not in places: places.append(m["pl"][lang])
-    tiles = "".join(f'<li{" class=star" if m["star"] else ""}><button type="button" class="zoom" style="--ar:{m["w"] / m["h"]:.3f}" data-full="/img/founder/{m["file"]}.webp" data-cap="{e(m[lang])}" aria-label="{e(L["photo_of"] + ": " + m[lang])}">{img(m, lang, sizes="(max-width:700px) 70vw, 420px")}</button></li>' for m in items)
-    nav = (f'<div class="snav"><button type="button" class="sprev" aria-label="{e(L["prev"])}">←</button><button type="button" class="snext" aria-label="{e(L["next"])}">→</button></div>' if len(items) > 2 else "")
-    return f'<figure class="strip{" few" if len(items) <= 2 else ""}"><ul class="reel" tabindex="0" aria-label="{e(", ".join(places))}">{tiles}</ul><figcaption><span>{e(", ".join(places))}</span>{nav}</figcaption></figure>'
+    tile = lambda m, sz="(max-width:700px) 46vw, 300px": f'<button type="button" class="zoom" style="--ar:{m["w"] / m["h"]:.3f}" data-full="/img/founder/{m["file"]}.webp" data-cap="{e(m[lang])}" aria-label="{e(L["photo_of"] + ": " + m[lang])}">{img(m, lang, sizes=sz)}</button>'
+    rows = lambda its, t: "".join('<div class="prow">' + "".join(tile(m) for m in r) + '</div>' for r in rows_of(its, t))
+    lead = items[0] if items[0]["star"] else None; rest = items[1:] if lead else items
+    if lead and rest:
+        inner = f'<div class="comp"><div class="lead">{tile(lead, "(max-width:900px) 92vw, 500px")}</div><div class="rest">{rows(rest, 2.3)}</div></div>'
+    elif lead: inner = f'<div class="comp one"><div class="lead">{tile(lead, "(max-width:900px) 92vw, 500px")}</div></div>'
+    else: inner = f'<div class="rest">{rows(rest, 3.4)}</div>'
+    return f'<figure class="strip"><div class="in">{inner}<figcaption>{e(", ".join(places))}</figcaption></div></figure>'
 
 def chapter(h, ps, g, lang, L, extra="", h_tag="h2", cls=""):
     return (f'<section class="chap {cls}" id="{g}"><div class="col"><{h_tag}>{e(h)}</{h_tag}>' + "".join(f"<p>{e(p)}</p>" for p in ps if p) + extra + '</div>'
@@ -162,6 +186,20 @@ CSS = r"""<style id="founder-css">
 }
 @media (max-width:560px){.fdr .in,.chap .col,.fnote{padding-left:18px;padding-right:18px}.strip{padding-left:18px}.reel{gap:10px;padding-right:18px;--h:clamp(240px,74vw,340px)}.reel li.star{--h:clamp(330px,108vw,480px)}.strip figcaption{padding-right:18px}.snav{display:none}.creds li{flex-direction:column;gap:2px}.creds li span{text-align:left;max-width:none}}
 @media (prefers-reduced-motion:reduce){.fizz{display:none}.dips .zoom{transition:none}.reel{scroll-behavior:auto}}
+.strip{margin:36px 0 0;padding:0}
+.strip figcaption{display:block;margin:14px 0 0;padding:0;font-family:Fraunces,Georgia,serif;font-style:italic;font-size:17px;color:var(--mut)}
+.comp{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:12px;align-items:start}
+.chap:nth-of-type(even) .comp{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}.chap:nth-of-type(even) .comp .lead{order:2}
+.comp.one{grid-template-columns:minmax(0,460px)}
+.rest{display:flex;flex-direction:column;gap:12px;min-width:0}
+.prow{display:flex;gap:12px}
+.strip .zoom{display:block;padding:0;border:0;background:#efe6dc;cursor:zoom-in;border-radius:4px;overflow:hidden;min-width:0}
+.prow .zoom{flex:calc(var(--ar)*100) 1 0;aspect-ratio:var(--ar)}
+.lead .zoom{width:100%;aspect-ratio:var(--ar);box-shadow:0 44px 64px -44px rgba(63,11,30,.6)}
+.strip .zoom img{display:block;width:100%;height:100%;object-fit:cover}
+.strip .zoom:focus-visible{outline:3px solid var(--gold);outline-offset:-3px}
+@media (max-width:900px){.comp,.chap:nth-of-type(even) .comp{grid-template-columns:1fr}.chap:nth-of-type(even) .comp .lead{order:0}.comp.one{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:560px){.comp,.rest,.prow{gap:8px}.prow{flex-wrap:wrap}.prow .zoom{flex:calc(var(--ar)*100) 1 calc(var(--ar)*120px)}}
 </style>"""
 FIZZ_HERO = '<span class="fizz" aria-hidden="true"><i style="left:21%;width:14px;height:14px;animation-duration:15s;animation-delay:-20s;--sw:-18px"></i><i style="left:70%;width:8px;height:8px;animation-duration:10s;animation-delay:-11s;--sw:-18px"></i><i style="left:6%;width:10px;height:10px;animation-duration:10s;animation-delay:-13s;--sw:18px"></i><i style="left:32%;width:8px;height:8px;animation-duration:10s;animation-delay:-17s;--sw:18px"></i><i style="left:74%;width:6px;height:6px;animation-duration:10s;animation-delay:-7s;--sw:-18px"></i><i style="left:8%;width:18px;height:18px;animation-duration:12s;animation-delay:-1s;--sw:-10px"></i><i style="left:55%;width:12px;height:12px;animation-duration:11s;animation-delay:-17s;--sw:-18px"></i><i style="left:73%;width:12px;height:12px;animation-duration:19s;animation-delay:-5s;--sw:-18px"></i><i style="left:49%;width:10px;height:10px;animation-duration:10s;animation-delay:-17s;--sw:-18px"></i><i style="left:81%;width:6px;height:6px;animation-duration:12s;animation-delay:-15s;--sw:18px"></i><i style="left:61%;width:14px;height:14px;animation-duration:18s;animation-delay:-14s;--sw:10px"></i><i style="left:33%;width:12px;height:12px;animation-duration:11s;animation-delay:-7s;--sw:-18px"></i><i style="left:69%;width:12px;height:12px;animation-duration:16s;animation-delay:-10s;--sw:18px"></i><i style="left:79%;width:12px;height:12px;animation-duration:10s;animation-delay:-3s;--sw:18px"></i><i style="left:45%;width:8px;height:8px;animation-duration:11s;animation-delay:-15s;--sw:18px"></i><i style="left:87%;width:6px;height:6px;animation-duration:10s;animation-delay:-17s;--sw:10px"></i><i style="left:90%;width:14px;height:14px;animation-duration:14s;animation-delay:-19s;--sw:18px"></i><i style="left:10%;width:24px;height:24px;animation-duration:10s;animation-delay:-8s;--sw:18px"></i><i style="left:9%;width:8px;height:8px;animation-duration:20s;animation-delay:-9s;--sw:18px"></i><i style="left:93%;width:12px;height:12px;animation-duration:15s;animation-delay:-11s;--sw:-18px"></i><i style="left:47%;width:24px;height:24px;animation-duration:11s;animation-delay:-19s;--sw:-18px"></i><i style="left:9%;width:24px;height:24px;animation-duration:12s;animation-delay:-9s;--sw:-10px"></i></span>'
 FIZZ_BAND = '<span class="fizz" aria-hidden="true"><i style="left:52%;width:10px;height:10px;animation-duration:15s;animation-delay:-15s;--sw:-18px"></i><i style="left:59%;width:8px;height:8px;animation-duration:15s;animation-delay:-17s;--sw:10px"></i><i style="left:57%;width:8px;height:8px;animation-duration:17s;animation-delay:-8s;--sw:18px"></i><i style="left:89%;width:14px;height:14px;animation-duration:15s;animation-delay:-7s;--sw:-10px"></i><i style="left:24%;width:8px;height:8px;animation-duration:11s;animation-delay:-7s;--sw:-10px"></i><i style="left:64%;width:6px;height:6px;animation-duration:18s;animation-delay:-5s;--sw:10px"></i><i style="left:2%;width:12px;height:12px;animation-duration:11s;animation-delay:-13s;--sw:10px"></i><i style="left:18%;width:14px;height:14px;animation-duration:20s;animation-delay:-16s;--sw:-18px"></i><i style="left:89%;width:24px;height:24px;animation-duration:17s;animation-delay:-12s;--sw:18px"></i><i style="left:52%;width:18px;height:18px;animation-duration:10s;animation-delay:-15s;--sw:18px"></i><i style="left:26%;width:6px;height:6px;animation-duration:10s;animation-delay:-6s;--sw:18px"></i><i style="left:16%;width:8px;height:8px;animation-duration:14s;animation-delay:-19s;--sw:-18px"></i><i style="left:2%;width:8px;height:8px;animation-duration:18s;animation-delay:-4s;--sw:-18px"></i><i style="left:80%;width:14px;height:14px;animation-duration:9s;animation-delay:-2s;--sw:-10px"></i><i style="left:21%;width:18px;height:18px;animation-duration:19s;animation-delay:-8s;--sw:10px"></i><i style="left:62%;width:14px;height:14px;animation-duration:10s;animation-delay:-3s;--sw:18px"></i></span>'
