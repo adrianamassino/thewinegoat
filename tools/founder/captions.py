@@ -93,4 +93,5 @@ C = [
 ('École des Vins et Spiritueux, Paris', 'Diploma in French wines and spirits, Level 2, with the highest mention.', 'École des Vins et Spiritueux, Parigi', 'Diploma in vini e distillati francesi, Livello 2, con la menzione più alta.'),
 ('Comité Champagne', 'Champagne Education certificate: Level 3, Champagne Expert, 93%.', 'Comité Champagne', 'Certificato Champagne Education: Livello 3, Champagne Expert, 93%.'),
 ('HEC Paris', 'Mastère Spécialisé Entrepreneurs.', 'HEC Paris', 'Mastère Spécialisé Entrepreneurs.'),
+('University of Turin', 'Degree in Philosophy, with honours.', 'Università di Torino', 'Laurea in Filosofia, con lode.'),
 ]

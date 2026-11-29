@@ -93,4 +93,5 @@ P = [
 ('/home/claude/founder/extra/diploma-evs.jpg', 'diplomi', 'Diploma in French wines and spirits, Level 2, with the highest mention.', 'Diploma in vini e distillati francesi, Livello 2, con la menzione più alta.'),
 ('/home/claude/founder/extra/diploma-champagne.jpg', 'diplomi', 'Champagne Education certificate: Level 3, Champagne Expert, 93%.', 'Certificato Champagne Education: Livello 3, Champagne Expert, 93%.'),
 ('/home/claude/founder/extra/diploma-hec.jpg', 'diplomi', 'Mastère Spécialisé Entrepreneurs.', 'Mastère Spécialisé Entrepreneurs.'),
+('/home/claude/founder/extra/diploma-filosofia.jpg', 'diplomi', 'Degree in Philosophy, with honours.', 'Laurea in Filosofia, con lode.'),
 ]

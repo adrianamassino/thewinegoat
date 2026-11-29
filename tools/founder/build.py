@@ -95,7 +95,7 @@ def gal(g, lang, L, side=False):
         if m["pl"][lang] not in places: places.append(m["pl"][lang])
     tile = lambda m: f'<button type="button" class="zoom" style="--ar:{m["w"] / m["h"]:.3f}" data-full="/img/founder/{m["file"]}.webp" data-cap="{e(m[lang])}" aria-label="{e(L["photo_of"] + ": " + m[lang])}">{img(m, lang)}</button>'
     feat = [m for m in items if m["me"]]; rest = [m for m in items if not m["me"]]
-    if g == "diplomi": groups = [(items, "", 9)]
+    if g == "diplomi": groups = [(items, "", 2.9)]
     elif not feat or not rest: groups = [(items, "" , 2.3 if side else 3.6)]
     elif len(feat) == 1 and not side:
         big = '<div class="rowz big">' + tile(feat[0]) + '</div>'
