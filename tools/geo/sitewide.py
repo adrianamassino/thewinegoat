@@ -134,7 +134,7 @@ VERIF_CSS = ('<style id="twg-verif">.tverif{display:inline-flex;align-items:flex
              '.fverif{display:flex;align-items:flex-start;gap:6px;font-size:13px;margin:8px 0}'
              '@media(max-width:600px){.tverif{border-radius:14px;font-size:13px}}</style>')
 VERIF_P = re.compile(r'<p class="[ft]verif">.*?</p>(\n )?', re.S)   # (the homes' footer has one element per line)
-NO_BADGE = re.compile(r'class="[^"]*\b(pcred|bhero)\b')       # photo credits, schools pages
+NO_BADGE = re.compile(r'class="[^"]*\b(pcred|bhero|fdr)\b')       # photo credits, schools pages
 ABOUT_URLS = {SITE + u for u in SL.values()}     # About pages: no badge (footer line only)
 
 

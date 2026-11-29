@@ -58,6 +58,6 @@ for lang, (d, h, sub, btn, pts) in T.items():
     hero = s2[i:j]; hero2 = re.sub(r'(<h1[ >])', f'<p class="knowq"><a href="{href}">{h}</a></p>' + r'\1', hero, count=1)
     s2 = s2[:i] + hero2 + s2[j:]; j = i + len(hero2)
     s2 = s2[:j] + band + s2[j:]
-    s2 = s2.replace('</head>', CSS + '</head>', 1)
+    s2 = s2.replace('<title>', CSS + '<title>', 1)   # not before </head>: internal_links.py keeps its own style there
     if s2 != s: open(p, 'w', encoding='utf8').write(s2); n += 1
 if '--quiet' not in sys.argv: print(f'home know band: {n} home(s) updated')

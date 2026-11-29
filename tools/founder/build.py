@@ -217,7 +217,7 @@ CSS = r"""<style id="founder-css">
 .num{background:none;box-shadow:none;width:auto;height:auto;font-size:15px;letter-spacing:.14em;color:var(--gold);display:block}
 .num:after{content:"";display:block;width:44px;height:1px;background:var(--gold);margin-top:10px}
 .sch li,.trv li{border-radius:6px}.sch li:after{display:none}.callout{border-radius:6px}.fend{border-radius:10px}
-.fact b{border-width:1px;background:none}
+.fdr .fact b{border-width:1px;background:none;color:#fff}
 @media (prefers-reduced-motion:reduce){.fizz{display:none}}
 @media (max-width:900px){.hpic:before{inset:-8px -8px 8px 8px}}
 </style>"""
@@ -260,8 +260,8 @@ def page(lang):
     trav = f'<p class="lab">{e(L["travels_h"])}</p><ul class="trv">' + "".join(f'<li><span class="fl" aria-hidden="true">{f}</span><div><b>{e(c)}</b>{"<span>" + e(d) + "</span>" if d else ""}</div></li>' for f, c, d in L["travels"]) + '</ul>'
     diary = "".join(block("", Z["ch"][g][0], [Z["ch"][g][1]], g, lang, L, rev=bool(k % 2), h_tag="h3") for k, g in enumerate(["douro", "madeira", "canarie", "spagna", "sicilia", "grecia", "bulgaria", "hungary", "marocco"]))
     body = f'''<main class="fdr"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="{L["home"]}">{e(L["home_l"])}</a></li><li aria-current="page">{e(L["crumb"])}</li></ol></nav>
-<section class="fhero">{FIZZ_HERO}<div class="in"><div><span class="kick">{e(L["kicker"])}</span><h1>{h1}</h1><p class="lede">{e(L["lede"])}</p><p class="sign">— {e(L["sign"])}</p>
-<div class="hacts"><a class="btn btn-primary" href="{L["app"]}">{e(L["cta"])}</a><a class="btn btn-out" href="#italia">{e(Z["scroll"])} ↓</a></div></div>
+<section class="fhero">{FIZZ_HERO}<div class="in"><div><span class="kick">{e(L["kicker"])}</span><h1>{h1}</h1><p class="lede pcred-x">{e(L["lede"])}</p><p class="sign">— {e(L["sign"])}</p>
+<div class="hacts"><a class="btn btn-out" href="#italia">{e(Z["scroll"])} ↓</a></div></div>
 <figure class="hpic"><div class="frame">{img(hero, lang, eager=True, sizes="(max-width:900px) 92vw, 560px")}</div>
 </figure></div></section>
 <section class="facts" aria-label="{e(L["kicker"])}">{FIZZ_BAND}<div class="in"><ul>{facts}</ul></div></section>
