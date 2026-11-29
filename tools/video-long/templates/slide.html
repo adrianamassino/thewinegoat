@@ -134,10 +134,16 @@ table.tb{width:100%;border-collapse:separate;border-spacing:0 10px;font:500 34px
 .unit .t{font:800 32px/1.15 var(--serif);color:var(--burgundy)}
 .unit .d{font:500 24px/1.3 var(--sans);color:var(--muted)}
 .unit.on{border-color:var(--accent);box-shadow:0 12px 26px rgba(107,31,58,.16)}
+h1 em{padding-inline-end:.06em}
 /* end */
 .cta{display:inline-flex;align-items:center;gap:18px;margin-top:44px;font:800 44px/1 var(--sans);color:#fff;background:var(--accent);padding:28px 40px;border-radius:999px;align-self:flex-start;direction:ltr}
 .dark .cta{background:var(--gold);color:var(--plum)}
 .url{font:700 40px/1.2 var(--sans);color:var(--gold-soft);margin-top:24px;direction:ltr;text-align:start}
+.url.big{font:800 96px/1.05 var(--serif);color:var(--gold);margin-top:40px}
+.stores{display:flex;gap:26px;margin-top:34px;direction:ltr}
+.badge{display:flex;flex-direction:column;background:#111;color:#fff;border:2px solid #555;border-radius:22px;padding:16px 30px;min-width:300px}
+.badge small{font:600 22px/1 var(--sans);opacity:.9}.badge b{font:700 40px/1.1 var(--sans);margin-top:6px}
+.ver{margin-top:36px;font:600 30px/1.3 var(--sans);color:var(--cream);opacity:.9}.ver i{font-style:normal;color:#9fd8ae;font-weight:800}
 .note{position:absolute;inset-inline:120px;bottom:52px;font:500 20px/1.35 var(--sans);color:rgba(251,247,241,.62)}
 #cv:not(.dark):not(.acc) .note{color:var(--muted)}
 /* caption bar for languages without voice */
@@ -198,7 +204,7 @@ function media(S){ // right-hand side: map, photo or goat
 }
 
 const K={
- title:S=>`<div class="area"><div class="col" style="${S.goat&&!S.photo?"max-width:1120px;flex:0 0 1120px":""}"><div class="kicker">${md(S.kicker)}</div><h1>${md(S.title)}</div>${S.photo?`<div class="col side" style="flex-basis:640px">${photo(S,S.photo)}</div>`:""}</div>`
+ title:S=>`<div class="area"><div class="col" style="${S.goat&&!S.photo?"max-width:1120px;flex:0 0 1120px":""}"><div class="kicker">${md(S.kicker)}</div><h1>${md(S.title)}</h1></div>${S.photo?`<div class="col side" style="flex-basis:640px">${photo(S,S.photo)}</div>`:""}</div>`
    .replace("</h1></div>",`</h1>${S.sub?`<div class="sub">${md(S.sub)}</div>`:""}</div>`)+goat(S.goat,S.photo?"left:930px;bottom:70px;height:400px":"right:150px;bottom:110px;height:560px"),
  chapter:S=>`<div class="chap"><div class="num">${String(S.n).padStart(2,"0")}</div><h1>${md(S.title)}</h1>${S.sub?`<div class="sub">${md(S.sub)}</div>`:""}</div>`+goat(S.goat,"right:150px;bottom:90px;height:470px"),
  bullets:S=>`<div class="area${S.cap?" cap":""}"><div class="col">${S.kicker?`<div class="kicker">${md(S.kicker)}</div>`:""}<h2>${md(S.title)}</h2><ul class="bul${S.numbered?" num":""}">${(S.items||[]).map((t,i)=>`<li class="rv ${vis(i,S.step+(S.lead??0),S.mode)}">${md(t)}</li>`).join("")}</ul></div>${media(S)}</div>`+(S.goat?goat(S.goat,"right:110px;bottom:70px;height:430px"):""),
@@ -211,7 +217,7 @@ const K={
  steps:S=>`<div class="area${S.cap?" cap":""}"><div class="col">${S.kicker?`<div class="kicker">${md(S.kicker)}</div>`:""}<h2>${md(S.title)}</h2><div class="steps">${S.cards.map((c,i)=>`<div class="step ${i===(S.follow?(S.onby?S.onby[S.step]:S.step):(S.on??-1))?"on":""} rv ${S.reveal?vis(i,S.step):""}"><div class="n">${String(i+1).padStart(2,"0")}</div><div class="t">${md(c[0])}</div><div class="d">${md(c[1]||"")}</div></div>`).join("")}</div>${S.items?`<ul class="bul">${S.items.map((t,i)=>`<li class="rv ${S.itemsAt!=null?(S.step>=S.itemsAt?"":"off"):vis(i,S.step+(S.lead??0))}">${md(t)}</li>`).join("")}</ul>`:""}</div></div>`,
  scales:S=>`<div class="area${S.cap?" cap":""}"><div class="col">${S.kicker?`<div class="kicker">${md(S.kicker)}</div>`:""}<h2>${md(S.title)}</h2><div class="scales">${S.scales.map((r,i)=>`<div class="sc rv ${vis(i,S.step+(S.lead??0))}"><div class="k">${esc(r[0])}</div><div class="bar">${r[1].map((t,j)=>`<span class="${j===r[2]?"on":""}">${esc(t)}</span>`).join("")}</div></div>`).join("")}</div>${S.foot?`<div class="sub">${md(S.foot)}</div>`:""}</div>${media(S)}</div>`,
  units:S=>`<div class="area${S.cap?" cap":""}"><div class="col" style="justify-content:flex-start">${S.kicker?`<div class="kicker">${md(S.kicker)}</div>`:""}<h2>${md(S.title)}</h2><div class="units">${S.units.map((u,i)=>`<div class="unit ${((S.onby?S.onby[S.step]:S.on)||[]).includes(i)?"on":""} rv ${S.reveal?vis(i,S.step,"dim"):""}"><div class="c">${esc(u[0])}</div><div class="t">${md(u[1])}</div><div class="d">${md(u[2]||"")}</div></div>`).join("")}</div>${S.foot?`<div class="sub">${md(S.foot)}</div>`:""}</div></div>`,
- end:S=>`<div class="area"><div class="col"><div class="kicker">${md(S.kicker)}</div><h1>${md(S.title)}</h1>${S.sub?`<div class="sub">${md(S.sub)}</div>`:""}<div class="cta">${esc(S.cta)}</div><div class="url">${esc(S.url)}</div></div></div>`+goat(S.goat,"right:170px;bottom:120px;height:560px")+(S.note?`<div class="note">${esc(S.note)}</div>`:""),
+ end:S=>`<div class="area"><div class="col"><div class="kicker">${md(S.kicker)}</div><h1>${md(S.title)}</h1>${S.sub?`<div class="sub">${md(S.sub)}</div>`:""}${S.cta?`<div class="cta">${esc(S.cta)}</div><div class="url">${esc(S.url)}</div>`:`<div class="url big">${esc(S.url)}</div>`}${S.stores?`<div class="stores">${S.stores.map(x=>`<div class="badge"><small>${esc(x[0])}</small><b>${esc(x[1])}</b></div>`).join("")}</div>`:""}${S.verified?`<div class="ver"><i>✓</i> ${esc(S.verified)}</div>`:""}</div></div>`+goat(S.goat,"right:170px;bottom:120px;height:560px")+(S.note?`<div class="note">${esc(S.note)}</div>`:""),
  thumb:S=>`<div class="tk">${esc(S.kicker)}</div><div class="tt">${md(S.title)}</div>${S.sub?`<div class="ts">${esc(S.sub)}</div>`:""}<div class="tph"><img src="${img(S.photo)}"></div>`+goat(S.goat,S.goatCss||"right:300px;bottom:0;height:400px"),
 };
 window.render=function(S){

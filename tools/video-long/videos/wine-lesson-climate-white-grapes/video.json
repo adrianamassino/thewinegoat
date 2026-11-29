@@ -1,0 +1,92 @@
+{
+ "id": "wine-lesson-climate-white-grapes",
+ "course": "Level 2",
+ "accent": "#a3264f",
+ "guides": [
+  "wset-level-2-grapes-and-regions"
+ ],
+ "sources": [
+  "wset-level-2-grapes-and-regions guide page",
+  "app/l2/content.js"
+ ],
+ "series": "Wine lessons",
+ "lesson": 1,
+ "music": "folk",
+ "voice": {
+  "en": "bf_emma"
+ },
+ "thumb": {
+  "photo": "sauvignon-blanc-grapes-serbia",
+  "goat": "goat-traveller-with-wine-map-and-suitcase",
+  "goatCss": "right:330px;bottom:0;height:420px"
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "kind": "title",
+   "goat": "goat-traveller-with-wine-map-and-suitcase"
+  },
+  {
+   "id": "method",
+   "kind": "bullets",
+   "photo": "red-and-white-grape-bunches-hanging"
+  },
+  {
+   "id": "c1",
+   "kind": "chapter",
+   "n": 1
+  },
+  {
+   "id": "climate",
+   "kind": "compare"
+  },
+  {
+   "id": "climate_regions",
+   "kind": "table",
+   "per": 1
+  },
+  {
+   "id": "c2",
+   "kind": "chapter",
+   "n": 2
+  },
+  {
+   "id": "chardonnay",
+   "kind": "grape",
+   "colour": "white",
+   "map": {
+    "id": "fra",
+    "hl": [
+     "Burgundy",
+     "Champagne"
+    ]
+   }
+  },
+  {
+   "id": "sauvignon",
+   "kind": "grape",
+   "colour": "white",
+   "photo": "marlborough-vineyards-new-zealand"
+  },
+  {
+   "id": "riesling",
+   "kind": "grape",
+   "colour": "white",
+   "photo": "mosel-river-vineyards-neumagen-dhron"
+  },
+  {
+   "id": "gris_chenin",
+   "kind": "compare"
+  },
+  {
+   "id": "recap",
+   "kind": "bullets",
+   "numbered": true
+  },
+  {
+   "id": "end",
+   "kind": "end",
+   "goat": "goat-winking-with-glass-of-red-wine"
+  }
+ ]
+}

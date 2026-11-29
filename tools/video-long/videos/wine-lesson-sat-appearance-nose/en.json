@@ -1,0 +1,239 @@
+{
+ "yt_title": "WSET Level 3 Tasting (SAT), Part 1: Appearance and Nose",
+ "yt_desc": "A tasting lesson for WSET Level 3 students: the first half of the Systematic Approach to Tasting (SAT). How to set up a reliable tasting, how to judge clarity, intensity and colour, why you choose one term per line, and how to work through the nose: condition, intensity, aroma characteristics in primary, secondary and tertiary families, and development.",
+ "tags": [
+  "WSET Level 3",
+  "WSET tasting",
+  "systematic approach to tasting",
+  "SAT",
+  "blind tasting",
+  "how to taste wine",
+  "wine appearance",
+  "wine aromas",
+  "primary secondary tertiary aromas",
+  "tasting notes",
+  "wine lesson",
+  "The Wine Goat"
+ ],
+ "hashtags": [
+  "#WSET",
+  "#WineTasting",
+  "#BlindTasting"
+ ],
+ "tag": "WSET Level 3",
+ "thumb": {
+  "kicker": "WSET LEVEL 3 · SAT",
+  "title": "Tasting part 1: *appearance & nose*",
+  "sub": "Tasting lesson"
+ },
+ "labels": {},
+ "scenes": {
+  "intro": {
+   "kicker": "WSET Level 3 · Tasting lesson",
+   "title": "The SAT, part 1: *appearance and nose*",
+   "sub": "How to describe what you see and smell, line by line.",
+   "say": [
+    "In the WSET Level 3 tasting exam, you describe wines blind with the Systematic Approach to Tasting, the SAT.",
+    "This first lesson covers the set-up, the appearance and the nose. Part two covers the palate and the conclusions."
+   ]
+  },
+  "method": {
+   "kicker": "The method",
+   "title": "Describe first, then conclude",
+   "cards": [
+    [
+     "Appearance",
+     "Clarity, intensity, colour"
+    ],
+    [
+     "Nose",
+     "Condition, intensity, aromas, development"
+    ],
+    [
+     "Palate",
+     "Structure, then flavour and finish"
+    ],
+    [
+     "Conclusions",
+     "Quality and readiness for drinking"
+    ]
+   ],
+   "say": [
+    "The SAT is a method, not a form to fill in. First you describe: appearance,",
+    "nose,",
+    "and palate. That is where most of the marks sit.",
+    "Then you evaluate quality and readiness for drinking, and every judgement must rest on something you have already written."
+   ]
+  },
+  "c1": {
+   "title": "Before the glass",
+   "sub": "Conditions that make a note reliable",
+   "say": [
+    "Chapter one. Before the glass."
+   ]
+  },
+  "conditions": {
+   "kicker": "Set-up",
+   "title": "Same routine, every time",
+   "items": [
+    "The **same clean tulip glass**, the same small pour",
+    "**Good light** and a white surface to judge colour",
+    "**No strong smells**; water, crackers, and spit consistently"
+   ],
+   "say": [
+    "A good note starts before you taste. Use the same clean, tulip-shaped glass every time, and pour the same small measure.",
+    "Taste in good light, with a white surface to judge colour.",
+    "Avoid perfume, coffee or chewing gum, keep water and plain crackers nearby, and spit consistently. A stable routine means the differences you notice really come from the wine."
+   ]
+  },
+  "c2": {
+   "title": "Appearance",
+   "sub": "Clarity, intensity and colour",
+   "say": [
+    "Chapter two. Appearance."
+   ]
+  },
+  "appearance": {
+   "kicker": "Appearance",
+   "title": "Three things to judge",
+   "scales": [
+    [
+     "Clarity",
+     [
+      "clear",
+      "hazy"
+     ],
+     0
+    ],
+    [
+     "Intensity",
+     [
+      "pale",
+      "medium",
+      "deep"
+     ],
+     1
+    ],
+    [
+     "White colour",
+     [
+      "lemon-green",
+      "lemon",
+      "gold",
+      "amber",
+      "brown"
+     ],
+     1
+    ],
+    [
+     "Red colour",
+     [
+      "purple",
+      "ruby",
+      "garnet",
+      "tawny",
+      "brown"
+     ],
+     1
+    ]
+   ],
+   "say": [
+    "Tilt the glass over a white background. Is the wine clear or hazy? And how intense is the colour: how far can you see through it?",
+    "Whites run from lemon-green through lemon and gold to amber and brown.",
+    "Reds run from purple through ruby and garnet to tawny and brown. A move towards garnet and tawny usually signals age."
+   ]
+  },
+  "oneterm": {
+   "kicker": "Golden rule",
+   "title": "One term per line",
+   "items": [
+    "Hesitating between two terms? **Choose one**",
+    "A range such as *ruby to garnet* **scores nothing**",
+    "Keep interpretations for later, and **check them** on the nose and palate"
+   ],
+   "say": [
+    "One rule applies throughout the note: when you hesitate between two neighbouring terms, choose one.",
+    "A range, like ruby to garnet, does not earn the mark, even if the right answer is inside it.",
+    "And keep interpretations for later: a deep colour in a white may point to age, oak or a warm climate. Check it on the nose and palate."
+   ]
+  },
+  "c3": {
+   "title": "The nose",
+   "sub": "Condition, intensity, characteristics, development",
+   "say": [
+    "Chapter three. The nose."
+   ]
+  },
+  "nose": {
+   "kicker": "Nose",
+   "title": "Four lines, in order",
+   "cards": [
+    [
+     "Condition",
+     "Clean or unclean"
+    ],
+    [
+     "Intensity",
+     "How easily aromas reach you"
+    ],
+    [
+     "Characteristics",
+     "Specific descriptors"
+    ],
+    [
+     "Development",
+     "Youthful to fully developed"
+    ]
+   ],
+   "say": [
+    "Swirl, then take a short sniff to check condition: clean, or faulty, like the damp cardboard of cork taint.",
+    "Then intensity: do the aromas reach you as soon as you lift the glass, or do you have to search?",
+    "Then the aroma characteristics. This is where your descriptive range earns marks.",
+    "Finally development: tertiary notes mean developing or fully developed; none usually means youthful."
+   ]
+  },
+  "families": {
+   "kicker": "Aroma families",
+   "title": "Work through the families in order",
+   "cols": [
+    {
+     "tone": "neutral",
+     "chip": "Primary",
+     "title": "Grape and fermentation",
+     "items": [
+      "Floral, green fruit, citrus",
+      "Stone, tropical, red, black fruit",
+      "Herbaceous, herbal, spice"
+     ]
+    },
+    {
+     "tone": "neutral",
+     "chip": "Secondary",
+     "title": "Winemaking",
+     "items": [
+      "Yeast: bread, biscuit",
+      "Malolactic: butter, cream",
+      "Oak: vanilla, toast, cedar, smoke"
+     ]
+    },
+    {
+     "tone": "neutral",
+     "chip": "Tertiary",
+     "title": "Ageing",
+     "items": [
+      "Whites: honey, nuts, petrol",
+      "Reds: leather, earth, mushroom",
+      "Oxidised: toffee, coffee, walnut"
+     ]
+    }
+   ],
+   "foot": "Specific beats generic: **blackcurrant** > black fruit, **toast** > oak.",
+   "say": [
+    "Move through the aroma families in a fixed order. Primary first, from the grape and fermentation: floral, fruit of every kind, herbaceous and spice.",
+    "Secondary, from winemaking: bread and biscuit from yeast, butter and cream from malolactic conversion, vanilla, toast and smoke from oak.",
+    "Tertiary, from ageing: honey and nuts in whites, leather, earth and mushroom in reds, toffee and walnut from oxidation. And be specific: blackcurrant earns more than black fruit, toast more than oak."
+   ]
+  },
+  "end": {}
+ }
+}

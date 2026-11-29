@@ -1,0 +1,71 @@
+{
+ "id": "wine-lesson-regional-grapes",
+ "course": "Level 2",
+ "accent": "#a3264f",
+ "guides": [
+  "wset-level-2-grapes-and-regions"
+ ],
+ "sources": [
+  "wset-level-2-grapes-and-regions guide page",
+  "app/l2/content.js"
+ ],
+ "series": "Wine lessons",
+ "lesson": 3,
+ "music": "bossa",
+ "voice": {
+  "en": "af_heart"
+ },
+ "thumb": {
+  "photo": "wachau-danube-vineyards-spitz",
+  "goat": "goat-with-magnifying-glass-behind-wine-books",
+  "goatCss": "right:330px;bottom:0;height:320px"
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "kind": "title",
+   "goat": "goat-with-magnifying-glass-behind-wine-books"
+  },
+  {
+   "id": "c1",
+   "kind": "chapter",
+   "n": 1
+  },
+  {
+   "id": "regional_w",
+   "kind": "table",
+   "per": 2
+  },
+  {
+   "id": "c2",
+   "kind": "chapter",
+   "n": 2
+  },
+  {
+   "id": "regional_b",
+   "kind": "table",
+   "per": 2
+  },
+  {
+   "id": "c3",
+   "kind": "chapter",
+   "n": 3
+  },
+  {
+   "id": "confused",
+   "kind": "table",
+   "per": 2
+  },
+  {
+   "id": "memorise",
+   "kind": "bullets",
+   "numbered": true,
+   "goat": null
+  },
+  {
+   "id": "end",
+   "kind": "end",
+   "goat": "goat-winking-with-glass-of-red-wine"
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "id": "wine-lesson-sat-palate-conclusions",
+ "course": "Level 3",
+ "accent": "#6b2d5c",
+ "guides": [
+  "wset-systematic-approach-to-tasting"
+ ],
+ "sources": [
+  "wset-systematic-approach-to-tasting and how-to-pass-wset-level-3 guide pages"
+ ],
+ "series": "Wine lessons",
+ "lesson": 5,
+ "music": "ukulele",
+ "voice": {
+  "en": "bm_george"
+ },
+ "thumb": {
+  "photo": "cheesecake-with-white-and-red-wine",
+  "goat": "goat-with-glasses-and-pencil-on-wine-books",
+  "goatCss": "right:300px;bottom:0;height:420px"
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "kind": "title",
+   "goat": "goat-with-glasses-and-pencil-on-wine-books"
+  },
+  {
+   "id": "c1",
+   "kind": "chapter",
+   "n": 1
+  },
+  {
+   "id": "palate",
+   "kind": "steps",
+   "follow": true
+  },
+  {
+   "id": "medium",
+   "kind": "scales"
+  },
+  {
+   "id": "finish",
+   "kind": "bullets"
+  },
+  {
+   "id": "c2",
+   "kind": "chapter",
+   "n": 2
+  },
+  {
+   "id": "quality",
+   "kind": "steps",
+   "follow": true,
+   "onby": [
+    0,
+    1,
+    2,
+    3,
+    -1
+   ],
+   "itemsAt": 4
+  },
+  {
+   "id": "readiness",
+   "kind": "bullets"
+  },
+  {
+   "id": "examples",
+   "kind": "compare"
+  },
+  {
+   "id": "c3",
+   "kind": "chapter",
+   "n": 3
+  },
+  {
+   "id": "mistakes",
+   "kind": "table",
+   "per": 2
+  },
+  {
+   "id": "end",
+   "kind": "end",
+   "goat": "goat-winking-with-glass-of-red-wine"
+  }
+ ]
+}

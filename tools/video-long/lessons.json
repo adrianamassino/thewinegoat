@@ -1,0 +1,10 @@
+{
+ "_doc": "English YouTube wine lessons (series order). Owner rules: voiced videos are explanatory lessons, never quizzes (build.py refuses quiz scenes when a voice is used); each video has its own music style (tools/social/lib/music.py) and the English voices rotate (bf_emma, bm_george, af_heart); the description carries the full voiceover; every video ends with the standard closing CTA of tools/social/lib/closing.js (website only until STORES_LIVE is true). Build: python3 tools/video-long/build.py <id> en. Outputs: /home/claude/yt-out/en/<id>.mp4 (not committed), meta/en/<id>.json + .srt, thumbs/en/<id>.jpg. The two long scripts wset-level-2-grapes-and-regions and wset-systematic-approach-to-tasting contain quiz scenes and are superseded by these lessons for voiced languages; their scenes were reused here.",
+ "lessons": [
+  {"lesson": 1, "id": "wine-lesson-climate-white-grapes", "course": "Level 2", "music": "folk", "voice": "bf_emma"},
+  {"lesson": 2, "id": "wine-lesson-black-grapes", "course": "Level 2", "music": "cinematic", "voice": "bm_george"},
+  {"lesson": 3, "id": "wine-lesson-regional-grapes", "course": "Level 2", "music": "bossa", "voice": "af_heart"},
+  {"lesson": 4, "id": "wine-lesson-sat-appearance-nose", "course": "Level 3", "music": "lofi", "voice": "bf_emma"},
+  {"lesson": 5, "id": "wine-lesson-sat-palate-conclusions", "course": "Level 3", "music": "ukulele", "voice": "bm_george"}
+ ]
+}

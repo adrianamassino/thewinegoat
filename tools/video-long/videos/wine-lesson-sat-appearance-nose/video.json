@@ -1,0 +1,77 @@
+{
+ "id": "wine-lesson-sat-appearance-nose",
+ "course": "Level 3",
+ "accent": "#6b2d5c",
+ "guides": [
+  "wset-systematic-approach-to-tasting"
+ ],
+ "sources": [
+  "wset-systematic-approach-to-tasting and how-to-pass-wset-level-3 guide pages"
+ ],
+ "series": "Wine lessons",
+ "lesson": 4,
+ "music": "lofi",
+ "voice": {
+  "en": "bf_emma"
+ },
+ "thumb": {
+  "photo": "wine-glass-on-vineyard-post",
+  "goat": "goat-detective-with-magnifying-glass-and-red-wine",
+  "goatCss": "right:300px;bottom:0;height:430px"
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "kind": "title",
+   "goat": "goat-detective-with-magnifying-glass-and-red-wine"
+  },
+  {
+   "id": "method",
+   "kind": "steps",
+   "reveal": true
+  },
+  {
+   "id": "c1",
+   "kind": "chapter",
+   "n": 1
+  },
+  {
+   "id": "conditions",
+   "kind": "bullets",
+   "photo": "wine-glass-on-vineyard-post"
+  },
+  {
+   "id": "c2",
+   "kind": "chapter",
+   "n": 2
+  },
+  {
+   "id": "appearance",
+   "kind": "scales",
+   "lead": 1
+  },
+  {
+   "id": "oneterm",
+   "kind": "bullets"
+  },
+  {
+   "id": "c3",
+   "kind": "chapter",
+   "n": 3
+  },
+  {
+   "id": "nose",
+   "kind": "steps",
+   "follow": true
+  },
+  {
+   "id": "families",
+   "kind": "compare"
+  },
+  {
+   "id": "end",
+   "kind": "end",
+   "goat": "goat-winking-with-glass-of-red-wine"
+  }
+ ]
+}

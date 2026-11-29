@@ -1,0 +1,213 @@
+{
+ "yt_title": "The Black Grapes and Where They Grow | WSET Level 2 Wine Lesson",
+ "yt_desc": "A wine lesson for WSET Level 2 students on the principal black grapes: Pinot Noir, Cabernet Sauvignon and Merlot, Syrah and Grenache, Tempranillo, Sangiovese and Nebbiolo, and Malbec. For each grape: its key regions, its typical style and the clue that helps you recognise it, with maps of Bordeaux and Italy.",
+ "tags": [
+  "WSET Level 2",
+  "WSET Level 2 grapes",
+  "black grapes",
+  "red wine grapes",
+  "Pinot Noir",
+  "Cabernet Sauvignon",
+  "Merlot",
+  "Syrah",
+  "Grenache",
+  "Tempranillo",
+  "Sangiovese",
+  "Nebbiolo",
+  "Malbec",
+  "Bordeaux",
+  "wine lesson",
+  "The Wine Goat"
+ ],
+ "hashtags": [
+  "#WSET",
+  "#WineStudy",
+  "#RedWine"
+ ],
+ "tag": "WSET Level 2",
+ "thumb": {
+  "kicker": "WSET LEVEL 2",
+  "title": "The *black grapes* & where they grow",
+  "sub": "Wine lesson"
+ },
+ "labels": {},
+ "scenes": {
+  "intro": {
+   "kicker": "WSET Level 2 · Wine lesson",
+   "title": "The *black grapes* and where they grow",
+   "sub": "Pinot Noir, Cabernet Sauvignon, Merlot, Syrah, Grenache, Tempranillo, Sangiovese, Nebbiolo and Malbec.",
+   "say": [
+    "This lesson covers the principal black grapes for WSET Level 2.",
+    "For each one: its key regions, its typical style, and the clue that helps you recognise it."
+   ]
+  },
+  "c1": {
+   "title": "Burgundy and Bordeaux",
+   "sub": "Pinot Noir, Cabernet Sauvignon, Merlot",
+   "say": [
+    "Chapter one. Burgundy and Bordeaux."
+   ]
+  },
+  "pinot": {
+   "title": "Pinot Noir",
+   "rows": [
+    [
+     "Key regions",
+     "Burgundy, New Zealand, California, Oregon"
+    ],
+    [
+     "Style",
+     "Pale, low to medium tannin, red fruit"
+    ],
+    [
+     "Clue",
+     "Needs a cool climate; a Champagne grape"
+    ]
+   ],
+   "say": [
+    "Pinot Noir has thin skins, so its wines are pale, with low to medium tannin and red fruit: strawberry, raspberry, cherry. With age it develops earthy and mushroom notes.",
+    "It needs a cool climate; in heat it loses its delicacy. Burgundy, especially the Côte de Nuits, is its reference region.",
+    "New Zealand, Oregon and the cooler parts of California make riper, fruitier versions. And it is a key grape in Champagne too."
+   ]
+  },
+  "bordeaux": {
+   "kicker": "Bordeaux",
+   "title": "Cabernet Sauvignon and Merlot",
+   "map_title": "Bordeaux",
+   "items": [
+    "**Cabernet Sauvignon**: deep colour, high tannin and acidity, blackcurrant",
+    "**Left Bank** (Médoc): warm gravel helps it ripen",
+    "**Merlot**: medium tannin, plum, softer",
+    "**Right Bank** (Saint-Émilion, Pomerol): cooler clay"
+   ],
+   "say": [
+    "Cabernet Sauvignon has small, thick-skinned grapes: deep colour, high tannin, high acidity and blackcurrant, sometimes with green pepper and mint. It needs warmth to ripen fully.",
+    "On Bordeaux's Left Bank, in the Médoc, gravel soils store heat and help it ripen. There it is blended with Merlot and other grapes.",
+    "Merlot ripens earlier and gives softer wines, with medium tannin and plum. One gives structure, the other gives flesh.",
+    "Merlot dominates the Right Bank, in Saint-Émilion and Pomerol, where cooler clay soils suit it better."
+   ]
+  },
+  "c2": {
+   "title": "Rhône and Spain",
+   "sub": "Syrah, Grenache, Tempranillo",
+   "say": [
+    "Chapter two. Rhône and Spain."
+   ]
+  },
+  "syrah_grenache": {
+   "title": "Syrah and Grenache",
+   "cols": [
+    {
+     "tone": "black",
+     "chip": "Black grape",
+     "title": "Syrah / Shiraz",
+     "items": [
+      "**Northern Rhône**: Côte-Rôtie, Hermitage",
+      "Black fruit, black pepper, structured",
+      "**Barossa** (Shiraz): full, ripe, sweet spice"
+     ]
+    },
+    {
+     "tone": "black",
+     "chip": "Black grape",
+     "title": "Grenache / Garnacha",
+     "items": [
+      "Loves heat and drought",
+      "High alcohol, ripe red fruit, soft tannin",
+      "**Southern Rhône** blends; Rioja, Priorat"
+     ]
+    }
+   ],
+   "say": [
+    "Syrah gives deep-coloured wines with black fruit. In the Northern Rhône, in Côte-Rôtie and Hermitage, it is structured, with black pepper. In Australia it is called Shiraz, and the warm Barossa Valley gives full-bodied wines with ripe blackberry, chocolate and sweet spice.",
+    "Grenache loves heat and drought: high alcohol, ripe red fruit and soft tannins. It is the backbone of Southern Rhône blends like Châteauneuf-du-Pape. In Spain, as Garnacha, it appears in Rioja and makes powerful reds in Priorat."
+   ]
+  },
+  "tempranillo": {
+   "title": "Tempranillo",
+   "rows": [
+    [
+     "Key regions",
+     "Rioja, Ribera del Duero"
+    ],
+    [
+     "Style",
+     "Red fruit, medium acidity and tannin"
+    ],
+    [
+     "Clue",
+     "Loves oak: Crianza, Reserva, Gran Reserva"
+    ]
+   ],
+   "say": [
+    "Tempranillo is Spain's leading quality black grape: medium to deep colour, red fruit, medium acidity and tannin.",
+    "In Rioja it is often blended with Garnacha; in Ribera del Duero the style is usually deeper and more concentrated.",
+    "It takes oak ageing very well. In Rioja, American oak traditionally brings vanilla and coconut, and you will see the ageing terms Crianza, Reserva and Gran Reserva."
+   ]
+  },
+  "c3": {
+   "title": "Italy and Argentina",
+   "sub": "Sangiovese, Nebbiolo, Malbec",
+   "say": [
+    "Chapter three. Italy and Argentina."
+   ]
+  },
+  "italy": {
+   "kicker": "Italy",
+   "title": "Sangiovese and Nebbiolo",
+   "map_title": "Italy",
+   "items": [
+    "**Sangiovese** (Tuscany): high acidity, red cherry, herbal notes",
+    "Chianti, Chianti Classico, Brunello di Montalcino",
+    "**Nebbiolo** (Piedmont): pale, yet very high tannin and acidity",
+    "Barolo, Barbaresco: cherry, roses, long ageing"
+   ],
+   "labels": {
+    "Piemonte": "Piedmont"
+   },
+   "say": [
+    "Sangiovese is Tuscany's grape: high acidity, and red cherry with herbal notes.",
+    "It is the main grape of Chianti and Chianti Classico, and Brunello di Montalcino is made from Sangiovese alone.",
+    "Nebbiolo, from Piedmont in north-west Italy, is a paradox: pale in colour, but very high in tannin and acidity.",
+    "Its two famous wines are Barolo and Barbaresco, with red cherry and roses that turn earthy over time. They need years of ageing to soften."
+   ]
+  },
+  "malbec": {
+   "title": "Malbec",
+   "rows": [
+    [
+     "Key regions",
+     "Mendoza (Argentina), Cahors (France)"
+    ],
+    [
+     "Style",
+     "Deep colour, black fruit, medium to high tannin"
+    ],
+    [
+     "Clue",
+     "Altitude: sunny days, cool nights"
+    ]
+   ],
+   "say": [
+    "Malbec gives deep-coloured wines with black fruit and medium to high tannin.",
+    "Its modern home is Mendoza, in Argentina, where high-altitude vineyards get sunny days and cool nights, keeping freshness and colour.",
+    "Its historic home is Cahors, in south-west France, where it gives firm, dark wines."
+   ]
+  },
+  "recap": {
+   "kicker": "Recap",
+   "title": "Three clues to remember",
+   "items": [
+    "**Thin skins**: Pinot Noir, pale, red fruit, low to medium tannin",
+    "**Thick skins**: Cabernet Sauvignon, deep colour, high tannin, blackcurrant",
+    "**Pale but powerful**: Nebbiolo, very high tannin and acidity"
+   ],
+   "say": [
+    "To recap, three clues. Thin skins: Pinot Noir, pale, with red fruit and low to medium tannin.",
+    "Thick skins: Cabernet Sauvignon, with deep colour, high tannin and blackcurrant.",
+    "And pale but powerful: Nebbiolo, with very high tannin and acidity despite its light colour."
+   ]
+  },
+  "end": {}
+ }
+}

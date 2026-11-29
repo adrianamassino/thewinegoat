@@ -81,6 +81,23 @@ def spoken(lang, text):
     return t.strip()
 
 
+# English voices that a video may pick in video.json ("voice": "af_heart"), so consecutive videos rotate voices
+EN_VOICES = {
+    'bf_emma':  ('kokoro', 'bf_emma', 'en-gb', 1.05, 'Kokoro bf_emma (British English)'),
+    'af_heart': ('kokoro', 'af_heart', 'en-us', 1.0, 'Kokoro af_heart (American English)'),
+    'bm_george': ('kokoro', 'bm_george', 'en-gb', 1.0, 'Kokoro bm_george (British English)'),
+}
+
+
+def use_voice(lang, name):
+    """Select another voice for this language for the rest of the process (only English alternatives so far)."""
+    if not name:
+        return
+    if lang != 'en' or name not in EN_VOICES:
+        raise SystemExit(f'voice {name!r} not available for {lang}')
+    VOICES[lang] = EN_VOICES[name]
+
+
 def has_voice(lang):
     return VOICES[lang][0] != 'none'
 
