@@ -15,6 +15,7 @@ e = lambda s: html.escape(s, quote=True)
 # ---- photos (EXIF stripped) ----
 shutil.rmtree("img/founder", ignore_errors=True); os.makedirs("img/founder")
 CROPS = {"25b22e63-image.jpg": (0.20, 0.07, 0.87, 0.70)}   # tighter crops (fractions of width/height): left, top, right, bottom
+ME = set("b6451072 bbc64696 55b13995 c2c259a1 805e1138 39e489a9 89de2b93 1dda0135 7a1e2c63 f9d855a0 d731a5d2 ec1ef1c6 c8e8a280 e88707f8 e70bb050 0dbc7e0e 8e509e24 e4ecc515 4eb82cc2 993fe5b7 072f4ff5 0746e745 05b26399 chemalbec edceffec 8217de33 d3de5259 64fea97f".split())   # photos with the founder (or her dogs as the subject): shown larger
 BY = collections.OrderedDict(); cnt = collections.Counter()
 for f, g, c in P:
     cnt[g] += 1; name = f"{g}-{cnt[g]:02d}"
@@ -25,7 +26,7 @@ for f, g, c in P:
         x = im.copy(); x.thumbnail((w, w)); x.save(f"img/founder/{name}{suf}.webp", "WEBP", quality=76, method=6)
     if g == "hero":
         W, H = im.size; im.crop((0, int(H * .30), W, int(H * .30) + int(W * 630 / 1200))).resize((1200, 630)).save("img/founder/og-founder.jpg", quality=82)
-    BY.setdefault(g, []).append(dict(file=name, en=f'{c[0]}. {c[1]}', it=f'{c[2]}. {c[3]}', pl=dict(en=c[0], it=c[2]), tx=dict(en=c[1], it=c[3]), w=im.width, h=im.height))
+    BY.setdefault(g, []).append(dict(me=any(k in f for k in ME), file=name, en=f'{c[0]}. {c[1]}', it=f'{c[2]}. {c[3]}', pl=dict(en=c[0], it=c[2]), tx=dict(en=c[1], it=c[3]), w=im.width, h=im.height))
 
 # ---- extra text ----
 X = {"en": dict(
@@ -93,7 +94,15 @@ def gal(g, lang, L, side=False):
     for m in items:
         if m["pl"][lang] not in places: places.append(m["pl"][lang])
     tile = lambda m: f'<button type="button" class="zoom" style="--ar:{m["w"] / m["h"]:.3f}" data-full="/img/founder/{m["file"]}.webp" data-cap="{e(m[lang])}" aria-label="{e(L["photo_of"] + ": " + m[lang])}">{img(m, lang)}</button>'
-    rows = "".join('<div class="rowz">' + "".join(tile(m) for m in r) + '</div>' for r in rows_of(items, 2.3 if side else 3.6))
+    feat = [m for m in items if m["me"]]; rest = [m for m in items if not m["me"]]
+    if g == "diplomi": groups = [(items, "", 9)]
+    elif not feat or not rest: groups = [(items, "" , 2.3 if side else 3.6)]
+    elif len(feat) == 1 and not side:
+        big = '<div class="rowz big">' + tile(feat[0]) + '</div>'
+        small = "".join('<div class="rowz small">' + "".join(tile(m) for m in r) + '</div>' for r in rows_of(rest, 2.6))
+        return f'<figure class="wall2"><div class="duo"><div>{big}</div><div class="wall2">{small}</div></div><figcaption>{e(" · ".join(places))}</figcaption></figure>'
+    else: groups = [(feat, " big", 1.5 if side else 2.6), (rest, " small", 3.4 if side else 6.2)]
+    rows = "".join(f'<div class="rowz{cls}">' + "".join(tile(m) for m in r) + '</div>' for its, cls, t in groups for r in rows_of(its, t))
     return f'<figure class="wall2 n{min(len(items), 4)}">{rows}<figcaption>{e(" · ".join(places))}</figcaption></figure>'
 
 def block(num, h, ps, g, lang, L, extra="", rev=False, h_tag="h2"):
@@ -249,9 +258,10 @@ CSS = r"""<style id="founder-css">
 
 .wall2{display:flex;flex-direction:column;gap:8px}
 .rowz{flex-wrap:nowrap;border-radius:0;overflow:visible}.rowz:after{display:none}
-.rowz .zoom{flex:calc(var(--ar)*100) 1 0;border-radius:6px;overflow:hidden}
+.rowz .zoom{flex:calc(var(--ar)*100) 1 0;border-radius:16px;overflow:hidden}.rowz.small .zoom{border-radius:10px}.rowz.big{max-width:100%}.duo{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:8px;align-items:start}@media (max-width:700px){.duo{grid-template-columns:1fr}}
 .wall2.n1 .rowz{max-width:440px;margin:0 auto;width:100%}
 .wall2 figcaption{margin-top:6px}
+.dipl{margin:22px 0 0}.dipl .wall2.n1 .rowz{max-width:none;margin:0}.dipl .zoom{box-shadow:0 14px 30px -18px rgba(42,27,32,.5);border:1px solid #eadfd4}
 @media (max-width:700px){.wall2{gap:5px}.rowz{flex-wrap:wrap}.rowz .zoom{flex:calc(var(--ar)*100) 1 calc(var(--ar)*130px)}}
 </style>"""
 
@@ -299,7 +309,7 @@ def page(lang):
 </figure></div></section>
 <section class="facts" aria-label="{e(L["kicker"])}">{FIZZ_BAND}<div class="in"><ul>{facts}</ul></div></section>
 <div class="story in">
-{block("01", S[3][0], S[3][1], "champagne", lang, L, extra=train)}
+{block("01", S[3][0], S[3][1], "champagne", lang, L, extra=train + ('<div class="dipl">' + gal("diplomi", lang, L, True) + '</div>' if "diplomi" in BY else ""))}
 {solo("02", S[2][0], S[2][1], schools, "method")}
 {solo("03", S[4][0], S[4][1][:2], f'<blockquote class="callout">{e(S[4][1][2])}</blockquote>', "origin")}
 {block("04", S[0][0], S[0][1], "italia", lang, L)}
