@@ -377,6 +377,8 @@ def main():
         if os.path.exists(t): os.system(f'{sys.executable} {t} --quiet')
     if os.path.exists('tools/home_diploma_live.py'):  # homes: Diploma card and hero say D1 and D2 are in the app, the other units in preparation
         os.system(f'{sys.executable} tools/home_diploma_live.py --quiet')
+    if os.path.exists('tools/home_know_band.py'):  # homes: "How much do you know about wine?" band under the hero
+        os.system(f'{sys.executable} tools/home_know_band.py --quiet')
     if os.path.exists('tools/es_ar_home_local.py'):  # es-ar home: section, title, description and FAQ written for Argentina and Uruguay
         os.system(f'{sys.executable} tools/es_ar_home_local.py --quiet')
     if os.path.exists('tools/pt_br_home_local.py'):  # pt-br home: section, title, description and FAQ written for Brazil
