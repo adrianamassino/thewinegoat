@@ -70,7 +70,7 @@ C = {
            "points": "cool: slower yeast activity, volatile aromas retained, fruity esters; suits aromatic and fruity styles; risk of stuck fermentation or simple aromas; warm: fewer primary aromas, more texture and complexity, better oak integration; conclusion linked to grape, style and price, with examples"}],
   ["sec", "Level 1, 2, 3 or 4: where the Diploma fits"],
   ["cmp", ["", "Level 1", "Level 2", "Level 3", "Level 4 (Diploma)"],
-   [["Format", "30 multiple choice", "50 multiple choice", "50 multiple choice + 4 written answers", "Six units: written papers, blind tastings, a research assignment"],
+   [["Format", "30 multiple choice", "50 multiple choice", "50 multiple choice + 4 written questions in several parts", "Six units: written papers, blind tastings, a research assignment"],
     ["Duration", "45 min", "60 min", "2 h + 30 min tasting", "Several exams over the course"],
     ["Pass mark", "70%", "55%", "55% in each part", "55% per unit (tasting rules vary by unit)"],
     ["Study time", "≈ 6 h", "≈ 28 h", "≈ 84 h", "≈ 500 h"],

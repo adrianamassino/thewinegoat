@@ -20,7 +20,7 @@ TOP = {  # en slug: (es slug, es name)
 GROUPS = {'Foundations': 'Fundamentos', 'Vineyard': 'Viñedo', 'Winery': 'Bodega', 'France': 'Francia', 'Europe': 'Europa', 'New World': 'Nuevo Mundo', 'Sparkling and fortified': 'Espumosos y generosos'}
 HUB_EN, HUB_ES = '/wset-3-questions-by-region/', '/es/preguntas-wset-3-por-region/'
 REL = {'/wset-level-3-practice-questions/': ('/es/preguntas-examen-wset-3/', 'Preguntas de examen WSET nivel 3 con respuestas'), '/wset-level-3-mock-exam/': ('/es/simulacro-examen-wset-3/', 'Simulacro de examen WSET nivel 3 gratis'),
-       '/wset-level-3-short-answer-questions/': ('/es/preguntas-abiertas-wset-3/', 'Preguntas de respuesta corta WSET nivel 3: ejemplos y respuestas modelo'), '/wset-systematic-approach-to-tasting/': ('/es/cata-sat-wset/', 'El enfoque sistemático de cata (SAT) del WSET 3'),
+       '/wset-level-3-short-answer-questions/': ('/es/preguntas-abiertas-wset-3/', 'Preguntas de respuesta escrita WSET nivel 3: ejemplos y respuestas modelo'), '/wset-systematic-approach-to-tasting/': ('/es/cata-sat-wset/', 'El enfoque sistemático de cata (SAT) del WSET 3'),
        '/wset-level-3-flashcards/': ('/es/flashcards-wset-3/', 'Flashcards WSET nivel 3: uvas, regiones, cifras y términos'), '/how-to-pass-wset-level-3/': ('/es/como-aprobar-wset-3/', 'Cómo aprobar el WSET 3 a la primera'), '/': ('/es/', 'Inicio')}
 FIX = {'Home': 'Inicio', 'WSET 3 questions by region and topic': 'Preguntas WSET 3 por región y tema', 'Sample questions with answers': 'Preguntas de ejemplo con respuestas', 'Show the answer': 'Ver la respuesta',
        'Answer:': 'Respuesta:', 'Why:': 'Por qué:', 'Practise all of it in the app': 'Practica todo en la app',
@@ -51,9 +51,9 @@ def tr_text(t, topic):
                  f'Son preguntas reales del banco de The Wine Goat sobre {T[1]}, escritas según el temario del WSET Level 3 Award in Wines. Respóndelas, lee la explicación y practica la serie completa de \\1 preguntas en la app, donde tus errores vuelven hasta que los domines.'),
                 (r'(\d+) questions on this topic in the app', r'\1 preguntas sobre este tema en la app'),
                 (rf'How many questions on {re.escape(T[0])} are in The Wine Goat\?', f'¿Cuántas preguntas sobre {T[1]} tiene The Wine Goat?'),
-                (rf'The app has (\d+) multiple-choice questions on {re.escape(T[0])}, each with an explanation, plus short written answer questions and flashcards on the same topic\.', f'La app tiene \\1 preguntas tipo test sobre {T[1]}, cada una con su explicación, además de preguntas de respuesta corta y flashcards sobre el mismo tema.'),
+                (rf'The app has (\d+) multiple-choice questions on {re.escape(T[0])}, each with an explanation, plus written-answer questions and flashcards on the same topic\.', f'La app tiene \\1 preguntas tipo test sobre {T[1]}, cada una con su explicación, además de preguntas de respuesta escrita y flashcards sobre el mismo tema.'),
                 (rf'Is {re.escape(T[0])} important for the WSET Level 3 exam\?', f'¿Es importante {T[1]} en el examen WSET nivel 3?'),
-                (rf'Yes\. The 50 multiple-choice questions cover the whole syllabus and the 4 short written answers often focus on one region or process, so every topic, including {re.escape(T[0])}, can come up\.', f'Sí. Las 50 preguntas tipo test cubren todo el temario y las 4 preguntas de respuesta corta suelen centrarse en una región o un proceso, así que cualquier tema, también {T[1]}, puede salir.')]
+                (rf'Yes\. The 50 multiple-choice questions cover the whole syllabus and the 4 written questions in several parts often focus on one region or process, so every topic, including {re.escape(T[0])}, can come up\.', f'Sí. Las 50 preguntas tipo test cubren todo el temario y las cuatro preguntas escritas, cada una dividida en varias subpreguntas (una docena de respuestas en total), suelen centrarse en una región o un proceso, así que cualquier tema, también {T[1]}, puede salir.')]
         for a, b in pats:
             if re.fullmatch(a, s): out = re.sub(a, b, s); break
     if out is None:
@@ -152,7 +152,7 @@ for en_slug, (es_slug, es_name) in TOP.items():
     es_url = f'/es/preguntas-wset-3/{es_slug}/'
     hl, miss = build(f'wset-3-questions/{en_slug}/index.html', es_url, (en_name, es_name),
           f'WSET 3 {es_name}: preguntas y respuestas de examen | The Wine Goat'.replace(' | The Wine Goat', '') if len(f'WSET 3 {es_name}: preguntas y respuestas de examen | The Wine Goat') > 66 else f'WSET 3 {es_name}: preguntas y respuestas de examen | The Wine Goat',
-          f'Preguntas gratuitas de WSET nivel 3 sobre {es_name} con respuestas y explicaciones, y muchas más en la app: test, respuestas cortas, flashcards y simulacros.',
+          f'Preguntas gratuitas de WSET nivel 3 sobre {es_name} con respuestas y explicaciones, y muchas más en la app: test, respuestas escritas, flashcards y simulacros.',
           f'WSET 3 {es_name}, WSET nivel 3 {es_name}, preguntas WSET {es_name}, examen WSET 3 {es_name}, test {es_name} vino')
     urls[es_url] = hl; allmiss += miss
 hl, miss = build('wset-3-questions-by-region/index.html', HUB_ES, None, 'Preguntas WSET 3 por región y tema | The Wine Goat',

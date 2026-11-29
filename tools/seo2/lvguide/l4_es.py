@@ -69,7 +69,7 @@ C = {
            "points": "frío: levaduras más lentas, aromas volátiles conservados, ésteres afrutados; adecuado para estilos aromáticos y afrutados; riesgo de parada o de aromas simples; cálido: menos aromas primarios, más textura y complejidad, madera mejor integrada; conclusión ligada a la uva, el estilo y el precio, con ejemplos"}],
   ["sec", "Nivel 1, 2, 3 o 4: dónde encaja el Diploma"],
   ["cmp", ["", "Nivel 1", "Nivel 2", "Nivel 3", "Nivel 4 (Diploma)"],
-   [["Formato", "30 tipo test", "50 tipo test", "50 tipo test + 4 respuestas escritas", "Seis unidades: exámenes escritos, catas a ciegas, un trabajo de investigación"],
+   [["Formato", "30 tipo test", "50 tipo test", "50 tipo test + 4 preguntas escritas en varias partes", "Seis unidades: exámenes escritos, catas a ciegas, un trabajo de investigación"],
     ["Duración", "45 min", "60 min", "2 h + 30 min de cata", "Varios exámenes a lo largo del curso"],
     ["Nota para aprobar", "70 %", "55 %", "55 % en cada parte", "55 % por unidad (las reglas de cata varían según la unidad)"],
     ["Horas de estudio", "≈ 6 h", "≈ 28 h", "≈ 84 h", "≈ 500 h"],

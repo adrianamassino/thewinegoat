@@ -28,7 +28,7 @@ P = {
     'wset-level-2': (2, 'WSET Level 2 in Wines: exam format and what to learn', 'beer'),
     'how-to-pass-wset-level-3': (2, 'How to pass WSET Level 3 first time: study plan', 'sake'),
     'how-to-pass-wset-level-2': (2, 'How to pass WSET Level 2: a 3-week study plan', 'wine'),
-    'wset-level-3-short-answer-questions': (2, 'WSET Level 3 short answer questions: how to score', 'spirits'),
+    'wset-level-3-short-answer-questions': (2, 'WSET Level 3 written-answer questions: how to score', 'spirits'),
     'wset-level-3-grape-varieties': (2, 'WSET Level 3 grape varieties: key grapes and styles', 'wine'),
     'wset-level-3-exam-format': (2, 'WSET Level 3 exam format explained', 'sake'),
     'wset-level-1': (3, 'WSET Level 1 in Wines: what the exam covers', 'beer'),

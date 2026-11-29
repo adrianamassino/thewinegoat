@@ -69,7 +69,7 @@ C = {
            "points": "freddo: lieviti più lenti, aromi volatili conservati, esteri fruttati; adatto a stili aromatici e fruttati; rischio di arresto o aromi semplici; caldo: meno aromi primari, più struttura e complessità, legno meglio integrato; conclusione legata a vitigno, stile e prezzo, con esempi"}],
   ["sec", "Livello 1, 2, 3 o 4: dove si colloca il Diploma"],
   ["cmp", ["", "Livello 1", "Livello 2", "Livello 3", "Livello 4 (Diploma)"],
-   [["Formato", "30 a scelta multipla", "50 a scelta multipla", "50 a scelta multipla + 4 risposte scritte", "Sei unità: prove scritte, degustazioni alla cieca, un elaborato di ricerca"],
+   [["Formato", "30 a scelta multipla", "50 a scelta multipla", "50 a scelta multipla + 4 domande scritte in più parti", "Sei unità: prove scritte, degustazioni alla cieca, un elaborato di ricerca"],
     ["Durata", "45 min", "60 min", "2 h + 30 min di degustazione", "Più esami durante il percorso"],
     ["Soglia", "70%", "55%", "55% in ogni parte", "55% per unità (regole di degustazione diverse per unità)"],
     ["Ore di studio", "≈ 6 h", "≈ 28 h", "≈ 84 h", "≈ 500 h"],

@@ -197,7 +197,7 @@ def page(key, l):
     appnode = {"@type": "WebApplication", "@id": SITE + "/#app", "name": "The Wine Goat", "url": SITE + "/app/", "applicationCategory": "EducationalApplication",
                "operatingSystem": "Any (web browser)", "browserRequirements": "Requires JavaScript", "publisher": {"@id": ORG},
                "inLanguage": ["it", "fr", "en", "es", "es-AR"], "isAccessibleForFree": True,
-               "description": "Exam-preparation app for WSET Wine Levels 1–3 and Spirits Levels 1–2: lessons, practice questions with explanations, flashcards with spaced repetition, mock exams, short-answer marking, tasting trainer, interactive wine maps, films, podcasts, study planner and label scanner."}
+               "description": "Exam-preparation app for WSET Wine Levels 1–3 and Spirits Levels 1–2: lessons, practice questions with explanations, flashcards with spaced repetition, mock exams, written-answer marking, tasting trainer, interactive wine maps, films, podcasts, study planner and label scanner."}
     graph = [main, ORG_NODE, WEB_NODE, appnode,
              {"@type": "BreadcrumbList", "@id": url + "#breadcrumb", "itemListElement": crumbs_ld}]
     if C['faq']: graph.append({"@type": "FAQPage", "@id": url + "#faq", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in C['faq']]})

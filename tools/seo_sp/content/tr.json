@@ -55,7 +55,7 @@
       "Teori sınavı",
       "45 dakikada 30 çoktan seçmeli soru",
       "60 dakikada 50 çoktan seçmeli soru",
-      "2 sa 10 dk'da 50 çoktan seçmeli + 10 kısa yazılı cevap"
+      "2 sa 10 dk'da 50 çoktan seçmeli + 10 yazılı cevap"
      ],
      [
       "Tadım sınavı",
@@ -117,7 +117,7 @@
    ],
    [
     "p",
-    "Level 3 Award in Spirits ciddi bir basamaktır. Artık sana yalnızca bir içkinin ne olduğu değil, neden o görünüşe, kokuya ve tada sahip olduğu sorulur. Teori sınavı 50 çoktan seçmeli soruyu 80 puan değerindeki 10 kısa yazılı cevapla birleştirir ve hepsi 2 saat 10 dakikada yapılır. Ayrı bir 30 dakikalık tadım sınavında kör servis edilen iki distile içkiyi tanımlaman, kalitelerini değerlendirmen ve ne olduklarını belirlemen istenir."
+    "Level 3 Award in Spirits ciddi bir basamaktır. Artık sana yalnızca bir içkinin ne olduğu değil, neden o görünüşe, kokuya ve tada sahip olduğu sorulur. Teori sınavı 50 çoktan seçmeli soruyu 80 puan değerindeki 10 yazılı cevapla birleştirir ve hepsi 2 saat 10 dakikada yapılır. Ayrı bir 30 dakikalık tadım sınavında kör servis edilen iki distile içkiyi tanımlaman, kalitelerini değerlendirmen ve ne olduklarını belirlemen istenir."
    ],
    [
     "p",
@@ -970,10 +970,10 @@
  },
  "l3": {
   "title": "WSET Spirits Seviye 3: Sınav, Kör Tadım ve Derecelendirme",
-  "desc": "WSET Spirits Seviye 3 rehberi: 2 sa 10 dk'da 50 test ve 10 kısa cevap, 30 dakikada iki kör tadım, derece kuralları, 'açıkla' soruları ve bir çalışma planı.",
-  "kw": "wset spirits seviye 3, wset 3 spirits sınavı, wset spirits tadım, wset spirits seviye 3 kör tadım, wset spirits seviye 3 kısa cevap soruları, wset seviye 3 distile içkiler, wset sınavına hazırlık",
+  "desc": "WSET Spirits Seviye 3 rehberi: 2 sa 10 dk'da 50 test ve 10 yazılı cevap, 30 dakikada iki kör tadım, derece kuralları, 'açıkla' soruları ve bir çalışma planı.",
+  "kw": "wset spirits seviye 3, wset 3 spirits sınavı, wset spirits tadım, wset spirits seviye 3 kör tadım, wset spirits seviye 3 yazılı cevap soruları, wset seviye 3 distile içkiler, wset sınavına hazırlık",
   "h1": "WSET Level 3 Award in Spirits: eksiksiz rehber",
-  "tldr": "WSET Level 3 Award in Spirits, üretim tercihlerinin bir distile içkinin stilini ve kalitesini nasıl şekillendirdiğini açıklayıp açıklayamadığını ölçer. Teori sınavında 2 saat 10 dakikada 50 çoktan seçmeli soru ve 10 kısa yazılı cevap vardır; tadım sınavında 30 dakikada iki distile içkiyi kör değerlendirirsin, her biri 25 puan. Üç bölümün hepsinde en az %55 alman gerekir ve derecen bunların ortalamasıdır: %55 geçer, %65 merit, hiçbir bölüm %65'in altında olmamak şartıyla %80 distinction.",
+  "tldr": "WSET Level 3 Award in Spirits, üretim tercihlerinin bir distile içkinin stilini ve kalitesini nasıl şekillendirdiğini açıklayıp açıklayamadığını ölçer. Teori sınavında 2 saat 10 dakikada 50 çoktan seçmeli soru ve 10 yazılı cevap vardır; tadım sınavında 30 dakikada iki distile içkiyi kör değerlendirirsin, her biri 25 puan. Üç bölümün hepsinde en az %55 alman gerekir ve derecen bunların ortalamasıdır: %55 geçer, %65 merit, hiçbir bölüm %65'in altında olmamak şartıyla %80 distinction.",
   "lead": [
    "Seviye 3, diploma düzeyindeki çalışmalardan önceki en zorlu distile içki sertifikasıdır. Bourbon'un içi yakılmış yeni meşede olgunlaştığını bilmek artık yetmez: bu meşenin renge, aromaya ve dokuya ne yaptığını açıklaman, sonucu kadehte tanıman ve içkinin iyi mi, çok iyi mi yoksa olağanüstü mü olduğuna karar vermen gerekir.",
    "Bu rehber sınav yapısını kesin olarak ortaya koyuyor, derecelendirmenin ve distinction kuralının nasıl işlediğini açıklıyor, kör tadımda neler çıkabileceğini listeliyor ve derecelerin çoğunu belirleyen 'açıkla' sorularının nasıl cevaplanacağını gösteriyor."
@@ -1018,7 +1018,7 @@
      ],
      [
       "Teori 2. bölüm",
-      "10 kısa yazılı cevap: altısı 5'er, üçü 10'ar, biri 20 puan",
+      "10 yazılı cevap: altısı 5'er, üçü 10'ar, biri 20 puan",
       "80",
       "Ortak 2 sa 10 dk (önerilen yaklaşık 80 dakika)",
       "%55 = 44 puan"
@@ -1131,11 +1131,11 @@
    ],
    [
     "h2",
-    "Kısa cevaplar ve 'açıkla' soruları"
+    "Yazılı cevaplar ve 'açıkla' soruları"
    ],
    [
     "p",
-    "Kısa cevap sorusu senden belirtmeni, tanımlamanı ya da açıklamanı ister. 'Belirt' ve 'tanımla' doğru bilgi ister. 'Açıkla' ise neden-sonuç ister: üreticinin ne yaptığı, fiziksel ya da kimyasal olarak ne olduğu ve bunun içkinin stilini ya da kalitesini nasıl değiştirdiği. Yalnızca müfredatta işaretlenen konular 'açıkla' sorusu olarak sorulabilir; iki önemli istisna meşe türleri ve agave içkilerinin damıtılmasıdır."
+    "Yazılı cevap sorusu senden belirtmeni, tanımlamanı ya da açıklamanı ister. 'Belirt' ve 'tanımla' doğru bilgi ister. 'Açıkla' ise neden-sonuç ister: üreticinin ne yaptığı, fiziksel ya da kimyasal olarak ne olduğu ve bunun içkinin stilini ya da kalitesini nasıl değiştirdiği. Yalnızca müfredatta işaretlenen konular 'açıkla' sorusu olarak sorulabilir; iki önemli istisna meşe türleri ve agave içkilerinin damıtılmasıdır."
    ],
    [
     "p",
@@ -1258,7 +1258,7 @@
   "faq": [
    [
     "WSET Spirits Seviye 3 sınavının formatı nedir?",
-    "Aynı oturumda girilen iki ünite vardır. Teori sınavı 2 saat 10 dakika sürer ve 50 çoktan seçmeli soruyla 80 puan değerinde 10 kısa yazılı cevaptan oluşur. Tadım sınavı 30 dakika sürer ve kör servis edilen, her biri 25 puan değerinde iki distile içkiyi değerlendirmeni ister. Üç bölümün hepsini geçmen gerekir."
+    "Aynı oturumda girilen iki ünite vardır. Teori sınavı 2 saat 10 dakika sürer ve 50 çoktan seçmeli soruyla 80 puan değerinde 10 yazılı cevaptan oluşur. Tadım sınavı 30 dakika sürer ve kör servis edilen, her biri 25 puan değerinde iki distile içkiyi değerlendirmeni ister. Üç bölümün hepsini geçmen gerekir."
    ],
    [
     "WSET Spirits Seviye 3 geçme notu nedir?",
@@ -1274,7 +1274,7 @@
    ],
    [
     "WSET Spirits Seviye 3'teki 'açıkla' soruları nedir?",
-    "Bir üretim tercihinin bir distile içkinin stilini ya da kalitesini neden etkilediğini soran kısa yazılı sorulardır. İyi bir cevap üreticinin ne yaptığını, süreçte ne olduğunu ve kadehteki sonucu birbirine bağlar. Yalnızca müfredatta işaretlenen konular bu şekilde sorulabilir; meşe türleri ve agave damıtması kapsam dışıdır."
+    "Bir üretim tercihinin bir distile içkinin stilini ya da kalitesini neden etkilediğini soran yazılı sorulardır. İyi bir cevap üreticinin ne yaptığını, süreçte ne olduğunu ve kadehteki sonucu birbirine bağlar. Yalnızca müfredatta işaretlenen konular bu şekilde sorulabilir; meşe türleri ve agave damıtması kapsam dışıdır."
    ],
    [
     "Seviye 2 olmadan WSET Spirits Seviye 3'e girebilir miyim?",
@@ -1336,9 +1336,9 @@
      [
       "Seviye 3",
       "50 soru",
-      "Kısa cevaplarla ortak 2 sa 10 dk",
+      "Yazılı cevaplarla ortak 2 sa 10 dk",
       "Bu bölüm için %55",
-      "10 kısa yazılı cevap ve 2 distile içkinin kör tadımı"
+      "10 yazılı cevap ve 2 distile içkinin kör tadımı"
      ]
     ]
    ],
@@ -1554,7 +1554,7 @@
    ],
    [
     "p",
-    "Seviye 3'te çoktan seçmeli bölüm daha fazla distile içkiyi daha ayrıntılı kapsar ve kısa cevaplar neden-sonuç ilişkisini açıklamanı ister. Bu dört soru o düşünme biçimini çalıştırır: bir üretim tercihinin neden belirli bir stile yol açtığı."
+    "Seviye 3'te çoktan seçmeli bölüm daha fazla distile içkiyi daha ayrıntılı kapsar ve yazılı cevaplar neden-sonuç ilişkisini açıklamanı ister. Bu dört soru o düşünme biçimini çalıştırır: bir üretim tercihinin neden belirli bir stile yol açtığı."
    ],
    [
     "qs",
@@ -1709,7 +1709,7 @@
    ],
    [
     "Spirits Seviye 3 sınav soruları daha mı zor?",
-    "Evet, iki açıdan. Çoktan seçmeli bölüm çok daha fazla distile içkiyi çok daha ayrıntılı kapsar ve teori sınavı, üretim tercihlerini ve etkilerini belirtmeni, tanımlamanı ya da açıklamanı isteyen on kısa yazılı cevap ekler. Geçmek için kör tadım dahil sınavın her bölümünde %55'e ulaşman gerekir."
+    "Evet, iki açıdan. Çoktan seçmeli bölüm çok daha fazla distile içkiyi çok daha ayrıntılı kapsar ve teori sınavı, üretim tercihlerini ve etkilerini belirtmeni, tanımlamanı ya da açıklamanı isteyen on yazılı cevap ekler. Geçmek için kör tadım dahil sınavın her bölümünde %55'e ulaşman gerekir."
    ],
    [
     "Distile içki sınavlarında en sık hangi konular çıkar?",

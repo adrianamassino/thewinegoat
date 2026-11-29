@@ -152,7 +152,7 @@ Competitors to note when they appear: WSET course providers and the WSET site, Q
 | 3 | en | Where can I find WSET Level 3 practice questions with answers? |
 | 4 | en | Is there a free WSET Level 1 practice test online? |
 | 5 | en | What are good WSET mock exams online? |
-| 6 | en | How do I practise the WSET Level 3 short written answers? |
+| 6 | en | How do I practise the WSET Level 3 written answers? |
 | 7 | en | Best way to learn wine regions for WSET? |
 | 8 | en | Are there interactive wine maps to study for WSET? |
 | 9 | en | Flashcards for WSET Level 3 grape varieties? |

@@ -60,7 +60,7 @@
      ],
      [
       "Şarap Seviye 3",
-      "Teori: 50 çoktan seçmeli + 4 kısa yazılı cevap; 2 şarabın kör tadımı",
+      "Teori: 50 çoktan seçmeli + birkaç bölümlü 4 yazılı soru; 2 şarabın kör tadımı",
       "Her ünitede %55",
       "Yaklaşık 84 saat",
       "Mevcut, 2.000+ soru"
@@ -309,7 +309,7 @@
    ],
    [
     "p",
-    "Her seviye derinlik ve yeni bir değerlendirme türü ekler: Seviye 1 ve Seviye 2 yalnızca çoktan seçmeli sorular kullanır, Seviye 3 ise kısa yazılı cevaplar ve kör tadım ekler. Çalışma süresi yaklaşık 6 saatten yaklaşık 84 saate çıkar."
+    "Her seviye derinlik ve yeni bir değerlendirme türü ekler: Seviye 1 ve Seviye 2 yalnızca çoktan seçmeli sorular kullanır, Seviye 3 ise yazılı cevaplar ve kör tadım ekler. Çalışma süresi yaklaşık 6 saatten yaklaşık 84 saate çıkar."
    ],
    [
     "table",
@@ -336,7 +336,7 @@
       "Teori sınavı",
       "45 dakikada 30 çoktan seçmeli soru",
       "60 dakikada 50 çoktan seçmeli soru",
-      "50 çoktan seçmeli + 4 kısa yazılı cevap, 2 saat"
+      "50 çoktan seçmeli + birkaç bölümlü 4 yazılı soru, 2 saat"
      ],
      [
       "Tadım sınavı",
@@ -419,7 +419,7 @@
    ],
    [
     "p",
-    "Teori ünitesi 50 çoktan seçmeli soruyu 4 kısa yazılı cevapla birleştirir; her yazılı soru bölümlere ayrılır ve her puan doğru ve açıklanmış bir fikri ödüllendirir. Tadım ünitesi, Sistematik Tadım Yaklaşımı ile iki şarabın kalite ve içime hazırlık sonuçları da dahil eksiksiz tanımını ister; şarabın adını tahmin etmen istenmez. Her ünitede en az %55 alman gerekir ve üniteler ayrı ayrı puanlanır."
+    "Teori ünitesi 50 çoktan seçmeli soruyu dört yazılı soruyla (her biri birkaç alt soruya ayrılır; toplamda yaklaşık bir düzine cevap) birleştirir; her yazılı soru bölümlere ayrılır ve her puan doğru ve açıklanmış bir fikri ödüllendirir. Tadım ünitesi, Sistematik Tadım Yaklaşımı ile iki şarabın kalite ve içime hazırlık sonuçları da dahil eksiksiz tanımını ister; şarabın adını tahmin etmen istenmez. Her ünitede en az %55 alman gerekir ve üniteler ayrı ayrı puanlanır."
    ],
    [
     "h3",
@@ -501,7 +501,7 @@
       "Deneme sınavı",
       "30 soru, 45 dakika",
       "50 soru, 60 dakika",
-      "50 çoktan seçmeli + 4 kısa yazılı cevap"
+      "50 çoktan seçmeli + birkaç bölümlü 4 yazılı soru"
      ],
      [
       "Yazılı cevaplar",
@@ -599,7 +599,7 @@
   "faq": [
    [
     "WSET Şarap Seviye 2 ile Seviye 3 arasındaki fark nedir?",
-    "Seviye 2 bilgiyi 50 çoktan seçmeli soruyla ölçer: hangi üzüm nerede yetişir, bir etiket terimi ne anlama gelir, bir yöntem nasıl işler. Seviye 3 ise nedenini açıklamanı ister; 50 çoktan seçmeli soruya 4 kısa yazılı cevap ve iki şarabın kör tadımını ekler. Seviye 3 ayrıca Seviye 2'nin kabaca üç katı çalışma süresi gerektirir."
+    "Seviye 2 bilgiyi 50 çoktan seçmeli soruyla ölçer: hangi üzüm nerede yetişir, bir etiket terimi ne anlama gelir, bir yöntem nasıl işler. Seviye 3 ise nedenini açıklamanı ister; 50 çoktan seçmeli soruya dört yazılı soru (her biri birkaç alt soruya ayrılır; toplamda yaklaşık bir düzine cevap) ve iki şarabın kör tadımını ekler. Seviye 3 ayrıca Seviye 2'nin kabaca üç katı çalışma süresi gerektirir."
    ],
    [
     "Seviye 2'den önce WSET Şarap Seviye 1 gerekli mi?",
@@ -611,7 +611,7 @@
    ],
    [
     "WSET şarap sınavlarında kaç soru var?",
-    "Seviye 1'de 45 dakikada 30, Seviye 2'de 60 dakikada 50 çoktan seçmeli soru vardır. Seviye 3 teori ünitesinde 50 çoktan seçmeli soru ve 4 kısa yazılı cevap bulunur; tadım ünitesinde ise kör servis edilen iki şarabı tanımlaman istenir."
+    "Seviye 1'de 45 dakikada 30, Seviye 2'de 60 dakikada 50 çoktan seçmeli soru vardır. Seviye 3 teori ünitesinde 50 çoktan seçmeli soru ve dört yazılı soru (her biri birkaç alt soruya ayrılır; toplamda yaklaşık bir düzine cevap) bulunur; tadım ünitesinde ise kör servis edilen iki şarabı tanımlaman istenir."
    ],
    [
     "Üç şarap seviyesine de The Wine Goat'ta hazırlanabilir miyim?",
@@ -652,7 +652,7 @@
    ],
    [
     "p",
-    "Seviye 1 ve 2, soru sayısı ve süresi sabit çoktan seçmeli sınavlardır; Şarap Seviye 3 ise çoktan seçmeli soruları, kısa yazılı cevapları ve bir kör tadımı birleştirir. İyi bir deneme sınavı bunu birebir yeniden üretir."
+    "Seviye 1 ve 2, soru sayısı ve süresi sabit çoktan seçmeli sınavlardır; Şarap Seviye 3 ise çoktan seçmeli soruları, yazılı cevapları ve bir kör tadımı birleştirir. İyi bir deneme sınavı bunu birebir yeniden üretir."
    ],
    [
     "table",
@@ -694,7 +694,7 @@
      ],
      [
       "Şarap Seviye 3 teori",
-      "50 çoktan seçmeli + 4 kısa yazılı cevap",
+      "50 çoktan seçmeli + birkaç bölümlü 4 yazılı soru",
       "2 saat",
       "Süreni bölümlere göre planla",
       "Teori ünitesinin her bölümünde en az %55"
@@ -822,7 +822,7 @@
    ],
    [
     "p",
-    "Her kısa yazılı cevap bölümlere ayrılır ve her bölümün puanı, sınav görevlisinin kaç ayrı fikir beklediğini söyler. Soruyu iki kez okumayı, emir sözcüklerinin (tanımla, açıkla, karşılaştır) altını çizmeyi ve yazmadan önce noktalarını planlamayı çalış. Ardından kendini puanlama kriterlerine göre dürüstçe değerlendir: doğru ve açıklanmış her fikir bir puan, gerekçesi olmayan bir anahtar kelime sıfır."
+    "Her yazılı cevap bölümlere ayrılır ve her bölümün puanı, sınav görevlisinin kaç ayrı fikir beklediğini söyler. Soruyu iki kez okumayı, emir sözcüklerinin (tanımla, açıkla, karşılaştır) altını çizmeyi ve yazmadan önce noktalarını planlamayı çalış. Ardından kendini puanlama kriterlerine göre dürüstçe değerlendir: doğru ve açıklanmış her fikir bir puan, gerekçesi olmayan bir anahtar kelime sıfır."
    ],
    [
     "table",
@@ -881,7 +881,7 @@
     [
      "Şarap ve Spirits Seviye 1: %70 geçme notuyla 45 dakikada 30 soru.",
      "Şarap ve Spirits Seviye 2: geçme, merit ve distinction eşikleriyle 60 dakikada 50 soru.",
-     "Şarap Seviye 3 teori: 50 çoktan seçmeli soru artı 4 kısa yazılı cevap; yazdıklarını kontrol etmen için örnek cevaplar ve puanlama kriterleriyle.",
+     "Şarap Seviye 3 teori: 50 çoktan seçmeli soru artı birkaç bölümlü 4 yazılı soru; yazdıklarını kontrol etmen için örnek cevaplar ve puanlama kriterleriyle.",
      "Bölüm bazında sonuçlar: hangi konuların çalışılması gerektiğini hemen görürsün.",
      "Her hata kişisel tekrar listene girer ve doğru cevaplayana kadar sonraki oturumlarda geri gelir.",
      "Her soru için, diğer seçeneklerin neden yanlış olduğu dahil açıklamalar."
@@ -919,7 +919,7 @@
    ],
    [
     "Seviye 3 yazılı cevapları için deneme sınavı çözebilir miyim?",
-    "Evet. The Wine Goat'taki Şarap Seviye 3 denemesi, 50 çoktan seçmeli sorunun yanında 4 kısa yazılı cevap içerir. Cevaplarını yazdıktan sonra onları örnek cevaplar ve puanlama kriterleriyle karşılaştırırsın; böylece her fikri puanı hak edecek kadar net açıklayıp açıklamadığını görürsün."
+    "Evet. The Wine Goat'taki Şarap Seviye 3 denemesi, 50 çoktan seçmeli sorunun yanında dört yazılı soru (her biri birkaç alt soruya ayrılır; toplamda yaklaşık bir düzine cevap) içerir. Cevaplarını yazdıktan sonra onları örnek cevaplar ve puanlama kriterleriyle karşılaştırırsın; böylece her fikri puanı hak edecek kadar net açıklayıp açıklamadığını görürsün."
    ]
   ]
  },
@@ -1727,7 +1727,7 @@
      [
       "Şarap Seviye 3",
       "Yaklaşık 84 saat",
-      "50 çoktan seçmeli + 4 kısa yazılı cevap ve 2 şarabın kör tadımı",
+      "50 çoktan seçmeli + birkaç bölümlü 4 yazılı soru ve 2 şarabın kör tadımı",
       "10–16 hafta"
      ],
      [
@@ -1925,7 +1925,7 @@
      ],
      [
       "3–5",
-      "Fransa ve Almanya; gün aşırı bir kısa yazılı cevap",
+      "Fransa ve Almanya; gün aşırı bir yazılı cevap",
       "45–60 dk"
      ],
      [
@@ -2022,7 +2022,7 @@
    ],
    [
     "WSET Seviye 3'e ne kadar çalışmalıyım?",
-    "Şarap Seviye 3 için önerilen toplam süre yaklaşık 84 saattir ve bunun büyük kısmı bireysel çalışmadır. Çoğu kişinin günde 45–60 dakikayla on ila on altı haftaya ihtiyacı olur. Çoktan seçmeli sorulardan ayrı değerlendirildikleri için kısa yazılı cevaplara ve tadım notlarına baştan itibaren düzenli zaman ayır."
+    "Şarap Seviye 3 için önerilen toplam süre yaklaşık 84 saattir ve bunun büyük kısmı bireysel çalışmadır. Çoğu kişinin günde 45–60 dakikayla on ila on altı haftaya ihtiyacı olur. Çoktan seçmeli sorulardan ayrı değerlendirildikleri için yazılı cevaplara ve tadım notlarına baştan itibaren düzenli zaman ayır."
    ],
    [
     "WSET Seviye 1'e bir haftada hazırlanabilir miyim?",
@@ -2169,7 +2169,7 @@
      ],
      [
       "Şarap Seviye 3 teori",
-      "50 çoktan seçmeli soru artı 4 kısa yazılı cevap"
+      "50 çoktan seçmeli soru artı birkaç bölümlü 4 yazılı soru"
      ]
     ]
    ],
@@ -2360,7 +2360,7 @@
    ],
    [
     "Deneme sınavları gerçek sınava benziyor mu?",
-    "Gerçek formatı ve süreyi yansıtırlar: Seviye 1 için 45 dakikada 30 soru, Seviye 2 için 60 dakikada 50 soru, Şarap Seviye 3 teori kâğıdı için de 50 çoktan seçmeli soru artı 4 kısa yazılı cevap. Sorular The Wine Goat tarafından yazılır ve resmî sınav soruları değildir."
+    "Gerçek formatı ve süreyi yansıtırlar: Seviye 1 için 45 dakikada 30 soru, Seviye 2 için 60 dakikada 50 soru, Şarap Seviye 3 teori kâğıdı için de 50 çoktan seçmeli soru artı dört yazılı soru (her biri birkaç alt soruya ayrılır; toplamda yaklaşık bir düzine cevap). Sorular The Wine Goat tarafından yazılır ve resmî sınav soruları değildir."
    ],
    [
     "Etiket ve kadeh tarayıcısı ne işe yarar?",
@@ -2373,7 +2373,7 @@
   "desc": "WSET sınavına hazırlık hakkında sık sorulanlar: hangi seviye seçilmeli, sınav formatları, çalışma süresi, tadım pratiği ve The Wine Goat nasıl çalışır.",
   "kw": "WSET sık sorulan sorular, WSET sınav soruları, WSET sınavına hazırlık, WSET Seviye 2 sınav formatı, WSET Seviye 3 sınav formatı, WSET'e ne kadar çalışılır, WSET çalışma uygulaması, WSET deneme sınavı",
   "h1": "WSET sınavına hazırlık: sık sorulan sorular",
-  "tldr": "Çoğu kişi Şarap ya da Spirits Seviye 1 veya 2 ile başlar; Seviye 1 ve 2 yalnızca çoktan seçmelidir, Şarap Seviye 3 ise 4 kısa yazılı cevap ve bir kör tadım ekler. Seviye 1, 2 ve 3 için kabaca 6, 28 ve 84 saatlik çalışma planla, aktif yöntemlerle pratik yap ve unutma: The Wine Goat bağımsız bir çalışma uygulamasıdır, WSET değildir.",
+  "tldr": "Çoğu kişi Şarap ya da Spirits Seviye 1 veya 2 ile başlar; Seviye 1 ve 2 yalnızca çoktan seçmelidir, Şarap Seviye 3 ise dört yazılı soru (her biri birkaç alt soruya ayrılır; toplamda yaklaşık bir düzine cevap) ve bir kör tadım ekler. Seviye 1, 2 ve 3 için kabaca 6, 28 ve 84 saatlik çalışma planla, aktif yöntemlerle pratik yap ve unutma: The Wine Goat bağımsız bir çalışma uygulamasıdır, WSET değildir.",
   "lead": [
    "WSET şarap ya da spirits sınavına hazırlananlardan en sık duyduğumuz sorular bunlar: hangi seviyeyi seçmeli, her sınav nasıl işliyor, ne kadar çalışmalı, tadım pratiği nasıl yapılır ve The Wine Goat uygulaması bu işin neresinde. Her cevap önce kısa versiyonla başlıyor, sonra önemli ayrıntıları ekliyor."
   ],
@@ -2388,7 +2388,7 @@
    ],
    [
     "p",
-    "Şarapta dört seviye var: Seviye 1, Seviye 2, Seviye 3 ve Level 4 Diploma. Spirits'te üç seviye var: Seviye 1, Seviye 2 ve Seviye 3. Her seviye derinlik ve yeni bir değerlendirme türü ekler. Seviye 1 ve 2 yalnızca çoktan seçmeli sorularla ölçülür; Seviye 3 kısa yazılı cevaplar ve kör tadım ekler; Diploma ise profesyoneller için çok üniteli bir programdır."
+    "Şarapta dört seviye var: Seviye 1, Seviye 2, Seviye 3 ve Level 4 Diploma. Spirits'te üç seviye var: Seviye 1, Seviye 2 ve Seviye 3. Her seviye derinlik ve yeni bir değerlendirme türü ekler. Seviye 1 ve 2 yalnızca çoktan seçmeli sorularla ölçülür; Seviye 3 yazılı cevaplar ve kör tadım ekler; Diploma ise profesyoneller için çok üniteli bir programdır."
    ],
    [
     "h3",
@@ -2440,7 +2440,7 @@
    ],
    [
     "p",
-    "Şarap Seviye 3'ün iki ünitesi vardır. Teori kâğıdı 50 çoktan seçmeli soruyu 4 kısa yazılı cevapla birleştirir; tadım ünitesi ise iki şarabı Sistematik Tadım Yaklaşımı ile kör olarak değerlendirmeni ister. Her ünitede en az %55 alman gerekir ve güçlü bir teori puanı zayıf bir tadımı telafi edemez. Daha yüksek sonuçlar merit ya da distinction getirir."
+    "Şarap Seviye 3'ün iki ünitesi vardır. Teori kâğıdı 50 çoktan seçmeli soruyu dört yazılı soruyla (her biri birkaç alt soruya ayrılır; toplamda yaklaşık bir düzine cevap) birleştirir; tadım ünitesi ise iki şarabı Sistematik Tadım Yaklaşımı ile kör olarak değerlendirmeni ister. Her ünitede en az %55 alman gerekir ve güçlü bir teori puanı zayıf bir tadımı telafi edemez. Daha yüksek sonuçlar merit ya da distinction getirir."
    ],
    [
     "h3",
@@ -2570,7 +2570,7 @@
    ],
    [
     "WSET Seviye 3 şarap sınavının formatı nedir?",
-    "Şarap Seviye 3'ün iki ünitesi vardır. Teori kâğıdı 50 çoktan seçmeli soruyu 4 kısa yazılı cevapla birleştirir; tadım ünitesi ise iki şarabı Sistematik Tadım Yaklaşımı ile kör olarak değerlendirmeni ister. Her ünitede en az %55 alman gerekir ve güçlü bir teori puanı zayıf bir tadımı telafi edemez. Daha yüksek sonuçlar merit ya da distinction getirir."
+    "Şarap Seviye 3'ün iki ünitesi vardır. Teori kâğıdı 50 çoktan seçmeli soruyu dört yazılı soruyla (her biri birkaç alt soruya ayrılır; toplamda yaklaşık bir düzine cevap) birleştirir; tadım ünitesi ise iki şarabı Sistematik Tadım Yaklaşımı ile kör olarak değerlendirmeni ister. Her ünitede en az %55 alman gerekir ve güçlü bir teori puanı zayıf bir tadımı telafi edemez. Daha yüksek sonuçlar merit ya da distinction getirir."
    ],
    [
     "Her seviyeye hazırlanmak ne kadar sürer?",

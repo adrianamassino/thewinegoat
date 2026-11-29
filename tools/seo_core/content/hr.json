@@ -60,7 +60,7 @@
 ],
 [
 "Vino – razina 3",
-"Teorija: 50 pitanja s višestrukim izborom + 4 kratka pisana odgovora; degustacija 2 vina naslijepo",
+"Teorija: 50 pitanja s višestrukim izborom + 4 pisana pitanja u više dijelova; degustacija 2 vina naslijepo",
 "55 % u svakoj cjelini",
 "Oko 84 sata",
 "Dostupno, više od 2.000 pitanja"
@@ -309,7 +309,7 @@
 ],
 [
 "p",
-"Svaka razina dodaje dubinu i novu vrstu provjere: razine 1 i 2 koriste samo pitanja s višestrukim izborom, a razina 3 dodaje kratke pisane odgovore i degustaciju naslijepo. Vrijeme učenja raste s oko 6 sati na oko 84 sata."
+"Svaka razina dodaje dubinu i novu vrstu provjere: razine 1 i 2 koriste samo pitanja s višestrukim izborom, a razina 3 dodaje pisane odgovore i degustaciju naslijepo. Vrijeme učenja raste s oko 6 sati na oko 84 sata."
 ],
 [
 "table",
@@ -336,7 +336,7 @@
 "Teorijski ispit",
 "30 pitanja s višestrukim izborom u 45 minuta",
 "50 pitanja s višestrukim izborom u 60 minuta",
-"50 pitanja s višestrukim izborom + 4 kratka pisana odgovora, 2 sata"
+"50 pitanja s višestrukim izborom + 4 pisana pitanja u više dijelova, 2 sata"
 ],
 [
 "Ispit degustacije",
@@ -419,7 +419,7 @@
 ],
 [
 "p",
-"Teorijska cjelina spaja 50 pitanja s višestrukim izborom i 4 kratka pisana odgovora, svaki podijeljen na dijelove u kojima svaki bod nagrađuje točnu, objašnjenu ideju. Cjelina degustacije traži potpuni opis dvaju vina prema sustavnom pristupu degustaciji, uključujući zaključke o kvaliteti i spremnosti za pijenje; ne traži se da pogodiš o kojem je vinu riječ. U svakoj cjelini treba barem 55 %, a cjeline se ocjenjuju zasebno."
+"Teorijska cjelina spaja 50 pitanja s višestrukim izborom i četiri pisana pitanja, svako podijeljeno na nekoliko potpitanja (ukupno dvanaestak odgovora), svaki podijeljen na dijelove u kojima svaki bod nagrađuje točnu, objašnjenu ideju. Cjelina degustacije traži potpuni opis dvaju vina prema sustavnom pristupu degustaciji, uključujući zaključke o kvaliteti i spremnosti za pijenje; ne traži se da pogodiš o kojem je vinu riječ. U svakoj cjelini treba barem 55 %, a cjeline se ocjenjuju zasebno."
 ],
 [
 "h3",
@@ -430,7 +430,7 @@
 [
 "Najprije temeljito prouči poglavlja o vinogradu i vinifikaciji: gotovo se svako regionalno pitanje na njih oslanja.",
 "Za svaku regiju nauči lanac klima → sorta → vinifikacija → stil → etiketa.",
-"Svaki dan ili dva napiši jedan kratki odgovor i ocijeni ga prema bodovnim elementima: jedna ideja po rečenici, uvijek sa „zašto“.",
+"Svaki dan ili dva napiši jedan pisani odgovor i ocijeni ga prema bodovnim elementima: jedna ideja po rečenici, uvijek sa „zašto“.",
 "Svako vino koje piješ kušaj prema cijelom sustavnom pristupu, koristeći samo ispitni vokabular.",
 "U posljednjim tjednima rješavaj teorijske probne ispite na vrijeme i vježbaj degustaciju dvaju vina naslijepo."
 ]
@@ -501,7 +501,7 @@
 "Probni ispit",
 "30 pitanja, 45 minuta",
 "50 pitanja, 60 minuta",
-"50 pitanja s višestrukim izborom + 4 kratka pisana odgovora"
+"50 pitanja s višestrukim izborom + 4 pisana pitanja u više dijelova"
 ],
 [
 "Pisani odgovori",
@@ -599,7 +599,7 @@
 "faq": [
 [
 "Koja je razlika između WSET razine 2 i razine 3 za vino?",
-"Razina 2 provjerava znanje s 50 pitanja s višestrukim izborom: koja sorta raste gdje, što znači pojam s etikete, kako funkcionira neka metoda. Razina 3 traži da objasniš zašto, s 50 pitanja s višestrukim izborom i 4 kratka pisana odgovora, a dodaje i degustaciju dvaju vina naslijepo. Razina 3 traži i otprilike tri puta više vremena učenja od razine 2."
+"Razina 2 provjerava znanje s 50 pitanja s višestrukim izborom: koja sorta raste gdje, što znači pojam s etikete, kako funkcionira neka metoda. Razina 3 traži da objasniš zašto, s 50 pitanja s višestrukim izborom i četiri pisana pitanja, svako podijeljeno na nekoliko potpitanja (ukupno dvanaestak odgovora), a dodaje i degustaciju dvaju vina naslijepo. Razina 3 traži i otprilike tri puta više vremena učenja od razine 2."
 ],
 [
 "Je li WSET razina 1 za vino nužna prije razine 2?",
@@ -611,7 +611,7 @@
 ],
 [
 "Koliko pitanja imaju WSET ispiti iz vina?",
-"Razina 1 ima 30 pitanja s višestrukim izborom u 45 minuta, a razina 2 ima 50 pitanja s višestrukim izborom u 60 minuta. Teorijska cjelina razine 3 ima 50 pitanja s višestrukim izborom i 4 kratka pisana odgovora, a cjelina degustacije traži opis dvaju vina posluženih naslijepo."
+"Razina 1 ima 30 pitanja s višestrukim izborom u 45 minuta, a razina 2 ima 50 pitanja s višestrukim izborom u 60 minuta. Teorijska cjelina razine 3 ima 50 pitanja s višestrukim izborom i četiri pisana pitanja, svako podijeljeno na nekoliko potpitanja (ukupno dvanaestak odgovora), a cjelina degustacije traži opis dvaju vina posluženih naslijepo."
 ],
 [
 "Mogu li se u aplikaciji The Wine Goat pripremiti za sve tri razine za vino?",
@@ -652,7 +652,7 @@
 ],
 [
 "p",
-"Razine 1 i 2 ispiti su s višestrukim izborom, s utvrđenim brojem pitanja i minuta; razina 3 za vino spaja pitanja s višestrukim izborom, kratke pisane odgovore i degustaciju naslijepo. Dobar probni ispit to točno reproducira."
+"Razine 1 i 2 ispiti su s višestrukim izborom, s utvrđenim brojem pitanja i minuta; razina 3 za vino spaja pitanja s višestrukim izborom, pisane odgovore i degustaciju naslijepo. Dobar probni ispit to točno reproducira."
 ],
 [
 "table",
@@ -694,7 +694,7 @@
 ],
 [
 "Vino – razina 3, teorija",
-"50 pitanja s višestrukim izborom + 4 kratka pisana odgovora",
+"50 pitanja s višestrukim izborom + 4 pisana pitanja u više dijelova",
 "2 sata",
 "Rasporedi vrijeme po dijelovima",
 "Barem 55 % u svakom dijelu teorijske cjeline"
@@ -822,7 +822,7 @@
 ],
 [
 "p",
-"Svaki kratki pisani odgovor podijeljen je na dijelove, a bodovi za svaki dio govore ti koliko zasebnih ideja ispitivač očekuje. Vježbaj čitanje pitanja dvaput, podcrtavanje ključnih glagola (opiši, objasni, usporedi) i planiranje točaka prije pisanja. Zatim se pošteno ocijeni prema bodovnim elementima: jedan bod za svaku točnu, objašnjenu ideju, ništa za ključnu riječ bez razloga."
+"Svaki pisani odgovor podijeljen je na dijelove, a bodovi za svaki dio govore ti koliko zasebnih ideja ispitivač očekuje. Vježbaj čitanje pitanja dvaput, podcrtavanje ključnih glagola (opiši, objasni, usporedi) i planiranje točaka prije pisanja. Zatim se pošteno ocijeni prema bodovnim elementima: jedan bod za svaku točnu, objašnjenu ideju, ništa za ključnu riječ bez razloga."
 ],
 [
 "table",
@@ -881,7 +881,7 @@
 [
 "Vino i Spirits, razina 1: 30 pitanja u 45 minuta, s prolaznim pragom od 70 %.",
 "Vino i Spirits, razina 2: 50 pitanja u 60 minuta, s pragovima za Pass, Merit i Distinction.",
-"Vino – razina 3, teorija: 50 pitanja s višestrukim izborom i 4 kratka pisana odgovora, s modelnim odgovorima i bodovnim elementima za provjeru tvog pisanja.",
+"Vino – razina 3, teorija: 50 pitanja s višestrukim izborom i 4 pisana pitanja u više dijelova, s modelnim odgovorima i bodovnim elementima za provjeru tvog pisanja.",
 "Rezultati po poglavljima, tako da odmah vidiš koje teme traže rad.",
 "Svaka pogreška ulazi u tvoj osobni pregled i vraća se u kasnijim sesijama dok je ne riješiš točno.",
 "Objašnjenja za svako pitanje, uključujući zašto su ostali odgovori netočni."
@@ -919,7 +919,7 @@
 ],
 [
 "Mogu li riješiti probni ispit za pisane odgovore na razini 3?",
-"Da. Probni ispit za razinu 3 za vino u aplikaciji The Wine Goat uz 50 pitanja s višestrukim izborom uključuje i 4 kratka pisana odgovora. Nakon pisanja odgovore uspoređuješ s modelnim odgovorima i bodovnim elementima, što pokazuje je li svaka ideja objašnjena dovoljno jasno da donese bod."
+"Da. Probni ispit za razinu 3 za vino u aplikaciji The Wine Goat uz 50 pitanja s višestrukim izborom uključuje i četiri pisana pitanja, svako podijeljeno na nekoliko potpitanja (ukupno dvanaestak odgovora). Nakon pisanja odgovore uspoređuješ s modelnim odgovorima i bodovnim elementima, što pokazuje je li svaka ideja objašnjena dovoljno jasno da donese bod."
 ]
 ]
 },
@@ -1727,7 +1727,7 @@
 [
 "Vino – razina 3",
 "Oko 84 sata",
-"50 pitanja s višestrukim izborom + 4 kratka pisana odgovora, uz degustaciju 2 vina naslijepo",
+"50 pitanja s višestrukim izborom + 4 pisana pitanja u više dijelova, uz degustaciju 2 vina naslijepo",
 "10–16 tjedana"
 ],
 [
@@ -1925,7 +1925,7 @@
 ],
 [
 "3–5",
-"Francuska i Njemačka; jedan kratki pisani odgovor svaki drugi dan",
+"Francuska i Njemačka; jedan pisani odgovor svaki drugi dan",
 "45–60 min"
 ],
 [
@@ -2022,7 +2022,7 @@
 ],
 [
 "Koliko dugo trebam učiti za WSET razinu 3?",
-"Preporučeno je ukupno oko 84 sata za razinu 3 za vino, od čega velik dio otpada na samostalno učenje. Većini ljudi treba deset do šesnaest tjedana po 45 do 60 minuta dnevno. Od samog početka odvoji redovito vrijeme za kratke pisane odgovore i bilješke s degustacije jer se ocjenjuju odvojeno od pitanja s višestrukim izborom."
+"Preporučeno je ukupno oko 84 sata za razinu 3 za vino, od čega velik dio otpada na samostalno učenje. Većini ljudi treba deset do šesnaest tjedana po 45 do 60 minuta dnevno. Od samog početka odvoji redovito vrijeme za pisane odgovore i bilješke s degustacije jer se ocjenjuju odvojeno od pitanja s višestrukim izborom."
 ],
 [
 "Mogu li se za WSET razinu 1 pripremiti u tjedan dana?",
@@ -2169,7 +2169,7 @@
 ],
 [
 "Vino – razina 3, teorija",
-"50 pitanja s višestrukim izborom i 4 kratka pisana odgovora"
+"50 pitanja s višestrukim izborom i 4 pisana pitanja u više dijelova"
 ]
 ]
 ],
@@ -2360,7 +2360,7 @@
 ],
 [
 "Jesu li probni ispiti poput pravog ispita?",
-"Vjerno prate stvarni format i trajanje: 30 pitanja u 45 minuta za razinu 1, 50 pitanja u 60 minuta za razinu 2 te 50 pitanja s višestrukim izborom i 4 kratka pisana odgovora za teorijski dio razine 3 za vino. Pitanja piše The Wine Goat i to nisu pitanja s pravih ispita."
+"Vjerno prate stvarni format i trajanje: 30 pitanja u 45 minuta za razinu 1, 50 pitanja u 60 minuta za razinu 2 te 50 pitanja s višestrukim izborom i četiri pisana pitanja, svako podijeljeno na nekoliko potpitanja (ukupno dvanaestak odgovora), za teorijski dio razine 3 za vino. Pitanja piše The Wine Goat i to nisu pitanja s pravih ispita."
 ],
 [
 "Čemu služi skener etiketa i čaša?",
@@ -2373,7 +2373,7 @@
 "desc": "Odgovori na česta pitanja o pripremi za WSET: koja razina, formati ispita, vrijeme učenja, vježba degustacije i kako funkcionira aplikacija The Wine Goat.",
 "kw": "WSET česta pitanja, pitanja o WSET ispitu, priprema za WSET, format ispita WSET razina 2, format ispita WSET razina 3, koliko učiti za WSET, aplikacija za učenje za WSET",
 "h1": "Priprema za WSET: česta pitanja",
-"tldr": "Većina polaznika kreće od razine 1 ili 2 za vino ili žestoka pića; razine 1 i 2 imaju samo pitanja s višestrukim izborom, a razina 3 za vino dodaje 4 kratka pisana odgovora i degustaciju naslijepo. Za razine 1, 2 i 3 planiraj otprilike 6, 28 i 84 sata učenja, vježbaj aktivno i imaj na umu da je The Wine Goat neovisna aplikacija za učenje, a ne WSET.",
+"tldr": "Većina polaznika kreće od razine 1 ili 2 za vino ili žestoka pića; razine 1 i 2 imaju samo pitanja s višestrukim izborom, a razina 3 za vino dodaje četiri pisana pitanja, svako podijeljeno na nekoliko potpitanja (ukupno dvanaestak odgovora) i degustaciju naslijepo. Za razine 1, 2 i 3 planiraj otprilike 6, 28 i 84 sata učenja, vježbaj aktivno i imaj na umu da je The Wine Goat neovisna aplikacija za učenje, a ne WSET.",
 "lead": [
 "Ovo su pitanja koja najčešće čujemo od onih koji se pripremaju za WSET ispit iz vina ili žestokih pića: koju razinu odabrati, kako izgleda svaki ispit, koliko dugo učiti, kako vježbati degustaciju i gdje se uklapa aplikacija The Wine Goat. Svaki odgovor počinje kratkom verzijom, a zatim dodaje važne detalje."
 ],
@@ -2388,7 +2388,7 @@
 ],
 [
 "p",
-"Vino ima četiri razine: razinu 1, razinu 2, razinu 3 i Level 4 Diploma. Žestoka pića imaju tri: razinu 1, razinu 2 i razinu 3. Svaka razina dodaje dubinu i novu vrstu provjere. Razine 1 i 2 provjeravaju se samo pitanjima s višestrukim izborom, razina 3 dodaje kratke pisane odgovore i degustaciju naslijepo, a Diploma je program od više cjelina namijenjen profesionalcima."
+"Vino ima četiri razine: razinu 1, razinu 2, razinu 3 i Level 4 Diploma. Žestoka pića imaju tri: razinu 1, razinu 2 i razinu 3. Svaka razina dodaje dubinu i novu vrstu provjere. Razine 1 i 2 provjeravaju se samo pitanjima s višestrukim izborom, razina 3 dodaje pisane odgovore i degustaciju naslijepo, a Diploma je program od više cjelina namijenjen profesionalcima."
 ],
 [
 "h3",
@@ -2440,7 +2440,7 @@
 ],
 [
 "p",
-"Razina 3 za vino ima dvije cjeline. Teorijski ispit spaja 50 pitanja s višestrukim izborom i 4 kratka pisana odgovora, a cjelina degustacije traži da ocijeniš dva vina naslijepo prema sustavnom pristupu degustaciji (Systematic Approach to Tasting). U svakoj cjelini treba barem 55 %, a dobar rezultat iz teorije ne može nadoknaditi slabu degustaciju. Viši rezultati donose Merit ili Distinction."
+"Razina 3 za vino ima dvije cjeline. Teorijski ispit spaja 50 pitanja s višestrukim izborom i četiri pisana pitanja, svako podijeljeno na nekoliko potpitanja (ukupno dvanaestak odgovora), a cjelina degustacije traži da ocijeniš dva vina naslijepo prema sustavnom pristupu degustaciji (Systematic Approach to Tasting). U svakoj cjelini treba barem 55 %, a dobar rezultat iz teorije ne može nadoknaditi slabu degustaciju. Viši rezultati donose Merit ili Distinction."
 ],
 [
 "h3",
@@ -2570,7 +2570,7 @@
 ],
 [
 "Kakav je format ispita WSET razine 3 za vino?",
-"Razina 3 za vino ima dvije cjeline. Teorijski ispit spaja 50 pitanja s višestrukim izborom i 4 kratka pisana odgovora, a cjelina degustacije traži da ocijeniš dva vina naslijepo prema sustavnom pristupu degustaciji (Systematic Approach to Tasting). U svakoj cjelini treba barem 55 %, a dobar rezultat iz teorije ne može nadoknaditi slabu degustaciju. Viši rezultati donose Merit ili Distinction."
+"Razina 3 za vino ima dvije cjeline. Teorijski ispit spaja 50 pitanja s višestrukim izborom i četiri pisana pitanja, svako podijeljeno na nekoliko potpitanja (ukupno dvanaestak odgovora), a cjelina degustacije traži da ocijeniš dva vina naslijepo prema sustavnom pristupu degustaciji (Systematic Approach to Tasting). U svakoj cjelini treba barem 55 %, a dobar rezultat iz teorije ne može nadoknaditi slabu degustaciju. Viši rezultati donose Merit ili Distinction."
 ],
 [
 "Koliko traje priprema za svaku razinu?",

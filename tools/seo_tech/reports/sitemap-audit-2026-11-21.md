@@ -38,7 +38,7 @@ Pages that exist (identical families in all 19 languages, from the slug files):
 |---|---|---|
 | Level 1: complete guide, study guide, practice questions | 3 | all 19 |
 | Level 2: complete guide, grapes & regions, practice questions, how to pass, L2 vs L3 | 5 | all 19 |
-| Level 3: exam format, grapes, flashcards, practice questions, mock exam, short answers, SAT tasting, how to pass, questions by region + 28 region/topic pages | 37 | all 19 |
+| Level 3: exam format, grapes, flashcards, practice questions, mock exam, written answers, SAT tasting, how to pass, questions by region + 28 region/topic pages | 37 | all 19 |
 | **Level 3 complete guide (equivalent of /wset-level-1/, /wset-level-2/)** | **0** | **none** |
 | Diploma: Diploma (Level 4) explained, Diploma study tips | 2 | all 19 |
 | Spirits: hub, Level 1, 2, 3, practice questions, production, categories, cocktails | 8 | all 19 |

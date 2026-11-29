@@ -128,7 +128,7 @@ LV = {
  'en': (['Level', 'Who it is for', 'Assessment', 'Next step'], [
    ['Level 1', 'Complete beginners, hospitality staff', 'Short multiple-choice exam', 'Level 2'],
    ['Level 2', 'Enthusiasts and trade staff wanting solid foundations', '50 multiple-choice questions', 'Level 3'],
-   ['Level 3', 'Serious enthusiasts and professionals', 'Multiple choice + short written answers + blind tasting of two wines', 'Diploma'],
+   ['Level 3', 'Serious enthusiasts and professionals', 'Multiple choice + written answers + blind tasting of two wines', 'Diploma'],
    ['Level 4 Diploma', 'Wine professionals aiming for expert level', 'Six units (D1–D6): theory and tasting exams plus a research assignment', 'Master of Wine (separate institute)']]),
  'it': (['Livello', 'Per chi è', 'Esame', 'Passo successivo'], [
    ['Livello 1', 'Principianti assoluti, personale di sala', 'Breve esame a scelta multipla', 'Livello 2'],
@@ -143,7 +143,7 @@ LV = {
  'es': (['Nivel', 'Para quién', 'Evaluación', 'Siguiente paso'], [
    ['Nivel 1', 'Principiantes absolutos, personal de sala', 'Examen tipo test breve', 'Nivel 2'],
    ['Nivel 2', 'Aficionados y profesionales que quieren bases sólidas', '50 preguntas tipo test', 'Nivel 3'],
-   ['Nivel 3', 'Aficionados avanzados y profesionales', 'Test + preguntas de respuesta corta + cata a ciegas de dos vinos', 'Diploma'],
+   ['Nivel 3', 'Aficionados avanzados y profesionales', 'Test + preguntas de respuesta escrita + cata a ciegas de dos vinos', 'Diploma'],
    ['Nivel 4 Diploma', 'Profesionales que buscan el nivel experto', 'Seis unidades (D1–D6): exámenes teóricos y de cata más un trabajo de investigación', 'Master of Wine (instituto independiente)']]),
 }
 PAGES['levels'] = {

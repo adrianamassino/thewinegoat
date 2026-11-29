@@ -69,7 +69,7 @@ C = {
            "points": "froid : levures plus lentes, arômes volatils conservés, esters fruités ; adapté aux styles aromatiques et fruités ; risque d'arrêt ou d'arômes simples ; chaud : moins d'arômes primaires, plus de texture et de complexité, bois mieux intégré ; conclusion liée au cépage, au style et au prix, avec exemples"}],
   ["sec", "Niveau 1, 2, 3 ou 4 : où se situe le Diploma"],
   ["cmp", ["", "Niveau 1", "Niveau 2", "Niveau 3", "Niveau 4 (Diploma)"],
-   [["Format", "30 QCM", "50 QCM", "50 QCM + 4 réponses rédigées", "Six unités : épreuves écrites, dégustations à l'aveugle, mémoire de recherche"],
+   [["Format", "30 QCM", "50 QCM", "50 QCM + 4 questions écrites en plusieurs parties", "Six unités : épreuves écrites, dégustations à l'aveugle, mémoire de recherche"],
     ["Durée", "45 min", "60 min", "2 h + 30 min de dégustation", "Plusieurs examens au fil du parcours"],
     ["Seuil de réussite", "70 %", "55 %", "55 % à chaque partie", "55 % par unité (règles de dégustation variables selon l'unité)"],
     ["Temps d'étude", "≈ 6 h", "≈ 28 h", "≈ 84 h", "≈ 500 h"],

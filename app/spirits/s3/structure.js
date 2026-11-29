@@ -1,12 +1,12 @@
 /* The Wine Goat — Spirits Level 3 structure (checked against the February 2025 issue of the course specification
    and the 2019 tasting grid). Content still to be written.
    Two units, both must be passed:
-     Unit 1 theory (2 h 10 min): Part 1 = 50 multiple-choice (pass 55%), Part 2 = 10 short written answers, 80 marks
-       (6 × 5, 3 × 10, 1 × 20; pass 55%). Short answers cover only groups "p" and "s"; group "o" is multiple-choice only.
+     Unit 1 theory (2 h 10 min): Part 1 = 50 multiple-choice (pass 55%), Part 2 = 10 written answers, 80 marks
+       (6 × 5, 3 × 10, 1 × 20; pass 55%). Written answers cover only groups "p" and "s"; group "o" is multiple-choice only.
      Unit 2 tasting (30 min): 2 spirits served blind, 25 marks each (appearance 2, nose 5, palate 10, conclusions 8), pass 55%.
-   Final grade = average of MCQ %, short-answer % and tasting %: Pass 55%, Merit 65%, Distinction 80% with no part under 65%.
+   Final grade = average of MCQ %, written-answer % and tasting %: Pass 55%, Merit 65%, Distinction 80% with no part under 65%.
    "w" on a group = MCQ marks (official 10 / 15 / 25); "w" on a chapter = our own estimate. "x: true" = a chapter that can
-   be asked as an 'explain why' short answer. Same engines as wine Level 3: MCQ, open questions with model answers,
+   be asked as an 'explain why' written answer. Same engines as wine Level 3: MCQ, open questions with model answers,
    tasting-note trainer. No exam-body or book names appear in the app text. */
 window.TWG_S3 = {
   level: 3, track: "spirits",
@@ -24,7 +24,7 @@ window.TWG_S3 = {
     { k: "t", w: 0, n: { it: "Degustazione alla cieca", fr: "Dégustation à l'aveugle", en: "Blind tasting", es: "Cata a ciegas" }, c: ["t1", "t2"] }
   ],
   chapters: {
-    /* ---------- principles of production (MCQ 10 marks; short answers) ---------- */
+    /* ---------- principles of production (MCQ 10 marks; written answers) ---------- */
     p1: { w: 1, x: false, n: { it: "Materie prime e carboidrati", fr: "Matières premières et glucides", en: "Raw materials and carbohydrates", es: "Materias primas y carbohidratos" },
       lessons: ["what carbohydrates are", "which sugars yeast can use and which need converting first"] },
     p2: { w: 2, x: true, n: { it: "Lieviti, fermentazione e batteri", fr: "Levures, fermentation et bactéries", en: "Yeast, fermentation and bacteria", es: "Levaduras, fermentación y bacterias" },
@@ -45,7 +45,7 @@ window.TWG_S3 = {
     p7: { w: 1, x: true, n: { it: "Assemblaggio, aggiunte e confezionamento", fr: "Assemblage, ajouts et conditionnement", en: "Blending, additions and packaging", es: "Mezcla, adiciones y envasado" },
       lessons: ["blending for style, complexity and consistency", "filtration; adding colour, sweetness or texture; adjusting strength", "bottles and closures"] },
 
-    /* ---------- selected spirits (MCQ 15 marks; short answers; also the blind-tasting list) ---------- */
+    /* ---------- selected spirits (MCQ 15 marks; written answers; also the blind-tasting list) ---------- */
     s1: { w: 1, x: true, n: { it: "Dall'amido allo zucchero", fr: "De l'amidon au sucre", en: "From starch to sugar", es: "Del almidón al azúcar" },
       lessons: ["how starch forms and the stages of conversion", "malting barley; distillers' and speciality malts", "cooking unmalted grains; working with potatoes",
                 "Asian approach: moulds grown on grain"] },
@@ -74,7 +74,7 @@ window.TWG_S3 = {
     s12: { w: 1, x: true, n: { it: "Gin", fr: "Gin", en: "Gin", es: "Ginebra" },
       lessons: ["base spirit and finishing", "rules in the USA and the EU", "style choices: botanical recipe, redistillation, what happens afterwards"] },
 
-    /* ---------- other spirits of the world (MCQ 25 marks; never in short answers) ---------- */
+    /* ---------- other spirits of the world (MCQ 25 marks; never in written answers) ---------- */
     o1: { w: 3, n: { it: "Altri whiskey americani; Irlanda, Canada, Giappone", fr: "Autres whiskeys américains ; Irlande, Canada, Japon", en: "Other American whiskeys; Ireland, Canada, Japan", es: "Otros whiskeys americanos; Irlanda, Canadá, Japón" },
       lessons: ["wheat, malt and corn whiskey", "Irish whiskey: making it, the rules, the types", "Canadian whisky: making it, the rules, the styles", "Japanese whisky: making it, law and identity, styles"] },
     o2: { w: 2, n: { it: "Shōchū", fr: "Shōchū", en: "Shōchū", es: "Shōchū" },
