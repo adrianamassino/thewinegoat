@@ -6,14 +6,19 @@ Each file tools/tts/requests/<id>.json asks for one or more recordings:
 or a list of lines:  {"lines": [{"id": "s01", "text": "…"}, …], "voices": ["…"]}
 Output: tools/tts/out/<id>/<voice>[-<line id>].mp3  plus  tools/tts/out/<id>/report.json (what was made, what failed).
 A recording that already exists for the same text and voice is not made again (the free tier is counted in characters).
+Spending guard: the Azure resource must be on the Free F0 tier (it stops at its monthly allowance instead of billing), and this
+script keeps its own monthly character count (out/usage.json) and stops at MONTHLY_CAP, below that allowance.
+Languages: every language except English (en-* voices are refused here; English keeps the voices built in tools/social).
 Secrets: AZURE_SPEECH_KEY, AZURE_SPEECH_REGION (for example "westeurope"). Without them the script only validates.
 """
-import glob, hashlib, html, json, os, sys, urllib.request, urllib.error
+import datetime, glob, hashlib, html, json, os, sys, urllib.request, urllib.error
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 KEY = os.environ.get("AZURE_SPEECH_KEY", "").strip()
 REGION = os.environ.get("AZURE_SPEECH_REGION", "").strip().lower().replace(" ", "")
 FMT = "audio-48khz-192kbitrate-mono-mp3"
+MONTHLY_CAP = int(os.environ.get("TTS_MONTHLY_CAP", "450000"))   # our own stop, below Azure's free monthly allowance
+USAGE = os.path.join(ROOT, "out", "usage.json")                  # characters sent to Azure, per calendar month (UTC)
 
 
 def call(url, data=None, headers=None):
@@ -44,6 +49,8 @@ def main():
         lines = r.get("lines") or ([{"id": "", "text": r["text"]}] if r.get("text") else [])
         if not lines or not r.get("voices"): print(f"{rid}: needs text (or lines) and voices"); problems += 1; continue
         for v in r["voices"]:
+            if v.lower().startswith("en-"):   # owner's rule: Azure for every language except English (English keeps its own voices)
+                print(f"{rid}: {v} skipped, English is not recorded with Azure"); continue
             for ln in lines:
                 jobs.append((rid, v, ln.get("id", ""), ln["text"], r.get("rate", "0%"), r.get("style")))
     chars = sum(len(j[3]) for j in jobs)
@@ -54,7 +61,12 @@ def main():
     known = None
     try: known = {v["ShortName"] for v in json.loads(call(f"https://{REGION}.tts.speech.microsoft.com/cognitiveservices/voices/list"))}
     except Exception as e: print("could not list voices:", e)
-    reports = {}; failed = 0; made = 0
+    reports = {}; failed = 0; made = 0; capped = 0
+    month = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m")
+    usage = {}
+    try: usage = json.load(open(USAGE, encoding="utf8"))
+    except Exception: pass
+    print(f"characters already used in {month}: {usage.get(month, 0)} of our cap {MONTHLY_CAP}")
     for rid, voice, lid, text, rate, style in jobs:
         out_dir = os.path.join(ROOT, "out", rid); os.makedirs(out_dir, exist_ok=True)
         name = voice + (f"-{lid}" if lid else "") + ".mp3"; path = os.path.join(out_dir, name)
@@ -67,6 +79,10 @@ def main():
             rep[name] = old[name]; continue
         if known is not None and voice not in known:
             rep[name] = {"error": "voice not available in this region"}; print(f"skip {rid}/{name}: voice not available"); continue
+        if usage.get(month, 0) + len(text) > MONTHLY_CAP:
+            capped += 1; rep[name] = {"error": "monthly cap reached, will be recorded next month"}; print(f"held {rid}/{name}: monthly cap reached"); continue
+        usage[month] = usage.get(month, 0) + len(text)   # counted before the call: a failed call still counts, never the opposite
+        json.dump(usage, open(USAGE, "w", encoding="utf8"), indent=1)
         try:
             audio = call(f"https://{REGION}.tts.speech.microsoft.com/cognitiveservices/v1", ssml(text, voice, rate, style),
                          {"Content-Type": "application/ssml+xml", "X-Microsoft-OutputFormat": FMT})
@@ -76,7 +92,7 @@ def main():
             failed += 1; rep[name] = {"error": str(e)[:200]}; print(f"FAILED {rid}/{name}: {e}")
     for rid, rep in reports.items():
         json.dump(rep, open(os.path.join(ROOT, "out", rid, "report.json"), "w", encoding="utf8"), indent=1, ensure_ascii=False)
-    print(f"{made} new recording(s), {failed} failed")
+    print(f"{made} new recording(s), {failed} failed, {capped} held for next month; used in {month}: {usage.get(month, 0)} characters")
     if failed and not made: sys.exit(1)
 
 
