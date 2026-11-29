@@ -89,22 +89,21 @@ def rows_of(items, target):
     return out[::-1]
 
 def gal(g, lang, L, side=False):
-    """One block per place, in The Wine Goat's own shapes: the founder's photos as cellar arches with a gold outline,
-    the other photos as a cluster of bubbles; one caption line under the block. Diplomas stay plain documents."""
+    """One block per place: a justified photo wall (every row fills the width, nothing cropped) and one caption line under it."""
     items = BY[g]; places = []
     for m in items:
         if m["pl"][lang] not in places: places.append(m["pl"][lang])
     tile = lambda m: f'<button type="button" class="zoom" style="--ar:{m["w"] / m["h"]:.3f}" data-full="/img/founder/{m["file"]}.webp" data-cap="{e(m[lang])}" aria-label="{e(L["photo_of"] + ": " + m[lang])}">{img(m, lang)}</button>'
-    cap = f'<figcaption>{e(" · ".join(places))}</figcaption>'
-    if g == "diplomi":
-        rows = "".join('<div class="rowz">' + "".join(tile(m) for m in r) + '</div>' for r in rows_of(items, 2.9))
-        return f'<figure class="wall2">{rows}{cap}</figure>'
     feat = [m for m in items if m["me"]]; rest = [m for m in items if not m["me"]]
-    if not feat: feat, rest = rest[:2], rest[2:]
-    n = len(feat); cols = min(n, 2) if side else (n if n <= 4 else 3)
-    out = f'<div class="feats" style="--n:{cols}">' + "".join(tile(m) for m in feat) + '</div>'
-    if rest: out += '<div class="bubs">' + "".join(tile(m) for m in rest) + '</div>'
-    return f'<figure class="wall3">{out}{cap}</figure>'
+    if g == "diplomi": groups = [(items, "", 2.9)]
+    elif not feat or not rest: groups = [(items, "" , 2.3 if side else 3.6)]
+    elif len(feat) == 1 and not side:
+        big = '<div class="rowz big">' + tile(feat[0]) + '</div>'
+        small = "".join('<div class="rowz small">' + "".join(tile(m) for m in r) + '</div>' for r in rows_of(rest, 2.6))
+        return f'<figure class="wall2"><div class="duo"><div>{big}</div><div class="wall2">{small}</div></div><figcaption>{e(" · ".join(places))}</figcaption></figure>'
+    else: groups = [(feat, " big", 1.5 if side else 2.6), (rest, " small", 3.4 if side else 6.2)]
+    rows = "".join(f'<div class="rowz{cls}">' + "".join(tile(m) for m in r) + '</div>' for its, cls, t in groups for r in rows_of(its, t))
+    return f'<figure class="wall2 n{min(len(items), 4)}">{rows}<figcaption>{e(" · ".join(places))}</figcaption></figure>'
 
 def block(num, h, ps, g, lang, L, extra="", rev=False, h_tag="h2"):
     n = len(BY[g]); side = n <= 3
@@ -264,23 +263,6 @@ CSS = r"""<style id="founder-css">
 .wall2 figcaption{margin-top:6px}
 .dipl{margin:22px 0 0}.dipl .wall2.n1 .rowz{max-width:none;margin:0}.dipl .zoom{box-shadow:0 14px 30px -18px rgba(42,27,32,.5);border:1px solid #eadfd4}
 @media (max-width:700px){.wall2{gap:5px}.rowz{flex-wrap:wrap}.rowz .zoom{flex:calc(var(--ar)*100) 1 calc(var(--ar)*130px)}}
-
-.wall3{margin:0}
-.wall3 figcaption{margin-top:22px;text-align:center;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);font-weight:600}
-.feats{display:grid;gap:34px 30px;grid-template-columns:repeat(var(--n),minmax(0,290px));justify-content:center;align-items:start;padding:14px 14px 0 0}
-.feats .zoom{aspect-ratio:3/4;border-radius:999px 999px 22px 22px;overflow:hidden;outline:0;background:#efe6dc;box-shadow:12px -12px 0 -1.5px var(--cream),12px -12px 0 0 var(--gold),0 30px 44px -30px rgba(90,16,41,.6)}
-.feats .zoom:nth-child(even){border-radius:22px 22px 999px 999px;margin-top:46px;box-shadow:-12px 12px 0 -1.5px var(--cream),-12px 12px 0 0 var(--gold),0 30px 44px -30px rgba(90,16,41,.6)}
-.feats .zoom img,.bubs .zoom img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;aspect-ratio:auto}
-.bubs{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px 16px;margin-top:34px}
-.bubs .zoom{width:150px;aspect-ratio:1;border-radius:50%;overflow:hidden;border:5px solid #fff;outline:0;box-shadow:0 0 0 1.5px var(--gold),0 16px 26px -16px rgba(90,16,41,.55)}
-.bubs .zoom:nth-child(3n+2){width:112px;margin-top:38px}.bubs .zoom:nth-child(4n+3){width:178px}.bubs .zoom:nth-child(5n+4){margin-top:-26px}
-.bubs .zoom img{object-position:50% 50%}
-.blk.side .feats{grid-template-columns:repeat(var(--n),minmax(0,250px))}
-.blk.side .bubs .zoom{width:120px}.blk.side .bubs .zoom:nth-child(3n+2){width:92px}.blk.side .bubs .zoom:nth-child(4n+3){width:140px}
-@media (max-width:700px){.feats{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 20px;padding:10px 10px 0 0}.feats .zoom:nth-child(even){margin-top:30px}
- .feats .zoom{box-shadow:8px -8px 0 -1.5px var(--cream),8px -8px 0 0 var(--gold)}.feats .zoom:nth-child(even){box-shadow:-8px 8px 0 -1.5px var(--cream),-8px 8px 0 0 var(--gold)}
- .feats[style*="--n:1"]{grid-template-columns:minmax(0,260px)}
- .bubs{gap:8px 10px}.bubs .zoom,.blk.side .bubs .zoom{width:104px;border-width:4px}.bubs .zoom:nth-child(3n+2),.blk.side .bubs .zoom:nth-child(3n+2){width:80px;margin-top:24px}.bubs .zoom:nth-child(4n+3),.blk.side .bubs .zoom:nth-child(4n+3){width:122px}}
 </style>"""
 
 FIZZ_HERO = '<span class="fizz" aria-hidden="true"><i style="left:21%;width:14px;height:14px;animation-duration:15s;animation-delay:-20s;--sw:-18px"></i><i style="left:70%;width:8px;height:8px;animation-duration:10s;animation-delay:-11s;--sw:-18px"></i><i style="left:6%;width:10px;height:10px;animation-duration:10s;animation-delay:-13s;--sw:18px"></i><i style="left:32%;width:8px;height:8px;animation-duration:10s;animation-delay:-17s;--sw:18px"></i><i style="left:74%;width:6px;height:6px;animation-duration:10s;animation-delay:-7s;--sw:-18px"></i><i style="left:8%;width:18px;height:18px;animation-duration:12s;animation-delay:-1s;--sw:-10px"></i><i style="left:55%;width:12px;height:12px;animation-duration:11s;animation-delay:-17s;--sw:-18px"></i><i style="left:73%;width:12px;height:12px;animation-duration:19s;animation-delay:-5s;--sw:-18px"></i><i style="left:49%;width:10px;height:10px;animation-duration:10s;animation-delay:-17s;--sw:-18px"></i><i style="left:81%;width:6px;height:6px;animation-duration:12s;animation-delay:-15s;--sw:18px"></i><i style="left:61%;width:14px;height:14px;animation-duration:18s;animation-delay:-14s;--sw:10px"></i><i style="left:33%;width:12px;height:12px;animation-duration:11s;animation-delay:-7s;--sw:-18px"></i><i style="left:69%;width:12px;height:12px;animation-duration:16s;animation-delay:-10s;--sw:18px"></i><i style="left:79%;width:12px;height:12px;animation-duration:10s;animation-delay:-3s;--sw:18px"></i><i style="left:45%;width:8px;height:8px;animation-duration:11s;animation-delay:-15s;--sw:18px"></i><i style="left:87%;width:6px;height:6px;animation-duration:10s;animation-delay:-17s;--sw:10px"></i><i style="left:90%;width:14px;height:14px;animation-duration:14s;animation-delay:-19s;--sw:18px"></i><i style="left:10%;width:24px;height:24px;animation-duration:10s;animation-delay:-8s;--sw:18px"></i><i style="left:9%;width:8px;height:8px;animation-duration:20s;animation-delay:-9s;--sw:18px"></i><i style="left:93%;width:12px;height:12px;animation-duration:15s;animation-delay:-11s;--sw:-18px"></i><i style="left:47%;width:24px;height:24px;animation-duration:11s;animation-delay:-19s;--sw:-18px"></i><i style="left:9%;width:24px;height:24px;animation-duration:12s;animation-delay:-9s;--sw:-10px"></i></span>'
