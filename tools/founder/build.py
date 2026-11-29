@@ -17,7 +17,7 @@ shutil.rmtree("img/founder", ignore_errors=True); os.makedirs("img/founder")
 BY = collections.OrderedDict(); cnt = collections.Counter()
 for f, g, c in P:
     cnt[g] += 1; name = f"{g}-{cnt[g]:02d}"
-    im = ImageOps.exif_transpose(Image.open(A + f)).convert("RGB")
+    im = ImageOps.exif_transpose(Image.open(os.path.join(A, f))).convert("RGB")
     for w, suf in ((1400, ""), (640, "-s")):
         x = im.copy(); x.thumbnail((w, w)); x.save(f"img/founder/{name}{suf}.webp", "WEBP", quality=76, method=6)
     if g == "hero":
@@ -27,7 +27,7 @@ for f, g, c in P:
 # ---- extra text ----
 X = {"en": dict(
   dogs=["My other great passion is animals. My dogs come with me almost everywhere. That is why you will see them in so many of these photos: waiting by a barrel, sniffing a tasting table, posing in front of a row of bottles. Wineries are usually happy to welcome them, and they have become part of every visit.",
-        "Nala, my bigger dog, came with me to the vineyards of California. Peppino, the small one, flew with me all the way to Mendoza. They have visited more wineries than many wine lovers.",
+        "I found Nala, my bigger dog, in Morocco, and she has since come with me to the vineyards of California. Peppino, the small one, flew with me all the way to Mendoza. They have visited more wineries than many wine lovers.",
         "If you wonder why the mascot of this project is a goat, now you know: a good study companion should be curious, stubborn and happy to climb any slope."],
   ch={"italia": ("Italy, where it all began", ""), "paris": ("Paris", ""), "champagne": ("Champagne, and English sparkling", ""),
       "douro": ("Douro Valley, Portugal", "Steep schist terraces above the river: the home of Port. Standing on those slopes explains the wine better than any map."),
@@ -37,11 +37,13 @@ X = {"en": dict(
       "sicilia": ("Sicily", "The vineyards on the slopes of Etna, where altitude and volcanic soil give wines unlike anything else in the south."),
       "bulgaria": ("Bulgaria", "The region of Melnik and its native grapes, which you will hardly find anywhere else."),
       "hungary": ("Hungary", "Tokaj and its Eszencia, so sweet and concentrated that it is served by the spoon."),
+      "grecia": ("Greece", "Tastings on Zakynthos, Corfu and Kefalonia, as well as Santorini and Crete. On Zakynthos the local white is Verdea."),
+      "marocco": ("Morocco", "A tasting among the argan trees. Morocco is also where I found Nala."),
       "california": ("California, with Nala", ""), "argentina": ("Argentina, with Peppino", "")},
   diary="My wine travel diary", diary_p="Tap a photo to see it larger.", scroll="Read the story"),
  "it": dict(
   dogs=["L'altra mia grande passione sono gli animali. I miei cani vengono con me quasi ovunque. Per questo li vedrai in tante di queste foto: in attesa accanto a una botte, con il naso su un tavolo di degustazione, in posa davanti a una fila di bottiglie. Le cantine di solito li accolgono volentieri, e ormai fanno parte di ogni visita.",
-        "Nala, la più grande, è venuta con me tra le vigne della California. Peppino, il piccolo, ha volato con me fino a Mendoza. Hanno visitato più cantine di tanti appassionati di vino.",
+        "Nala, la più grande, l'ho trovata in Marocco, e da allora è venuta con me tra le vigne della California. Peppino, il piccolo, ha volato con me fino a Mendoza. Hanno visitato più cantine di tanti appassionati di vino.",
         "Se ti chiedi perché la mascotte di questo progetto sia una capra, ora lo sai: un buon compagno di studio deve essere curioso, testardo e felice di arrampicarsi su qualsiasi pendio."],
   ch={"italia": ("Italia, dove tutto è cominciato", ""), "paris": ("Parigi", ""), "champagne": ("Champagne, e gli spumanti inglesi", ""),
       "douro": ("Valle del Douro, Portogallo", "Ripide terrazze di scisto sopra il fiume: la casa del Porto. Stare su quei pendii spiega il vino meglio di qualsiasi mappa."),
@@ -51,6 +53,8 @@ X = {"en": dict(
       "sicilia": ("Sicilia", "Le vigne sulle pendici dell'Etna, dove l'altitudine e il suolo vulcanico danno vini diversi da tutto il resto del sud."),
       "bulgaria": ("Bulgaria", "La regione di Melnik e i suoi vitigni autoctoni, che difficilmente troverai altrove."),
       "hungary": ("Ungheria", "Il Tokaj e la sua Eszencia, così dolce e concentrata da essere servita al cucchiaio."),
+      "grecia": ("Grecia", "Degustazioni a Zante, Corfù e Cefalonia, oltre che a Santorini e Creta. A Zante il bianco locale è la Verdea."),
+      "marocco": ("Marocco", "Una degustazione tra gli alberi di argan. Il Marocco è anche il posto dove ho trovato Nala."),
       "california": ("California, con Nala", ""), "argentina": ("Argentina, con Peppino", "")},
   diary="Il mio diario di viaggio nel vino", diary_p="Tocca una foto per vederla più grande.", scroll="Leggi la storia")}
 
@@ -254,7 +258,7 @@ def page(lang):
     schools = f'<p class="lab">{e(L["schools_h"])}</p><ul class="sch">' + "".join(f'<li><b>{e(a)}</b><span>{e(b)}</span></li>' for a, b in L["schools"]) + '</ul>'
     train = f'<p class="lab">{e(L["train_h"])}</p><ol class="tl">' + "".join(f'<li>{e(t)}</li>' for t in L["train"]) + '</ol>'
     trav = f'<p class="lab">{e(L["travels_h"])}</p><ul class="trv">' + "".join(f'<li><span class="fl" aria-hidden="true">{f}</span><div><b>{e(c)}</b>{"<span>" + e(d) + "</span>" if d else ""}</div></li>' for f, c, d in L["travels"]) + '</ul>'
-    diary = "".join(block("", Z["ch"][g][0], [Z["ch"][g][1]], g, lang, L, rev=bool(k % 2), h_tag="h3") for k, g in enumerate(["douro", "madeira", "canarie", "spagna", "sicilia", "bulgaria", "hungary"]))
+    diary = "".join(block("", Z["ch"][g][0], [Z["ch"][g][1]], g, lang, L, rev=bool(k % 2), h_tag="h3") for k, g in enumerate(["douro", "madeira", "canarie", "spagna", "sicilia", "grecia", "bulgaria", "hungary", "marocco"]))
     body = f'''<main class="fdr"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="{L["home"]}">{e(L["home_l"])}</a></li><li aria-current="page">{e(L["crumb"])}</li></ol></nav>
 <section class="fhero">{FIZZ_HERO}<div class="in"><div><span class="kick">{e(L["kicker"])}</span><h1>{h1}</h1><p class="lede">{e(L["lede"])}</p><p class="sign">— {e(L["sign"])}</p>
 <div class="hacts"><a class="btn btn-primary" href="{L["app"]}">{e(L["cta"])}</a><a class="btn btn-out" href="#italia">{e(Z["scroll"])} ↓</a></div></div>
