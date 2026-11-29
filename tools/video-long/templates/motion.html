@@ -95,7 +95,29 @@ em{font-style:normal;color:var(--gold)} .light em{color:var(--accent)}
 .intro .em{width:300px;height:300px}
 .intro .big{font-size:130px;margin-top:10px}
 .intro .kick{margin:0}
-.end .url{font:900 120px/1 var(--serif);color:var(--gold)}
+.end .url{font:900 140px/1 var(--serif);color:var(--gold)}
+.end .what{font:900 96px/1.08 var(--serif);max-width:1500px}
+.end .ttl2{font:900 110px/1 var(--serif)!important}
+/* product beat: phone with the real app screens + benefit chips */
+.prod{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:110px;z-index:5}
+.phone{position:relative;width:440px;height:880px;border-radius:64px;border:16px solid #111;background:#111;overflow:hidden;box-shadow:0 40px 90px rgba(0,0,0,.5);animation:phin .7s cubic-bezier(.2,1.2,.4,1) both}
+@keyframes phin{from{opacity:0;transform:translateY(160px) rotate(-6deg)}to{opacity:1;transform:rotate(-2deg)}}
+.phone img{position:absolute;left:0;top:0;width:100%;height:auto}
+.phone .s1{animation:scr1 4.6s ease-in-out both}
+.phone .s2{animation:scr2 4.6s ease-in-out both}
+@keyframes scr1{0%,45%{transform:translateX(0)}60%,100%{transform:translateX(-100%)}}
+@keyframes scr2{0%,45%{transform:translateX(100%)}60%,100%{transform:translateX(0)}}
+.pside{display:flex;flex-direction:column;gap:40px;max-width:900px}
+.plogo{display:flex;align-items:center;gap:22px}.plogo img{width:150px;height:150px;border-radius:50%;background:#fff;box-shadow:0 0 0 5px rgba(212,162,58,.85)}
+.plogo img.w{width:auto;height:96px;border-radius:0;background:none;box-shadow:none;filter:brightness(0) invert(1)}
+.chips{display:flex;flex-direction:column;gap:22px;align-items:flex-start}
+.chip{font:800 54px/1.1 var(--sans);background:var(--gold);color:var(--plum);border-radius:999px;padding:22px 40px;display:flex;gap:18px;align-items:center}
+.chip i{font-style:normal}
+/* lower third: who is speaking (beat clock: in at .2 s, out at ~2.4 s) */
+.lower{position:absolute;left:60px;bottom:60px;z-index:9;display:flex;align-items:center;gap:20px;background:rgba(44,9,23,.92);border:3px solid var(--gold);border-radius:999px;padding:14px 38px 14px 14px;animation:lt 2.7s ease both}
+.lower img{width:92px;height:92px;border-radius:50%;background:#fff}
+.lower span{font:800 40px/1 var(--sans);color:var(--cream)}
+@keyframes lt{0%{opacity:0;transform:translateX(-120px)}10%{opacity:1;transform:none}85%{opacity:1;transform:none}100%{opacity:0;transform:translateX(-60px)}}
 .end .ttl2{font:800 70px/1 var(--serif)}
 .end .ver{font:600 32px/1.3 var(--sans);opacity:.9}
 .end .ver i{font-style:normal;color:#9fd8ae}
@@ -117,6 +139,7 @@ const img=(stem,dir)=>`${ROOT}/img/${dir||"photos"}/${stem}.webp`;
 function chrome(S){
   let h=`<div class="logo"><img class="em" src="${ROOT}/img/logo-emblem.webp"><img class="wm" src="${ROOT}/img/wordmark${S.light?"":"-light"}.webp"></div>`;
   if(S.secs) h+=`<div class="secs">${S.secs.map((x,i)=>`<span class="${i===S.sec?"on":i<S.sec?"done":""}">${esc(x)}</span>`).join("")}</div>`;
+  if(S.lower&&S.step===0) h+=`<div class="lower"><img src="${ROOT}/img/logo-emblem.webp"><span>${esc(S.lower)}</span></div>`;
   return h+`<div class="prog"><i></i></div>`;
 }
 const K={
@@ -130,7 +153,14 @@ const K={
    return `<div class="card ${c}" style="--d:${S.mode==="highlight"&&S.step===0?(.3+i*.15):.05}s"><div class="t">${md(x[0])}</div>${x[1]?`<div class="d">${md(x[1])}</div>`:""}</div>`;}).join("")}</div>`,
  chain:S=>`${S.title?`<div class="ttl">${S.step===0?words(S.title).replace(/class="w"/g,'class="w sc"'):md(S.title)}</div>`:""}<div class="chain">${S.items.map((x,i)=>{const at=(S.at||[])[i]??0; const st=S.step<at?"off":""; const now=S.step===at;
    return (i?`<div class="arrow ${st} ${now?"":"done"}" style="${now?"":"animation:none"}"></div>`:"")+`<div class="box ${st} ${now?"now zoomin":""}" style="--d:.15s">${md(x)}</div>`;}).join("")}</div>`,
- end:S=>`<div class="brandbig end"><img class="em sc" src="${ROOT}/img/logo-emblem.webp" style="width:330px;height:330px"><img class="wm sc" src="${ROOT}/img/wordmark-light.webp" style="height:100px"><div class="ttl2 in sc" style="--d:.5s">${md(S.title)}</div><div class="url in sc" style="--d:.7s">${esc(S.url)}</div>${S.stores?`<div class="stores in sc" style="--d:.9s">${S.stores.map(x=>`<div class="badge"><small>${esc(x[0])}</small><b>${esc(x[1])}</b></div>`).join("")}</div>`:""}${S.verified?`<div class="ver in sc" style="--d:1s"><i>✓</i> ${esc(S.verified)}</div>`:""}</div>${S.note?`<div class="note">${esc(S.note)}</div>`:""}`,
+ end:S=>{
+   const em=`<img class="em" src="${ROOT}/img/logo-emblem.webp" style="width:${S.step===2?300:430}px;height:${S.step===2?300:430}px">`;
+   const wm=`<img class="wm" src="${ROOT}/img/wordmark-light.webp" style="height:${S.step===2?96:130}px">`;
+   if(S.what&&S.step===0) return `<div class="brandbig end">${em}${wm}<div class="what">${words(S.what,.5)}</div></div>`;
+   if(S.what&&S.step===1) return `<div class="prod"><div class="phone"><img class="s1" src="${ROOT}/${S.shots[0]}"><img class="s2" src="${ROOT}/${S.shots[1]||S.shots[0]}"></div>
+     <div class="pside"><div class="plogo"><img src="${ROOT}/img/logo-emblem.webp"><img class="w" src="${ROOT}/img/wordmark-light.webp"></div>
+     <div class="chips">${S.benefits.map((b,i)=>`<div class="chip in" style="--d:${(.3+i*(S.chipGap||.95)).toFixed(2)}s"><i>✓</i>${esc(b)}</div>`).join("")}</div></div></div>`;
+   return `<div class="brandbig end">${em}${wm}<div class="ttl2 in" style="--d:.2s">${md(S.title)}</div><div class="url in" style="--d:.4s">${esc(S.url)}</div>${S.stores?`<div class="stores in" style="--d:.6s">${S.stores.map(x=>`<div class="badge"><small>${esc(x[0])}</small><b>${esc(x[1])}</b></div>`).join("")}</div>`:""}${S.verified?`<div class="ver in" style="--d:.7s"><i>✓</i> ${esc(S.verified)}</div>`:""}</div>${S.note?`<div class="note">${esc(S.note)}</div>`:""}`; },
 };
 let P0=0,PT=1;
 window.render=function(S){

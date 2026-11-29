@@ -37,7 +37,13 @@ class MotionBuild(build.Build):
                 spec.update({'title': w['title'].replace('<em>', '*').replace('</em>', '*'), 'url': w['url'],
                              'verified': w.get('verifiedShort'), 'note': self.U['disclaimer'],
                              'stores': [w['appStore'], w['googlePlay']] if self.C['live'] else None})
-                T['say'] = [self.C['vo']]
+                if w.get('what') and w.get('benefits'):  # 3-beat ending: what it is, the product, the CTA
+                    spec.update({'what': w['what'], 'benefits': w['benefits'], 'shots': w['shots']})
+                    T['say'] = [w['voWhat'], w['voBenefits'], self.C['vo']]
+                else:
+                    T['say'] = [self.C['vo']]
+            elif out and out[-1][0]['kind'] == 'intro' and self.C and self.C['w'].get('lower'):
+                spec['lower'] = self.C['w']['lower']  # 2-s lower third right after the hook: who is speaking
             out.append((spec, T.get('say') or ['']))
         return out
 
@@ -50,7 +56,9 @@ class MotionBuild(build.Build):
                 a = self.beat_audio(text)
                 speech = len(a) / tts.SR if a is not None else (self.reading_time(text) if text.strip() else 1.2)
                 tail = self.TAIL_LAST if bi == len(say) - 1 else self.TAIL
-                if spec['kind'] in ('intro', 'end') and bi == len(say) - 1:
+                if spec['kind'] == 'end':  # closing: tight (owner: about 8-10 s), hold the CTA a moment
+                    lead, tail = (0.1, 0.12) if bi < len(say) - 1 else (0.1, 0.9)
+                elif spec['kind'] == 'intro' and bi == len(say) - 1:
                     tail += 0.8
                 L = fr(lead + speech + tail)
                 if L > MAX_SHOT and spec['kind'] != 'end' and self.frames_only is None:

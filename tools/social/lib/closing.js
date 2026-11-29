@@ -15,8 +15,16 @@ const STORES_LIVE = process.env.TWG_STORES_LIVE ? process.env.TWG_STORES_LIVE ==
 const EN = {
   kicker: 'The Wine Goat',
   title: 'Try it <em>free</em>',
-  vo: 'Try it free on thewinegoat.com.',
-  voStores: 'Try it free on thewinegoat.com, or download the app on the App Store and Google Play.',
+  vo: 'Try it free at thewinegoat.com.',
+  voStores: 'Try it free at thewinegoat.com, or download the app on the App Store and Google Play.',
+  // 3-beat ending (owner, Nov 2026: "it is not clear what The Wine Goat is"): 1 what it is, 2 the product, 3 the CTA.
+  // Never "official", no affiliation claim, no prices.
+  what: 'The study app for WSET exams',
+  voWhat: 'The Wine Goat: the study app for WSET exams.',
+  benefits: ['Lessons', 'Practice questions with explanations', 'Mock exams', 'Tasting trainer'],
+  voBenefits: 'Lessons, practice questions, mock exams and a tasting trainer, in one app.',
+  lower: 'The Wine Goat · study app for WSET exams',
+  shots: ['img/shots/home-en.webp', 'img/shots/study-en.webp'],
   line: 'Try it free on thewinegoat.com',
   lineStores: 'Try it free on thewinegoat.com, or download the app on the App Store and Google Play',
   url: 'thewinegoat.com',
@@ -67,14 +75,17 @@ const badge = (small, big, glyph) => `<div style="display:inline-flex;align-item
 const PHONE = '<svg width="40" height="56" viewBox="0 0 40 56"><rect x="3" y="2" width="34" height="52" rx="8" fill="none" stroke="#fff" stroke-width="4"/><circle cx="20" cy="46" r="3" fill="#fff"/></svg>';
 const PLAY = '<svg width="46" height="50" viewBox="0 0 46 50"><path d="M6 4 L42 25 L6 46 Z" fill="none" stroke="#fff" stroke-width="4.5" stroke-linejoin="round"/></svg>';
 
+// words of the 3-beat ending that must never fall back to English in another language
+const BEATS = ['what', 'voWhat', 'benefits', 'voBenefits', 'lower', 'shots'];
 function words(lang, meta, ui) {
   const own = (meta && meta.closing) || null;
   const [verifiedLine, verifiedShort] = verified(lang || 'en');
   const v = { verified: verifiedLine, verifiedShort };
   if (lang === 'en' || !lang) return { ...EN, ...v, ...(own || {}) };
-  if (own) return { ...EN, ...v, ...own };
+  const local = Object.fromEntries(BEATS.map((k) => [k, own && own[k] != null ? own[k] : null]));
+  if (own) return { ...EN, ...v, ...own, ...local };
   if (!ui || !ui.cta) throw new Error(`closing scene: add "closing" to lessons/text/${lang}/meta.json (see LOCALIZE.md)`);
-  return { ...EN, ...v, kicker: 'The Wine Goat', title: '', vo: `${ui.cta}.`, line: ui.cta, voStores: null, lineStores: null };
+  return { ...EN, ...v, ...Object.fromEntries(BEATS.map((k) => [k, null])), kicker: 'The Wine Goat', title: '', vo: `${ui.cta}.`, line: ui.cta, voStores: null, lineStores: null };
 }
 
 // scene object for build.js (dark = burgundy/course background)
@@ -93,4 +104,26 @@ function closingScene(w, { dark = false, storesLive = STORES_LIVE, course = 'win
     ctaLine: storesLive ? w.lineStores : w.line, verifiedLine: w.verified || '' };
 }
 
-module.exports = { STORES_LIVE, EN, VERIFIED, verified, words, closingScene };
+// The full ending as reel scenes: [what it is, the product, the CTA]. Languages without the beat words ("what",
+// "voWhat", "benefits", "voBenefits" in meta.json "closing") keep the single CTA scene.
+function closingScenes(w, opts = {}) {
+  const cta = closingScene(w, opts);
+  if (!w.what || !w.voWhat || !w.benefits || !w.voBenefits) return [cta];
+  const dark = !!opts.dark;
+  const ink = dark ? '#f6e9ec' : '#3e0f22';
+  const keep = { closing: true, ctaLine: cta.ctaLine, verifiedLine: cta.verifiedLine };
+  const wm = dark ? 'img/wordmark-light.webp' : 'img/wordmark.webp';
+  const what = { ...keep, kicker: '', title: '', min: 2.6, pad: 0.4, vo: w.voWhat,
+    vis: `<div class="closing" style="display:flex;flex-direction:column;align-items:center;gap:34px;margin-top:40px">
+      <img src="img/logo-emblem.webp" alt="" style="width:420px;height:420px;border-radius:50%;background:#fff;box-shadow:0 18px 40px rgba(0,0,0,.25)">
+      <img src="${wm}" alt="" style="height:130px">
+      <div style="font:800 76px/1.1 var(--serif);text-align:center;color:${ink};max-width:900px">${w.what}</div></div>` };
+  const chips = w.benefits.map((b) => `<div style="font:700 44px/1.15 var(--sans);background:#f3d58c;color:#3e0f22;border-radius:999px;padding:18px 34px">✓ ${b}</div>`).join('');
+  const product = { ...keep, kicker: '', title: '', min: 4, pad: 0.4, vo: w.voBenefits,
+    vis: `<div class="closing" style="display:flex;flex-direction:column;align-items:center;gap:36px;margin-top:20px">
+      <img src="${(w.shots || [])[0] || ''}" alt="" style="width:470px;border-radius:56px;border:14px solid #111;box-shadow:0 30px 60px rgba(0,0,0,.35)">
+      <div style="display:flex;flex-direction:column;gap:18px;align-items:center">${chips}</div></div>` };
+  return [what, product, cta];
+}
+
+module.exports = { STORES_LIVE, EN, VERIFIED, verified, words, closingScene, closingScenes };

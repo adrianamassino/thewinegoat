@@ -138,6 +138,22 @@ Words per language go in `meta.json` → `"closing"` (all keys optional except a
 the language's `cta` from `i18n/ui.js` is used for the website-only version. Keep "thewinegoat.com" written exactly
 like this (respell it in `respell` if the voice needs it).
 
+**3-beat ending** (owner, Nov 2026: "it is not clear what The Wine Goat is"): when the language's `"closing"` block also
+has `what`, `voWhat`, `benefits` and `voBenefits`, the closing becomes three voiced scenes (`closingScenes()` in
+`lib/closing.js`; the YouTube motion videos use the same words): 1. big logo + what it is, 2. the app on a phone
+(`shots`, screenshots under `img/shots/`) with the benefit chips, 3. the CTA above. Without them the single CTA scene is
+kept (English never leaks into another language). `lower` is the 2-second lower third shown after the hook in the
+YouTube videos. English:
+```json
+"what": "The study app for WSET exams",
+"voWhat": "The Wine Goat: the study app for WSET exams.",
+"benefits": ["Lessons", "Practice questions with explanations", "Mock exams", "Tasting trainer"],
+"voBenefits": "Lessons, practice questions, mock exams and a tasting trainer, in one app.",
+"lower": "The Wine Goat · study app for WSET exams",
+"shots": ["img/shots/home-fr.webp", "img/shots/study-fr.webp"]
+```
+Say "for WSET exams", never "official"; no prices.
+
 **Trust line** (not voiced): the closing scene shows the short form under the URL ("✓ Verified · updated to the current
 exam specs") and the caption carries the full line ("Content verified and regularly updated to the current exam
 specifications.") just before the CTA line. Wording per language: `VERIFIED` in `lib/closing.js` (30 languages, same as

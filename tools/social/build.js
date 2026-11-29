@@ -46,13 +46,13 @@ if (LANG) R.setLang(require('./i18n/ui.js')(LANG));
 // lessons-NN: data-driven lesson reels; the same batch file builds any language from tools/social/lessons/text/<lang>/
 const batch = batchName.startsWith('lessons-') ? require(`./batches/${batchName}.js`)(LANG || 'en')
   : LANG ? require('./i18n/load.js')(batchName, LANG) : require(`./batches/${batchName}.js`);
-// Standard closing CTA scene on every voiceover reel (lib/closing.js; STORES_LIVE adds the app-store line and badges)
+// Standard closing on every voiceover reel (lib/closing.js: what the app is, the product, the CTA; STORES_LIVE adds the app-store line and badges)
 const CL = require('./lib/closing');
 if (batch.voiceover && batch.closing !== false) {
   for (const r of batch.reels) {
     if (r.scenes.some((s) => s.closing)) continue;
     const w = r.closingWords || batch.closingWords || CL.words(LANG || 'en', null, LANG ? R.UI : null);
-    r.scenes.push(CL.closingScene(w, { dark: (r.bg || 'cream') !== 'cream', course: r.course }));
+    r.scenes.push(...CL.closingScenes(w, { dark: (r.bg || 'cream') !== 'cream', course: r.course }));
   }
 }
 const OUT = process.env.SOCIAL_OUT ? path.resolve(process.env.SOCIAL_OUT) : path.join(R.ROOT, batch.out);
