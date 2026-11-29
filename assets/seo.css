@@ -133,7 +133,22 @@ body.seo{background:var(--bg);font-family:"DM Sans",system-ui,sans-serif}
 .fguides summary:focus-visible{outline:2px solid #d4a23a;outline-offset:2px;border-radius:4px}
 .fguides ul{list-style:none;margin:0 0 8px;padding:0}
 .fguides li{margin:0;padding:3px 0;font-size:13px;line-height:1.4;overflow-wrap:anywhere}
-.fguides a{color:#e9dde1;text-decoration:none}.fguides a:hover,.fguides a:focus-visible{color:#fff;text-decoration:underline}
+.fguides a{color:#ece2e5;text-decoration:underline;text-decoration-color:rgba(236,226,229,.32);text-decoration-thickness:1px;text-underline-offset:3px}.fguides a:hover,.fguides a:focus-visible{color:#fff;text-decoration-color:#d4a23a}.fguides a:focus-visible{outline:2px solid #d4a23a;outline-offset:2px;border-radius:3px}
 .fguides [aria-current]{color:#fff;font-weight:600}
 .fguides .fg-region{grid-column:1/-1}.fguides .fg-region ul{columns:4 190px;column-gap:28px}.fguides .fg-region li{break-inside:avoid}
 @media (max-width:640px){.fguides summary{padding:9px 0;border-top:1px solid rgba(255,255,255,.1)}.fguides li{padding:5px 0}.fguides .fg-grid{gap:0}}
+/* fsite: compact footer directory (tools/seo_tech/internal_links.py FSITE_CSS, keep in sync) */
+.fsite{margin:0 0 28px;padding:0 0 24px;border-bottom:1px solid rgba(255,255,255,.16);text-align:start}
+.fsite .fs-vh{position:absolute!important;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.fsite .fs-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(170px,100%),1fr));gap:20px 28px;align-items:start}
+.fsite h3{font-family:Fraunces,Georgia,serif;font-size:15.5px;font-weight:700;line-height:1.3;color:#f3d58c;margin:0 0 8px;letter-spacing:.01em}
+.fsite ul{list-style:none;margin:0;padding:0}
+.fsite li{margin:0;padding:4px 0;font-size:14px;line-height:1.4;overflow-wrap:anywhere}
+.fsite a{color:#f6eef0;text-decoration:underline;text-decoration-color:rgba(246,238,240,.38);text-decoration-thickness:1px;text-underline-offset:3px}
+.fsite a:hover{color:#fff;text-decoration-color:#f3d58c}
+.fsite a:focus-visible{outline:2px solid #f3d58c;outline-offset:2px;border-radius:3px}
+.fsite [aria-current]{color:#fff;font-weight:700}
+@media (max-width:640px){.fsite .fs-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 18px}
+.fsite li{padding:6px 0}}
+@media (max-width:340px){.fsite .fs-grid{grid-template-columns:1fr}}
+/* /fsite */

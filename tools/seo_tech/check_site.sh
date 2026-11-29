@@ -9,6 +9,8 @@
 #  - hreflang not reciprocal, not self-listed, pointing to a missing/noindex page or to a page in another language (linkcheck.py, audit.py)
 #  - a page links to another language's version of a page that exists in its own language                    (internal_links.py --check)
 #  - an indexable page is not reachable from the home of its language, or is more than 3 clicks away          (audit.py)
+#  - an indexable page has no inbound link from another page of its language (orphan), a page with a footer has
+#    no footer directory (fguides / fsite), a guide links fewer than 3 other guides from its text             (audit.py)
 #  - a sitemap is invalid, stale, lists a non-canonical / noindex / missing URL or misses an indexable page    (sitemaps.py --check, audit.py)
 #  - a guide misses its conversion buttons or has outdated ones (run python3 tools/seo_tech/cta.py)             (cta.py --check)
 #  - a page has noindex without being in EXPECTED_NOINDEX (audit.py), canonical not self, duplicate title…  (audit.py)

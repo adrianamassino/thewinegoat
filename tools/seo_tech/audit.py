@@ -101,12 +101,21 @@ if os.path.exists(SMX.IMAGES):   # image sitemap (tools/seo_tech/images.py): onl
     for l in set(re.findall(r'<image:loc>([^<]+)</image:loc>', im)):
         if not os.path.isfile(html.unescape(l)[len(D) + 1:]): P['image sitemap lists a missing file'].append(l)
 # internal links: every indexable page reachable from the home of its language without leaving that language; links stay in the page's language
+# no orphan (every page has an inbound link from another page of its language), every footer carries a directory, every guide links >= 3 guides in its text
 SI = IL.Site()
 for l_ in SI.locales():
     dist = SI.crawl(l_)
     for o in SI.members(l_):
         if o not in dist: P['page not reachable from the home of its language (run tools/seo_tech/internal_links.py)'].append(o)
         elif dist[o] > 3: P['page more than 3 clicks from the home of its language (run tools/seo_tech/internal_links.py)'].append(f'{o} ({dist[o]} clicks)')
+    for o in IL.orphans(SI, l_): P['page without any inbound link from another page of its language (run tools/seo_tech/internal_links.py)'].append(o)
+    gs_ = set(IL.guides(SI, l_)) if l_ in IL.T else set()
+    for p_ in SI.members(l_):
+        s_ = SI.read(p_)
+        if ('<footer class="foot">' in s_ or '<footer class="foot3">' in s_) and IL.F0 not in s_ and IL.S0 not in s_:
+            P['footer without the site directory (run tools/seo_tech/internal_links.py)'].append(p_)
+        if p_ in gs_ and len(gs_) > 3 and len(IL.body_guide_links(SI, p_, gs_)) < 3:
+            P['guide with fewer than 3 in-text links to other guides of its language (tools/seo_tech/internal_links.py school_links)'].append(p_)
 for p_ in SI.pages:
     if SI.pages[p_]['reason'] is None and IL.remap(SI, p_)[1]: P['link to another language although the page exists in this one (run tools/seo_tech/internal_links.py)'].append(p_)
 rb = open('robots.txt').read()

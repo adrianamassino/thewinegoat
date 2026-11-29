@@ -120,7 +120,7 @@ def jobs_for(l, only=None):
             # page are new): rebuilding would publish a largely English page. Keep the published page until the file is brought up to date
             # (python3 tools/site_i18n/realign.py todo <group>), or pass --allow-english to rebuild anyway.
             d0 = open(base, encoding='utf8').read()
-            d0 = re.sub(r'<!--(lvseries|gcta)-->.*?<!--/\1-->', '', d0, flags=re.S)
+            d0 = re.sub(r'<!--(lvseries|gcta|fguides|fsite|fsite-css|guidelinks|guidedir|guidedir-css)-->.*?<!--/\1-->', '', d0, flags=re.S)
             d0 = VERIF.sub('', d0)
             allseg = seg.segments(d0, region); new = [x['t'] for x in allseg if x['t'] not in M]
             if len(new) > max(20, len(allseg) // 10): print(f'  = {l}/{g}: published page kept, {len(new)} segment(s) of the English page are not translated yet (realign.py todo {g} {l})'); continue
@@ -128,7 +128,7 @@ def jobs_for(l, only=None):
             # languages added later are published page by page, never as a mixed page: every segment of the English page
             # (as it is now) must have its translation, else the page is not written (and stays out of hreflang/sitemaps)
             d0 = open(base, encoding='utf8').read()
-            d0 = re.sub(r'<!--(lvseries|gcta)-->.*?<!--/\1-->', '', d0, flags=re.S)
+            d0 = re.sub(r'<!--(lvseries|gcta|fguides|fsite|fsite-css|guidelinks|guidedir|guidedir-css)-->.*?<!--/\1-->', '', d0, flags=re.S)
             d0 = VERIF.sub('', d0)
             if g == '_home': d0 = absolutize(d0)
             new = [x['t'] for x in seg.segments(d0, region) if x['t'] not in M and re.search(r'[A-Za-z]', x['t'])]
@@ -212,6 +212,7 @@ def build_page(l, g, base, region, tr, lm, miss=None):
     doc = re.sub(r'<!--lvseries-->.*?<!--/lvseries-->', '', doc, flags=re.S)   # language-specific: re-added by tools/lvseries.py in the sync step
     doc = re.sub(r'<!--gcta-->.*?<!--/gcta-->', '', doc, flags=re.S)   # conversion blocks: language-specific, re-added by tools/seo_tech/cta.py
     doc = re.sub(r'<!--fguides-->.*?<!--/fguides-->', '', doc, flags=re.S)   # footer guide directory: language-specific, re-added by tools/seo_tech/internal_links.py
+    doc = re.sub(r'<!--(fsite|fsite-css|guidelinks|guidedir|guidedir-css)-->.*?<!--/\1-->', '', doc, flags=re.S)   # footer site directory, schools related guides, home guide directory: language-specific, re-added by tools/seo_tech/internal_links.py
     doc = VERIF.sub('', doc)   # trust line: re-added in the page's language by tools/geo/sitewide.py (sync step)
     if g == '_home': doc = absolutize(doc)
     doc = seg.process(doc, tr, region, ld_post=ld_post(l, lm), data_post=data_post(l))
