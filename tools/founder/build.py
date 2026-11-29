@@ -14,10 +14,13 @@ e = lambda s: html.escape(s, quote=True)
 
 # ---- photos (EXIF stripped) ----
 shutil.rmtree("img/founder", ignore_errors=True); os.makedirs("img/founder")
+CROPS = {"25b22e63-image.jpg": (0.20, 0.07, 0.87, 0.70)}   # tighter crops (fractions of width/height): left, top, right, bottom
 BY = collections.OrderedDict(); cnt = collections.Counter()
 for f, g, c in P:
     cnt[g] += 1; name = f"{g}-{cnt[g]:02d}"
     im = ImageOps.exif_transpose(Image.open(os.path.join(A, f))).convert("RGB")
+    if f in CROPS:
+        x0, y0, x1, y1 = CROPS[f]; im = im.crop((int(im.width * x0), int(im.height * y0), int(im.width * x1), int(im.height * y1)))
     for w, suf in ((1400, ""), (640, "-s")):
         x = im.copy(); x.thumbnail((w, w)); x.save(f"img/founder/{name}{suf}.webp", "WEBP", quality=76, method=6)
     if g == "hero":
@@ -40,7 +43,7 @@ X = {"en": dict(
       "grecia": ("Greece", "Tastings on Zakynthos, Corfu and Kefalonia, as well as Santorini and Crete. On Zakynthos the local white is Verdea."),
       "marocco": ("Morocco", "A tasting among the argan trees. Morocco is also where I found Nala."),
       "california": ("California, with Nala", ""), "argentina": ("Argentina, with Peppino", "")},
-  diary="My wine travel diary", diary_p="Tap a photo to see it larger.", scroll="Read the story"),
+  road="So I kept travelling. From the terraces of the Douro to the black ash of Lanzarote, from a spoonful of Tokaji Eszencia to a family stall in a Bulgarian village: here are some of the places that taught me the most.", diary="My wine travel diary", diary_p="Tap a photo to see it larger.", scroll="Read the story"),
  "it": dict(
   dogs=["L'altra mia grande passione sono gli animali. I miei cani vengono con me quasi ovunque. Per questo li vedrai in tante di queste foto: in attesa accanto a una botte, con il naso su un tavolo di degustazione, in posa davanti a una fila di bottiglie. Le cantine di solito li accolgono volentieri, e ormai fanno parte di ogni visita.",
         "Nala, la più grande, l'ho trovata in Marocco, e da allora è venuta con me tra le vigne della California. Peppino, il piccolo, ha volato con me fino a Mendoza. Hanno visitato più cantine di tanti appassionati di vino.",
@@ -56,7 +59,7 @@ X = {"en": dict(
       "grecia": ("Grecia", "Degustazioni a Zante, Corfù e Cefalonia, oltre che a Santorini e Creta. A Zante il bianco locale è la Verdea."),
       "marocco": ("Marocco", "Una degustazione tra gli alberi di argan. Il Marocco è anche il posto dove ho trovato Nala."),
       "california": ("California, con Nala", ""), "argentina": ("Argentina, con Peppino", "")},
-  diary="Il mio diario di viaggio nel vino", diary_p="Tocca una foto per vederla più grande.", scroll="Leggi la storia")}
+  road="Così ho continuato a viaggiare. Dalle terrazze del Douro alla cenere nera di Lanzarote, da un cucchiaio di Tokaji Eszencia a un banco di famiglia in un villaggio bulgaro: ecco alcuni dei luoghi che mi hanno insegnato di più.", diary="Il mio diario di viaggio nel vino", diary_p="Tocca una foto per vederla più grande.", scroll="Leggi la storia")}
 
 def size(m, w):
     r = w / max(m["w"], m["h"]); return round(m["w"] * r), round(m["h"] * r)
@@ -67,26 +70,19 @@ def img(m, lang, eager=False, sizes="(max-width:700px) 46vw, 300px"):
     return (f'<img src="/img/founder/{m["file"]}-s.webp" srcset="/img/founder/{m["file"]}-s.webp {w2}w, /img/founder/{m["file"]}.webp {w1}w" '
             f'sizes="{sizes}" width="{w2}" height="{h2}" alt="{e(m[lang])}" {load}>')
 
-def fig(m, lang, L, sizes="(max-width:700px) 46vw, 320px"):
-    return (f'<figure class="ph2"><button type="button" class="zoom" data-full="/img/founder/{m["file"]}.webp" data-cap="{e(m[lang])}" aria-label="{e(L["photo_of"] + ": " + m[lang])}">'
-            f'{img(m, lang, sizes=sizes)}</button><figcaption><b>{e(m["pl"][lang])}</b><span>{e(m["tx"][lang])}</span></figcaption></figure>')
-
-def split(n):
-    if n <= 3: return n, 0
-    for lead in (2, 3, 1):
-        r = n - lead
-        if r % 4 == 0: return lead, 4
-        if r % 3 == 0: return lead, 3
-    return 2, 3
+def gal(g, lang, L):
+    """One block per place: a justified photo wall (rows of equal height, nothing cropped) and one caption line under it."""
+    items = BY[g]; places = []
+    for m in items:
+        if m["pl"][lang] not in places: places.append(m["pl"][lang])
+    tiles = "".join(f'<button type="button" class="zoom" style="--ar:{m["w"] / m["h"]:.3f}" data-full="/img/founder/{m["file"]}.webp" data-cap="{e(m[lang])}" aria-label="{e(L["photo_of"] + ": " + m[lang])}">{img(m, lang)}</button>' for m in items)
+    return f'<figure class="wall2 n{min(len(items), 4)}"><div class="rowz">{tiles}</div><figcaption>{e(" · ".join(places))}</figcaption></figure>'
 
 def block(num, h, ps, g, lang, L, extra="", rev=False, h_tag="h2"):
-    items = BY[g]; lead, cols = split(len(items))
+    n = len(BY[g]); side = n <= 3
     head = f'<span class="num" aria-hidden="true">{num}</span>' if num else '<span class="rule" aria-hidden="true"></span>'
-    out = (f'<section class="blk{" rev" if rev else ""}" id="{g}"><div class="blk-t">{head}<{h_tag}>{e(h)}</{h_tag}>'
-           + "".join(f"<p>{e(p)}</p>" for p in ps if p) + extra + f'</div><div class="lead l{lead}">'
-           + "".join(fig(m, lang, L, "(max-width:900px) 92vw, 520px" if k == 0 else "(max-width:700px) 46vw, 320px") for k, m in enumerate(items[:lead])) + '</div>')
-    if cols: out += f'<div class="strip s{cols}">' + "".join(fig(m, lang, L) for m in items[lead:]) + '</div>'
-    return out + '</section>'
+    txt = f'<div class="blk-t">{head}<{h_tag}>{e(h)}</{h_tag}>' + "".join(f"<p>{e(p)}</p>" for p in ps if p) + extra + '</div>'
+    return f'<section class="blk {"side" if side else "full"}{" rev" if rev and side else ""}" id="{g}">{txt}{gal(g, lang, L)}</section>'
 
 def solo(num, h, ps, extra="", sid=""):
     return (f'<section class="blk solo" id="{sid}"><div class="blk-t"><span class="num" aria-hidden="true">{num}</span><h2>{e(h)}</h2>'
@@ -220,6 +216,18 @@ CSS = r"""<style id="founder-css">
 .fdr .fact b{border-width:1px;background:none;color:#fff}
 @media (prefers-reduced-motion:reduce){.fizz{display:none}}
 @media (max-width:900px){.hpic:before{inset:-8px -8px 8px 8px}}
+.blk{display:block;padding:80px 0;border-bottom:0}
+.blk.side{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:64px;align-items:center}
+.blk.side.rev{grid-template-columns:minmax(0,6fr) minmax(0,5fr)}.blk.side.rev .blk-t{order:2}
+.blk.full .blk-t{max-width:720px;margin:0 0 30px}
+.wall2{margin:0;--h:250px}.blk.side .wall2{--h:300px}
+.rowz{display:flex;flex-wrap:wrap;gap:8px;border-radius:14px;overflow:hidden}
+.rowz:after{content:"";flex:120 1 0}
+.rowz .zoom{flex:calc(var(--ar)*100) 1 calc(var(--ar)*var(--h));aspect-ratio:var(--ar);border-radius:0;box-shadow:none;outline:0;min-width:0}
+.rowz .zoom img{width:100%;height:100%;aspect-ratio:auto;object-fit:cover}
+.wall2.n1 .rowz{max-width:420px;margin:0 auto}.wall2.n1 .rowz:after,.wall2.n2 .rowz:after,.wall2.n3 .rowz:after{display:none}
+.wall2 figcaption{margin-top:12px;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);font-weight:600}
+@media (max-width:900px){.blk,.blk.side,.blk.side.rev{display:block;padding:52px 0}.blk .blk-t{margin:0 0 24px}.wall2,.blk.side .wall2{--h:150px}.rowz{gap:5px}}
 </style>"""
 
 FIZZ_HERO = '<span class="fizz" aria-hidden="true"><i style="left:21%;width:14px;height:14px;animation-duration:15s;animation-delay:-20s;--sw:-18px"></i><i style="left:70%;width:8px;height:8px;animation-duration:10s;animation-delay:-11s;--sw:-18px"></i><i style="left:6%;width:10px;height:10px;animation-duration:10s;animation-delay:-13s;--sw:18px"></i><i style="left:32%;width:8px;height:8px;animation-duration:10s;animation-delay:-17s;--sw:18px"></i><i style="left:74%;width:6px;height:6px;animation-duration:10s;animation-delay:-7s;--sw:-18px"></i><i style="left:8%;width:18px;height:18px;animation-duration:12s;animation-delay:-1s;--sw:-10px"></i><i style="left:55%;width:12px;height:12px;animation-duration:11s;animation-delay:-17s;--sw:-18px"></i><i style="left:73%;width:12px;height:12px;animation-duration:19s;animation-delay:-5s;--sw:-18px"></i><i style="left:49%;width:10px;height:10px;animation-duration:10s;animation-delay:-17s;--sw:-18px"></i><i style="left:81%;width:6px;height:6px;animation-duration:12s;animation-delay:-15s;--sw:18px"></i><i style="left:61%;width:14px;height:14px;animation-duration:18s;animation-delay:-14s;--sw:10px"></i><i style="left:33%;width:12px;height:12px;animation-duration:11s;animation-delay:-7s;--sw:-18px"></i><i style="left:69%;width:12px;height:12px;animation-duration:16s;animation-delay:-10s;--sw:18px"></i><i style="left:79%;width:12px;height:12px;animation-duration:10s;animation-delay:-3s;--sw:18px"></i><i style="left:45%;width:8px;height:8px;animation-duration:11s;animation-delay:-15s;--sw:18px"></i><i style="left:87%;width:6px;height:6px;animation-duration:10s;animation-delay:-17s;--sw:10px"></i><i style="left:90%;width:14px;height:14px;animation-duration:14s;animation-delay:-19s;--sw:18px"></i><i style="left:10%;width:24px;height:24px;animation-duration:10s;animation-delay:-8s;--sw:18px"></i><i style="left:9%;width:8px;height:8px;animation-duration:20s;animation-delay:-9s;--sw:18px"></i><i style="left:93%;width:12px;height:12px;animation-duration:15s;animation-delay:-11s;--sw:-18px"></i><i style="left:47%;width:24px;height:24px;animation-duration:11s;animation-delay:-19s;--sw:-18px"></i><i style="left:9%;width:24px;height:24px;animation-duration:12s;animation-delay:-9s;--sw:-10px"></i></span>'
@@ -261,17 +269,17 @@ def page(lang):
     diary = "".join(block("", Z["ch"][g][0], [Z["ch"][g][1]], g, lang, L, rev=bool(k % 2), h_tag="h3") for k, g in enumerate(["douro", "madeira", "canarie", "spagna", "sicilia", "grecia", "bulgaria", "hungary", "marocco"]))
     body = f'''<main class="fdr"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="{L["home"]}">{e(L["home_l"])}</a></li><li aria-current="page">{e(L["crumb"])}</li></ol></nav>
 <section class="fhero">{FIZZ_HERO}<div class="in"><div><span class="kick">{e(L["kicker"])}</span><h1>{h1}</h1><p class="lede pcred-x">{e(L["lede"])}</p><p class="sign">— {e(L["sign"])}</p>
-<div class="hacts"><a class="btn btn-out" href="#italia">{e(Z["scroll"])} ↓</a></div></div>
+<div class="hacts"><a class="btn btn-out" href="#champagne">{e(Z["scroll"])} ↓</a></div></div>
 <figure class="hpic"><div class="frame">{img(hero, lang, eager=True, sizes="(max-width:900px) 92vw, 560px")}</div>
 </figure></div></section>
 <section class="facts" aria-label="{e(L["kicker"])}">{FIZZ_BAND}<div class="in"><ul>{facts}</ul></div></section>
 <div class="story in">
-{block("01", S[0][0], S[0][1], "italia", lang, L)}
-{block("02", S[1][0], S[1][1], "paris", lang, L, rev=True)}
-{solo("03", S[2][0], S[2][1], schools, "method")}
-{block("04", S[3][0], S[3][1], "champagne", lang, L, extra=train)}
-{solo("05", S[4][0], S[4][1][:2], f'<blockquote class="callout">{e(S[4][1][2])}</blockquote>', "origin")}
-{solo("06", S[5][0], S[5][1], trav, "travels")}
+{block("01", S[3][0], S[3][1], "champagne", lang, L, extra=train)}
+{solo("02", S[2][0], S[2][1], schools, "method")}
+{solo("03", S[4][0], S[4][1][:2], f'<blockquote class="callout">{e(S[4][1][2])}</blockquote>', "origin")}
+{block("04", S[0][0], S[0][1], "italia", lang, L)}
+{block("05", S[1][0], S[1][1], "paris", lang, L, rev=True)}
+{solo("06", S[5][0], S[5][1] + [Z["road"]], "", "travels")}
 </div>
 <div class="diary"><div class="in"><div class="diary-h"><h2>{e(Z["diary"])}</h2><p>{e(Z["diary_p"])}</p></div>{diary}</div></div>
 <div class="story in">
