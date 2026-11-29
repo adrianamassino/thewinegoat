@@ -76,7 +76,7 @@ em{font-style:normal;color:var(--gold)} .light em{color:var(--accent)}
 /* stats with count-up */
 .stats{position:absolute;left:120px;right:120px;top:300px;bottom:140px;display:flex;gap:60px;z-index:5;align-items:center;justify-content:center}
 .stat{flex:1;text-align:center}
-.stat .n{font:900 300px/1 var(--serif);color:var(--gold)}
+.stat .n{font:900 260px/1 var(--serif);color:var(--gold)}
 .stat .l{font:700 54px/1.15 var(--sans);margin-top:10px}
 .stat.off{visibility:hidden}
 /* chain */
@@ -123,7 +123,7 @@ const K={
  intro:S=>`<div class="brandbig intro"><img class="em sc" src="${ROOT}/img/logo-emblem.webp"><img class="wm sc" src="${ROOT}/img/wordmark-light.webp">${S.kicker?`<div class="kick in sc" style="--d:.5s">${esc(S.kicker)}</div>`:""}<div class="big">${S.step===0?words(S.title,.6).replace(/class="w"/g,'class="w sc"'):md(S.title)}</div>${S.step>=1&&S.sub?`<div class="kick in" style="color:var(--cream);letter-spacing:.02em;text-transform:none;font-weight:600">${esc(S.sub)}</div>`:""}</div>`,
  hero:S=>`<div class="ph"><img class="sc" src="${img(S.photo)}" style="--kb:${S.kb||"kb1"};--sd:${S.sd}s"></div>${S.credit?`<div class="credit">${esc(S.credit)}</div>`:""}<div class="hero">${S.kicker?`<div class="kick">${esc(S.kicker)}</div>`:""}<div class="big">${words(S.kw||"")}</div></div>`,
  big:S=>`<div class="center${S.goat?" wg":""}"><div class="big">${words(S.kw||"")}</div>${S.small?`<div class="small in" style="--d:.4s">${md(S.small)}</div>`:""}</div>${S.goat?`<img class="goat sc" src="${img(S.goat,"goats")}">`:""}`,
- stats:S=>`<div class="stats">${S.items.map((x,i)=>{const at=(S.at||[])[i]??0; const st=S.step<at?"off":""; const anim=S.step===at?"zoomin":""; return `<div class="stat ${st} ${anim}"><div class="n" data-count="${x[0]}" data-anim="${S.step===at?1:0}">${x[0]}</div><div class="l">${md(x[1])}</div></div>`;}).join("")}</div>`,
+ stats:S=>`<div class="stats">${S.items.map((x,i)=>{const at=(S.at||[])[i]??0; const st=S.step<at?"off":""; const anim=S.step===at?"zoomin":""; return `<div class="stat ${st} ${anim}"><div class="n" data-count="${x[0]}" data-pre="${esc(x[2]||"")}" data-anim="${S.step===at?1:0}">${esc(x[2]||"")}${x[0]}</div><div class="l">${md(x[1])}</div></div>`;}).join("")}</div>`,
  cards:S=>`${S.title?`<div class="ttl">${S.step===0?words(S.title).replace(/class="w"/g,'class="w sc"'):md(S.title)}</div>`:""}<div class="cards">${S.items.map((x,i)=>{
    const at=S.mode==="highlight"?0:((S.at||[])[i]??0); let c=S.step<at?"off":(S.step===at?"in":"");
    if(S.mode==="highlight"){ c=S.step===0?"in sc":""; if(S.step>=1) c+=(S.step-1===i?" hl":" dim"); }
@@ -149,7 +149,7 @@ window.render=function(S){
 };
 window.seek=function(ts,tb,p){
   for(const a of document.getAnimations()){ const el=a.effect&&a.effect.target; a.pause(); a.currentTime=1000*((el&&el.classList&&el.classList.contains("sc"))?ts:tb); }
-  document.querySelectorAll("[data-count]").forEach(e=>{ if(e.dataset.anim!=="1"){e.textContent=e.dataset.count;return;} const k=Math.min(1,Math.max(0,(tb-.1)/.9)); const v=1-Math.pow(1-k,3); e.textContent=Math.round(+e.dataset.count*v); });
+  document.querySelectorAll("[data-count]").forEach(e=>{ const pre=e.dataset.pre||""; if(e.dataset.anim!=="1"){e.textContent=pre+e.dataset.count;return;} const k=Math.min(1,Math.max(0,(tb-.1)/.9)); const v=1-Math.pow(1-k,3); e.textContent=pre+Math.round(+e.dataset.count*v); });
   const pi=document.querySelector(".prog i"); if(pi) pi.style.width=(100*Math.min(1,p)).toFixed(3)+"%";
 };
 </script></body></html>

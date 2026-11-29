@@ -1,28 +1,118 @@
 {
  "id": "how-to-pass-wset-level-3",
  "style": "motion",
- "guides": ["how-to-pass-wset-level-3"],
+ "guides": [
+  "how-to-pass-wset-level-3"
+ ],
  "embed": "/how-to-pass-wset-level-3/",
  "course": "Level 3",
  "accent": "#a3264f",
  "music": "pop",
- "voice": {"en": "af_heart"},
- "sources": ["how-to-pass-wset-level-3 guide page (EN)"],
- "thumb": {"photo": "cheesecake-with-white-and-red-wine", "goat": "goat-with-trophy-on-wine-books", "goatCss": "right:300px;bottom:0;height:400px"},
+ "voice": {
+  "en": "af_heart"
+ },
+ "sources": [
+  "how-to-pass-wset-level-3 guide page (EN)"
+ ],
+ "thumb": {
+  "photo": "cheesecake-with-white-and-red-wine",
+  "goat": "goat-with-trophy-on-wine-books",
+  "goatCss": "right:300px;bottom:0;height:400px"
+ },
  "scenes": [
-  {"id": "intro", "kind": "intro"},
-  {"id": "units", "kind": "big", "sec": 0, "goat": "goat-with-glasses-and-pencil-on-wine-books"},
-  {"id": "theory", "kind": "stats", "sec": 0, "at": [0, 1]},
-  {"id": "tasting", "kind": "hero", "sec": 0, "photo": "cheesecake-with-white-and-red-wine"},
-  {"id": "both", "kind": "big", "sec": 0},
-  {"id": "depth", "kind": "big", "sec": 1, "goat": "goat-with-magnifying-glass-behind-wine-books"},
-  {"id": "chain", "kind": "chain", "sec": 1, "at": [1, 2, 3, 4]},
-  {"id": "mosel", "kind": "hero", "sec": 1, "photo": "mosel-river-vineyards-neumagen-dhron", "kb": "kb3"},
-  {"id": "points", "kind": "big", "sec": 2},
-  {"id": "command", "kind": "cards", "sec": 2, "mode": "highlight"},
-  {"id": "marks", "kind": "big", "sec": 2, "goat": "goat-reading-wine-books-with-red-wine"},
-  {"id": "taste", "kind": "hero", "sec": 3, "photo": "wine-glass-on-vineyard-post", "kb": "kb2"},
-  {"id": "habits", "kind": "cards", "sec": 4, "at": [0, 1, 2, 3]},
-  {"id": "end", "kind": "end"}
+  {
+   "id": "intro",
+   "kind": "intro"
+  },
+  {
+   "id": "units",
+   "kind": "big",
+   "sec": 0,
+   "goat": "goat-with-glasses-and-pencil-on-wine-books"
+  },
+  {
+   "id": "theory",
+   "kind": "stats",
+   "sec": 0,
+   "at": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "tasting",
+   "kind": "hero",
+   "sec": 0,
+   "photo": "cheesecake-with-white-and-red-wine"
+  },
+  {
+   "id": "both",
+   "kind": "big",
+   "sec": 0
+  },
+  {
+   "id": "depth",
+   "kind": "big",
+   "sec": 1,
+   "goat": "goat-with-magnifying-glass-behind-wine-books"
+  },
+  {
+   "id": "chain",
+   "kind": "chain",
+   "sec": 1,
+   "at": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "mosel",
+   "kind": "hero",
+   "sec": 1,
+   "photo": "mosel-river-vineyards-neumagen-dhron",
+   "kb": "kb3"
+  },
+  {
+   "id": "points",
+   "kind": "big",
+   "sec": 2
+  },
+  {
+   "id": "command",
+   "kind": "cards",
+   "sec": 2,
+   "mode": "highlight"
+  },
+  {
+   "id": "marks",
+   "kind": "big",
+   "sec": 2,
+   "goat": "goat-reading-wine-books-with-red-wine"
+  },
+  {
+   "id": "taste",
+   "kind": "hero",
+   "sec": 3,
+   "photo": "wine-glass-on-vineyard-post",
+   "kb": "kb2"
+  },
+  {
+   "id": "habits",
+   "kind": "cards",
+   "sec": 4,
+   "at": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "end",
+   "kind": "end"
+  }
  ]
 }
