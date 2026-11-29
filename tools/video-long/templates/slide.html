@@ -158,6 +158,9 @@ h1 em{padding-inline-end:.06em}
 .thumb .tt em{font-style:normal;color:var(--gold)}
 .thumb .tk{position:absolute;inset-inline-start:70px;top:70px;font:900 34px/1 var(--sans);letter-spacing:.1em;color:var(--plum);background:var(--gold);padding:14px 20px;border-radius:12px}
 .thumb .ts{position:absolute;inset-inline-start:70px;bottom:64px;width:760px;font:700 36px/1.2 var(--sans);color:var(--gold-soft)}
+.thumb .tlogo{position:absolute;inset-inline-start:70px;bottom:50px;display:flex;align-items:center;gap:18px;z-index:3}
+.thumb .tlogo img{width:130px;height:130px;border-radius:50%;background:#fff;box-shadow:0 0 0 4px rgba(212,162,58,.8)}
+.thumb .tlogo img.w{width:auto;height:70px;border-radius:0;background:none;box-shadow:none;filter:brightness(0) invert(1)}
 .thumb .tph{position:absolute;inset-inline-end:0;top:0;bottom:0;width:520px;overflow:hidden;clip-path:polygon(18% 0,100% 0,100% 100%,0 100%)}
 html[dir=rtl] .thumb .tph{clip-path:polygon(0 0,82% 0,100% 100%,0 100%)}
 .thumb .tph img{width:100%;height:100%;object-fit:cover;filter:saturate(1.1)}
@@ -218,7 +221,7 @@ const K={
  scales:S=>`<div class="area${S.cap?" cap":""}"><div class="col">${S.kicker?`<div class="kicker">${md(S.kicker)}</div>`:""}<h2>${md(S.title)}</h2><div class="scales">${S.scales.map((r,i)=>`<div class="sc rv ${vis(i,S.step+(S.lead??0))}"><div class="k">${esc(r[0])}</div><div class="bar">${r[1].map((t,j)=>`<span class="${j===r[2]?"on":""}">${esc(t)}</span>`).join("")}</div></div>`).join("")}</div>${S.foot?`<div class="sub">${md(S.foot)}</div>`:""}</div>${media(S)}</div>`,
  units:S=>`<div class="area${S.cap?" cap":""}"><div class="col" style="justify-content:flex-start">${S.kicker?`<div class="kicker">${md(S.kicker)}</div>`:""}<h2>${md(S.title)}</h2><div class="units">${S.units.map((u,i)=>`<div class="unit ${((S.onby?S.onby[S.step]:S.on)||[]).includes(i)?"on":""} rv ${S.reveal?vis(i,S.step,"dim"):""}"><div class="c">${esc(u[0])}</div><div class="t">${md(u[1])}</div><div class="d">${md(u[2]||"")}</div></div>`).join("")}</div>${S.foot?`<div class="sub">${md(S.foot)}</div>`:""}</div></div>`,
  end:S=>`<div class="area"><div class="col"><div class="kicker">${md(S.kicker)}</div><h1>${md(S.title)}</h1>${S.sub?`<div class="sub">${md(S.sub)}</div>`:""}${S.cta?`<div class="cta">${esc(S.cta)}</div><div class="url">${esc(S.url)}</div>`:`<div class="url big">${esc(S.url)}</div>`}${S.stores?`<div class="stores">${S.stores.map(x=>`<div class="badge"><small>${esc(x[0])}</small><b>${esc(x[1])}</b></div>`).join("")}</div>`:""}${S.verified?`<div class="ver"><i>✓</i> ${esc(S.verified)}</div>`:""}</div></div>`+goat(S.goat,"right:170px;bottom:120px;height:560px")+(S.note?`<div class="note">${esc(S.note)}</div>`:""),
- thumb:S=>`<div class="tk">${esc(S.kicker)}</div><div class="tt">${md(S.title)}</div>${S.sub?`<div class="ts">${esc(S.sub)}</div>`:""}<div class="tph"><img src="${img(S.photo)}"></div>`+goat(S.goat,S.goatCss||"right:300px;bottom:0;height:400px"),
+ thumb:S=>`<div class="tk">${esc(S.kicker)}</div><div class="tt">${md(S.title)}</div>${S.sub?`<div class="ts">${esc(S.sub)}</div>`:`<div class="tlogo"><img src="${ROOT}/img/logo-emblem.webp"><img class="w" src="${ROOT}/img/wordmark-light.webp"></div>`}<div class="tph"><img src="${img(S.photo)}"></div>`+goat(S.goat,S.goatCss||"right:300px;bottom:0;height:400px"),
 };
 window.render=function(S){
   document.documentElement.lang=S.lang; document.documentElement.dir=S.lang==="ar"?"rtl":"ltr";

@@ -366,13 +366,17 @@ class Build:
             lines += [str(i), f'{ts(a, True)} --> {ts(b, True)}', t, '']
         return '\n'.join(lines)
 
-    def meta(self, plan, mp4, thumb):
+    def chapters(self, plan):
         chapters = [(0.0, self.U['intro'])]
         for sc in plan:
             if sc['spec']['kind'] == 'chapter':
                 chapters.append((sc['start'], plain(sc['spec']['title'])))
             if sc['spec']['kind'] == 'end':
                 chapters.append((sc['start'], self.U['outro']))
+        return chapters
+
+    def meta(self, plan, mp4, thumb):
+        chapters = self.chapters(plan)
         site = 'https://thewinegoat.com' + lang_path(self.lang)
         gp = guide_path(self.vid, self.lang, self.V.get('guides', []))
         cta = f"{self.C['line']}: {site}" if self.C else f"{self.U['cta_line']} {site}"
@@ -422,6 +426,8 @@ class Build:
             'file': mp4, 'size_bytes': os.path.getsize(mp4) if os.path.exists(mp4) else None,
             'thumbnail': os.path.relpath(thumb, REPO), 'srt': f'tools/video-long/meta/{self.lang}/{self.vid}.srt',
             'category': 'Education', 'made_for_kids': False,
+            'embed_in': f"https://thewinegoat.com{self.V['embed']}" if self.V.get('embed') else None,
+            'search_keyword': self.L.get('keyword'),
         }
 
     def thumbnail(self):
@@ -499,7 +505,11 @@ def main():
     for l in langs:
         if a.skip_done and os.path.exists(os.path.join(OUT, l, f'{a.video}.mp4')):
             continue
-        Build(a.video, l, fo, a.meta_only).run()
+        cls = Build
+        if jload(os.path.join(HERE, 'videos', a.video, 'video.json')).get('style') == 'motion':
+            import motion  # dynamic style (templates/motion.html + lib/motion.js)
+            cls = motion.MotionBuild
+        cls(a.video, l, fo, a.meta_only).run()
 
 
 if __name__ == '__main__':
