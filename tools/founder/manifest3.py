@@ -49,10 +49,12 @@ P = [
 ("e4ecc515-image.jpg","sicilia","Sicily: me in the garden of a villa at golden hour, before an evening of wine.","Sicilia: io nel giardino di una villa all'ora d'oro, prima di una serata dedicata al vino."),
 ("4eb82cc2-image.jpg","sicilia","Sicily: a summer evening by the pool of the same villa.","Sicilia: una sera d'estate a bordo piscina, nella stessa villa."),
 
+("86cb7d63-image.jpg","bulgaria","Bulgaria: a winery among its vineyards.","Bulgaria: una cantina tra le sue vigne."),
 ("88ab0a6f-image.jpg","bulgaria","Bulgaria, Melnik: the wines of my tasting at a local winery, made from grapes that grow only in this region.","Bulgaria, Melnik: i vini della mia degustazione in una cantina locale, da uve che crescono solo in questa regione."),
 ("5f1351ae-image.jpg","bulgaria","Bulgaria: I am holding a bottle whose label draws the family tree of the native Melnik grape varieties.","Bulgaria: tengo in mano una bottiglia la cui etichetta disegna l'albero genealogico dei vitigni autoctoni di Melnik."),
 ("86ddb04a-image.jpg","bulgaria","Bulgaria: a family tasting stall I stopped at in the village of Melnik. The sign says “tasting”.","Bulgaria: un banco di degustazione di famiglia dove mi sono fermata nel villaggio di Melnik. Il cartello dice «degustazione»."),
 ("213b35ae-image.jpg","bulgaria","Bulgaria: the road signs I followed along the wine route, towards the vineyards.","Bulgaria: i cartelli stradali che ho seguito lungo la strada del vino, verso i vigneti."),
+("39d1f51a-image.jpg","bulgaria","Bulgaria: the wine route sign.","Bulgaria: il cartello della strada del vino."),
 
 ("d7e5a255-image.jpg","hungary","Hungary: I am tasting Tokaji Eszencia, the rarest and sweetest wine of Tokaj, served by the spoon because it is so concentrated.","Ungheria: sto degustando il Tokaji Eszencia, il vino più raro e più dolce del Tokaj, servito al cucchiaio perché è concentratissimo."),
 ("57a38ee4-image.jpg","hungary","Budapest: my notes and the map of Hungary's wine regions during a guided tasting.","Budapest: i miei appunti e la mappa delle regioni vinicole ungheresi durante una degustazione guidata."),
@@ -62,10 +64,12 @@ P = [
 ("d3de5259-image.jpg","california","California: Nala on the porch of a winery, above the vines turned red in autumn.","California: Nala sulla veranda di una cantina, sopra le vigne diventate rosse in autunno."),
 ("9d8ca5c2-image.jpg","california","California: Nala sitting in front of the Californian sparkling wines I tasted that evening.","California: Nala seduta davanti agli spumanti californiani che ho degustato quella sera."),
 
+("072f4ff5-image.jpg","argentina","Mendoza: Peppino on a barrel, with the vineyards behind us.","Mendoza: Peppino su una botte, con le vigne alle spalle."),
 ("3602d576-image.jpg","argentina","Mendoza, Argentina: Peppino has just landed, wearing his Argentina shirt, in front of the sign that says “how good that you came”.","Mendoza, Argentina: Peppino appena atterrato, con la sua maglia dell'Argentina, davanti al cartello che dice «che bello che sei venuto»."),
 ("c2c95ada-image.jpg","argentina","Uco Valley, Mendoza: I am holding the Malbec we have just tasted, while Peppino explores the winery in his coat.","Valle de Uco, Mendoza: tengo in mano il Malbec appena degustato, mentre Peppino esplora la cantina nel suo cappottino."),
 ("5fcc1036-image.jpg","argentina","Mendoza: the terrace of a winery where I stopped, facing the vineyards at the start of spring.","Mendoza: la terrazza di una cantina dove mi sono fermata, davanti alle vigne all'inizio della primavera."),
 ("a1e18b9c-image.jpg","argentina","Mendoza: my place at a technical tasting in a winery, three reds to compare, with measuring cylinders to try blending them.","Mendoza: il mio posto a una degustazione tecnica in cantina, tre rossi da confrontare, con i cilindri graduati per provare ad assemblarli."),
 ("465b64f0-image.jpg","argentina","Argentina: Malbec and Cabernet Franc from different Mendoza appellations, which I compared at a tasting.","Argentina: Malbec e Cabernet Franc di diverse denominazioni di Mendoza, che ho confrontato a una degustazione."),
+("0746e745-image.jpg","argentina","At a wine tasting, glass in hand.","A una degustazione, calice in mano."),
 ("05b26399-image.jpg","argentina","Buenos Aires: me on a rooftop at sunset, in the city where I live when I am in Argentina.","Buenos Aires: io su una terrazza al tramonto, nella città dove vivo quando sono in Argentina."),
 ]
