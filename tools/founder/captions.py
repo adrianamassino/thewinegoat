@@ -17,7 +17,6 @@ C = [
 ("Douro Valley","A flight of four wines.","Valle del Douro","Quattro vini in degustazione."),
 ("Douro Valley","A young vineyard on the slope.","Valle del Douro","Una vigna giovane sul pendio."),
 ("Douro Valley","The emblem of a Port house.","Valle del Douro","L'emblema di una casa di Porto."),
-("Douro Valley","Terraces on both banks.","Valle del Douro","Terrazze sulle due rive."),
 ("Madeira","Four styles, from dry to sweet.","Madeira","Quattro stili, dal secco al dolce."),
 ("Madeira","Casks of Boal and Terrantez.","Madeira","Botti di Boal e Terrantez."),
 ("Madeira","From pale gold to amber.","Madeira","Dall'oro chiaro all'ambra."),

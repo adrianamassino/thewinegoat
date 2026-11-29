@@ -200,8 +200,26 @@ CSS = r"""<style id="founder-css">
 .hpic figcaption{font-size:13px;letter-spacing:.04em}
 @media (max-width:900px){.blk,.blk.rev{grid-template-columns:1fr;gap:28px;padding:56px 0}.blk.rev .blk-t{order:0}.blk.rev .lead{order:1}.lead.l2 .ph2:nth-child(2){margin-top:40px}}
 @media (max-width:560px){.strip.s3,.strip.s4{grid-template-columns:1fr 1fr;gap:16px}.lead{gap:16px}}
+.fhero,.facts,.fend{position:relative;overflow:hidden}
+.fhero .in,.facts .in{position:relative;z-index:1}.fend>*:not(.fizz){position:relative;z-index:1}
+.fizz{position:absolute;inset:0;pointer-events:none;z-index:0}
+.fizz i{position:absolute;bottom:-30px;border-radius:50%;border:1.5px solid rgba(212,162,58,.8);background:radial-gradient(circle at 30% 28%,rgba(255,255,255,.95) 0 14%,rgba(255,255,255,.15) 38%,rgba(212,162,58,.22) 100%);animation:fizz linear infinite;opacity:0;will-change:transform}
+.facts .fizz i,.fend .fizz i{border-color:rgba(255,255,255,.4);background:radial-gradient(circle at 30% 28%,rgba(255,255,255,.8) 0 14%,rgba(255,255,255,.06) 40%,rgba(255,255,255,.03) 100%)}
+.facts:before,.facts:after{display:none}
+@keyframes fizz{0%{transform:translate(0,0) scale(.6);opacity:0}8%{opacity:.9}50%{transform:translate(var(--sw),-55vh) scale(1)}92%{opacity:.7}100%{transform:translate(0,-110vh) scale(1.1);opacity:0}}
+.hpic .frame{border:0;border-radius:300px 300px 6px 6px;box-shadow:0 50px 80px -40px rgba(90,16,41,.55)}
+.hpic:before{content:"";position:absolute;inset:-14px -14px 14px 14px;border:1px solid var(--gold);border-radius:300px 300px 6px 6px;pointer-events:none}
+.kick{background:none;padding:0;letter-spacing:.16em;font-size:12.5px}
+.num{background:none;box-shadow:none;width:auto;height:auto;font-size:15px;letter-spacing:.14em;color:var(--gold);display:block}
+.num:after{content:"";display:block;width:44px;height:1px;background:var(--gold);margin-top:10px}
+.sch li,.trv li{border-radius:6px}.sch li:after{display:none}.callout{border-radius:6px}.fend{border-radius:10px}
+.fact b{border-width:1px;background:none}
+@media (prefers-reduced-motion:reduce){.fizz{display:none}}
+@media (max-width:900px){.hpic:before{inset:-8px -8px 8px 8px}}
 </style>"""
 
+FIZZ_HERO = '<span class="fizz" aria-hidden="true"><i style="left:21%;width:14px;height:14px;animation-duration:15s;animation-delay:-20s;--sw:-18px"></i><i style="left:70%;width:8px;height:8px;animation-duration:10s;animation-delay:-11s;--sw:-18px"></i><i style="left:6%;width:10px;height:10px;animation-duration:10s;animation-delay:-13s;--sw:18px"></i><i style="left:32%;width:8px;height:8px;animation-duration:10s;animation-delay:-17s;--sw:18px"></i><i style="left:74%;width:6px;height:6px;animation-duration:10s;animation-delay:-7s;--sw:-18px"></i><i style="left:8%;width:18px;height:18px;animation-duration:12s;animation-delay:-1s;--sw:-10px"></i><i style="left:55%;width:12px;height:12px;animation-duration:11s;animation-delay:-17s;--sw:-18px"></i><i style="left:73%;width:12px;height:12px;animation-duration:19s;animation-delay:-5s;--sw:-18px"></i><i style="left:49%;width:10px;height:10px;animation-duration:10s;animation-delay:-17s;--sw:-18px"></i><i style="left:81%;width:6px;height:6px;animation-duration:12s;animation-delay:-15s;--sw:18px"></i><i style="left:61%;width:14px;height:14px;animation-duration:18s;animation-delay:-14s;--sw:10px"></i><i style="left:33%;width:12px;height:12px;animation-duration:11s;animation-delay:-7s;--sw:-18px"></i><i style="left:69%;width:12px;height:12px;animation-duration:16s;animation-delay:-10s;--sw:18px"></i><i style="left:79%;width:12px;height:12px;animation-duration:10s;animation-delay:-3s;--sw:18px"></i><i style="left:45%;width:8px;height:8px;animation-duration:11s;animation-delay:-15s;--sw:18px"></i><i style="left:87%;width:6px;height:6px;animation-duration:10s;animation-delay:-17s;--sw:10px"></i><i style="left:90%;width:14px;height:14px;animation-duration:14s;animation-delay:-19s;--sw:18px"></i><i style="left:10%;width:24px;height:24px;animation-duration:10s;animation-delay:-8s;--sw:18px"></i><i style="left:9%;width:8px;height:8px;animation-duration:20s;animation-delay:-9s;--sw:18px"></i><i style="left:93%;width:12px;height:12px;animation-duration:15s;animation-delay:-11s;--sw:-18px"></i><i style="left:47%;width:24px;height:24px;animation-duration:11s;animation-delay:-19s;--sw:-18px"></i><i style="left:9%;width:24px;height:24px;animation-duration:12s;animation-delay:-9s;--sw:-10px"></i></span>'
+FIZZ_BAND = '<span class="fizz" aria-hidden="true"><i style="left:52%;width:10px;height:10px;animation-duration:15s;animation-delay:-15s;--sw:-18px"></i><i style="left:59%;width:8px;height:8px;animation-duration:15s;animation-delay:-17s;--sw:10px"></i><i style="left:57%;width:8px;height:8px;animation-duration:17s;animation-delay:-8s;--sw:18px"></i><i style="left:89%;width:14px;height:14px;animation-duration:15s;animation-delay:-7s;--sw:-10px"></i><i style="left:24%;width:8px;height:8px;animation-duration:11s;animation-delay:-7s;--sw:-10px"></i><i style="left:64%;width:6px;height:6px;animation-duration:18s;animation-delay:-5s;--sw:10px"></i><i style="left:2%;width:12px;height:12px;animation-duration:11s;animation-delay:-13s;--sw:10px"></i><i style="left:18%;width:14px;height:14px;animation-duration:20s;animation-delay:-16s;--sw:-18px"></i><i style="left:89%;width:24px;height:24px;animation-duration:17s;animation-delay:-12s;--sw:18px"></i><i style="left:52%;width:18px;height:18px;animation-duration:10s;animation-delay:-15s;--sw:18px"></i><i style="left:26%;width:6px;height:6px;animation-duration:10s;animation-delay:-6s;--sw:18px"></i><i style="left:16%;width:8px;height:8px;animation-duration:14s;animation-delay:-19s;--sw:-18px"></i><i style="left:2%;width:8px;height:8px;animation-duration:18s;animation-delay:-4s;--sw:-18px"></i><i style="left:80%;width:14px;height:14px;animation-duration:9s;animation-delay:-2s;--sw:-10px"></i><i style="left:21%;width:18px;height:18px;animation-duration:19s;animation-delay:-8s;--sw:10px"></i><i style="left:62%;width:14px;height:14px;animation-duration:10s;animation-delay:-3s;--sw:18px"></i></span>'
 JS = r"""<script>(function(){var d=document.getElementById('lb');if(!d||!d.showModal)return;var im=d.querySelector('img'),cp=d.querySelector('p');
 document.addEventListener('click',function(ev){var b=ev.target.closest('.zoom');if(b){im.src=b.dataset.full;im.alt=b.dataset.cap;cp.textContent=b.dataset.cap;d.showModal();return}
 if(ev.target===d||ev.target.closest('.lb button'))d.close()});})();</script>"""
@@ -238,11 +256,11 @@ def page(lang):
     trav = f'<p class="lab">{e(L["travels_h"])}</p><ul class="trv">' + "".join(f'<li><span class="fl" aria-hidden="true">{f}</span><div><b>{e(c)}</b>{"<span>" + e(d) + "</span>" if d else ""}</div></li>' for f, c, d in L["travels"]) + '</ul>'
     diary = "".join(block("", Z["ch"][g][0], [Z["ch"][g][1]], g, lang, L, rev=bool(k % 2), h_tag="h3") for k, g in enumerate(["douro", "madeira", "canarie", "spagna", "sicilia", "bulgaria", "hungary"]))
     body = f'''<main class="fdr"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="{L["home"]}">{e(L["home_l"])}</a></li><li aria-current="page">{e(L["crumb"])}</li></ol></nav>
-<section class="fhero"><div class="in"><div><span class="kick">{e(L["kicker"])}</span><h1>{h1}</h1><p class="lede">{e(L["lede"])}</p><p class="sign">— {e(L["sign"])}</p>
+<section class="fhero">{FIZZ_HERO}<div class="in"><div><span class="kick">{e(L["kicker"])}</span><h1>{h1}</h1><p class="lede">{e(L["lede"])}</p><p class="sign">— {e(L["sign"])}</p>
 <div class="hacts"><a class="btn btn-primary" href="{L["app"]}">{e(L["cta"])}</a><a class="btn btn-out" href="#italia">{e(Z["scroll"])} ↓</a></div></div>
 <figure class="hpic"><div class="frame">{img(hero, lang, eager=True, sizes="(max-width:900px) 92vw, 560px")}</div>
-<span class="bub x1" aria-hidden="true"></span><span class="bub x2" aria-hidden="true"></span><span class="bub x3" aria-hidden="true"></span><span class="bub x4" aria-hidden="true"></span></figure></div></section>
-<section class="facts" aria-label="{e(L["kicker"])}"><div class="in"><ul>{facts}</ul></div></section>
+</figure></div></section>
+<section class="facts" aria-label="{e(L["kicker"])}">{FIZZ_BAND}<div class="in"><ul>{facts}</ul></div></section>
 <div class="story in">
 {block("01", S[0][0], S[0][1], "italia", lang, L)}
 {block("02", S[1][0], S[1][1], "paris", lang, L, rev=True)}
@@ -255,7 +273,7 @@ def page(lang):
 <div class="story in">
 {block("07", S[6][0], Z["dogs"][:2], "california", lang, L)}
 {block("", Z["ch"]["argentina"][0], [Z["dogs"][2]], "argentina", lang, L, rev=True, h_tag="h3")}
-<section class="fend" id="for-you"><span class="bub y1" aria-hidden="true"></span><span class="bub y2" aria-hidden="true"></span><span class="bub y3" aria-hidden="true"></span>
+<section class="fend" id="for-you">{FIZZ_BAND}
 <img class="goat" src="/img/logo-emblem.webp" alt="" width="360" height="410" loading="lazy"><h2>{e(S[7][0])}</h2>{"".join(f"<p>{e(p)}</p>" for p in S[7][1])}
 <a class="btn btn-primary" href="{L["app"]}">{e(L["cta"])}</a><a class="btn btn-out" href="{L["how"]}">{e(L["cta2"])}</a></section>
 <p class="fnote">{e(L["photos_note"])} {e(L["indep"])}</p>

@@ -21,7 +21,6 @@ P = [
 ("cf8d80fd-image.jpg","douro","Douro Valley: the flight of four wines I am tasting on a terrace facing the river.","Valle del Douro: i quattro vini che sto degustando su una terrazza davanti al fiume."),
 ("c8e8a280-image.jpg","douro","Douro Valley: I am looking over a young vineyard planted on the slope, with the river at the bottom of the valley.","Valle del Douro: guardo una vigna giovane piantata sul pendio, con il fiume in fondo alla valle."),
 ("97748b99-image.jpg","douro","Douro Valley: the black silhouette of the caped man, symbol of a famous Port house, watching over the vineyards.","Valle del Douro: la silhouette nera dell'uomo col mantello, simbolo di una celebre casa di Porto, che veglia sulle vigne."),
-("ee22c2e8-image.jpg","douro","Douro Valley: the view I photographed from a wine estate, with terraced vineyards on both banks.","Valle del Douro: il panorama che ho fotografato da una tenuta, con le vigne a terrazze sulle due rive."),
 
 ("da3fea1a-image.jpg","madeira","Madeira: my tasting tray in a wine lodge, four Madeiras to compare from the driest to the sweetest.","Madeira: il mio vassoio di degustazione in una cantina, quattro Madeira da confrontare dal più secco al più dolce."),
 ("1518947c-image.jpg","madeira","Madeira: casks of Boal and Terrantez that I photographed during the visit, ageing in front of the Atlantic.","Madeira: botti di Boal e Terrantez fotografate durante la visita, in invecchiamento davanti all'Atlantico."),
