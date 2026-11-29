@@ -62,7 +62,7 @@ T["en"] = dict(
  cta="Start studying free", cta2="How the app works", how="/how-it-works/",
  photos_note="All photos on this page were taken by the founder during her wine travels.",
  indep="The Wine Goat is independent and not affiliated with the Wine & Spirit Education Trust. The founder's qualifications are her own and do not imply endorsement by any school or organisation.",
- close="Close", photo_of="Photo",
+ close="Close", photo_of="Photo", prev="Previous photos", next="Next photos",
  about_link="Read the founder's story: why The Wine Goat exists",
 )
 T["it"] = dict(
@@ -127,6 +127,6 @@ T["it"] = dict(
  cta="Inizia a studiare gratis", cta2="Come funziona l'app", how="/it/come-funziona/",
  photos_note="Tutte le foto di questa pagina sono state scattate dalla fondatrice durante i suoi viaggi nel vino.",
  indep="The Wine Goat è indipendente e non è affiliato al Wine & Spirit Education Trust. Le qualifiche della fondatrice sono personali e non implicano l'approvazione di alcuna scuola o organizzazione.",
- close="Chiudi", photo_of="Foto",
+ close="Chiudi", photo_of="Foto", prev="Foto precedenti", next="Foto successive",
  about_link="Leggi la storia della fondatrice: perché esiste The Wine Goat",
 )
