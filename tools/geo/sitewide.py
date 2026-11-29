@@ -112,8 +112,21 @@ def footer(s, lang):
                 f = m.group(0)
                 f2 = re.sub(r'(<a class="fabout"[^>]*>[^<]*</a>)', lambda x: x.group(1) + ' · ' + b, f, count=1)
                 if f2 != f: s = s[:m.start()] + f2 + s[m.end():]
+    # founder story link, after the photo credits (only in languages whose founder page exists)
+    if lang in FOUNDER and os.path.exists(FOUNDER[lang][0].strip('/') + '/index.html'):
+        c = f'<a class="ffounder" href="{FOUNDER[lang][0]}">{FOUNDER[lang][1]}</a>'
+        for cls in ('foot', 'foot3'):
+            m = re.search(rf'<footer class="{cls}">.*?</footer>', s, re.S)
+            if m and 'class="ffounder"' not in m.group(0):
+                f = m.group(0)
+                anchor = 'fphotos' if 'class="fphotos"' in f else 'fabout'
+                f2 = re.sub(rf'(<a class="{anchor}"[^>]*>[^<]*</a>)', lambda x: x.group(1) + ' · ' + c, f, count=1)
+                if f2 != f: s = s[:m.start()] + f2 + s[m.end():]
     return verified(s, lang)
 
+
+# "Why The Wine Goat" founder page per language (add a language here once its page is published)
+FOUNDER = {'en': ('/why-the-wine-goat/', 'Why The Wine Goat'), 'it': ('/it/perche-the-wine-goat/', 'Perché The Wine Goat')}
 
 VERIF_CSS = ('<style id="twg-verif">.tverif{display:inline-flex;align-items:flex-start;gap:7px;margin:4px 0 16px;padding:5px 12px;'
              'border-radius:999px;background:#f5f8f2;border:1px solid rgba(47,93,58,.22);color:#3d4a3f;font-size:13.5px;line-height:1.4;max-width:100%;box-sizing:border-box}'
