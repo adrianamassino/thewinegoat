@@ -26,7 +26,7 @@ for f, g, c in P:
 
 # ---- extra text ----
 X = {"en": dict(
-  dogs=["My other great love is animals, and my dogs come with me almost everywhere. That is why you will see them in so many of these photos: waiting by a barrel, sniffing a tasting table, posing in front of a row of bottles. Wineries are usually happy to welcome them, and they have become part of every visit.",
+  dogs=["My other great passion is animals. My dogs come with me almost everywhere. That is why you will see them in so many of these photos: waiting by a barrel, sniffing a tasting table, posing in front of a row of bottles. Wineries are usually happy to welcome them, and they have become part of every visit.",
         "Nala, my bigger dog, came with me to the vineyards of California. Peppino, the small one, flew with me all the way to Mendoza. They have visited more wineries than many wine lovers.",
         "If you wonder why the mascot of this project is a goat, now you know: a good study companion should be curious, stubborn and happy to climb any slope."],
   ch={"italia": ("Italy, where it all began", ""), "paris": ("Paris", ""), "champagne": ("Champagne, and English sparkling", ""),
@@ -40,7 +40,7 @@ X = {"en": dict(
       "california": ("California, with Nala", ""), "argentina": ("Argentina, with Peppino", "")},
   diary="My wine travel diary", diary_p="Tap a photo to see it larger.", scroll="Read the story"),
  "it": dict(
-  dogs=["L'altro mio grande amore sono gli animali, e i miei cani vengono con me quasi ovunque. Per questo li vedrai in tante di queste foto: in attesa accanto a una botte, con il naso su un tavolo di degustazione, in posa davanti a una fila di bottiglie. Le cantine di solito li accolgono volentieri, e ormai fanno parte di ogni visita.",
+  dogs=["L'altra mia grande passione sono gli animali. I miei cani vengono con me quasi ovunque. Per questo li vedrai in tante di queste foto: in attesa accanto a una botte, con il naso su un tavolo di degustazione, in posa davanti a una fila di bottiglie. Le cantine di solito li accolgono volentieri, e ormai fanno parte di ogni visita.",
         "Nala, la più grande, è venuta con me tra le vigne della California. Peppino, il piccolo, ha volato con me fino a Mendoza. Hanno visitato più cantine di tanti appassionati di vino.",
         "Se ti chiedi perché la mascotte di questo progetto sia una capra, ora lo sai: un buon compagno di studio deve essere curioso, testardo e felice di arrampicarsi su qualsiasi pendio."],
   ch={"italia": ("Italia, dove tutto è cominciato", ""), "paris": ("Parigi", ""), "champagne": ("Champagne, e gli spumanti inglesi", ""),
@@ -241,7 +241,7 @@ def page(lang):
 <section class="fhero"><div class="in"><div><span class="kick">{e(L["kicker"])}</span><h1>{h1}</h1><p class="lede">{e(L["lede"])}</p><p class="sign">— {e(L["sign"])}</p>
 <div class="hacts"><a class="btn btn-primary" href="{L["app"]}">{e(L["cta"])}</a><a class="btn btn-out" href="#italia">{e(Z["scroll"])} ↓</a></div></div>
 <figure class="hpic"><div class="frame">{img(hero, lang, eager=True, sizes="(max-width:900px) 92vw, 560px")}</div>
-<span class="bub x1" aria-hidden="true"></span><span class="bub x2" aria-hidden="true"></span><span class="bub x3" aria-hidden="true"></span><span class="bub x4" aria-hidden="true"></span><figcaption>{e(hero[lang])}</figcaption></figure></div></section>
+<span class="bub x1" aria-hidden="true"></span><span class="bub x2" aria-hidden="true"></span><span class="bub x3" aria-hidden="true"></span><span class="bub x4" aria-hidden="true"></span></figure></div></section>
 <section class="facts" aria-label="{e(L["kicker"])}"><div class="in"><ul>{facts}</ul></div></section>
 <div class="story in">
 {block("01", S[0][0], S[0][1], "italia", lang, L)}

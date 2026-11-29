@@ -2,7 +2,7 @@
 C = [
 ("Paris","At sunset, facing the Eiffel Tower.","Parigi","Al tramonto, davanti alla Tour Eiffel."),
 ("Piedmont","Tasting at sunset in the hills.","Piemonte","Degustazione al tramonto tra le colline."),
-("Italy","A hill village, with a bottle of Sforzato di Valtellina.","Italia","Un borgo di collina, con una bottiglia di Sforzato di Valtellina."),
+("Piedmont","A hill village, with a bottle of Sforzato di Valtellina.","Piemonte","Un borgo di collina, con una bottiglia di Sforzato di Valtellina."),
 ("Paris","Facing the Opéra Garnier.","Parigi","Davanti all'Opéra Garnier."),
 ("Paris","Champagne above the rooftops.","Parigi","Champagne sopra i tetti."),
 ("Paris","A wine dinner.","Parigi","Una cena di degustazione."),
