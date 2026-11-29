@@ -48,7 +48,7 @@ C = [
 ('Sicily', "A Moor's head vase on a restaurant table.", 'Sicilia', 'Una testa di moro sul tavolo di un ristorante.'),
 ('Sicily', "Amaro dell'Etna, and an amaro from Calabria.", 'Sicilia', "Amaro dell'Etna, e un amaro calabrese."),
 ('Bulgaria', 'A winery among its vineyards.', 'Bulgaria', 'Una cantina tra le sue vigne.'),
-('Melnik, Bulgaria', 'Wines from local grapes.', 'Melnik, Bulgaria', 'Vini da uve locali.'),
+('Melnik', 'Wines from local grapes.', 'Melnik', 'Vini da uve locali.'),
 ('Bulgaria', 'The family of Melnik grape varieties.', 'Bulgaria', 'La famiglia dei vitigni di Melnik.'),
 ('Melnik', 'A family tasting stall.', 'Melnik', 'Un banco di degustazione di famiglia.'),
 ('Bulgaria', 'Along the wine route.', 'Bulgaria', 'Lungo la strada del vino.'),

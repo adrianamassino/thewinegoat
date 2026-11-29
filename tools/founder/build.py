@@ -70,19 +70,37 @@ def img(m, lang, eager=False, sizes="(max-width:700px) 46vw, 300px"):
     return (f'<img src="/img/founder/{m["file"]}-s.webp" srcset="/img/founder/{m["file"]}-s.webp {w2}w, /img/founder/{m["file"]}.webp {w1}w" '
             f'sizes="{sizes}" width="{w2}" height="{h2}" alt="{e(m[lang])}" {load}>')
 
-def gal(g, lang, L):
-    """One block per place: a justified photo wall (rows of equal height, nothing cropped) and one caption line under it."""
+def rows_of(items, target):
+    """Split photos into rows whose summed aspect ratios are as even as possible (every row fills the width exactly)."""
+    ars = [m["w"] / m["h"] for m in items]; n = len(ars); tot = sum(ars)
+    k = max(1, min(n, round(tot / target + 0.25)))
+    INF = 1e9; best = [[INF] * (k + 1) for _ in range(n + 1)]; cut = [[0] * (k + 1) for _ in range(n + 1)]; best[0][0] = 0
+    pre = [0]
+    for a in ars: pre.append(pre[-1] + a)
+    for i in range(1, n + 1):
+        for j in range(1, min(i, k) + 1):
+            for c in range(j - 1, i):
+                v = max(best[c][j - 1], abs((pre[i] - pre[c]) - tot / k))
+                if v < best[i][j]: best[i][j] = v; cut[i][j] = c
+    out = []; i = n; j = k
+    while j > 0:
+        c = cut[i][j]; out.append(items[c:i]); i = c; j -= 1
+    return out[::-1]
+
+def gal(g, lang, L, side=False):
+    """One block per place: a justified photo wall (every row fills the width, nothing cropped) and one caption line under it."""
     items = BY[g]; places = []
     for m in items:
         if m["pl"][lang] not in places: places.append(m["pl"][lang])
-    tiles = "".join(f'<button type="button" class="zoom" style="--ar:{m["w"] / m["h"]:.3f}" data-full="/img/founder/{m["file"]}.webp" data-cap="{e(m[lang])}" aria-label="{e(L["photo_of"] + ": " + m[lang])}">{img(m, lang)}</button>' for m in items)
-    return f'<figure class="wall2 n{min(len(items), 4)}"><div class="rowz">{tiles}</div><figcaption>{e(" · ".join(places))}</figcaption></figure>'
+    tile = lambda m: f'<button type="button" class="zoom" style="--ar:{m["w"] / m["h"]:.3f}" data-full="/img/founder/{m["file"]}.webp" data-cap="{e(m[lang])}" aria-label="{e(L["photo_of"] + ": " + m[lang])}">{img(m, lang)}</button>'
+    rows = "".join('<div class="rowz">' + "".join(tile(m) for m in r) + '</div>' for r in rows_of(items, 2.3 if side else 3.6))
+    return f'<figure class="wall2 n{min(len(items), 4)}">{rows}<figcaption>{e(" · ".join(places))}</figcaption></figure>'
 
 def block(num, h, ps, g, lang, L, extra="", rev=False, h_tag="h2"):
     n = len(BY[g]); side = n <= 3
     head = f'<span class="num" aria-hidden="true">{num}</span>' if num else '<span class="rule" aria-hidden="true"></span>'
     txt = f'<div class="blk-t">{head}<{h_tag}>{e(h)}</{h_tag}>' + "".join(f"<p>{e(p)}</p>" for p in ps if p) + extra + '</div>'
-    return f'<section class="blk {"side" if side else "full"}{" rev" if rev and side else ""}" id="{g}">{txt}{gal(g, lang, L)}</section>'
+    return f'<section class="blk {"side" if side else "full"}{" rev" if rev and side else ""}" id="{g}">{txt}{gal(g, lang, L, side)}</section>'
 
 def solo(num, h, ps, extra="", sid=""):
     return (f'<section class="blk solo" id="{sid}"><div class="blk-t"><span class="num" aria-hidden="true">{num}</span><h2>{e(h)}</h2>'
@@ -228,6 +246,13 @@ CSS = r"""<style id="founder-css">
 .wall2.n1 .rowz{max-width:420px;margin:0 auto}.wall2.n1 .rowz:after,.wall2.n2 .rowz:after,.wall2.n3 .rowz:after{display:none}
 .wall2 figcaption{margin-top:12px;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);font-weight:600}
 @media (max-width:900px){.blk,.blk.side,.blk.side.rev{display:block;padding:52px 0}.blk .blk-t{margin:0 0 24px}.wall2,.blk.side .wall2{--h:150px}.rowz{gap:5px}}
+
+.wall2{display:flex;flex-direction:column;gap:8px}
+.rowz{flex-wrap:nowrap;border-radius:0;overflow:visible}.rowz:after{display:none}
+.rowz .zoom{flex:calc(var(--ar)*100) 1 0;border-radius:6px;overflow:hidden}
+.wall2.n1 .rowz{max-width:440px;margin:0 auto;width:100%}
+.wall2 figcaption{margin-top:6px}
+@media (max-width:700px){.wall2{gap:5px}.rowz{flex-wrap:wrap}.rowz .zoom{flex:calc(var(--ar)*100) 1 calc(var(--ar)*130px)}}
 </style>"""
 
 FIZZ_HERO = '<span class="fizz" aria-hidden="true"><i style="left:21%;width:14px;height:14px;animation-duration:15s;animation-delay:-20s;--sw:-18px"></i><i style="left:70%;width:8px;height:8px;animation-duration:10s;animation-delay:-11s;--sw:-18px"></i><i style="left:6%;width:10px;height:10px;animation-duration:10s;animation-delay:-13s;--sw:18px"></i><i style="left:32%;width:8px;height:8px;animation-duration:10s;animation-delay:-17s;--sw:18px"></i><i style="left:74%;width:6px;height:6px;animation-duration:10s;animation-delay:-7s;--sw:-18px"></i><i style="left:8%;width:18px;height:18px;animation-duration:12s;animation-delay:-1s;--sw:-10px"></i><i style="left:55%;width:12px;height:12px;animation-duration:11s;animation-delay:-17s;--sw:-18px"></i><i style="left:73%;width:12px;height:12px;animation-duration:19s;animation-delay:-5s;--sw:-18px"></i><i style="left:49%;width:10px;height:10px;animation-duration:10s;animation-delay:-17s;--sw:-18px"></i><i style="left:81%;width:6px;height:6px;animation-duration:12s;animation-delay:-15s;--sw:18px"></i><i style="left:61%;width:14px;height:14px;animation-duration:18s;animation-delay:-14s;--sw:10px"></i><i style="left:33%;width:12px;height:12px;animation-duration:11s;animation-delay:-7s;--sw:-18px"></i><i style="left:69%;width:12px;height:12px;animation-duration:16s;animation-delay:-10s;--sw:18px"></i><i style="left:79%;width:12px;height:12px;animation-duration:10s;animation-delay:-3s;--sw:18px"></i><i style="left:45%;width:8px;height:8px;animation-duration:11s;animation-delay:-15s;--sw:18px"></i><i style="left:87%;width:6px;height:6px;animation-duration:10s;animation-delay:-17s;--sw:10px"></i><i style="left:90%;width:14px;height:14px;animation-duration:14s;animation-delay:-19s;--sw:18px"></i><i style="left:10%;width:24px;height:24px;animation-duration:10s;animation-delay:-8s;--sw:18px"></i><i style="left:9%;width:8px;height:8px;animation-duration:20s;animation-delay:-9s;--sw:18px"></i><i style="left:93%;width:12px;height:12px;animation-duration:15s;animation-delay:-11s;--sw:-18px"></i><i style="left:47%;width:24px;height:24px;animation-duration:11s;animation-delay:-19s;--sw:-18px"></i><i style="left:9%;width:24px;height:24px;animation-duration:12s;animation-delay:-9s;--sw:-10px"></i></span>'
