@@ -6,20 +6,23 @@ from PIL import Image, ImageOps
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from content import T
 from manifest3 import P
+from captions import C
+assert len(C) == len(P)
+P = [(f, g, c) for (f, g, _, _), c in zip(P, C)]
 SITE = "https://thewinegoat.com"; A = "/mnt/user-data/attachments/3f268032-b4c3-5225-a7f8-c79dc4579a8b/"
 e = lambda s: html.escape(s, quote=True)
 
 # ---- photos (EXIF stripped) ----
 shutil.rmtree("img/founder", ignore_errors=True); os.makedirs("img/founder")
 BY = collections.OrderedDict(); cnt = collections.Counter()
-for f, g, en, it in P:
+for f, g, c in P:
     cnt[g] += 1; name = f"{g}-{cnt[g]:02d}"
     im = ImageOps.exif_transpose(Image.open(A + f)).convert("RGB")
     for w, suf in ((1400, ""), (640, "-s")):
         x = im.copy(); x.thumbnail((w, w)); x.save(f"img/founder/{name}{suf}.webp", "WEBP", quality=76, method=6)
     if g == "hero":
         W, H = im.size; im.crop((0, int(H * .30), W, int(H * .30) + int(W * 630 / 1200))).resize((1200, 630)).save("img/founder/og-founder.jpg", quality=82)
-    BY.setdefault(g, []).append(dict(file=name, en=en, it=it, w=im.width, h=im.height))
+    BY.setdefault(g, []).append(dict(file=name, en=f'{c[0]}. {c[1]}', it=f'{c[2]}. {c[3]}', pl=dict(en=c[0], it=c[2]), tx=dict(en=c[1], it=c[3]), w=im.width, h=im.height))
 
 # ---- extra text ----
 X = {"en": dict(
@@ -60,33 +63,26 @@ def img(m, lang, eager=False, sizes="(max-width:700px) 46vw, 300px"):
     return (f'<img src="/img/founder/{m["file"]}-s.webp" srcset="/img/founder/{m["file"]}-s.webp {w2}w, /img/founder/{m["file"]}.webp {w1}w" '
             f'sizes="{sizes}" width="{w2}" height="{h2}" alt="{e(m[lang])}" {load}>')
 
-def order(items, cols):
-    """Distribute photos so the columns end at about the same height (CSS columns fill top to bottom)."""
-    hs = [0.0] * cols; buckets = [[] for _ in range(cols)]
-    for m in items:
-        i = hs.index(min(hs)); buckets[i].append(m); hs[i] += m["h"] / m["w"] + .42
-    return buckets
+def fig(m, lang, L, sizes="(max-width:700px) 46vw, 320px"):
+    return (f'<figure class="ph2"><button type="button" class="zoom" data-full="/img/founder/{m["file"]}.webp" data-cap="{e(m[lang])}" aria-label="{e(L["photo_of"] + ": " + m[lang])}">'
+            f'{img(m, lang, sizes=sizes)}</button><figcaption><b>{e(m["pl"][lang])}</b><span>{e(m["tx"][lang])}</span></figcaption></figure>')
 
-def wall(g, lang, L, cols=None):
-    items = BY[g]; n = len(items)
-    cols = cols or (1 if n == 1 else 2 if n <= 4 else 3)
-    out = [f'<div class="wall c{cols}">']
-    k = 0
-    for b in order(items, cols):
-        out.append('<div class="wcol">')
-        for m in b:
-            shape = ("arch", "soft", "leaf", "soft")[k % 4]; k += 1
-            out.append(f'<figure class="shot2 {shape}"><button type="button" class="zoom" data-full="/img/founder/{m["file"]}.webp" data-cap="{e(m[lang])}" aria-label="{e(L["photo_of"] + ": " + m[lang])}">'
-                       f'{img(m, lang)}</button>{"<span class=bub aria-hidden=true></span>" if k % 3 == 1 else ""}<figcaption>{e(m[lang])}</figcaption></figure>')
-        out.append('</div>')
-    out.append('</div>')
-    return "".join(out)
+def split(n):
+    if n <= 3: return n, 0
+    for lead in (2, 3, 1):
+        r = n - lead
+        if r % 4 == 0: return lead, 4
+        if r % 3 == 0: return lead, 3
+    return 2, 3
 
 def block(num, h, ps, g, lang, L, extra="", rev=False, h_tag="h2"):
-    title, _ = X[lang]["ch"][g]
-    head = f'<span class="num" aria-hidden="true">{num}</span>' if num else '<span class="fpin" aria-hidden="true"></span>'
-    return (f'<section class="blk{" rev" if rev else ""}" id="{g}"><div class="blk-t">{head}<{h_tag}>{e(h)}</{h_tag}>'
-            + "".join(f"<p>{e(p)}</p>" for p in ps) + extra + f'</div><div class="blk-p">' + (f'<p class="place"><span class="fpin" aria-hidden="true"></span>{e(title)}</p>' if num else '') + f'{wall(g, lang, L)}</div></section>')
+    items = BY[g]; lead, cols = split(len(items))
+    head = f'<span class="num" aria-hidden="true">{num}</span>' if num else '<span class="rule" aria-hidden="true"></span>'
+    out = (f'<section class="blk{" rev" if rev else ""}" id="{g}"><div class="blk-t">{head}<{h_tag}>{e(h)}</{h_tag}>'
+           + "".join(f"<p>{e(p)}</p>" for p in ps if p) + extra + f'</div><div class="lead l{lead}">'
+           + "".join(fig(m, lang, L, "(max-width:900px) 92vw, 520px" if k == 0 else "(max-width:700px) 46vw, 320px") for k, m in enumerate(items[:lead])) + '</div>')
+    if cols: out += f'<div class="strip s{cols}">' + "".join(fig(m, lang, L) for m in items[lead:]) + '</div>'
+    return out + '</section>'
 
 def solo(num, h, ps, extra="", sid=""):
     return (f'<section class="blk solo" id="{sid}"><div class="blk-t"><span class="num" aria-hidden="true">{num}</span><h2>{e(h)}</h2>'
@@ -183,6 +179,27 @@ CSS = r"""<style id="founder-css">
 @media (max-width:560px){.fdr .in{padding:0 16px}.wall.c3{grid-template-columns:repeat(2,minmax(0,1fr))}.wall.c3 .wcol:nth-child(3){grid-column:1/-1;flex-direction:row;flex-wrap:wrap;gap:16px}.wall.c3 .wcol:nth-child(3) .shot2{flex:1 1 44%}
  .wall{gap:14px}.wcol{gap:18px}.wall.c2 .wcol:nth-child(2),.wall.c3 .wcol:nth-child(2){margin-top:28px}.shot2 figcaption{font-size:13.5px}.sch{grid-template-columns:1fr}.fend{padding:36px 22px;border-radius:28px}.hpic .x3{right:-20px}.hpic .x1{left:-14px}}
 @media (prefers-reduced-motion:reduce){.hpic>.bub{animation:none}.zoom img{transition:none}}
+.blk{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:40px 72px;align-items:center;padding:88px 0;border-bottom:0}
+.blk.rev{grid-template-columns:minmax(0,6fr) minmax(0,5fr)}.blk.rev .lead{order:1}.blk.rev .blk-t{order:2}.blk.rev .strip{order:3}
+.blk-t{position:static}.blk.solo{padding:72px 0}
+.rule{display:block;width:44px;height:2px;background:var(--gold);margin-bottom:6px}
+.lead{display:grid;gap:22px;align-items:start}
+.lead.l1{grid-template-columns:minmax(0,440px);justify-content:center}
+.lead.l2{grid-template-columns:1fr 1fr}.lead.l2 .ph2:nth-child(2){margin-top:72px}
+.lead.l3{grid-template-columns:3fr 2fr}.lead.l3 .ph2:first-child{grid-row:span 2}
+.lead.l3 .ph2:not(:first-child) img{aspect-ratio:1}
+.strip{grid-column:1/-1;display:grid;gap:22px}.strip.s3{grid-template-columns:repeat(3,1fr)}.strip.s4{grid-template-columns:repeat(4,1fr)}
+.ph2{margin:0}
+.zoom{border-radius:4px;outline:0;box-shadow:none;background:#efe6dc}
+.ph2 img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+.ph2 figcaption{margin:10px 0 0;font-size:14px;line-height:1.45;color:var(--mut)}
+.ph2 figcaption b{display:block;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--wine);font-weight:700;margin-bottom:2px}
+.diary{background:none;padding:40px 0 0;border-top:1px solid #eadfd4}
+.diary-h{margin-top:40px}
+.hpic .x1,.hpic .x4{display:none}
+.hpic figcaption{font-size:13px;letter-spacing:.04em}
+@media (max-width:900px){.blk,.blk.rev{grid-template-columns:1fr;gap:28px;padding:56px 0}.blk.rev .blk-t{order:0}.blk.rev .lead{order:1}.lead.l2 .ph2:nth-child(2){margin-top:40px}}
+@media (max-width:560px){.strip.s3,.strip.s4{grid-template-columns:1fr 1fr;gap:16px}.lead{gap:16px}}
 </style>"""
 
 JS = r"""<script>(function(){var d=document.getElementById('lb');if(!d||!d.showModal)return;var im=d.querySelector('img'),cp=d.querySelector('p');
