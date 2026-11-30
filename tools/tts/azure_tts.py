@@ -14,8 +14,12 @@ Secrets: AZURE_SPEECH_KEY, AZURE_SPEECH_REGION (for example "westeurope"). Witho
 import datetime, glob, hashlib, html, json, os, sys, urllib.request, urllib.error
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-KEY = os.environ.get("AZURE_SPEECH_KEY", "").strip()
-REGION = os.environ.get("AZURE_SPEECH_REGION", "").strip().lower().replace(" ", "")
+KEY = "".join(os.environ.get("AZURE_SPEECH_KEY", "").split())
+import re
+_raw_region = os.environ.get("AZURE_SPEECH_REGION", "")
+REGION = re.sub(r"[^a-z0-9]", "", _raw_region.strip().lower())
+if not re.fullmatch(r"[a-z0-9]{4,30}", REGION):   # the region is not a secret: fall back to where the resource was created
+    print(f"AZURE_SPEECH_REGION looks wrong (length {len(_raw_region)}), using northeurope"); REGION = "northeurope"
 FMT = "audio-48khz-192kbitrate-mono-mp3"
 MONTHLY_CAP = int(os.environ.get("TTS_MONTHLY_CAP", "450000"))   # our own stop, below Azure's free monthly allowance
 USAGE = os.path.join(ROOT, "out", "usage.json")                  # characters sent to Azure, per calendar month (UTC)
@@ -54,6 +58,7 @@ def main():
             for ln in lines:
                 jobs.append((rid, v, ln.get("id", ""), ln["text"], r.get("rate", "0%"), r.get("style")))
     chars = sum(len(j[3]) for j in jobs)
+    print(f"key length {len(KEY)}, region length {len(REGION)}")
     print(f"{len(files)} request file(s), {len(jobs)} recording(s), {chars} characters in all")
     if problems: sys.exit(1)
     if not KEY or not REGION:
