@@ -1,7 +1,10 @@
 {
   "lang": "ja",
   "voices": [
-    "g2p:jf_alpha:ja"
+    "azure:ja-JP-NanamiNeural",
+    "azure:ja-JP-KeitaNeural",
+    "azure:ja-JP-MayuNeural",
+    "azure:ja-JP-NaokiNeural"
   ],
   "speed": 1.0,
   "respell": {

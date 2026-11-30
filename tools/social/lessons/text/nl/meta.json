@@ -1,7 +1,9 @@
 {
   "lang": "nl",
   "voices": [
-    "piper:vits-piper-nl_NL-pim-medium"
+    "azure:nl-NL-FennaNeural",
+    "azure:nl-NL-MaartenNeural",
+    "azure:nl-NL-ColetteNeural"
   ],
   "speed": 1.0,
   "respell": {

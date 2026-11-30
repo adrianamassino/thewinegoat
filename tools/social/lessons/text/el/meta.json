@@ -1,7 +1,8 @@
 {
   "lang": "el",
   "voices": [
-    "piper:vits-piper-el_GR-rapunzelina-low"
+    "azure:el-GR-AthinaNeural",
+    "azure:el-GR-NestorasNeural"
   ],
   "speed": 1.0,
   "respell": {

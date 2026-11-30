@@ -1,7 +1,10 @@
 {
   "lang": "fr",
   "voices": [
-    "ff_siwis"
+    "azure:fr-FR-DeniseNeural",
+    "azure:fr-FR-HenriNeural",
+    "azure:fr-FR-VivienneMultilingualNeural",
+    "azure:fr-FR-RemyMultilingualNeural"
   ],
   "speed": 1.05,
   "respell": {

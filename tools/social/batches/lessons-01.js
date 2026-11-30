@@ -22,6 +22,9 @@ module.exports = function lessons(lang) {
   const metaFile = path.join(TEXT, lang, 'meta.json');
   if (!fs.existsSync(metaFile)) throw new Error(`no ${metaFile}: see tools/social/LOCALIZE.md`);
   const meta = JSON.parse(fs.readFileSync(metaFile, 'utf8'));
+  // every language except English: Azure voices (tools/tts/defaults.json unless meta.json names its own azure: voices)
+  if (lang !== 'en' && !(meta.voices || []).length) meta.voices = JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'tts', 'defaults.json'), 'utf8'))[lang];
+  if (!meta.voices || !meta.voices.length) throw new Error(`no voices for ${lang}: add them to tools/tts/defaults.json`);
   const U = lang === 'en' ? null : require('../i18n/ui')(lang);
   const pick = (process.argv.find((a) => a.startsWith('--reels=')) || '').slice(8).split(',').filter(Boolean);
   const reels = LESSONS.map((id, i) => {

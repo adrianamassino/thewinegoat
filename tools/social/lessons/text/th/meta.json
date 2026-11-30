@@ -1,7 +1,9 @@
 {
   "lang": "th",
   "voices": [
-    "piper:vits-mms-tha"
+    "azure:th-TH-PremwadeeNeural",
+    "azure:th-TH-NiwatNeural",
+    "azure:th-TH-AcharaNeural"
   ],
   "speed": 1.0,
   "respell": {

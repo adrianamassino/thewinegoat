@@ -1,7 +1,8 @@
 {
   "lang": "tr",
   "voices": [
-    "piper:vits-piper-tr_TR-fahrettin-medium"
+    "azure:tr-TR-EmelNeural",
+    "azure:tr-TR-AhmetNeural"
   ],
   "speed": 1.0,
   "respell": {

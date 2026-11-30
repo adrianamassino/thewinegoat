@@ -15,7 +15,14 @@
       voice level. Gives the music a gentle presence dip (2-5 kHz) so words stay clear, sums, normalises the mix to
       target_lufs and applies a 4x-oversampled true-peak limiter at tp dBTP. Prints a JSON report.
 
-Voices: one string per reel, three forms:
+Voices: one string per reel. EVERY LANGUAGE EXCEPT ENGLISH uses the Azure form (owner's decision, Dec 2026: the
+local voices sounded mechanical); the local engines below stay for English only:
+  azure:<voice>[:<rate>]                  Microsoft Azure neural voice, e.g. azure:it-IT-IsabellaNeural or azure:fr-FR-HenriNeural:+5%.
+                                          Recorded on GitHub Actions (tools/tts/azure_tts.py; the key never leaves GitHub) and kept in
+                                          the repo (tools/tts/out/clips/). When a sentence is not recorded yet, synth writes
+                                          tools/tts/requests/<request>.json, says so and exits with code 3: commit and push that
+                                          file, wait for the commit "Voices: new recordings", pull, run again. Default voices per
+                                          language: tools/tts/defaults.json. "speed" is ignored (use the rate in the voice string).
   bf_emma / af_heart / bm_george ...      Kokoro voice; language from the prefix (a=en-us, b=en-gb, e=es, f=fr-fr, i=it,
                                           p=pt-br, j=ja, z=cmn/zh, h=hi)
   kokoro:<voice>:<lang>                   Kokoro with an explicit espeak language code (e.g. kokoro:ff_siwis:fr-fr)
@@ -38,6 +45,9 @@ import numpy as np
 import soundfile as sf
 from scipy.signal import butter, lfilter, resample_poly, bilinear
 
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'tts'))
+import clips as AZ  # repo-backed store of the Azure recordings (tools/tts/clips.py)
+
 SR = 44100
 TTS_DIR = os.environ.get('TWG_TTS_DIR', '/home/claude/tts-models')
 CACHE = os.path.join(tempfile.gettempdir(), 'twg-tts-cache')
@@ -47,6 +57,9 @@ KOKORO_LANG = {'a': 'en-us', 'b': 'en-gb', 'e': 'es', 'f': 'fr-fr', 'i': 'it', '
 
 def parse_voice(v):
     """-> (engine, name, lang_or_speaker)"""
+    if v.startswith('azure:'):
+        name, rate = AZ.parse_voice(v)
+        return 'azure', name, rate
     if v.startswith('piper:'):
         parts = v.split(':')
         return 'piper', parts[1], int(parts[2]) if len(parts) > 2 else 0
@@ -151,17 +164,35 @@ def tts(spoken, voice, speed):
 def synth(jobs_path, out_path):
     jobs = json.load(open(jobs_path))
     os.makedirs(CACHE, exist_ok=True)
-    res, todo = {}, []
+    res, todo, az = {}, [], []
     for j in jobs:
         v = j.get('voice', 'bf_emma')
         eng, name, extra = parse_voice(v)
         lang = extra if eng in ('kokoro', 'g2p') else name
         spoken = j.get('spoken') or say(j['text'], lang, j.get('respell'))
+        if eng == 'azure':  # recorded elsewhere, kept in the repo: convert the mp3 once, same trim as the local voices
+            text, frag = AZ.spoken(spoken)
+            az.append({'voice': name, 'text': text, 'ssml': frag, 'rate': extra})
+            mp3 = AZ.find(name, text, extra, None, frag)
+            wav = os.path.join(CACHE, f'az-{name}-{AZ.clip_id(name, text, extra, None, frag)}.wav')
+            res[j['id']] = {'wav': wav, 'spoken': spoken}
+            if mp3 and not os.path.exists(wav):
+                tmp = wav + '.tmp.wav'
+                AZ.to_wav(mp3, tmp, SR)
+                a, sr = sf.read(tmp, dtype='float32'); os.remove(tmp)
+                sf.write(wav, trim(a, sr), sr)
+            continue
         h = hashlib.sha1(f"{spoken}|{v}|{j.get('speed', 1.05)}".encode()).hexdigest()[:16]
         wav = os.path.join(CACHE, h + '.wav')
         res[j['id']] = {'wav': wav, 'spoken': spoken}
         if not os.path.exists(wav):
             todo.append((j, spoken, v, wav))
+    if az:
+        rid = os.environ.get('TWG_TTS_REQUEST') or 'social-' + hashlib.sha1(json.dumps(az, sort_keys=True).encode()).hexdigest()[:10]
+        missing, chars = AZ.ask(rid, az, note=os.environ.get('TWG_TTS_NOTE', ''))
+        if missing:
+            sys.stderr.write(AZ.pending_message(rid, missing, chars))
+            sys.exit(3)
     for j, spoken, v, wav in todo:
         a, sr = tts(spoken, v, j.get('speed', 1.05))
         sf.write(wav, trim(a, sr), sr)

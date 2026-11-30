@@ -1,0 +1,19 @@
+{
+ "_": "Azure voices per language for every voice-over except English (owner's decision, Dec 2026). Videos of one language rotate through the list: video i uses voice i modulo the list length. English keeps Kokoro (bf_emma, af_heart, bm_george). Voice string: azure:<voice>[:<rate like +5%>]. Pick others from tools/tts/out/voices.json (standard Neural and MultilingualNeural voices only: the HD and preview voices, with a colon in the name, are not on the free tier).",
+ "it": ["azure:it-IT-IsabellaNeural", "azure:it-IT-GiuseppeMultilingualNeural", "azure:it-IT-ElsaNeural", "azure:it-IT-DiegoNeural"],
+ "fr": ["azure:fr-FR-DeniseNeural", "azure:fr-FR-HenriNeural", "azure:fr-FR-VivienneMultilingualNeural", "azure:fr-FR-RemyMultilingualNeural"],
+ "es": ["azure:es-ES-ElviraNeural", "azure:es-ES-AlvaroNeural", "azure:es-ES-XimenaNeural", "azure:es-ES-TristanMultilingualNeural"],
+ "es-ar": ["azure:es-AR-ElenaNeural", "azure:es-AR-TomasNeural"],
+ "de": ["azure:de-DE-KatjaNeural", "azure:de-DE-ConradNeural", "azure:de-DE-SeraphinaMultilingualNeural", "azure:de-DE-FlorianMultilingualNeural"],
+ "pt": ["azure:pt-PT-RaquelNeural", "azure:pt-PT-DuarteNeural", "azure:pt-PT-FernandaNeural"],
+ "pt-br": ["azure:pt-BR-FranciscaNeural", "azure:pt-BR-AntonioNeural", "azure:pt-BR-ThalitaMultilingualNeural", "azure:pt-BR-MacerioMultilingualNeural"],
+ "nl": ["azure:nl-NL-FennaNeural", "azure:nl-NL-MaartenNeural", "azure:nl-NL-ColetteNeural"],
+ "pl": ["azure:pl-PL-ZofiaNeural", "azure:pl-PL-MarekNeural", "azure:pl-PL-AgnieszkaNeural"],
+ "ru": ["azure:ru-RU-SvetlanaNeural", "azure:ru-RU-DmitryNeural", "azure:ru-RU-DariyaNeural"],
+ "el": ["azure:el-GR-AthinaNeural", "azure:el-GR-NestorasNeural"],
+ "tr": ["azure:tr-TR-EmelNeural", "azure:tr-TR-AhmetNeural"],
+ "ja": ["azure:ja-JP-NanamiNeural", "azure:ja-JP-KeitaNeural", "azure:ja-JP-MayuNeural", "azure:ja-JP-NaokiNeural"],
+ "ko": ["azure:ko-KR-SunHiNeural", "azure:ko-KR-InJoonNeural", "azure:ko-KR-JiMinNeural", "azure:ko-KR-HyunsuMultilingualNeural"],
+ "zh-hant": ["azure:zh-TW-HsiaoChenNeural", "azure:zh-TW-YunJheNeural", "azure:zh-TW-HsiaoYuNeural"],
+ "th": ["azure:th-TH-PremwadeeNeural", "azure:th-TH-NiwatNeural", "azure:th-TH-AcharaNeural"]
+}

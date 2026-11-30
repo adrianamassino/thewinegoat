@@ -1,8 +1,10 @@
 {
   "lang": "es",
   "voices": [
-    "ef_dora",
-    "em_alex"
+    "azure:es-ES-ElviraNeural",
+    "azure:es-ES-AlvaroNeural",
+    "azure:es-ES-XimenaNeural",
+    "azure:es-ES-TristanMultilingualNeural"
   ],
   "speed": 1.05,
   "respell": {

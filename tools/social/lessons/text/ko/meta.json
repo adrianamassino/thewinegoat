@@ -1,7 +1,10 @@
 {
   "lang": "ko",
   "voices": [
-    "piper:vits-mimic3-ko_KO-kss_low"
+    "azure:ko-KR-SunHiNeural",
+    "azure:ko-KR-InJoonNeural",
+    "azure:ko-KR-JiMinNeural",
+    "azure:ko-KR-HyunsuMultilingualNeural"
   ],
   "speed": 1.0,
   "respell": {

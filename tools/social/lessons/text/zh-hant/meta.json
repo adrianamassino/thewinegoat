@@ -1,7 +1,9 @@
 {
   "lang": "zh-hant",
   "voices": [
-    "g2p:zf_xiaoxiao:zh"
+    "azure:zh-TW-HsiaoChenNeural",
+    "azure:zh-TW-YunJheNeural",
+    "azure:zh-TW-HsiaoYuNeural"
   ],
   "speed": 1.0,
   "respell": {

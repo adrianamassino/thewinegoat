@@ -1,7 +1,9 @@
 {
   "lang": "pt",
   "voices": [
-    "piper:vits-piper-pt_PT-tugao-medium"
+    "azure:pt-PT-RaquelNeural",
+    "azure:pt-PT-DuarteNeural",
+    "azure:pt-PT-FernandaNeural"
   ],
   "speed": 1.0,
   "respell": {

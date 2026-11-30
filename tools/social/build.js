@@ -11,6 +11,8 @@
  * - Output goes to the batch's `out` folder (e.g. social/instagram/batch-01/).
  * - Needs Playwright (Chromium) and ffmpeg (/usr/local/bin/ffmpeg or on PATH).
  * - --reels=id1,id2 rebuilds only those reels.
+ * - --voices-only: only check that every sentence of the batch is recorded (Azure voices, all languages but English);
+ *   when some are missing it writes tools/tts/requests/social-<batch>-<lang>.json and stops with exit code 3.
  * - --lang=it (it, fr, de, ru, pl, es, es-ar, pt-br, nl) builds the localised batch: UI strings and fonts from
  *   tools/social/i18n/ui.js, content from tools/social/i18n/<batch>.js + i18n/<lang>/<batch>.js, output in
  *   social/instagram/<lang>/<batch>/ (voiceover: tools/social/i18n/voice.py, see tools/social/i18n/README.md).
@@ -149,20 +151,42 @@ async function buildStories(browser) {
 
 
 const DEFAULT_VOICE = process.env.TWG_VOICE || batch.voice || 'bf_emma';
-const voiceOf = (reel) => reel.voice || DEFAULT_VOICE;
+// Owner's decision (Dec 2026): every language except English is voiced with Azure neural voices (azure:<voice>,
+// tools/tts). The local engines (Kokoro, Piper, MMS) are for English only: a non-English reel with one is refused.
+const voiceOf = (reel) => {
+  const v = reel.voice || DEFAULT_VOICE;
+  const lang = reel.lang || batch.lang || LANG || 'en';
+  if (lang !== 'en' && !String(v).startsWith('azure:')) throw new Error(`${reel.id}: voice "${v}" is not allowed for ${lang}: use an Azure voice (azure:<voice>, see tools/tts/defaults.json and tools/social/LOCALIZE.md)`);
+  if (lang === 'en' && String(v).startsWith('azure:')) throw new Error(`${reel.id}: English keeps the Kokoro voices (bf_emma, af_heart, bm_george), not Azure`);
+  return v;
+};
 // sentence split shared with batches/lessons-*.js: after . ! ? … followed by a space, or after 。！？ (CJK)
 const splitSentences = (t) => String(t).replace(/\s+/g, ' ').trim().split(/(?<=[.!?…])\s+|(?<=[。！？])\s*/).filter(Boolean);
 const report = {}; // per reel: style, voice, duration, size, mix numbers
+const voiceJobs = (reel) => { const voice = voiceOf(reel); const jobs = [];
+  reel.scenes.forEach((s, i) => splitSentences(s.vo || '').forEach((t, j) => jobs.push({ id: `${reel.id}/${i}.${j}`, text: t, voice, speed: reel.speed || batch.speed || 1.08, respell: reel.respell || {} })));
+  return jobs; };
+const REQUEST_ID = `social-${batch.id}${LANG && LANG !== 'en' ? '-' + LANG : ''}`;
+const synthEnv = { ...process.env, TWG_TTS_REQUEST: REQUEST_ID, TWG_TTS_NOTE: `tools/social/build.js ${batchName}${LANG ? ' --lang=' + LANG : ''}` };
+// Azure voices are recorded on GitHub, not here: ask for every sentence of the batch in ONE request before any rendering.
+// If some are not recorded yet, lib/voice.py writes tools/tts/requests/<REQUEST_ID>.json, explains and we stop (exit 3).
+function prefetchVoices() {
+  const jobs = batch.reels.flatMap(voiceJobs);
+  if (!jobs.some((j) => String(j.voice).startsWith('azure:'))) return;
+  const jf = path.join(TMP, 'all-jobs.json'), of = path.join(TMP, 'all-vo.json');
+  fs.writeFileSync(jf, JSON.stringify(jobs));
+  const r = require('child_process').spawnSync('python3', [path.join(__dirname, 'lib', 'voice.py'), 'synth', jf, of], { stdio: ['ignore', 'ignore', 'inherit'], env: synthEnv });
+  if (r.status !== 0) { fs.rmSync(TMP, { recursive: true, force: true }); process.exit(r.status || 1); }
+  console.log(`voices: ${jobs.length} sentence(s) ready (${[...new Set(batch.reels.map(voiceOf))].join(', ')})`);
+}
 
 // Voiceover plan: synthesise every sentence (cached), then time the scenes to the voice.
 function planVoice(reel) {
   if (reel._planned) return;
-  const voice = voiceOf(reel);
-  const jobs = [];
-  reel.scenes.forEach((s, i) => splitSentences(s.vo || '').forEach((t, j) => jobs.push({ id: `${i}.${j}`, text: t, voice, speed: reel.speed || batch.speed || 1.08, respell: reel.respell || {} })));
+  const jobs = voiceJobs(reel).map((j) => ({ ...j, id: j.id.slice(reel.id.length + 1) }));
   const jf = path.join(TMP, `${reel.id}-jobs.json`), of = path.join(TMP, `${reel.id}-vo.json`);
   fs.writeFileSync(jf, JSON.stringify(jobs));
-  execFileSync('python3', [path.join(__dirname, 'lib', 'voice.py'), 'synth', jf, of], { stdio: ['ignore', 'ignore', 'inherit'] });
+  execFileSync('python3', [path.join(__dirname, 'lib', 'voice.py'), 'synth', jf, of], { stdio: ['ignore', 'ignore', 'inherit'], env: synthEnv });
   const vo = JSON.parse(fs.readFileSync(of, 'utf8'));
   let t = 0;
   reel.clips = [];
@@ -536,8 +560,9 @@ Targets: voice about −16 LUFS, music about 14 dB under the voice while it spea
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 ${rows.join('\n')}
 
-Voices: bf_emma = British female (en-gb), af_heart = American female (en-us), bm_george = British male (en-gb). One voice per reel, rotated so neighbouring reels never share one.
-Change a voice: set \`voice\` on the reel (or \`voice\` on the batch / \`TWG_VOICE\` for all) in tools/social/batches/${batch.id}.js and rebuild that reel with \`--reels=<id>\`.
+${(batch.lang || LANG || 'en') === 'en' ? `Voices: bf_emma = British female (en-gb), af_heart = American female (en-us), bm_george = British male (en-gb). One voice per reel, rotated so neighbouring reels never share one.
+Change a voice: set \`voice\` on the reel (or \`voice\` on the batch / \`TWG_VOICE\` for all) in tools/social/batches/${batch.id}.js and rebuild that reel with \`--reels=<id>\`.`
+    : `Voices: Microsoft Azure neural voices (\`azure:<voice>\`), recorded through tools/tts and kept in tools/tts/out/clips/. One voice per reel, rotated across the reels of the language (\`voices\` in tools/social/lessons/text/${batch.lang || LANG}/meta.json, defaults in tools/tts/defaults.json). No local voices for this language (owner's rule: Azure for every language except English).`}
 
 Music library (tools/social/lib/music.py, original, synthesised in code). ✔ = used in this batch (each style at most once):
 ${lib.map(([k, d]) => `- ${used.includes(k) ? '✔' : '·'} **${k}**: ${d}`).join('\n')}
@@ -547,6 +572,8 @@ ${lib.map(([k, d]) => `- ${used.includes(k) ? '✔' : '·'} **${k}**: ${d}`).joi
 }
 
 (async () => {
+  if (batch.voiceover) prefetchVoices();
+  if (args.includes('--voices-only')) { fs.rmSync(TMP, { recursive: true, force: true }); return; }
   mk(OUT);
   const browser = await chromium.launch();
   try {

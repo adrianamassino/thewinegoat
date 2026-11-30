@@ -1,7 +1,8 @@
 {
   "lang": "es-ar",
   "voices": [
-    "piper:vits-piper-es_AR-daniela-high"
+    "azure:es-AR-ElenaNeural",
+    "azure:es-AR-TomasNeural"
   ],
   "speed": 1.0,
   "respell": {

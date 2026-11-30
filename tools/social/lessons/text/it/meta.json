@@ -1,7 +1,10 @@
 {
   "lang": "it",
   "voices": [
-    "if_sara"
+    "azure:it-IT-IsabellaNeural",
+    "azure:it-IT-GiuseppeMultilingualNeural",
+    "azure:it-IT-ElsaNeural",
+    "azure:it-IT-DiegoNeural"
   ],
   "speed": 1.05,
   "respell": {

@@ -1,8 +1,10 @@
 {
   "lang": "pt-br",
   "voices": [
-    "pf_dora",
-    "pm_alex"
+    "azure:pt-BR-FranciscaNeural",
+    "azure:pt-BR-AntonioNeural",
+    "azure:pt-BR-ThalitaMultilingualNeural",
+    "azure:pt-BR-MacerioMultilingualNeural"
   ],
   "speed": 1.05,
   "respell": {
