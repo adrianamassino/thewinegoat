@@ -8,11 +8,13 @@
 Order matters: `tts` first (scene lengths are stretched to fit the spoken lines, see load.js), then render, then `mix`.
 The spoken line of a scene is its burned-in caption (or T.voice[...] in the language table).
 
-Voices (neural, no plain espeak): Kokoro-82M (kokoro-onnx) for it / fr / es / es-ar / pt-br; Piper VITS voices run with
-sherpa-onnx 1.12.x for de / ru / pl / nl (k2-fsa/sherpa-onnx GitHub release "tts-models"; sherpa-onnx 2.x has
-no espeak-ng frontend for Piper models: pip install "sherpa-onnx==1.12.40"). Models are NOT in the repo:
-TTS_MODELS (default /home/claude/tts-models) must hold kokoro.onnx + voices.bin and the vits-piper-* folders.
-Clips are cached in TTS_CACHE (default /home/claude/tts-cache), keyed by voice + text.
+Voices: Microsoft Azure neural voices for EVERY language here (owner's decision, Dec 2026: English is the only language
+that keeps local voices, and English is not built by this script). The voices of a language are in tools/tts/defaults.json
+(azure:<voice>[:<rate>]); the reels of a batch rotate through them, one voice per reel. The recordings are made on GitHub
+Actions (tools/tts/azure_tts.py, the key never leaves GitHub) and kept in the repo under tools/tts/out/clips/.
+`tts` looks every line up there. If some are missing it writes tools/tts/requests/social-<batch>-<lang>.json, says so and
+exits with code 3: commit + push that file, wait for the commit "Voices: new recordings", pull, run `tts` again.
+Converted clips (44.1 kHz wav, silence trimmed) are cached in TTS_CACHE (default /home/claude/tts-cache).
 
 Mix: voice normalised to -16 LUFS, music (a different style per reel from lib/music.py) under it at about -27 LUFS, side-chain ducked while the voice speaks,
 final master -16 LUFS integrated / -1.5 dBTP; the video stream is copied, only the audio track is replaced.
@@ -23,78 +25,21 @@ import soundfile as sf
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..', '..', '..'))
-MODELS = os.environ.get('TTS_MODELS', '/home/claude/tts-models')
 CACHE = os.environ.get('TTS_CACHE', '/home/claude/tts-cache')
 FFMPEG = '/usr/local/bin/ffmpeg' if os.path.exists('/usr/local/bin/ffmpeg') else 'ffmpeg'
+sys.path.insert(0, os.path.join(ROOT, 'tools', 'tts'))
+import clips as AZ  # repo-backed store of the Azure recordings
 
-# engine, voice/model, espeak language (Kokoro), speed
-VOICES = {
-    'it': ('kokoro', 'if_sara', 'it', 1.05),
-    'fr': ('kokoro', 'ff_siwis', 'fr-fr', 1.05),
-    'es': ('kokoro', 'ef_dora', 'es', 1.05),
-    'es-ar': ('piper', 'es_AR-daniela-high', None, 1.0),   # Argentine Spanish (Piper daniela-high, OpenSLR 61)
-    'pt-br': ('kokoro', 'pf_dora', 'pt-br', 1.05),
-    'de': ('piper', 'de_DE-thorsten-high', None, 1.0),
-    'ru': ('piper', 'ru_RU-irina-medium', None, 1.0),
-    'pl': ('piper', 'pl_PL-gosia-medium', None, 1.0),
-    'nl': ('piper', 'nl_NL-pim-medium', None, 1.0),
-    'pt': ('piper', 'pt_PT-tugao-medium', None, 1.0),        # European Portuguese (pt-br: Kokoro pf_dora)
-    'el': ('piper', 'el_GR-rapunzelina-low', None, 1.0),     # only Greek Piper voice (low quality tier)
-    'tr': ('piper', 'tr_TR-fahrettin-medium', None, 1.0),
-    'ja': ('kokoro-g2p', 'jf_alpha', 'ja', 1.0),             # Kokoro + misaki Japanese G2P (pip install "misaki[ja,zh]")
-    'zh-hant': ('kokoro-g2p', 'zf_xiaoxiao', 'zh', 1.0),     # Kokoro + misaki Mandarin G2P (reads Traditional characters)
-    'ko': ('vits', 'vits-mimic3-ko_KO-kss_low/ko_KO-kss_low.onnx', 'espeak', 1.0),  # Mimic 3 KSS (sherpa-onnx release)
-    'th': ('vits', 'vits-mms-tha/model.onnx', None, 1.0),    # Meta MMS Thai (sherpa-onnx release, character input)
-}
+# language -> ['azure:<voice>[:<rate>]', ...]; reel i of a batch uses voice i modulo the list length
+VOICES = {k: v for k, v in json.load(open(os.path.join(ROOT, 'tools', 'tts', 'defaults.json'), encoding='utf8')).items() if k != '_'}
+
+def voice_of(lang, i):
+    v = VOICES[lang][i % len(VOICES[lang])]
+    if not v.startswith('azure:'):
+        raise SystemExit(f'{lang}: "{v}" is not an Azure voice (tools/tts/defaults.json): only English may use local voices')
+    return AZ.parse_voice(v)  # (voice, rate)
+
 LEAD = 0.25  # voice starts this long after the scene starts (the title punches in first)
-
-_eng = {}
-
-def engine(lang):
-    kind, voice, elang, speed = VOICES[lang]
-    if lang in _eng:
-        return _eng[lang]
-    if kind == 'kokoro':
-        from kokoro_onnx import Kokoro
-        k = Kokoro(os.path.join(MODELS, 'kokoro.onnx'), os.path.join(MODELS, 'voices.bin'))
-        def say(text):
-            a, sr = k.create(text, voice=voice, speed=speed, lang=elang)
-            return np.asarray(a, dtype=np.float32), sr
-    elif kind == 'kokoro-g2p':
-        from kokoro_onnx import Kokoro
-        from misaki import ja, zh
-        k = Kokoro(os.path.join(MODELS, 'kokoro.onnx'), os.path.join(MODELS, 'voices.bin'))
-        g2p = ja.JAG2P() if elang == 'ja' else zh.ZHG2P()
-        def say(text):
-            r = g2p(text)
-            a, sr = k.create(r[0] if isinstance(r, tuple) else r, voice=voice, speed=speed, is_phonemes=True)
-            return np.asarray(a, dtype=np.float32), sr
-    elif kind == 'vits':
-        import sherpa_onnx
-        mp = os.path.join(MODELS, voice); d = os.path.dirname(mp)
-        cfg = sherpa_onnx.OfflineTtsConfig(model=sherpa_onnx.OfflineTtsModelConfig(
-            vits=sherpa_onnx.OfflineTtsVitsModelConfig(model=mp, tokens=os.path.join(d, 'tokens.txt'),
-                                                       data_dir=os.path.join(d, 'espeak-ng-data') if elang == 'espeak' else '', length_scale=1.0 / speed),
-            num_threads=4), max_num_sentences=1)
-        t = sherpa_onnx.OfflineTts(cfg)
-        def say(text):
-            if lang == 'th':  # MMS Thai knows SARA AM only decomposed (NIKHAHIT + SARA AA)
-                text = text.replace('\u0e33', '\u0e4d\u0e32')
-            g = t.generate(text, sid=0, speed=1.0)
-            return np.asarray(g.samples, dtype=np.float32), g.sample_rate
-    else:
-        import sherpa_onnx
-        d = os.path.join(MODELS, f'vits-piper-{voice}')
-        cfg = sherpa_onnx.OfflineTtsConfig(model=sherpa_onnx.OfflineTtsModelConfig(
-            vits=sherpa_onnx.OfflineTtsVitsModelConfig(model=os.path.join(d, f'{voice}.onnx'), tokens=os.path.join(d, 'tokens.txt'),
-                                                       data_dir=os.path.join(d, 'espeak-ng-data'), length_scale=1.0 / speed),
-            num_threads=4), max_num_sentences=1)
-        t = sherpa_onnx.OfflineTts(cfg)
-        def say(text):
-            g = t.generate(text, sid=0, speed=1.0)
-            return np.asarray(g.samples, dtype=np.float32), g.sample_rate
-    _eng[lang] = say
-    return say
 
 def trim(a, sr, thr=0.01):
     idx = np.where(np.abs(a) > thr)[0]
@@ -103,10 +48,9 @@ def trim(a, sr, thr=0.01):
     s, e = max(0, idx[0] - int(0.02 * sr)), min(len(a), idx[-1] + int(0.08 * sr))
     return a[s:e]
 
-def clip_path(lang, text):
-    kind, voice, _, speed = VOICES[lang]
-    h = hashlib.sha1(f'{voice}|{speed}|{text}'.encode()).hexdigest()[:16]
-    return os.path.join(CACHE, lang, f'{h}.wav')
+def clip_path(lang, text, voice):
+    name, rate = voice
+    return os.path.join(CACHE, lang, f'az-{name}-{AZ.clip_id(name, text, rate)}.wav')
 
 def dump(lang, batch, no_voice):
     env = dict(os.environ, NODE_PATH=subprocess.check_output(['npm', 'root', '-g'], text=True).strip())
@@ -118,20 +62,28 @@ def dump(lang, batch, no_voice):
 def tts(lang, batch):
     data = dump(lang, batch, True)
     os.makedirs(os.path.join(CACHE, lang), exist_ok=True)
-    res = {'voice': ' '.join(str(x) for x in VOICES[lang][:2]), 'lead': LEAD, 'reels': {}}
-    for r in data['reels']:
+    want = [{'voice': voice_of(lang, i)[0], 'rate': voice_of(lang, i)[1], 'text': s['text']} for i, r in enumerate(data['reels']) for s in r['scenes']]
+    rid = f'social-{batch}-{lang}'
+    missing, chars = AZ.ask(rid, want, note=f'tools/social/i18n/voice.py tts {lang} {batch}')
+    if missing:
+        sys.stderr.write(AZ.pending_message(rid, missing, chars))
+        sys.exit(3)
+    res = {'voice': ' / '.join(VOICES[lang]), 'lead': LEAD, 'reels': {}}
+    for i, r in enumerate(data['reels']):
+        voice = voice_of(lang, i)
         durs, texts = [], []
         for s in r['scenes']:
-            p = clip_path(lang, s['text'])
+            p = clip_path(lang, s['text'], voice)
             if not os.path.exists(p):
-                a, sr = engine(lang)(s['text'])
-                a = trim(a, sr)
-                sf.write(p, a, sr)
+                tmp = p + '.tmp.wav'
+                AZ.to_wav(AZ.find(voice[0], s['text'], voice[1]), tmp, 44100)
+                a, sr = sf.read(tmp, dtype='float32'); os.remove(tmp)
+                sf.write(p, trim(a, sr), sr)
             info = sf.info(p)
             durs.append(round(LEAD + info.frames / info.samplerate, 2))
             texts.append(s['text'])
-        res['reels'][r['id']] = {'durations': durs, 'texts': texts}
-        print(lang, r['id'], ' '.join(f'{d:.1f}' for d in durs))
+        res['reels'][r['id']] = {'voice': 'azure:' + voice[0] + ('' if voice[1] == '0%' else ':' + voice[1]), 'durations': durs, 'texts': texts}
+        print(lang, r['id'], voice[0], ' '.join(f'{d:.1f}' for d in durs))
     with open(os.path.join(HERE, lang, f'voice-{batch}.json'), 'w') as f:
         json.dump(res, f, ensure_ascii=False, indent=1)
 
@@ -144,14 +96,18 @@ def lufs_gain_filter(path, target):
 
 def mix(lang, batch):
     data = dump(lang, batch, False)
-    for r in data['reels']:
+    only = [x for x in os.environ.get('TWG_REELS', '').split(',') if x]   # TWG_REELS=id,id: mix only those reels
+    for i, r in enumerate(data['reels']):
+        if only and r['id'] not in only:
+            continue
+        vo = voice_of(lang, i)
         mp4 = os.path.join(ROOT, data['out'], 'reels', f"{r['id']}.mp4")
         dur = r['dur']
         with tempfile.TemporaryDirectory() as td:
             sr = 44100
             track = np.zeros(int((dur + 0.5) * sr), dtype=np.float32)
             for s in r['scenes']:
-                a, csr = sf.read(clip_path(lang, s['text']), dtype='float32')
+                a, csr = sf.read(clip_path(lang, s['text'], vo), dtype='float32')
                 if csr != sr:  # resample with ffmpeg-free linear interpolation (speech, upsampling only)
                     x = np.linspace(0, len(a) - 1, int(len(a) * sr / csr))
                     a = np.interp(x, np.arange(len(a)), a).astype(np.float32)

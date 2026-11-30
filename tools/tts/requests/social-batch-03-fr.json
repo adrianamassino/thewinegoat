@@ -1,0 +1,217 @@
+{
+ "note": "tools/social/i18n/voice.py tts fr batch-03",
+ "clips": [
+  {
+   "voice": "fr-FR-DeniseNeural",
+   "text": "Trois rouges. Lequel est le plus léger, lequel le plus corsé ?"
+  },
+  {
+   "voice": "fr-FR-DeniseNeural",
+   "text": "Commentez votre ordre avant la réponse !"
+  },
+  {
+   "voice": "fr-FR-DeniseNeural",
+   "text": "Léger, c’est délicat. Corsé, c’est dense et riche."
+  },
+  {
+   "voice": "fr-FR-DeniseNeural",
+   "text": "Beaujolais : corps léger."
+  },
+  {
+   "voice": "fr-FR-DeniseNeural",
+   "text": "Côtes du Rhône : corps moyen."
+  },
+  {
+   "voice": "fr-FR-DeniseNeural",
+   "text": "Cabernet Sauvignon de Californie : corsé."
+  },
+  {
+   "voice": "fr-FR-DeniseNeural",
+   "text": "La couleur n’indique donc pas le corps : goûtez."
+  },
+  {
+   "voice": "fr-FR-DeniseNeural",
+   "text": "Revoyez-la et chronométrez-vous."
+  },
+  {
+   "voice": "fr-FR-HenriNeural",
+   "text": "Vous le trouvez avant l’indice 3 ?"
+  },
+  {
+   "voice": "fr-FR-HenriNeural",
+   "text": "Indice 1 : aromatique, acidité élevée."
+  },
+  {
+   "voice": "fr-FR-HenriNeural",
+   "text": "Indice 2 : du sec au doux. En Moselle, souvent léger."
+  },
+  {
+   "voice": "fr-FR-HenriNeural",
+   "text": "Indice 3 : miel et hydrocarbure avec le vieillissement en bouteille."
+  },
+  {
+   "voice": "fr-FR-HenriNeural",
+   "text": "Trois… deux… un…"
+  },
+  {
+   "voice": "fr-FR-HenriNeural",
+   "text": "Riesling ! Sec, rafraîchissant et parfumé au citron vert dans la Clare et l’Eden Valley."
+  },
+  {
+   "voice": "fr-FR-HenriNeural",
+   "text": "Revoyez-la : vous le trouvez dès l’indice 1 ?"
+  },
+  {
+   "voice": "fr-FR-VivienneMultilingualNeural",
+   "text": "Examen de dégustation du Niveau 3, verre 1…"
+  },
+  {
+   "voice": "fr-FR-VivienneMultilingualNeural",
+   "text": "Puis ça revient : limpidité, intensité, couleur."
+  },
+  {
+   "voice": "fr-FR-VivienneMultilingualNeural",
+   "text": "Passez les familles en revue : fruits, fleurs, bois…"
+  },
+  {
+   "voice": "fr-FR-VivienneMultilingualNeural",
+   "text": "Puis affinez avec plus ou moins."
+  },
+  {
+   "voice": "fr-FR-VivienneMultilingualNeural",
+   "text": "Une fourchette n’est pas assez précise. Choisissez-en une."
+  },
+  {
+   "voice": "fr-FR-VivienneMultilingualNeural",
+   "text": "Trois sur quatre ? Très bon."
+  },
+  {
+   "voice": "fr-FR-VivienneMultilingualNeural",
+   "text": "Mêmes étapes, à chaque verre. Identifiez votre binôme de dégustation."
+  },
+  {
+   "voice": "fr-FR-RemyMultilingualNeural",
+   "text": "Combien en avez-vous vu ? Comptez-les."
+  },
+  {
+   "voice": "fr-FR-RemyMultilingualNeural",
+   "text": "Le parfum masque le vin, et gêne vos voisins."
+  },
+  {
+   "voice": "fr-FR-RemyMultilingualNeural",
+   "text": "Commencez avec une bouche neutre."
+  },
+  {
+   "voice": "fr-FR-RemyMultilingualNeural",
+   "text": "La même petite dose dans chaque verre."
+  },
+  {
+   "voice": "fr-FR-RemyMultilingualNeural",
+   "text": "Un verre propre, à chaque fois."
+  },
+  {
+   "voice": "fr-FR-RemyMultilingualNeural",
+   "text": "La déshydratation peut émousser l’odorat."
+  },
+  {
+   "voice": "fr-FR-RemyMultilingualNeural",
+   "text": "Impossible de juger la couleur dans le noir."
+  },
+  {
+   "voice": "fr-FR-RemyMultilingualNeural",
+   "text": "Envoyez-la à l’ami qui vient parfumé aux dégustations."
+  },
+  {
+   "voice": "fr-FR-DeniseNeural",
+   "text": "Deux de ces vins blancs ont un défaut."
+  },
+  {
+   "voice": "fr-FR-DeniseNeural",
+   "text": "Commentez A, B ou C avant la réponse."
+  },
+  {
+   "voice": "fr-FR-DeniseNeural",
+   "text": "Le tartre : inoffensif et sans goût. Le froid accélère sa formation."
+  },
+  {
+   "voice": "fr-FR-DeniseNeural",
+   "text": "On dit qu’il est « bouchonné » : surtout à cause d’un liège contaminé."
+  },
+  {
+   "voice": "fr-FR-DeniseNeural",
+   "text": "Le plus souvent, un bouchage qui laisse entrer l’oxygène."
+  },
+  {
+   "voice": "fr-FR-DeniseNeural",
+   "text": "Ce n’est un défaut que si le vin n’était pas censé avoir ce goût."
+  },
+  {
+   "voice": "fr-FR-DeniseNeural",
+   "text": "Revoyez-la : quel indice vous a mis sur la voie ?"
+  },
+  {
+   "voice": "fr-FR-HenriNeural",
+   "text": "L’étiquette indique-t-elle le lieu ou le cépage ?"
+  },
+  {
+   "voice": "fr-FR-HenriNeural",
+   "text": "Chablis désigne le lieu. Le cépage est le chardonnay."
+  },
+  {
+   "voice": "fr-FR-HenriNeural",
+   "text": "Hors d’Europe, c’est souvent le cépage qui mène l’étiquette."
+  },
+  {
+   "voice": "fr-FR-HenriNeural",
+   "text": "Rioja désigne le lieu : en général un assemblage mené par le tempranillo."
+  },
+  {
+   "voice": "fr-FR-HenriNeural",
+   "text": "Le bordeaux rouge est en général un assemblage de cabernet sauvignon et de merlot."
+  },
+  {
+   "voice": "fr-FR-HenriNeural",
+   "text": "Les étiquettes d’Alsace indiquent normalement le cépage."
+  },
+  {
+   "voice": "fr-FR-HenriNeural",
+   "text": "Apprenez les grands noms et vous lirez presque toutes les cartes des vins."
+  },
+  {
+   "voice": "fr-FR-HenriNeural",
+   "text": "Revoyez-la et battez les pop-ups."
+  },
+  {
+   "voice": "fr-FR-VivienneMultilingualNeural",
+   "text": "Trouvez-le avant l’indice 3."
+  },
+  {
+   "voice": "fr-FR-VivienneMultilingualNeural",
+   "text": "Indice 1 : limpide, et pas de passage en fût."
+  },
+  {
+   "voice": "fr-FR-VivienneMultilingualNeural",
+   "text": "Indice 2 : une base neutre, aromatisée aux botaniques."
+  },
+  {
+   "voice": "fr-FR-VivienneMultilingualNeural",
+   "text": "Indice 3 : des baies résineuses, aux notes de pin."
+  },
+  {
+   "voice": "fr-FR-VivienneMultilingualNeural",
+   "text": "Trois… deux… un…"
+  },
+  {
+   "voice": "fr-FR-VivienneMultilingualNeural",
+   "text": "Gin : le genièvre doit être l’arôme dominant."
+  },
+  {
+   "voice": "fr-FR-VivienneMultilingualNeural",
+   "text": "Le London Dry Gin est une méthode, pas un lieu."
+  },
+  {
+   "voice": "fr-FR-VivienneMultilingualNeural",
+   "text": "Revoyez-la : vous l’aviez dès l’indice 1 ?"
+  }
+ ]
+}

@@ -270,5 +270,5 @@ module.exports = function build(T) {
   const grid = { cols: 4, note: 'First 14 posts of the new account, newest first (4:5 tiles; reel covers centre-cropped).',
     legend: [{ c: '#8c1d40', t: T.ui.course.wine }, { c: '#9a5f1e', t: T.ui.course.spirits }, { c: '#3b3f8f', t: T.ui.course.sake }, { c: '#d4a23a', t: T.ui.course.beer }], prev: [] };
 
-  return { id: 'batch-03', v2: true, reelTemplate: 'reel-viral.html', slideRange: [5, 10], maxMB: 9.5, preset: 'veryfast', uniqueMusic: true, posts, stories, reels, feed, grid, photos: P };
+  return { id: 'batch-03', v2: true, reelTemplate: 'reel-viral.html', slideRange: [5, 10], maxMB: 9.0, preset: 'veryfast', uniqueMusic: true, posts, stories, reels, feed, grid, photos: P };
 };
