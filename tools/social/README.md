@@ -19,7 +19,9 @@ Build: `NODE_PATH=$(npm root -g) node tools/social/build.js <batch> [--lang=xx] 
 5. ★ **The caption = the full voiceover text** (SEO), then photo credits and 8–13 hashtags, and it **ends with the same
    CTA line** as the closing scene; ≤ 2,200 characters. `captions.md` is written by the build (`--only=captions`).
 6. ★ Length 45–90 s (`minDur` / `maxDur`). One voice per reel. Voices rotate across a batch: en bf_emma, af_heart,
-   bm_george. ★ Music: original styles from `lib/music.py` (`python3 tools/social/lib/music.py --list`), soft under
+   bm_george (Kokoro, English only). ★ **Every other language: Microsoft Azure neural voices only** (`azure:<voice>`,
+   lists in `tools/tts/defaults.json`, recorded through `tools/tts`; see `LOCALIZE.md` "Voices"). The build refuses a
+   local voice outside English. ★ Music: original styles from `lib/music.py` (`python3 tools/social/lib/music.py --list`), soft under
    the voice. Neighbouring reels use different styles (`uniqueMusic` refuses repeats inside a batch,
    `avoidMusic` excludes styles).
 7. Mix (`lib/voice.py mix`): voice −16 LUFS, music ducked ≈ 16 dB under the voice (`duckDb`), music bed −23 LUFS
@@ -44,4 +46,5 @@ Build: `NODE_PATH=$(npm root -g) node tools/social/build.js <batch> [--lang=xx] 
 4. Add the id to `LESSONS` in `batches/lessons-01.js` (posting order). Build with `--covers-only`, check the contact
    sheet, then render (`--reels=lesson-<id>`). Translators then add `lessons/text/<lang>/<id>.json` (`LOCALIZE.md`).
 
-TTS and model files: see `LOCALIZE.md`. Models are never committed (`/home/claude/tts-models`).
+Voices: see `LOCALIZE.md`. English: Kokoro, model files never committed (`/home/claude/tts-models`). Every other
+language: Azure recordings requested with `--voices-only` + a push of `tools/tts/requests/`, kept in `tools/tts/out/clips/`.

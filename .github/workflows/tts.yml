@@ -21,6 +21,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: main   # the newest main, not the pushed commit: runs wait in a queue and the run before this one has just saved its recordings
           sparse-checkout: |
             tools/tts
             .github

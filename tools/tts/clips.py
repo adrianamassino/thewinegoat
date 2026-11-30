@@ -11,6 +11,8 @@ Local side (no key needed, standard library + ffmpeg only):
     ask(request_id, clips)                   -> writes tools/tts/requests/<request_id>.json and returns what is missing
     to_wav(mp3, wav, sr)                     -> mono wav for the mixers
     python3 tools/tts/clips.py status        -> characters used this month, pending requests and their cost
+    python3 tools/tts/clips.py check [id …]  -> every recorded clip of the request(s): duration, characters per second, peak;
+                                                flags empty, clipped, too fast or too slow clips (nobody can listen here)
 """
 import datetime, hashlib, json, os, re, subprocess, sys
 
@@ -121,7 +123,59 @@ def spoken(text):
     return text, out + html.escape(text[pos:], quote=False)
 
 
+def measure(mp3):
+    """(seconds of speech without the silence at both ends, peak dBFS, mean dBFS)"""
+    ff = "/usr/local/bin/ffmpeg" if os.path.exists("/usr/local/bin/ffmpeg") else "ffmpeg"
+    e = subprocess.run([ff, "-hide_banner", "-nostats", "-i", mp3, "-af", "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,volumedetect,ametadata=print:file=-", "-f", "null", "-"],
+                       capture_output=True, text=True).stderr
+    num = lambda rx: (lambda m: float(m[-1]) if m else None)(re.findall(rx, e))
+    t = re.findall(r"time=(\d+):(\d+):([\d.]+)", e)
+    dur = (int(t[-1][0]) * 3600 + int(t[-1][1]) * 60 + float(t[-1][2])) if t else 0.0
+    return dur, num(r"max_volume: (-?[\d.]+) dB"), num(r"mean_volume: (-?[\d.]+) dB")
+
+
+def check(ids):
+    """Sanity check without ears. Speech rate is counted in characters per second of speech (CJK counts double, Thai as is)."""
+    import glob
+    bad = 0
+    for f in sorted(glob.glob(os.path.join(REQ, "*.json"))):
+        rid = os.path.basename(f)[:-5]
+        if ids and rid not in ids: continue
+        cl = json.load(open(f, encoding="utf8")).get("clips") or []
+        if not cl: continue
+        rows = []
+        for c in cl:
+            p = find(c["voice"], c["text"], c.get("rate"), c.get("style"), c.get("ssml"))
+            if not p: rows.append((c, None)); continue
+            dur, peak, mean = measure(p)
+            n = len(c["text"]) + len(_WIDE.findall(c["text"]))
+            rows.append((c, (dur, peak, mean, n / dur if dur else 0)))
+        done = [r for r in rows if r[1]]
+        cps = sorted(r[1][3] for r in done if len(r[0]["text"]) >= 25)
+        med = cps[len(cps) // 2] if cps else 0
+        flags = []
+        for c, m in rows:
+            if not m: flags.append(("NOT RECORDED", c, "")); continue
+            dur, peak, mean, r = m
+            why = []
+            if dur < 0.25: why.append("empty")
+            if peak is not None and peak > -0.1: why.append(f"clipped (peak {peak} dB)")
+            if mean is not None and mean < -40: why.append(f"very quiet (mean {mean} dB)")
+            if med and len(c["text"]) >= 25 and not (0.6 * med <= r <= 1.5 * med): why.append(f"{r:.1f} characters/s against a median of {med:.1f}")
+            if len(c["text"]) < 25 and dur > 4.5: why.append(f"{dur:.1f} s for {len(c['text'])} characters")
+            if why: flags.append(("; ".join(why), c, f"{dur:.2f} s"))
+        tot = sum(m[0] for _, m in done)
+        voices = sorted({c["voice"] for c in cl})
+        print(f"{rid}: {len(done)}/{len(cl)} clips recorded, {tot:.1f} s of speech, median {med:.1f} characters/s, "
+              f"peak {max((m[1] for _, m in done if m[1] is not None), default=0):.1f} dB, voices {', '.join(voices)}" + ("" if flags else "  OK"))
+        for why, c, d in flags:
+            bad += 1; print(f"   CHECK {c['voice']} {d} [{why}]: {c['text'][:70]}")
+    return bad
+
+
 if __name__ == "__main__":
+    if len(sys.argv) > 1 and sys.argv[1] == "check":
+        sys.exit(1 if check(sys.argv[2:]) else 0)
     month = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m")
     print(f"{month}: {used()} characters used, budget {BUDGET}")
     import glob

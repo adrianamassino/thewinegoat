@@ -33,11 +33,13 @@ Lessons whose text file does not exist yet are skipped (with a warning) unless y
    "Practise free on thewinegoat.com", `photo` for the credit line, html `lang`). 16 languages are there already.
 2. **meta.json**: create `tools/social/lessons/text/<lang>/meta.json`:
    ```json
-   { "lang": "fr", "voices": ["ff_siwis"], "speed": 1.05,
+   { "lang": "fr", "voices": ["azure:fr-FR-DeniseNeural", "azure:fr-FR-HenriNeural"],
      "respell": { "thewinegoat.com": "the wine goat point com" },
      "captionIntro": "One line for the top of captions.md" }
    ```
    `voices` rotates per lesson (lesson i uses voices[i % n]). Neighbouring reels should differ when you have 2+ voices.
+   **Only Azure voices** (`azure:<voice>`, see "Voices" below): the build refuses anything else outside English. Leave
+   `voices` out to use the language's list in `tools/tts/defaults.json`. `speed` is ignored by Azure voices.
    `respell` maps written words to how the TTS should pronounce them (whole words, case-insensitive). Captions and
    on-screen text keep the real spelling.
 3. **Translate each lesson**: copy `text/en/<id>.json` to `text/<lang>/<id>.json` and translate the **values** only:
@@ -74,37 +76,73 @@ With `--lang=xx` the build adds `tools/social/i18n/fonts.css` to every page, so 
 If a script shows boxes (tofu), add an OFL woff2 to `tools/social/fonts/i18n/` and a `@font-face` with a
 `unicode-range` in `i18n/fonts.css` under the existing family names.
 
-## TTS engine per language
+## Voices: Azure for every language except English
 
-All engines run through `tools/social/lib/voice.py`. Model files live **outside the repo** in `/home/claude/tts-models`
-(or `$TWG_TTS_DIR`), and clips are cached in the OS temp dir (`twg-tts-cache`). Voice strings:
-`<kokoro voice>` · `kokoro:<voice>:<espeak lang>` · `g2p:<kokoro voice>:<ja|zh>` (misaki phonemes) ·
-`piper:<model dir>[:<speaker>]` (sherpa-onnx VITS: Piper, Mimic 3, MMS).
+**Owner's decision (December 2026): every voice-over in every language except English is recorded with Microsoft Azure
+neural voices. Never use the local engines (Kokoro, Piper, Mimic 3, MMS) for a non-English video again: they were
+judged fake and mechanical. `build.js` and `i18n/voice.py` refuse them.** English keeps Kokoro (`bf_emma`, `af_heart`,
+`bm_george`, rotated; models in `/home/claude/tts-models` or `$TWG_TTS_DIR`, never committed).
 
-| Language | Engine | Voice(s) in meta.json | Notes |
-|---|---|---|---|
-| en | Kokoro | `bf_emma`, `af_heart`, `bm_george` (rotated) | English respellings built in (`SAY` in voice.py) |
-| it | Kokoro | `if_sara` (also `im_nicola`) | |
-| fr | Kokoro | `ff_siwis` | |
-| es | Kokoro | `ef_dora`, `em_alex` | |
-| es-ar | sherpa-onnx Piper | `piper:vits-piper-es_AR-daniela-high` | Rioplatense accent |
-| pt-br | Kokoro | `pf_dora`, `pm_alex` | |
-| ja | Kokoro + misaki G2P | `g2p:jf_alpha:ja` (also `jm_kumo`) | `pip install "misaki[ja,zh]"`; plain espeak `ja` is poor |
-| zh-hant | Kokoro + misaki G2P | `g2p:zf_xiaoxiao:zh` (also `zm_yunxi`) | Mandarin reading of Traditional characters |
-| de | sherpa-onnx Piper | `piper:vits-piper-de_DE-thorsten-high` | |
-| nl | sherpa-onnx Piper | `piper:vits-piper-nl_NL-pim-medium` (or `…ronnie-medium`) | |
-| el | sherpa-onnx Piper | `piper:vits-piper-el_GR-rapunzelina-low` | |
-| tr | sherpa-onnx Piper | `piper:vits-piper-tr_TR-fahrettin-medium` | |
-| pt (pt-PT) | sherpa-onnx Piper | `piper:vits-piper-pt_PT-tugao-medium` | |
-| pl | sherpa-onnx Piper | `piper:vits-piper-pl_PL-gosia-medium` (or `…darkman-medium`) | |
-| ru | sherpa-onnx Piper | `piper:vits-piper-ru_RU-irina-medium` (or `…dmitri-medium`) | |
-| ar | sherpa-onnx Piper | `piper:vits-piper-ar_JO-kareem-medium` | right-to-left text needs a layout check |
-| ko | sherpa-onnx Mimic 3 | `piper:vits-mimic3-ko_KO-kss_low` | character input, no espeak data |
-| th | sherpa-onnx MMS | `piper:vits-mms-tha` | character input; SARA AM is decomposed automatically |
+Voice string: `azure:<voice>` or `azure:<voice>:<rate>` (rate like `+5%` or `-8%`), e.g. `azure:it-IT-IsabellaNeural`.
+The voices of each language are in **`tools/tts/defaults.json`**, and the videos of a language rotate through them, one
+voice per video, so each sentence is paid once:
 
-Kokoro: `kokoro.onnx` + `voices.bin`. Piper / Mimic 3 / MMS: the `vits-*` folders from the k2-fsa/sherpa-onnx GitHub
-release "tts-models" (each holds `*.onnx`, `tokens.txt`, and `espeak-ng-data/` for Piper). sherpa-onnx 1.12 is installed
-as a Python package. Listen to a few clips (or check `voice-check.md`) after changing a voice.
+| Language | Azure voices (rotated per video) |
+|---|---|
+| it | it-IT Isabella (F), Giuseppe Multilingual (M), Elsa (F), Diego (M) |
+| fr | fr-FR Denise (F), Henri (M), Vivienne Multilingual (F), Remy Multilingual (M) |
+| es | es-ES Elvira (F), Alvaro (M), Ximena (F), Tristan Multilingual (M) |
+| es-ar | es-AR Elena (F), Tomas (M): Argentine voices only |
+| de | de-DE Katja (F), Conrad (M), Seraphina Multilingual (F), Florian Multilingual (M) |
+| pt | pt-PT Raquel (F), Duarte (M), Fernanda (F): European Portuguese only |
+| pt-br | pt-BR Francisca (F), Antonio (M), Thalita Multilingual (F), Macerio Multilingual (M) |
+| nl | nl-NL Fenna (F), Maarten (M), Colette (F) |
+| pl | pl-PL Zofia (F), Marek (M), Agnieszka (F) |
+| ru | ru-RU Svetlana (F), Dmitry (M), Dariya (F) |
+| el | el-GR Athina (F), Nestoras (M) |
+| tr | tr-TR Emel (F), Ahmet (M) |
+| ja | ja-JP Nanami (F), Keita (M), Mayu (F), Naoki (M) |
+| ko | ko-KR SunHi (F), InJoon (M), JiMin (F), Hyunsu Multilingual (M) |
+| zh-hant | zh-TW HsiaoChen (F), YunJhe (M), HsiaoYu (F) |
+| th | th-TH Premwadee (F), Niwat (M), Achara (F) |
+
+Other voices of a locale are listed in `tools/tts/out/voices.json` (refreshed on every recording run). Use the standard
+`…Neural` and `…MultilingualNeural` voices; the HD and preview voices (a colon in the name) are not on the free tier.
+
+### How a recording is made (the key never leaves GitHub)
+
+The Azure key is a GitHub secret. Nothing on this machine can call Azure. Recordings are made by the workflow
+`.github/workflows/tts.yml` (`tools/tts/azure_tts.py`) whenever a file under `tools/tts/requests/` is pushed, and they
+are committed back to `tools/tts/out/clips/<voice>/<clip id>.mp3` (clip id = hash of voice + rate + sentence: the same
+sentence in the same voice is recorded once, whichever video uses it).
+
+```bash
+export NODE_PATH=$(npm root -g)
+# 1. ask: checks every sentence of the reel(s); writes tools/tts/requests/social-lessons-01-fr.json if some are missing (exit 3)
+node tools/social/build.js lessons-01 --lang=fr --reels=lesson-wine-port --voices-only
+python3 tools/tts/clips.py status          # characters used this month and what the pending requests will cost
+# 2. push the request, wait for the recordings (about 3 s per sentence), pull
+git add tools/tts/requests/social-lessons-01-fr.json && git commit -m "Voices: request social-lessons-01-fr"
+git pull --rebase origin main && git push origin HEAD:main
+#    ... until `git fetch origin main && git log origin/main -1` shows "Voices: new recordings", then:
+git pull --rebase origin main
+python3 tools/tts/clips.py check social-lessons-01-fr    # every clip: duration, characters per second, peak
+# 3. build as usual (the same command without --voices-only renders; it stops again if a sentence changed)
+node tools/social/build.js lessons-01 --lang=fr --reels=lesson-wine-port --only=reels,preview,captions
+```
+Scene lengths come from the recordings, so all the sentences must be recorded before rendering (the build checks).
+Changing one word of a sentence means a new recording of that sentence only.
+
+**Budget.** Azure's free tier gives about 500,000 characters a month; the recorder stops at 450,000 and the owner's
+budget is 400,000 (`tools/tts/out/usage.json`, per UTC month; markup counts, and Chinese, Japanese and Korean characters
+count twice). A lesson is about 1,100 characters. `clips.py status` and the "PENDING" message show the cost before you push.
+The free tier allows 20 recordings a minute: the recorder paces itself (a 19-sentence lesson takes about a minute).
+
+**Pronunciation.** `respell` in meta.json maps a written word to what the voice should read (captions keep the real
+spelling). A respelling may carry SSML for a foreign word, e.g. `"Chablis": "<lang xml:lang=\"fr-FR\">Chablis</lang>"`
+(`<lang>` works with the Multilingual voices only; also allowed: `break`, `phoneme`, `sub`, `say-as`). Nobody can
+listen on the build machine: after a new language or voice, `clips.py check` flags clips that are empty, too fast or
+too slow for their text, or clipped, and the owner listens to the first video.
 
 ## Closing call-to-action scene (every reel, every language)
 
@@ -146,8 +184,8 @@ the site and the app); a language may override it with `"verified"` / `"verified
 
 ## How the timing works (why the sentence rule matters)
 
-`build.js` speaks every sentence separately, places them on the timeline and makes each scene last
+`build.js` takes every sentence as its own recording, places them on the timeline and makes each scene last
 `max(lead + voice + pad, minimum)`. Diagrams, chips and lines appear on cues written in the defs: `s2` (sentence 2
 starts), `e1` (sentence 1 ends), `v` (after the voice), with offsets like `s2+1.2`. Longer translations simply make
 scenes longer. Reels must stay between 45 and 90 s (the build enforces it). If a language runs over 90 s, raise `speed`
-in meta.json slightly (≤ 1.15) or tighten the wording.
+with a rate in the voice string (`azure:<voice>:+5%`, at most `+12%`) or tighten the wording.
