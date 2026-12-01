@@ -7,9 +7,17 @@ import clips as AZ
 s = json.load(open(sys.argv[1])); wd = sys.argv[2]; os.makedirs(wd + '/wav', exist_ok=True)
 t = 0.35; out = []; prev = None
 for i, l in enumerate(s['lines']):
-    mp3 = AZ.find(s['voice'], l['text'])
-    if not mp3: sys.exit('not recorded: ' + l['text'])
-    wav = f'{wd}/wav/{i:02d}.wav'; AZ.to_wav(mp3, wav, 44100)
+    wav = f'{wd}/wav/{i:02d}.wav'
+    if 'Neural' in s['voice']:                      # Azure voice, recorded on GitHub and kept in the repo
+        mp3 = AZ.find(s['voice'], l['text'].replace('\u00a0', ' ')) or AZ.find(s['voice'], l['text'])
+        if not mp3: sys.exit('not recorded: ' + l['text'])
+        AZ.to_wav(mp3, wav, 44100)
+    else:                                           # English: local Kokoro voice through lib/voice.py
+        import subprocess, shutil
+        jf, of = f'{wd}/job.json', f'{wd}/job-out.json'
+        json.dump([{'id': 'x', 'text': l['text'], 'voice': s['voice'], 'speed': 1.0}], open(jf, 'w'))
+        subprocess.run(['python3', os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'lib', 'voice.py'), 'synth', jf, of], check=True, stdout=subprocess.DEVNULL)
+        src = json.load(open(of))['x']['wav']; x, sr = sf.read(src); x = x if x.ndim == 1 else x.mean(axis=1); sf.write(wav, x, sr)
     x, sr = sf.read(wav); e = np.abs(x) > 0.012; ix = np.nonzero(e)[0]   # trim the silence Azure leaves around a sentence
     a, b = max(0, ix[0] - int(.03 * sr)), min(len(x), ix[-1] + int(.12 * sr)); x = x[a:b]; sf.write(wav, x, sr); d = len(x) / sr
     if prev is not None: t += {'ask': 0.7, 'end': 1.1}.get(l['scene'], 0.42) if l['scene'] != prev else 0.2
