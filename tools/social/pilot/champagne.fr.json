@@ -1,0 +1,71 @@
+{
+ "id": "champagne-bollicine",
+ "lang": "fr",
+ "voice": "fr-FR-DeniseNeural",
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Personne n’ajoute les bulles dans le Champagne."
+  },
+  {
+   "scene": "hook",
+   "text": "C’est la bouteille qui les fabrique, toute seule."
+  },
+  {
+   "scene": "base",
+   "text": "Au départ, un vin tranquille : zéro bulle."
+  },
+  {
+   "scene": "tirage",
+   "text": "Avant de fermer la bouteille, on ajoute du sucre et des levures."
+  },
+  {
+   "scene": "tirage",
+   "text": "Une capsule couronne, comme sur une bière."
+  },
+  {
+   "scene": "ferm",
+   "text": "En cave, dans le noir, les levures mangent le sucre et libèrent du gaz carbonique."
+  },
+  {
+   "scene": "ferm",
+   "text": "Le gaz ne peut pas sortir, alors il se dissout dans le vin."
+  },
+  {
+   "scene": "press",
+   "text": "Pression : environ six bars, presque le triple d’un pneu de voiture."
+  },
+  {
+   "scene": "lees",
+   "text": "Puis la bouteille repose en cave : au moins quinze mois, trois ans pour un millésimé."
+  },
+  {
+   "scene": "riddle",
+   "text": "Les levures mortes laissent un dépôt."
+  },
+  {
+   "scene": "riddle",
+   "text": "On tourne et on incline la bouteille, un peu chaque jour, jusqu’à ce que le dépôt descende dans le col."
+  },
+  {
+   "scene": "disg",
+   "text": "On gèle seulement le col, on retire la capsule, et la pression expulse le dépôt."
+  },
+  {
+   "scene": "dose",
+   "text": "Une goutte de vin et de sucre décide s’il sera brut ou plus doux."
+  },
+  {
+   "scene": "dose",
+   "text": "Bouchon, muselet, terminé."
+  },
+  {
+   "scene": "ask",
+   "text": "Tu le savais ?"
+  },
+  {
+   "scene": "end",
+   "text": "Découvre d’autres questions sur The Wine Goat : prépare-toi, entraîne-toi, teste-toi."
+  }
+ ]
+}

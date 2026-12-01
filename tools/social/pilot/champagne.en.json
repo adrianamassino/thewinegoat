@@ -1,0 +1,71 @@
+{
+ "id": "champagne-bollicine",
+ "lang": "en",
+ "voice": "bf_emma",
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Nobody adds the bubbles to Champagne."
+  },
+  {
+   "scene": "hook",
+   "text": "The bottle makes them, all by itself."
+  },
+  {
+   "scene": "base",
+   "text": "It starts as a still wine: zero bubbles."
+  },
+  {
+   "scene": "tirage",
+   "text": "Before the bottle is closed, sugar and yeast go in."
+  },
+  {
+   "scene": "tirage",
+   "text": "A crown cap, like a beer."
+  },
+  {
+   "scene": "ferm",
+   "text": "In the cellar, in the dark, the yeast eats the sugar and gives off carbon dioxide."
+  },
+  {
+   "scene": "ferm",
+   "text": "The gas can’t escape, so it dissolves into the wine."
+  },
+  {
+   "scene": "press",
+   "text": "Pressure: about six bar, nearly three times a car tyre."
+  },
+  {
+   "scene": "lees",
+   "text": "Then the bottle rests in the cellar: at least fifteen months, three years for a vintage."
+  },
+  {
+   "scene": "riddle",
+   "text": "The dead yeast leaves a sediment."
+  },
+  {
+   "scene": "riddle",
+   "text": "The bottle is turned and tilted, a little every day, until the sediment slides into the neck."
+  },
+  {
+   "scene": "disg",
+   "text": "Only the neck is frozen, the cap comes off, and the pressure shoots the sediment out."
+  },
+  {
+   "scene": "dose",
+   "text": "A drop of wine and sugar decides whether it is brut or sweeter."
+  },
+  {
+   "scene": "dose",
+   "text": "Cork, wire cage, done."
+  },
+  {
+   "scene": "ask",
+   "text": "Did you know?"
+  },
+  {
+   "scene": "end",
+   "text": "Find more questions on The Wine Goat: prepare, practise, test yourself."
+  }
+ ]
+}

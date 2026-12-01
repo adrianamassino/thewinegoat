@@ -1,0 +1,71 @@
+{
+ "id": "champagne-bollicine",
+ "lang": "es",
+ "voice": "es-ES-ElviraNeural",
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Nadie le pone las burbujas al Champagne."
+  },
+  {
+   "scene": "hook",
+   "text": "Las hace la botella, ella sola."
+  },
+  {
+   "scene": "base",
+   "text": "Se parte de un vino tranquilo: cero burbujas."
+  },
+  {
+   "scene": "tirage",
+   "text": "Antes de cerrar la botella se añaden azúcar y levaduras."
+  },
+  {
+   "scene": "tirage",
+   "text": "Tapón corona, como el de una cerveza."
+  },
+  {
+   "scene": "ferm",
+   "text": "En la bodega, a oscuras, las levaduras se comen el azúcar y liberan dióxido de carbono."
+  },
+  {
+   "scene": "ferm",
+   "text": "El gas no puede salir, así que se disuelve en el vino."
+  },
+  {
+   "scene": "press",
+   "text": "Presión: unos seis bares, casi el triple que un neumático de coche."
+  },
+  {
+   "scene": "lees",
+   "text": "Después la botella reposa en la bodega: al menos quince meses, tres años si es de añada."
+  },
+  {
+   "scene": "riddle",
+   "text": "Las levaduras muertas dejan un depósito."
+  },
+  {
+   "scene": "riddle",
+   "text": "Se gira y se inclina la botella, un poco cada día, hasta que el depósito baja al cuello."
+  },
+  {
+   "scene": "disg",
+   "text": "Se congela solo el cuello, se quita el tapón, y la presión expulsa el depósito."
+  },
+  {
+   "scene": "dose",
+   "text": "Un poco de vino y azúcar decide si será brut o más dulce."
+  },
+  {
+   "scene": "dose",
+   "text": "Corcho, bozal y listo."
+  },
+  {
+   "scene": "ask",
+   "text": "¿Tú lo sabías?"
+  },
+  {
+   "scene": "end",
+   "text": "Descubre más preguntas en The Wine Goat: prepárate, entrena, ponte a prueba."
+  }
+ ]
+}
