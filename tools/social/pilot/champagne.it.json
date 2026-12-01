@@ -70,7 +70,7 @@
   {
    "scene": "end",
    "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
-   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"vu set\">WSET</sub>, oppure scopri il vino giocando."
+   "say": "Su The Wine Goat ti alleni per l’esame <lang xml:lang=\"en-US\"><say-as interpret-as=\"characters\">WSET</say-as></lang>, oppure scopri il vino giocando."
   }
  ]
 }
