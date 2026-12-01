@@ -9,7 +9,7 @@ t = 0.35; out = []; prev = None
 for i, l in enumerate(s['lines']):
     wav = f'{wd}/wav/{i:02d}.wav'
     if 'Neural' in s['voice']:                      # Azure voice, recorded on GitHub and kept in the repo
-        mp3 = AZ.find(s['voice'], l['text'], '0%', l.get('style'))
+        tx, frag = AZ.spoken(l.get('say', l['text'])); mp3 = AZ.find(s['voice'], tx, '0%', l.get('style'), frag)   # 'say': how the voice must pronounce it (SSML allowed), the captions keep 'text'
         if not mp3: sys.exit('not recorded: ' + l['text'])
         AZ.to_wav(mp3, wav, 44100)
     else:                                           # English: local Kokoro voice through lib/voice.py
