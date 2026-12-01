@@ -5,10 +5,10 @@
 Rules for every voice reel: explanatory mini-lesson (no multiple choice, no A/B/C, no guess/rank/match), a matching visual for every step at the moment it is said, mostly wine, captions = full voiceover text + "Practise free on thewinegoat.com" + credits + hashtags (≤ 2,200 characters). See tools/social/README.md.
 
 ## 1 · 赤ワインはなぜ赤いのか
-Files: `reels/lesson-wine-skins-colour-tannin.mp4` + `reels/lesson-wine-skins-colour-tannin_cover.png` · ワイン · レベル 1 · 76.4 s · 8.56 MB · -14.9 LUFS, true peak -1.9 dBTP
-**Music:** ukulele · **Voice:** g2p:jf_alpha:ja · caption 597/2200 characters
+Files: `reels/lesson-wine-skins-colour-tannin.mp4` + `reels/lesson-wine-skins-colour-tannin_cover.png` · ワイン · レベル 1 · 79.7 s · 8.58 MB · -14.9 LUFS, true peak -3.5 dBTP
+**Music:** ukulele · **Voice:** azure:ja-JP-NanamiNeural · caption 610/2200 characters
 
-**Caption** (copy as is: full voiceover text, CTA, credits, hashtags)
+**Caption** (copy as is: full voiceover text, credits, hashtags, closing CTA line)
 ```
 ワイン · レベル 1
 赤ワインはなぜ赤いのか
@@ -25,11 +25,13 @@ Files: `reels/lesson-wine-skins-colour-tannin.mp4` + `reels/lesson-wine-skins-co
 
 白ワインでは、ブドウを破砕して先に圧搾するので、発酵するのは果汁だけです。だから白ワインは色が淡く、目立つタンニンがありません。果皮をすぐに取り除けば、黒ブドウからでも白ワインを造れます。
 
-白は、発酵の前に圧搾。ロゼは、果皮と数時間。赤は、果皮と一緒に発酵。醸造の問題は、thewinegoat.comで無料で練習できます。
-
-thewinegoat.comで無料で練習
+白は、発酵の前に圧搾。 ロゼは、果皮と数時間。 赤は、果皮と一緒に発酵。
 
 #wset #wset1 #ワイン #赤ワイン #ロゼワイン #白ワイン #ワイン造り #タンニン #ワインの勉強 #ワインエキスパート #ソムリエ
+
+内容は検証済みで、最新の試験仕様に合わせて定期的に更新しています。
+
+thewinegoat.com/jaで、無料で練習しましょう
 ```
 
 **Alt text**

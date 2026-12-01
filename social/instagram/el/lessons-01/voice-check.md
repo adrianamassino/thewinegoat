@@ -5,10 +5,9 @@ Targets: voice about −16 LUFS, music about 14 dB under the voice while it spea
 
 | # | Reel | Course | Music style | Voice | Duration | Size | Final I (LUFS) | True peak (dBTP) | LRA (LU) | Voice (LUFS) | Music under voice (LUFS) | Music bed, no voice (LUFS) | Min short-term (LUFS) | Silent gaps |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | lesson-wine-skins-colour-tannin | Κρασί · Επίπεδο 1 | ukulele | piper:vits-piper-el_GR-rapunzelina-low | 67 s | 8.58 MB | -15.9 | -1.5 | 2.4 | -16 | -31.6 (−15.6 dB) | – | -18.7 | 0 |
+| 1 | lesson-wine-skins-colour-tannin | Κρασί · Επίπεδο 1 | ukulele | azure:el-GR-AthinaNeural | 65.7 s | 8.57 MB | -15 | -1.8 | 2 | -16 | -31.8 (−15.8 dB) | – | -17.3 | 0 |
 
-Voices: bf_emma = British female (en-gb), af_heart = American female (en-us), bm_george = British male (en-gb). One voice per reel, rotated so neighbouring reels never share one.
-Change a voice: set `voice` on the reel (or `voice` on the batch / `TWG_VOICE` for all) in tools/social/batches/lessons-01.js and rebuild that reel with `--reels=<id>`.
+Voices: Microsoft Azure neural voices (`azure:<voice>`), recorded through tools/tts and kept in tools/tts/out/clips/. One voice per reel, rotated across the reels of the language (`voices` in tools/social/lessons/text/el/meta.json, defaults in tools/tts/defaults.json). No local voices for this language (owner's rule: Azure for every language except English).
 
 Music library (tools/social/lib/music.py, original, synthesised in code). ✔ = used in this batch (each style at most once):
 - · **lofi**: lo-fi hip hop · 76 BPM · F minor · dusty Rhodes, swung boom-bap, vinyl crackle

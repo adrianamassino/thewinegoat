@@ -5,8 +5,8 @@
 Rules for every voice reel: explanatory mini-lesson (no multiple choice, no A/B/C, no guess/rank/match), a matching visual for every step at the moment it is said, mostly wine, captions = full voiceover text + "Practise free on thewinegoat.com" + credits + hashtags (≤ 2,200 characters). See tools/social/README.md.
 
 ## 1 · 紅酒為什麼是紅色的
-Files: `reels/lesson-wine-skins-colour-tannin.mp4` + `reels/lesson-wine-skins-colour-tannin_cover.png` · 葡萄酒 · 第 1 級 · 63 s · 8.59 MB · -15 LUFS, true peak -2.2 dBTP
-**Music:** ukulele · **Voice:** g2p:zf_xiaoxiao:zh · caption 421/2200 characters
+Files: `reels/lesson-wine-skins-colour-tannin.mp4` + `reels/lesson-wine-skins-colour-tannin_cover.png` · 葡萄酒 · 第 1 級 · 69.4 s · 8.56 MB · -14.9 LUFS, true peak -1.9 dBTP
+**Music:** ukulele · **Voice:** azure:zh-TW-HsiaoChenNeural · caption 451/2200 characters
 
 **Caption** (copy as is: full voiceover text, credits, hashtags, closing CTA line)
 ```
@@ -29,7 +29,9 @@ Files: `reels/lesson-wine-skins-colour-tannin.mp4` + `reels/lesson-wine-skins-co
 
 #wset #wset1 #葡萄酒 #紅酒 #粉紅酒 #白酒 #釀酒 #單寧 #葡萄酒課程 #品酒 #侍酒師
 
-到 thewinegoat.com 免費練習
+內容經過核實，並依最新考試大綱定期更新。
+
+到 thewinegoat.com/zh-hant 免費練習
 ```
 
 **Alt text**

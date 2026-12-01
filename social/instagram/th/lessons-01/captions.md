@@ -5,8 +5,8 @@
 Rules for every voice reel: explanatory mini-lesson (no multiple choice, no A/B/C, no guess/rank/match), a matching visual for every step at the moment it is said, mostly wine, captions = full voiceover text + "Practise free on thewinegoat.com" + credits + hashtags (≤ 2,200 characters). See tools/social/README.md.
 
 ## 1 · ทำไมไวน์แดงถึงมีสีแดง
-Files: `reels/lesson-wine-skins-colour-tannin.mp4` + `reels/lesson-wine-skins-colour-tannin_cover.png` · ไวน์ · ระดับ 1 · 79.3 s · 8.61 MB · -15.1 LUFS, true peak -1.6 dBTP
-**Music:** ukulele · **Voice:** piper:vits-mms-tha · caption 986/2200 characters
+Files: `reels/lesson-wine-skins-colour-tannin.mp4` + `reels/lesson-wine-skins-colour-tannin_cover.png` · ไวน์ · ระดับ 1 · 57.9 s · 8.54 MB · -14.9 LUFS, true peak -1.8 dBTP
+**Music:** ukulele · **Voice:** azure:th-TH-PremwadeeNeural · caption 1063/2200 characters
 
 **Caption** (copy as is: full voiceover text, credits, hashtags, closing CTA line)
 ```
@@ -29,7 +29,9 @@ Files: `reels/lesson-wine-skins-colour-tannin.mp4` + `reels/lesson-wine-skins-co
 
 #wset #wset1 #ไวน์ #ไวน์แดง #ไวน์โรเซ่ #ไวน์ขาว #การทำไวน์ #แทนนิน #เรียนไวน์ #ซอมเมอลิเยร์ #คนรักไวน์
 
-ฝึกฟรีที่ thewinegoat.com
+เนื้อหาผ่านการตรวจสอบและอัปเดตอย่างสม่ำเสมอตามข้อกำหนดการสอบฉบับปัจจุบัน
+
+ฝึกฟรีที่ thewinegoat.com/th
 ```
 
 **Alt text**

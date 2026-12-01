@@ -5,10 +5,10 @@ Nederlandse reeks. Post 2–3 lessen per dag in deze volgorde.
 Rules for every voice reel: explanatory mini-lesson (no multiple choice, no A/B/C, no guess/rank/match), a matching visual for every step at the moment it is said, mostly wine, captions = full voiceover text + "Practise free on thewinegoat.com" + credits + hashtags (≤ 2,200 characters). See tools/social/README.md.
 
 ## 1 · Waarom rode wijn rood is
-Files: `reels/lesson-wine-skins-colour-tannin.mp4` + `reels/lesson-wine-skins-colour-tannin_cover.png` · Wijn · Level 1 · 76.1 s · 8.63 MB · -15.5 LUFS, true peak 0.8 dBTP
-**Music:** ukulele · **Voice:** piper:vits-piper-nl_NL-pim-medium · caption 1338/2200 characters
+Files: `reels/lesson-wine-skins-colour-tannin.mp4` + `reels/lesson-wine-skins-colour-tannin_cover.png` · Wijn · Level 1 · 70.6 s · 8.59 MB · -14.9 LUFS, true peak -1.8 dBTP
+**Music:** ukulele · **Voice:** azure:nl-NL-FennaNeural · caption 1370/2200 characters
 
-**Caption** (copy as is: full voiceover text, CTA, credits, hashtags)
+**Caption** (copy as is: full voiceover text, credits, hashtags, closing CTA line)
 ```
 WIJN · LEVEL 1
 Waarom rode wijn rood is
@@ -25,11 +25,13 @@ Rosé begint op dezelfde manier, maar het schilcontact blijft kort: maar een paa
 
 Voor witte wijn worden de druiven eerst gekneusd en geperst, zodat alleen het sap vergist. Daarom zijn witte wijnen bleek en hebben ze geen noemenswaardige tannine. Je kunt zelfs witte wijn maken van blauwe druiven, als je de schillen meteen verwijdert.
 
-Wit: geperst voor de vergisting. Rosé: een paar uur op de schillen. Rood: vergist met de schillen. Oefen de vragen over wijnmaken gratis op thewinegoat.com.
-
-Oefen gratis op thewinegoat.com
+Wit: geperst voor de vergisting. Rosé: een paar uur op de schillen. Rood: vergist met de schillen.
 
 #wset #wset1 #wijn #rodewijn #rosé #wittewijn #wijnmaken #tannine #wijnkennis #wijnliefhebber #sommelier
+
+Inhoud gecontroleerd en regelmatig bijgewerkt volgens de actuele examenspecificaties.
+
+Oefen gratis op thewinegoat.com/nl
 ```
 
 **Alt text**

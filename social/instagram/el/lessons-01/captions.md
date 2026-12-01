@@ -5,10 +5,10 @@
 Rules for every voice reel: explanatory mini-lesson (no multiple choice, no A/B/C, no guess/rank/match), a matching visual for every step at the moment it is said, mostly wine, captions = full voiceover text + "Practise free on thewinegoat.com" + credits + hashtags (≤ 2,200 characters). See tools/social/README.md.
 
 ## 1 · Γιατί το κόκκινο κρασί είναι κόκκινο
-Files: `reels/lesson-wine-skins-colour-tannin.mp4` + `reels/lesson-wine-skins-colour-tannin_cover.png` · Κρασί · Επίπεδο 1 · 67 s · 8.58 MB · -15.9 LUFS, true peak -1.5 dBTP
-**Music:** ukulele · **Voice:** piper:vits-piper-el_GR-rapunzelina-low · caption 1362/2200 characters
+Files: `reels/lesson-wine-skins-colour-tannin.mp4` + `reels/lesson-wine-skins-colour-tannin_cover.png` · Κρασί · Επίπεδο 1 · 65.7 s · 8.57 MB · -15 LUFS, true peak -1.8 dBTP
+**Music:** ukulele · **Voice:** azure:el-GR-AthinaNeural · caption 1396/2200 characters
 
-**Caption** (copy as is: full voiceover text, CTA, credits, hashtags)
+**Caption** (copy as is: full voiceover text, credits, hashtags, closing CTA line)
 ```
 ΚΡΑΣΊ · ΕΠΊΠΕΔΟ 1
 Γιατί το κόκκινο κρασί είναι κόκκινο
@@ -25,11 +25,13 @@ Files: `reels/lesson-wine-skins-colour-tannin.mp4` + `reels/lesson-wine-skins-co
 
 Για το λευκό, τα σταφύλια σπάνε και πιέζονται πρώτα, οπότε ζυμώνει μόνο ο χυμός. Γι’ αυτό τα λευκά είναι ανοιχτόχρωμα, χωρίς ουσιαστικές τανίνες. Μπορεί να γίνει λευκό κρασί ακόμη και από κόκκινα σταφύλια, αν οι φλούδες αφαιρεθούν αμέσως.
 
-Λευκό: πίεση πριν από τη ζύμωση. Ροζέ: λίγες ώρες με τις φλούδες. Κόκκινο: ζύμωση με τις φλούδες. Εξασκηθείτε δωρεάν στις ερωτήσεις οινοποίησης στο thewinegoat.com.
-
-Εξασκηθείτε δωρεάν στο thewinegoat.com
+Λευκό: πίεση πριν από τη ζύμωση. Ροζέ: λίγες ώρες με τις φλούδες. Κόκκινο: ζύμωση με τις φλούδες.
 
 #wset #wset1 #κρασί #κόκκινοκρασί #ροζέ #λευκόκρασί #οινοποίηση #τανίνες #ελληνικόκρασί #οινογνωσία #sommelier
+
+Περιεχόμενο ελεγμένο και τακτικά ενημερωμένο σύμφωνα με τις ισχύουσες προδιαγραφές της εξέτασης.
+
+Εξασκηθείτε δωρεάν στο thewinegoat.com/el
 ```
 
 **Alt text**

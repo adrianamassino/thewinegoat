@@ -5,8 +5,8 @@
 Rules for every voice reel: explanatory mini-lesson (no multiple choice, no A/B/C, no guess/rank/match), a matching visual for every step at the moment it is said, mostly wine, captions = full voiceover text + "Practise free on thewinegoat.com" + credits + hashtags (≤ 2,200 characters). See tools/social/README.md.
 
 ## 1 · 레드 와인은 왜 붉을까
-Files: `reels/lesson-wine-skins-colour-tannin.mp4` + `reels/lesson-wine-skins-colour-tannin_cover.png` · 와인 · 레벨 1 · 66.8 s · 8.57 MB · -15.1 LUFS, true peak -1.7 dBTP
-**Music:** ukulele · **Voice:** piper:vits-mimic3-ko_KO-kss_low · caption 621/2200 characters
+Files: `reels/lesson-wine-skins-colour-tannin.mp4` + `reels/lesson-wine-skins-colour-tannin_cover.png` · 와인 · 레벨 1 · 68.9 s · 8.57 MB · -15 LUFS, true peak -3 dBTP
+**Music:** ukulele · **Voice:** azure:ko-KR-SunHiNeural · caption 663/2200 characters
 
 **Caption** (copy as is: full voiceover text, credits, hashtags, closing CTA line)
 ```
@@ -29,7 +29,9 @@ Files: `reels/lesson-wine-skins-colour-tannin.mp4` + `reels/lesson-wine-skins-co
 
 #wset #wset1 #와인 #레드와인 #로제와인 #화이트와인 #와인양조 #타닌 #와인공부 #소믈리에 #와인스타그램
 
-thewinegoat.com에서 무료로 연습하세요
+최신 시험 사양에 맞춰 검증하고 정기적으로 업데이트하는 콘텐츠예요.
+
+thewinegoat.com/ko에서 무료로 연습하세요
 ```
 
 **Alt text**

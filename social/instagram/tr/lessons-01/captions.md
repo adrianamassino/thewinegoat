@@ -5,8 +5,8 @@ Türkçe seri. Bu sırayla günde 2–3 ders paylaşın.
 Rules for every voice reel: explanatory mini-lesson (no multiple choice, no A/B/C, no guess/rank/match), a matching visual for every step at the moment it is said, mostly wine, captions = full voiceover text + "Practise free on thewinegoat.com" + credits + hashtags (≤ 2,200 characters). See tools/social/README.md.
 
 ## 1 · Kırmızı şarap neden kırmızı
-Files: `reels/lesson-wine-skins-colour-tannin.mp4` + `reels/lesson-wine-skins-colour-tannin_cover.png` · Şarap · Seviye 1 · 61.1 s · 8.62 MB · -15 LUFS, true peak -1.9 dBTP
-**Music:** ukulele · **Voice:** piper:vits-piper-tr_TR-fahrettin-medium · caption 1165/2200 characters
+Files: `reels/lesson-wine-skins-colour-tannin.mp4` + `reels/lesson-wine-skins-colour-tannin_cover.png` · Şarap · Seviye 1 · 66.6 s · 8.55 MB · -14.9 LUFS, true peak -1.8 dBTP
+**Music:** ukulele · **Voice:** azure:tr-TR-EmelNeural · caption 1264/2200 characters
 
 **Caption** (copy as is: full voiceover text, credits, hashtags, closing CTA line)
 ```
@@ -29,7 +29,9 @@ Beyaz: fermantasyondan önce preslenir. Roze: kabukla birkaç saat. Kırmızı: 
 
 #wset #wset1 #şarap #kırmızışarap #roze #beyazşarap #şarapyapımı #tanen #şarapeğitimi #sommelier #şaraptadımı
 
-thewinegoat.com’da ücretsiz çalış
+İçerikler doğrulanmış olup güncel sınav spesifikasyonlarına göre düzenli olarak güncellenir.
+
+thewinegoat.com/tr’da ücretsiz çalışın
 ```
 
 **Alt text**
