@@ -135,8 +135,40 @@ def mix(lang, batch):
             subprocess.check_call([FFMPEG, '-y', '-loglevel', 'error', '-i', mp4, '-i', final, '-map', '0:v', '-map', '1:a', '-c:v', 'copy',
                                    '-c:a', 'aac', '-b:a', '128k', '-ar', str(sr), '-ac', '2', '-t', str(dur), '-metadata', 'comment=twg-voice', '-movflags', '+faststart', tmp])
             os.replace(tmp, mp4)
-        mb = os.path.getsize(mp4) / 1048576
-        print(lang, r['id'], f'{dur:.1f}s', f'{mb:.1f} MB', 'OVER 9.5 MB' if mb > 9.5 else '')
+        mb = os.path.getsize(mp4) / 1e6
+        print(lang, r['id'], f'{dur:.1f}s', f'{mb:.2f} MB', 'OVER 9.5 MB' if mb > 9.5 else '')
+    voice_check(lang, batch, data)
+
+def voice_check(lang, batch, data):
+    """<out>/voice-check.md: voice, duration, size and measured loudness of every voiced reel of the folder."""
+    import re
+    rows = []
+    for i, r in enumerate(data['reels']):
+        mp4 = os.path.join(ROOT, data['out'], 'reels', f"{r['id']}.mp4")
+        if not os.path.exists(mp4):
+            continue
+        e = subprocess.run([FFMPEG, '-hide_banner', '-nostats', '-i', mp4, '-af', 'ebur128=peak=true,silencedetect=n=-45dB:d=0.3', '-f', 'null', '-'], capture_output=True, text=True).stderr
+        if 'twg-voice' not in e:
+            continue
+        sm = e[e.rfind('Summary:'):]
+        num = lambda rx: (lambda m: m.group(1) if m else '–')(re.search(rx, sm))
+        dur = (lambda m: int(m.group(1)) * 60 + float(m.group(2)))(re.search(r'Duration: 00:(\d+):([\d.]+)', e))
+        speech = sum(sf.info(clip_path(lang, s['text'], voice_of(lang, i))).duration for s in r['scenes'])
+        chars = sum(len(s['text']) for s in r['scenes'])
+        rows.append(f"| {len(rows) + 1} | {r['id']} | azure:{voice_of(lang, i)[0]} | {dur:.1f} s | {os.path.getsize(mp4) / 1e6:.2f} MB | {num(r'I:\s+(-?[\d.]+) LUFS')} | {num(r'Peak:\s+(-?[\d.]+) dBFS')} | {num(r'LRA:\s+(-?[\d.]+) LU')} | {len(r['scenes'])} lines, {speech:.1f} s, {chars / speech:.1f} characters/s | {len(re.findall('silence_start', e))} |")
+    md = f"""# {batch} · {lang} · voice check
+
+Voices: Microsoft Azure neural voices, one per reel, rotated through the language's list in tools/tts/defaults.json
+(recorded through tools/tts, kept in tools/tts/out/clips/). No local voices (owner's rule: Azure for every language except English).
+Measured on the final MP4s (AAC) with ffmpeg `ebur128=peak=true` and `silencedetect=n=-45dB:d=0.3`.
+Targets: final about −16 LUFS integrated, true peak ≤ −1.5 dBTP, music under the voice (side-chain ducked), no silent gaps, each file ≤ 9.5 MB.
+
+| # | Reel | Voice | Duration | Size | Final I (LUFS) | True peak (dBTP) | LRA (LU) | Speech | Silent gaps |
+|---|---|---|---|---|---|---|---|---|---|
+""" + '\n'.join(rows) + '\n'
+    with open(os.path.join(ROOT, data['out'], 'voice-check.md'), 'w', encoding='utf8') as f:
+        f.write(md)
+    print('voice-check.md', len(rows), 'reels')
 
 if __name__ == '__main__':
     cmd, lang = sys.argv[1], sys.argv[2]
