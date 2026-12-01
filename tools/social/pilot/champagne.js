@@ -195,7 +195,7 @@ function sHook(t) {
   const rise = out(seg(u, -.2, .7));
   bottle({ x: 540, y: lerp(lerp(1160, 1040, rise), 885, grow) + Math.sin(t * 2.2) * 5, s: lerp(.76, 1, grow), solid: 1 - see, label: 1 - see, cap: 'cork', cage: 1 - see, foil: 1 - see, inside: () => fizz(t, 36, see) });
   // the question, one word at a time with the voice
-  const qa = 1 - seg(t, l2 - .28, l2 - .04);   // the question is gone before the answer lands if (qa > 0) { c.save(); c.globalAlpha = qa; c.shadowColor = 'rgba(10,2,6,.8)'; c.shadowBlur = 30;
+  const qa = 1 - seg(t, l2 - .28, l2 - .04); if (qa > 0) { c.save(); c.globalAlpha = qa; c.shadowColor = 'rgba(10,2,6,.8)'; c.shadowBlur = 30;
     [[TX.q1, 360, C.cream], [TX.q2, 480, '#f3d488']].forEach(([line, y, col], n) => { const ws = line.split(' '); let size = 112; c.font = `800 ${size}px Fraunces`; let tw = c.measureText(line).width; if (tw > 980) { size *= 980 / tw; c.font = `800 ${size}px Fraunces`; tw = c.measureText(line).width; }
       const all = (TX.q1 + ' ' + TX.q2).split(' ').length, off = n ? TX.q1.split(' ').length : 0; let x = 540 - tw / 2; const spw = c.measureText(' ').width;
       ws.forEach((w, i) => { const k = pop(t, l1.t + (off + i) / all * l1.d * .82, .3), ww = c.measureText(w).width; if (k > 0) { c.save(); c.translate(x + ww / 2, y + (1 - Math.min(k, 1)) * 30); c.scale(k, k); txt(w, 0, 0, size, { serif: true, w: 800, col }); c.restore(); c.font = `800 ${size}px Fraunces`; } x += ww + spw; }); });
