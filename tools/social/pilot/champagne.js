@@ -179,6 +179,7 @@ function captions(t) {
 const P0 = { x: 540, y: 885, s: 1, rot: 0 };
 function goat(im, x, y, w, k, rot = 0) { if (k <= 0) return; c.save(); c.translate(x, y); c.scale(k, k); c.rotate(rot); c.drawImage(im, -w / 2, -w / 2 * im.height / im.width, w, w * im.height / im.width); c.restore(); }
 function fitTxt(s, x, y, size, maxW, o) { c.font = `${o.w || 700} ${size}px ${o.serif ? 'Fraunces' : '"DM Sans"'}`; const m = c.measureText(s).width; txt(s, x, y, m > maxW ? size * maxW / m : size, o); }
+const mv0 = (t, l2) => io(seg(t, l2 + .6, l2 + 1.4));
 function sHook(t) {
   const u = t - S.hook, l2 = L[1];
   // the question, asked straight to the viewer
@@ -186,22 +187,21 @@ function sHook(t) {
   if (qk > 0 && qa > 0) { c.save(); c.globalAlpha = qa; c.translate(540, 420); c.scale(qk, qk); c.rotate(-.02);
     fitTxt(TX.q1, 0, -62, 104, 980, { serif: true, w: 800, col: C.ink }); fitTxt(TX.q2, 0, 62, 104, 980, { serif: true, w: 800, col: C.burg }); c.restore(); }
   // suspect number one: a gas cylinder ... refused
-  const inn = out(seg(u, .5, 1.3)), away = seg(t, l2 + .45, l2 + 1.2), tx = lerp(1300, 830, inn) + away * away * 600, ty = 960 + away * away * 900, tr = away * 1.2 + (t > l2 && away <= 0 ? Math.sin(t * 40) * .03 : 0);
-  c.save(); c.translate(tx, ty); c.rotate(tr); c.scale(.8, .8);
-  c.strokeStyle = '#6d7480'; c.lineWidth = 12; c.lineCap = 'round'; c.beginPath(); c.moveTo(-70, -330); c.bezierCurveTo(-220, -520, -330, -560, -292, -640); c.stroke();
+  const inn = out(seg(u, .5, 1.3)), away = seg(t, l2 + .45, l2 + 1.2), tx = lerp(1300, 800, inn) + away * away * 600, ty = 930 + away * away * 900, tr = away * 1.2 + (t > l2 && away <= 0 ? Math.sin(t * 40) * .03 : 0);
+  c.save(); c.translate(tx, ty); c.rotate(tr); c.scale(.7, .7);
   rr(-90, -300, 180, 620, 80); const tg = c.createLinearGradient(-90, 0, 90, 0); tg.addColorStop(0, '#8d95a3'); tg.addColorStop(.4, '#d5dae2'); tg.addColorStop(1, '#727a88'); c.fillStyle = tg; c.fill();
   rr(-36, -350, 72, 70, 14); c.fillStyle = '#5c6470'; c.fill(); txt('CO₂', 0, 0, 78, { w: 800, col: '#3b424d' }); c.restore();
-  for (let i = 0; i < 3; i++) { const k = pop(t, S.hook + 1.2 + i * .25, .3) * (1 - seg(t, l2 - .1, l2 + .1)); if (k > 0) { c.save(); c.translate(tx - 150 + i * 150, 640 - (i === 1 ? 60 : 0) + Math.sin(t * 4 + i) * 12); c.scale(k, k); c.rotate((i - 1) * .25);
-    txt('?', 0, 0, 120, { serif: true, w: 800, col: C.gold }); c.restore(); } }
-  const x = pop(t, l2, .3); if (x > 0 && away < 1) { c.save(); c.translate(tx, 960); c.scale(x, x); c.rotate(-.12); c.globalAlpha = 1 - away; c.strokeStyle = '#d7263d'; c.lineWidth = 46; c.lineCap = 'round';
+  for (let i = 0; i < 3; i++) { const k = pop(t, S.hook + 1.2 + i * .25, .3) * (1 - seg(t, l2 - .1, l2 + .1)); if (k > 0) { c.save(); c.translate(tx - 130 + i * 130, 630 - (i === 1 ? 40 : 0) + Math.sin(t * 4 + i) * 10); c.scale(k, k); c.rotate((i - 1) * .25);
+    txt('?', 0, 0, 96, { serif: true, w: 800, col: C.gold }); c.restore(); } }
+  const x = pop(t, l2, .3); if (x > 0 && away < 1) { c.save(); c.translate(tx, 930); c.scale(x * .85, x * .85); c.rotate(-.12); c.globalAlpha = 1 - away; c.strokeStyle = '#d7263d'; c.lineWidth = 46; c.lineCap = 'round';
     c.beginPath(); c.moveTo(-150, -150); c.lineTo(150, 150); c.moveTo(150, -150); c.lineTo(-150, 150); c.stroke(); c.restore(); }
-  chip(TX.nobody, 540, 400, pop(t, l2 + .1, .35), { bg: C.gold, col: C.ink, size: 84 });
+  chip(TX.nobody, lerp(540, 830, mv0(t, l2)), lerp(400, 560, mv0(t, l2)), pop(t, l2 + .1, .35), { bg: C.gold, col: C.ink, size: 72 });
   // the bottle: small while we wonder, then centre stage and see-through
   const mv = io(seg(t, l2 + .6, l2 + 1.4)), see = io(seg(t, l2 + .9, l2 + 1.6)), bx = lerp(330, 540, mv);
   const glow = see * (0.5 + .5 * Math.sin(t * 5)); if (see > 0) { const g = c.createRadialGradient(bx, 950, 60, bx, 950, 560); g.addColorStop(0, `rgba(240,200,90,${.30 * see + .08 * glow})`); g.addColorStop(1, 'rgba(240,200,90,0)'); c.fillStyle = g; c.fillRect(0, 300, W, 1300); }
   bottle({ x: bx, y: lerp(1010, 885, mv) + Math.sin(t * 2.2) * 6, s: lerp(.74, 1, mv), rot: Math.sin(t * 1.6) * .02 * (1 - mv), solid: 1 - see, label: 1 - see, cap: 'cork', cage: 1 - see, foil: 1 - see, inside: () => fizz(t, 34, see) });
   // our goat wonders with us, then leaves the stage to the bottle
-  goat(IMG.think, lerp(1300, 850, out(seg(u, .15, .7))) + mv * 500, 1300, 330, 1, Math.sin(t * 3) * .05);
+  goat(IMG.think, lerp(1300, 870, out(seg(u, .15, .7))) + mv * 500, 1310, 320, 1, Math.sin(t * 3) * .05);
 }
 function sBase(t) {
   const u = t - S.base, ph = 1 - io(seg(u, 1.25, 1.75));
