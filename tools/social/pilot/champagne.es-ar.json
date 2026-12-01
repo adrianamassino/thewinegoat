@@ -1,0 +1,76 @@
+{
+ "id": "champagne-bollicine",
+ "lang": "es-ar",
+ "voice": "es-AR-ElenaNeural",
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "¿Quién le pone las burbujas al Champagne?"
+  },
+  {
+   "scene": "hook",
+   "text": "Nadie. Las hace la botella, solita."
+  },
+  {
+   "scene": "base",
+   "text": "Al principio es un vino tranquilo, sin burbujas."
+  },
+  {
+   "scene": "tirage",
+   "text": "Se le agregan azúcar y levaduras."
+  },
+  {
+   "scene": "tirage",
+   "text": "Después se cierra con una tapa corona, como una cerveza."
+  },
+  {
+   "scene": "ferm",
+   "text": "En la cava, a oscuras, las levaduras se comen el azúcar y producen dióxido de carbono."
+  },
+  {
+   "scene": "ferm",
+   "text": "El gas no puede salir, así que se disuelve en el vino."
+  },
+  {
+   "scene": "press",
+   "text": "La presión sube a seis bares: casi el triple que un neumático de auto."
+  },
+  {
+   "scene": "lees",
+   "text": "La botella descansa al menos quince meses. Tres años, si lleva añada."
+  },
+  {
+   "scene": "riddle",
+   "text": "Las levaduras, ya agotadas, dejan un depósito."
+  },
+  {
+   "scene": "riddle",
+   "text": "Todos los días se gira y se inclina la botella, hasta que el depósito baja al cuello."
+  },
+  {
+   "scene": "disg",
+   "text": "Se congela el cuello, se saca la tapa, y la presión empuja el depósito hacia afuera."
+  },
+  {
+   "scene": "dose",
+   "text": "Un chorrito de vino y azúcar decide si va a ser brut o más dulce."
+  },
+  {
+   "scene": "dose",
+   "text": "Corcho, bozal. Y está listo."
+  },
+  {
+   "scene": "ask",
+   "text": "¿Lo sabías?"
+  },
+  {
+   "scene": "ask",
+   "text": "Escribilo en los comentarios."
+  },
+  {
+   "scene": "end",
+   "text": "En The Wine Goat entrenás para el examen WSET, o descubrís el vino jugando.",
+   "say": "En <sub alias=\"de uáin góut\">The Wine Goat</sub> entrenás para el examen <sub alias=\"dábliu es i ti\">WSET</sub>, o descubrís el vino jugando."
+  }
+ ]
+}
