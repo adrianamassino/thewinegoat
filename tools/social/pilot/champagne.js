@@ -29,9 +29,11 @@ function txt(s, x, y, size, o = {}) {
 }
 function rr(x, y, w, h, r) { c.beginPath(); c.roundRect(x, y, w, h, r); }
 function chip(s, x, y, k, o = {}) {           // label pill that pops in (k = 0..1)
-  if (k <= 0) return; const size = o.size || 44;
-  c.save(); c.translate(x, y); c.scale(k, k); c.font = `700 ${size}px "DM Sans"`;
-  const w = c.measureText(s).width + size * 1.1, h = size * 1.75;
+  if (k <= 0) return; let size = o.size || 44;
+  c.font = `700 ${size}px "DM Sans"`; let w = c.measureText(s).width + size * 1.1;
+  if (w > 1000) { size *= 1000 / w; c.font = `700 ${size}px "DM Sans"`; w = c.measureText(s).width + size * 1.1; }
+  x = Math.max(30 + w / 2, Math.min(1050 - w / 2, x));       // long labels (other languages) stay on screen
+  c.save(); c.translate(x, y); c.scale(k, k); const h = size * 1.75;
   c.shadowColor = 'rgba(0,0,0,.25)'; c.shadowBlur = 18; c.shadowOffsetY = 6;
   rr(-w / 2, -h / 2, w, h, h / 2); c.fillStyle = o.bg || C.plum; c.fill(); c.shadowColor = 'transparent';
   txt(s, 0, 2, size, { col: o.col || C.cream }); c.restore();
@@ -373,7 +375,7 @@ function sEnd(t) {
   const lk = pop(t, a + .05, .5), im = IMG.logo, w = 470; c.save(); c.translate(540, 440); c.scale(lk, lk); c.rotate(Math.sin(u * 2.4) * .025);
   c.fillStyle = 'rgba(251,247,241,.96)'; c.beginPath(); c.arc(0, 10, 300, 0, 7); c.fill(); c.drawImage(im, -w / 2, -w / 2 * im.height / im.width + 6, w, w * im.height / im.width); c.restore();
   const wk = pop(t, a + .35, .4), wm = IMG.wm, ww = 620; c.save(); c.translate(540, 880); c.scale(wk, wk); c.drawImage(wm, -ww / 2, -ww / 2 * wm.height / wm.width, ww, ww * wm.height / wm.width); c.restore();
-  const hk = pop(t, a + .6, .4); c.save(); c.translate(540, 1078); c.scale(hk, hk); txt(TX.more, 0, 0, 74, { serif: true, w: 600, col: C.cream }); c.restore();
+  const hk = pop(t, a + .6, .4); c.save(); c.translate(540, 1078); c.scale(hk, hk); c.font = '600 74px Fraunces'; const ms = Math.min(74, 74 * 940 / c.measureText(TX.more).width); txt(TX.more, 0, 0, ms, { serif: true, w: 600, col: C.cream }); c.restore();
   c.font = '700 40px "DM Sans"'; const vw = TX.verbs.map((v) => c.measureText(v).width + 44), vt = vw.reduce((p, q) => p + q, 0) + 22 * (vw.length - 1); let vx = 540 - vt / 2;
   TX.verbs.forEach((v, i) => { const x0 = vx + vw[i] / 2; vx += vw[i] + 22; chip(v, x0, 1188, pop(t, a + 2.9 + i * .75, .35), { bg: i === 2 ? C.gold : C.cream, col: i === 2 ? C.ink : C.burg, size: 40 }); });
   const uk = pop(t, a + 1.3, .4); c.save(); c.translate(540, 1318); c.scale(uk * (1 + .025 * Math.sin(u * 5)), uk * (1 + .025 * Math.sin(u * 5))); rr(-390, -62, 780, 124, 62); c.fillStyle = C.cream; c.fill(); txt(TX.url, 0, 4, 62, { w: 800, col: C.burg }); c.restore();
