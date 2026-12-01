@@ -1,0 +1,29 @@
+{
+ "note": "",
+ "clips": [
+  {
+   "voice": "it-IT-IsabellaNeural",
+   "text": "Su <sub alias=\"de uain gout\">The Wine Goat</sub> ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "ssml": "Su <sub alias=\"de uain gout\">The Wine Goat</sub> ti alleni per l’esame WSET, oppure scopri il vino giocando."
+  },
+  {
+   "voice": "it-IT-IsabellaNeural",
+   "text": "Su <sub alias=\"de uain got\">The Wine Goat</sub> ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "ssml": "Su <sub alias=\"de uain got\">The Wine Goat</sub> ti alleni per l’esame WSET, oppure scopri il vino giocando."
+  },
+  {
+   "voice": "it-IT-IsabellaNeural",
+   "text": "Su <sub alias=\"de\">The</sub> <phoneme alphabet=\"ipa\" ph=\"waɪn\">Wine</phoneme> <phoneme alphabet=\"ipa\" ph=\"ɡoʊt\">Goat</phoneme> ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "ssml": "Su <sub alias=\"de\">The</sub> <phoneme alphabet=\"ipa\" ph=\"waɪn\">Wine</phoneme> <phoneme alphabet=\"ipa\" ph=\"ɡoʊt\">Goat</phoneme> ti alleni per l’esame WSET, oppure scopri il vino giocando."
+  },
+  {
+   "voice": "it-IT-IsabellaMultilingualNeural",
+   "text": "Su <lang xml:lang=\"en-US\">The Wine Goat</lang> ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "ssml": "Su <lang xml:lang=\"en-US\">The Wine Goat</lang> ti alleni per l’esame WSET, oppure scopri il vino giocando."
+  },
+  {
+   "voice": "it-IT-IsabellaMultilingualNeural",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando."
+  }
+ ]
+}
