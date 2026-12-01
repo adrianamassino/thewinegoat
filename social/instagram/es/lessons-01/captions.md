@@ -5,8 +5,8 @@ Serie en español (España). Publica 2–3 lecciones al día en este orden.
 Rules for every voice reel: explanatory mini-lesson (no multiple choice, no A/B/C, no guess/rank/match), a matching visual for every step at the moment it is said, mostly wine, captions = full voiceover text + "Practise free on thewinegoat.com" + credits + hashtags (≤ 2,200 characters). See tools/social/README.md.
 
 ## 1 · Por qué el vino tinto es tinto
-Files: `reels/lesson-wine-skins-colour-tannin.mp4` + `reels/lesson-wine-skins-colour-tannin_cover.png` · Vino · Nivel 1 · 69.5 s · 8.56 MB · -15.8 LUFS, true peak -1.4 dBTP
-**Music:** ukulele · **Voice:** ef_dora · caption 1317/2200 characters
+Files: `reels/lesson-wine-skins-colour-tannin.mp4` + `reels/lesson-wine-skins-colour-tannin_cover.png` · Vino · Nivel 1 · 69.6 s · 8.56 MB · -15 LUFS, true peak -1.6 dBTP
+**Music:** ukulele · **Voice:** azure:es-ES-ElviraNeural · caption 1416/2200 characters
 
 **Caption** (copy as is: full voiceover text, credits, hashtags, closing CTA line)
 ```
@@ -28,6 +28,8 @@ Para el blanco, las uvas se estrujan y se prensan primero, así que solo ferment
 Blanco: prensado antes de fermentar. Rosado: unas horas con los hollejos. Tinto: fermentado con los hollejos.
 
 #wset #wset1 #vino #vinotinto #vinorosado #vinoblanco #elaboraciondelvino #taninos #enologia #aprenderdevino #sumiller
+
+Contenido verificado y actualizado periódicamente según las especificaciones vigentes del examen.
 
 Practica gratis en thewinegoat.com/es
 ```

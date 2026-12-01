@@ -5,8 +5,8 @@ Série française. Publiez 2 à 3 leçons par jour dans cet ordre.
 Rules for every voice reel: explanatory mini-lesson (no multiple choice, no A/B/C, no guess/rank/match), a matching visual for every step at the moment it is said, mostly wine, captions = full voiceover text + "Practise free on thewinegoat.com" + credits + hashtags (≤ 2,200 characters). See tools/social/README.md.
 
 ## 1 · Pourquoi le vin rouge est rouge
-Files: `reels/lesson-wine-skins-colour-tannin.mp4` + `reels/lesson-wine-skins-colour-tannin_cover.png` · Vin · Niveau 1 · 64.8 s · 8.56 MB · -15 LUFS, true peak -1.6 dBTP
-**Music:** ukulele · **Voice:** ff_siwis · caption 1356/2200 characters
+Files: `reels/lesson-wine-skins-colour-tannin.mp4` + `reels/lesson-wine-skins-colour-tannin_cover.png` · Vin · Niveau 1 · 66.2 s · 8.56 MB · -15 LUFS, true peak -1.8 dBTP
+**Music:** ukulele · **Voice:** azure:fr-FR-DeniseNeural · caption 1447/2200 characters
 
 **Caption** (copy as is: full voiceover text, credits, hashtags, closing CTA line)
 ```
@@ -28,6 +28,8 @@ Pour le vin blanc, les raisins sont foulés et pressés d’abord, si bien que s
 Blanc : pressé avant la fermentation. Rosé : quelques heures sur les peaux. Rouge : fermenté avec les peaux.
 
 #wset #wset1 #vin #vinrouge #vinrose #vinblanc #vinification #tanins #oenologie #apprendrelevin #sommelier
+
+Contenu vérifié et mis à jour régulièrement selon les spécifications d'examen en vigueur.
 
 Entraînez-vous gratuitement sur thewinegoat.com/fr
 ```

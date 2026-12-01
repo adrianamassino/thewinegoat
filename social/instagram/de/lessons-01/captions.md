@@ -5,10 +5,10 @@ Deutsche Serie. 2–3 Lektionen pro Tag in dieser Reihenfolge posten.
 Rules for every voice reel: explanatory mini-lesson (no multiple choice, no A/B/C, no guess/rank/match), a matching visual for every step at the moment it is said, mostly wine, captions = full voiceover text + "Practise free on thewinegoat.com" + credits + hashtags (≤ 2,200 characters). See tools/social/README.md.
 
 ## 1 · Warum Rotwein rot ist
-Files: `reels/lesson-wine-skins-colour-tannin.mp4` + `reels/lesson-wine-skins-colour-tannin_cover.png` · Wein · Level 1 · 64.7 s · 8.61 MB · -15.3 LUFS, true peak -1.6 dBTP
-**Music:** ukulele · **Voice:** piper:vits-piper-de_DE-thorsten-high · caption 1341/2200 characters
+Files: `reels/lesson-wine-skins-colour-tannin.mp4` + `reels/lesson-wine-skins-colour-tannin_cover.png` · Wein · Level 1 · 74.3 s · 8.55 MB · -15 LUFS, true peak -1.8 dBTP
+**Music:** ukulele · **Voice:** azure:de-DE-KatjaNeural · caption 1363/2200 characters
 
-**Caption** (copy as is: full voiceover text, CTA, credits, hashtags)
+**Caption** (copy as is: full voiceover text, credits, hashtags, closing CTA line)
 ```
 WEIN · LEVEL 1
 Warum Rotwein rot ist
@@ -25,11 +25,13 @@ Rosé beginnt genauso, aber der Schalenkontakt bleibt kurz: nur ein paar Stunden
 
 Für Weißwein werden die Trauben zuerst gequetscht und gepresst, sodass nur der Saft gärt. Deshalb sind Weißweine blass und haben kein nennenswertes Tannin. Man kann sogar Weißwein aus roten Trauben machen, wenn die Schalen sofort entfernt werden.
 
-Weiß: vor der Gärung gepresst. Rosé: ein paar Stunden auf den Schalen. Rot: mit den Schalen vergoren. Üb die Fragen zur Weinbereitung kostenlos auf thewinegoat.com.
-
-Kostenlos üben auf thewinegoat.com
+Weiß: vor der Gärung gepresst. Rosé: ein paar Stunden auf den Schalen. Rot: mit den Schalen vergoren.
 
 #wset #wset1 #wein #rotwein #rosé #weisswein #weinbereitung #tannin #weinwissen #weinlernen #sommelier
+
+Inhalte geprüft und regelmäßig an die aktuellen Prüfungsspezifikationen angepasst.
+
+Üb kostenlos auf thewinegoat.com/de
 ```
 
 **Alt text**

@@ -5,10 +5,10 @@ Série em português europeu. Publique 2–3 lições por dia por esta ordem.
 Rules for every voice reel: explanatory mini-lesson (no multiple choice, no A/B/C, no guess/rank/match), a matching visual for every step at the moment it is said, mostly wine, captions = full voiceover text + "Practise free on thewinegoat.com" + credits + hashtags (≤ 2,200 characters). See tools/social/README.md.
 
 ## 1 · Porque é que o vinho tinto é tinto
-Files: `reels/lesson-wine-skins-colour-tannin.mp4` + `reels/lesson-wine-skins-colour-tannin_cover.png` · Vinho · Nível 1 · 62.1 s · 8.57 MB · -15 LUFS, true peak -1.8 dBTP
-**Music:** ukulele · **Voice:** piper:vits-piper-pt_PT-tugao-medium · caption 1363/2200 characters
+Files: `reels/lesson-wine-skins-colour-tannin.mp4` + `reels/lesson-wine-skins-colour-tannin_cover.png` · Vinho · Nível 1 · 75.9 s · 8.55 MB · -15 LUFS, true peak -2.1 dBTP
+**Music:** ukulele · **Voice:** azure:pt-PT-RaquelNeural · caption 1400/2200 characters
 
-**Caption** (copy as is: full voiceover text, CTA, credits, hashtags)
+**Caption** (copy as is: full voiceover text, credits, hashtags, closing CTA line)
 ```
 VINHO · NÍVEL 1
 Porque é que o vinho tinto é tinto
@@ -25,11 +25,13 @@ O rosé começa da mesma forma, mas o contacto com as películas é curto: apena
 
 Para o branco, as uvas são esmagadas e prensadas primeiro, por isso só o mosto fermenta. É por isso que os brancos são pálidos e não têm taninos relevantes. Até se pode fazer um branco com uvas tintas, se as películas forem retiradas logo.
 
-Branco: prensado antes de fermentar. Rosé: algumas horas com as películas. Tinto: fermentado com as películas. Pratique grátis as perguntas de vinificação em thewinegoat.com.
-
-Pratique grátis em thewinegoat.com
+Branco: prensado antes de fermentar. Rosé: algumas horas com as películas. Tinto: fermentado com as películas.
 
 #wset #wset1 #vinho #vinhotinto #vinhorose #vinhobranco #vinificacao #taninos #enologia #vinhosdeportugal #escanção
+
+Conteúdo verificado e atualizado regularmente de acordo com as especificações de exame em vigor.
+
+Pratique grátis em thewinegoat.com/pt
 ```
 
 **Alt text**

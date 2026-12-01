@@ -82,10 +82,12 @@ function words(lang, meta, ui) {
 function closingScene(w, { dark = false, storesLive = STORES_LIVE, course = 'wine' } = {}) {
   if (storesLive && (!w.voStores || !w.lineStores)) throw new Error('STORES_LIVE is on: the closing words need voStores and lineStores');
   const wm = dark ? 'img/wordmark-light.webp' : 'img/wordmark.webp';
+  // the URL stays on ONE line: 96 px up to 18 characters (thewinegoat.com/it), smaller for longer ones (…/es-ar, …/zh-hant)
+  const urlSize = Math.min(96, Math.floor(96 * 18 / String(w.url).length));
   const vis = `<div class="closing" style="display:flex;flex-direction:column;align-items:center;gap:30px;margin-top:20px">
     ${course === 'wine' ? '<img src="img/logo-emblem.webp" alt="" style="width:250px;height:250px;border-radius:50%;background:#fff;box-shadow:0 18px 40px rgba(0,0,0,.25)">' : ''}
     <img src="${wm}" alt="" style="height:${course === 'wine' ? 96 : 150}px;margin-top:${course === 'wine' ? 0 : 60}px">
-    <div style="font:800 96px/1 var(--serif);letter-spacing:-.01em;color:${dark ? '#f3d58c' : '#6e1532'}">${w.url}</div>
+    <div style="font:800 ${urlSize}px/1 var(--serif);letter-spacing:-.01em;white-space:nowrap;color:${dark ? '#f3d58c' : '#6e1532'}">${w.url}</div>
     ${storesLive ? `<div style="display:flex;gap:26px;justify-content:center;flex-wrap:wrap;margin-top:10px">${badge(w.appStore[0], w.appStore[1], PHONE)}${badge(w.googlePlay[0], w.googlePlay[1], PLAY)}</div>` : ''}
     ${w.verifiedShort ? `<div class="verified" style="max-width:880px;text-align:center;font:600 30px/1.3 var(--sans);color:${dark ? '#f6e9ec' : '#3d4a3f'};opacity:.9"><span style="color:${dark ? '#9fd8ae' : '#2f7d4c'};font-weight:800">✓</span> ${w.verifiedShort}</div>` : ''}
   </div>`;

@@ -5,8 +5,8 @@ Set italiano. Pubblica 2–3 lezioni al giorno in questo ordine.
 Rules for every voice reel: explanatory mini-lesson (no multiple choice, no A/B/C, no guess/rank/match), a matching visual for every step at the moment it is said, mostly wine, captions = full voiceover text + "Practise free on thewinegoat.com" + credits + hashtags (≤ 2,200 characters). See tools/social/README.md.
 
 ## 1 · Perché il vino rosso è rosso
-Files: `reels/lesson-wine-skins-colour-tannin.mp4` + `reels/lesson-wine-skins-colour-tannin_cover.png` · Vino · Livello 1 · 68.9 s · 8.57 MB · -14.9 LUFS, true peak -1.7 dBTP
-**Music:** ukulele · **Voice:** if_sara · caption 1299/2200 characters
+Files: `reels/lesson-wine-skins-colour-tannin.mp4` + `reels/lesson-wine-skins-colour-tannin_cover.png` · Vino · Livello 1 · 73.9 s · 8.55 MB · -15 LUFS, true peak -1.7 dBTP
+**Music:** ukulele · **Voice:** azure:it-IT-IsabellaNeural · caption 1388/2200 characters
 
 **Caption** (copy as is: full voiceover text, credits, hashtags, closing CTA line)
 ```
@@ -28,6 +28,8 @@ Per il vino bianco, le uve vengono pigiate e pressate prima, così fermenta solo
 Bianco: pressato prima di fermentare. Rosato: qualche ora sulle bucce. Rosso: fermentato con le bucce.
 
 #wset #wset1 #vino #vinorosso #vinorosato #vinobianco #vinificazione #tannino #corsosommelier #imparailvino #sommelier
+
+Contenuti verificati e aggiornati regolarmente secondo le specifiche d'esame in vigore.
 
 Allenati gratis su thewinegoat.com/it
 ```
