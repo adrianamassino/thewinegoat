@@ -1,0 +1,84 @@
+{
+ "id": "champagne-bollicine",
+ "lang": "pl",
+ "voice": "pl-PL-ZofiaNeural",
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Kto dodaje bąbelki do szampana?"
+  },
+  {
+   "scene": "hook",
+   "text": "Nikt. Butelka robi je sama."
+  },
+  {
+   "scene": "base",
+   "text": "Na początku to wino spokojne, bez bąbelków."
+  },
+  {
+   "scene": "tirage",
+   "text": "Dodaje się cukier i drożdże."
+  },
+  {
+   "scene": "tirage",
+   "text": "Potem butelkę zamyka się kapslem, jak piwo."
+  },
+  {
+   "scene": "ferm",
+   "text": "W piwnicy, w ciemności, drożdże zjadają cukier i wytwarzają dwutlenek węgla."
+  },
+  {
+   "scene": "ferm",
+   "text": "Gaz nie może uciec, więc rozpuszcza się w winie."
+  },
+  {
+   "scene": "press",
+   "text": "Ciśnienie rośnie do sześciu barów: to prawie trzy razy więcej niż w oponie samochodu."
+  },
+  {
+   "scene": "lees",
+   "text": "Butelka leżakuje co najmniej piętnaście miesięcy. Trzy lata w przypadku szampana rocznikowego."
+  },
+  {
+   "scene": "riddle",
+   "text": "Zużyte drożdże zostawiają osad."
+  },
+  {
+   "scene": "riddle",
+   "text": "Codziennie butelkę obraca się i przechyla, aż osad zsunie się do szyjki."
+  },
+  {
+   "scene": "disg",
+   "text": "Szyjkę się zamraża, zdejmuje się kapsel, a ciśnienie wypycha osad."
+  },
+  {
+   "scene": "dose",
+   "text": "Odrobina wina z cukrem decyduje, czy będzie brut, czy słodszy."
+  },
+  {
+   "scene": "dose",
+   "text": "Korek, koszyczek. I gotowe."
+  },
+  {
+   "scene": "method",
+   "text": "To metoda tradycyjna: dla szampana jest obowiązkowa."
+  },
+  {
+   "scene": "method",
+   "text": "Ale nie wszystkie wina musujące tak powstają. Prosecco, na przykład, nabiera bąbelków w dużych, zamkniętych zbiornikach."
+  },
+  {
+   "scene": "ask",
+   "text": "Wiedzieliście?"
+  },
+  {
+   "scene": "ask",
+   "text": "Napiszcie w komentarzach."
+  },
+  {
+   "scene": "end",
+   "text": "W The Wine Goat przygotujesz się do egzaminu WSET albo poznasz wino przez zabawę.",
+   "say": "W <sub alias=\"de łajn gołt\">The Wine Goat</sub> przygotujesz się do egzaminu <sub alias=\"dablju es i ti\">WSET</sub> albo poznasz wino przez zabawę."
+  }
+ ]
+}
