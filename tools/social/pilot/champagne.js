@@ -18,7 +18,7 @@ const rnd = (i) => { const x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return 
 const pop = (t, a, d = .35) => { const k = seg(t, a, a + d); return k <= 0 ? 0 : back(k); };
 const S = {}; TL.lines.forEach((l) => { if (!(l.scene in S)) S[l.scene] = l.t; });
 const L = TL.lines.map((l) => l.t);
-const ORDER = ['hook', 'base', 'tirage', 'ferm', 'press', 'lees', 'riddle', 'disg', 'dose', 'ask', 'end'];
+const ORDER = ['hook', 'base', 'tirage', 'ferm', 'press', 'lees', 'riddle', 'disg', 'dose', 'method', 'ask', 'end'];
 const E = {}; ORDER.forEach((s, i) => { E[s] = i + 1 < ORDER.length ? S[ORDER[i + 1]] : TL.dur; });
 
 function txt(s, x, y, size, o = {}) {
@@ -366,6 +366,29 @@ function sDose(t) {
   if (fin > 0) for (let i = 0; i < 10; i++) { const q = i / 10 * 6.283 + t, r = 300 + Math.sin(t * 4 + i) * 30; c.save(); c.globalAlpha = fin * (.5 + .5 * Math.sin(t * 6 + i)); c.translate(540 + Math.cos(q) * r, 880 + Math.sin(q) * r * 1.5);
     c.fillStyle = C.gold; c.beginPath(); for (let j = 0; j < 8; j++) { const rr2 = j % 2 ? 6 : 22, an = j / 8 * 6.283; c.lineTo(Math.cos(an) * rr2, Math.sin(an) * rr2); } c.fill(); c.restore(); }
 }
+/* The name of the method, and the reminder that other sparkling wines get their bubbles differently (Prosecco: in a closed tank). */
+function sMethod(t) {
+  const a = S.method, b = TL.lines.filter((l) => l.scene === 'method')[1].t, mv = io(seg(t, b - .1, b + .7));
+  bottle({ x: lerp(540, 285, mv), y: lerp(885, 1010, mv), s: lerp(1, .68, mv), solid: 1, label: 1, cap: 'cork', cage: 1, foil: 1 });
+  chip(TX.method, lerp(540, 285, mv), lerp(330, 520, mv), pop(t, a + .15, .4), { bg: C.gold, col: C.ink, size: lerp(64, 40, mv) });
+  chip(TX.must, 540, 1380, pop(t, a + 1.7, .35) * (1 - mv), { size: 46 });
+  // the closed tank where Prosecco gets its bubbles
+  const k = out(seg(t, b + .1, b + .9)); if (k > 0) { c.save(); c.translate(lerp(1400, 775, k), 960);
+    const hg = c.createRadialGradient(0, -40, 60, 0, -40, 520); hg.addColorStop(0, 'rgba(255,214,120,.20)'); hg.addColorStop(1, 'rgba(255,214,120,0)'); c.fillStyle = hg; c.fillRect(-520, -560, 1040, 1040);
+    c.fillStyle = '#6d7480'; for (const x of [-120, 120]) { rr(x - 14, 300, 28, 120, 8); c.fill(); }
+    const tg = c.createLinearGradient(-190, 0, 190, 0); tg.addColorStop(0, '#7e8694'); tg.addColorStop(.3, '#e3e7ec'); tg.addColorStop(.6, '#aab1bc'); tg.addColorStop(1, '#6a7280');
+    rr(-190, -360, 380, 690, 110); c.fillStyle = tg; c.fill(); c.strokeStyle = 'rgba(255,255,255,.35)'; c.lineWidth = 3; c.stroke();
+    c.strokeStyle = 'rgba(60,66,77,.5)'; c.lineWidth = 4; for (const y of [-200, 180]) { c.beginPath(); c.moveTo(-188, y); c.lineTo(188, y); c.stroke(); }
+    rr(-34, -410, 68, 60, 14); c.fillStyle = '#5c6470'; c.fill(); rr(-60, -428, 120, 22, 8); c.fill();
+    c.save(); c.beginPath(); c.arc(0, -20, 118, 0, 7); c.clip(); const wg = c.createLinearGradient(0, -140, 0, 100); wg.addColorStop(0, '#fbeeb0'); wg.addColorStop(1, C.wine2); c.fillStyle = wg; c.fillRect(-130, -150, 260, 260);
+    for (let i = 0; i < 22; i++) { const sp = 90 + rnd(i) * 150, y = 100 - ((t * sp + rnd(i * 3) * 240) % 240), x = (rnd(i * 7) - .5) * 220 + Math.sin(t * 3 + i) * 6; bubble(x, y, 5 + rnd(i * 5) * 9, .9); } c.restore();
+    c.strokeStyle = '#4b5260'; c.lineWidth = 16; c.beginPath(); c.arc(0, -20, 118, 0, 7); c.stroke(); c.strokeStyle = 'rgba(255,255,255,.5)'; c.lineWidth = 3; c.beginPath(); c.arc(0, -20, 127, 0, 7); c.stroke();
+    for (let i = 0; i < 8; i++) { const q = i / 8 * 6.283; c.fillStyle = '#353b46'; c.beginPath(); c.arc(Math.cos(q) * 118, -20 + Math.sin(q) * 118, 6, 0, 7); c.fill(); }
+    c.restore(); }
+  chip(TX.prosecco, 775, 520, pop(t, b + .9, .35), { bg: C.gold, col: C.ink, size: 46 });
+  chip(TX.tank, 775, 1430 - 60, pop(t, b + 2.2, .35), { size: 38 });
+  chip(TX.inbottle, 285, 1430 - 60, pop(t, b + 1.6, .35), { size: 38 });
+}
 function sAsk(t) {
   const a = S.ask, u = t - a, cm0 = 0, cm = TL.lines.find((l, i) => l.scene === 'ask' && i > TL.lines.findIndex((x) => x.scene === 'ask')); bgDay();
   for (let i = 0; i < 30; i++) { const sp = 120 + rnd(i) * 220, y = 1700 - ((t * sp + rnd(i * 3) * 1600) % 1600), x = rnd(i * 7) * W + Math.sin(t * 1.4 + i) * 22; bubble(x, y, 5 + rnd(i * 5) * 13, .35); }
@@ -405,7 +428,7 @@ function sEnd(t) {
 }
 
 /* ---------- frame ---------- */
-const SC = { hook: sHook, base: sBase, tirage: sTirage, ferm: sFerm, press: sPress, lees: sLees, riddle: sRiddle, disg: sDisg, dose: sDose, ask: sAsk, end: sEnd };
+const SC = { hook: sHook, base: sBase, tirage: sTirage, ferm: sFerm, press: sPress, lees: sLees, riddle: sRiddle, disg: sDisg, dose: sDose, method: sMethod, ask: sAsk, end: sEnd };
 function sceneAt(t) { let s = ORDER[0]; for (const n of ORDER) if (t >= S[n]) s = n; return s; }
 window.draw = function (t) {
   c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1; c.clearRect(0, 0, W, H); NOW = t;
