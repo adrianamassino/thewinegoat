@@ -163,7 +163,7 @@ function bgCellar(t, a) { if (a <= 0) return; c.save(); c.globalAlpha = a;
   c.fillStyle = '#7a5a2c'; c.beginPath(); c.moveTo(-70, 310); c.quadraticCurveTo(0, 200, 70, 310); c.closePath(); c.fill();
   c.fillStyle = '#ffe2a0'; c.beginPath(); c.ellipse(0, 314, 44, 14, 0, 0, 7); c.fill(); c.restore(); }
 function brand(dark, a = 1) { if (a <= 0) return; c.save(); c.globalAlpha = a; const im = IMG.logo; c.drawImage(im, 64, 150, 96, 96 * im.height / im.width);
-  txt('The Wine Goat', 176, 208, 40, { al: 'left', serif: true, w: 600, col: dark ? C.cream : C.burg }); c.restore(); }
+  const wmk = IMG.wm, wh = 92; c.drawImage(wmk, 170, 204 - wh / 2, wh * wmk.width / wmk.height, wh); c.restore(); }   // the brand is always written in lowercase: the wordmark itself
 
 /* ---------- captions: the spoken words, a few at a time, the current one in gold ---------- */
 function captions(t) {
