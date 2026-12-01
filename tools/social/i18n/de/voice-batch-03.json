@@ -1,17 +1,18 @@
 {
- "voice": "piper de_DE-thorsten-high",
+ "voice": "azure:de-DE-KatjaNeural / azure:de-DE-ConradNeural / azure:de-DE-SeraphinaMultilingualNeural / azure:de-DE-FlorianMultilingualNeural",
  "lead": 0.25,
  "reels": {
   "reel-wine-rank-by-body": {
+   "voice": "azure:de-DE-KatjaNeural",
    "durations": [
-    3.7,
-    2.78,
-    2.62,
-    1.86,
-    1.88,
-    3.03,
-    3.33,
-    2.49
+    5.01,
+    3.02,
+    3.69,
+    1.97,
+    2.45,
+    3.44,
+    3.92,
+    2.87
    ],
    "texts": [
     "Drei Rotweine. Welcher ist der leichteste, welcher der vollste?",
@@ -25,14 +26,15 @@
    ]
   },
   "reel-wine-guess-the-grape": {
+   "voice": "azure:de-DE-ConradNeural",
    "durations": [
-    1.85,
-    2.38,
-    3.59,
-    3.44,
-    1.28,
-    4.77,
-    2.82
+    2.33,
+    2.93,
+    4.44,
+    3.17,
+    1.94,
+    5.38,
+    3.22
    ],
    "texts": [
     "Kannst du sie vor Hinweis 3 nennen?",
@@ -45,14 +47,15 @@
    ]
   },
   "reel-wine-pov-blind-tasting": {
+   "voice": "azure:de-DE-SeraphinaMultilingualNeural",
    "durations": [
-    2.82,
-    3.03,
-    2.5,
-    2.23,
-    2.75,
-    1.76,
-    3.45
+    3.76,
+    4.85,
+    4.12,
+    2.74,
+    4.05,
+    2.65,
+    5.32
    ],
    "texts": [
     "Verkostungsprüfung Level 3, Glas 1…",
@@ -65,15 +68,16 @@
    ]
   },
   "reel-wine-red-flags-tasting": {
+   "voice": "azure:de-DE-FlorianMultilingualNeural",
    "durations": [
-    2.46,
-    2.66,
-    1.86,
-    2.1,
-    1.84,
-    2.41,
-    2.64,
-    3.25
+    2.98,
+    2.78,
+    2.01,
+    2.34,
+    2.35,
+    2.7,
+    2.71,
+    3.46
    ],
    "texts": [
     "Wie viele hast du schon gesehen? Zähl mit.",
@@ -87,14 +91,15 @@
    ]
   },
   "reel-wine-spot-the-fault": {
+   "voice": "azure:de-DE-KatjaNeural",
    "durations": [
-    2.26,
-    3.07,
-    3.99,
-    2.55,
-    2.62,
-    3.06,
-    2.71
+    2.5,
+    3.45,
+    5.41,
+    3.38,
+    3.12,
+    3.61,
+    3.43
    ],
    "texts": [
     "Zwei dieser Weißweine haben einen Fehler.",
@@ -107,15 +112,16 @@
    ]
   },
   "reel-wine-place-or-grape": {
+   "voice": "azure:de-DE-ConradNeural",
    "durations": [
-    2.5,
-    2.98,
-    3.06,
-    3.62,
-    4.75,
-    3.05,
-    3.55,
-    3.04
+    2.69,
+    3.79,
+    2.81,
+    4.27,
+    4.11,
+    3.16,
+    3.8,
+    2.91
    ],
    "texts": [
     "Nennt das Etikett den Ort oder die Rebsorte?",
@@ -129,15 +135,16 @@
    ]
   },
   "reel-spirits-guess-the-spirit": {
+   "voice": "azure:de-DE-SeraphinaMultilingualNeural",
    "durations": [
-    1.57,
-    2.53,
-    4.41,
-    2.7,
-    1.28,
-    2.69,
-    2.66,
-    2.9
+    2.17,
+    3.83,
+    5.54,
+    3.72,
+    2.31,
+    3.76,
+    3.49,
+    4.51
    ],
    "texts": [
     "Nenn sie vor Hinweis 3.",

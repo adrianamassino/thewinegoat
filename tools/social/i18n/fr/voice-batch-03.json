@@ -1,17 +1,18 @@
 {
- "voice": "kokoro ff_siwis",
+ "voice": "azure:fr-FR-DeniseNeural / azure:fr-FR-HenriNeural / azure:fr-FR-VivienneMultilingualNeural / azure:fr-FR-RemyMultilingualNeural",
  "lead": 0.25,
  "reels": {
   "reel-wine-rank-by-body": {
+   "voice": "azure:fr-FR-DeniseNeural",
    "durations": [
-    3.22,
-    2.28,
-    2.73,
-    1.46,
-    1.72,
-    2.48,
-    2.43,
-    1.85
+    4.43,
+    2.16,
+    4.34,
+    1.78,
+    1.96,
+    2.9,
+    3.05,
+    2.03
    ],
    "texts": [
     "Trois rouges. Lequel est le plus léger, lequel le plus corsé ?",
@@ -25,14 +26,15 @@
    ]
   },
   "reel-wine-guess-the-grape": {
+   "voice": "azure:fr-FR-HenriNeural",
    "durations": [
-    1.91,
-    2.37,
-    2.92,
-    3.96,
-    1.12,
-    5.93,
-    2.44
+    1.67,
+    2.83,
+    4.2,
+    3.49,
+    1.41,
+    5.49,
+    2.26
    ],
    "texts": [
     "Vous le trouvez avant l’indice 3 ?",
@@ -45,14 +47,15 @@
    ]
   },
   "reel-wine-pov-blind-tasting": {
+   "voice": "azure:fr-FR-VivienneMultilingualNeural",
    "durations": [
-    2.89,
-    2.86,
-    2.48,
-    1.77,
-    3.33,
-    1.6,
-    4.0
+    2.98,
+    3.84,
+    3.66,
+    1.65,
+    3.45,
+    2.04,
+    4.41
    ],
    "texts": [
     "Examen de dégustation du Niveau 3, verre 1…",
@@ -65,15 +68,16 @@
    ]
   },
   "reel-wine-red-flags-tasting": {
+   "voice": "azure:fr-FR-RemyMultilingualNeural",
    "durations": [
-    1.84,
-    2.62,
-    1.81,
+    2.49,
+    2.9,
+    1.95,
     2.03,
-    1.72,
-    2.39,
-    2.44,
-    3.05
+    1.96,
+    2.54,
+    2.5,
+    2.91
    ],
    "texts": [
     "Combien en avez-vous vu ? Comptez-les.",
@@ -87,14 +91,15 @@
    ]
   },
   "reel-wine-spot-the-fault": {
+   "voice": "azure:fr-FR-DeniseNeural",
    "durations": [
     1.88,
-    2.26,
-    4.21,
-    3.41,
-    3.09,
-    3.41,
-    2.62
+    2.62,
+    5.07,
+    3.67,
+    3.35,
+    3.14,
+    2.73
    ],
    "texts": [
     "Deux de ces vins blancs ont un défaut.",
@@ -107,15 +112,16 @@
    ]
   },
   "reel-wine-place-or-grape": {
+   "voice": "azure:fr-FR-HenriNeural",
    "durations": [
-    2.47,
-    2.9,
-    3.14,
-    4.28,
-    4.88,
-    3.12,
-    3.62,
-    2.21
+    2.26,
+    3.7,
+    3.16,
+    3.97,
+    3.95,
+    2.8,
+    3.0,
+    2.16
    ],
    "texts": [
     "L’étiquette indique-t-elle le lieu ou le cépage ?",
@@ -129,15 +135,16 @@
    ]
   },
   "reel-spirits-guess-the-spirit": {
+   "voice": "azure:fr-FR-VivienneMultilingualNeural",
    "durations": [
-    1.7,
-    2.79,
+    1.71,
+    3.11,
+    3.6,
     3.12,
-    2.69,
-    1.12,
-    2.76,
-    2.83,
-    2.29
+    1.97,
+    2.88,
+    2.9,
+    2.43
    ],
    "texts": [
     "Trouvez-le avant l’indice 3.",

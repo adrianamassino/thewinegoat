@@ -3,12 +3,12 @@
 Files: `posts/<post>/` (carousels, 1080×1350, upload the slides in numeric order), `reels/` (MP4 1080×1920, 30 fps, H.264 + AAC, under 9.5 MB, with a `_cover.png` to set as the cover), `stories/` (4 single interactive frames, 1080×1920). `contact-sheet.png` = every slide, story and reel scene; `preview.png` = the profile grid of this batch.
 Translated from the verified English batch (`social/instagram/batch-03/`): same facts, same images. Posting order and times: see `../README.md`.
 Rebuild: `python3 tools/social/i18n/voice.py tts de`, then `NODE_PATH=$(npm root -g) node tools/social/build.js batch-03 --lang=de`, then `python3 tools/social/i18n/voice.py mix de` and `node tools/social/i18n/captions.js de` (texts in `tools/social/i18n/de/`).
-Reels: voiceover in Deutsch (piper de_DE-thorsten-high, neural TTS) over original music (a different style per reel), ducked under the voice; loudness -16 LUFS. Burned-in captions on screen.
+Reels: voiceover in Deutsch (azure:de-DE-KatjaNeural / azure:de-DE-ConradNeural / azure:de-DE-SeraphinaMultilingualNeural / azure:de-DE-FlorianMultilingualNeural, neural TTS) over original music (a different style per reel), ducked under the voice; loudness -16 LUFS. Burned-in captions on screen.
 
 ---
 
 ## Reel · Vom leichtesten zum vollsten?
-Files: `reels/reel-wine-rank-by-body.mp4` (26.8 s) + `reels/reel-wine-rank-by-body_cover.png`
+Files: `reels/reel-wine-rank-by-body.mp4` (31.6 s) + `reels/reel-wine-rank-by-body_cover.png`
 
 **Caption**
 WEIN · LEVEL 1
@@ -22,6 +22,7 @@ Bonus: Sauternes, ein süßer Weißwein, ist auch vollmundig.
 
 3 von 3? Schick das deinem Verkostungsbuddy.
 
+Inhalte geprüft und regelmäßig an die aktuellen Prüfungsspezifikationen angepasst.
 Kostenlos üben auf thewinegoat.com
 
 #wset #wset1 #wset2 #wein #weinprobe #weinverkostung #sommelier #rotwein #beaujolais #cabernetsauvignon #weinwissen #weinquiz
@@ -32,7 +33,7 @@ Animiertes Reel auf cremefarbenem Hintergrund mit dem Badge „Wein · Level 1�
 ---
 
 ## Reel · Errate die Rebsorte in 3 Hinweisen
-Files: `reels/reel-wine-guess-the-grape.mp4` (25.7 s) + `reels/reel-wine-guess-the-grape_cover.png`
+Files: `reels/reel-wine-guess-the-grape.mp4` (28.4 s) + `reels/reel-wine-guess-the-grape_cover.png`
 
 **Caption**
 WEIN · LEVEL 2
@@ -42,6 +43,7 @@ Hinweis 2: von trocken bis süß; an der Mosel oft leicht.
 Hinweis 3: mit dem Alter Honig und Petrol.
 Schreib deine Antwort vor der Auflösung, dann sag uns, welcher Hinweis es verraten hat: 1, 2 oder 3?
 
+Inhalte geprüft und regelmäßig an die aktuellen Prüfungsspezifikationen angepasst.
 Kostenlos üben auf thewinegoat.com
 
 Foto: reife weiße Traube am Rebstock · Julian Herzog, CC BY 4.0; die Mosel zwischen Weinbergen bei Neumagen-Dhron · Dietmar Rabich, CC BY-SA 4.0 (via Wikimedia Commons)
@@ -54,7 +56,7 @@ Animiertes Reel auf cremefarbenem Hintergrund mit dem Badge „Wein · Level 2�
 ---
 
 ## Reel · POV: deine erste Blindverkostung
-Files: `reels/reel-wine-pov-blind-tasting.mp4` (23.3 s) + `reels/reel-wine-pov-blind-tasting_cover.png`
+Files: `reels/reel-wine-pov-blind-tasting.mp4` (32.1 s) + `reels/reel-wine-pov-blind-tasting_cover.png`
 
 **Caption**
 WEIN · LEVEL 3
@@ -67,6 +69,7 @@ Qualität? Zähl bis vier: Balance, Länge, Intensität, Komplexität.
 
 Bei welchem Schritt gerätst du in Panik? Markiere deinen Verkostungsbuddy 👇
 
+Inhalte geprüft und regelmäßig an die aktuellen Prüfungsspezifikationen angepasst.
 Kostenlos üben auf thewinegoat.com
 
 #wset #wset3 #wsetlevel3 #blindverkostung #weinverkostung #sommelier #verkostungsnotiz #weinprüfung #weinwissen #wein #weinliebe
@@ -77,7 +80,7 @@ Animiertes Reel auf tief bordeauxrotem Hintergrund mit dem Badge „Wein · Leve
 ---
 
 ## Reel · Red Flags bei einer Weinprobe
-Files: `reels/reel-wine-red-flags-tasting.mp4` (24.4 s) + `reels/reel-wine-red-flags-tasting_cover.png`
+Files: `reels/reel-wine-red-flags-tasting.mp4` (26.5 s) + `reels/reel-wine-red-flags-tasting_cover.png`
 
 **Caption**
 WEIN · LEVEL 1
@@ -91,6 +94,7 @@ WEIN · LEVEL 1
 
 Kommentiere die Nummer, die du am häufigsten siehst 👇 Schick das an deine Verkostungsrunde.
 
+Inhalte geprüft und regelmäßig an die aktuellen Prüfungsspezifikationen angepasst.
 Kostenlos üben auf thewinegoat.com
 
 #wset #wset1 #wset2 #weinprobe #wein #weinverkostung #sommelier #weinwissen #weinliebe #weinbar #weinseminar
@@ -101,7 +105,7 @@ Animiertes Reel auf tiefgrünem Hintergrund mit dem Badge „Wein · Level 1“ 
 ---
 
 ## Reel · Findest du den fehlerhaften Wein?
-Files: `reels/reel-wine-spot-the-fault.mp4` (24.8 s) + `reels/reel-wine-spot-the-fault_cover.png`
+Files: `reels/reel-wine-spot-the-fault.mp4` (29.5 s) + `reels/reel-wine-spot-the-fault_cover.png`
 
 **Caption**
 WEIN · LEVEL 3
@@ -113,6 +117,7 @@ Twist: Bei Weinen in oxidativem Stil sind diese Noten der Stil, kein Fehler.
 
 Hast du A gewählt? Kommentiere deinen Buchstaben 👇 Speicher das für die Theorie.
 
+Inhalte geprüft und regelmäßig an die aktuellen Prüfungsspezifikationen angepasst.
 Kostenlos üben auf thewinegoat.com
 
 #wset #wset2 #wset3 #weinfehler #korkschmecker #tca #weinverkostung #sommelier #weinwissen #weisswein #wein
@@ -123,7 +128,7 @@ Animiertes Reel auf tiefgrünem Hintergrund mit dem Badge „Wein · Level 3“.
 ---
 
 ## Reel · Ort oder Rebsorte? Alte und Neue Welt
-Files: `reels/reel-wine-place-or-grape.mp4` (31.7 s) + `reels/reel-wine-place-or-grape_cover.png`
+Files: `reels/reel-wine-place-or-grape.mp4` (32.7 s) + `reels/reel-wine-place-or-grape_cover.png`
 
 **Caption**
 WEIN · LEVEL 2
@@ -137,6 +142,7 @@ Faustregel: In Europa oft der Ort, anderswo oft die Rebsorte.
 
 Welches Etikett hat dich erwischt? Kommentiere 1 bis 5 👇
 
+Inhalte geprüft und regelmäßig an die aktuellen Prüfungsspezifikationen angepasst.
 Kostenlos üben auf thewinegoat.com
 
 #wset #wset1 #wset2 #weinetikett #altewelt #neuewelt #chablis #rioja #bordeaux #weinwissen #sommelier #wein
@@ -147,7 +153,7 @@ Animiertes Reel auf cremefarbenem Hintergrund mit dem Badge „Wein · Level 2�
 ---
 
 ## Reel · Errate die Spirituose in 3 Hinweisen
-Files: `reels/reel-spirits-guess-the-spirit.mp4` (26.9 s) + `reels/reel-spirits-guess-the-spirit_cover.png`
+Files: `reels/reel-spirits-guess-the-spirit.mp4` (34.6 s) + `reels/reel-spirits-guess-the-spirit_cover.png`
 
 **Caption**
 SPIRITUOSEN · LEVEL 1
@@ -159,6 +165,7 @@ Bonus: „London Dry“ kann überall hergestellt werden. Es heißt, die Aromen 
 
 Bei welchem Hinweis wusstest du es? Kommentiere 1, 2 oder 3 👇
 
+Inhalte geprüft und regelmäßig an die aktuellen Prüfungsspezifikationen angepasst.
 Kostenlos üben auf thewinegoat.com
 
 Foto: getrocknete Koriandersamen · Sanjay Acharya, CC BY-SA 4.0; Orangen-, Zitronen- und Limettenscheiben im Gegenlicht · Scott Bauer, USDA, gemeinfrei (via Wikimedia Commons)
@@ -183,6 +190,7 @@ Dann teste dich: zwei Fragen, Antworten auf der nächsten Folie.
 Welche zwei Rebsorten verwechselst du immer? 👇
 Speichern · Teile es mit deinem Lernbuddy
 
+Inhalte geprüft und regelmäßig an die aktuellen Prüfungsspezifikationen angepasst.
 Kostenlos üben auf thewinegoat.com
 
 Foto: rote Trauben an einer Weinpergola auf Kreta · Dietmar Rabich, CC BY-SA 4.0 (via Wikimedia Commons)
@@ -209,6 +217,7 @@ Teste dich: Ein Weinbrand riecht nach Backpflaume. Welche Rebsorte ist der Hinwe
 Team Cognac oder Team Armagnac? 👇
 Speichern · Teile es mit deinem Lernbuddy
 
+Inhalte geprüft und regelmäßig an die aktuellen Prüfungsspezifikationen angepasst.
 Kostenlos üben auf thewinegoat.com
 
 #wsetspirits #wset #spirituosen #cognac #armagnac #brandy #weinbrand #brennblase #barkeeper #spirituosenwissen #bar
@@ -232,6 +241,7 @@ SAKE · LEVEL 1
 
 Wie viele hast du geglaubt? 👇 Speicher das für deine Sake-Prüfung.
 
+Inhalte geprüft und regelmäßig an die aktuellen Prüfungsspezifikationen angepasst.
 Kostenlos üben auf thewinegoat.com
 
 #sake #wsetsake #nihonshu #japanischersake #ginjo #nigori #sakeliebe #japanischeküche #sakewissen #getränke
@@ -255,6 +265,7 @@ BIER · LEVEL 1
 
 Welchen machst du auch? 👇 Schick es deinem Bierbuddy.
 
+Inhalte geprüft und regelmäßig an die aktuellen Prüfungsspezifikationen angepasst.
 Kostenlos üben auf thewinegoat.com
 
 Foto: leere Flaschen aus braunem, olivfarbenem, grünem und blauem Glas · George Chernilevsky, gemeinfrei (via Wikimedia Commons)
@@ -280,6 +291,7 @@ Du hast Level 3 und willst in die Tiefe? → Diploma (sechs Units, D1 bis D6).
 Wo stehst du gerade? Kommentiere L1, L2, L3 oder D und dein Prüfungsdatum 👇
 Schick es dem Freund, der immer fragt, wo man anfängt.
 
+Inhalte geprüft und regelmäßig an die aktuellen Prüfungsspezifikationen angepasst.
 Kostenlos üben auf thewinegoat.com
 
 #wset #wset1 #wset2 #wset3 #wsetdiploma #weinkurs #weinwissen #weinseminar #sommelier #wein #weinlernen
@@ -304,6 +316,7 @@ WEIN · LEVEL 3
 Wie viele hast du geglaubt? Kommentiere deinen Punktestand von 0 bis 5 👇
 Speichern · Teile es mit deinem Lernbuddy
 
+Inhalte geprüft und regelmäßig an die aktuellen Prüfungsspezifikationen angepasst.
 Kostenlos üben auf thewinegoat.com
 
 Foto: drei Korkenzieher auf einem Holztisch · Alvesgaspar, CC BY-SA 4.0 (via Wikimedia Commons)
@@ -329,6 +342,7 @@ Falle: „20 Year Old Tawny“ heißt nicht mindestens 20 Jahre. Wisch weiter, u
 Ruby oder Tawny: was ist deiner? 👇
 Speichern · Teile es mit deinem Lernbuddy
 
+Inhalte geprüft und regelmäßig an die aktuellen Prüfungsspezifikationen angepasst.
 Kostenlos üben auf thewinegoat.com
 
 Foto: Rabelo-Boot mit Fässern auf dem Douro in Porto · Krzysztof Golik, CC BY-SA 4.0 (via Wikimedia Commons)
