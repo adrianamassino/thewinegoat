@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Build one language of a localised Instagram batch.
 #   tools/social/i18n/build-lang.sh <lang> [stills|reels|all] [batch-03]
-# stills: voiceover lines (scene timing), carousels, stories, reel covers, contact sheet + grid, captions.md
+# stills: voiceover lines (Azure voices: exits with code 3 and writes tools/tts/requests/social-<batch>-<lang>.json when
+#         some lines are not recorded yet: push it, wait, pull, run again), scene timing, carousels, stories, reel covers, contact sheet + grid, captions.md
 # reels:  render the reels (x264 veryfast) and lay the voiceover over the music
 set -euo pipefail
 cd "$(dirname "$0")/../../.."

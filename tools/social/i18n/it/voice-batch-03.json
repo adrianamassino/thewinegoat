@@ -1,17 +1,18 @@
 {
- "voice": "kokoro if_sara",
+ "voice": "azure:it-IT-IsabellaNeural / azure:it-IT-GiuseppeMultilingualNeural / azure:it-IT-ElsaNeural / azure:it-IT-DiegoNeural",
  "lead": 0.25,
  "reels": {
   "reel-wine-rank-by-body": {
+   "voice": "azure:it-IT-IsabellaNeural",
    "durations": [
-    3.0,
-    2.69,
-    3.46,
-    2.05,
-    2.18,
-    2.88,
-    3.26,
-    2.23
+    4.44,
+    2.67,
+    4.41,
+    2.35,
+    2.29,
+    3.32,
+    3.41,
+    2.22
    ],
    "texts": [
     "Tre rossi. Qual è il più leggero, quale il più pieno?",
@@ -25,14 +26,15 @@
    ]
   },
   "reel-wine-guess-the-grape": {
+   "voice": "azure:it-IT-GiuseppeMultilingualNeural",
    "durations": [
-    2.66,
-    2.7,
-    3.88,
-    3.73,
-    1.39,
-    4.66,
-    2.58
+    2.77,
+    3.79,
+    5.04,
+    4.19,
+    1.95,
+    6.07,
+    2.87
    ],
    "texts": [
     "Riesci a dirla prima del terzo indizio?",
@@ -45,14 +47,15 @@
    ]
   },
   "reel-wine-pov-blind-tasting": {
+   "voice": "azure:it-IT-ElsaNeural",
    "durations": [
-    3.23,
-    3.07,
-    3.03,
-    1.97,
-    3.43,
-    2.12,
-    3.57
+    3.46,
+    4.13,
+    3.96,
+    1.78,
+    3.67,
+    2.22,
+    4.18
    ],
    "texts": [
     "Esame di degustazione del Livello 3, bicchiere 1…",
@@ -65,15 +68,16 @@
    ]
   },
   "reel-wine-red-flags-tasting": {
+   "voice": "azure:it-IT-DiegoNeural",
    "durations": [
-    1.94,
-    3.48,
-    1.99,
-    2.56,
-    2.1,
-    2.69,
-    2.26,
-    3.06
+    3.14,
+    3.83,
+    1.96,
+    2.51,
+    2.43,
+    2.86,
+    2.18,
+    3.24
    ],
    "texts": [
     "Quante ne hai viste? Contale.",
@@ -87,14 +91,15 @@
    ]
   },
   "reel-wine-spot-the-fault": {
+   "voice": "azure:it-IT-IsabellaNeural",
    "durations": [
     2.72,
-    2.61,
-    4.45,
-    4.16,
-    3.09,
-    3.4,
-    2.63
+    2.98,
+    5.65,
+    4.58,
+    3.12,
+    3.25,
+    2.97
    ],
    "texts": [
     "Due di questi vini bianchi sono difettosi.",
@@ -107,15 +112,16 @@
    ]
   },
   "reel-wine-place-or-grape": {
+   "voice": "azure:it-IT-GiuseppeMultilingualNeural",
    "durations": [
-    2.4,
-    2.91,
-    3.14,
-    4.09,
-    4.47,
-    3.13,
-    3.84,
-    2.93
+    2.59,
+    3.81,
+    3.64,
+    4.52,
+    4.24,
+    3.23,
+    3.93,
+    2.75
    ],
    "texts": [
     "L’etichetta indica il luogo o l’uva?",
@@ -129,15 +135,16 @@
    ]
   },
   "reel-spirits-guess-the-spirit": {
+   "voice": "azure:it-IT-ElsaNeural",
    "durations": [
-    2.24,
-    3.08,
-    3.54,
-    2.96,
-    1.39,
-    2.97,
-    2.84,
-    2.74
+    2.07,
+    3.9,
+    4.25,
+    3.71,
+    2.01,
+    3.17,
+    3.15,
+    2.81
    ],
    "texts": [
     "Dillo prima del terzo indizio.",
