@@ -5,10 +5,10 @@ Serie en español rioplatense (Argentina). Publicá 2–3 lecciones por día en 
 Rules for every voice reel: explanatory mini-lesson (no multiple choice, no A/B/C, no guess/rank/match), a matching visual for every step at the moment it is said, mostly wine, captions = full voiceover text + "Practise free on thewinegoat.com" + credits + hashtags (≤ 2,200 characters). See tools/social/README.md.
 
 ## 1 · Por qué el vino tinto es tinto
-Files: `reels/lesson-wine-skins-colour-tannin.mp4` + `reels/lesson-wine-skins-colour-tannin_cover.png` · Vino · Nivel 1 · 58.8 s · 8.6 MB · -15.2 LUFS, true peak -1.6 dBTP
-**Music:** ukulele · **Voice:** piper:vits-piper-es_AR-daniela-high · caption 1343/2200 characters
+Files: `reels/lesson-wine-skins-colour-tannin.mp4` + `reels/lesson-wine-skins-colour-tannin_cover.png` · Vino · Nivel 1 · 70.4 s · 8.54 MB · -15 LUFS, true peak -1.7 dBTP
+**Music:** ukulele · **Voice:** azure:es-AR-ElenaNeural · caption 1383/2200 characters
 
-**Caption** (copy as is: full voiceover text, CTA, credits, hashtags)
+**Caption** (copy as is: full voiceover text, credits, hashtags, closing CTA line)
 ```
 VINO · NIVEL 1
 Por qué el vino tinto es tinto
@@ -25,11 +25,13 @@ El rosado arranca igual, pero el contacto con los hollejos es corto: apenas unas
 
 Para el blanco, la uva se muele y se prensa antes, así que fermenta solo el jugo. Por eso los blancos son pálidos y casi no tienen taninos. Hasta se puede hacer un blanco con uvas tintas, si sacás los hollejos enseguida.
 
-Blanco: prensado antes de fermentar. Rosado: unas horas con los hollejos. Tinto: fermentado con los hollejos. Practicá gratis las preguntas de elaboración en thewinegoat.com.
-
-Practicá gratis en thewinegoat.com
+Blanco: prensado antes de fermentar. Rosado: unas horas con los hollejos. Tinto: fermentado con los hollejos.
 
 #wset #wset1 #vino #vinoargentino #malbec #vinotinto #vinorosado #vinoblanco #elaboracion #taninos #sommelier #aprendersobrevino
+
+Contenido verificado y actualizado periódicamente según las especificaciones vigentes del examen.
+
+Practicá gratis en thewinegoat.com/es-ar
 ```
 
 **Alt text**

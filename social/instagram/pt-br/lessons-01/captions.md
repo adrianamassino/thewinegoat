@@ -5,10 +5,10 @@ Série em português do Brasil. Publique 2–3 aulas por dia nesta ordem.
 Rules for every voice reel: explanatory mini-lesson (no multiple choice, no A/B/C, no guess/rank/match), a matching visual for every step at the moment it is said, mostly wine, captions = full voiceover text + "Practise free on thewinegoat.com" + credits + hashtags (≤ 2,200 characters). See tools/social/README.md.
 
 ## 1 · Por que o vinho tinto é tinto
-Files: `reels/lesson-wine-skins-colour-tannin.mp4` + `reels/lesson-wine-skins-colour-tannin_cover.png` · Vinho · Nível 1 · 68.5 s · 8.58 MB · -15.6 LUFS, true peak -1.5 dBTP
-**Music:** ukulele · **Voice:** pf_dora · caption 1301/2200 characters
+Files: `reels/lesson-wine-skins-colour-tannin.mp4` + `reels/lesson-wine-skins-colour-tannin_cover.png` · Vinho · Nível 1 · 70.4 s · 8.57 MB · -14.9 LUFS, true peak -1.8 dBTP
+**Music:** ukulele · **Voice:** azure:pt-BR-FranciscaNeural · caption 1335/2200 characters
 
-**Caption** (copy as is: full voiceover text, CTA, credits, hashtags)
+**Caption** (copy as is: full voiceover text, credits, hashtags, closing CTA line)
 ```
 VINHO · NÍVEL 1
 Por que o vinho tinto é tinto
@@ -25,11 +25,13 @@ O rosé começa do mesmo jeito, mas o contato com as cascas é curto: só alguma
 
 No branco, as uvas são esmagadas e prensadas antes, então só o suco fermenta. É por isso que os brancos são pálidos e quase não têm tanino. Dá até para fazer um branco com uvas tintas, se as cascas forem retiradas na hora.
 
-Branco: prensado antes de fermentar. Rosé: algumas horas com as cascas. Tinto: fermentado com as cascas. Pratique grátis as questões de vinificação em thewinegoat.com.
-
-Pratique grátis em thewinegoat.com
+Branco: prensado antes de fermentar. Rosé: algumas horas com as cascas. Tinto: fermentado com as cascas.
 
 #wset #wset1 #vinho #vinhotinto #vinhorose #vinhobranco #vinificacao #taninos #enologia #aprendervinho #sommelier
+
+Conteúdo verificado e atualizado regularmente conforme as especificações atuais do exame.
+
+Pratique grátis em thewinegoat.com/pt-br
 ```
 
 **Alt text**
