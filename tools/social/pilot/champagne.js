@@ -159,7 +159,7 @@ function brand(dark, a = 1) { if (a <= 0) return; c.save(); c.globalAlpha = a; c
 
 /* ---------- captions: the spoken words, a few at a time, the current one in gold ---------- */
 function captions(t) {
-  const l = TL.lines.find((x) => t >= x.t - .05 && t < x.t + x.d + .18); if (!l || l.scene === 'end' || l.scene === 'ask') return;
+  const l = TL.lines.find((x) => t >= x.t - .05 && t < x.t + x.d + .18); if (!l || l.scene === 'end' || l.scene === 'ask' || l.i === 0) return;
   const words = l.text.split(' '), wt = words.map((w) => w.length + (/[,:.?]$/.test(w) ? 3 : 0) + 1.5), tot = wt.reduce((a, b) => a + b, 0);
   let acc = 0; const st = wt.map((x) => { const s = acc; acc += x; return l.t + (s / tot) * l.d; });
   const chunks = []; let cur = [];
@@ -179,29 +179,27 @@ function captions(t) {
 const P0 = { x: 540, y: 885, s: 1, rot: 0 };
 function goat(im, x, y, w, k, rot = 0) { if (k <= 0) return; c.save(); c.translate(x, y); c.scale(k, k); c.rotate(rot); c.drawImage(im, -w / 2, -w / 2 * im.height / im.width, w, w * im.height / im.width); c.restore(); }
 function fitTxt(s, x, y, size, maxW, o) { c.font = `${o.w || 700} ${size}px ${o.serif ? 'Fraunces' : '"DM Sans"'}`; const m = c.measureText(s).width; txt(s, x, y, m > maxW ? size * maxW / m : size, o); }
-const mv0 = (t, l2) => io(seg(t, l2 + .6, l2 + 1.4));
 function sHook(t) {
   const u = t - S.hook, l2 = L[1];
-  // the question, asked straight to the viewer
-  const qk = pop(t, S.hook, .4), qa = 1 - seg(t, l2 + .15, l2 + .5);
-  if (qk > 0 && qa > 0) { c.save(); c.globalAlpha = qa; c.translate(540, 420); c.scale(qk, qk); c.rotate(-.02);
-    fitTxt(TX.q1, 0, -62, 104, 980, { serif: true, w: 800, col: C.ink }); fitTxt(TX.q2, 0, 62, 104, 980, { serif: true, w: 800, col: C.burg }); c.restore(); }
-  // suspect number one: a gas cylinder ... refused
-  const inn = out(seg(u, .5, 1.3)), away = seg(t, l2 + .45, l2 + 1.2), tx = lerp(1300, 800, inn) + away * away * 600, ty = 930 + away * away * 900, tr = away * 1.2 + (t > l2 && away <= 0 ? Math.sin(t * 40) * .03 : 0);
+  if (t < l2) {   // a real glass being poured, and the question asked straight to the viewer
+    cover(IMG.pour, 0, 0, W, H, 1.06 + u * .035, .34, .5);
+    const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, 'rgba(30,6,16,.78)'); g.addColorStop(.45, 'rgba(30,6,16,.30)'); g.addColorStop(1, 'rgba(30,6,16,.72)'); c.fillStyle = g; c.fillRect(0, 0, W, H);
+    const k1 = pop(t, S.hook, .4), k2 = pop(t, S.hook + .45, .4);
+    c.save(); c.translate(540, 520); c.scale(k1, k1); fitTxt(TX.q1, 0, 0, 132, 980, { serif: true, w: 800, col: C.cream }); c.restore();
+    c.save(); c.translate(540, 690); c.scale(k2, k2); fitTxt(TX.q2, 0, 0, 132, 980, { serif: true, w: 800, col: C.goldS }); c.restore();
+    goat(IMG.think, 800, lerp(2100, 1330, out(seg(u, .5, 1.1))), 440, 1, Math.sin(t * 3) * .04);
+    return; }
+  // "nobody": the gas cylinder shows up and is refused
+  const inn = out(seg(t, l2, l2 + .35)), away = seg(t, l2 + .9, l2 + 1.6), tx = lerp(1300, 830, inn) + away * away * 600, ty = 930 + away * away * 900, tr = away * 1.2;
   c.save(); c.translate(tx, ty); c.rotate(tr); c.scale(.7, .7);
   rr(-90, -300, 180, 620, 80); const tg = c.createLinearGradient(-90, 0, 90, 0); tg.addColorStop(0, '#8d95a3'); tg.addColorStop(.4, '#d5dae2'); tg.addColorStop(1, '#727a88'); c.fillStyle = tg; c.fill();
   rr(-36, -350, 72, 70, 14); c.fillStyle = '#5c6470'; c.fill(); txt('CO₂', 0, 0, 78, { w: 800, col: '#3b424d' }); c.restore();
-  for (let i = 0; i < 3; i++) { const k = pop(t, S.hook + 1.2 + i * .25, .3) * (1 - seg(t, l2 - .1, l2 + .1)); if (k > 0) { c.save(); c.translate(tx - 130 + i * 130, 630 - (i === 1 ? 40 : 0) + Math.sin(t * 4 + i) * 10); c.scale(k, k); c.rotate((i - 1) * .25);
-    txt('?', 0, 0, 96, { serif: true, w: 800, col: C.gold }); c.restore(); } }
-  const x = pop(t, l2, .3); if (x > 0 && away < 1) { c.save(); c.translate(tx, 930); c.scale(x * .85, x * .85); c.rotate(-.12); c.globalAlpha = 1 - away; c.strokeStyle = '#d7263d'; c.lineWidth = 46; c.lineCap = 'round';
+  const x = pop(t, l2 + .3, .3); if (x > 0 && away < 1) { c.save(); c.translate(tx, 930); c.scale(x * .85, x * .85); c.rotate(-.12); c.globalAlpha = 1 - away; c.strokeStyle = '#d7263d'; c.lineWidth = 46; c.lineCap = 'round';
     c.beginPath(); c.moveTo(-150, -150); c.lineTo(150, 150); c.moveTo(150, -150); c.lineTo(-150, 150); c.stroke(); c.restore(); }
-  chip(TX.nobody, lerp(540, 830, mv0(t, l2)), lerp(400, 560, mv0(t, l2)), pop(t, l2 + .1, .35), { bg: C.gold, col: C.ink, size: 72 });
-  // the bottle: small while we wonder, then centre stage and see-through
-  const mv = io(seg(t, l2 + .6, l2 + 1.4)), see = io(seg(t, l2 + .9, l2 + 1.6)), bx = lerp(330, 540, mv);
+  chip(TX.nobody, 830, 560, pop(t, l2 + .1, .35) * (1 - seg(t, l2 + 2.2, l2 + 2.5)), { bg: C.gold, col: C.ink, size: 72 });
+  const see = io(seg(t, l2 + 1.3, l2 + 2.0)), bx = 540;
   const glow = see * (0.5 + .5 * Math.sin(t * 5)); if (see > 0) { const g = c.createRadialGradient(bx, 950, 60, bx, 950, 560); g.addColorStop(0, `rgba(240,200,90,${.30 * see + .08 * glow})`); g.addColorStop(1, 'rgba(240,200,90,0)'); c.fillStyle = g; c.fillRect(0, 300, W, 1300); }
-  bottle({ x: bx, y: lerp(1010, 885, mv) + Math.sin(t * 2.2) * 6, s: lerp(.74, 1, mv), rot: Math.sin(t * 1.6) * .02 * (1 - mv), solid: 1 - see, label: 1 - see, cap: 'cork', cage: 1 - see, foil: 1 - see, inside: () => fizz(t, 34, see) });
-  // our goat wonders with us, then leaves the stage to the bottle
-  goat(IMG.think, lerp(1300, 870, out(seg(u, .15, .7))) + mv * 500, 1310, 320, 1, Math.sin(t * 3) * .05);
+  bottle({ ...P0, y: 885 + Math.sin(t * 2.2) * 6, solid: 1 - see, label: 1 - see, cap: 'cork', cage: 1 - see, foil: 1 - see, inside: () => fizz(t, 34, see) });
 }
 function sBase(t) {
   const u = t - S.base, ph = 1 - io(seg(u, 1.25, 1.75));
@@ -373,7 +371,7 @@ function sDose(t) {
     c.fillStyle = C.gold; c.beginPath(); for (let j = 0; j < 8; j++) { const rr2 = j % 2 ? 6 : 22, an = j / 8 * 6.283; c.lineTo(Math.cos(an) * rr2, Math.sin(an) * rr2); } c.fill(); c.restore(); }
 }
 function sAsk(t) {
-  const a = S.ask, u = t - a, cm = TL.lines.find((l, i) => l.scene === 'ask' && i > TL.lines.findIndex((x) => x.scene === 'ask')); cover(IMG.pour, 0, 0, W, H, 1.08 + u * .03, .32, .5);
+  const a = S.ask, u = t - a, cm0 = 0, cm = TL.lines.find((l, i) => l.scene === 'ask' && i > TL.lines.findIndex((x) => x.scene === 'ask')); cover(IMG.toast, 0, 0, W, H, 1.08 + u * .03, .8, .5);
   c.fillStyle = 'rgba(44,9,23,.62)'; c.fillRect(0, 0, W, H);
   const k = pop(t, a + .05, .4); c.save(); c.translate(540, 640); c.scale(k, k); c.rotate(-.03);
   fitTxt(TX.ask1, 0, -100, 180, 960, { serif: true, w: 800, col: C.cream }); fitTxt(TX.ask2, 0, 100, 180, 960, { serif: true, w: 800, col: C.goldS }); c.restore();
@@ -414,12 +412,12 @@ window.draw = function (t) {
   SC[s](t);
   // quick wipe between scenes: a soft flash that hides the cut
   for (const n of ORDER.slice(1)) { const d = Math.abs(t - S[n]); if (d < .14 && !['tirage', 'ferm', 'press', 'dose'].includes(n)) { c.fillStyle = `rgba(251,247,241,${(1 - d / .14) * .85})`; c.fillRect(0, 0, W, H); } }
-  if (s !== 'end') brand(dark > .5 || s === 'ask', 1);
+  if (s !== 'end') brand(dark > .5 || s === 'ask' || t < L[1], 1);
   captions(t);
 };
 window.ready = (async () => {
   const load = (k, src) => new Promise((ok, no) => { const i = new Image(); i.onload = () => { IMG[k] = i; ok(); }; i.onerror = () => no(new Error(src)); i.src = src; });
-  await Promise.all([load('logo', 'img/logo-emblem.webp'), load('wm', 'img/wordmark-light.webp'), load('think', 'img/goat-think.webp'), load('cheers', 'img/goat-cheers.webp'),
+  await Promise.all([load('logo', 'img/logo-emblem.webp'), load('wm', 'img/wordmark-light.webp'), load('think', 'img/goat-think.webp'), load('cheers', 'img/goat-cheers.webp'), load('toast', 'img/photos/wine-glasses-toast-sylvester-happy-new-year-sparkling-wine-pixabay-6897648.webp'),
     load('vine', 'img/photos/champagne-vineyards-montagne-de-reims-marne.webp'), load('pour', 'img/photos/wine-bottling-line-drink-alcohol-sparkling-wine-glass-bottl-pixabay-5087479.webp')]);
   await Promise.all(['600 40px Fraunces', '800 40px Fraunces', '500 40px "DM Sans"', '700 40px "DM Sans"', '800 40px "DM Sans"'].map((f) => document.fonts.load(f)));
   return true;

@@ -5,87 +5,70 @@
  "lines": [
   {
    "scene": "hook",
-   "style": "cheerful",
    "text": "Secondo te, chi mette le bollicine nello Champagne?"
   },
   {
    "scene": "hook",
-   "style": "cheerful",
    "text": "Nessuno! Le fa la bottiglia, tutta da sola."
   },
   {
    "scene": "base",
-   "style": "chat",
    "text": "Guarda: all’inizio è un vino fermo. Zero bollicine."
   },
   {
    "scene": "tirage",
-   "style": "chat",
    "text": "Poi arrivano loro: un po’ di zucchero e tanti piccoli lieviti."
   },
   {
    "scene": "tirage",
-   "style": "chat",
    "text": "Si chiude con un tappo a corona, come una birra."
   },
   {
    "scene": "ferm",
-   "style": "chat",
    "text": "E giù in cantina, al buio, i lieviti si mangiano lo zucchero e sbuffano anidride carbonica."
   },
   {
    "scene": "ferm",
-   "style": "chat",
    "text": "Ma il gas non può scappare, e così si scioglie nel vino."
   },
   {
    "scene": "press",
-   "style": "cheerful",
    "text": "Risultato? Sei bar di pressione: quasi il triplo di una gomma d’auto!"
   },
   {
    "scene": "lees",
-   "style": "chat",
    "text": "Adesso serve pazienza: almeno quindici mesi in cantina, tre anni per un millesimato."
   },
   {
    "scene": "riddle",
-   "style": "chat",
    "text": "Intanto i lieviti, esausti, lasciano un deposito."
   },
   {
    "scene": "riddle",
-   "style": "chat",
    "text": "Per toglierlo si gira e si inclina la bottiglia, un po’ ogni giorno, finché scende tutto nel collo."
   },
   {
    "scene": "disg",
-   "style": "cheerful",
    "text": "E qui viene il bello: si ghiaccia il collo, si toglie il tappo, e la pressione spara fuori tutto!"
   },
   {
    "scene": "dose",
-   "style": "chat",
    "text": "Un goccio di vino e zucchero decide se sarà brut o più dolce."
   },
   {
    "scene": "dose",
-   "style": "cheerful",
    "text": "Sughero, gabbietta, ed è pronto da stappare!"
   },
   {
    "scene": "ask",
-   "style": "cheerful",
    "text": "E tu, lo sapevi?"
   },
   {
    "scene": "ask",
-   "style": "cheerful",
    "text": "Scrivimelo nei commenti!"
   },
   {
    "scene": "end",
-   "style": "cheerful",
    "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando. Ti aspetto!"
   }
  ]
