@@ -1,0 +1,21 @@
+#!/usr/bin/env python3
+"""Pilot reel: timeline from the recorded Azure clips. usage: timeline.py <script.json> <workdir> -> <workdir>/timeline.json"""
+import json, os, sys
+import numpy as np, soundfile as sf
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'tts'))
+import clips as AZ
+s = json.load(open(sys.argv[1])); wd = sys.argv[2]; os.makedirs(wd + '/wav', exist_ok=True)
+t = 0.35; out = []; prev = None
+for i, l in enumerate(s['lines']):
+    mp3 = AZ.find(s['voice'], l['text'])
+    if not mp3: sys.exit('not recorded: ' + l['text'])
+    wav = f'{wd}/wav/{i:02d}.wav'; AZ.to_wav(mp3, wav, 44100)
+    x, sr = sf.read(wav); e = np.abs(x) > 0.012; ix = np.nonzero(e)[0]   # trim the silence Azure leaves around a sentence
+    a, b = max(0, ix[0] - int(.03 * sr)), min(len(x), ix[-1] + int(.12 * sr)); x = x[a:b]; sf.write(wav, x, sr); d = len(x) / sr
+    if prev is not None: t += {'ask': 0.7, 'end': 1.1}.get(l['scene'], 0.42) if l['scene'] != prev else 0.2
+    out.append({'i': i, 'scene': l['scene'], 'text': l['text'], 't': round(t, 3), 'd': round(d, 3), 'wav': wav})
+    t += d; prev = l['scene']
+tl = {'id': s['id'], 'lang': s['lang'], 'lines': out, 'dur': round(t + 2.6, 2), 'voiceEnd': round(t, 2)}
+json.dump(tl, open(wd + '/timeline.json', 'w'), ensure_ascii=False, indent=1)
+for o in out: print(f"{o['t']:6.2f} {o['d']:5.2f} {o['scene']:7s} {o['text']}")
+print('dur', tl['dur'])

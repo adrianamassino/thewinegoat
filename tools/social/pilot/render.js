@@ -1,0 +1,33 @@
+#!/usr/bin/env node
+/* Pilot reel renderer: draws tools/social/pilot/<scene>.js frame by frame in Chromium and pipes the frames to ffmpeg.
+   node render.js <workdir> stills 1.2,4,7      -> <workdir>/still-<t>.jpg  (to look at single moments)
+   node render.js <workdir> video               -> <workdir>/video.mp4 (silent, 30 fps, 1080x1920) */
+'use strict';
+const fs = require('fs'), path = require('path'), { spawn } = require('child_process');
+const { chromium } = require('playwright');
+const ROOT = path.resolve(__dirname, '..', '..', '..');
+const [wd, mode, arg] = process.argv.slice(2);
+const TL = JSON.parse(fs.readFileSync(path.join(wd, 'timeline.json'), 'utf8'));
+const TX = JSON.parse(fs.readFileSync(path.join(__dirname, `labels.${TL.lang}.json`), 'utf8'));
+const html = `<!doctype html><html><head><meta charset="utf-8"><base href="file://${ROOT}/"><style>
+@font-face{font-family:"Fraunces";font-weight:600;src:url(fonts/fraunces-600.woff2) format("woff2")}
+@font-face{font-family:"Fraunces";font-weight:800;src:url(fonts/fraunces-800.woff2) format("woff2")}
+@font-face{font-family:"DM Sans";font-weight:500;src:url(fonts/dmsans-500.woff2) format("woff2")}
+@font-face{font-family:"DM Sans";font-weight:700;src:url(fonts/dmsans-700.woff2) format("woff2")}
+@font-face{font-family:"DM Sans";font-weight:800;src:url(fonts/dmsans-800.woff2) format("woff2")}
+html,body{margin:0;background:#000}canvas{display:block}</style></head><body><canvas id="c" width="1080" height="1920"></canvas>
+<script>window.TL=${JSON.stringify(TL)};window.TX=${JSON.stringify(TX)};</script><script src="tools/social/pilot/champagne.js"></script></body></html>`;
+(async () => {
+  const page = path.join(wd, 'page.html'); fs.writeFileSync(page, html);
+  const b = await chromium.launch({ args: ['--allow-file-access-from-files'] });
+  const p = await b.newPage({ viewport: { width: 1080, height: 1920 } });
+  p.on('pageerror', (e) => { console.error('PAGE ERROR', e.message); process.exitCode = 1; });
+  await p.goto('file://' + page); await p.evaluate(() => window.ready);
+  const shot = async (t) => { await p.evaluate((x) => window.draw(x), t); return p.screenshot({ type: 'jpeg', quality: 93 }); };
+  if (mode === 'stills') { for (const t of arg.split(',').map(Number)) fs.writeFileSync(path.join(wd, `still-${t.toFixed(2)}.jpg`), await shot(t)); }
+  else { const fps = 30, n = Math.round(TL.dur * fps);
+    const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(fps), '-c:v', 'mjpeg', '-i', '-', '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', path.join(wd, 'video.mp4')], { stdio: ['pipe', 'inherit', 'inherit'] });
+    for (let i = 0; i < n; i++) { const buf = await shot(i / fps); if (!ff.stdin.write(buf)) await new Promise((r) => ff.stdin.once('drain', r)); if (i % 300 === 0) console.log(`frame ${i}/${n}`); }
+    ff.stdin.end(); await new Promise((r) => ff.on('close', r)); }
+  await b.close();
+})();
