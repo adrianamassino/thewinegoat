@@ -9,7 +9,7 @@ t = 0.35; out = []; prev = None
 for i, l in enumerate(s['lines']):
     wav = f'{wd}/wav/{i:02d}.wav'
     if 'Neural' in s['voice']:                      # Azure voice, recorded on GitHub and kept in the repo
-        mp3 = AZ.find(s['voice'], l['text'].replace('\u00a0', ' ')) or AZ.find(s['voice'], l['text'])
+        mp3 = AZ.find(s['voice'], l['text'], '0%', l.get('style'))
         if not mp3: sys.exit('not recorded: ' + l['text'])
         AZ.to_wav(mp3, wav, 44100)
     else:                                           # English: local Kokoro voice through lib/voice.py
@@ -20,7 +20,7 @@ for i, l in enumerate(s['lines']):
         src = json.load(open(of))['x']['wav']; x, sr = sf.read(src); x = x if x.ndim == 1 else x.mean(axis=1); sf.write(wav, x, sr)
     x, sr = sf.read(wav); e = np.abs(x) > 0.012; ix = np.nonzero(e)[0]   # trim the silence Azure leaves around a sentence
     a, b = max(0, ix[0] - int(.03 * sr)), min(len(x), ix[-1] + int(.12 * sr)); x = x[a:b]; sf.write(wav, x, sr); d = len(x) / sr
-    if prev is not None: t += {'ask': 0.7, 'end': 1.1}.get(l['scene'], 0.42) if l['scene'] != prev else 0.2
+    if prev is not None: t += {'ask': 0.7, 'end': 0.9}.get(l['scene'], 0.42) if l['scene'] != prev else 0.2
     out.append({'i': i, 'scene': l['scene'], 'text': l['text'], 't': round(t, 3), 'd': round(d, 3), 'wav': wav})
     t += d; prev = l['scene']
 tl = {'id': s['id'], 'lang': s['lang'], 'lines': out, 'dur': round(t + 2.6, 2), 'voiceEnd': round(t, 2)}
