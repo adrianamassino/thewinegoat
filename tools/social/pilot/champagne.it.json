@@ -1,0 +1,23 @@
+{
+ "id": "champagne-bollicine",
+ "lang": "it",
+ "voice": "it-IT-IsabellaNeural",
+ "lines": [
+  {"scene": "hook",   "text": "Nessuno mette le bollicine nello Champagne."},
+  {"scene": "hook",   "text": "Le fa la bottiglia, da sola."},
+  {"scene": "base",   "text": "Si parte da un vino fermo: zero bollicine."},
+  {"scene": "tirage", "text": "Prima di chiudere la bottiglia si aggiungono zucchero e lieviti."},
+  {"scene": "tirage", "text": "Tappo a corona, come una birra."},
+  {"scene": "ferm",   "text": "In cantina, al buio, i lieviti mangiano lo zucchero e liberano anidride carbonica."},
+  {"scene": "ferm",   "text": "Il gas non può uscire, quindi si scioglie nel vino."},
+  {"scene": "press",  "text": "Pressione: circa sei bar, quasi il triplo di una gomma d’auto."},
+  {"scene": "lees",   "text": "Poi la bottiglia riposa in cantina: almeno quindici mesi, tre anni per un millesimato."},
+  {"scene": "riddle", "text": "I lieviti esausti lasciano un deposito."},
+  {"scene": "riddle", "text": "Si gira e si inclina la bottiglia, un po’ ogni giorno, finché il deposito scende nel collo."},
+  {"scene": "disg",   "text": "Si ghiaccia solo il collo, si toglie il tappo, e la pressione spara fuori il deposito."},
+  {"scene": "dose",   "text": "Un goccio di vino e zucchero decide se sarà brut o più dolce."},
+  {"scene": "dose",   "text": "Sughero, gabbietta, fatto."},
+  {"scene": "ask",    "text": "Tu lo sapevi?"},
+  {"scene": "end",    "text": "Scopri altre domande su The Wine Goat: preparati, allenati, mettiti alla prova."}
+ ]
+}
