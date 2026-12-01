@@ -151,7 +151,8 @@ def check(ids):
             n = len(c["text"]) + len(_WIDE.findall(c["text"]))
             rows.append((c, (dur, peak, mean, n / dur if dur else 0)))
         done = [r for r in rows if r[1]]
-        cps = sorted(r[1][3] for r in done if len(r[0]["text"]) >= 25)
+        size = lambda c: len(c["text"]) + len(_WIDE.findall(c["text"]))
+        cps = sorted(r[1][3] for r in done if size(r[0]) >= 25)
         med = cps[len(cps) // 2] if cps else 0
         flags = []
         for c, m in rows:
@@ -161,8 +162,8 @@ def check(ids):
             if dur < 0.25: why.append("empty")
             if peak is not None and peak > -0.1: why.append(f"clipped (peak {peak} dB)")
             if mean is not None and mean < -40: why.append(f"very quiet (mean {mean} dB)")
-            if med and len(c["text"]) >= 25 and not (0.6 * med <= r <= 1.5 * med): why.append(f"{r:.1f} characters/s against a median of {med:.1f}")
-            if len(c["text"]) < 25 and dur > 4.5: why.append(f"{dur:.1f} s for {len(c['text'])} characters")
+            if med and size(c) >= 25 and not (0.6 * med <= r <= 1.5 * med): why.append(f"{r:.1f} characters/s against a median of {med:.1f}")
+            if size(c) < 25 and dur > 4.5: why.append(f"{dur:.1f} s for {len(c['text'])} characters")
             if why: flags.append(("; ".join(why), c, f"{dur:.2f} s"))
         tot = sum(m[0] for _, m in done)
         voices = sorted({c["voice"] for c in cl})

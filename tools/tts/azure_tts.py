@@ -29,7 +29,7 @@ _raw_region = os.environ.get("AZURE_SPEECH_REGION", "")
 REGION = re.sub(r"[^a-z0-9]", "", _raw_region.strip().lower())
 if not re.fullmatch(r"[a-z0-9]{4,30}", REGION):   # the region is not a secret: fall back to where the resource was created
     print(f"AZURE_SPEECH_REGION looks wrong (length {len(_raw_region)}), using northeurope"); REGION = "northeurope"
-FMT = "audio-48khz-192kbitrate-mono-mp3"
+FMT = "audio-48khz-96kbitrate-mono-mp3"   # mono speech: 96 kbit/s is transparent and keeps the repo small (about 50 KB a sentence)
 MONTHLY_CAP = int(os.environ.get("TTS_MONTHLY_CAP", "450000"))   # our own stop, below Azure's free monthly allowance
 USAGE = os.path.join(ROOT, "out", "usage.json")                  # characters sent to Azure, per calendar month (UTC)
 PAUSE = float(os.environ.get("TTS_PAUSE", "3.2"))                # seconds between recordings (free tier: 20 requests a minute)
