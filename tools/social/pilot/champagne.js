@@ -443,6 +443,6 @@ window.ready = (async () => {
   const load = (k, src) => new Promise((ok, no) => { const i = new Image(); i.onload = () => { IMG[k] = i; ok(); }; i.onerror = () => no(new Error(src)); i.src = src; });
   await Promise.all([load('logo', 'img/logo-emblem.webp'), load('wm', 'img/wordmark-light.webp'), load('think', 'img/goat-think.webp'), load('cheers', 'img/goat-cheers.webp'), load('toast', 'img/photos/wine-glasses-toast-sylvester-happy-new-year-sparkling-wine-pixabay-6897648.webp'),
     ]);
-  await Promise.all(['600 40px Fraunces', '800 40px Fraunces', '500 40px "DM Sans"', '700 40px "DM Sans"', '800 40px "DM Sans"'].map((f) => document.fonts.load(f)));
+  await Promise.all(['600 40px Fraunces', '800 40px Fraunces', '500 40px "DM Sans"', '700 40px "DM Sans"', '800 40px "DM Sans"'].map((f) => document.fonts.load(f, 'Aą' + JSON.stringify(window.TX) + window.TL.lines.map((l) => l.text).join(' '))));
   return true;
 })();

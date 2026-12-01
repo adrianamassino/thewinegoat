@@ -12,6 +12,8 @@ const TX = JSON.parse(fs.readFileSync(path.join(__dirname, `labels.${TL.lang}.js
 const html = `<!doctype html><html><head><meta charset="utf-8"><base href="file://${ROOT}/"><style>
 @font-face{font-family:"Fraunces";font-weight:600;src:url(fonts/fraunces-600.woff2) format("woff2")}
 @font-face{font-family:"Fraunces";font-weight:800;src:url(fonts/fraunces-800.woff2) format("woff2")}
+@font-face{font-family:"Fraunces";font-weight:600;src:url(fonts/fraunces-ext-600.woff2) format("woff2");unicode-range:U+0100-02AF,U+1E00-1EFF,U+2020,U+20A0-20AB,U+20AD-20CF,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Fraunces";font-weight:800;src:url(fonts/fraunces-ext-800.woff2) format("woff2");unicode-range:U+0100-02AF,U+1E00-1EFF,U+2020,U+20A0-20AB,U+20AD-20CF,U+2113,U+2C60-2C7F,U+A720-A7FF}
 @font-face{font-family:"DM Sans";font-weight:500;src:url(fonts/dmsans-500.woff2) format("woff2")}
 @font-face{font-family:"DM Sans";font-weight:700;src:url(fonts/dmsans-700.woff2) format("woff2")}
 @font-face{font-family:"DM Sans";font-weight:800;src:url(fonts/dmsans-800.woff2) format("woff2")}
