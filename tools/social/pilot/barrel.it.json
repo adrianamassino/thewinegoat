@@ -1,0 +1,98 @@
+{
+ "id": "botte-respira",
+ "topic": "barrel",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "labels": {
+  "q1": "Come respira il vino",
+  "q2": "dentro una botte?",
+  "nobody": "Il segreto è nel legno.",
+  "staves": "doghe di rovere",
+  "hoops": "cerchi di ferro",
+  "noglue": "niente colla, niente chiodi",
+  "swell": "il legno si gonfia",
+  "sealed": "nessuna fessura",
+  "o2": "ossigeno",
+  "tannin": "tannini",
+  "soft": "più morbidi",
+  "angels": "la parte degli angeli",
+  "topup": "rabbocco",
+  "toasting": "tostatura",
+  "vanilla": "vaniglia",
+  "spice": "spezie",
+  "toasty": "tostato",
+  "barrique": "barrique · 225 litri",
+  "cask": "botte grande",
+  "contact": "contatto col legno",
+  "new": "nuova",
+  "used": "usata",
+  "aromas": "aromi"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Come respira il vino dentro una botte?"
+  },
+  {
+   "scene": "hook",
+   "text": "Il segreto è tutto nel legno."
+  },
+  {
+   "scene": "build",
+   "text": "Le doghe di rovere sono tenute insieme solo dai cerchi di ferro."
+  },
+  {
+   "scene": "build",
+   "text": "Niente colla, niente chiodi."
+  },
+  {
+   "scene": "swell",
+   "text": "Il legno bagnato si gonfia e chiude ogni fessura: il vino non esce."
+  },
+  {
+   "scene": "oxy",
+   "text": "Ma l’ossigeno, pochissimo alla volta, riesce a entrare attraverso il legno."
+  },
+  {
+   "scene": "oxy",
+   "text": "Così i tannini si ammorbidiscono e il vino diventa più rotondo."
+  },
+  {
+   "scene": "angel",
+   "text": "Intanto un po’ di vino evapora: è la parte degli angeli."
+  },
+  {
+   "scene": "angel",
+   "text": "Per questo la botte va rabboccata."
+  },
+  {
+   "scene": "toast",
+   "text": "Poi c’è il fuoco: le doghe si piegano tostandole."
+  },
+  {
+   "scene": "toast",
+   "text": "Dalla tostatura arrivano vaniglia, spezie e note tostate."
+  },
+  {
+   "scene": "size",
+   "text": "Una barrique piccola segna il vino molto più di una botte grande."
+  },
+  {
+   "scene": "size",
+   "text": "E una botte nuova dà più aromi di una usata."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "ask",
+   "text": "Scrivilo nei commenti."
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

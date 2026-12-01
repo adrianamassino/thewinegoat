@@ -8,7 +8,8 @@ const { chromium } = require('playwright');
 const ROOT = path.resolve(__dirname, '..', '..', '..');
 const [wd, mode, arg] = process.argv.slice(2);
 const TL = JSON.parse(fs.readFileSync(path.join(wd, 'timeline.json'), 'utf8'));
-const TX = JSON.parse(fs.readFileSync(path.join(__dirname, `labels.${TL.lang}.json`), 'utf8'));
+const TX = Object.assign(JSON.parse(fs.readFileSync(path.join(__dirname, `labels.${TL.lang}.json`), 'utf8')), TL.labels || {});   // shared labels (ending, stores), then the topic's own
+const TOPIC = TL.topic && TL.topic !== 'champagne' ? `<script src="tools/social/pilot/goat.js"></script><script src="tools/social/pilot/${TL.topic}.js"></script>` : '';
 const html = `<!doctype html><html><head><meta charset="utf-8"><base href="file://${ROOT}/"><style>
 @font-face{font-family:"Fraunces";font-weight:600;src:url(fonts/fraunces-600.woff2) format("woff2")}
 @font-face{font-family:"Fraunces";font-weight:800;src:url(fonts/fraunces-800.woff2) format("woff2")}
@@ -21,7 +22,7 @@ const html = `<!doctype html><html><head><meta charset="utf-8"><base href="file:
 @font-face{font-family:"DM Sans";font-weight:700;src:url(fonts/dmsans-ext-700.woff2) format("woff2");unicode-range:U+0100-02AF,U+1E00-1EFF,U+2020,U+20A0-20AB,U+20AD-20CF,U+2113,U+2C60-2C7F,U+A720-A7FF}
 @font-face{font-family:"DM Sans";font-weight:800;src:url(fonts/dmsans-ext-800.woff2) format("woff2");unicode-range:U+0100-02AF,U+1E00-1EFF,U+2020,U+20A0-20AB,U+20AD-20CF,U+2113,U+2C60-2C7F,U+A720-A7FF}
 html,body{margin:0;background:#000}canvas{display:block}</style></head><body><canvas id="c" width="1080" height="1920"></canvas>
-<script>window.TL=${JSON.stringify(TL)};window.TX=${JSON.stringify(TX)};</script><script src="tools/social/pilot/champagne.js"></script></body></html>`;
+<script>window.TL=${JSON.stringify(TL)};window.TX=${JSON.stringify(TX)};</script><script src="tools/social/pilot/champagne.js"></script>${TOPIC}</body></html>`;
 (async () => {
   const page = path.join(wd, 'page.html'); fs.writeFileSync(page, html);
   const b = await chromium.launch({ args: ['--allow-file-access-from-files'] });

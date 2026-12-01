@@ -8,6 +8,10 @@ s = json.load(open(sys.argv[1])); wd = sys.argv[2]; os.makedirs(wd + '/wav', exi
 t = 0.35; out = []; prev = None
 for i, l in enumerate(s['lines']):
     wav = f'{wd}/wav/{i:02d}.wav'
+    if '--dry' in sys.argv:
+        d = 0.5 + len(l['text']) * 0.068
+        if prev is not None: t += {'ask': 0.7, 'end': 0.9}.get(l['scene'], 0.42) if l['scene'] != prev else 0.2
+        out.append({'i': i, 'scene': l['scene'], 'text': l['text'], 't': round(t, 3), 'd': round(d, 3), 'wav': None}); t += d; prev = l['scene']; continue
     if 'Neural' in s['voice']:                      # Azure voice, recorded on GitHub and kept in the repo
         tx, frag = AZ.spoken(l.get('say', l['text'])); mp3 = AZ.find(s['voice'], tx, '0%', l.get('style'), frag)   # 'say': how the voice must pronounce it (SSML allowed), the captions keep 'text'
         if not mp3: sys.exit('not recorded: ' + l['text'])
@@ -23,7 +27,7 @@ for i, l in enumerate(s['lines']):
     if prev is not None: t += {'ask': 0.7, 'end': 0.9}.get(l['scene'], 0.42) if l['scene'] != prev else 0.2
     out.append({'i': i, 'scene': l['scene'], 'text': l['text'], 't': round(t, 3), 'd': round(d, 3), 'wav': wav})
     t += d; prev = l['scene']
-tl = {'id': s['id'], 'lang': s['lang'], 'lines': out, 'dur': round(t + 3.2, 2), 'voiceEnd': round(t, 2)}
+tl = {'id': s['id'], 'lang': s['lang'], 'topic': s.get('topic', 'champagne'), 'labels': s.get('labels', {}), 'lines': out, 'dur': round(t + 3.2, 2), 'voiceEnd': round(t, 2)}
 json.dump(tl, open(wd + '/timeline.json', 'w'), ensure_ascii=False, indent=1)
 for o in out: print(f"{o['t']:6.2f} {o['d']:5.2f} {o['scene']:7s} {o['text']}")
 print('dur', tl['dur'])
