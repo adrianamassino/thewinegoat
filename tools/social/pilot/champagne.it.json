@@ -5,51 +5,51 @@
  "lines": [
   {
    "scene": "hook",
-   "text": "Secondo te, chi mette le bollicine nello Champagne?"
+   "text": "Chi mette le bollicine nello Champagne?"
   },
   {
    "scene": "hook",
-   "text": "Nessuno! Le fa la bottiglia, tutta da sola."
+   "text": "Nessuno. Le fa la bottiglia, da sola."
   },
   {
    "scene": "base",
-   "text": "Guarda: all’inizio è un vino fermo. Zero bollicine."
+   "text": "All’inizio è un vino fermo, senza bollicine."
   },
   {
    "scene": "tirage",
-   "text": "Poi arrivano loro: un po’ di zucchero e tanti piccoli lieviti."
+   "text": "Si aggiungono zucchero e lieviti."
   },
   {
    "scene": "tirage",
-   "text": "Si chiude con un tappo a corona, come una birra."
+   "text": "Poi si chiude con un tappo a corona, come una birra."
   },
   {
    "scene": "ferm",
-   "text": "E giù in cantina, al buio, i lieviti si mangiano lo zucchero e sbuffano anidride carbonica."
+   "text": "In cantina, al buio, i lieviti mangiano lo zucchero e producono anidride carbonica."
   },
   {
    "scene": "ferm",
-   "text": "Ma il gas non può scappare, e così si scioglie nel vino."
+   "text": "Il gas non può uscire, quindi si scioglie nel vino."
   },
   {
    "scene": "press",
-   "text": "Risultato? Sei bar di pressione: quasi il triplo di una gomma d’auto!"
+   "text": "La pressione sale a sei bar: quasi il triplo di una gomma d’auto."
   },
   {
    "scene": "lees",
-   "text": "Adesso serve pazienza: almeno quindici mesi in cantina, tre anni per un millesimato."
+   "text": "La bottiglia riposa almeno quindici mesi. Tre anni, per un millesimato."
   },
   {
    "scene": "riddle",
-   "text": "Intanto i lieviti, esausti, lasciano un deposito."
+   "text": "I lieviti, ormai esausti, lasciano un deposito."
   },
   {
    "scene": "riddle",
-   "text": "Per toglierlo si gira e si inclina la bottiglia, un po’ ogni giorno, finché scende tutto nel collo."
+   "text": "Ogni giorno si gira e si inclina la bottiglia, finché il deposito scende nel collo."
   },
   {
    "scene": "disg",
-   "text": "E qui viene il bello: si ghiaccia il collo, si toglie il tappo, e la pressione spara fuori tutto!"
+   "text": "Si ghiaccia il collo, si toglie il tappo, e la pressione spinge fuori il deposito."
   },
   {
    "scene": "dose",
@@ -57,7 +57,7 @@
   },
   {
    "scene": "dose",
-   "text": "Sughero, gabbietta, ed è pronto da stappare!"
+   "text": "Sughero, gabbietta. Ed è pronto."
   },
   {
    "scene": "ask",
@@ -65,12 +65,12 @@
   },
   {
    "scene": "ask",
-   "text": "Scrivimelo nei commenti!"
+   "text": "Scrivilo nei commenti."
   },
   {
    "scene": "end",
-   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando. Ti aspetto!",
-   "say": "Su <sub alias=\"de uàin gòut\">The Wine Goat</sub> ti alleni per l’esame WSET, oppure scopri il vino giocando. Ti aspetto!"
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su <sub alias=\"de uàin gòut\">The Wine Goat</sub> ti alleni per l’esame WSET, oppure scopri il vino giocando."
   }
  ]
 }

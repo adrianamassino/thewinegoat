@@ -28,20 +28,21 @@ function txt(s, x, y, size, o = {}) {
   c.fillStyle = o.col || C.ink; c.fillText(s, x, y);
 }
 function rr(x, y, w, h, r) { c.beginPath(); c.roundRect(x, y, w, h, r); }
-function chip(s, x, y, k, o = {}) {           // label pill that pops in (k = 0..1)
-  if (k <= 0) return; let size = o.size || 44;
-  c.font = `700 ${size}px "DM Sans"`; let w = c.measureText(s).width + size * 1.1;
-  if (w > 1000) { size *= 1000 / w; c.font = `700 ${size}px "DM Sans"`; w = c.measureText(s).width + size * 1.1; }
-  x = Math.max(30 + w / 2, Math.min(1050 - w / 2, x));       // long labels (other languages) stay on screen
-  c.save(); c.translate(x, y); c.scale(k, k); const h = size * 1.75;
-  c.shadowColor = 'rgba(0,0,0,.25)'; c.shadowBlur = 18; c.shadowOffsetY = 6;
-  rr(-w / 2, -h / 2, w, h, h / 2); c.fillStyle = o.bg || C.plum; c.fill(); c.shadowColor = 'transparent';
-  txt(s, 0, 2, size, { col: o.col || C.cream }); c.restore();
+function chip(s, x, y, k, o = {}) {           // label that pops in (k = 0..1): dark glass with a fine gold edge, or solid gold for key facts
+  if (k <= 0) return; let size = o.size || 44; const gold = o.bg === C.gold, wt = gold ? 700 : 500;
+  c.font = `${wt} ${size}px "DM Sans"`; let w = c.measureText(s).width + size * 1.3;
+  if (w > 1000) { size *= 1000 / w; c.font = `${wt} ${size}px "DM Sans"`; w = c.measureText(s).width + size * 1.3; }
+  x = Math.max(30 + w / 2, Math.min(1050 - w / 2, x));
+  c.save(); c.translate(x, y); c.scale(k, k); const h = size * 1.8;
+  c.shadowColor = 'rgba(0,0,0,.45)'; c.shadowBlur = 24; c.shadowOffsetY = 8;
+  rr(-w / 2, -h / 2, w, h, h / 2); c.fillStyle = gold ? C.goldS : 'rgba(28,6,15,.78)'; c.fill(); c.shadowColor = 'transparent';
+  if (!gold) { c.strokeStyle = 'rgba(232,199,122,.75)'; c.lineWidth = 2.5; c.stroke(); }
+  txt(s, 0, 2, size, { col: gold ? C.ink : C.cream, w: wt }); c.restore();
 }
-function pointer(x1, y1, x2, y2, k, col) {    // dotted line from a label to the thing it names
-  if (k <= 0) return; c.save(); c.strokeStyle = col; c.lineWidth = 5; c.lineCap = 'round'; c.setLineDash([2, 14]);
-  c.beginPath(); c.moveTo(x1, y1); c.lineTo(lerp(x1, x2, k), lerp(y1, y2, k)); c.stroke(); c.setLineDash([]);
-  if (k >= 1) { c.fillStyle = col; c.beginPath(); c.arc(x2, y2, 9, 0, 7); c.fill(); } c.restore();
+function pointer(x1, y1, x2, y2, k, col) {    // fine line from a label to the thing it names
+  if (k <= 0) return; c.save(); c.strokeStyle = 'rgba(232,199,122,.9)'; c.lineWidth = 3; c.lineCap = 'round';
+  c.beginPath(); c.moveTo(x1, y1); c.lineTo(lerp(x1, x2, k), lerp(y1, y2, k)); c.stroke();
+  if (k >= 1) { c.fillStyle = C.goldS; c.beginPath(); c.arc(x2, y2, 8, 0, 7); c.fill(); c.strokeStyle = 'rgba(232,199,122,.35)'; c.lineWidth = 3; c.beginPath(); c.arc(x2, y2, 17, 0, 7); c.stroke(); } c.restore();
 }
 function cover(img, x, y, w, h, zoom = 1, ox = .5, oy = .5) {   // object-fit: cover with a slow zoom
   const s = Math.max(w / img.width, h / img.height) * zoom, dw = img.width * s, dh = img.height * s;
@@ -66,22 +67,25 @@ function bottle(p) {
   if (p.bulge) c.scale(1 + p.bulge, 1);
   // soft shadow on the floor
   if (!p.noShadow) { c.save(); c.globalAlpha = .18; c.fillStyle = '#000'; c.beginPath(); c.ellipse(0, 6, 170, 16, 0, 0, 7); c.fill(); c.restore(); }
+  if (!p.noShadow) { const hg = c.createRadialGradient(0, -470, 60, 0, -470, 640); hg.addColorStop(0, 'rgba(255,214,120,.26)'); hg.addColorStop(1, 'rgba(255,214,120,0)'); c.fillStyle = hg; c.fillRect(-660, -1130, 1320, 1320); }
   // glass back
-  bottlePath(0); c.fillStyle = '#c3dccb'; c.fill();
+  bottlePath(0); c.fillStyle = '#bfd9c8'; c.fill();
   // wine
   c.save(); bottlePath(16); c.clip();
   const top = lerp(-20, -935, p.level == null ? 1 : p.level);
   const gr = c.createLinearGradient(-150, 0, 150, 0); gr.addColorStop(0, C.wine2); gr.addColorStop(.45, C.wine); gr.addColorStop(1, C.wine2);
   c.fillStyle = gr; c.fillRect(-160, top, 320, -top + 10);
+  const vg = c.createLinearGradient(0, -940, 0, 0); vg.addColorStop(0, 'rgba(255,250,215,.42)'); vg.addColorStop(.5, 'rgba(255,240,180,.05)'); vg.addColorStop(1, 'rgba(176,120,20,.34)'); c.fillStyle = vg; c.fillRect(-160, top, 320, -top + 10);
   if (p.level != null && p.level < 1 && p.level > 0) { c.fillStyle = 'rgba(255,255,255,.5)'; c.fillRect(-160, top, 320, 7); }
   if (p.ice) { c.globalAlpha = p.ice; const ig = c.createLinearGradient(0, -985, 0, -840); ig.addColorStop(0, '#dff3ff'); ig.addColorStop(1, 'rgba(160,215,245,.0)');
     c.fillStyle = ig; c.fillRect(-60, -990, 120, 160); c.globalAlpha = 1; }
   if (p.inside) p.inside();
   c.restore();
   // glass outline + highlight
-  bottlePath(0); c.lineWidth = 15; c.strokeStyle = C.glass; c.lineJoin = 'round'; c.stroke();
-  c.save(); bottlePath(16); c.clip(); c.strokeStyle = 'rgba(255,255,255,.55)'; c.lineWidth = 12; c.lineCap = 'round';
-  c.beginPath(); c.moveTo(-112, -80); c.lineTo(-112, -470); c.stroke(); c.beginPath(); c.moveTo(-112, -30); c.lineTo(-112, -48); c.stroke(); c.restore();
+  bottlePath(0); c.lineWidth = 12; c.strokeStyle = '#2a6349'; c.lineJoin = 'round'; c.stroke(); bottlePath(0); c.lineWidth = 3; c.strokeStyle = 'rgba(190,240,215,.55)'; c.stroke();
+  c.save(); bottlePath(16); c.clip(); c.strokeStyle = 'rgba(255,255,255,.6)'; c.lineWidth = 11; c.lineCap = 'round';
+  c.beginPath(); c.moveTo(-112, -80); c.lineTo(-112, -470); c.stroke(); c.beginPath(); c.moveTo(-112, -30); c.lineTo(-112, -48); c.stroke();
+  c.strokeStyle = 'rgba(255,255,255,.22)'; c.lineWidth = 7; c.beginPath(); c.moveTo(116, -120); c.lineTo(116, -420); c.stroke(); c.beginPath(); c.moveTo(-30, -800); c.lineTo(-30, -960); c.stroke(); c.restore();
   // finished look: opaque dark glass, label, foil
   if (p.solid) { c.save(); c.globalAlpha = p.solid; bottlePath(0); const sg = c.createLinearGradient(-150, 0, 150, 0);
     sg.addColorStop(0, '#12301f'); sg.addColorStop(.3, '#2c6a49'); sg.addColorStop(.55, '#173f2b'); sg.addColorStop(1, '#0c2417'); c.fillStyle = sg; c.fill();
@@ -133,10 +137,14 @@ function sugar(x, y, s, rot = 0) { if (s <= 0) return; c.save(); c.translate(x, 
   c.fillStyle = '#e6e0f0'; for (const [a, b] of [[-10, -8], [8, 4], [-4, 10], [10, -12]]) { c.beginPath(); c.arc(a, b, 3, 0, 7); c.fill(); } c.restore(); }
 
 /* ---------- backgrounds ---------- */
-function bgDay() { const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#fbf7f1'); g.addColorStop(1, '#f3e6dc'); c.fillStyle = g; c.fillRect(0, 0, W, H);
-  c.fillStyle = 'rgba(107,31,58,.06)'; c.beginPath(); c.ellipse(540, 1420, 620, 150, 0, 0, 7); c.fill(); }
+let NOW = 0;
+function bgDay() { const g = c.createRadialGradient(540, 760, 60, 540, 900, 1350); g.addColorStop(0, '#8a2146'); g.addColorStop(.42, '#521229'); g.addColorStop(1, '#1c0610'); c.fillStyle = g; c.fillRect(0, 0, W, H);
+  const lg = c.createLinearGradient(0, 0, 0, 1500); lg.addColorStop(0, 'rgba(255,224,160,.16)'); lg.addColorStop(1, 'rgba(255,224,160,0)'); c.fillStyle = lg; c.beginPath(); c.moveTo(380, 0); c.lineTo(700, 0); c.lineTo(1120, 1500); c.lineTo(-40, 1500); c.closePath(); c.fill();
+  const fg = c.createRadialGradient(540, 1410, 10, 540, 1410, 560); fg.addColorStop(0, 'rgba(255,214,140,.20)'); fg.addColorStop(1, 'rgba(255,214,140,0)'); c.save(); c.translate(0, 1410); c.scale(1, .22); c.translate(0, -1410); c.fillStyle = fg; c.fillRect(-100, 800, 1300, 1200); c.restore();
+  for (let i = 0; i < 46; i++) { const sp = 12 + rnd(i) * 30, y = H - ((NOW * sp + rnd(i * 3) * H) % H), x = rnd(i * 7) * W + Math.sin(NOW * .6 + i) * 30, a = .10 + .25 * (.5 + .5 * Math.sin(NOW * 1.3 + i * 2));
+    c.fillStyle = `rgba(255,226,170,${a})`; c.beginPath(); c.arc(x, y, 2 + rnd(i * 5) * 3.5, 0, 7); c.fill(); } }
 function bgCellar(t, a) { if (a <= 0) return; c.save(); c.globalAlpha = a;
-  const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#12050c'); g.addColorStop(1, '#2c0917'); c.fillStyle = g; c.fillRect(0, 0, W, H);
+  const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, 'rgba(14,4,9,.82)'); g.addColorStop(1, 'rgba(30,7,17,.55)'); c.fillStyle = g; c.fillRect(0, 0, W, H);
   // vault of bricks
   c.strokeStyle = 'rgba(232,199,122,.10)'; c.lineWidth = 5;
   for (let k = 0; k < 5; k++) { c.beginPath(); c.ellipse(540, 1500, 520 + k * 120, 1180 + k * 150, 0, Math.PI, 2 * Math.PI); c.stroke(); }
@@ -168,10 +176,11 @@ function captions(t) {
   if (cur.length) chunks.push(cur);
   let act = 0; st.forEach((s, i) => { if (t >= s) act = i; });
   const ch = chunks.find((g) => g.includes(act)), k = pop(t, st[ch[0]], .22);
-  c.save(); c.translate(540, 1500); c.scale(.86 + .14 * Math.min(k, 1.08), .86 + .14 * Math.min(k, 1.08));
-  const size = 86; c.font = `800 ${size}px "DM Sans"`; const ws = ch.map((i) => c.measureText(words[i]).width), sp = 24, tw = ws.reduce((a, b) => a + b, 0) + sp * (ch.length - 1);
-  c.shadowColor = 'rgba(0,0,0,.35)'; c.shadowBlur = 30; c.shadowOffsetY = 10; rr(-tw / 2 - 44, -75, tw + 88, 150, 40); c.fillStyle = C.plum2; c.fill(); c.shadowColor = 'transparent';
-  let x = -tw / 2; ch.forEach((i, n) => { txt(words[i], x, 4, size, { al: 'left', w: 800, col: i === act ? C.goldS : (i < act ? C.cream : 'rgba(251,247,241,.45)') }); x += ws[n] + sp; });
+  c.save(); c.translate(540, 1510); c.scale(.92 + .08 * Math.min(k, 1.05), .92 + .08 * Math.min(k, 1.05));
+  let size = 88; c.font = `600 ${size}px Fraunces`; let ws = ch.map((i) => c.measureText(words[i]).width), sp = 24, tw = ws.reduce((a, b) => a + b, 0) + sp * (ch.length - 1);
+  if (tw > 980) { size *= 980 / tw; c.font = `600 ${size}px Fraunces`; ws = ch.map((i) => c.measureText(words[i]).width); tw = ws.reduce((a, b) => a + b, 0) + sp * (ch.length - 1); }
+  c.shadowColor = 'rgba(10,2,6,.85)'; c.shadowBlur = 26; c.shadowOffsetY = 4;
+  let x = -tw / 2; ch.forEach((i, n) => { txt(words[i], x, 0, size, { al: 'left', serif: true, w: 600, col: i === act ? '#f3d488' : (i < act ? C.cream : 'rgba(251,247,241,.5)') }); x += ws[n] + sp; });
   c.restore();
 }
 
@@ -180,38 +189,25 @@ const P0 = { x: 540, y: 885, s: 1, rot: 0 };
 function goat(im, x, y, w, k, rot = 0) { if (k <= 0) return; c.save(); c.translate(x, y); c.scale(k, k); c.rotate(rot); c.drawImage(im, -w / 2, -w / 2 * im.height / im.width, w, w * im.height / im.width); c.restore(); }
 function fitTxt(s, x, y, size, maxW, o) { c.font = `${o.w || 700} ${size}px ${o.serif ? 'Fraunces' : '"DM Sans"'}`; const m = c.measureText(s).width; txt(s, x, y, m > maxW ? size * maxW / m : size, o); }
 function sHook(t) {
-  const u = t - S.hook, l2 = L[1];
-  if (t < l2) {   // a real glass being poured, and the question asked straight to the viewer
-    cover(IMG.pour, 0, 0, W, H, 1.06 + u * .035, .34, .5);
-    const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, 'rgba(30,6,16,.78)'); g.addColorStop(.45, 'rgba(30,6,16,.30)'); g.addColorStop(1, 'rgba(30,6,16,.72)'); c.fillStyle = g; c.fillRect(0, 0, W, H);
-    const k1 = pop(t, S.hook, .4), k2 = pop(t, S.hook + .45, .4);
-    c.save(); c.translate(540, 520); c.scale(k1, k1); fitTxt(TX.q1, 0, 0, 132, 980, { serif: true, w: 800, col: C.cream }); c.restore();
-    c.save(); c.translate(540, 690); c.scale(k2, k2); fitTxt(TX.q2, 0, 0, 132, 980, { serif: true, w: 800, col: C.goldS }); c.restore();
-    goat(IMG.think, 800, lerp(2100, 1330, out(seg(u, .5, 1.1))), 440, 1, Math.sin(t * 3) * .04);
-    return; }
-  // "nobody": the gas cylinder shows up and is refused
-  const inn = out(seg(t, l2, l2 + .35)), away = seg(t, l2 + .9, l2 + 1.6), tx = lerp(1300, 830, inn) + away * away * 600, ty = 930 + away * away * 900, tr = away * 1.2;
-  c.save(); c.translate(tx, ty); c.rotate(tr); c.scale(.7, .7);
-  rr(-90, -300, 180, 620, 80); const tg = c.createLinearGradient(-90, 0, 90, 0); tg.addColorStop(0, '#8d95a3'); tg.addColorStop(.4, '#d5dae2'); tg.addColorStop(1, '#727a88'); c.fillStyle = tg; c.fill();
-  rr(-36, -350, 72, 70, 14); c.fillStyle = '#5c6470'; c.fill(); txt('CO₂', 0, 0, 78, { w: 800, col: '#3b424d' }); c.restore();
-  const x = pop(t, l2 + .3, .3); if (x > 0 && away < 1) { c.save(); c.translate(tx, 930); c.scale(x * .85, x * .85); c.rotate(-.12); c.globalAlpha = 1 - away; c.strokeStyle = '#d7263d'; c.lineWidth = 46; c.lineCap = 'round';
-    c.beginPath(); c.moveTo(-150, -150); c.lineTo(150, 150); c.moveTo(150, -150); c.lineTo(-150, 150); c.stroke(); c.restore(); }
-  chip(TX.nobody, 830, 560, pop(t, l2 + .1, .35) * (1 - seg(t, l2 + 2.2, l2 + 2.5)), { bg: C.gold, col: C.ink, size: 72 });
-  const see = io(seg(t, l2 + 1.3, l2 + 2.0)), bx = 540;
-  const glow = see * (0.5 + .5 * Math.sin(t * 5)); if (see > 0) { const g = c.createRadialGradient(bx, 950, 60, bx, 950, 560); g.addColorStop(0, `rgba(240,200,90,${.30 * see + .08 * glow})`); g.addColorStop(1, 'rgba(240,200,90,0)'); c.fillStyle = g; c.fillRect(0, 300, W, 1300); }
-  bottle({ ...P0, y: 885 + Math.sin(t * 2.2) * 6, solid: 1 - see, label: 1 - see, cap: 'cork', cage: 1 - see, foil: 1 - see, inside: () => fizz(t, 34, see) });
+  const u = t - S.hook, l1 = TL.lines[0], l2 = L[1], grow = io(seg(t, l2 + .05, l2 + 1.0)), see = io(seg(t, l2 + .45, l2 + 1.3));
+  // ambient bubbles rising through the light
+  for (let i = 0; i < 30; i++) { const sp = 120 + rnd(i) * 220, y = 1500 - ((t * sp + rnd(i * 3) * 1400) % 1400), x = 540 + (rnd(i * 7) - .5) * 900 + Math.sin(t * 1.4 + i) * 22; bubble(x, y, 5 + rnd(i * 5) * 13, .42 * (1 - grow) * Math.min(1, (1500 - y) / 200) * Math.min(1, (y - 250) / 300)); }
+  const rise = out(seg(u, -.2, .7));
+  bottle({ x: 540, y: lerp(lerp(1160, 1040, rise), 885, grow) + Math.sin(t * 2.2) * 5, s: lerp(.76, 1, grow), solid: 1 - see, label: 1 - see, cap: 'cork', cage: 1 - see, foil: 1 - see, inside: () => fizz(t, 36, see) });
+  // the question, one word at a time with the voice
+  const qa = 1 - seg(t, l2 - .05, l2 + .2); if (qa > 0) { c.save(); c.globalAlpha = qa; c.shadowColor = 'rgba(10,2,6,.8)'; c.shadowBlur = 30;
+    [[TX.q1, 360, C.cream], [TX.q2, 480, '#f3d488']].forEach(([line, y, col], n) => { const ws = line.split(' '); let size = 112; c.font = `800 ${size}px Fraunces`; let tw = c.measureText(line).width; if (tw > 980) { size *= 980 / tw; c.font = `800 ${size}px Fraunces`; tw = c.measureText(line).width; }
+      const all = (TX.q1 + ' ' + TX.q2).split(' ').length, off = n ? TX.q1.split(' ').length : 0; let x = 540 - tw / 2; const spw = c.measureText(' ').width;
+      ws.forEach((w, i) => { const k = pop(t, l1.t + (off + i) / all * l1.d * .82, .3), ww = c.measureText(w).width; if (k > 0) { c.save(); c.translate(x + ww / 2, y + (1 - Math.min(k, 1)) * 30); c.scale(k, k); txt(w, 0, 0, size, { serif: true, w: 800, col }); c.restore(); c.font = `800 ${size}px Fraunces`; } x += ww + spw; }); });
+    c.restore(); }
+  const nk = pop(t, l2 + .02, .35) * (1 - seg(t, l2 + 1.5, l2 + 1.9)); if (nk > 0) { c.save(); c.translate(540, 300); c.scale(nk, nk); c.shadowColor = 'rgba(10,2,6,.8)'; c.shadowBlur = 30; fitTxt(TX.nobody, 0, 0, 150, 900, { serif: true, w: 800, col: '#f3d488' }); c.restore(); }
 }
 function sBase(t) {
-  const u = t - S.base, ph = 1 - io(seg(u, 1.25, 1.75));
-  // open bottle being filled with still wine
-  const lv = io(seg(u, 1.5, 2.9));
-  if (lv < 1 && u > 1.4) { c.fillStyle = C.wine2; rr(529, 250, 22, lerp(160, 1150, lv < .05 ? lv * 20 : 1) - 250 + 250, 11); c.fill(); }
+  const u = t - S.base, lv = io(seg(u, .15, 1.7));   // the open bottle is filled with still wine
+  if (lv < 1 && u > .1) { const sg = c.createLinearGradient(529, 0, 551, 0); sg.addColorStop(0, C.wine2); sg.addColorStop(.5, '#fbeeb0'); sg.addColorStop(1, C.wine2); c.fillStyle = sg; rr(529, 0, 22, 1150, 11); c.fill(); }
   bottle({ ...P0, level: lv });
-  chip(TX.still, 250, 620, pop(t, S.base + 2.2), {}); pointer(330, 660, 450, 780, seg(t, S.base + 2.4, S.base + 2.7), C.plum);
-  chip(TX.zero, 830, 980, pop(t, S.base + 2.6), { bg: C.gold, col: C.ink });
-  if (ph > 0) { c.save(); c.globalAlpha = ph; cover(IMG.vine, 0, 0, W, H, 1.05 + u * .05, .62, .5);
-    const g = c.createLinearGradient(0, 900, 0, H); g.addColorStop(0, 'rgba(20,5,12,0)'); g.addColorStop(1, 'rgba(20,5,12,.75)'); c.fillStyle = g; c.fillRect(0, 900, W, 1020);
-    chip(TX.place, 540, 380, pop(t, S.base + .15), { size: 50, bg: C.cream, col: C.burg }); c.restore(); }
+  chip(TX.still, 250, 620, pop(t, S.base + 1.0), {}); pointer(330, 660, 450, 780, seg(t, S.base + 1.2, S.base + 1.5), C.goldS);
+  chip(TX.zero, 830, 980, pop(t, S.base + 1.9), { bg: C.gold, col: C.ink });
 }
 const CUBES = [[-70, -70], [30, -52], [84, -150]], YST = [[-20, -160], [-96, -250], [70, -300], [0, -420], [-60, -40], [96, -60]];
 function drop(t, t0, tx, ty) { const k = seg(t, t0, t0 + .75); if (k <= 0) return null; const fall = Math.min(1, k * 1.6), sink = seg(k, .62, 1);
@@ -227,8 +223,8 @@ function sTirage(t) {
   YST.forEach((q, i) => { const k = seg(t, a + 2.0 + i * .2, a + 2.0 + i * .2 + .3); if (k > 0 && k < 1) yeast(0, lerp(-1500, -1040, k * k), 30); }); c.restore();
   const sq = cap > 0 && cap < 1 ? Math.sin(cap * Math.PI) * .03 : 0;
   bottle({ ...P0, s: 1, bulge: -sq, cap: t > capT ? 'crown' : 'none', capY: lerp(-420, 0, cap < 1 ? cap * cap : 1), inside: things });
-  chip(TX.sugar, 232, 1150, pop(t, a + 1.3)); pointer(300, 1190, 470, 1330, seg(t, a + 1.5, a + 1.8), C.plum);
-  chip(TX.yeast, 850, 900, pop(t, a + 2.5)); pointer(790, 940, 620, 1090, seg(t, a + 2.7, a + 3.0), C.plum);
+  chip(TX.sugar, 232, 1150, pop(t, a + 1.3)); pointer(300, 1190, 470, 1330, seg(t, a + 1.5, a + 1.8), C.goldS);
+  chip(TX.yeast, 850, 900, pop(t, a + 2.5)); pointer(790, 940, 620, 1090, seg(t, a + 2.7, a + 3.0), C.goldS);
   chip(TX.crown, 800, 420, pop(t, capT + .55), { bg: C.gold, col: C.ink }); pointer(720, 400, 628, 372, seg(t, capT + .7, capT + .95), C.gold);
   // "like a beer": a little beer bottle pops up and clinks
   const bk = pop(t, capT + 1.0, .4); if (bk > 0) { c.save(); c.translate(250, 560); c.scale(bk, bk); c.rotate(-.18 + Math.sin(t * 6) * .05);
@@ -364,19 +360,19 @@ function sDose(t) {
   const sk = pop(t, a + .9, .4) * (1 - seg(t, b - .3, b)); if (sk > 0) { c.save(); c.translate(540, 1470 - 1470 + 300 * 0 + 1470); c.restore();
     c.save(); c.translate(860, 760); c.scale(sk, sk); rr(-14, -260, 28, 520, 14); const g = c.createLinearGradient(0, -260, 0, 260); g.addColorStop(0, '#f7ecc9'); g.addColorStop(1, '#c8922e'); c.fillStyle = g; c.fill();
     const kn = lerp(200, -190, io(seg(t, a + 1.4, a + 2.9))) + (t < a + 1.4 ? 0 : 0); c.fillStyle = C.burg; c.beginPath(); c.arc(0, kn, 34, 0, 7); c.fill(); c.strokeStyle = C.cream; c.lineWidth = 7; c.stroke();
-    txt(TX.brut, 0, -318, 46, { w: 800, col: C.burg }); txt(TX.sweet, 0, 318, 46, { w: 800, col: '#a8761a' }); c.restore(); }
+    txt(TX.brut, 0, -318, 46, { w: 700, col: C.cream }); txt(TX.sweet, 0, 318, 46, { w: 700, col: C.goldS }); c.restore(); }
   chip(TX.cork, 240, 430, pop(t, b + .4) * (1 - seg(t, b + .9, b + 1.1)), {}); chip(TX.cage, 240, 430, pop(t, b + 1.1) * (1 - seg(t, b + 2.0, b + 2.2)), {});
   goat(IMG.cheers, 880, 1200, 300, pop(t, b + 2.2, .4), Math.sin(t * 4) * .05);
   if (fin > 0) for (let i = 0; i < 10; i++) { const q = i / 10 * 6.283 + t, r = 300 + Math.sin(t * 4 + i) * 30; c.save(); c.globalAlpha = fin * (.5 + .5 * Math.sin(t * 6 + i)); c.translate(540 + Math.cos(q) * r, 880 + Math.sin(q) * r * 1.5);
     c.fillStyle = C.gold; c.beginPath(); for (let j = 0; j < 8; j++) { const rr2 = j % 2 ? 6 : 22, an = j / 8 * 6.283; c.lineTo(Math.cos(an) * rr2, Math.sin(an) * rr2); } c.fill(); c.restore(); }
 }
 function sAsk(t) {
-  const a = S.ask, u = t - a, cm0 = 0, cm = TL.lines.find((l, i) => l.scene === 'ask' && i > TL.lines.findIndex((x) => x.scene === 'ask')); cover(IMG.toast, 0, 0, W, H, 1.08 + u * .03, .8, .5);
-  c.fillStyle = 'rgba(44,9,23,.62)'; c.fillRect(0, 0, W, H);
+  const a = S.ask, u = t - a, cm0 = 0, cm = TL.lines.find((l, i) => l.scene === 'ask' && i > TL.lines.findIndex((x) => x.scene === 'ask')); bgDay();
+  for (let i = 0; i < 30; i++) { const sp = 120 + rnd(i) * 220, y = 1700 - ((t * sp + rnd(i * 3) * 1600) % 1600), x = rnd(i * 7) * W + Math.sin(t * 1.4 + i) * 22; bubble(x, y, 5 + rnd(i * 5) * 13, .35); }
   const k = pop(t, a + .05, .4); c.save(); c.translate(540, 640); c.scale(k, k); c.rotate(-.03);
   fitTxt(TX.ask1, 0, -100, 180, 960, { serif: true, w: 800, col: C.cream }); fitTxt(TX.ask2, 0, 100, 180, 960, { serif: true, w: 800, col: C.goldS }); c.restore();
   goat(IMG.cheers, 540, 1150, 400, pop(t, a + .4, .45), Math.sin(t * 3) * .04);
-  if (cm) { const ck = pop(t, cm.t, .35); chip(TX.comment, 540, 1500 + Math.sin(t * 6) * 8, ck, { bg: C.gold, col: C.ink, size: 62 });
+  if (cm) { const ck = pop(t, cm.t, .35); chip(TX.comment, 540, 1500 + Math.sin(t * 6) * 6, ck, { bg: C.gold, col: C.ink, size: 58 });
     if (ck > 0) for (let i = 0; i < 3; i++) { const z = ((t - cm.t) * .9 + i * .33) % 1; c.save(); c.globalAlpha = (1 - z) * .9; c.translate(330 + i * 210, 1400 - z * 160); c.scale(.6 + z * .5, .6 + z * .5);
       rr(-46, -34, 92, 62, 20); c.fillStyle = C.cream; c.fill(); c.beginPath(); c.moveTo(-20, 26); c.lineTo(-30, 52); c.lineTo(6, 26); c.fill(); c.fillStyle = C.burg; for (const d of [-22, 0, 22]) { c.beginPath(); c.arc(d, -3, 6, 0, 7); c.fill(); } c.restore(); } }
 }
@@ -412,19 +408,18 @@ function sEnd(t) {
 const SC = { hook: sHook, base: sBase, tirage: sTirage, ferm: sFerm, press: sPress, lees: sLees, riddle: sRiddle, disg: sDisg, dose: sDose, ask: sAsk, end: sEnd };
 function sceneAt(t) { let s = ORDER[0]; for (const n of ORDER) if (t >= S[n]) s = n; return s; }
 window.draw = function (t) {
-  c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1; c.clearRect(0, 0, W, H);
+  c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1; c.clearRect(0, 0, W, H); NOW = t;
   const s = sceneAt(t), dark = io(seg(t, S.ferm - .25, S.ferm + .9)) - io(seg(t, S.dose - .2, S.dose + .5));
   if (s !== 'ask' && s !== 'end') { bgDay(); bgCellar(t, dark); }
   SC[s](t);
-  // quick wipe between scenes: a soft flash that hides the cut
-  for (const n of ORDER.slice(1)) { const d = Math.abs(t - S[n]); if (d < .14 && !['tirage', 'ferm', 'press', 'dose'].includes(n)) { c.fillStyle = `rgba(251,247,241,${(1 - d / .14) * .85})`; c.fillRect(0, 0, W, H); } }
-  if (s !== 'end') brand(dark > .5 || s === 'ask' || t < L[1], 1);
+  if (s !== 'end') brand(true, 1);
   captions(t);
+  const fin = seg(t, 0, .35); if (fin < 1) { c.fillStyle = `rgba(28,6,16,${1 - fin})`; c.fillRect(0, 0, W, H); }
 };
 window.ready = (async () => {
   const load = (k, src) => new Promise((ok, no) => { const i = new Image(); i.onload = () => { IMG[k] = i; ok(); }; i.onerror = () => no(new Error(src)); i.src = src; });
   await Promise.all([load('logo', 'img/logo-emblem.webp'), load('wm', 'img/wordmark-light.webp'), load('think', 'img/goat-think.webp'), load('cheers', 'img/goat-cheers.webp'), load('toast', 'img/photos/wine-glasses-toast-sylvester-happy-new-year-sparkling-wine-pixabay-6897648.webp'),
-    load('vine', 'img/photos/champagne-vineyards-montagne-de-reims-marne.webp'), load('pour', 'img/photos/wine-bottling-line-drink-alcohol-sparkling-wine-glass-bottl-pixabay-5087479.webp')]);
+    ]);
   await Promise.all(['600 40px Fraunces', '800 40px Fraunces', '500 40px "DM Sans"', '700 40px "DM Sans"', '800 40px "DM Sans"'].map((f) => document.fonts.load(f)));
   return true;
 })();
