@@ -177,20 +177,31 @@ function captions(t) {
 
 /* ---------- scenes ---------- */
 const P0 = { x: 540, y: 885, s: 1, rot: 0 };
+function goat(im, x, y, w, k, rot = 0) { if (k <= 0) return; c.save(); c.translate(x, y); c.scale(k, k); c.rotate(rot); c.drawImage(im, -w / 2, -w / 2 * im.height / im.width, w, w * im.height / im.width); c.restore(); }
+function fitTxt(s, x, y, size, maxW, o) { c.font = `${o.w || 700} ${size}px ${o.serif ? 'Fraunces' : '"DM Sans"'}`; const m = c.measureText(s).width; txt(s, x, y, m > maxW ? size * maxW / m : size, o); }
 function sHook(t) {
   const u = t - S.hook, l2 = L[1];
-  // a gas cylinder rolls in ... and is refused
-  const inn = out(seg(u, .2, 1.0)), away = seg(t, 2.2, 3.0), tx = lerp(1300, 850, inn) + away * away * 500, ty = 900 + away * away * 900, tr = away * 1.2 + Math.sin(u * 30) * .02 * (u > 1.3 && u < 2.2 ? 1 : 0);
-  c.save(); c.translate(tx, ty); c.rotate(tr);
-  c.strokeStyle = '#6d7480'; c.lineWidth = 12; c.lineCap = 'round'; c.beginPath(); c.moveTo(-70, -330); c.bezierCurveTo(-220, -520, -330 + away * 300, -560, -292, -640); c.stroke();
+  // the question, asked straight to the viewer
+  const qk = pop(t, S.hook, .4), qa = 1 - seg(t, l2 + .15, l2 + .5);
+  if (qk > 0 && qa > 0) { c.save(); c.globalAlpha = qa; c.translate(540, 420); c.scale(qk, qk); c.rotate(-.02);
+    fitTxt(TX.q1, 0, -62, 104, 980, { serif: true, w: 800, col: C.ink }); fitTxt(TX.q2, 0, 62, 104, 980, { serif: true, w: 800, col: C.burg }); c.restore(); }
+  // suspect number one: a gas cylinder ... refused
+  const inn = out(seg(u, .5, 1.3)), away = seg(t, l2 + .45, l2 + 1.2), tx = lerp(1300, 830, inn) + away * away * 600, ty = 960 + away * away * 900, tr = away * 1.2 + (t > l2 && away <= 0 ? Math.sin(t * 40) * .03 : 0);
+  c.save(); c.translate(tx, ty); c.rotate(tr); c.scale(.8, .8);
+  c.strokeStyle = '#6d7480'; c.lineWidth = 12; c.lineCap = 'round'; c.beginPath(); c.moveTo(-70, -330); c.bezierCurveTo(-220, -520, -330, -560, -292, -640); c.stroke();
   rr(-90, -300, 180, 620, 80); const tg = c.createLinearGradient(-90, 0, 90, 0); tg.addColorStop(0, '#8d95a3'); tg.addColorStop(.4, '#d5dae2'); tg.addColorStop(1, '#727a88'); c.fillStyle = tg; c.fill();
   rr(-36, -350, 72, 70, 14); c.fillStyle = '#5c6470'; c.fill(); txt('CO₂', 0, 0, 78, { w: 800, col: '#3b424d' }); c.restore();
-  const x = pop(t, 1.25, .3); if (x > 0 && away < 1) { c.save(); c.translate(tx, 900); c.scale(x, x); c.rotate(-.12); c.globalAlpha = 1 - away; c.strokeStyle = '#d7263d'; c.lineWidth = 46; c.lineCap = 'round';
+  for (let i = 0; i < 3; i++) { const k = pop(t, S.hook + 1.2 + i * .25, .3) * (1 - seg(t, l2 - .1, l2 + .1)); if (k > 0) { c.save(); c.translate(tx - 150 + i * 150, 640 - (i === 1 ? 60 : 0) + Math.sin(t * 4 + i) * 12); c.scale(k, k); c.rotate((i - 1) * .25);
+    txt('?', 0, 0, 120, { serif: true, w: 800, col: C.gold }); c.restore(); } }
+  const x = pop(t, l2, .3); if (x > 0 && away < 1) { c.save(); c.translate(tx, 960); c.scale(x, x); c.rotate(-.12); c.globalAlpha = 1 - away; c.strokeStyle = '#d7263d'; c.lineWidth = 46; c.lineCap = 'round';
     c.beginPath(); c.moveTo(-150, -150); c.lineTo(150, 150); c.moveTo(150, -150); c.lineTo(-150, 150); c.stroke(); c.restore(); }
-  // the finished bottle slides to the centre, then turns see-through
-  const see = io(seg(t, l2 - .1, l2 + .7)), bx = lerp(400, 540, io(seg(t, 2.3, 3.2)));
+  chip(TX.nobody, 540, 400, pop(t, l2 + .1, .35), { bg: C.gold, col: C.ink, size: 84 });
+  // the bottle: small while we wonder, then centre stage and see-through
+  const mv = io(seg(t, l2 + .6, l2 + 1.4)), see = io(seg(t, l2 + .9, l2 + 1.6)), bx = lerp(330, 540, mv);
   const glow = see * (0.5 + .5 * Math.sin(t * 5)); if (see > 0) { const g = c.createRadialGradient(bx, 950, 60, bx, 950, 560); g.addColorStop(0, `rgba(240,200,90,${.30 * see + .08 * glow})`); g.addColorStop(1, 'rgba(240,200,90,0)'); c.fillStyle = g; c.fillRect(0, 300, W, 1300); }
-  bottle({ ...P0, x: bx, y: 885 + Math.sin(t * 2.2) * 6, solid: 1 - see, label: 1 - see, cap: 'cork', cage: 1 - see, foil: 1 - see, inside: () => fizz(t, 34, see) });
+  bottle({ x: bx, y: lerp(1010, 885, mv) + Math.sin(t * 2.2) * 6, s: lerp(.74, 1, mv), rot: Math.sin(t * 1.6) * .02 * (1 - mv), solid: 1 - see, label: 1 - see, cap: 'cork', cage: 1 - see, foil: 1 - see, inside: () => fizz(t, 34, see) });
+  // our goat wonders with us, then leaves the stage to the bottle
+  goat(IMG.think, lerp(1300, 850, out(seg(u, .15, .7))) + mv * 500, 1300, 330, 1, Math.sin(t * 3) * .05);
 }
 function sBase(t) {
   const u = t - S.base, ph = 1 - io(seg(u, 1.25, 1.75));
@@ -338,6 +349,7 @@ function sDisg(t) {
     for (let i = 0; i < 26; i++) { const an = -Math.PI / 2 + (rnd(i) - .5) * 1.5, sp = 500 + rnd(i * 3) * 900, x = 540 + Math.cos(an) * sp * u, y = 330 + Math.sin(an) * sp * u + 700 * u * u; bubble(x, y, 6 + rnd(i * 5) * 12, 1 - seg(u, .3, .9)); }
     const st = pop(t, popT, .25) * (1 - seg(u, .7, 1.0)); if (st > 0) { c.save(); c.translate(790, 420); c.scale(st, st); c.rotate(.12); c.fillStyle = C.gold; c.beginPath();
       for (let i = 0; i < 20; i++) { const r = i % 2 ? 100 : 170, q = i / 20 * 6.2832; c.lineTo(Math.cos(q) * r, Math.sin(q) * r); } c.closePath(); c.fill(); txt('POP!', 0, 4, 64, { w: 800, col: C.ink }); c.restore(); } }
+  goat(IMG.cheers, 215, 1230, 300, pop(t, popT + .2, .4) * (1 - seg(t, E.disg - .3, E.disg)), Math.sin(t * 5) * .06);
   chip(TX.disg, 250, 520, pop(t, popT + .5), { bg: C.cream, col: C.burg, size: 46 });
 }
 function sDose(t) {
@@ -356,15 +368,19 @@ function sDose(t) {
     const kn = lerp(200, -190, io(seg(t, a + 1.4, a + 2.9))) + (t < a + 1.4 ? 0 : 0); c.fillStyle = C.burg; c.beginPath(); c.arc(0, kn, 34, 0, 7); c.fill(); c.strokeStyle = C.cream; c.lineWidth = 7; c.stroke();
     txt(TX.brut, 0, -318, 46, { w: 800, col: C.burg }); txt(TX.sweet, 0, 318, 46, { w: 800, col: '#a8761a' }); c.restore(); }
   chip(TX.cork, 240, 430, pop(t, b + .4) * (1 - seg(t, b + .9, b + 1.1)), {}); chip(TX.cage, 240, 430, pop(t, b + 1.1) * (1 - seg(t, b + 2.0, b + 2.2)), {});
+  goat(IMG.cheers, 880, 1200, 300, pop(t, b + 2.2, .4), Math.sin(t * 4) * .05);
   if (fin > 0) for (let i = 0; i < 10; i++) { const q = i / 10 * 6.283 + t, r = 300 + Math.sin(t * 4 + i) * 30; c.save(); c.globalAlpha = fin * (.5 + .5 * Math.sin(t * 6 + i)); c.translate(540 + Math.cos(q) * r, 880 + Math.sin(q) * r * 1.5);
     c.fillStyle = C.gold; c.beginPath(); for (let j = 0; j < 8; j++) { const rr2 = j % 2 ? 6 : 22, an = j / 8 * 6.283; c.lineTo(Math.cos(an) * rr2, Math.sin(an) * rr2); } c.fill(); c.restore(); }
 }
 function sAsk(t) {
-  const a = S.ask, u = t - a; cover(IMG.pour, 0, 0, W, H, 1.08 + u * .03, .32, .5);
+  const a = S.ask, u = t - a, cm = TL.lines.find((l, i) => l.scene === 'ask' && i > TL.lines.findIndex((x) => x.scene === 'ask')); cover(IMG.pour, 0, 0, W, H, 1.08 + u * .03, .32, .5);
   c.fillStyle = 'rgba(44,9,23,.62)'; c.fillRect(0, 0, W, H);
-  const k = pop(t, a + .05, .4); c.save(); c.translate(540, 720); c.scale(k, k); c.rotate(-.03);
-  txt(TX.ask1, 0, -90, 190, { serif: true, w: 800, col: C.cream }); txt(TX.ask2, 0, 110, 190, { serif: true, w: 800, col: C.goldS }); c.restore();
-  const gk = pop(t, a + .45, .45); if (gk > 0) { const im = IMG.think, w = 520; c.save(); c.translate(540, 1290); c.scale(gk, gk); c.rotate(Math.sin(t * 3) * .04); c.drawImage(im, -w / 2, -w / 2 * im.height / im.width, w, w * im.height / im.width); c.restore(); }
+  const k = pop(t, a + .05, .4); c.save(); c.translate(540, 640); c.scale(k, k); c.rotate(-.03);
+  fitTxt(TX.ask1, 0, -100, 180, 960, { serif: true, w: 800, col: C.cream }); fitTxt(TX.ask2, 0, 100, 180, 960, { serif: true, w: 800, col: C.goldS }); c.restore();
+  goat(IMG.cheers, 540, 1150, 400, pop(t, a + .4, .45), Math.sin(t * 3) * .04);
+  if (cm) { const ck = pop(t, cm.t, .35); chip(TX.comment, 540, 1500 + Math.sin(t * 6) * 8, ck, { bg: C.gold, col: C.ink, size: 62 });
+    if (ck > 0) for (let i = 0; i < 3; i++) { const z = ((t - cm.t) * .9 + i * .33) % 1; c.save(); c.globalAlpha = (1 - z) * .9; c.translate(330 + i * 210, 1400 - z * 160); c.scale(.6 + z * .5, .6 + z * .5);
+      rr(-46, -34, 92, 62, 20); c.fillStyle = C.cream; c.fill(); c.beginPath(); c.moveTo(-20, 26); c.lineTo(-30, 52); c.lineTo(6, 26); c.fill(); c.fillStyle = C.burg; for (const d of [-22, 0, 22]) { c.beginPath(); c.arc(d, -3, 6, 0, 7); c.fill(); } c.restore(); } }
 }
 function badge(x, y, k, small, big, play) { if (k <= 0) return; c.save(); c.translate(x, y); c.scale(k, k); rr(-215, -62, 430, 124, 22); c.fillStyle = '#0d0d10'; c.fill(); c.strokeStyle = 'rgba(255,255,255,.35)'; c.lineWidth = 3; c.stroke();
   c.fillStyle = C.cream; if (play) { c.beginPath(); c.moveTo(-170, -34); c.lineTo(-116, 0); c.lineTo(-170, 34); c.closePath(); c.fill(); } else { rr(-172, -40, 50, 80, 10); c.fill(); c.fillStyle = '#0d0d10'; rr(-165, -30, 36, 54, 4); c.fill(); }
@@ -397,7 +413,7 @@ window.draw = function (t) {
 };
 window.ready = (async () => {
   const load = (k, src) => new Promise((ok, no) => { const i = new Image(); i.onload = () => { IMG[k] = i; ok(); }; i.onerror = () => no(new Error(src)); i.src = src; });
-  await Promise.all([load('logo', 'img/logo-emblem.webp'), load('wm', 'img/wordmark-light.webp'), load('think', 'img/goat-think.webp'),
+  await Promise.all([load('logo', 'img/logo-emblem.webp'), load('wm', 'img/wordmark-light.webp'), load('think', 'img/goat-think.webp'), load('cheers', 'img/goat-cheers.webp'),
     load('vine', 'img/photos/champagne-vineyards-montagne-de-reims-marne.webp'), load('pour', 'img/photos/wine-bottling-line-drink-alcohol-sparkling-wine-glass-bottl-pixabay-5087479.webp')]);
   await Promise.all(['600 40px Fraunces', '800 40px Fraunces', '500 40px "DM Sans"', '700 40px "DM Sans"', '800 40px "DM Sans"'].map((f) => document.fonts.load(f)));
   return true;
