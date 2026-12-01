@@ -1,0 +1,40 @@
+# Publishes thewinegoat.com. The site is the repository as it is, with one change made on the published copy only:
+# thewinegoat.com/ar redirects to the Argentine site (/es-ar/) and the Arabic site is served at /ar-ae/
+# (owner's decision; see tools/seo_tech/ar_route.py). The first run switches GitHub Pages from "deploy from branch"
+# to "GitHub Actions"; from then on every push to main is published by this workflow.
+name: Deploy site (GitHub Pages)
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency: { group: pages-deploy, cancel-in-progress: true }
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: /ar -> Argentina, Arabic at /ar-ae (published copy only)
+        run: |
+          python3 tools/seo_tech/ar_route.py --apply
+          PYTHONDONTWRITEBYTECODE=1 python3 tools/seo_tech/sitemaps.py --quiet
+          python3 tools/seo_tech/ar_route.py --check
+          rm -rf node_modules
+      - name: GitHub Pages is published by this workflow
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          gh api "repos/${{ github.repository }}/pages" --jq '{build_type, https_enforced, cname}' || true
+          gh api -X PUT "repos/${{ github.repository }}/pages" -f build_type=workflow -f cname=thewinegoat.com -F https_enforced=true \
+            && echo "build_type=workflow: OK" || echo "could not set build_type (already set, or not allowed for this token)"
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - id: deployment
+        uses: actions/deploy-pages@v4
