@@ -1,55 +1,55 @@
 {
  "id": "champagne-bollicine",
  "lang": "fr",
- "voice": "fr-FR-DeniseNeural",
+ "voice": "fr-FR-VivienneMultilingualNeural",
  "lines": [
   {
    "scene": "hook",
-   "text": "Personne n’ajoute les bulles dans le Champagne."
+   "text": "Qui met les bulles dans le Champagne ?"
   },
   {
    "scene": "hook",
-   "text": "C’est la bouteille qui les fabrique, toute seule."
+   "text": "Personne. C’est la bouteille qui les fabrique, toute seule."
   },
   {
    "scene": "base",
-   "text": "Au départ, un vin tranquille : zéro bulle."
+   "text": "Au départ, c’est un vin tranquille, sans bulles."
   },
   {
    "scene": "tirage",
-   "text": "Avant de fermer la bouteille, on ajoute du sucre et des levures."
+   "text": "On ajoute du sucre et des levures."
   },
   {
    "scene": "tirage",
-   "text": "Une capsule couronne, comme sur une bière."
+   "text": "Puis on ferme avec une capsule couronne, comme une bière."
   },
   {
    "scene": "ferm",
-   "text": "En cave, dans le noir, les levures mangent le sucre et libèrent du gaz carbonique."
+   "text": "En cave, dans le noir, les levures mangent le sucre et produisent du gaz carbonique."
   },
   {
    "scene": "ferm",
-   "text": "Le gaz ne peut pas sortir, alors il se dissout dans le vin."
+   "text": "Le gaz ne peut pas s’échapper, alors il se dissout dans le vin."
   },
   {
    "scene": "press",
-   "text": "Pression : environ six bars, presque le triple d’un pneu de voiture."
+   "text": "La pression monte à six bars : presque trois fois celle d’un pneu de voiture."
   },
   {
    "scene": "lees",
-   "text": "Puis la bouteille repose en cave : au moins quinze mois, trois ans pour un millésimé."
+   "text": "La bouteille repose au moins quinze mois. Trois ans pour un millésimé."
   },
   {
    "scene": "riddle",
-   "text": "Les levures mortes laissent un dépôt."
+   "text": "Les levures, épuisées, laissent un dépôt."
   },
   {
    "scene": "riddle",
-   "text": "On tourne et on incline la bouteille, un peu chaque jour, jusqu’à ce que le dépôt descende dans le col."
+   "text": "Chaque jour, on tourne et on incline la bouteille, jusqu’à ce que le dépôt descende dans le col."
   },
   {
    "scene": "disg",
-   "text": "On gèle seulement le col, on retire la capsule, et la pression expulse le dépôt."
+   "text": "On gèle le col, on retire la capsule, et la pression expulse le dépôt."
   },
   {
    "scene": "dose",
@@ -57,15 +57,28 @@
   },
   {
    "scene": "dose",
-   "text": "Bouchon, muselet, terminé."
+   "text": "Bouchon, muselet. Et c’est prêt."
+  },
+  {
+   "scene": "method",
+   "text": "C’est la méthode traditionnelle : pour le Champagne, elle est obligatoire."
+  },
+  {
+   "scene": "method",
+   "text": "Mais tous les vins effervescents ne naissent pas ainsi. Le Prosecco, par exemple, prend ses bulles dans de grandes cuves closes."
   },
   {
    "scene": "ask",
-   "text": "Tu le savais ?"
+   "text": "Le saviez-vous ?"
+  },
+  {
+   "scene": "ask",
+   "text": "Dites-le en commentaire."
   },
   {
    "scene": "end",
-   "text": "Découvre d’autres questions sur The Wine Goat : prépare-toi, entraîne-toi, teste-toi."
+   "text": "Sur The Wine Goat, vous vous entraînez pour l’examen WSET, ou vous découvrez le vin en jouant.",
+   "say": "Sur The Wine Goat, vous vous entraînez pour l’examen <sub alias=\"dabeulyou esse i ti\">WSET</sub>, ou vous découvrez le vin en jouant."
   }
  ]
 }

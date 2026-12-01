@@ -1,5 +1,4 @@
 {
- "place": "Champagne, Francia",
  "still": "vino tranquilo",
  "zero": "0 burbujas",
  "sugar": "azúcar",
@@ -18,14 +17,24 @@
  "sweet": "dulce",
  "cork": "corcho",
  "cage": "bozal",
- "ask1": "¿Tú lo",
+ "q1": "¿Quién pone las burbujas",
+ "q2": "en el Champagne?",
+ "nobody": "Nadie.",
+ "ask1": "¿Lo",
  "ask2": "sabías?",
- "more": "Descubre más preguntas",
- "verbs": [
-  "Prepárate",
-  "Entrena",
-  "Ponte a prueba"
- ],
+ "comment": "Escríbelo en los comentarios",
+ "door1": "Entrena para el WSET",
+ "door1s": "preguntas como en el examen",
+ "door2": "Descubre el vino",
+ "door2s": "aprende jugando",
+ "method": "método tradicional",
+ "must": "obligatorio para el Champagne",
+ "prosecco": "Prosecco",
+ "tank": "burbujas en depósito",
+ "inbottle": "burbujas en botella",
  "url": "thewinegoat.com/es",
- "soon": "Descárgala en"
+ "soon": "Descárgala en",
+ "place": "",
+ "more": "",
+ "verbs": []
 }

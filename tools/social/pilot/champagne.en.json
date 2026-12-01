@@ -5,27 +5,27 @@
  "lines": [
   {
    "scene": "hook",
-   "text": "Nobody adds the bubbles to Champagne."
+   "text": "Who puts the bubbles in Champagne?"
   },
   {
    "scene": "hook",
-   "text": "The bottle makes them, all by itself."
+   "text": "Nobody. The bottle makes them itself."
   },
   {
    "scene": "base",
-   "text": "It starts as a still wine: zero bubbles."
+   "text": "It starts as a still wine, with no bubbles."
   },
   {
    "scene": "tirage",
-   "text": "Before the bottle is closed, sugar and yeast go in."
+   "text": "Sugar and yeast are added."
   },
   {
    "scene": "tirage",
-   "text": "A crown cap, like a beer."
+   "text": "Then it is sealed with a crown cap, like a beer."
   },
   {
    "scene": "ferm",
-   "text": "In the cellar, in the dark, the yeast eats the sugar and gives off carbon dioxide."
+   "text": "In the cellar, in the dark, the yeast eats the sugar and makes carbon dioxide."
   },
   {
    "scene": "ferm",
@@ -33,23 +33,23 @@
   },
   {
    "scene": "press",
-   "text": "Pressure: about six bar, nearly three times a car tyre."
+   "text": "The pressure climbs to six bar: nearly three times a car tyre."
   },
   {
    "scene": "lees",
-   "text": "Then the bottle rests in the cellar: at least fifteen months, three years for a vintage."
+   "text": "The bottle rests for at least fifteen months. Three years for a vintage."
   },
   {
    "scene": "riddle",
-   "text": "The dead yeast leaves a sediment."
+   "text": "The yeast, now spent, leaves a sediment."
   },
   {
    "scene": "riddle",
-   "text": "The bottle is turned and tilted, a little every day, until the sediment slides into the neck."
+   "text": "Every day the bottle is turned and tilted, until the sediment slides into the neck."
   },
   {
    "scene": "disg",
-   "text": "Only the neck is frozen, the cap comes off, and the pressure shoots the sediment out."
+   "text": "The neck is frozen, the cap comes off, and the pressure pushes the sediment out."
   },
   {
    "scene": "dose",
@@ -57,15 +57,27 @@
   },
   {
    "scene": "dose",
-   "text": "Cork, wire cage, done."
+   "text": "Cork, wire cage. Done."
+  },
+  {
+   "scene": "method",
+   "text": "This is the traditional method: for Champagne it is compulsory."
+  },
+  {
+   "scene": "method",
+   "text": "But not every sparkling wine is made this way. Prosecco, for example, gets its bubbles in large sealed tanks."
   },
   {
    "scene": "ask",
    "text": "Did you know?"
   },
   {
+   "scene": "ask",
+   "text": "Tell us in the comments."
+  },
+  {
    "scene": "end",
-   "text": "Find more questions on The Wine Goat: prepare, practise, test yourself."
+   "text": "On The Wine Goat you can train for your WSET exam, or simply learn about wine by playing."
   }
  ]
 }

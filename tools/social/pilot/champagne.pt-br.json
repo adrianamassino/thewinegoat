@@ -1,0 +1,84 @@
+{
+ "id": "champagne-bollicine",
+ "lang": "pt-br",
+ "voice": "pt-BR-ThalitaMultilingualNeural",
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Quem coloca as bolhas no Champagne?"
+  },
+  {
+   "scene": "hook",
+   "text": "Ninguém. É a garrafa que faz, sozinha."
+  },
+  {
+   "scene": "base",
+   "text": "No começo é um vinho tranquilo, sem bolhas."
+  },
+  {
+   "scene": "tirage",
+   "text": "Entram açúcar e leveduras."
+  },
+  {
+   "scene": "tirage",
+   "text": "Depois a garrafa é fechada com uma tampinha, como uma cerveja."
+  },
+  {
+   "scene": "ferm",
+   "text": "Na adega, no escuro, as leveduras comem o açúcar e produzem gás carbônico."
+  },
+  {
+   "scene": "ferm",
+   "text": "O gás não tem por onde sair, então se dissolve no vinho."
+  },
+  {
+   "scene": "press",
+   "text": "A pressão sobe para seis bar: quase o triplo de um pneu de carro."
+  },
+  {
+   "scene": "lees",
+   "text": "A garrafa descansa pelo menos quinze meses. Três anos, se for safrado."
+  },
+  {
+   "scene": "riddle",
+   "text": "As leveduras, já esgotadas, deixam um depósito."
+  },
+  {
+   "scene": "riddle",
+   "text": "Todo dia a garrafa é girada e inclinada, até o depósito descer para o gargalo."
+  },
+  {
+   "scene": "disg",
+   "text": "Congela-se o gargalo, tira-se a tampinha, e a pressão expulsa o depósito."
+  },
+  {
+   "scene": "dose",
+   "text": "Um pouco de vinho com açúcar decide se vai ser brut ou mais doce."
+  },
+  {
+   "scene": "dose",
+   "text": "Rolha, gaiola. E está pronto."
+  },
+  {
+   "scene": "method",
+   "text": "É o método tradicional: para o Champagne, é obrigatório."
+  },
+  {
+   "scene": "method",
+   "text": "Mas nem todo espumante nasce assim. O Prosecco, por exemplo, ganha as bolhas em grandes tanques fechados."
+  },
+  {
+   "scene": "ask",
+   "text": "Você sabia?"
+  },
+  {
+   "scene": "ask",
+   "text": "Conta nos comentários."
+  },
+  {
+   "scene": "end",
+   "text": "No The Wine Goat você treina para a prova do WSET, ou descobre o vinho brincando.",
+   "say": "No The Wine Goat você treina para a prova do <sub alias=\"dâbliu és i ti\">WSET</sub>, ou descobre o vinho brincando."
+  }
+ ]
+}

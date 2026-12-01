@@ -1,0 +1,84 @@
+{
+ "id": "champagne-bollicine",
+ "lang": "de",
+ "voice": "de-DE-SeraphinaMultilingualNeural",
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Wer bringt die Bläschen in den Champagner?"
+  },
+  {
+   "scene": "hook",
+   "text": "Niemand. Die Flasche macht sie selbst."
+  },
+  {
+   "scene": "base",
+   "text": "Am Anfang ist es ein Stillwein, ganz ohne Bläschen."
+  },
+  {
+   "scene": "tirage",
+   "text": "Dazu kommen Zucker und Hefe."
+  },
+  {
+   "scene": "tirage",
+   "text": "Dann wird die Flasche mit einem Kronkorken verschlossen, wie ein Bier."
+  },
+  {
+   "scene": "ferm",
+   "text": "Im Keller, im Dunkeln, frisst die Hefe den Zucker und bildet Kohlendioxid."
+  },
+  {
+   "scene": "ferm",
+   "text": "Das Gas kann nicht entweichen, also löst es sich im Wein."
+  },
+  {
+   "scene": "press",
+   "text": "Der Druck steigt auf sechs Bar: fast dreimal so viel wie in einem Autoreifen."
+  },
+  {
+   "scene": "lees",
+   "text": "Die Flasche ruht mindestens fünfzehn Monate. Drei Jahre bei einem Jahrgangschampagner."
+  },
+  {
+   "scene": "riddle",
+   "text": "Die verbrauchte Hefe hinterlässt ein Depot."
+  },
+  {
+   "scene": "riddle",
+   "text": "Jeden Tag wird die Flasche gedreht und geneigt, bis das Depot in den Hals rutscht."
+  },
+  {
+   "scene": "disg",
+   "text": "Der Hals wird vereist, der Kronkorken entfernt, und der Druck schießt das Depot heraus."
+  },
+  {
+   "scene": "dose",
+   "text": "Ein Schluck Wein mit Zucker entscheidet, ob er brut wird oder süßer."
+  },
+  {
+   "scene": "dose",
+   "text": "Korken, Drahtkörbchen. Fertig."
+  },
+  {
+   "scene": "method",
+   "text": "Das ist die traditionelle Methode: Für Champagner ist sie Pflicht."
+  },
+  {
+   "scene": "method",
+   "text": "Aber nicht jeder Schaumwein entsteht so. Prosecco zum Beispiel bekommt seine Bläschen in großen, geschlossenen Tanks."
+  },
+  {
+   "scene": "ask",
+   "text": "Hast du das gewusst?"
+  },
+  {
+   "scene": "ask",
+   "text": "Schreib es in die Kommentare."
+  },
+  {
+   "scene": "end",
+   "text": "Bei The Wine Goat trainierst du für die WSET-Prüfung oder entdeckst Wein ganz spielerisch.",
+   "say": "Bei The Wine Goat trainierst du für die <sub alias=\"dabbelju es i ti\">WSET</sub>-Prüfung oder entdeckst Wein ganz spielerisch."
+  }
+ ]
+}

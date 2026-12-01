@@ -1,5 +1,4 @@
 {
- "place": "Champagne, France",
  "still": "still wine",
  "zero": "0 bubbles",
  "sugar": "sugar",
@@ -18,14 +17,24 @@
  "sweet": "sweet",
  "cork": "cork",
  "cage": "wire cage",
+ "q1": "Who puts the bubbles",
+ "q2": "in Champagne?",
+ "nobody": "Nobody.",
  "ask1": "Did you",
  "ask2": "know?",
- "more": "Find more questions",
- "verbs": [
-  "Prepare",
-  "Practise",
-  "Test yourself"
- ],
+ "comment": "Tell us in the comments",
+ "door1": "Train for your WSET exam",
+ "door1s": "exam-style questions",
+ "door2": "Discover wine",
+ "door2s": "learn by playing",
+ "method": "traditional method",
+ "must": "compulsory for Champagne",
+ "prosecco": "Prosecco",
+ "tank": "bubbles in a tank",
+ "inbottle": "bubbles in the bottle",
  "url": "thewinegoat.com",
- "soon": "Download on"
+ "soon": "Download on",
+ "place": "",
+ "more": "",
+ "verbs": []
 }

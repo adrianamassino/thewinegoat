@@ -1,31 +1,31 @@
 {
  "id": "champagne-bollicine",
  "lang": "es",
- "voice": "es-ES-ElviraNeural",
+ "voice": "es-ES-XimenaMultilingualNeural",
  "lines": [
   {
    "scene": "hook",
-   "text": "Nadie le pone las burbujas al Champagne."
+   "text": "¿Quién pone las burbujas en el Champagne?"
   },
   {
    "scene": "hook",
-   "text": "Las hace la botella, ella sola."
+   "text": "Nadie. Las hace la botella, ella sola."
   },
   {
    "scene": "base",
-   "text": "Se parte de un vino tranquilo: cero burbujas."
+   "text": "Al principio es un vino tranquilo, sin burbujas."
   },
   {
    "scene": "tirage",
-   "text": "Antes de cerrar la botella se añaden azúcar y levaduras."
+   "text": "Se añaden azúcar y levaduras."
   },
   {
    "scene": "tirage",
-   "text": "Tapón corona, como el de una cerveza."
+   "text": "Después se cierra con un tapón corona, como una cerveza."
   },
   {
    "scene": "ferm",
-   "text": "En la bodega, a oscuras, las levaduras se comen el azúcar y liberan dióxido de carbono."
+   "text": "En la bodega, a oscuras, las levaduras se comen el azúcar y producen dióxido de carbono."
   },
   {
    "scene": "ferm",
@@ -33,23 +33,23 @@
   },
   {
    "scene": "press",
-   "text": "Presión: unos seis bares, casi el triple que un neumático de coche."
+   "text": "La presión sube a seis bares: casi el triple que un neumático de coche."
   },
   {
    "scene": "lees",
-   "text": "Después la botella reposa en la bodega: al menos quince meses, tres años si es de añada."
+   "text": "La botella reposa al menos quince meses. Tres años, si es de añada."
   },
   {
    "scene": "riddle",
-   "text": "Las levaduras muertas dejan un depósito."
+   "text": "Las levaduras, ya agotadas, dejan un depósito."
   },
   {
    "scene": "riddle",
-   "text": "Se gira y se inclina la botella, un poco cada día, hasta que el depósito baja al cuello."
+   "text": "Cada día se gira y se inclina la botella, hasta que el depósito baja al cuello."
   },
   {
    "scene": "disg",
-   "text": "Se congela solo el cuello, se quita el tapón, y la presión expulsa el depósito."
+   "text": "Se congela el cuello, se quita el tapón, y la presión expulsa el depósito."
   },
   {
    "scene": "dose",
@@ -57,15 +57,28 @@
   },
   {
    "scene": "dose",
-   "text": "Corcho, bozal y listo."
+   "text": "Corcho, bozal. Y listo."
+  },
+  {
+   "scene": "method",
+   "text": "Es el método tradicional: para el Champagne es obligatorio."
+  },
+  {
+   "scene": "method",
+   "text": "Pero no todos los espumosos se hacen así. El Prosecco, por ejemplo, coge sus burbujas en grandes depósitos cerrados."
   },
   {
    "scene": "ask",
-   "text": "¿Tú lo sabías?"
+   "text": "¿Lo sabías?"
+  },
+  {
+   "scene": "ask",
+   "text": "Escríbelo en los comentarios."
   },
   {
    "scene": "end",
-   "text": "Descubre más preguntas en The Wine Goat: prepárate, entrena, ponte a prueba."
+   "text": "En The Wine Goat entrenas para el examen WSET, o descubres el vino jugando.",
+   "say": "En The Wine Goat entrenas para el examen <sub alias=\"dábliu es i ti\">WSET</sub>, o descubres el vino jugando."
   }
  ]
 }

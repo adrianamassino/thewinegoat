@@ -1,5 +1,4 @@
 {
- "place": "Champagne, France",
  "still": "vin tranquille",
  "zero": "0 bulle",
  "sugar": "sucre",
@@ -18,14 +17,24 @@
  "sweet": "doux",
  "cork": "bouchon",
  "cage": "muselet",
- "ask1": "Tu le",
- "ask2": "savais ?",
- "more": "Découvre d’autres questions",
- "verbs": [
-  "Prépare-toi",
-  "Entraîne-toi",
-  "Teste-toi"
- ],
+ "q1": "Qui met les bulles",
+ "q2": "dans le Champagne ?",
+ "nobody": "Personne.",
+ "ask1": "Le saviez-",
+ "ask2": "vous ?",
+ "comment": "Dites-le en commentaire",
+ "door1": "Entraînez-vous pour le WSET",
+ "door1s": "des questions comme à l’examen",
+ "door2": "Découvrez le vin",
+ "door2s": "apprenez en jouant",
+ "method": "méthode traditionnelle",
+ "must": "obligatoire pour le Champagne",
+ "prosecco": "Prosecco",
+ "tank": "bulles en cuve",
+ "inbottle": "bulles en bouteille",
  "url": "thewinegoat.com/fr",
- "soon": "Télécharger sur"
+ "soon": "Télécharger sur",
+ "place": "",
+ "more": "",
+ "verbs": []
 }
