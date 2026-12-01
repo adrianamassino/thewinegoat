@@ -189,7 +189,7 @@ const P0 = { x: 540, y: 885, s: 1, rot: 0 };
 function goat(im, x, y, w, k, rot = 0) { if (k <= 0) return; c.save(); c.translate(x, y); c.scale(k, k); c.rotate(rot); c.drawImage(im, -w / 2, -w / 2 * im.height / im.width, w, w * im.height / im.width); c.restore(); }
 function fitTxt(s, x, y, size, maxW, o) { c.font = `${o.w || 700} ${size}px ${o.serif ? 'Fraunces' : '"DM Sans"'}`; const m = c.measureText(s).width; txt(s, x, y, m > maxW ? size * maxW / m : size, o); }
 function sHook(t) {
-  const u = t - S.hook, l1 = TL.lines[0], l2 = L[1], grow = io(seg(t, l2 + .05, l2 + 1.0)), see = io(seg(t, l2 + .45, l2 + 1.3));
+  const u = t - S.hook, l1 = TL.lines[0], l2 = L[1], grow = io(seg(t, l2 + .85, l2 + 1.7)), see = io(seg(t, l2 + 1.15, l2 + 1.95));
   // ambient bubbles rising through the light
   for (let i = 0; i < 30; i++) { const sp = 120 + rnd(i) * 220, y = 1500 - ((t * sp + rnd(i * 3) * 1400) % 1400), x = 540 + (rnd(i * 7) - .5) * 900 + Math.sin(t * 1.4 + i) * 22; bubble(x, y, 5 + rnd(i * 5) * 13, .42 * (1 - grow) * Math.min(1, (1500 - y) / 200) * Math.min(1, (y - 250) / 300)); }
   const rise = out(seg(u, -.2, .7));
@@ -200,7 +200,7 @@ function sHook(t) {
       const all = (TX.q1 + ' ' + TX.q2).split(' ').length, off = n ? TX.q1.split(' ').length : 0; let x = 540 - tw / 2; const spw = c.measureText(' ').width;
       ws.forEach((w, i) => { const k = pop(t, l1.t + (off + i) / all * l1.d * .82, .3), ww = c.measureText(w).width; if (k > 0) { c.save(); c.translate(x + ww / 2, y + (1 - Math.min(k, 1)) * 30); c.scale(k, k); txt(w, 0, 0, size, { serif: true, w: 800, col }); c.restore(); c.font = `800 ${size}px Fraunces`; } x += ww + spw; }); });
     c.restore(); }
-  const nk = pop(t, l2 + .02, .35) * (1 - seg(t, l2 + 1.5, l2 + 1.9)); if (nk > 0) { c.save(); c.translate(540, 300); c.scale(nk, nk); c.shadowColor = 'rgba(10,2,6,.8)'; c.shadowBlur = 30; fitTxt(TX.nobody, 0, 0, 150, 900, { serif: true, w: 800, col: '#f3d488' }); c.restore(); }
+  const nk = pop(t, l2 + .02, .35) * (1 - seg(t, l2 + .8, l2 + 1.05)); if (nk > 0) { c.save(); c.translate(540, 410); c.scale(nk, nk); c.shadowColor = 'rgba(10,2,6,.8)'; c.shadowBlur = 30; fitTxt(TX.nobody, 0, 0, 150, 900, { serif: true, w: 800, col: '#f3d488' }); c.restore(); }
 }
 function sBase(t) {
   const u = t - S.base, lv = io(seg(u, .15, 1.7));   // the open bottle is filled with still wine
@@ -232,8 +232,8 @@ function sTirage(t) {
     c.fillStyle = C.cream; rr(-42, 20, 84, 76, 6); c.fill(); c.fillStyle = '#c9ccd3'; rr(-22, -226, 44, 20, 5); c.fill(); c.restore(); }
 }
 function sFerm(t) {
-  const a = S.ferm, b = L[6], zoom = 1 + .5 * io(seg(t, a + .2, a + 1.4)) - .5 * io(seg(t, b + 1.6, E.ferm));
-  c.save(); c.translate(540, 1180); c.scale(zoom, zoom); c.translate(-540, -1180);
+  const a = S.ferm, b = L[6], zoom = 1 + .32 * io(seg(t, a + .2, a + 1.4)) - .32 * io(seg(t, b + 1.6, E.ferm));
+  c.save(); c.translate(540, 1400); c.scale(zoom, zoom); c.translate(-540, -1400);
   const hit = t > b ? Math.sin((t - b) * 22) * 3 * (1 - seg(t, b, b + 1.6)) : 0;
   bottle({ ...P0, cap: 'crown', capY: hit, inside: () => {
     const eat = seg(t, a + 1.2, a + 5.0);
