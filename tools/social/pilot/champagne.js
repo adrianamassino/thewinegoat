@@ -388,14 +388,20 @@ function badge(x, y, k, small, big, play) { if (k <= 0) return; c.save(); c.tran
 function sEnd(t) {
   const a = S.end, u = t - a; const g = c.createRadialGradient(540, 620, 80, 540, 900, 1500); g.addColorStop(0, '#a3264f'); g.addColorStop(.45, '#7a1838'); g.addColorStop(1, '#2c0917'); c.fillStyle = g; c.fillRect(0, 0, W, H);
   for (let i = 0; i < 46; i++) { const sp = 90 + rnd(i) * 160, y = H + 60 - ((u * sp + rnd(i * 3) * 2200) % 2100), x = rnd(i * 7) * W + Math.sin(u * 1.5 + i) * 26; bubble(x, y, 8 + rnd(i * 5) * 22, .5); }
-  const lk = pop(t, a + .05, .5), im = IMG.logo, w = 470; c.save(); c.translate(540, 440); c.scale(lk, lk); c.rotate(Math.sin(u * 2.4) * .025);
-  c.fillStyle = 'rgba(251,247,241,.96)'; c.beginPath(); c.arc(0, 10, 300, 0, 7); c.fill(); c.drawImage(im, -w / 2, -w / 2 * im.height / im.width + 6, w, w * im.height / im.width); c.restore();
-  const wk = pop(t, a + .35, .4), wm = IMG.wm, ww = 620; c.save(); c.translate(540, 880); c.scale(wk, wk); c.drawImage(wm, -ww / 2, -ww / 2 * wm.height / wm.width, ww, ww * wm.height / wm.width); c.restore();
-  const hk = pop(t, a + .6, .4); c.save(); c.translate(540, 1078); c.scale(hk, hk); c.font = '600 74px Fraunces'; const ms = Math.min(74, 74 * 940 / c.measureText(TX.more).width); txt(TX.more, 0, 0, ms, { serif: true, w: 600, col: C.cream }); c.restore();
-  c.font = '700 40px "DM Sans"'; const vw = TX.verbs.map((v) => c.measureText(v).width + 44), vt = vw.reduce((p, q) => p + q, 0) + 22 * (vw.length - 1); let vx = 540 - vt / 2;
-  TX.verbs.forEach((v, i) => { const x0 = vx + vw[i] / 2; vx += vw[i] + 22; chip(v, x0, 1188, pop(t, a + 2.9 + i * .75, .35), { bg: i === 2 ? C.gold : C.cream, col: i === 2 ? C.ink : C.burg, size: 40 }); });
-  const uk = pop(t, a + 1.3, .4); c.save(); c.translate(540, 1318); c.scale(uk * (1 + .025 * Math.sin(u * 5)), uk * (1 + .025 * Math.sin(u * 5))); rr(-390, -62, 780, 124, 62); c.fillStyle = C.cream; c.fill(); txt(TX.url, 0, 4, 62, { w: 800, col: C.burg }); c.restore();
-  badge(310, 1468, pop(t, a + 1.8, .4), TX.soon, 'App Store', false); badge(770, 1468, pop(t, a + 2.0, .4), TX.soon, 'Google Play', true);
+  const lk = pop(t, a + .05, .5), im = IMG.logo, w = 380; c.save(); c.translate(540, 390); c.scale(lk, lk); c.rotate(Math.sin(u * 2.4) * .025);
+  c.fillStyle = 'rgba(251,247,241,.96)'; c.beginPath(); c.arc(0, 8, 245, 0, 7); c.fill(); c.drawImage(im, -w / 2, -w / 2 * im.height / im.width + 6, w, w * im.height / im.width); c.restore();
+  const wk = pop(t, a + .35, .4), wm = IMG.wm, ww = 540; c.save(); c.translate(540, 760); c.scale(wk, wk); c.drawImage(wm, -ww / 2, -ww / 2 * wm.height / wm.width, ww, ww * wm.height / wm.width); c.restore();
+  // the two things you can do there: train for the exam, or simply learn about wine
+  const cue = (w) => { const l = TL.lines.find((x) => x.scene === 'end'); return l.t + l.d * w; };
+  [[TX.door1, TX.door1s, 290, cue(.22), C.cream, C.burg], [TX.door2, TX.door2s, 790, cue(.6), C.gold, C.ink]].forEach(([h1, h2, x, at, bg, col], n) => { const k = pop(t, at, .4); if (k <= 0) return;
+    c.save(); c.translate(x, 1040); c.scale(k, k); c.rotate((n ? 1 : -1) * .025 + Math.sin(u * 3 + n) * .012); c.shadowColor = 'rgba(0,0,0,.35)'; c.shadowBlur = 30; c.shadowOffsetY = 12; rr(-232, -150, 464, 300, 36); c.fillStyle = bg; c.fill(); c.shadowColor = 'transparent';
+    // icon: a rosette for the exam, a glass for discovering wine
+    c.save(); c.translate(0, -78); c.strokeStyle = col; c.fillStyle = col; c.lineWidth = 8; c.lineCap = 'round'; c.lineJoin = 'round';
+    if (!n) { c.beginPath(); c.arc(0, -8, 34, 0, 7); c.stroke(); c.beginPath(); c.moveTo(-18, 22); c.lineTo(-26, 58); c.lineTo(0, 44); c.lineTo(26, 58); c.lineTo(18, 22); c.stroke(); c.beginPath(); c.moveTo(-13, -8); c.lineTo(-3, 3); c.lineTo(15, -19); c.stroke(); }
+    else { c.beginPath(); c.moveTo(-30, -44); c.quadraticCurveTo(-36, 16, 0, 20); c.quadraticCurveTo(36, 16, 30, -44); c.closePath(); c.stroke(); c.beginPath(); c.moveTo(0, 20); c.lineTo(0, 54); c.moveTo(-22, 56); c.lineTo(22, 56); c.stroke(); c.globalAlpha = .55; c.beginPath(); c.moveTo(-27, -14); c.quadraticCurveTo(-26, 14, 0, 16); c.quadraticCurveTo(26, 14, 27, -14); c.closePath(); c.fill(); }
+    c.restore(); fitTxt(h1, 0, 36, 50, 410, { serif: true, w: 800, col }); fitTxt(h2, 0, 98, 33, 410, { w: 500, col }); c.restore(); });
+  const uk = pop(t, a + 1.3, .4); c.save(); c.translate(540, 1300); c.scale(uk * (1 + .025 * Math.sin(u * 5)), uk * (1 + .025 * Math.sin(u * 5))); rr(-390, -58, 780, 116, 58); c.fillStyle = C.plum2; c.fill(); txt(TX.url, 0, 4, 60, { w: 800, col: C.goldS }); c.restore();
+  badge(310, 1446, pop(t, a + 1.8, .4), TX.soon, 'App Store', false); badge(770, 1446, pop(t, a + 2.0, .4), TX.soon, 'Google Play', true);
 }
 
 /* ---------- frame ---------- */
