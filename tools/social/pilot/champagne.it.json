@@ -1,7 +1,7 @@
 {
  "id": "champagne-bollicine",
  "lang": "it",
- "voice": "it-IT-IsabellaNeural",
+ "voice": "it-IT-IsabellaMultilingualNeural",
  "lines": [
   {
    "scene": "hook",
@@ -70,7 +70,7 @@
   {
    "scene": "end",
    "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
-   "say": "Su <sub alias=\"de uàin gòut\">The Wine Goat</sub> ti alleni per l’esame WSET, oppure scopri il vino giocando."
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"vu set\">WSET</sub>, oppure scopri il vino giocando."
   }
  ]
 }
