@@ -23,7 +23,7 @@ for i, l in enumerate(s['lines']):
     if prev is not None: t += {'ask': 0.7, 'end': 0.9}.get(l['scene'], 0.42) if l['scene'] != prev else 0.2
     out.append({'i': i, 'scene': l['scene'], 'text': l['text'], 't': round(t, 3), 'd': round(d, 3), 'wav': wav})
     t += d; prev = l['scene']
-tl = {'id': s['id'], 'lang': s['lang'], 'lines': out, 'dur': round(t + 2.6, 2), 'voiceEnd': round(t, 2)}
+tl = {'id': s['id'], 'lang': s['lang'], 'lines': out, 'dur': round(t + 3.2, 2), 'voiceEnd': round(t, 2)}
 json.dump(tl, open(wd + '/timeline.json', 'w'), ensure_ascii=False, indent=1)
 for o in out: print(f"{o['t']:6.2f} {o['d']:5.2f} {o['scene']:7s} {o['text']}")
 print('dur', tl['dur'])

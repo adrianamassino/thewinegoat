@@ -383,23 +383,29 @@ function sAsk(t) {
 function badge(x, y, k, small, big, play) { if (k <= 0) return; c.save(); c.translate(x, y); c.scale(k, k); rr(-215, -62, 430, 124, 22); c.fillStyle = '#0d0d10'; c.fill(); c.strokeStyle = 'rgba(255,255,255,.35)'; c.lineWidth = 3; c.stroke();
   c.fillStyle = C.cream; if (play) { c.beginPath(); c.moveTo(-170, -34); c.lineTo(-116, 0); c.lineTo(-170, 34); c.closePath(); c.fill(); } else { rr(-172, -40, 50, 80, 10); c.fill(); c.fillStyle = '#0d0d10'; rr(-165, -30, 36, 54, 4); c.fill(); }
   txt(small, -92, -22, 27, { al: 'left', w: 500, col: C.cream }); txt(big, -92, 20, 44, { al: 'left', w: 700, col: C.cream }); c.restore(); }
+function doorIcon(n, col) { c.strokeStyle = col; c.fillStyle = col; c.lineWidth = 9; c.lineCap = 'round'; c.lineJoin = 'round';
+  if (!n) { c.beginPath(); c.arc(0, -8, 34, 0, 7); c.stroke(); c.beginPath(); c.moveTo(-18, 22); c.lineTo(-26, 58); c.lineTo(0, 44); c.lineTo(26, 58); c.lineTo(18, 22); c.stroke(); c.beginPath(); c.moveTo(-13, -8); c.lineTo(-3, 3); c.lineTo(15, -19); c.stroke(); }
+  else { c.beginPath(); c.moveTo(-30, -44); c.quadraticCurveTo(-36, 16, 0, 20); c.quadraticCurveTo(36, 16, 30, -44); c.closePath(); c.stroke(); c.beginPath(); c.moveTo(0, 20); c.lineTo(0, 54); c.moveTo(-22, 56); c.lineTo(22, 56); c.stroke(); c.globalAlpha = .55; c.beginPath(); c.moveTo(-27, -14); c.quadraticCurveTo(-26, 14, 0, 16); c.quadraticCurveTo(26, 14, 27, -14); c.closePath(); c.fill(); c.globalAlpha = 1; } }
+/* The ending is four calm screens, one idea each: the brand, what you can do there (exam training, then learning about wine), where to find it. */
 function sEnd(t) {
-  const a = S.end, u = t - a; const g = c.createRadialGradient(540, 620, 80, 540, 900, 1500); g.addColorStop(0, '#a3264f'); g.addColorStop(.45, '#7a1838'); g.addColorStop(1, '#2c0917'); c.fillStyle = g; c.fillRect(0, 0, W, H);
-  for (let i = 0; i < 46; i++) { const sp = 90 + rnd(i) * 160, y = H + 60 - ((u * sp + rnd(i * 3) * 2200) % 2100), x = rnd(i * 7) * W + Math.sin(u * 1.5 + i) * 26; bubble(x, y, 8 + rnd(i * 5) * 22, .5); }
-  const lk = pop(t, a + .05, .5), im = IMG.logo, w = 380; c.save(); c.translate(540, 390); c.scale(lk, lk); c.rotate(Math.sin(u * 2.4) * .025);
-  c.fillStyle = 'rgba(251,247,241,.96)'; c.beginPath(); c.arc(0, 8, 245, 0, 7); c.fill(); c.drawImage(im, -w / 2, -w / 2 * im.height / im.width + 6, w, w * im.height / im.width); c.restore();
-  const wk = pop(t, a + .35, .4), wm = IMG.wm, ww = 540; c.save(); c.translate(540, 760); c.scale(wk, wk); c.drawImage(wm, -ww / 2, -ww / 2 * wm.height / wm.width, ww, ww * wm.height / wm.width); c.restore();
-  // the two things you can do there: train for the exam, or simply learn about wine
-  const cue = (w) => { const l = TL.lines.find((x) => x.scene === 'end'); return l.t + l.d * w; };
-  [[TX.door1, TX.door1s, 290, cue(.22), C.cream, C.burg], [TX.door2, TX.door2s, 790, cue(.6), C.gold, C.ink]].forEach(([h1, h2, x, at, bg, col], n) => { const k = pop(t, at, .4); if (k <= 0) return;
-    c.save(); c.translate(x, 1040); c.scale(k, k); c.rotate((n ? 1 : -1) * .025 + Math.sin(u * 3 + n) * .012); c.shadowColor = 'rgba(0,0,0,.35)'; c.shadowBlur = 30; c.shadowOffsetY = 12; rr(-232, -150, 464, 300, 36); c.fillStyle = bg; c.fill(); c.shadowColor = 'transparent';
-    // icon: a rosette for the exam, a glass for discovering wine
-    c.save(); c.translate(0, -78); c.strokeStyle = col; c.fillStyle = col; c.lineWidth = 8; c.lineCap = 'round'; c.lineJoin = 'round';
-    if (!n) { c.beginPath(); c.arc(0, -8, 34, 0, 7); c.stroke(); c.beginPath(); c.moveTo(-18, 22); c.lineTo(-26, 58); c.lineTo(0, 44); c.lineTo(26, 58); c.lineTo(18, 22); c.stroke(); c.beginPath(); c.moveTo(-13, -8); c.lineTo(-3, 3); c.lineTo(15, -19); c.stroke(); }
-    else { c.beginPath(); c.moveTo(-30, -44); c.quadraticCurveTo(-36, 16, 0, 20); c.quadraticCurveTo(36, 16, 30, -44); c.closePath(); c.stroke(); c.beginPath(); c.moveTo(0, 20); c.lineTo(0, 54); c.moveTo(-22, 56); c.lineTo(22, 56); c.stroke(); c.globalAlpha = .55; c.beginPath(); c.moveTo(-27, -14); c.quadraticCurveTo(-26, 14, 0, 16); c.quadraticCurveTo(26, 14, 27, -14); c.closePath(); c.fill(); }
-    c.restore(); fitTxt(h1, 0, 36, 50, 410, { serif: true, w: 800, col }); fitTxt(h2, 0, 98, 33, 410, { w: 500, col }); c.restore(); });
-  const uk = pop(t, a + 1.3, .4); c.save(); c.translate(540, 1300); c.scale(uk * (1 + .025 * Math.sin(u * 5)), uk * (1 + .025 * Math.sin(u * 5))); rr(-390, -58, 780, 116, 58); c.fillStyle = C.plum2; c.fill(); txt(TX.url, 0, 4, 60, { w: 800, col: C.goldS }); c.restore();
-  badge(310, 1446, pop(t, a + 1.8, .4), TX.soon, 'App Store', false); badge(770, 1446, pop(t, a + 2.0, .4), TX.soon, 'Google Play', true);
+  const a = S.end, u = t - a, l = TL.lines.find((x) => x.scene === 'end'), T1 = l.t + l.d * .2, T2 = l.t + l.d * .58, T3 = l.t + l.d + .15;
+  const g = c.createRadialGradient(540, 700, 80, 540, 900, 1500); g.addColorStop(0, '#a3264f'); g.addColorStop(.45, '#7a1838'); g.addColorStop(1, '#2c0917'); c.fillStyle = g; c.fillRect(0, 0, W, H);
+  for (let i = 0; i < 26; i++) { const sp = 90 + rnd(i) * 160, y = H + 60 - ((u * sp + rnd(i * 3) * 2200) % 2100), x = rnd(i * 7) * W + Math.sin(u * 1.5 + i) * 26; bubble(x, y, 8 + rnd(i * 5) * 22, .32); }
+  const im = IMG.logo, wm = IMG.wm;
+  const logo = (x, y, w, k) => { if (k <= 0) return; c.save(); c.translate(x, y); c.scale(k, k); c.rotate(Math.sin(u * 2.4) * .025); c.fillStyle = 'rgba(251,247,241,.96)'; c.beginPath(); c.arc(0, w * .02, w * .64, 0, 7); c.fill();
+    c.drawImage(im, -w / 2, -w / 2 * im.height / im.width + 6, w, w * im.height / im.width); c.restore(); };
+  const word = (y, ww, k) => { if (k <= 0) return; c.save(); c.translate(540, y); c.scale(k, k); c.drawImage(wm, -ww / 2, -ww / 2 * wm.height / wm.width, ww, ww * wm.height / wm.width); c.restore(); };
+  if (t < T1) { logo(540, 660, 560, pop(t, a + .05, .5)); word(1220, 760, pop(t, a + .35, .4)); return; }
+  if (t < T3) { const n = t < T2 ? 0 : 1, t0 = n ? T2 : T1, k = pop(t, t0, .4), bg = n ? C.gold : C.cream, col = n ? C.ink : C.burg;
+    logo(540, 330, 190, 1);
+    c.save(); c.translate(540, 900); c.scale(k, k); c.rotate((n ? 1 : -1) * .012); c.shadowColor = 'rgba(0,0,0,.35)'; c.shadowBlur = 40; c.shadowOffsetY = 16; rr(-440, -330, 880, 660, 56); c.fillStyle = bg; c.fill(); c.shadowColor = 'transparent';
+    c.save(); c.translate(0, -170); c.scale(2.3, 2.3); doorIcon(n, col); c.restore();
+    fitTxt(n ? TX.door2 : TX.door1, 0, 70, 96, 780, { serif: true, w: 800, col }); fitTxt(n ? TX.door2s : TX.door1s, 0, 190, 56, 780, { w: 500, col }); c.restore();
+    for (let d = 0; d < 2; d++) { c.fillStyle = d === n ? C.cream : 'rgba(251,247,241,.35)'; c.beginPath(); c.arc(520 + d * 40, 1330, 10, 0, 7); c.fill(); }
+    return; }
+  logo(540, 470, 330, pop(t, T3, .4)); word(830, 520, pop(t, T3 + .1, .4));
+  const uk = pop(t, T3 + .25, .4), pu = 1 + .025 * Math.sin(u * 5); c.save(); c.translate(540, 1110); c.scale(uk * pu, uk * pu); rr(-420, -72, 840, 144, 72); c.fillStyle = C.cream; c.fill(); fitTxt(TX.url, 0, 5, 70, 760, { w: 800, col: C.burg }); c.restore();
+  badge(310, 1330, pop(t, T3 + .5, .4), TX.soon, 'App Store', false); badge(770, 1330, pop(t, T3 + .65, .4), TX.soon, 'Google Play', true);
 }
 
 /* ---------- frame ---------- */
