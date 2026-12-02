@@ -27,11 +27,11 @@ const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
     const ask = base.lines.filter((l) => l.scene === 'ask').map((l) => l.text).join(' '), end = base.lines.filter((l) => l.scene === 'end').map((l) => l.text).join(' ');
     for (const c of CARDS) {
       const x = T[c.topic][lang]; if (!x || !x[c.f]) continue; const fact = x[c.f], size = fact.length > 120 ? 66 : fact.length > 95 ? 74 : fact.length > 70 ? 84 : 96;
-      await p.setContent(`<style>${css}*{margin:0;box-sizing:border-box}body{width:1080px;height:1350px;background:${c.bg};color:${c.ink};font-family:Dm,DmX,DmG,DmC,sans-serif;position:relative;overflow:hidden}
+      await p.setContent(`<style>${css}*{margin:0;box-sizing:border-box}body{width:1080px;height:1350px;background:${c.bg};color:${c.ink};font-family:DmX,Dm,DmG,DmC,sans-serif;position:relative;overflow:hidden}
  .top{position:absolute;left:70px;right:70px;top:60px;display:flex;justify-content:space-between;align-items:center}.top img{height:92px}
  .lv{font-weight:700;font-size:28px;letter-spacing:.06em;padding:12px 26px;border-radius:99px;border:2px solid ${c.accent};color:${c.accent}}
- .k{position:absolute;left:70px;top:230px;font:600 64px Fr,FrX,FrG,FrC,serif;font-style:italic;color:${c.accent}}
- .f{position:absolute;left:70px;right:70px;top:340px;font:800 ${size}px/1.13 Fr,FrX,FrG,FrC,serif;letter-spacing:-.01em;text-wrap:balance}
+ .k{position:absolute;left:70px;top:230px;font:600 64px FrX,Fr,FrG,FrC,serif;font-style:italic;color:${c.accent}}
+ .f{position:absolute;left:70px;right:70px;top:340px;font:800 ${size}px/1.13 FrX,Fr,FrG,FrC,serif;letter-spacing:-.01em;text-wrap:balance}
  .g{position:absolute;right:30px;bottom:110px;height:430px;filter:drop-shadow(0 18px 26px rgba(0,0,0,.28))}
  .u{position:absolute;left:70px;bottom:64px;font-weight:700;font-size:34px;color:${c.accent}}
  .bar{position:absolute;left:70px;bottom:126px;width:150px;height:8px;border-radius:9px;background:linear-gradient(90deg,#8c1d40,#d4a23a)}</style>
