@@ -11258,7 +11258,7 @@ function exDialog(){ const x=exTx(), bg=document.createElement("div"); bg.classN
   document.body.appendChild(bg); }
 function exPaint(){ if(quiz||exOK()) { if(view==="settings") exSet(); return; }
   const k=exKey();
-  if(lsGet("twg-exn-seen:"+k)!=="1"&&!document.querySelector(".exdlg")){ lsSet("twg-exn-seen:"+k,"1"); exDialog(); }
+  if(view!=="start"&&lsGet("twg-exn-seen:"+k)!=="1"&&!document.querySelector(".exdlg")){ lsSet("twg-exn-seen:"+k,"1"); exDialog(); }
   if(view==="settings") return exSet();
   const m=document.getElementById("main"), sec=m&&m.querySelector("section.view");
   if((view==="home"||view==="study")&&sec&&!m.querySelector(".exnote")&&lsGet("twg-exn-x:"+k)!=="1") sec.insertAdjacentHTML("afterbegin",exBanner()); }
@@ -11294,4 +11294,18 @@ connect();
 <script src="winedb.js?v=1"></script>
 <script src="cellar.js?v=7"></script>
 
-<script src="ar.js?v=1" defer></script><script src="sfx.js?v=1" defer></script><script src="photos.js?v=3" defer></script><script src="hqresult.js?v=7" defer></script><script src="account-delete.js?v=1" defer></script><script src="menu.js?v=1" defer></script></body></html>
+<script src="ar.js?v=1" defer></script><script src="sfx.js?v=1" defer></script><script src="photos.js?v=3" defer></script><script src="hqresult.js?v=7" defer></script><script src="account-delete.js?v=1" defer></script><script src="menu.js?v=1" defer></script><style id="twg-site-look">
+/* Site look for the app: compact header, pill buttons with the site's gradient and soft shadow (same as thewinegoat.com) */
+@media (max-width:999px){
+  html body .top .top-row{justify-content:flex-start!important;padding-block:8px 4px!important}
+  html body .top .brand{flex-direction:row!important;align-items:center!important;gap:8px!important}
+  html body .top .brand .logo{height:46px!important;width:auto!important}
+  html body .top .brand .wmi{height:34px!important;width:auto!important}
+}
+html body .obgo,html body .btn.primary{border-radius:999px!important;text-transform:none!important;letter-spacing:0!important;border:0!important;font-weight:700!important;
+  background:linear-gradient(180deg,#a3264f,#8c1d40)!important;color:#fff!important;box-shadow:0 10px 24px -10px rgba(140,29,64,.7)!important;transition:transform .15s,box-shadow .15s}
+html body .obgo:active,html body .btn.primary:active{transform:translateY(1px);box-shadow:0 6px 16px -10px rgba(140,29,64,.7)!important}
+html body .obgo:disabled,html body .btn.primary:disabled{background:#ddd0d5!important;box-shadow:none!important;color:#fff!important}
+html body .oblater{border-radius:999px!important}
+</style>
+</body></html>
