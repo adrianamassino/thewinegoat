@@ -1,0 +1,45 @@
+{
+ "id": "short-brut",
+ "topic": "short",
+ "lang": "en",
+ "voice": "bf_emma",
+ "labels": {
+  "kind": "brut",
+  "q1": "Brut or Extra Dry:",
+  "q2": "which one is drier?",
+  "key": "Brut.",
+  "split": 0.5,
+  "c1": "under 12 g/L",
+  "c2": "12–17 g/L"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Brut or Extra Dry: which one is drier?"
+  },
+  {
+   "scene": "a",
+   "text": "Brut."
+  },
+  {
+   "scene": "f1",
+   "text": "Brut means less than twelve grams of sugar per litre."
+  },
+  {
+   "scene": "f2",
+   "text": "Extra Dry, despite its name, is sweeter: twelve to seventeen grams."
+  },
+  {
+   "scene": "ask",
+   "text": "Did you know?"
+  },
+  {
+   "scene": "ask",
+   "text": "Tell us in the comments."
+  },
+  {
+   "scene": "end",
+   "text": "On The Wine Goat you can train for your WSET exam, or simply learn about wine by playing."
+  }
+ ]
+}

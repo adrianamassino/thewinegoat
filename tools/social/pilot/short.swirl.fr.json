@@ -1,0 +1,47 @@
+{
+ "id": "short-swirl",
+ "topic": "short",
+ "lang": "fr",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "labels": {
+  "kind": "swirl",
+  "q1": "Pourquoi fait-on tourner",
+  "q2": "le vin dans le verre ?",
+  "key": "Pour les arômes.",
+  "split": 0.5,
+  "c1": "plus d’air",
+  "c2": "plus d’arômes",
+  "c3": "un tiers"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Pourquoi fait-on tourner le vin dans le verre ?"
+  },
+  {
+   "scene": "a",
+   "text": "Pour mieux sentir ses arômes."
+  },
+  {
+   "scene": "f1",
+   "text": "En tournant, le vin rencontre plus d’air et libère ses arômes."
+  },
+  {
+   "scene": "f2",
+   "text": "C’est pour cela qu’on ne remplit le verre qu’au tiers."
+  },
+  {
+   "scene": "ask",
+   "text": "Le saviez-vous ?"
+  },
+  {
+   "scene": "ask",
+   "text": "Dites-le en commentaire."
+  },
+  {
+   "scene": "end",
+   "text": "Sur The Wine Goat, vous vous entraînez pour l’examen WSET, ou vous découvrez le vin en jouant.",
+   "say": "Sur The Wine Goat, vous vous entraînez pour l’examen <sub alias=\"dabeulyou esse i ti\">WSET</sub>, ou vous découvrez le vin en jouant."
+  }
+ ]
+}

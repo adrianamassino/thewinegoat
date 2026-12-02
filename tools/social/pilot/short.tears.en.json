@@ -1,0 +1,46 @@
+{
+ "id": "short-tears",
+ "topic": "short",
+ "lang": "en",
+ "voice": "bf_emma",
+ "labels": {
+  "kind": "tears",
+  "q1": "What are",
+  "q2": "the tears of wine?",
+  "key": "It’s the alcohol.",
+  "split": 0.5,
+  "c1": "alcohol evaporates",
+  "c2": "more alcohol, more tears",
+  "c3": "quality?"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "What are the tears of wine?"
+  },
+  {
+   "scene": "a",
+   "text": "They are an effect of alcohol."
+  },
+  {
+   "scene": "f1",
+   "text": "Alcohol evaporates faster than water, so the wine climbs up the glass and runs back down."
+  },
+  {
+   "scene": "f2",
+   "text": "More alcohol or more sugar, more tears. But they say nothing about quality."
+  },
+  {
+   "scene": "ask",
+   "text": "Did you know?"
+  },
+  {
+   "scene": "ask",
+   "text": "Tell us in the comments."
+  },
+  {
+   "scene": "end",
+   "text": "On The Wine Goat you can train for your WSET exam, or simply learn about wine by playing."
+  }
+ ]
+}

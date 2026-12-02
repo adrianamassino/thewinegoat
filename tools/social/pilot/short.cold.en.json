@@ -1,0 +1,47 @@
+{
+ "id": "short-cold",
+ "topic": "short",
+ "lang": "en",
+ "voice": "bf_emma",
+ "labels": {
+  "kind": "cold",
+  "q1": "Why is sparkling wine",
+  "q2": "served well chilled?",
+  "key": "For the bubbles.",
+  "split": 0.45,
+  "c1": "6–10 °C",
+  "c2": "CO₂ stays in the wine",
+  "c3": "lots of foam",
+  "c4": "flat wine"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Why is sparkling wine served well chilled?"
+  },
+  {
+   "scene": "a",
+   "text": "To keep the bubbles in the wine."
+  },
+  {
+   "scene": "f1",
+   "text": "In cold wine, carbon dioxide stays dissolved for longer."
+  },
+  {
+   "scene": "f2",
+   "text": "If it’s warm, the gas escapes at once: lots of foam, then a flat wine."
+  },
+  {
+   "scene": "ask",
+   "text": "Did you know?"
+  },
+  {
+   "scene": "ask",
+   "text": "Tell us in the comments."
+  },
+  {
+   "scene": "end",
+   "text": "On The Wine Goat you can train for your WSET exam, or simply learn about wine by playing."
+  }
+ ]
+}

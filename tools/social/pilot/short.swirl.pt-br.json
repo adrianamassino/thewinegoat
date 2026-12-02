@@ -1,0 +1,47 @@
+{
+ "id": "short-swirl",
+ "topic": "short",
+ "lang": "pt-br",
+ "voice": "pt-BR-ThalitaMultilingualNeural",
+ "labels": {
+  "kind": "swirl",
+  "q1": "Por que se gira",
+  "q2": "o vinho na taça?",
+  "key": "Pelos aromas.",
+  "split": 0.5,
+  "c1": "mais ar",
+  "c2": "mais aromas",
+  "c3": "um terço"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Por que se gira o vinho na taça?"
+  },
+  {
+   "scene": "a",
+   "text": "Para sentir melhor os aromas."
+  },
+  {
+   "scene": "f1",
+   "text": "Ao girar, o vinho encontra mais ar e libera seus aromas."
+  },
+  {
+   "scene": "f2",
+   "text": "Por isso a taça só é servida até um terço."
+  },
+  {
+   "scene": "ask",
+   "text": "Você sabia?"
+  },
+  {
+   "scene": "ask",
+   "text": "Conta nos comentários."
+  },
+  {
+   "scene": "end",
+   "text": "No The Wine Goat você treina para a prova do WSET, ou descobre o vinho brincando.",
+   "say": "No The Wine Goat você treina para a prova do <sub alias=\"dâbliu és i ti\">WSET</sub>, ou descobre o vinho brincando."
+  }
+ ]
+}

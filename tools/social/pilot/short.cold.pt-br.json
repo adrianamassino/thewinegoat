@@ -1,0 +1,48 @@
+{
+ "id": "short-cold",
+ "topic": "short",
+ "lang": "pt-br",
+ "voice": "pt-BR-ThalitaMultilingualNeural",
+ "labels": {
+  "kind": "cold",
+  "q1": "Por que o espumante",
+  "q2": "é servido bem gelado?",
+  "key": "Pelas borbulhas.",
+  "split": 0.45,
+  "c1": "6–10 °C",
+  "c2": "o CO₂ fica no vinho",
+  "c3": "muita espuma",
+  "c4": "vinho sem gás"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Por que o espumante é servido bem gelado?"
+  },
+  {
+   "scene": "a",
+   "text": "Para manter as borbulhas no vinho."
+  },
+  {
+   "scene": "f1",
+   "text": "No vinho gelado, o gás carbônico fica dissolvido por mais tempo."
+  },
+  {
+   "scene": "f2",
+   "text": "Se estiver quente, o gás escapa de uma vez: muita espuma, e depois um vinho sem gás."
+  },
+  {
+   "scene": "ask",
+   "text": "Você sabia?"
+  },
+  {
+   "scene": "ask",
+   "text": "Conta nos comentários."
+  },
+  {
+   "scene": "end",
+   "text": "No The Wine Goat você treina para a prova do WSET, ou descobre o vinho brincando.",
+   "say": "No The Wine Goat você treina para a prova do <sub alias=\"dâbliu és i ti\">WSET</sub>, ou descobre o vinho brincando."
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "id": "short-lying",
+ "topic": "short",
+ "lang": "de",
+ "voice": "de-DE-SeraphinaMultilingualNeural",
+ "labels": {
+  "kind": "lying",
+  "q1": "Warum lagert man",
+  "q2": "Weinflaschen liegend?",
+  "key": "Wegen des Korkens.",
+  "split": 0.45,
+  "c1": "feuchter Korken",
+  "c2": "der Korken trocknet aus",
+  "c3": "Luft",
+  "c4": "der Wein oxidiert"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Warum lagert man Weinflaschen liegend?"
+  },
+  {
+   "scene": "a",
+   "text": "Wegen des Korkens."
+  },
+  {
+   "scene": "f1",
+   "text": "Im Liegen hält der Wein den Korken feucht und elastisch."
+  },
+  {
+   "scene": "f2",
+   "text": "Im Stehen trocknet der Korken aus, lässt Luft herein, und der Wein oxidiert."
+  },
+  {
+   "scene": "ask",
+   "text": "Hast du das gewusst?"
+  },
+  {
+   "scene": "ask",
+   "text": "Schreib es in die Kommentare."
+  },
+  {
+   "scene": "end",
+   "text": "Bei The Wine Goat trainierst du für die WSET-Prüfung oder entdeckst Wein ganz spielerisch.",
+   "say": "Bei The Wine Goat trainierst du für die <sub alias=\"dabbelju es i ti\">WSET</sub>-Prüfung oder entdeckst Wein ganz spielerisch."
+  }
+ ]
+}

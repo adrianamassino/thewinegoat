@@ -1,0 +1,48 @@
+{
+ "id": "short-rose",
+ "topic": "short",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "labels": {
+  "kind": "rose",
+  "q1": "Come si fa",
+  "q2": "il vino rosato?",
+  "key": "Con uve nere.",
+  "split": 0.42,
+  "c1": "succo chiaro",
+  "c2": "il colore è nelle bucce",
+  "c3": "poche ore: rosato",
+  "c4": "giorni: rosso"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Come si fa il vino rosato?"
+  },
+  {
+   "scene": "a",
+   "text": "Con uve nere."
+  },
+  {
+   "scene": "f1",
+   "text": "Il succo dell’uva è quasi sempre chiaro: il colore sta nelle bucce."
+  },
+  {
+   "scene": "f2",
+   "text": "Poche ore con le bucce, ed è rosato. Giorni o settimane, ed è rosso."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "ask",
+   "text": "Scrivilo nei commenti."
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

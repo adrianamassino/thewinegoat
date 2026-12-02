@@ -1,0 +1,47 @@
+{
+ "id": "short-tears",
+ "topic": "short",
+ "lang": "pt-br",
+ "voice": "pt-BR-ThalitaMultilingualNeural",
+ "labels": {
+  "kind": "tears",
+  "q1": "O que são",
+  "q2": "as lágrimas do vinho?",
+  "key": "É o álcool.",
+  "split": 0.5,
+  "c1": "o álcool evapora",
+  "c2": "mais álcool, mais lágrimas",
+  "c3": "qualidade?"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "O que são as lágrimas do vinho?"
+  },
+  {
+   "scene": "a",
+   "text": "São um efeito do álcool."
+  },
+  {
+   "scene": "f1",
+   "text": "O álcool evapora mais rápido que a água, e o vinho sobe e volta a escorrer pela taça."
+  },
+  {
+   "scene": "f2",
+   "text": "Mais álcool ou mais açúcar, mais lágrimas. Mas elas não dizem nada sobre a qualidade."
+  },
+  {
+   "scene": "ask",
+   "text": "Você sabia?"
+  },
+  {
+   "scene": "ask",
+   "text": "Conta nos comentários."
+  },
+  {
+   "scene": "end",
+   "text": "No The Wine Goat você treina para a prova do WSET, ou descobre o vinho brincando.",
+   "say": "No The Wine Goat você treina para a prova do <sub alias=\"dâbliu és i ti\">WSET</sub>, ou descobre o vinho brincando."
+  }
+ ]
+}

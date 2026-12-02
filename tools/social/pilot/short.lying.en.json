@@ -1,0 +1,47 @@
+{
+ "id": "short-lying",
+ "topic": "short",
+ "lang": "en",
+ "voice": "bf_emma",
+ "labels": {
+  "kind": "lying",
+  "q1": "Why are bottles",
+  "q2": "stored on their side?",
+  "key": "For the cork.",
+  "split": 0.45,
+  "c1": "moist cork",
+  "c2": "the cork dries out",
+  "c3": "air",
+  "c4": "the wine oxidises"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Why are bottles stored on their side?"
+  },
+  {
+   "scene": "a",
+   "text": "Because of the cork."
+  },
+  {
+   "scene": "f1",
+   "text": "With the bottle on its side, the wine keeps the cork moist and elastic."
+  },
+  {
+   "scene": "f2",
+   "text": "Standing up, the cork dries out, lets air in, and the wine oxidises."
+  },
+  {
+   "scene": "ask",
+   "text": "Did you know?"
+  },
+  {
+   "scene": "ask",
+   "text": "Tell us in the comments."
+  },
+  {
+   "scene": "end",
+   "text": "On The Wine Goat you can train for your WSET exam, or simply learn about wine by playing."
+  }
+ ]
+}

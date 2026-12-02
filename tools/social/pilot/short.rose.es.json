@@ -1,0 +1,48 @@
+{
+ "id": "short-rose",
+ "topic": "short",
+ "lang": "es",
+ "voice": "es-ES-XimenaMultilingualNeural",
+ "labels": {
+  "kind": "rose",
+  "q1": "¿Cómo se hace",
+  "q2": "el vino rosado?",
+  "key": "Con uvas tintas.",
+  "split": 0.42,
+  "c1": "mosto claro",
+  "c2": "el color está en los hollejos",
+  "c3": "unas horas: rosado",
+  "c4": "días: tinto"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "¿Cómo se hace el vino rosado?"
+  },
+  {
+   "scene": "a",
+   "text": "Con uvas tintas."
+  },
+  {
+   "scene": "f1",
+   "text": "El mosto de la uva es casi siempre claro: el color está en los hollejos."
+  },
+  {
+   "scene": "f2",
+   "text": "Unas horas con los hollejos, y es rosado. Días o semanas, y es tinto."
+  },
+  {
+   "scene": "ask",
+   "text": "¿Lo sabías?"
+  },
+  {
+   "scene": "ask",
+   "text": "Escríbelo en los comentarios."
+  },
+  {
+   "scene": "end",
+   "text": "En The Wine Goat entrenas para el examen WSET, o descubres el vino jugando.",
+   "say": "En The Wine Goat entrenas para el examen <sub alias=\"dábliu es i ti\">WSET</sub>, o descubres el vino jugando."
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "id": "short-swirl",
+ "topic": "short",
+ "lang": "pl",
+ "voice": "pl-PL-ZofiaNeural",
+ "labels": {
+  "kind": "swirl",
+  "q1": "Po co kręci się",
+  "q2": "winem w kieliszku?",
+  "key": "Dla aromatów.",
+  "split": 0.5,
+  "c1": "więcej powietrza",
+  "c2": "więcej aromatów",
+  "c3": "jedna trzecia"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Po co kręci się winem w kieliszku?"
+  },
+  {
+   "scene": "a",
+   "text": "Żeby lepiej poczuć jego aromaty."
+  },
+  {
+   "scene": "f1",
+   "text": "Podczas kręcenia wino styka się z powietrzem i uwalnia aromaty."
+  },
+  {
+   "scene": "f2",
+   "text": "Dlatego kieliszek napełnia się tylko do jednej trzeciej."
+  },
+  {
+   "scene": "ask",
+   "text": "Wiedzieliście?"
+  },
+  {
+   "scene": "ask",
+   "text": "Napiszcie w komentarzach."
+  },
+  {
+   "scene": "end",
+   "text": "W The Wine Goat przygotujesz się do egzaminu WSET albo poznasz wino przez zabawę.",
+   "say": "W <sub alias=\"de łajn gołt\">The Wine Goat</sub> przygotujesz się do egzaminu <sub alias=\"dablju es i ti\">WSET</sub> albo poznasz wino przez zabawę."
+  }
+ ]
+}

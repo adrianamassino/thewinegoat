@@ -1,0 +1,46 @@
+{
+ "id": "short-swirl",
+ "topic": "short",
+ "lang": "en",
+ "voice": "bf_emma",
+ "labels": {
+  "kind": "swirl",
+  "q1": "Why do we swirl",
+  "q2": "wine in the glass?",
+  "key": "For the aromas.",
+  "split": 0.5,
+  "c1": "more air",
+  "c2": "more aromas",
+  "c3": "one third"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Why do we swirl wine in the glass?"
+  },
+  {
+   "scene": "a",
+   "text": "To smell it better."
+  },
+  {
+   "scene": "f1",
+   "text": "Swirling brings the wine into contact with more air and releases its aromas."
+  },
+  {
+   "scene": "f2",
+   "text": "That’s why a glass is only filled to one third."
+  },
+  {
+   "scene": "ask",
+   "text": "Did you know?"
+  },
+  {
+   "scene": "ask",
+   "text": "Tell us in the comments."
+  },
+  {
+   "scene": "end",
+   "text": "On The Wine Goat you can train for your WSET exam, or simply learn about wine by playing."
+  }
+ ]
+}

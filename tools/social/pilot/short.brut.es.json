@@ -1,0 +1,46 @@
+{
+ "id": "short-brut",
+ "topic": "short",
+ "lang": "es",
+ "voice": "es-ES-XimenaMultilingualNeural",
+ "labels": {
+  "kind": "brut",
+  "q1": "Brut o Extra Dry:",
+  "q2": "¿cuál es más seco?",
+  "key": "El Brut.",
+  "split": 0.5,
+  "c1": "menos de 12 g/l",
+  "c2": "12–17 g/l"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Brut o Extra Dry: ¿cuál es más seco?"
+  },
+  {
+   "scene": "a",
+   "text": "El Brut."
+  },
+  {
+   "scene": "f1",
+   "text": "Brut significa menos de doce gramos de azúcar por litro."
+  },
+  {
+   "scene": "f2",
+   "text": "El Extra Dry, a pesar de su nombre, es más dulce: de doce a diecisiete gramos."
+  },
+  {
+   "scene": "ask",
+   "text": "¿Lo sabías?"
+  },
+  {
+   "scene": "ask",
+   "text": "Escríbelo en los comentarios."
+  },
+  {
+   "scene": "end",
+   "text": "En The Wine Goat entrenas para el examen WSET, o descubres el vino jugando.",
+   "say": "En The Wine Goat entrenas para el examen <sub alias=\"dábliu es i ti\">WSET</sub>, o descubres el vino jugando."
+  }
+ ]
+}

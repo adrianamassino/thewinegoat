@@ -1,0 +1,48 @@
+{
+ "id": "short-lying",
+ "topic": "short",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "labels": {
+  "kind": "lying",
+  "q1": "Perché le bottiglie",
+  "q2": "si tengono coricate?",
+  "key": "Per il tappo.",
+  "split": 0.45,
+  "c1": "sughero umido",
+  "c2": "il sughero si secca",
+  "c3": "aria",
+  "c4": "il vino si ossida"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Perché le bottiglie si tengono coricate?"
+  },
+  {
+   "scene": "a",
+   "text": "Per il tappo di sughero."
+  },
+  {
+   "scene": "f1",
+   "text": "Nella bottiglia coricata, il vino tiene il sughero umido ed elastico."
+  },
+  {
+   "scene": "f2",
+   "text": "In piedi, il sughero si secca, lascia entrare l’aria e il vino si ossida."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "ask",
+   "text": "Scrivilo nei commenti."
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

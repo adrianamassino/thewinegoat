@@ -1,0 +1,47 @@
+{
+ "id": "short-tears",
+ "topic": "short",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "labels": {
+  "kind": "tears",
+  "q1": "Cosa sono",
+  "q2": "le lacrime del vino?",
+  "key": "È l’alcol.",
+  "split": 0.5,
+  "c1": "l’alcol evapora",
+  "c2": "più alcol, più lacrime",
+  "c3": "qualità?"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Cosa sono le lacrime del vino?"
+  },
+  {
+   "scene": "a",
+   "text": "Sono un effetto dell’alcol."
+  },
+  {
+   "scene": "f1",
+   "text": "L’alcol evapora più in fretta dell’acqua, e il vino risale e ricade lungo il vetro."
+  },
+  {
+   "scene": "f2",
+   "text": "Più alcol o più zucchero, più lacrime. Ma non dicono nulla sulla qualità."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "ask",
+   "text": "Scrivilo nei commenti."
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

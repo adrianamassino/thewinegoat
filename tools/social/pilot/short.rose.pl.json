@@ -1,0 +1,48 @@
+{
+ "id": "short-rose",
+ "topic": "short",
+ "lang": "pl",
+ "voice": "pl-PL-ZofiaNeural",
+ "labels": {
+  "kind": "rose",
+  "q1": "Jak powstaje",
+  "q2": "wino różowe?",
+  "key": "Z ciemnych winogron.",
+  "split": 0.42,
+  "c1": "jasny sok",
+  "c2": "kolor jest w skórkach",
+  "c3": "kilka godzin: różowe",
+  "c4": "dni: czerwone"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Jak powstaje wino różowe?"
+  },
+  {
+   "scene": "a",
+   "text": "Z ciemnych winogron."
+  },
+  {
+   "scene": "f1",
+   "text": "Sok z winogron jest prawie zawsze jasny: kolor kryje się w skórkach."
+  },
+  {
+   "scene": "f2",
+   "text": "Kilka godzin ze skórkami i jest różowe. Dni albo tygodnie i jest czerwone."
+  },
+  {
+   "scene": "ask",
+   "text": "Wiedzieliście?"
+  },
+  {
+   "scene": "ask",
+   "text": "Napiszcie w komentarzach."
+  },
+  {
+   "scene": "end",
+   "text": "W The Wine Goat przygotujesz się do egzaminu WSET albo poznasz wino przez zabawę.",
+   "say": "W <sub alias=\"de łajn gołt\">The Wine Goat</sub> przygotujesz się do egzaminu <sub alias=\"dablju es i ti\">WSET</sub> albo poznasz wino przez zabawę."
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "id": "short-rose",
+ "topic": "short",
+ "lang": "de",
+ "voice": "de-DE-SeraphinaMultilingualNeural",
+ "labels": {
+  "kind": "rose",
+  "q1": "Wie entsteht",
+  "q2": "Roséwein?",
+  "key": "Aus roten Trauben.",
+  "split": 0.42,
+  "c1": "heller Saft",
+  "c2": "die Farbe steckt in den Schalen",
+  "c3": "wenige Stunden: Rosé",
+  "c4": "Tage: Rotwein"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Wie entsteht Roséwein?"
+  },
+  {
+   "scene": "a",
+   "text": "Aus roten Trauben."
+  },
+  {
+   "scene": "f1",
+   "text": "Der Saft der Traube ist fast immer hell: Die Farbe steckt in den Schalen."
+  },
+  {
+   "scene": "f2",
+   "text": "Ein paar Stunden mit den Schalen, und es wird Rosé. Tage oder Wochen, und es wird Rotwein."
+  },
+  {
+   "scene": "ask",
+   "text": "Hast du das gewusst?"
+  },
+  {
+   "scene": "ask",
+   "text": "Schreib es in die Kommentare."
+  },
+  {
+   "scene": "end",
+   "text": "Bei The Wine Goat trainierst du für die WSET-Prüfung oder entdeckst Wein ganz spielerisch.",
+   "say": "Bei The Wine Goat trainierst du für die <sub alias=\"dabbelju es i ti\">WSET</sub>-Prüfung oder entdeckst Wein ganz spielerisch."
+  }
+ ]
+}

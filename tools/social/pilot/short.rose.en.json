@@ -1,0 +1,47 @@
+{
+ "id": "short-rose",
+ "topic": "short",
+ "lang": "en",
+ "voice": "bf_emma",
+ "labels": {
+  "kind": "rose",
+  "q1": "How is rosé",
+  "q2": "wine made?",
+  "key": "With black grapes.",
+  "split": 0.42,
+  "c1": "clear juice",
+  "c2": "the colour is in the skins",
+  "c3": "a few hours: rosé",
+  "c4": "days: red"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "How is rosé wine made?"
+  },
+  {
+   "scene": "a",
+   "text": "With black grapes."
+  },
+  {
+   "scene": "f1",
+   "text": "Grape juice is almost always clear: the colour is in the skins."
+  },
+  {
+   "scene": "f2",
+   "text": "A few hours with the skins, and it’s rosé. Days or weeks, and it’s red."
+  },
+  {
+   "scene": "ask",
+   "text": "Did you know?"
+  },
+  {
+   "scene": "ask",
+   "text": "Tell us in the comments."
+  },
+  {
+   "scene": "end",
+   "text": "On The Wine Goat you can train for your WSET exam, or simply learn about wine by playing."
+  }
+ ]
+}

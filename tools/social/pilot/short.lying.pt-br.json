@@ -1,0 +1,48 @@
+{
+ "id": "short-lying",
+ "topic": "short",
+ "lang": "pt-br",
+ "voice": "pt-BR-ThalitaMultilingualNeural",
+ "labels": {
+  "kind": "lying",
+  "q1": "Por que as garrafas",
+  "q2": "são guardadas deitadas?",
+  "key": "Por causa da rolha.",
+  "split": 0.45,
+  "c1": "rolha úmida",
+  "c2": "a rolha resseca",
+  "c3": "ar",
+  "c4": "o vinho oxida"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Por que as garrafas são guardadas deitadas?"
+  },
+  {
+   "scene": "a",
+   "text": "Por causa da rolha de cortiça."
+  },
+  {
+   "scene": "f1",
+   "text": "Com a garrafa deitada, o vinho mantém a rolha úmida e elástica."
+  },
+  {
+   "scene": "f2",
+   "text": "Em pé, a rolha resseca, deixa o ar entrar e o vinho oxida."
+  },
+  {
+   "scene": "ask",
+   "text": "Você sabia?"
+  },
+  {
+   "scene": "ask",
+   "text": "Conta nos comentários."
+  },
+  {
+   "scene": "end",
+   "text": "No The Wine Goat você treina para a prova do WSET, ou descobre o vinho brincando.",
+   "say": "No The Wine Goat você treina para a prova do <sub alias=\"dâbliu és i ti\">WSET</sub>, ou descobre o vinho brincando."
+  }
+ ]
+}

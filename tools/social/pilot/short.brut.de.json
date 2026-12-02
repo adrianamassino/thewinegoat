@@ -1,0 +1,46 @@
+{
+ "id": "short-brut",
+ "topic": "short",
+ "lang": "de",
+ "voice": "de-DE-SeraphinaMultilingualNeural",
+ "labels": {
+  "kind": "brut",
+  "q1": "Brut oder Extra Dry:",
+  "q2": "Was ist trockener?",
+  "key": "Brut.",
+  "split": 0.5,
+  "c1": "unter 12 g/l",
+  "c2": "12–17 g/l"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Brut oder Extra Dry: Was ist trockener?"
+  },
+  {
+   "scene": "a",
+   "text": "Brut."
+  },
+  {
+   "scene": "f1",
+   "text": "Brut bedeutet weniger als zwölf Gramm Zucker pro Liter."
+  },
+  {
+   "scene": "f2",
+   "text": "Extra Dry ist, trotz des Namens, süßer: zwölf bis siebzehn Gramm."
+  },
+  {
+   "scene": "ask",
+   "text": "Hast du das gewusst?"
+  },
+  {
+   "scene": "ask",
+   "text": "Schreib es in die Kommentare."
+  },
+  {
+   "scene": "end",
+   "text": "Bei The Wine Goat trainierst du für die WSET-Prüfung oder entdeckst Wein ganz spielerisch.",
+   "say": "Bei The Wine Goat trainierst du für die <sub alias=\"dabbelju es i ti\">WSET</sub>-Prüfung oder entdeckst Wein ganz spielerisch."
+  }
+ ]
+}

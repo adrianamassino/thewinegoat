@@ -1,0 +1,48 @@
+{
+ "id": "short-brut",
+ "topic": "short",
+ "lang": "es-ar",
+ "voice": "es-AR-ElenaNeural",
+ "labels": {
+  "kind": "brut",
+  "q1": "Brut o Extra Dry:",
+  "q2": "¿cuál es más seco?",
+  "key": "El Brut.",
+  "split": 0.5,
+  "c1": "Europa: menos de 12 g/l",
+  "c2": "12–17 g/l"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Brut o Extra Dry: ¿cuál es más seco?",
+   "say": "Brut o <sub alias=\"extra drái\">Extra Dry</sub>: ¿cuál es más seco?"
+  },
+  {
+   "scene": "a",
+   "text": "El Brut."
+  },
+  {
+   "scene": "f1",
+   "text": "En Europa, Brut significa menos de doce gramos de azúcar por litro."
+  },
+  {
+   "scene": "f2",
+   "text": "El Extra Dry, a pesar del nombre, es más dulce: de doce a diecisiete gramos.",
+   "say": "El <sub alias=\"extra drái\">Extra Dry</sub>, a pesar del nombre, es más dulce: de doce a diecisiete gramos."
+  },
+  {
+   "scene": "ask",
+   "text": "¿Lo sabías?"
+  },
+  {
+   "scene": "ask",
+   "text": "Escribilo en los comentarios."
+  },
+  {
+   "scene": "end",
+   "text": "En The Wine Goat entrenás para el examen WSET, o descubrís el vino jugando.",
+   "say": "En <sub alias=\"de uáin góut\">The Wine Goat</sub> entrenás para el examen <sub alias=\"dábliu es i ti\">WSET</sub>, o descubrís el vino jugando."
+  }
+ ]
+}

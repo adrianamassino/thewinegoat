@@ -1,0 +1,48 @@
+{
+ "id": "short-cold",
+ "topic": "short",
+ "lang": "pl",
+ "voice": "pl-PL-ZofiaNeural",
+ "labels": {
+  "kind": "cold",
+  "q1": "Dlaczego wino musujące",
+  "q2": "podaje się mocno schłodzone?",
+  "key": "Dla bąbelków.",
+  "split": 0.45,
+  "c1": "6–10 °C",
+  "c2": "CO₂ zostaje w winie",
+  "c3": "dużo piany",
+  "c4": "wino bez bąbelków"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Dlaczego wino musujące podaje się mocno schłodzone?"
+  },
+  {
+   "scene": "a",
+   "text": "Żeby bąbelki zostały w winie."
+  },
+  {
+   "scene": "f1",
+   "text": "W zimnym winie dwutlenek węgla dłużej pozostaje rozpuszczony."
+  },
+  {
+   "scene": "f2",
+   "text": "Gdy jest ciepłe, gaz ucieka od razu: dużo piany, a potem wino bez bąbelków."
+  },
+  {
+   "scene": "ask",
+   "text": "Wiedzieliście?"
+  },
+  {
+   "scene": "ask",
+   "text": "Napiszcie w komentarzach."
+  },
+  {
+   "scene": "end",
+   "text": "W The Wine Goat przygotujesz się do egzaminu WSET albo poznasz wino przez zabawę.",
+   "say": "W <sub alias=\"de łajn gołt\">The Wine Goat</sub> przygotujesz się do egzaminu <sub alias=\"dablju es i ti\">WSET</sub> albo poznasz wino przez zabawę."
+  }
+ ]
+}

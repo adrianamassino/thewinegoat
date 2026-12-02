@@ -1,0 +1,48 @@
+{
+ "id": "short-cold",
+ "topic": "short",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "labels": {
+  "kind": "cold",
+  "q1": "Perché lo spumante",
+  "q2": "si serve ben freddo?",
+  "key": "Per le bollicine.",
+  "split": 0.45,
+  "c1": "6–10 °C",
+  "c2": "la CO₂ resta nel vino",
+  "c3": "tanta schiuma",
+  "c4": "vino piatto"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Perché lo spumante si serve ben freddo?"
+  },
+  {
+   "scene": "a",
+   "text": "Per tenere le bollicine nel vino."
+  },
+  {
+   "scene": "f1",
+   "text": "Nel vino freddo l’anidride carbonica resta sciolta più a lungo."
+  },
+  {
+   "scene": "f2",
+   "text": "Se è caldo, il gas scappa subito: tanta schiuma, e poi un vino piatto."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "ask",
+   "text": "Scrivilo nei commenti."
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

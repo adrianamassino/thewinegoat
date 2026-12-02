@@ -1,0 +1,48 @@
+{
+ "id": "short-lying",
+ "topic": "short",
+ "lang": "fr",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "labels": {
+  "kind": "lying",
+  "q1": "Pourquoi couche-t-on",
+  "q2": "les bouteilles ?",
+  "key": "Pour le bouchon.",
+  "split": 0.45,
+  "c1": "liège humide",
+  "c2": "le liège se dessèche",
+  "c3": "air",
+  "c4": "le vin s’oxyde"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Pourquoi couche-t-on les bouteilles ?"
+  },
+  {
+   "scene": "a",
+   "text": "Pour le bouchon de liège."
+  },
+  {
+   "scene": "f1",
+   "text": "Bouteille couchée, le vin garde le liège humide et souple."
+  },
+  {
+   "scene": "f2",
+   "text": "Debout, le liège se dessèche, laisse entrer l’air, et le vin s’oxyde."
+  },
+  {
+   "scene": "ask",
+   "text": "Le saviez-vous ?"
+  },
+  {
+   "scene": "ask",
+   "text": "Dites-le en commentaire."
+  },
+  {
+   "scene": "end",
+   "text": "Sur The Wine Goat, vous vous entraînez pour l’examen WSET, ou vous découvrez le vin en jouant.",
+   "say": "Sur The Wine Goat, vous vous entraînez pour l’examen <sub alias=\"dabeulyou esse i ti\">WSET</sub>, ou vous découvrez le vin en jouant."
+  }
+ ]
+}

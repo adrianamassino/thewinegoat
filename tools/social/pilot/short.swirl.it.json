@@ -1,0 +1,47 @@
+{
+ "id": "short-swirl",
+ "topic": "short",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "labels": {
+  "kind": "swirl",
+  "q1": "Perché si fa roteare",
+  "q2": "il vino nel bicchiere?",
+  "key": "Per i profumi.",
+  "split": 0.5,
+  "c1": "più aria",
+  "c2": "più aromi",
+  "c3": "un terzo"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Perché si fa roteare il vino nel bicchiere?"
+  },
+  {
+   "scene": "a",
+   "text": "Per sentire meglio i profumi."
+  },
+  {
+   "scene": "f1",
+   "text": "Ruotando, il vino incontra più aria e libera i suoi aromi."
+  },
+  {
+   "scene": "f2",
+   "text": "Per questo il bicchiere si riempie solo per un terzo."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "ask",
+   "text": "Scrivilo nei commenti."
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

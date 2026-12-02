@@ -1,0 +1,48 @@
+{
+ "id": "short-rose",
+ "topic": "short",
+ "lang": "fr",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "labels": {
+  "kind": "rose",
+  "q1": "Comment fait-on",
+  "q2": "le vin rosé ?",
+  "key": "Avec des raisins noirs.",
+  "split": 0.42,
+  "c1": "jus clair",
+  "c2": "la couleur est dans les peaux",
+  "c3": "quelques heures : rosé",
+  "c4": "des jours : rouge"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Comment fait-on le vin rosé ?"
+  },
+  {
+   "scene": "a",
+   "text": "Avec des raisins noirs."
+  },
+  {
+   "scene": "f1",
+   "text": "Le jus du raisin est presque toujours clair : la couleur est dans les peaux."
+  },
+  {
+   "scene": "f2",
+   "text": "Quelques heures avec les peaux, et c’est un rosé. Des jours ou des semaines, et c’est un rouge."
+  },
+  {
+   "scene": "ask",
+   "text": "Le saviez-vous ?"
+  },
+  {
+   "scene": "ask",
+   "text": "Dites-le en commentaire."
+  },
+  {
+   "scene": "end",
+   "text": "Sur The Wine Goat, vous vous entraînez pour l’examen WSET, ou vous découvrez le vin en jouant.",
+   "say": "Sur The Wine Goat, vous vous entraînez pour l’examen <sub alias=\"dabeulyou esse i ti\">WSET</sub>, ou vous découvrez le vin en jouant."
+  }
+ ]
+}

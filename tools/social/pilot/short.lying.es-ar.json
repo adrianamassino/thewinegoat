@@ -1,0 +1,48 @@
+{
+ "id": "short-lying",
+ "topic": "short",
+ "lang": "es-ar",
+ "voice": "es-AR-ElenaNeural",
+ "labels": {
+  "kind": "lying",
+  "q1": "¿Por qué se guardan",
+  "q2": "las botellas acostadas?",
+  "key": "Por el corcho.",
+  "split": 0.45,
+  "c1": "corcho húmedo",
+  "c2": "el corcho se seca",
+  "c3": "aire",
+  "c4": "el vino se oxida"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "¿Por qué se guardan las botellas acostadas?"
+  },
+  {
+   "scene": "a",
+   "text": "Por el corcho."
+  },
+  {
+   "scene": "f1",
+   "text": "Con la botella acostada, el vino mantiene el corcho húmedo y elástico."
+  },
+  {
+   "scene": "f2",
+   "text": "Parada, el corcho se seca, deja entrar el aire y el vino se oxida."
+  },
+  {
+   "scene": "ask",
+   "text": "¿Lo sabías?"
+  },
+  {
+   "scene": "ask",
+   "text": "Escribilo en los comentarios."
+  },
+  {
+   "scene": "end",
+   "text": "En The Wine Goat entrenás para el examen WSET, o descubrís el vino jugando.",
+   "say": "En <sub alias=\"de uáin góut\">The Wine Goat</sub> entrenás para el examen <sub alias=\"dábliu es i ti\">WSET</sub>, o descubrís el vino jugando."
+  }
+ ]
+}

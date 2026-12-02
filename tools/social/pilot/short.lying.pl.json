@@ -1,0 +1,48 @@
+{
+ "id": "short-lying",
+ "topic": "short",
+ "lang": "pl",
+ "voice": "pl-PL-ZofiaNeural",
+ "labels": {
+  "kind": "lying",
+  "q1": "Dlaczego butelki",
+  "q2": "przechowuje się na leżąco?",
+  "key": "Przez korek.",
+  "split": 0.45,
+  "c1": "wilgotny korek",
+  "c2": "korek wysycha",
+  "c3": "powietrze",
+  "c4": "wino się utlenia"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Dlaczego butelki przechowuje się na leżąco?"
+  },
+  {
+   "scene": "a",
+   "text": "Ze względu na korek."
+  },
+  {
+   "scene": "f1",
+   "text": "Gdy butelka leży, wino utrzymuje korek wilgotny i elastyczny."
+  },
+  {
+   "scene": "f2",
+   "text": "Gdy stoi, korek wysycha, wpuszcza powietrze i wino się utlenia."
+  },
+  {
+   "scene": "ask",
+   "text": "Wiedzieliście?"
+  },
+  {
+   "scene": "ask",
+   "text": "Napiszcie w komentarzach."
+  },
+  {
+   "scene": "end",
+   "text": "W The Wine Goat przygotujesz się do egzaminu WSET albo poznasz wino przez zabawę.",
+   "say": "W <sub alias=\"de łajn gołt\">The Wine Goat</sub> przygotujesz się do egzaminu <sub alias=\"dablju es i ti\">WSET</sub> albo poznasz wino przez zabawę."
+  }
+ ]
+}

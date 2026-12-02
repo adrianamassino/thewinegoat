@@ -1,0 +1,47 @@
+{
+ "id": "short-swirl",
+ "topic": "short",
+ "lang": "es",
+ "voice": "es-ES-XimenaMultilingualNeural",
+ "labels": {
+  "kind": "swirl",
+  "q1": "¿Por qué se gira",
+  "q2": "el vino en la copa?",
+  "key": "Por los aromas.",
+  "split": 0.5,
+  "c1": "más aire",
+  "c2": "más aromas",
+  "c3": "un tercio"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "¿Por qué se gira el vino en la copa?"
+  },
+  {
+   "scene": "a",
+   "text": "Para oler mejor sus aromas."
+  },
+  {
+   "scene": "f1",
+   "text": "Al girarlo, el vino toca más aire y libera sus aromas."
+  },
+  {
+   "scene": "f2",
+   "text": "Por eso la copa solo se llena hasta un tercio."
+  },
+  {
+   "scene": "ask",
+   "text": "¿Lo sabías?"
+  },
+  {
+   "scene": "ask",
+   "text": "Escríbelo en los comentarios."
+  },
+  {
+   "scene": "end",
+   "text": "En The Wine Goat entrenas para el examen WSET, o descubres el vino jugando.",
+   "say": "En The Wine Goat entrenas para el examen <sub alias=\"dábliu es i ti\">WSET</sub>, o descubres el vino jugando."
+  }
+ ]
+}

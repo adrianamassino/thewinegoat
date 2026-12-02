@@ -1,0 +1,47 @@
+{
+ "id": "short-swirl",
+ "topic": "short",
+ "lang": "de",
+ "voice": "de-DE-SeraphinaMultilingualNeural",
+ "labels": {
+  "kind": "swirl",
+  "q1": "Warum schwenkt man",
+  "q2": "Wein im Glas?",
+  "key": "Für die Aromen.",
+  "split": 0.5,
+  "c1": "mehr Luft",
+  "c2": "mehr Aromen",
+  "c3": "ein Drittel"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Warum schwenkt man Wein im Glas?"
+  },
+  {
+   "scene": "a",
+   "text": "Um ihn besser zu riechen."
+  },
+  {
+   "scene": "f1",
+   "text": "Beim Schwenken kommt der Wein mit mehr Luft in Kontakt und gibt seine Aromen frei."
+  },
+  {
+   "scene": "f2",
+   "text": "Deshalb füllt man das Glas nur zu einem Drittel."
+  },
+  {
+   "scene": "ask",
+   "text": "Hast du das gewusst?"
+  },
+  {
+   "scene": "ask",
+   "text": "Schreib es in die Kommentare."
+  },
+  {
+   "scene": "end",
+   "text": "Bei The Wine Goat trainierst du für die WSET-Prüfung oder entdeckst Wein ganz spielerisch.",
+   "say": "Bei The Wine Goat trainierst du für die <sub alias=\"dabbelju es i ti\">WSET</sub>-Prüfung oder entdeckst Wein ganz spielerisch."
+  }
+ ]
+}

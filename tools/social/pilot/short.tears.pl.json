@@ -1,0 +1,47 @@
+{
+ "id": "short-tears",
+ "topic": "short",
+ "lang": "pl",
+ "voice": "pl-PL-ZofiaNeural",
+ "labels": {
+  "kind": "tears",
+  "q1": "Czym są",
+  "q2": "łzy wina?",
+  "key": "To alkohol.",
+  "split": 0.5,
+  "c1": "alkohol paruje",
+  "c2": "więcej alkoholu, więcej łez",
+  "c3": "jakość?"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Czym są łzy wina?"
+  },
+  {
+   "scene": "a",
+   "text": "To efekt działania alkoholu."
+  },
+  {
+   "scene": "f1",
+   "text": "Alkohol paruje szybciej niż woda, więc wino wspina się po szkle i spływa z powrotem."
+  },
+  {
+   "scene": "f2",
+   "text": "Więcej alkoholu albo cukru to więcej łez. Ale o jakości nic nie mówią."
+  },
+  {
+   "scene": "ask",
+   "text": "Wiedzieliście?"
+  },
+  {
+   "scene": "ask",
+   "text": "Napiszcie w komentarzach."
+  },
+  {
+   "scene": "end",
+   "text": "W The Wine Goat przygotujesz się do egzaminu WSET albo poznasz wino przez zabawę.",
+   "say": "W <sub alias=\"de łajn gołt\">The Wine Goat</sub> przygotujesz się do egzaminu <sub alias=\"dablju es i ti\">WSET</sub> albo poznasz wino przez zabawę."
+  }
+ ]
+}

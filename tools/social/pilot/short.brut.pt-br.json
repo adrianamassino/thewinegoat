@@ -1,0 +1,46 @@
+{
+ "id": "short-brut",
+ "topic": "short",
+ "lang": "pt-br",
+ "voice": "pt-BR-ThalitaMultilingualNeural",
+ "labels": {
+  "kind": "brut",
+  "q1": "Brut ou Extra Dry:",
+  "q2": "qual é o mais seco?",
+  "key": "O Brut.",
+  "split": 0.5,
+  "c1": "Europa: menos de 12 g/l",
+  "c2": "12–17 g/l"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Brut ou Extra Dry: qual é o mais seco?"
+  },
+  {
+   "scene": "a",
+   "text": "O Brut."
+  },
+  {
+   "scene": "f1",
+   "text": "Na Europa, Brut significa menos de doze gramas de açúcar por litro."
+  },
+  {
+   "scene": "f2",
+   "text": "O Extra Dry, apesar do nome, é mais doce: de doze a dezessete gramas."
+  },
+  {
+   "scene": "ask",
+   "text": "Você sabia?"
+  },
+  {
+   "scene": "ask",
+   "text": "Conta nos comentários."
+  },
+  {
+   "scene": "end",
+   "text": "No The Wine Goat você treina para a prova do WSET, ou descobre o vinho brincando.",
+   "say": "No The Wine Goat você treina para a prova do <sub alias=\"dâbliu és i ti\">WSET</sub>, ou descobre o vinho brincando."
+  }
+ ]
+}

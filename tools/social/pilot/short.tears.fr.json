@@ -1,0 +1,47 @@
+{
+ "id": "short-tears",
+ "topic": "short",
+ "lang": "fr",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "labels": {
+  "kind": "tears",
+  "q1": "Que sont",
+  "q2": "les larmes du vin ?",
+  "key": "C’est l’alcool.",
+  "split": 0.5,
+  "c1": "l’alcool s’évapore",
+  "c2": "plus d’alcool, plus de larmes",
+  "c3": "qualité ?"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Que sont les larmes du vin ?"
+  },
+  {
+   "scene": "a",
+   "text": "C’est un effet de l’alcool."
+  },
+  {
+   "scene": "f1",
+   "text": "L’alcool s’évapore plus vite que l’eau, alors le vin remonte et retombe le long du verre."
+  },
+  {
+   "scene": "f2",
+   "text": "Plus d’alcool ou plus de sucre, plus de larmes. Mais elles ne disent rien de la qualité."
+  },
+  {
+   "scene": "ask",
+   "text": "Le saviez-vous ?"
+  },
+  {
+   "scene": "ask",
+   "text": "Dites-le en commentaire."
+  },
+  {
+   "scene": "end",
+   "text": "Sur The Wine Goat, vous vous entraînez pour l’examen WSET, ou vous découvrez le vin en jouant.",
+   "say": "Sur The Wine Goat, vous vous entraînez pour l’examen <sub alias=\"dabeulyou esse i ti\">WSET</sub>, ou vous découvrez le vin en jouant."
+  }
+ ]
+}

@@ -1,0 +1,810 @@
+{
+ "rose": {
+  "split": 0.42,
+  "it": {
+   "q": [
+    "Come si fa",
+    "il vino rosato?"
+   ],
+   "key": "Con uve nere.",
+   "hook": "Come si fa il vino rosato?",
+   "a": "Con uve nere.",
+   "f1": "Il succo dell’uva è quasi sempre chiaro: il colore sta nelle bucce.",
+   "f2": "Poche ore con le bucce, ed è rosato. Giorni o settimane, ed è rosso.",
+   "chips": [
+    "succo chiaro",
+    "il colore è nelle bucce",
+    "poche ore: rosato",
+    "giorni: rosso"
+   ]
+  },
+  "en": {
+   "q": [
+    "How is rosé",
+    "wine made?"
+   ],
+   "key": "With black grapes.",
+   "hook": "How is rosé wine made?",
+   "a": "With black grapes.",
+   "f1": "Grape juice is almost always clear: the colour is in the skins.",
+   "f2": "A few hours with the skins, and it’s rosé. Days or weeks, and it’s red.",
+   "chips": [
+    "clear juice",
+    "the colour is in the skins",
+    "a few hours: rosé",
+    "days: red"
+   ]
+  },
+  "fr": {
+   "q": [
+    "Comment fait-on",
+    "le vin rosé ?"
+   ],
+   "key": "Avec des raisins noirs.",
+   "hook": "Comment fait-on le vin rosé ?",
+   "a": "Avec des raisins noirs.",
+   "f1": "Le jus du raisin est presque toujours clair : la couleur est dans les peaux.",
+   "f2": "Quelques heures avec les peaux, et c’est un rosé. Des jours ou des semaines, et c’est un rouge.",
+   "chips": [
+    "jus clair",
+    "la couleur est dans les peaux",
+    "quelques heures : rosé",
+    "des jours : rouge"
+   ]
+  },
+  "es": {
+   "q": [
+    "¿Cómo se hace",
+    "el vino rosado?"
+   ],
+   "key": "Con uvas tintas.",
+   "hook": "¿Cómo se hace el vino rosado?",
+   "a": "Con uvas tintas.",
+   "f1": "El mosto de la uva es casi siempre claro: el color está en los hollejos.",
+   "f2": "Unas horas con los hollejos, y es rosado. Días o semanas, y es tinto.",
+   "chips": [
+    "mosto claro",
+    "el color está en los hollejos",
+    "unas horas: rosado",
+    "días: tinto"
+   ]
+  },
+  "es-ar": {
+   "q": [
+    "¿Cómo se hace",
+    "el vino rosado?"
+   ],
+   "key": "Con uvas tintas.",
+   "hook": "¿Cómo se hace el vino rosado?",
+   "a": "Con uvas tintas.",
+   "f1": "El jugo de la uva es casi siempre claro: el color está en los hollejos.",
+   "f2": "Unas horas con los hollejos, y es rosado. Días o semanas, y es tinto.",
+   "chips": [
+    "jugo claro",
+    "el color está en los hollejos",
+    "unas horas: rosado",
+    "días: tinto"
+   ]
+  },
+  "de": {
+   "q": [
+    "Wie entsteht",
+    "Roséwein?"
+   ],
+   "key": "Aus roten Trauben.",
+   "hook": "Wie entsteht Roséwein?",
+   "a": "Aus roten Trauben.",
+   "f1": "Der Saft der Traube ist fast immer hell: Die Farbe steckt in den Schalen.",
+   "f2": "Ein paar Stunden mit den Schalen, und es wird Rosé. Tage oder Wochen, und es wird Rotwein.",
+   "chips": [
+    "heller Saft",
+    "die Farbe steckt in den Schalen",
+    "wenige Stunden: Rosé",
+    "Tage: Rotwein"
+   ]
+  },
+  "pt-br": {
+   "q": [
+    "Como se faz",
+    "o vinho rosé?"
+   ],
+   "key": "Com uvas tintas.",
+   "hook": "Como se faz o vinho rosé?",
+   "a": "Com uvas tintas.",
+   "f1": "O suco da uva é quase sempre claro: a cor está nas cascas.",
+   "f2": "Poucas horas com as cascas, e é rosé. Dias ou semanas, e é tinto.",
+   "chips": [
+    "suco claro",
+    "a cor está nas cascas",
+    "poucas horas: rosé",
+    "dias: tinto"
+   ]
+  },
+  "pl": {
+   "q": [
+    "Jak powstaje",
+    "wino różowe?"
+   ],
+   "key": "Z ciemnych winogron.",
+   "hook": "Jak powstaje wino różowe?",
+   "a": "Z ciemnych winogron.",
+   "f1": "Sok z winogron jest prawie zawsze jasny: kolor kryje się w skórkach.",
+   "f2": "Kilka godzin ze skórkami i jest różowe. Dni albo tygodnie i jest czerwone.",
+   "chips": [
+    "jasny sok",
+    "kolor jest w skórkach",
+    "kilka godzin: różowe",
+    "dni: czerwone"
+   ]
+  }
+ },
+ "swirl": {
+  "it": {
+   "q": [
+    "Perché si fa roteare",
+    "il vino nel bicchiere?"
+   ],
+   "key": "Per i profumi.",
+   "hook": "Perché si fa roteare il vino nel bicchiere?",
+   "a": "Per sentire meglio i profumi.",
+   "f1": "Ruotando, il vino incontra più aria e libera i suoi aromi.",
+   "f2": "Per questo il bicchiere si riempie solo per un terzo.",
+   "chips": [
+    "più aria",
+    "più aromi",
+    "un terzo"
+   ]
+  },
+  "en": {
+   "q": [
+    "Why do we swirl",
+    "wine in the glass?"
+   ],
+   "key": "For the aromas.",
+   "hook": "Why do we swirl wine in the glass?",
+   "a": "To smell it better.",
+   "f1": "Swirling brings the wine into contact with more air and releases its aromas.",
+   "f2": "That’s why a glass is only filled to one third.",
+   "chips": [
+    "more air",
+    "more aromas",
+    "one third"
+   ]
+  },
+  "fr": {
+   "q": [
+    "Pourquoi fait-on tourner",
+    "le vin dans le verre ?"
+   ],
+   "key": "Pour les arômes.",
+   "hook": "Pourquoi fait-on tourner le vin dans le verre ?",
+   "a": "Pour mieux sentir ses arômes.",
+   "f1": "En tournant, le vin rencontre plus d’air et libère ses arômes.",
+   "f2": "C’est pour cela qu’on ne remplit le verre qu’au tiers.",
+   "chips": [
+    "plus d’air",
+    "plus d’arômes",
+    "un tiers"
+   ]
+  },
+  "es": {
+   "q": [
+    "¿Por qué se gira",
+    "el vino en la copa?"
+   ],
+   "key": "Por los aromas.",
+   "hook": "¿Por qué se gira el vino en la copa?",
+   "a": "Para oler mejor sus aromas.",
+   "f1": "Al girarlo, el vino toca más aire y libera sus aromas.",
+   "f2": "Por eso la copa solo se llena hasta un tercio.",
+   "chips": [
+    "más aire",
+    "más aromas",
+    "un tercio"
+   ]
+  },
+  "es-ar": {
+   "q": [
+    "¿Por qué se hace girar",
+    "el vino en la copa?"
+   ],
+   "key": "Por los aromas.",
+   "hook": "¿Por qué se hace girar el vino en la copa?",
+   "a": "Para sentir mejor sus aromas.",
+   "f1": "Al girarlo, el vino toca más aire y libera sus aromas.",
+   "f2": "Por eso la copa se llena solo hasta un tercio.",
+   "chips": [
+    "más aire",
+    "más aromas",
+    "un tercio"
+   ]
+  },
+  "de": {
+   "q": [
+    "Warum schwenkt man",
+    "Wein im Glas?"
+   ],
+   "key": "Für die Aromen.",
+   "hook": "Warum schwenkt man Wein im Glas?",
+   "a": "Um ihn besser zu riechen.",
+   "f1": "Beim Schwenken kommt der Wein mit mehr Luft in Kontakt und gibt seine Aromen frei.",
+   "f2": "Deshalb füllt man das Glas nur zu einem Drittel.",
+   "chips": [
+    "mehr Luft",
+    "mehr Aromen",
+    "ein Drittel"
+   ]
+  },
+  "pt-br": {
+   "q": [
+    "Por que se gira",
+    "o vinho na taça?"
+   ],
+   "key": "Pelos aromas.",
+   "hook": "Por que se gira o vinho na taça?",
+   "a": "Para sentir melhor os aromas.",
+   "f1": "Ao girar, o vinho encontra mais ar e libera seus aromas.",
+   "f2": "Por isso a taça só é servida até um terço.",
+   "chips": [
+    "mais ar",
+    "mais aromas",
+    "um terço"
+   ]
+  },
+  "pl": {
+   "q": [
+    "Po co kręci się",
+    "winem w kieliszku?"
+   ],
+   "key": "Dla aromatów.",
+   "hook": "Po co kręci się winem w kieliszku?",
+   "a": "Żeby lepiej poczuć jego aromaty.",
+   "f1": "Podczas kręcenia wino styka się z powietrzem i uwalnia aromaty.",
+   "f2": "Dlatego kieliszek napełnia się tylko do jednej trzeciej.",
+   "chips": [
+    "więcej powietrza",
+    "więcej aromatów",
+    "jedna trzecia"
+   ]
+  }
+ },
+ "tears": {
+  "split": 0.5,
+  "it": {
+   "q": [
+    "Cosa sono",
+    "le lacrime del vino?"
+   ],
+   "key": "È l’alcol.",
+   "hook": "Cosa sono le lacrime del vino?",
+   "a": "Sono un effetto dell’alcol.",
+   "f1": "L’alcol evapora più in fretta dell’acqua, e il vino risale e ricade lungo il vetro.",
+   "f2": "Più alcol o più zucchero, più lacrime. Ma non dicono nulla sulla qualità.",
+   "chips": [
+    "l’alcol evapora",
+    "più alcol, più lacrime",
+    "qualità?"
+   ]
+  },
+  "en": {
+   "q": [
+    "What are",
+    "the tears of wine?"
+   ],
+   "key": "It’s the alcohol.",
+   "hook": "What are the tears of wine?",
+   "a": "They are an effect of alcohol.",
+   "f1": "Alcohol evaporates faster than water, so the wine climbs up the glass and runs back down.",
+   "f2": "More alcohol or more sugar, more tears. But they say nothing about quality.",
+   "chips": [
+    "alcohol evaporates",
+    "more alcohol, more tears",
+    "quality?"
+   ]
+  },
+  "fr": {
+   "q": [
+    "Que sont",
+    "les larmes du vin ?"
+   ],
+   "key": "C’est l’alcool.",
+   "hook": "Que sont les larmes du vin ?",
+   "a": "C’est un effet de l’alcool.",
+   "f1": "L’alcool s’évapore plus vite que l’eau, alors le vin remonte et retombe le long du verre.",
+   "f2": "Plus d’alcool ou plus de sucre, plus de larmes. Mais elles ne disent rien de la qualité.",
+   "chips": [
+    "l’alcool s’évapore",
+    "plus d’alcool, plus de larmes",
+    "qualité ?"
+   ]
+  },
+  "es": {
+   "q": [
+    "¿Qué son",
+    "las lágrimas del vino?"
+   ],
+   "key": "Es el alcohol.",
+   "hook": "¿Qué son las lágrimas del vino?",
+   "a": "Son un efecto del alcohol.",
+   "f1": "El alcohol se evapora más rápido que el agua, y el vino sube y vuelve a caer por el cristal.",
+   "f2": "Más alcohol o más azúcar, más lágrimas. Pero no dicen nada de la calidad.",
+   "chips": [
+    "el alcohol se evapora",
+    "más alcohol, más lágrimas",
+    "¿calidad?"
+   ]
+  },
+  "es-ar": {
+   "q": [
+    "¿Qué son",
+    "las lágrimas del vino?"
+   ],
+   "key": "Es el alcohol.",
+   "hook": "¿Qué son las lágrimas del vino?",
+   "a": "Son un efecto del alcohol.",
+   "f1": "El alcohol se evapora más rápido que el agua, y el vino sube y vuelve a caer por el vidrio.",
+   "f2": "Más alcohol o más azúcar, más lágrimas. Pero no dicen nada sobre la calidad.",
+   "chips": [
+    "el alcohol se evapora",
+    "más alcohol, más lágrimas",
+    "¿calidad?"
+   ]
+  },
+  "de": {
+   "q": [
+    "Was sind",
+    "die Tränen des Weins?"
+   ],
+   "key": "Es ist der Alkohol.",
+   "hook": "Was sind die Tränen des Weins?",
+   "a": "Sie sind ein Effekt des Alkohols.",
+   "f1": "Alkohol verdunstet schneller als Wasser, und der Wein steigt am Glas hoch und läuft wieder herunter.",
+   "f2": "Mehr Alkohol oder mehr Zucker, mehr Tränen. Über die Qualität sagen sie aber nichts.",
+   "chips": [
+    "Alkohol verdunstet",
+    "mehr Alkohol, mehr Tränen",
+    "Qualität?"
+   ]
+  },
+  "pt-br": {
+   "q": [
+    "O que são",
+    "as lágrimas do vinho?"
+   ],
+   "key": "É o álcool.",
+   "hook": "O que são as lágrimas do vinho?",
+   "a": "São um efeito do álcool.",
+   "f1": "O álcool evapora mais rápido que a água, e o vinho sobe e volta a escorrer pela taça.",
+   "f2": "Mais álcool ou mais açúcar, mais lágrimas. Mas elas não dizem nada sobre a qualidade.",
+   "chips": [
+    "o álcool evapora",
+    "mais álcool, mais lágrimas",
+    "qualidade?"
+   ]
+  },
+  "pl": {
+   "q": [
+    "Czym są",
+    "łzy wina?"
+   ],
+   "key": "To alkohol.",
+   "hook": "Czym są łzy wina?",
+   "a": "To efekt działania alkoholu.",
+   "f1": "Alkohol paruje szybciej niż woda, więc wino wspina się po szkle i spływa z powrotem.",
+   "f2": "Więcej alkoholu albo cukru to więcej łez. Ale o jakości nic nie mówią.",
+   "chips": [
+    "alkohol paruje",
+    "więcej alkoholu, więcej łez",
+    "jakość?"
+   ]
+  }
+ },
+ "lying": {
+  "split": 0.45,
+  "it": {
+   "q": [
+    "Perché le bottiglie",
+    "si tengono coricate?"
+   ],
+   "key": "Per il tappo.",
+   "hook": "Perché le bottiglie si tengono coricate?",
+   "a": "Per il tappo di sughero.",
+   "f1": "Nella bottiglia coricata, il vino tiene il sughero umido ed elastico.",
+   "f2": "In piedi, il sughero si secca, lascia entrare l’aria e il vino si ossida.",
+   "chips": [
+    "sughero umido",
+    "il sughero si secca",
+    "aria",
+    "il vino si ossida"
+   ]
+  },
+  "en": {
+   "q": [
+    "Why are bottles",
+    "stored on their side?"
+   ],
+   "key": "For the cork.",
+   "hook": "Why are bottles stored on their side?",
+   "a": "Because of the cork.",
+   "f1": "With the bottle on its side, the wine keeps the cork moist and elastic.",
+   "f2": "Standing up, the cork dries out, lets air in, and the wine oxidises.",
+   "chips": [
+    "moist cork",
+    "the cork dries out",
+    "air",
+    "the wine oxidises"
+   ]
+  },
+  "fr": {
+   "q": [
+    "Pourquoi couche-t-on",
+    "les bouteilles ?"
+   ],
+   "key": "Pour le bouchon.",
+   "hook": "Pourquoi couche-t-on les bouteilles ?",
+   "a": "Pour le bouchon de liège.",
+   "f1": "Bouteille couchée, le vin garde le liège humide et souple.",
+   "f2": "Debout, le liège se dessèche, laisse entrer l’air, et le vin s’oxyde.",
+   "chips": [
+    "liège humide",
+    "le liège se dessèche",
+    "air",
+    "le vin s’oxyde"
+   ]
+  },
+  "es": {
+   "q": [
+    "¿Por qué se guardan",
+    "las botellas tumbadas?"
+   ],
+   "key": "Por el corcho.",
+   "hook": "¿Por qué se guardan las botellas tumbadas?",
+   "a": "Por el tapón de corcho.",
+   "f1": "Con la botella tumbada, el vino mantiene el corcho húmedo y elástico.",
+   "f2": "De pie, el corcho se seca, deja entrar el aire y el vino se oxida.",
+   "chips": [
+    "corcho húmedo",
+    "el corcho se seca",
+    "aire",
+    "el vino se oxida"
+   ]
+  },
+  "es-ar": {
+   "q": [
+    "¿Por qué se guardan",
+    "las botellas acostadas?"
+   ],
+   "key": "Por el corcho.",
+   "hook": "¿Por qué se guardan las botellas acostadas?",
+   "a": "Por el corcho.",
+   "f1": "Con la botella acostada, el vino mantiene el corcho húmedo y elástico.",
+   "f2": "Parada, el corcho se seca, deja entrar el aire y el vino se oxida.",
+   "chips": [
+    "corcho húmedo",
+    "el corcho se seca",
+    "aire",
+    "el vino se oxida"
+   ]
+  },
+  "de": {
+   "q": [
+    "Warum lagert man",
+    "Weinflaschen liegend?"
+   ],
+   "key": "Wegen des Korkens.",
+   "hook": "Warum lagert man Weinflaschen liegend?",
+   "a": "Wegen des Korkens.",
+   "f1": "Im Liegen hält der Wein den Korken feucht und elastisch.",
+   "f2": "Im Stehen trocknet der Korken aus, lässt Luft herein, und der Wein oxidiert.",
+   "chips": [
+    "feuchter Korken",
+    "der Korken trocknet aus",
+    "Luft",
+    "der Wein oxidiert"
+   ]
+  },
+  "pt-br": {
+   "q": [
+    "Por que as garrafas",
+    "são guardadas deitadas?"
+   ],
+   "key": "Por causa da rolha.",
+   "hook": "Por que as garrafas são guardadas deitadas?",
+   "a": "Por causa da rolha de cortiça.",
+   "f1": "Com a garrafa deitada, o vinho mantém a rolha úmida e elástica.",
+   "f2": "Em pé, a rolha resseca, deixa o ar entrar e o vinho oxida.",
+   "chips": [
+    "rolha úmida",
+    "a rolha resseca",
+    "ar",
+    "o vinho oxida"
+   ]
+  },
+  "pl": {
+   "q": [
+    "Dlaczego butelki",
+    "przechowuje się na leżąco?"
+   ],
+   "key": "Przez korek.",
+   "hook": "Dlaczego butelki przechowuje się na leżąco?",
+   "a": "Ze względu na korek.",
+   "f1": "Gdy butelka leży, wino utrzymuje korek wilgotny i elastyczny.",
+   "f2": "Gdy stoi, korek wysycha, wpuszcza powietrze i wino się utlenia.",
+   "chips": [
+    "wilgotny korek",
+    "korek wysycha",
+    "powietrze",
+    "wino się utlenia"
+   ]
+  }
+ },
+ "brut": {
+  "it": {
+   "q": [
+    "Brut o Extra Dry:",
+    "qual è il più secco?"
+   ],
+   "key": "Il Brut.",
+   "hook": "Brut o Extra Dry: qual è il più secco?",
+   "a": "Il Brut.",
+   "f1": "Brut significa meno di dodici grammi di zucchero per litro.",
+   "f2": "Extra Dry, nonostante il nome, è più dolce: da dodici a diciassette grammi.",
+   "chips": [
+    "meno di 12 g/l",
+    "12–17 g/l"
+   ]
+  },
+  "en": {
+   "q": [
+    "Brut or Extra Dry:",
+    "which one is drier?"
+   ],
+   "key": "Brut.",
+   "hook": "Brut or Extra Dry: which one is drier?",
+   "a": "Brut.",
+   "f1": "Brut means less than twelve grams of sugar per litre.",
+   "f2": "Extra Dry, despite its name, is sweeter: twelve to seventeen grams.",
+   "chips": [
+    "under 12 g/L",
+    "12–17 g/L"
+   ]
+  },
+  "fr": {
+   "q": [
+    "Brut ou Extra Dry :",
+    "lequel est le plus sec ?"
+   ],
+   "key": "Le Brut.",
+   "hook": "Brut ou Extra Dry : lequel est le plus sec ?",
+   "a": "Le Brut.",
+   "f1": "Brut signifie moins de douze grammes de sucre par litre.",
+   "f2": "L’Extra Dry, malgré son nom, est plus sucré : de douze à dix-sept grammes.",
+   "chips": [
+    "moins de 12 g/l",
+    "12–17 g/l"
+   ]
+  },
+  "es": {
+   "q": [
+    "Brut o Extra Dry:",
+    "¿cuál es más seco?"
+   ],
+   "key": "El Brut.",
+   "hook": "Brut o Extra Dry: ¿cuál es más seco?",
+   "a": "El Brut.",
+   "f1": "Brut significa menos de doce gramos de azúcar por litro.",
+   "f2": "El Extra Dry, a pesar de su nombre, es más dulce: de doce a diecisiete gramos.",
+   "chips": [
+    "menos de 12 g/l",
+    "12–17 g/l"
+   ]
+  },
+  "es-ar": {
+   "q": [
+    "Brut o Extra Dry:",
+    "¿cuál es más seco?"
+   ],
+   "key": "El Brut.",
+   "hook": "Brut o Extra Dry: ¿cuál es más seco?",
+   "a": "El Brut.",
+   "f1": "En Europa, Brut significa menos de doce gramos de azúcar por litro.",
+   "f2": "El Extra Dry, a pesar del nombre, es más dulce: de doce a diecisiete gramos.",
+   "chips": [
+    "Europa: menos de 12 g/l",
+    "12–17 g/l"
+   ],
+   "say": {
+    "hook": "Brut o <sub alias=\"extra drái\">Extra Dry</sub>: ¿cuál es más seco?",
+    "f2": "El <sub alias=\"extra drái\">Extra Dry</sub>, a pesar del nombre, es más dulce: de doce a diecisiete gramos."
+   }
+  },
+  "de": {
+   "q": [
+    "Brut oder Extra Dry:",
+    "Was ist trockener?"
+   ],
+   "key": "Brut.",
+   "hook": "Brut oder Extra Dry: Was ist trockener?",
+   "a": "Brut.",
+   "f1": "Brut bedeutet weniger als zwölf Gramm Zucker pro Liter.",
+   "f2": "Extra Dry ist, trotz des Namens, süßer: zwölf bis siebzehn Gramm.",
+   "chips": [
+    "unter 12 g/l",
+    "12–17 g/l"
+   ]
+  },
+  "pt-br": {
+   "q": [
+    "Brut ou Extra Dry:",
+    "qual é o mais seco?"
+   ],
+   "key": "O Brut.",
+   "hook": "Brut ou Extra Dry: qual é o mais seco?",
+   "a": "O Brut.",
+   "f1": "Na Europa, Brut significa menos de doze gramas de açúcar por litro.",
+   "f2": "O Extra Dry, apesar do nome, é mais doce: de doze a dezessete gramas.",
+   "chips": [
+    "Europa: menos de 12 g/l",
+    "12–17 g/l"
+   ]
+  },
+  "pl": {
+   "q": [
+    "Brut czy Extra Dry:",
+    "które jest bardziej wytrawne?"
+   ],
+   "key": "Brut.",
+   "hook": "Brut czy Extra Dry: które jest bardziej wytrawne?",
+   "a": "Brut.",
+   "f1": "Brut oznacza mniej niż dwanaście gramów cukru na litr.",
+   "f2": "Extra Dry, wbrew nazwie, jest słodsze: od dwunastu do siedemnastu gramów.",
+   "chips": [
+    "poniżej 12 g/l",
+    "12–17 g/l"
+   ],
+   "say": {
+    "hook": "Brut czy <sub alias=\"ekstra draj\">Extra Dry</sub>: które jest bardziej wytrawne?",
+    "f2": "<sub alias=\"ekstra draj\">Extra Dry</sub>, wbrew nazwie, jest słodsze: od dwunastu do siedemnastu gramów."
+   }
+  }
+ },
+ "cold": {
+  "split": 0.45,
+  "it": {
+   "q": [
+    "Perché lo spumante",
+    "si serve ben freddo?"
+   ],
+   "key": "Per le bollicine.",
+   "hook": "Perché lo spumante si serve ben freddo?",
+   "a": "Per tenere le bollicine nel vino.",
+   "f1": "Nel vino freddo l’anidride carbonica resta sciolta più a lungo.",
+   "f2": "Se è caldo, il gas scappa subito: tanta schiuma, e poi un vino piatto.",
+   "chips": [
+    "6–10 °C",
+    "la CO₂ resta nel vino",
+    "tanta schiuma",
+    "vino piatto"
+   ]
+  },
+  "en": {
+   "q": [
+    "Why is sparkling wine",
+    "served well chilled?"
+   ],
+   "key": "For the bubbles.",
+   "hook": "Why is sparkling wine served well chilled?",
+   "a": "To keep the bubbles in the wine.",
+   "f1": "In cold wine, carbon dioxide stays dissolved for longer.",
+   "f2": "If it’s warm, the gas escapes at once: lots of foam, then a flat wine.",
+   "chips": [
+    "6–10 °C",
+    "CO₂ stays in the wine",
+    "lots of foam",
+    "flat wine"
+   ]
+  },
+  "fr": {
+   "q": [
+    "Pourquoi sert-on un vin",
+    "effervescent bien frais ?"
+   ],
+   "key": "Pour les bulles.",
+   "hook": "Pourquoi sert-on un vin effervescent bien frais ?",
+   "a": "Pour garder les bulles dans le vin.",
+   "f1": "Dans un vin froid, le gaz carbonique reste dissous plus longtemps.",
+   "f2": "S’il est chaud, le gaz s’échappe d’un coup : beaucoup de mousse, puis un vin plat.",
+   "chips": [
+    "6–10 °C",
+    "le CO₂ reste dans le vin",
+    "beaucoup de mousse",
+    "vin plat"
+   ]
+  },
+  "es": {
+   "q": [
+    "¿Por qué el espumoso",
+    "se sirve bien frío?"
+   ],
+   "key": "Por las burbujas.",
+   "hook": "¿Por qué el espumoso se sirve bien frío?",
+   "a": "Para mantener las burbujas en el vino.",
+   "f1": "En el vino frío, el dióxido de carbono sigue disuelto más tiempo.",
+   "f2": "Si está caliente, el gas se escapa enseguida: mucha espuma, y después un vino sin gas.",
+   "chips": [
+    "6–10 °C",
+    "el CO₂ sigue en el vino",
+    "mucha espuma",
+    "vino sin gas"
+   ]
+  },
+  "es-ar": {
+   "q": [
+    "¿Por qué el espumante",
+    "se sirve bien frío?"
+   ],
+   "key": "Por las burbujas.",
+   "hook": "¿Por qué el espumante se sirve bien frío?",
+   "a": "Para mantener las burbujas en el vino.",
+   "f1": "En el vino frío, el dióxido de carbono sigue disuelto más tiempo.",
+   "f2": "Si está caliente, el gas se escapa enseguida: mucha espuma, y después un vino sin gas.",
+   "chips": [
+    "6–10 °C",
+    "el CO₂ sigue en el vino",
+    "mucha espuma",
+    "vino sin gas"
+   ]
+  },
+  "de": {
+   "q": [
+    "Warum serviert man",
+    "Schaumwein gut gekühlt?"
+   ],
+   "key": "Wegen der Bläschen.",
+   "hook": "Warum serviert man Schaumwein gut gekühlt?",
+   "a": "Damit die Bläschen im Wein bleiben.",
+   "f1": "In kaltem Wein bleibt das Kohlendioxid länger gelöst.",
+   "f2": "Ist er warm, entweicht das Gas sofort: viel Schaum, und dann ein schaler Wein.",
+   "chips": [
+    "6–10 °C",
+    "das CO₂ bleibt im Wein",
+    "viel Schaum",
+    "schaler Wein"
+   ]
+  },
+  "pt-br": {
+   "q": [
+    "Por que o espumante",
+    "é servido bem gelado?"
+   ],
+   "key": "Pelas borbulhas.",
+   "hook": "Por que o espumante é servido bem gelado?",
+   "a": "Para manter as borbulhas no vinho.",
+   "f1": "No vinho gelado, o gás carbônico fica dissolvido por mais tempo.",
+   "f2": "Se estiver quente, o gás escapa de uma vez: muita espuma, e depois um vinho sem gás.",
+   "chips": [
+    "6–10 °C",
+    "o CO₂ fica no vinho",
+    "muita espuma",
+    "vinho sem gás"
+   ]
+  },
+  "pl": {
+   "q": [
+    "Dlaczego wino musujące",
+    "podaje się mocno schłodzone?"
+   ],
+   "key": "Dla bąbelków.",
+   "hook": "Dlaczego wino musujące podaje się mocno schłodzone?",
+   "a": "Żeby bąbelki zostały w winie.",
+   "f1": "W zimnym winie dwutlenek węgla dłużej pozostaje rozpuszczony.",
+   "f2": "Gdy jest ciepłe, gaz ucieka od razu: dużo piany, a potem wino bez bąbelków.",
+   "chips": [
+    "6–10 °C",
+    "CO₂ zostaje w winie",
+    "dużo piany",
+    "wino bez bąbelków"
+   ]
+  }
+ }
+}

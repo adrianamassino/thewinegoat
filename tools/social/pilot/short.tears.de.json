@@ -1,0 +1,47 @@
+{
+ "id": "short-tears",
+ "topic": "short",
+ "lang": "de",
+ "voice": "de-DE-SeraphinaMultilingualNeural",
+ "labels": {
+  "kind": "tears",
+  "q1": "Was sind",
+  "q2": "die Tränen des Weins?",
+  "key": "Es ist der Alkohol.",
+  "split": 0.5,
+  "c1": "Alkohol verdunstet",
+  "c2": "mehr Alkohol, mehr Tränen",
+  "c3": "Qualität?"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Was sind die Tränen des Weins?"
+  },
+  {
+   "scene": "a",
+   "text": "Sie sind ein Effekt des Alkohols."
+  },
+  {
+   "scene": "f1",
+   "text": "Alkohol verdunstet schneller als Wasser, und der Wein steigt am Glas hoch und läuft wieder herunter."
+  },
+  {
+   "scene": "f2",
+   "text": "Mehr Alkohol oder mehr Zucker, mehr Tränen. Über die Qualität sagen sie aber nichts."
+  },
+  {
+   "scene": "ask",
+   "text": "Hast du das gewusst?"
+  },
+  {
+   "scene": "ask",
+   "text": "Schreib es in die Kommentare."
+  },
+  {
+   "scene": "end",
+   "text": "Bei The Wine Goat trainierst du für die WSET-Prüfung oder entdeckst Wein ganz spielerisch.",
+   "say": "Bei The Wine Goat trainierst du für die <sub alias=\"dabbelju es i ti\">WSET</sub>-Prüfung oder entdeckst Wein ganz spielerisch."
+  }
+ ]
+}

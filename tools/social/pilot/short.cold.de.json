@@ -1,0 +1,48 @@
+{
+ "id": "short-cold",
+ "topic": "short",
+ "lang": "de",
+ "voice": "de-DE-SeraphinaMultilingualNeural",
+ "labels": {
+  "kind": "cold",
+  "q1": "Warum serviert man",
+  "q2": "Schaumwein gut gekühlt?",
+  "key": "Wegen der Bläschen.",
+  "split": 0.45,
+  "c1": "6–10 °C",
+  "c2": "das CO₂ bleibt im Wein",
+  "c3": "viel Schaum",
+  "c4": "schaler Wein"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Warum serviert man Schaumwein gut gekühlt?"
+  },
+  {
+   "scene": "a",
+   "text": "Damit die Bläschen im Wein bleiben."
+  },
+  {
+   "scene": "f1",
+   "text": "In kaltem Wein bleibt das Kohlendioxid länger gelöst."
+  },
+  {
+   "scene": "f2",
+   "text": "Ist er warm, entweicht das Gas sofort: viel Schaum, und dann ein schaler Wein."
+  },
+  {
+   "scene": "ask",
+   "text": "Hast du das gewusst?"
+  },
+  {
+   "scene": "ask",
+   "text": "Schreib es in die Kommentare."
+  },
+  {
+   "scene": "end",
+   "text": "Bei The Wine Goat trainierst du für die WSET-Prüfung oder entdeckst Wein ganz spielerisch.",
+   "say": "Bei The Wine Goat trainierst du für die <sub alias=\"dabbelju es i ti\">WSET</sub>-Prüfung oder entdeckst Wein ganz spielerisch."
+  }
+ ]
+}

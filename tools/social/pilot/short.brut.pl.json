@@ -1,0 +1,48 @@
+{
+ "id": "short-brut",
+ "topic": "short",
+ "lang": "pl",
+ "voice": "pl-PL-ZofiaNeural",
+ "labels": {
+  "kind": "brut",
+  "q1": "Brut czy Extra Dry:",
+  "q2": "które jest bardziej wytrawne?",
+  "key": "Brut.",
+  "split": 0.5,
+  "c1": "poniżej 12 g/l",
+  "c2": "12–17 g/l"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Brut czy Extra Dry: które jest bardziej wytrawne?",
+   "say": "Brut czy <sub alias=\"ekstra draj\">Extra Dry</sub>: które jest bardziej wytrawne?"
+  },
+  {
+   "scene": "a",
+   "text": "Brut."
+  },
+  {
+   "scene": "f1",
+   "text": "Brut oznacza mniej niż dwanaście gramów cukru na litr."
+  },
+  {
+   "scene": "f2",
+   "text": "Extra Dry, wbrew nazwie, jest słodsze: od dwunastu do siedemnastu gramów.",
+   "say": "<sub alias=\"ekstra draj\">Extra Dry</sub>, wbrew nazwie, jest słodsze: od dwunastu do siedemnastu gramów."
+  },
+  {
+   "scene": "ask",
+   "text": "Wiedzieliście?"
+  },
+  {
+   "scene": "ask",
+   "text": "Napiszcie w komentarzach."
+  },
+  {
+   "scene": "end",
+   "text": "W The Wine Goat przygotujesz się do egzaminu WSET albo poznasz wino przez zabawę.",
+   "say": "W <sub alias=\"de łajn gołt\">The Wine Goat</sub> przygotujesz się do egzaminu <sub alias=\"dablju es i ti\">WSET</sub> albo poznasz wino przez zabawę."
+  }
+ ]
+}

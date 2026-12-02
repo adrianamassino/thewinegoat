@@ -1,0 +1,48 @@
+{
+ "id": "short-cold",
+ "topic": "short",
+ "lang": "es-ar",
+ "voice": "es-AR-ElenaNeural",
+ "labels": {
+  "kind": "cold",
+  "q1": "¿Por qué el espumante",
+  "q2": "se sirve bien frío?",
+  "key": "Por las burbujas.",
+  "split": 0.45,
+  "c1": "6–10 °C",
+  "c2": "el CO₂ sigue en el vino",
+  "c3": "mucha espuma",
+  "c4": "vino sin gas"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "¿Por qué el espumante se sirve bien frío?"
+  },
+  {
+   "scene": "a",
+   "text": "Para mantener las burbujas en el vino."
+  },
+  {
+   "scene": "f1",
+   "text": "En el vino frío, el dióxido de carbono sigue disuelto más tiempo."
+  },
+  {
+   "scene": "f2",
+   "text": "Si está caliente, el gas se escapa enseguida: mucha espuma, y después un vino sin gas."
+  },
+  {
+   "scene": "ask",
+   "text": "¿Lo sabías?"
+  },
+  {
+   "scene": "ask",
+   "text": "Escribilo en los comentarios."
+  },
+  {
+   "scene": "end",
+   "text": "En The Wine Goat entrenás para el examen WSET, o descubrís el vino jugando.",
+   "say": "En <sub alias=\"de uáin góut\">The Wine Goat</sub> entrenás para el examen <sub alias=\"dábliu es i ti\">WSET</sub>, o descubrís el vino jugando."
+  }
+ ]
+}

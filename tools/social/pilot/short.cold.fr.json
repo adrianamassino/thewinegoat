@@ -1,0 +1,48 @@
+{
+ "id": "short-cold",
+ "topic": "short",
+ "lang": "fr",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "labels": {
+  "kind": "cold",
+  "q1": "Pourquoi sert-on un vin",
+  "q2": "effervescent bien frais ?",
+  "key": "Pour les bulles.",
+  "split": 0.45,
+  "c1": "6–10 °C",
+  "c2": "le CO₂ reste dans le vin",
+  "c3": "beaucoup de mousse",
+  "c4": "vin plat"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Pourquoi sert-on un vin effervescent bien frais ?"
+  },
+  {
+   "scene": "a",
+   "text": "Pour garder les bulles dans le vin."
+  },
+  {
+   "scene": "f1",
+   "text": "Dans un vin froid, le gaz carbonique reste dissous plus longtemps."
+  },
+  {
+   "scene": "f2",
+   "text": "S’il est chaud, le gaz s’échappe d’un coup : beaucoup de mousse, puis un vin plat."
+  },
+  {
+   "scene": "ask",
+   "text": "Le saviez-vous ?"
+  },
+  {
+   "scene": "ask",
+   "text": "Dites-le en commentaire."
+  },
+  {
+   "scene": "end",
+   "text": "Sur The Wine Goat, vous vous entraînez pour l’examen WSET, ou vous découvrez le vin en jouant.",
+   "say": "Sur The Wine Goat, vous vous entraînez pour l’examen <sub alias=\"dabeulyou esse i ti\">WSET</sub>, ou vous découvrez le vin en jouant."
+  }
+ ]
+}
