@@ -1,18 +1,18 @@
 {
- "voice": "azure:it-IT-IsabellaNeural / azure:it-IT-GiuseppeMultilingualNeural / azure:it-IT-ElsaNeural / azure:it-IT-DiegoNeural",
+ "voice": "azure:it-IT-IsabellaMultilingualNeural / azure:it-IT-IsabellaNeural / azure:it-IT-GiuseppeMultilingualNeural / azure:it-IT-ElsaNeural / azure:it-IT-DiegoNeural",
  "lead": 0.25,
  "reels": {
   "reel-wine-rank-by-body": {
-   "voice": "azure:it-IT-IsabellaNeural",
+   "voice": "azure:it-IT-IsabellaMultilingualNeural",
    "durations": [
-    4.44,
-    2.67,
-    4.41,
-    2.35,
+    3.81,
+    2.55,
+    3.71,
     2.29,
-    3.32,
-    3.41,
-    2.22
+    2.37,
+    3.25,
+    3.39,
+    2.19
    ],
    "texts": [
     "Tre rossi. Qual è il più leggero, quale il più pieno?",
@@ -22,19 +22,19 @@
     "Côtes du Rhône: corpo medio.",
     "Cabernet Sauvignon californiano: corpo pieno.",
     "Quindi il colore non dice nulla sul corpo: assaggia.",
-    "Ora riguardalo e cronometrati."
+    "Ora riguàrdalo e cronomètrati."
    ]
   },
   "reel-wine-guess-the-grape": {
-   "voice": "azure:it-IT-GiuseppeMultilingualNeural",
+   "voice": "azure:it-IT-IsabellaNeural",
    "durations": [
-    2.77,
-    3.79,
-    5.04,
-    4.19,
-    1.95,
-    6.07,
-    2.87
+    2.55,
+    3.43,
+    5.2,
+    4.09,
+    1.94,
+    6.19,
+    2.78
    ],
    "texts": [
     "Riesci a dirla prima del terzo indizio?",
@@ -43,63 +43,63 @@
     "Indizio 3: miele e idrocarburi con l’affinamento in bottiglia.",
     "Tre… due… uno…",
     "Riesling! Secco, rinfrescante e profumato di lime nella Clare e nella Eden Valley.",
-    "Riguardalo: la prendi al primo indizio?"
+    "Riguàrdalo: la prendi al primo indizio?"
    ]
   },
   "reel-wine-pov-blind-tasting": {
-   "voice": "azure:it-IT-ElsaNeural",
+   "voice": "azure:it-IT-GiuseppeMultilingualNeural",
    "durations": [
-    3.46,
-    4.13,
-    3.96,
-    1.78,
-    3.67,
-    2.22,
-    4.18
+    3.65,
+    4.27,
+    4.16,
+    2.07,
+    4.14,
+    2.66,
+    4.67
    ],
    "texts": [
     "Esame di degustazione del Livello 3, bicchiere 1…",
     "Poi ti ricordi: limpidezza, intensità, colore.",
     "Passa in rassegna le famiglie: frutta, fiori, legno…",
     "Poi affina con più o meno.",
-    "Un intervallo non è abbastanza preciso. Scegline uno.",
+    "Un intervallo non è abbastanza preciso. Scégline uno.",
     "Tre su quattro? Molto buono.",
     "Stessi passaggi, per ogni bicchiere. Tagga chi degusta con te."
    ]
   },
   "reel-wine-red-flags-tasting": {
-   "voice": "azure:it-IT-DiegoNeural",
+   "voice": "azure:it-IT-ElsaNeural",
    "durations": [
-    3.14,
-    3.83,
-    1.96,
-    2.51,
-    2.43,
-    2.86,
+    2.34,
+    3.72,
+    1.82,
+    2.37,
     2.18,
-    3.24
+    2.87,
+    2.12,
+    3.37
    ],
    "texts": [
-    "Quante ne hai viste? Contale.",
+    "Quante ne hai viste? Cóntale.",
     "Il profumo copre il vino, e disturba chi ti sta accanto.",
     "Parti con il palato pulito.",
     "Stessa piccola dose in ogni bicchiere.",
     "Un bicchiere pulito, sempre.",
     "La disidratazione può attenuare l’olfatto.",
     "Al buio il colore non si giudica.",
-    "Mandalo a chi va alle degustazioni pieno di profumo."
+    "Màndalo a chi va alle degustazioni pieno di profumo."
    ]
   },
   "reel-wine-spot-the-fault": {
-   "voice": "azure:it-IT-IsabellaNeural",
+   "voice": "azure:it-IT-DiegoNeural",
    "durations": [
-    2.72,
-    2.98,
-    5.65,
-    4.58,
-    3.12,
-    3.25,
-    2.97
+    2.81,
+    3.01,
+    5.75,
+    4.51,
+    3.15,
+    3.37,
+    3.08
    ],
    "texts": [
     "Due di questi vini bianchi sono difettosi.",
@@ -108,20 +108,20 @@
     "Si dice che “sa di tappo”: deriva soprattutto da sughero contaminato.",
     "Di solito una chiusura che lascia entrare ossigeno.",
     "È un difetto solo se il vino non doveva avere quel gusto.",
-    "Riguardalo: quale indizio te l’ha svelato?"
+    "Riguàrdalo: quale indizio te l’ha svelato?"
    ]
   },
   "reel-wine-place-or-grape": {
-   "voice": "azure:it-IT-GiuseppeMultilingualNeural",
+   "voice": "azure:it-IT-IsabellaMultilingualNeural",
    "durations": [
-    2.59,
+    2.39,
+    3.39,
+    3.41,
+    4.47,
     3.81,
-    3.64,
-    4.52,
-    4.24,
-    3.23,
-    3.93,
-    2.75
+    3.0,
+    3.61,
+    2.5
    ],
    "texts": [
     "L’etichetta indica il luogo o l’uva?",
@@ -131,20 +131,20 @@
     "Il Bordeaux rosso è di solito un uvaggio di Cabernet Sauvignon e Merlot.",
     "Le etichette dell’Alsazia di norma indicano l’uva.",
     "Impara i nomi famosi e leggerai quasi ogni carta dei vini.",
-    "Riguardalo e batti i pop-up sul tempo."
+    "Riguàrdalo e batti i pop-up sul tempo."
    ]
   },
   "reel-spirits-guess-the-spirit": {
-   "voice": "azure:it-IT-ElsaNeural",
+   "voice": "azure:it-IT-IsabellaNeural",
    "durations": [
-    2.07,
-    3.9,
-    4.25,
-    3.71,
-    2.01,
-    3.17,
-    3.15,
-    2.81
+    2.19,
+    3.95,
+    4.34,
+    3.58,
+    1.94,
+    3.21,
+    3.12,
+    2.97
    ],
    "texts": [
     "Dillo prima del terzo indizio.",
@@ -154,7 +154,7 @@
     "Tre… due… uno…",
     "Gin: il ginepro deve essere l’aroma dominante.",
     "Il London Dry Gin è un metodo, non un luogo.",
-    "Riguardalo: lo prendevi al primo indizio?"
+    "Riguàrdalo: lo prendevi al primo indizio?"
    ]
   }
  }

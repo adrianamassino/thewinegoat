@@ -200,6 +200,12 @@ module.exports = {
     'reel-wine-pov-blind-tasting/3': 'Poi affina con più o meno.',
     /* spoken spellings: the accent fixes where the voice puts the stress (verb + pronoun forms); the on-screen text stays plain */
     'reel-wine-rank-by-body/7': 'Ora riguàrdalo e cronomètrati.',
+    /* foreign names are spoken in their own language (the voice of these two reels is multilingual) */
+    'reel-wine-rank-by-body/3': '<lang xml:lang="fr-FR">Beaujolais</lang>: corpo leggero.',
+    'reel-wine-rank-by-body/4': '<lang xml:lang="fr-FR">Côtes du Rhône</lang>: corpo medio.',
+    'reel-wine-place-or-grape/1': '<lang xml:lang="fr-FR">Chablis</lang> indica il luogo. L’uva è lo <lang xml:lang="fr-FR">Chardonnay</lang>.',
+    'reel-wine-place-or-grape/3': '<lang xml:lang="es-ES">Rioja</lang> indica il luogo: di solito un uvaggio guidato dal <lang xml:lang="es-ES">Tempranillo</lang>.',
+    'reel-wine-place-or-grape/4': 'Il <lang xml:lang="fr-FR">Bordeaux</lang> rosso è di solito un uvaggio di <lang xml:lang="fr-FR">Cabernet Sauvignon</lang> e <lang xml:lang="fr-FR">Merlot</lang>.',
     'reel-wine-guess-the-grape/6': 'Riguàrdalo: la prendi al primo indizio?',
     'reel-wine-pov-blind-tasting/4': 'Un intervallo non è abbastanza preciso. Scégline uno.',
     'reel-wine-red-flags-tasting/0': 'Quante ne hai viste? Cóntale.',

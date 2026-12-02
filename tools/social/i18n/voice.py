@@ -7,6 +7,8 @@
 
 Order matters: `tts` first (scene lengths are stretched to fit the spoken lines, see load.js), then render, then `mix`.
 The spoken line of a scene is its burned-in caption (or T.voice[...] in the language table).
+A T.voice line may carry SSML for foreign names, e.g. <lang xml:lang="fr-FR">Chablis</lang> (multilingual voices only),
+and accents that fix the stress (Cóntale). Check every new recording with tools/tts/listen.py before publishing.
 
 Voices: Microsoft Azure neural voices for EVERY language here (owner's decision, Dec 2026: English is the only language
 that keeps local voices, and English is not built by this script). The voices of a language are in tools/tts/defaults.json
@@ -50,7 +52,7 @@ def trim(a, sr, thr=0.01):
 
 def clip_path(lang, text, voice):
     name, rate = voice
-    return os.path.join(CACHE, lang, f'az-{name}-{AZ.clip_id(name, text, rate)}.wav')
+    return os.path.join(CACHE, lang, f'az-{name}-{AZ.clip_id(name, text, rate, None, AZ.spoken(text)[1])}.wav')
 
 def dump(lang, batch, no_voice):
     env = dict(os.environ, NODE_PATH=subprocess.check_output(['npm', 'root', '-g'], text=True).strip())
@@ -62,7 +64,7 @@ def dump(lang, batch, no_voice):
 def tts(lang, batch):
     data = dump(lang, batch, True)
     os.makedirs(os.path.join(CACHE, lang), exist_ok=True)
-    want = [{'voice': voice_of(lang, i)[0], 'rate': voice_of(lang, i)[1], 'text': s['text']} for i, r in enumerate(data['reels']) for s in r['scenes']]
+    want = [{'voice': voice_of(lang, i)[0], 'rate': voice_of(lang, i)[1], 'text': s['text'], 'ssml': AZ.spoken(s['text'])[1]} for i, r in enumerate(data['reels']) for s in r['scenes']]
     rid = f'social-{batch}-{lang}'
     missing, chars = AZ.ask(rid, want, note=f'tools/social/i18n/voice.py tts {lang} {batch}')
     if missing:
@@ -76,7 +78,7 @@ def tts(lang, batch):
             p = clip_path(lang, s['text'], voice)
             if not os.path.exists(p):
                 tmp = p + '.tmp.wav'
-                AZ.to_wav(AZ.find(voice[0], s['text'], voice[1]), tmp, 44100)
+                AZ.to_wav(AZ.find(voice[0], s['text'], voice[1], None, AZ.spoken(s['text'])[1]), tmp, 44100)
                 a, sr = sf.read(tmp, dtype='float32'); os.remove(tmp)
                 sf.write(p, trim(a, sr), sr)
             info = sf.info(p)

@@ -43,7 +43,7 @@ def main():
     for reel, v in d['reels'].items():
         name, rate = AZ.parse_voice(v['voice'])
         for t in v['texts']:
-            p = AZ.find(name, t, rate); n += 1
+            p = AZ.find(name, t, rate, None, AZ.spoken(t)[1]); n += 1; t = re.sub(r'<[^>]+>', '', t)
             if not p: print(f'[missing] {reel}: {t}'); bad += 1; continue
             g = hear(lang, p); df = diff(t, g)
             if df: bad += 1; print(f'[{reel} · {name}]\n   meant: {t}\n   heard: {g}\n   diff : ' + '; '.join(f'{a} → {b}' for a, b in df))

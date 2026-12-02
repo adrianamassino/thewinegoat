@@ -15,11 +15,13 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Beaujolais: corpo leggero."
+   "text": "<lang xml:lang=\"fr-FR\">Beaujolais</lang>: corpo leggero.",
+   "ssml": "<lang xml:lang=\"fr-FR\">Beaujolais</lang>: corpo leggero."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Côtes du Rhône: corpo medio."
+   "text": "<lang xml:lang=\"fr-FR\">Côtes du Rhône</lang>: corpo medio.",
+   "ssml": "<lang xml:lang=\"fr-FR\">Côtes du Rhône</lang>: corpo medio."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -155,7 +157,8 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Chablis indica il luogo. L’uva è lo Chardonnay."
+   "text": "<lang xml:lang=\"fr-FR\">Chablis</lang> indica il luogo. L’uva è lo <lang xml:lang=\"fr-FR\">Chardonnay</lang>.",
+   "ssml": "<lang xml:lang=\"fr-FR\">Chablis</lang> indica il luogo. L’uva è lo <lang xml:lang=\"fr-FR\">Chardonnay</lang>."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -163,11 +166,13 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Rioja indica il luogo: di solito un uvaggio guidato dal Tempranillo."
+   "text": "<lang xml:lang=\"es-ES\">Rioja</lang> indica il luogo: di solito un uvaggio guidato dal <lang xml:lang=\"es-ES\">Tempranillo</lang>.",
+   "ssml": "<lang xml:lang=\"es-ES\">Rioja</lang> indica il luogo: di solito un uvaggio guidato dal <lang xml:lang=\"es-ES\">Tempranillo</lang>."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Il Bordeaux rosso è di solito un uvaggio di Cabernet Sauvignon e Merlot."
+   "text": "Il <lang xml:lang=\"fr-FR\">Bordeaux</lang> rosso è di solito un uvaggio di <lang xml:lang=\"fr-FR\">Cabernet Sauvignon</lang> e <lang xml:lang=\"fr-FR\">Merlot</lang>.",
+   "ssml": "Il <lang xml:lang=\"fr-FR\">Bordeaux</lang> rosso è di solito un uvaggio di <lang xml:lang=\"fr-FR\">Cabernet Sauvignon</lang> e <lang xml:lang=\"fr-FR\">Merlot</lang>."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
