@@ -7,6 +7,16 @@ const KE = {}; KO.forEach((s, i) => { KE[s] = i + 1 < KO.length ? S[KO[i + 1]] :
 const mix = (a, b, k) => { const p = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16)), x = p(a), y = p(b); return `rgb(${x.map((v, i) => Math.round(lerp(v, y[i], cl(k)))).join(',')})`; };
 const WINE = { red: '#7a1230', rose: '#f08a9b', white: '#f1dd8c', clear: '#f4ecc9', gold: '#f3d77a', brown: '#8a5a2a' };
 
+/* ---------- one colour world per topic, so the covers on a profile grid are not all alike ---------- */
+const THEME = { rose: ['#d0557a', '#8a2648', '#2c0a19'], swirl: ['#2f7a5c', '#16432f', '#06170f'], tears: ['#3f55b4', '#1c2767', '#080b24'],
+  lying: ['#a8702c', '#5c3912', '#1e1104'], brut: ['#b3922f', '#63500f', '#1d1704'], cold: ['#2f8fb8', '#125370', '#041a26'] };
+function bgDay() { const th = THEME[TX.kind] || ['#8a2146', '#521229', '#1c0610'];
+  const g = c.createRadialGradient(540, 760, 60, 540, 900, 1350); g.addColorStop(0, th[0]); g.addColorStop(.42, th[1]); g.addColorStop(1, th[2]); c.fillStyle = g; c.fillRect(0, 0, W, H);
+  const lg = c.createLinearGradient(0, 0, 0, 1500); lg.addColorStop(0, 'rgba(255,224,160,.16)'); lg.addColorStop(1, 'rgba(255,224,160,0)'); c.fillStyle = lg; c.beginPath(); c.moveTo(380, 0); c.lineTo(700, 0); c.lineTo(1120, 1500); c.lineTo(-40, 1500); c.closePath(); c.fill();
+  const fg = c.createRadialGradient(540, 1410, 10, 540, 1410, 560); fg.addColorStop(0, 'rgba(255,214,140,.20)'); fg.addColorStop(1, 'rgba(255,214,140,0)'); c.save(); c.translate(0, 1410); c.scale(1, .22); c.translate(0, -1410); c.fillStyle = fg; c.fillRect(-100, 800, 1300, 1200); c.restore();
+  for (let i = 0; i < 46; i++) { const sp = 12 + rnd(i) * 30, y = H - ((NOW * sp + rnd(i * 3) * H) % H), x = rnd(i * 7) * W + Math.sin(NOW * .6 + i) * 30, a = .10 + .25 * (.5 + .5 * Math.sin(NOW * 1.3 + i * 2));
+    c.fillStyle = `rgba(255,226,170,${a})`; c.beginPath(); c.arc(x, y, 2 + rnd(i * 5) * 3.5, 0, 7); c.fill(); } }
+
 /* ---------- wine glass (local coords: bowl centre 0,0; rim at -230, bowl bottom at 150, foot at 440) ---------- */
 function bowlPath() { c.beginPath(); c.moveTo(-150, -230); c.bezierCurveTo(-205, -60, -150, 150, 0, 150); c.bezierCurveTo(150, 150, 205, -60, 150, -230); }
 /* o: {x, y, s, rot, level 0..1, col, slosh (surface tilt, radians), tears 0..1, bubbles 0..1, foam 0..1, t} */
