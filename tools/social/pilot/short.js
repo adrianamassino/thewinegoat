@@ -210,7 +210,7 @@ const ILL = {
   method(t, T) {                                 // Champagne vs Prosecco: where the second fermentation happens (bottle vs tank), lees ageing, riddling and disgorgement
     const coin = (x, y, k) => { if (k <= 0) return; c.save(); c.translate(x, y); c.scale(k, k); c.fillStyle = '#b8862b'; c.beginPath(); c.ellipse(0, 10, 62, 22, 0, 0, 7); c.fill(); c.fillStyle = '#f3d488'; c.beginPath(); c.ellipse(0, 0, 62, 22, 0, 0, 7); c.fill(); c.strokeStyle = '#b8862b'; c.lineWidth = 4; c.beginPath(); c.ellipse(0, 0, 44, 14, 0, 0, 7); c.stroke(); c.restore(); };
     const fizz = (x, y0, y1, w, n, a, sd = 0) => { for (let i = 0; i < n; i++) { const ph = (t * (.3 + rnd(i + sd) * .3) + rnd(i * 3 + sd)) % 1; bubble(x + (rnd(i * 7 + sd) - .5) * w + Math.sin(t * 3 + i) * 4, lerp(y0, y1, ph), 3 + rnd(i * 5) * 5, a * Math.sin(ph * Math.PI)); } };
-    const lees = (x, y, w, a) => { if (a <= 0) return; c.save(); c.globalAlpha = a; c.fillStyle = '#e9dcb4'; for (let i = 0; i < 22; i++) { c.beginPath(); c.arc(x + (rnd(i * 3) - .5) * w, y + (rnd(i * 7) - .5) * 16, 5 + rnd(i) * 5, 0, 7); c.fill(); } c.restore(); };
+    const lees = (x, y, w, a) => { if (a <= 0) return; c.save(); c.globalAlpha = a; c.fillStyle = '#9c7a3a'; for (let i = 0; i < 22; i++) { c.beginPath(); c.arc(x + (rnd(i * 3) - .5) * w, y + (rnd(i * 7) - .5) * 16, 5 + rnd(i) * 5, 0, 7); c.fill(); } c.restore(); };
     page(t, -1, T.f1, () => {                              // two bottles, two prices
       stillBottle({ x: 300, y: 1010, s: .78, fill: .86, col: WINE.gold, t }); stillBottle({ x: 780, y: 1010, s: .78, fill: .86, col: WINE.gold, t });
       fizz(300, 1290, 960, 120, 10, .8); fizz(780, 1290, 960, 120, 10, .8, 40);
