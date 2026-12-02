@@ -198,7 +198,15 @@ module.exports = {
   ],
   voice: {
     'reel-wine-pov-blind-tasting/3': 'Poi affina con più o meno.',
-    'reel-wine-rank-by-body/7': 'Ora riguardalo e cronometrati.',
+    /* spoken spellings: the accent fixes where the voice puts the stress (verb + pronoun forms); the on-screen text stays plain */
+    'reel-wine-rank-by-body/7': 'Ora riguàrdalo e cronomètrati.',
+    'reel-wine-guess-the-grape/6': 'Riguàrdalo: la prendi al primo indizio?',
+    'reel-wine-pov-blind-tasting/4': 'Un intervallo non è abbastanza preciso. Scégline uno.',
+    'reel-wine-red-flags-tasting/0': 'Quante ne hai viste? Cóntale.',
+    'reel-wine-red-flags-tasting/7': 'Màndalo a chi va alle degustazioni pieno di profumo.',
+    'reel-wine-spot-the-fault/6': 'Riguàrdalo: quale indizio te l’ha svelato?',
+    'reel-wine-place-or-grape/7': 'Riguàrdalo e batti i pop-up sul tempo.',
+    'reel-spirits-guess-the-spirit/7': 'Riguàrdalo: lo prendevi al primo indizio?',
   },
   fit: {
   },
