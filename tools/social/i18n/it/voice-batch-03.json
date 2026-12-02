@@ -8,8 +8,8 @@
     3.81,
     2.55,
     3.71,
-    2.29,
-    2.37,
+    2.19,
+    2.15,
     3.25,
     3.39,
     2.19
@@ -18,8 +18,8 @@
     "Tre rossi. Qual è il più leggero, quale il più pieno?",
     "Scrivi il tuo ordine prima della risposta!",
     "Leggero sembra delicato. Pieno sembra denso e ricco.",
-    "Beaujolais: corpo leggero.",
-    "Côtes du Rhône: corpo medio.",
+    "<lang xml:lang=\"fr-FR\">Beaujolais</lang>: corpo leggero.",
+    "<lang xml:lang=\"fr-FR\">Côtes du Rhône</lang>: corpo medio.",
     "Cabernet Sauvignon californiano: corpo pieno.",
     "Quindi il colore non dice nulla sul corpo: assaggia.",
     "Ora riguàrdalo e cronomètrati."
@@ -115,20 +115,20 @@
    "voice": "azure:it-IT-IsabellaMultilingualNeural",
    "durations": [
     2.39,
-    3.39,
+    3.29,
     3.41,
-    4.47,
-    3.81,
+    4.31,
+    3.74,
     3.0,
     3.61,
     2.5
    ],
    "texts": [
     "L’etichetta indica il luogo o l’uva?",
-    "Chablis indica il luogo. L’uva è lo Chardonnay.",
+    "<lang xml:lang=\"fr-FR\">Chablis</lang> indica il luogo. L’uva è lo <lang xml:lang=\"fr-FR\">Chardonnay</lang>.",
     "Fuori dall’Europa, spesso in etichetta comanda l’uva.",
-    "Rioja indica il luogo: di solito un uvaggio guidato dal Tempranillo.",
-    "Il Bordeaux rosso è di solito un uvaggio di Cabernet Sauvignon e Merlot.",
+    "<lang xml:lang=\"es-ES\">Rioja</lang> indica il luogo: di solito un uvaggio guidato dal <lang xml:lang=\"es-ES\">Tempranillo</lang>.",
+    "Il <lang xml:lang=\"fr-FR\">Bordeaux</lang> rosso è di solito un uvaggio di <lang xml:lang=\"fr-FR\">Cabernet Sauvignon</lang> e <lang xml:lang=\"fr-FR\">Merlot</lang>.",
     "Le etichette dell’Alsazia di norma indicano l’uva.",
     "Impara i nomi famosi e leggerai quasi ogni carta dei vini.",
     "Riguàrdalo e batti i pop-up sul tempo."
