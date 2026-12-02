@@ -248,15 +248,14 @@ const playOK=v=>v==="play"||v==="g_gp"||v==="settings"||v==="start";
     document.body.classList.toggle("gpmode",pm&&view!=="start"); document.body.classList.toggle("gpon",view==="g_gp"); }catch(e){} return _rg.apply(this,arguments); }; }
 { const _rp=renderPlay; renderPlay=function(){ let rest=""; try{ rest=_rp.apply(this,arguments); }catch(e){} return homeHTML(rest); }; }
 
-/* ---------- entrance: two doors ---------- */
-if(typeof renderStart==="function"){ const _rs=renderStart; renderStart=function(){ let h=_rs.apply(this,arguments);
-  try{ if(typeof OB!=="undefined"&&OB&&OB.s===0){
-    const doors=`<p class="gpask">${E(tx("obAsk"))}</p><div class="oblist gpdoors">
-      <button type="button" class="obopt" data-ob="next"><span class="obic">🎓</span><span class="obtx"><b>${E(tx("obExam"))}</b><small>${E(tx("obExamD"))}</small></span></button>
-      <button type="button" class="obopt" data-gp="door"><span class="obic">🎲</span><span class="obtx"><b>${E(tx("obPlay"))}</b><small>${E(tx("obPlayD"))}</small></span></button></div>`;
-    h=h.replace(/<div class="obfoot">[\s\S]*?<\/div><\/section>\s*$/,`<div class="obfoot gpdoorf">${doors}</div></section>`);
-    h=h.replace(/(<div class="obhero">[\s\S]*?<\/h1>)<p>[\s\S]*?<\/p>/,`$1<p>${E(tx("obHello"))}</p>`); } }catch(e){}
-  return h; }; }
+/* ---------- entrance: the choice is made on the site home (Goat Academy / Goat Play cards).
+   The link carries #mode=play or #mode=exam; the app keeps it, so each visitor opens on their own screen. ---------- */
+function setPlay(){ try{ lsSet("twg-mode","play"); lsSet("wset3-onb","1"); }catch(x){}
+  if(lsGet("twg-level")!=="1"){ try{ lsSet("twg-level","1"); }catch(x){} location.hash="#go=play"; location.reload(); return true; } return false; }
+try{ const mm=/[#&]mode=(play|exam)/.exec(location.hash||"");
+  if(mm){ const clean=(location.hash||"").replace(/[#&]mode=(?:play|exam)/,"").replace(/^&/,"#"); try{ history.replaceState(null,"",location.pathname+location.search+clean); }catch(x){}
+    if(mm[1]==="play"){ if(setPlay()) return; }
+    else { try{ lsSet("twg-mode","exam"); }catch(x){} } } }catch(e){}
 
 document.addEventListener("click",e=>{ const b=e.target.closest&&e.target.closest("[data-gp]"); if(!b) return; e.preventDefault(); e.stopPropagation();
   const a=b.dataset.gp, v=b.dataset.v;
@@ -268,9 +267,6 @@ document.addEventListener("click",e=>{ const b=e.target.closest&&e.target.closes
   if(a==="wk"){ wwKey(v); return; }
   if(a==="wmore"){ startWord(true); return; }
   if(a==="academy"){ try{ lsSet("twg-mode","exam"); localStorage.removeItem("wset3-onb"); }catch(x){} if(typeof OB!=="undefined") OB=null; go("start"); if(typeof OB!=="undefined"&&OB){ OB.s=1; render(); } window.scrollTo(0,0); return; }
-  if(a==="door"){ try{ lsSet("twg-mode","play"); lsSet("wset3-onb","1"); }catch(x){}
-    const lv=lsGet("twg-level"); if(lv!=="1"){ try{ lsSet("twg-level","1"); }catch(x){} location.hash="#go=play"; location.reload(); return; }
-    if(typeof OB!=="undefined") OB=null; go("play"); window.scrollTo(0,0); return; }
 },true);
 
 /* ---------- styles ---------- */
