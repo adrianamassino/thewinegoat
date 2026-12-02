@@ -9,8 +9,11 @@
   "q2": "lequel est le plus sec ?",
   "key": "Le Brut.",
   "split": 0.5,
+  "split4": 0.55,
+  "level": "VIN · NIVEAU 3",
   "c1": "moins de 12 g/l",
-  "c2": "12–17 g/l"
+  "c2": "12–17 g/l",
+  "c3": "grammes de sucre par litre"
  },
  "lines": [
   {
@@ -28,6 +31,14 @@
   {
    "scene": "f2",
    "text": "L’Extra Dry, malgré son nom, est plus sucré : de douze à dix-sept grammes."
+  },
+  {
+   "scene": "f3",
+   "text": "L’échelle complète commence par le Brut Nature, le plus sec : moins de trois grammes."
+  },
+  {
+   "scene": "f4",
+   "text": "Et elle finit par le Doux, le plus sucré : plus de cinquante grammes."
   },
   {
    "scene": "ask",

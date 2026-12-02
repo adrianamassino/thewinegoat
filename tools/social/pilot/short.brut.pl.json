@@ -9,8 +9,11 @@
   "q2": "które jest bardziej wytrawne?",
   "key": "Brut.",
   "split": 0.5,
+  "split4": 0.55,
+  "level": "WINO · POZIOM 3",
   "c1": "poniżej 12 g/l",
-  "c2": "12–17 g/l"
+  "c2": "12–17 g/l",
+  "c3": "gramy cukru na litr"
  },
  "lines": [
   {
@@ -30,6 +33,14 @@
    "scene": "f2",
    "text": "Extra Dry, wbrew nazwie, jest słodsze: od dwunastu do siedemnastu gramów.",
    "say": "<sub alias=\"ekstra draj\">Extra Dry</sub>, wbrew nazwie, jest słodsze: od dwunastu do siedemnastu gramów."
+  },
+  {
+   "scene": "f3",
+   "text": "Cała skala zaczyna się od Brut Nature, najbardziej wytrawnego: mniej niż trzy gramy."
+  },
+  {
+   "scene": "f4",
+   "text": "A kończy na Doux, najsłodszym: ponad pięćdziesiąt gramów."
   },
   {
    "scene": "ask",

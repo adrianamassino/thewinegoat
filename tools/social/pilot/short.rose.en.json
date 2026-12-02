@@ -9,10 +9,17 @@
   "q2": "wine made?",
   "key": "With black grapes.",
   "split": 0.42,
+  "split4": 0.62,
+  "level": "WINE · LEVEL 3",
   "c1": "clear juice",
   "c2": "the colour is in the skins",
   "c3": "a few hours: rosé",
-  "c4": "days: red"
+  "c4": "days: red",
+  "c5": "direct pressing",
+  "c6": "paler and more delicate",
+  "c7": "white + red: not allowed in the EU",
+  "c8": "exception: rosé Champagne",
+  "c9": "7–10 °C"
  },
  "lines": [
   {
@@ -30,6 +37,18 @@
   {
    "scene": "f2",
    "text": "A few hours with the skins, and it’s rosé. Days or weeks, and it’s red."
+  },
+  {
+   "scene": "f3",
+   "text": "There is also direct pressing: the black grapes are pressed at once, and the rosé is paler and more delicate."
+  },
+  {
+   "scene": "f4",
+   "text": "Blending white wine and red wine? In Europe it is not allowed. With one exception: rosé Champagne."
+  },
+  {
+   "scene": "f5",
+   "text": "And rosé is served chilled, between seven and ten degrees."
   },
   {
    "scene": "ask",

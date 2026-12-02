@@ -9,8 +9,11 @@
   "q2": "Was ist trockener?",
   "key": "Brut.",
   "split": 0.5,
+  "split4": 0.55,
+  "level": "WEIN · LEVEL 3",
   "c1": "unter 12 g/l",
-  "c2": "12–17 g/l"
+  "c2": "12–17 g/l",
+  "c3": "Gramm Zucker pro Liter"
  },
  "lines": [
   {
@@ -28,6 +31,14 @@
   {
    "scene": "f2",
    "text": "Extra Dry ist, trotz des Namens, süßer: zwölf bis siebzehn Gramm."
+  },
+  {
+   "scene": "f3",
+   "text": "Die ganze Skala beginnt mit Brut Nature, dem trockensten: weniger als drei Gramm."
+  },
+  {
+   "scene": "f4",
+   "text": "Und sie endet mit Doux, dem süßesten: mehr als fünfzig Gramm."
   },
   {
    "scene": "ask",

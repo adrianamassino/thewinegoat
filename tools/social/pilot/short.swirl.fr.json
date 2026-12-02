@@ -9,9 +9,13 @@
   "q2": "le vin dans le verre ?",
   "key": "Pour les arômes.",
   "split": 0.5,
+  "split4": 0.55,
+  "level": "VIN · NIVEAU 1",
   "c1": "plus d’air",
   "c2": "plus d’arômes",
-  "c3": "un tiers"
+  "c3": "un tiers",
+  "c4": "il se resserre vers le haut",
+  "c5": "tenez-le par le pied"
  },
  "lines": [
   {
@@ -29,6 +33,14 @@
   {
    "scene": "f2",
    "text": "C’est pour cela qu’on ne remplit le verre qu’au tiers."
+  },
+  {
+   "scene": "f3",
+   "text": "Mieux vaut un verre qui se resserre vers le haut : il retient les arômes."
+  },
+  {
+   "scene": "f4",
+   "text": "Et tenez-le par le pied, pour que la main ne réchauffe pas le vin."
   },
   {
    "scene": "ask",

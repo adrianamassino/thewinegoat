@@ -9,9 +9,13 @@
   "q2": "winem w kieliszku?",
   "key": "Dla aromatów.",
   "split": 0.5,
+  "split4": 0.55,
+  "level": "WINO · POZIOM 1",
   "c1": "więcej powietrza",
   "c2": "więcej aromatów",
-  "c3": "jedna trzecia"
+  "c3": "jedna trzecia",
+  "c4": "zwęża się ku górze",
+  "c5": "trzymaj za nóżkę"
  },
  "lines": [
   {
@@ -29,6 +33,14 @@
   {
    "scene": "f2",
    "text": "Dlatego kieliszek napełnia się tylko do jednej trzeciej."
+  },
+  {
+   "scene": "f3",
+   "text": "Najlepszy jest kieliszek zwężający się ku górze: zatrzymuje aromaty."
+  },
+  {
+   "scene": "f4",
+   "text": "I trzymaj go za nóżkę, żeby dłoń nie ogrzewała wina."
   },
   {
    "scene": "ask",

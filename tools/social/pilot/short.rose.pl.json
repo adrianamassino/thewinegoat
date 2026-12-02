@@ -9,10 +9,17 @@
   "q2": "wino różowe?",
   "key": "Z ciemnych winogron.",
   "split": 0.42,
+  "split4": 0.62,
+  "level": "WINO · POZIOM 3",
   "c1": "jasny sok",
   "c2": "kolor jest w skórkach",
   "c3": "kilka godzin: różowe",
-  "c4": "dni: czerwone"
+  "c4": "dni: czerwone",
+  "c5": "tłoczenie bezpośrednie",
+  "c6": "jaśniejsze i delikatniejsze",
+  "c7": "białe + czerwone: zabronione w UE",
+  "c8": "wyjątek: różowy szampan",
+  "c9": "7–10 °C"
  },
  "lines": [
   {
@@ -30,6 +37,18 @@
   {
    "scene": "f2",
    "text": "Kilka godzin ze skórkami i jest różowe. Dni albo tygodnie i jest czerwone."
+  },
+  {
+   "scene": "f3",
+   "text": "Jest też tłoczenie bezpośrednie: ciemne winogrona tłoczy się od razu, a wino różowe jest jaśniejsze i delikatniejsze."
+  },
+  {
+   "scene": "f4",
+   "text": "Zmieszać wino białe z czerwonym? W Europie to zabronione. Z jednym wyjątkiem: różowy szampan."
+  },
+  {
+   "scene": "f5",
+   "text": "A wino różowe podaje się schłodzone, w temperaturze od siedmiu do dziesięciu stopni."
   },
   {
    "scene": "ask",

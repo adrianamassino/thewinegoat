@@ -9,9 +9,13 @@
   "q2": "wine in the glass?",
   "key": "For the aromas.",
   "split": 0.5,
+  "split4": 0.55,
+  "level": "WINE · LEVEL 1",
   "c1": "more air",
   "c2": "more aromas",
-  "c3": "one third"
+  "c3": "one third",
+  "c4": "narrows at the top",
+  "c5": "hold it by the stem"
  },
  "lines": [
   {
@@ -29,6 +33,14 @@
   {
    "scene": "f2",
    "text": "That’s why a glass is only filled to one third."
+  },
+  {
+   "scene": "f3",
+   "text": "A glass that narrows at the top is best: it holds the aromas."
+  },
+  {
+   "scene": "f4",
+   "text": "And hold it by the stem, so your hand does not warm the wine."
   },
   {
    "scene": "ask",

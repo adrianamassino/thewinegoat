@@ -9,10 +9,17 @@
   "q2": "les bouteilles ?",
   "key": "Pour le bouchon.",
   "split": 0.45,
+  "split4": 0.55,
+  "level": "VIN · NIVEAU 2",
   "c1": "liège humide",
   "c2": "le liège se dessèche",
   "c3": "air",
-  "c4": "le vin s’oxyde"
+  "c4": "le vin s’oxyde",
+  "c5": "frais",
+  "c6": "sombre",
+  "c7": "température constante",
+  "c8": "capsule à vis",
+  "c9": "elle peut rester debout"
  },
  "lines": [
   {
@@ -30,6 +37,14 @@
   {
    "scene": "f2",
    "text": "Debout, le liège se dessèche, laisse entrer l’air, et le vin s’oxyde."
+  },
+  {
+   "scene": "f3",
+   "text": "Le bon endroit est frais, sombre, et sans variations de température."
+  },
+  {
+   "scene": "f4",
+   "text": "Et avec une capsule à vis ? La bouteille peut rester debout."
   },
   {
    "scene": "ask",

@@ -9,10 +9,17 @@
   "q2": "le vin rosé ?",
   "key": "Avec des raisins noirs.",
   "split": 0.42,
+  "split4": 0.62,
+  "level": "VIN · NIVEAU 3",
   "c1": "jus clair",
   "c2": "la couleur est dans les peaux",
   "c3": "quelques heures : rosé",
-  "c4": "des jours : rouge"
+  "c4": "des jours : rouge",
+  "c5": "pressurage direct",
+  "c6": "plus pâle et plus délicat",
+  "c7": "blanc + rouge : interdit dans l’UE",
+  "c8": "exception : Champagne rosé",
+  "c9": "7–10 °C"
  },
  "lines": [
   {
@@ -30,6 +37,18 @@
   {
    "scene": "f2",
    "text": "Quelques heures avec les peaux, et c’est un rosé. Des jours ou des semaines, et c’est un rouge."
+  },
+  {
+   "scene": "f3",
+   "text": "Il y a aussi le pressurage direct : on presse les raisins noirs tout de suite, et le rosé est plus pâle et plus délicat."
+  },
+  {
+   "scene": "f4",
+   "text": "Mélanger du vin blanc et du vin rouge ? En Europe, c’est interdit. À une exception près : le Champagne rosé."
+  },
+  {
+   "scene": "f5",
+   "text": "Et le rosé se sert frais, entre sept et dix degrés."
   },
   {
    "scene": "ask",

@@ -9,9 +9,13 @@
   "q2": "les larmes du vin ?",
   "key": "C’est l’alcool.",
   "split": 0.5,
+  "split4": 0.55,
+  "level": "VIN · NIVEAU 3",
   "c1": "l’alcool s’évapore",
   "c2": "plus d’alcool, plus de larmes",
-  "c3": "qualité ?"
+  "c3": "qualité ?",
+  "c4": "Porto",
+  "c5": "beaucoup d’alcool, beaucoup de sucre"
  },
  "lines": [
   {
@@ -29,6 +33,10 @@
   {
    "scene": "f2",
    "text": "Plus d’alcool ou plus de sucre, plus de larmes. Mais elles ne disent rien de la qualité."
+  },
+  {
+   "scene": "f3",
+   "text": "Dans un vin muté et doux, comme le Porto, elles sont épaisses et lentes."
   },
   {
    "scene": "ask",

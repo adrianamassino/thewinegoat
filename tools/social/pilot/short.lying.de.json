@@ -9,10 +9,17 @@
   "q2": "Weinflaschen liegend?",
   "key": "Wegen des Korkens.",
   "split": 0.45,
+  "split4": 0.55,
+  "level": "WEIN · LEVEL 2",
   "c1": "feuchter Korken",
   "c2": "der Korken trocknet aus",
   "c3": "Luft",
-  "c4": "der Wein oxidiert"
+  "c4": "der Wein oxidiert",
+  "c5": "kühl",
+  "c6": "dunkel",
+  "c7": "konstante Temperatur",
+  "c8": "Schraubverschluss",
+  "c9": "sie darf stehen"
  },
  "lines": [
   {
@@ -30,6 +37,14 @@
   {
    "scene": "f2",
    "text": "Im Stehen trocknet der Korken aus, lässt Luft herein, und der Wein oxidiert."
+  },
+  {
+   "scene": "f3",
+   "text": "Der richtige Ort ist kühl, dunkel und ohne Temperaturschwankungen."
+  },
+  {
+   "scene": "f4",
+   "text": "Und mit Schraubverschluss? Die Flasche darf auch stehen."
   },
   {
    "scene": "ask",

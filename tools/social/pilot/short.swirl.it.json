@@ -9,9 +9,13 @@
   "q2": "il vino nel bicchiere?",
   "key": "Per i profumi.",
   "split": 0.5,
+  "split4": 0.55,
+  "level": "VINO · LIVELLO 1",
   "c1": "più aria",
   "c2": "più aromi",
-  "c3": "un terzo"
+  "c3": "un terzo",
+  "c4": "si stringe in alto",
+  "c5": "tienilo per lo stelo"
  },
  "lines": [
   {
@@ -29,6 +33,14 @@
   {
    "scene": "f2",
    "text": "Per questo il bicchiere si riempie solo per un terzo."
+  },
+  {
+   "scene": "f3",
+   "text": "Meglio un bicchiere che si stringe in alto: trattiene gli aromi."
+  },
+  {
+   "scene": "f4",
+   "text": "E tienilo per lo stelo, così la mano non scalda il vino."
   },
   {
    "scene": "ask",

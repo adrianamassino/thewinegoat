@@ -9,10 +9,14 @@
   "q2": "podaje się mocno schłodzone?",
   "key": "Dla bąbelków.",
   "split": 0.45,
+  "split4": 0.55,
+  "level": "WINO · POZIOM 1",
   "c1": "6–10 °C",
   "c2": "CO₂ zostaje w winie",
   "c3": "dużo piany",
-  "c4": "wino bez bąbelków"
+  "c4": "wino bez bąbelków",
+  "c5": "dobrze schłodzona butelka",
+  "c6": "obracaj butelką, nie korkiem"
  },
  "lines": [
   {
@@ -30,6 +34,14 @@
   {
    "scene": "f2",
    "text": "Gdy jest ciepłe, gaz ucieka od razu: dużo piany, a potem wino bez bąbelków."
+  },
+  {
+   "scene": "f3",
+   "text": "Do otwierania też musi być zimne: ciśnienie jest niższe, więc jest bezpieczniej."
+  },
+  {
+   "scene": "f4",
+   "text": "Potem przechyl butelkę, przytrzymaj korek i obracaj butelką."
   },
   {
    "scene": "ask",

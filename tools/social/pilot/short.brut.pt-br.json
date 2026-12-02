@@ -9,8 +9,11 @@
   "q2": "qual é o mais seco?",
   "key": "O Brut.",
   "split": 0.5,
+  "split4": 0.55,
+  "level": "VINHO · NÍVEL 3",
   "c1": "Europa: menos de 12 g/l",
-  "c2": "12–17 g/l"
+  "c2": "12–17 g/l",
+  "c3": "gramas de açúcar por litro"
  },
  "lines": [
   {
@@ -28,6 +31,14 @@
   {
    "scene": "f2",
    "text": "O Extra Dry, apesar do nome, é mais doce: de doze a dezessete gramas."
+  },
+  {
+   "scene": "f3",
+   "text": "A escala europeia completa começa no Brut Nature, o mais seco: menos de três gramas."
+  },
+  {
+   "scene": "f4",
+   "text": "E vai até o Doux, o mais doce: mais de cinquenta gramas."
   },
   {
    "scene": "ask",

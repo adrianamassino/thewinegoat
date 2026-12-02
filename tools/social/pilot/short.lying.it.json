@@ -9,10 +9,17 @@
   "q2": "si tengono coricate?",
   "key": "Per il tappo.",
   "split": 0.45,
+  "split4": 0.55,
+  "level": "VINO · LIVELLO 2",
   "c1": "sughero umido",
   "c2": "il sughero si secca",
   "c3": "aria",
-  "c4": "il vino si ossida"
+  "c4": "il vino si ossida",
+  "c5": "fresco",
+  "c6": "buio",
+  "c7": "temperatura costante",
+  "c8": "tappo a vite",
+  "c9": "può stare in piedi"
  },
  "lines": [
   {
@@ -30,6 +37,14 @@
   {
    "scene": "f2",
    "text": "In piedi, il sughero si secca, lascia entrare l’aria e il vino si ossida."
+  },
+  {
+   "scene": "f3",
+   "text": "Il posto giusto è fresco, buio, e senza sbalzi di temperatura."
+  },
+  {
+   "scene": "f4",
+   "text": "E con il tappo a vite? La bottiglia può stare anche in piedi."
   },
   {
    "scene": "ask",

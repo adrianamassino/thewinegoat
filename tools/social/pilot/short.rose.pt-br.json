@@ -9,10 +9,17 @@
   "q2": "o vinho rosé?",
   "key": "Com uvas tintas.",
   "split": 0.42,
+  "split4": 0.62,
+  "level": "VINHO · NÍVEL 3",
   "c1": "suco claro",
   "c2": "a cor está nas cascas",
   "c3": "poucas horas: rosé",
-  "c4": "dias: tinto"
+  "c4": "dias: tinto",
+  "c5": "prensagem direta",
+  "c6": "mais claro e delicado",
+  "c7": "branco + tinto: proibido na UE",
+  "c8": "exceção: Champagne rosé",
+  "c9": "7–10 °C"
  },
  "lines": [
   {
@@ -30,6 +37,18 @@
   {
    "scene": "f2",
    "text": "Poucas horas com as cascas, e é rosé. Dias ou semanas, e é tinto."
+  },
+  {
+   "scene": "f3",
+   "text": "Também existe a prensagem direta: a uva tinta é prensada na hora, e o rosé sai mais claro e delicado."
+  },
+  {
+   "scene": "f4",
+   "text": "Misturar vinho branco e vinho tinto? Na Europa é proibido. Com uma única exceção: o Champagne rosé."
+  },
+  {
+   "scene": "f5",
+   "text": "E o rosé se serve fresco, entre sete e dez graus."
   },
   {
    "scene": "ask",

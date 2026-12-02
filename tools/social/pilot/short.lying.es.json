@@ -9,10 +9,17 @@
   "q2": "las botellas tumbadas?",
   "key": "Por el corcho.",
   "split": 0.45,
+  "split4": 0.55,
+  "level": "VINO · NIVEL 2",
   "c1": "corcho húmedo",
   "c2": "el corcho se seca",
   "c3": "aire",
-  "c4": "el vino se oxida"
+  "c4": "el vino se oxida",
+  "c5": "fresco",
+  "c6": "oscuro",
+  "c7": "temperatura constante",
+  "c8": "tapón de rosca",
+  "c9": "puede estar de pie"
  },
  "lines": [
   {
@@ -30,6 +37,14 @@
   {
    "scene": "f2",
    "text": "De pie, el corcho se seca, deja entrar el aire y el vino se oxida."
+  },
+  {
+   "scene": "f3",
+   "text": "El lugar ideal es fresco, oscuro y sin cambios de temperatura."
+  },
+  {
+   "scene": "f4",
+   "text": "¿Y con tapón de rosca? La botella puede estar de pie."
   },
   {
    "scene": "ask",

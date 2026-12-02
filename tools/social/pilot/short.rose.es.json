@@ -9,10 +9,17 @@
   "q2": "el vino rosado?",
   "key": "Con uvas tintas.",
   "split": 0.42,
+  "split4": 0.62,
+  "level": "VINO · NIVEL 3",
   "c1": "mosto claro",
   "c2": "el color está en los hollejos",
   "c3": "unas horas: rosado",
-  "c4": "días: tinto"
+  "c4": "días: tinto",
+  "c5": "prensado directo",
+  "c6": "más pálido y delicado",
+  "c7": "blanco + tinto: prohibido en la UE",
+  "c8": "excepción: Champagne rosado",
+  "c9": "7–10 °C"
  },
  "lines": [
   {
@@ -30,6 +37,18 @@
   {
    "scene": "f2",
    "text": "Unas horas con los hollejos, y es rosado. Días o semanas, y es tinto."
+  },
+  {
+   "scene": "f3",
+   "text": "También existe el prensado directo: la uva tinta se prensa enseguida, y el rosado sale más pálido y delicado."
+  },
+  {
+   "scene": "f4",
+   "text": "¿Mezclar vino blanco y vino tinto? En Europa está prohibido. Con una sola excepción: el Champagne rosado."
+  },
+  {
+   "scene": "f5",
+   "text": "Y el rosado se sirve fresco, entre siete y diez grados."
   },
   {
    "scene": "ask",

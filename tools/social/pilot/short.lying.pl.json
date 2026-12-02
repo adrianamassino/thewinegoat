@@ -9,10 +9,17 @@
   "q2": "przechowuje się na leżąco?",
   "key": "Przez korek.",
   "split": 0.45,
+  "split4": 0.55,
+  "level": "WINO · POZIOM 2",
   "c1": "wilgotny korek",
   "c2": "korek wysycha",
   "c3": "powietrze",
-  "c4": "wino się utlenia"
+  "c4": "wino się utlenia",
+  "c5": "chłodno",
+  "c6": "ciemno",
+  "c7": "stała temperatura",
+  "c8": "zakrętka",
+  "c9": "może stać"
  },
  "lines": [
   {
@@ -30,6 +37,14 @@
   {
    "scene": "f2",
    "text": "Gdy stoi, korek wysycha, wpuszcza powietrze i wino się utlenia."
+  },
+  {
+   "scene": "f3",
+   "text": "Najlepsze miejsce jest chłodne, ciemne i bez wahań temperatury."
+  },
+  {
+   "scene": "f4",
+   "text": "A z zakrętką? Butelka może stać."
   },
   {
    "scene": "ask",

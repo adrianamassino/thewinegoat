@@ -9,9 +9,13 @@
   "q2": "the tears of wine?",
   "key": "It’s the alcohol.",
   "split": 0.5,
+  "split4": 0.55,
+  "level": "WINE · LEVEL 3",
   "c1": "alcohol evaporates",
   "c2": "more alcohol, more tears",
-  "c3": "quality?"
+  "c3": "quality?",
+  "c4": "Port",
+  "c5": "lots of alcohol, lots of sugar"
  },
  "lines": [
   {
@@ -29,6 +33,10 @@
   {
    "scene": "f2",
    "text": "More alcohol or more sugar, more tears. But they say nothing about quality."
+  },
+  {
+   "scene": "f3",
+   "text": "In a sweet fortified wine, like Port, they are thick and slow."
   },
   {
    "scene": "ask",

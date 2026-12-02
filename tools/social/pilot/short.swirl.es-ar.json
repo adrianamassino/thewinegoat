@@ -9,9 +9,13 @@
   "q2": "el vino en la copa?",
   "key": "Por los aromas.",
   "split": 0.5,
+  "split4": 0.55,
+  "level": "VINO · NIVEL 1",
   "c1": "más aire",
   "c2": "más aromas",
-  "c3": "un tercio"
+  "c3": "un tercio",
+  "c4": "se angosta arriba",
+  "c5": "agarrala por el tallo"
  },
  "lines": [
   {
@@ -29,6 +33,14 @@
   {
    "scene": "f2",
    "text": "Por eso la copa se llena solo hasta un tercio."
+  },
+  {
+   "scene": "f3",
+   "text": "Mejor una copa que se angosta arriba: retiene los aromas."
+  },
+  {
+   "scene": "f4",
+   "text": "Y agarrala por el tallo, así la mano no calienta el vino."
   },
   {
    "scene": "ask",

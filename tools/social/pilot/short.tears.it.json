@@ -9,9 +9,13 @@
   "q2": "le lacrime del vino?",
   "key": "È l’alcol.",
   "split": 0.5,
+  "split4": 0.55,
+  "level": "VINO · LIVELLO 3",
   "c1": "l’alcol evapora",
   "c2": "più alcol, più lacrime",
-  "c3": "qualità?"
+  "c3": "qualità?",
+  "c4": "Porto",
+  "c5": "tanto alcol, tanto zucchero"
  },
  "lines": [
   {
@@ -29,6 +33,10 @@
   {
    "scene": "f2",
    "text": "Più alcol o più zucchero, più lacrime. Ma non dicono nulla sulla qualità."
+  },
+  {
+   "scene": "f3",
+   "text": "In un vino liquoroso e dolce, come il Porto, sono fitte e lente."
   },
   {
    "scene": "ask",

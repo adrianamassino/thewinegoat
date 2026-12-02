@@ -9,10 +9,14 @@
   "q2": "se sirve bien frío?",
   "key": "Por las burbujas.",
   "split": 0.45,
+  "split4": 0.55,
+  "level": "VINO · NIVEL 1",
   "c1": "6–10 °C",
   "c2": "el CO₂ sigue en el vino",
   "c3": "mucha espuma",
-  "c4": "vino sin gas"
+  "c4": "vino sin gas",
+  "c5": "botella bien fría",
+  "c6": "girá la botella, no el corcho"
  },
  "lines": [
   {
@@ -30,6 +34,14 @@
   {
    "scene": "f2",
    "text": "Si está caliente, el gas se escapa enseguida: mucha espuma, y después un vino sin gas."
+  },
+  {
+   "scene": "f3",
+   "text": "También para abrirlo tiene que estar frío: la presión es más baja y es más seguro."
+  },
+  {
+   "scene": "f4",
+   "text": "Después incliná la botella, sujetá el corcho y girá la botella."
   },
   {
    "scene": "ask",

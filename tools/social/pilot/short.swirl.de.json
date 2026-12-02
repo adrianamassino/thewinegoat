@@ -9,9 +9,13 @@
   "q2": "Wein im Glas?",
   "key": "Für die Aromen.",
   "split": 0.5,
+  "split4": 0.55,
+  "level": "WEIN · LEVEL 1",
   "c1": "mehr Luft",
   "c2": "mehr Aromen",
-  "c3": "ein Drittel"
+  "c3": "ein Drittel",
+  "c4": "oben schmaler",
+  "c5": "am Stiel halten"
  },
  "lines": [
   {
@@ -29,6 +33,14 @@
   {
    "scene": "f2",
    "text": "Deshalb füllt man das Glas nur zu einem Drittel."
+  },
+  {
+   "scene": "f3",
+   "text": "Am besten ein Glas, das sich nach oben verjüngt: Es hält die Aromen fest."
+  },
+  {
+   "scene": "f4",
+   "text": "Und halte es am Stiel, damit die Hand den Wein nicht erwärmt."
   },
   {
    "scene": "ask",

@@ -2,7 +2,7 @@
    and goat.js. One file for every short topic: TX.kind picks the illustration. Scenes: hook, a, f1, f2, ask, end.
    Every frame is drawn from the time alone. */
 'use strict';
-const KO = ['hook', 'a', 'f1', 'f2', 'ask', 'end'];
+const KO = [...new Set(TL.lines.map((l) => l.scene))];     // hook, a, f1..fN, ask, end
 const KE = {}; KO.forEach((s, i) => { KE[s] = i + 1 < KO.length ? S[KO[i + 1]] : TL.dur; });
 const mix = (a, b, k) => { const p = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16)), x = p(a), y = p(b); return `rgb(${x.map((v, i) => Math.round(lerp(v, y[i], cl(k)))).join(',')})`; };
 const WINE = { red: '#7a1230', rose: '#f08a9b', white: '#f1dd8c', clear: '#f4ecc9', gold: '#f3d77a', brown: '#8a5a2a' };
@@ -65,23 +65,50 @@ function wisps(x, y, t, a, n = 5, col = 'rgba(243,212,136,') { if (a <= 0) retur
   for (let i = 0; i < n; i++) { const ph = (t * .28 + i / n) % 1, bx = x + (i - (n - 1) / 2) * 62, yy = y - ph * 330; c.strokeStyle = col + (a * Math.sin(ph * Math.PI) * .9) + ')';
     c.beginPath(); for (let j = 0; j <= 12; j++) { const py = yy - j * 9, px = bx + Math.sin(py * .035 + i * 2 + t * 1.5) * 20; j ? c.lineTo(px, py) : c.moveTo(px, py); } c.stroke(); } c.restore(); }
 function cross(x, y, k) { if (k <= 0) return; c.save(); c.translate(x, y); c.scale(k, k); c.fillStyle = '#d8433c'; c.beginPath(); c.arc(0, 0, 44, 0, 7); c.fill(); c.strokeStyle = '#fff'; c.lineWidth = 10; c.lineCap = 'round'; c.beginPath(); c.moveTo(-17, -17); c.lineTo(17, 17); c.moveTo(17, -17); c.lineTo(-17, 17); c.stroke(); c.restore(); }
+function tick(x, y, k) { if (k <= 0) return; c.save(); c.translate(x, y); c.scale(k, k); c.fillStyle = '#3fa56b'; c.beginPath(); c.arc(0, 0, 44, 0, 7); c.fill(); c.strokeStyle = '#fff'; c.lineWidth = 10; c.lineCap = 'round'; c.lineJoin = 'round'; c.beginPath(); c.moveTo(-19, 2); c.lineTo(-5, 16); c.lineTo(20, -14); c.stroke(); c.restore(); }
+const page = (t, a, b, fn) => { const i = io(seg(t, a - .25, a + .25)), o = b === undefined ? 0 : io(seg(t, b - .25, b + .25)); if (i <= 0 || o >= 1) return; c.save(); c.translate((1 - i) * 1200 - o * 1200, 0); fn(); c.restore(); };   // a picture that slides in at a and out at b
 function arrow(x1, y1, x2, y2, k, col = '#f3d488') { if (k <= 0) return; const x = lerp(x1, x2, k), y = lerp(y1, y2, k), an = Math.atan2(y2 - y1, x2 - x1); c.save(); c.strokeStyle = col; c.fillStyle = col; c.lineWidth = 9; c.lineCap = 'round'; c.beginPath(); c.moveTo(x1, y1); c.lineTo(x, y); c.stroke();
   c.translate(x, y); c.rotate(an); c.beginPath(); c.moveTo(18, 0); c.lineTo(-12, -16); c.lineTo(-12, 16); c.closePath(); c.fill(); c.restore(); }
 
 /* ---------- the illustrations: one evolving picture per topic. T = scene starts {a, f1, f2, ask} ---------- */
 const ILL = {
-  rose(t, T) {                                   // black grapes, clear juice, colour from the skins: hours = rosé, days = red
-    const k1 = seg(t, T.f1 + .2, T.f1 + 1.6), hrs = io(seg(t, T.f2 + .1, T.f2 + 1.3)), dys = io(seg(t, T.f2m, T.f2m + 1.3));
-    const col = hrs <= 0 ? WINE.clear : dys <= 0 ? mix(WINE.clear, WINE.rose, hrs) : mix(WINE.rose, WINE.red, dys);
-    grapes(300, 830 + Math.sin(t * 2) * 6, .9, '#4a1d5c', pop(t, .15, .5));
-    glass({ x: 700, y: 900, s: 1.02, level: lerp(0, .55, io(k1)), col, t });
-    if (k1 > 0 && k1 < 1) { c.strokeStyle = WINE.clear; c.lineWidth = 12; c.lineCap = 'round'; c.beginPath(); c.moveTo(380, 900); c.quadraticCurveTo(600, 560, 690, 830); c.stroke(); }
-    chip(TX.c1, 700, 560, pop(t, T.f1 + .5) * (1 - seg(t, T.f2 - .2, T.f2)), {});
-    chip(TX.c2, 300, 1120, pop(t, T.f1 + 2.2) * (1 - seg(t, T.f2 - .2, T.f2)), { bg: C.gold, col: C.ink, size: 46 });
-    chip(TX.c3, 700, 560, pop(t, T.f2 + .3) * (1 - seg(t, T.f2m - .2, T.f2m)), { bg: C.gold, col: C.ink, size: 52 });
-    chip(TX.c4, 700, 560, pop(t, T.f2m + .2), { bg: C.gold, col: C.ink, size: 52 });
+  rose(t, T) {                                   // black grapes, clear juice, colour from the skins: hours = rosé, days = red; then direct pressing, blending, serving
+    page(t, -1, T.f3, () => {
+      const k1 = seg(t, T.f1 + .2, T.f1 + 1.6), hrs = io(seg(t, T.f2 + .1, T.f2 + 1.3)), dys = io(seg(t, T.f2m, T.f2m + 1.3));
+      const col = hrs <= 0 ? WINE.clear : dys <= 0 ? mix(WINE.clear, WINE.rose, hrs) : mix(WINE.rose, WINE.red, dys);
+      grapes(300, 830 + Math.sin(t * 2) * 6, .9, '#4a1d5c', pop(t, .15, .5));
+      glass({ x: 700, y: 900, s: 1.02, level: lerp(0, .55, io(k1)), col, t });
+      if (k1 > 0 && k1 < 1) { c.strokeStyle = WINE.clear; c.lineWidth = 12; c.lineCap = 'round'; c.beginPath(); c.moveTo(380, 900); c.quadraticCurveTo(600, 560, 690, 830); c.stroke(); }
+      chip(TX.c1, 700, 560, pop(t, T.f1 + .5) * (1 - seg(t, T.f2 - .2, T.f2)), {});
+      chip(TX.c2, 300, 1120, pop(t, T.f1 + 2.2) * (1 - seg(t, T.f2 - .2, T.f2)), { bg: C.gold, col: C.ink, size: 46 });
+      chip(TX.c3, 700, 560, pop(t, T.f2 + .3) * (1 - seg(t, T.f2m - .2, T.f2m)), { bg: C.gold, col: C.ink, size: 52 });
+      chip(TX.c4, 700, 560, pop(t, T.f2m + .2), { bg: C.gold, col: C.ink, size: 52 });
+    });
+    if (T.f3) page(t, T.f3, T.f4, () => {                 // direct pressing: squeezed at once, a paler rosé
+      const sq = io(seg(t, T.f3 + .5, T.f3 + 1.5)), fill = io(seg(t, T.f3 + .9, T.f3 + 2.2));
+      c.save(); c.translate(300, 860); c.scale(1 + sq * .12, 1 - sq * .22); grapes(0, 0, .9, '#4a1d5c'); c.restore();
+      c.fillStyle = '#8d6238'; rr(140, lerp(520, 640, sq), 320, 46, 12); c.fill(); rr(140, 1040 - sq * 20, 320, 46, 12); c.fill(); rr(284, lerp(380, 500, sq), 32, 150, 10); c.fill();
+      glass({ x: 720, y: 900, s: 1.02, level: .55 * fill, col: '#f7c3c0', t });
+      if (fill > 0 && fill < 1) { c.strokeStyle = '#f7c3c0'; c.lineWidth = 12; c.lineCap = 'round'; c.beginPath(); c.moveTo(430, 1000); c.quadraticCurveTo(620, 600, 710, 830); c.stroke(); }
+      chip(TX.c5, 300, 440, pop(t, T.f3 + .3), {}); chip(TX.c6, 720, 560, pop(t, T.f3 + 2.2), { bg: C.gold, col: C.ink, size: 48 });
+    });
+    if (T.f4) page(t, T.f4, T.f5, () => {                 // blending white and red: not allowed in the EU, except for rosé Champagne
+      const f4 = TL.lines.find((l) => l.scene === 'f4'), m = f4.t + f4.d * (TX.split4 || .55), ex = seg(t, m, m + .4);
+      glass({ x: 250, y: 700, s: .6, level: .55, col: WINE.white, t }); glass({ x: 830, y: 700, s: .6, level: .55, col: WINE.red, t: t + 2 });
+      c.save(); c.shadowColor = 'rgba(10,2,6,.8)'; c.shadowBlur = 24; txt('+', 540, 700, 150, { serif: true, w: 800, col: C.cream }); c.restore();
+      arrow(540, 860, 540, 960, seg(t, T.f4 + .5, T.f4 + .9));
+      glass({ x: 540, y: 1160, s: .62, level: .55 * seg(t, T.f4 + .8, T.f4 + 1.4), col: WINE.rose, bubbles: ex, t });
+      cross(700, 1090, pop(t, T.f4 + 1.5) * (1 - ex)); tick(700, 1090, pop(t, m + .2));
+      chip(TX.c7, 540, 440, pop(t, T.f4 + 1.6) * (1 - ex), {}); chip(TX.c8, 540, 440, pop(t, m + .1), { bg: C.gold, col: C.ink, size: 52 });
+    });
+    if (T.f5) page(t, T.f5, undefined, () => {            // served chilled
+      const cool = io(seg(t, T.f5 + .3, T.f5 + 1.5));
+      glass({ x: 660, y: 930, s: 1.06, level: .5, col: WINE.rose, t }); thermo(250, 1010, .95, lerp(.75, .15, cool));
+      chip(TX.c9, 250, 520, pop(t, T.f5 + .9), { bg: C.gold, col: C.ink, size: 56 });
+    });
   },
-  swirl(t, T) {                                  // swirling: more air, more aromas; fill only a third
+  swirl(t, T) {                                  // swirling: more air, more aromas; fill only a third; tulip shape; hold the stem
+    page(t, -1, T.f3, () => {
     const sw = seg(t, T.a - .2, T.a + .4), third = seg(t, T.f2 - .1, T.f2 + .3);
     glass({ x: 540 + Math.sin(t * 7.5) * 16 * sw, y: 960, s: 1.12, level: .34, col: WINE.red, slosh: Math.sin(t * 7.5) * .2 * sw, t });
     wisps(540, 640, t, seg(t, T.a + .3, T.a + 1));
@@ -89,15 +116,33 @@ const ILL = {
     chip(TX.c2, 830, 520, pop(t, T.f1 + 1.6), { bg: C.gold, col: C.ink, size: 48 });
     if (third > 0) { c.save(); c.globalAlpha = third; c.strokeStyle = '#f3d488'; c.lineWidth = 5; c.setLineDash([14, 12]); c.beginPath(); c.moveTo(330, 990); c.lineTo(750, 990); c.stroke(); c.restore(); }
     chip(TX.c3, 860, 990, pop(t, T.f2 + .3), { bg: C.gold, col: C.ink, size: 50 });
+    });
+    if (T.f3) page(t, T.f3, T.f4, () => {                 // the bowl narrows at the top and holds the aromas
+      glass({ x: 540, y: 900, s: 1.08, level: .34, col: WINE.red, t }); wisps(540, 630, t, .9, 3);
+      arrow(240, 570, 370, 650, seg(t, T.f3 + .5, T.f3 + .9)); arrow(840, 570, 710, 650, seg(t, T.f3 + .5, T.f3 + .9));
+      chip(TX.c4, 540, 440, pop(t, T.f3 + .8), { bg: C.gold, col: C.ink, size: 50 });
+    });
+    if (T.f4) page(t, T.f4, undefined, () => {            // hold it by the stem: the hand does not warm the wine
+      glass({ x: 600, y: 900, s: 1.12, level: .34, col: WINE.red, t });
+      const k = seg(t, T.f4 + .5, T.f4 + 1); c.save(); c.globalAlpha = k * (.6 + .4 * Math.sin(t * 5)); c.strokeStyle = '#f3d488'; c.lineWidth = 8; rr(556, 1090, 88, 250, 44); c.stroke(); c.restore();
+      thermo(230, 1030, .85, .2, pop(t, T.f4 + 1.2, .4)); chip(TX.c5, 600, 1450 - 40, pop(t, T.f4 + .7), { bg: C.gold, col: C.ink, size: 50 });
+    });
   },
   tears(t, T) {                                  // tears: alcohol (and sugar), not quality
+    page(t, -1, T.f3, () => {
     const tk = seg(t, .6, 1.6);
     glass({ x: 540, y: 960, s: 1.12, level: .3, col: WINE.red, slosh: Math.sin(t * 1.3) * .03, tears: tk, t });
     chip(TX.c1, 250, 640, pop(t, T.f1 + .4), {}); arrow(250, 690, 420, 800, seg(t, T.f1 + .6, T.f1 + 1));
     chip(TX.c2, 300, 1200, pop(t, T.f2 + .2), { bg: C.gold, col: C.ink, size: 50 });
     chip(TX.c3, 760, 1200, pop(t, T.f2m + .2), { size: 50 }); cross(940, 1130, pop(t, T.f2m + .5));
+    });
+    if (T.f3) page(t, T.f3, undefined, () => {            // a fortified sweet wine: many slow tears
+      glass({ x: 540, y: 960, s: 1.12, level: .3, col: '#5a0d22', slosh: Math.sin(t * 1.3) * .03, tears: 1, t: t * .45 }); glass({ x: 540, y: 960, s: 1.12, level: .3, col: '#5a0d22', tears: .8, t: t * .45 + 7.3 });
+      chip(TX.c4, 280, 600, pop(t, T.f3 + .5), { bg: C.gold, col: C.ink, size: 50 }); chip(TX.c5, 800, 1260, pop(t, T.f3 + 1.6), {});
+    });
   },
   lying(t, T) {                                  // lying keeps the cork moist; standing, it dries and lets air in
+    page(t, -1, T.f3, () => {
     const lay = io(seg(t, T.a - .1, T.a + .9)) - io(seg(t, T.f2 - .1, T.f2 + .8)), dry = seg(t, T.f2 + .9, T.f2 + 2.6);
     stillBottle({ x: 540, y: 940, s: 1.02, rot: lay * Math.PI / 2, fill: .8, col: mix(WINE.red, '#6e3220', seg(t, T.f2m, T.f2m + 1.5) * .8), cork: 1 - dry, t });
     chip(TX.c1, 760, 640, pop(t, T.f1 + .5) * (1 - seg(t, T.f2 - .3, T.f2 - .05)), { bg: C.gold, col: C.ink, size: 50 }); pointer(820, 690, 880, 900, seg(t, T.f1 + .7, T.f1 + 1) * (1 - seg(t, T.f2 - .3, T.f2 - .05)));
@@ -105,8 +150,19 @@ const ILL = {
     for (let i = 0; i < 3; i++) arrow(360 + i * 14, 400 + i * 50, 500, 560 + i * 8, seg(t, T.f2m - .3 + i * .15, T.f2m + .2 + i * .15) * (i ? .999 : 1), '#9fd3ff');
     chip(TX.c3, 270, 360, pop(t, T.f2m - .3), { size: 46 });
     chip(TX.c4, 540, 1380 - 60, pop(t, T.f2m + .9), { bg: C.gold, col: C.ink, size: 50 });
+    });
+    if (T.f3) page(t, T.f3, T.f4, () => {                 // the right place: cool, dark, steady
+      stillBottle({ x: 600, y: 960, s: .95, rot: Math.PI / 2, fill: .8, col: WINE.red, t }); thermo(180, 900, .8, .18, pop(t, T.f3 + .4, .4));
+      const f3 = TL.lines.find((l) => l.scene === 'f3'); [TX.c5, TX.c6, TX.c7].forEach((x, i) => chip(x, 280 + i * 250, 560 + (i % 2) * 90, pop(t, f3.t + f3.d * (.3 + i * .22)), { bg: C.gold, col: C.ink, size: 48 }));
+    });
+    if (T.f4) page(t, T.f4, undefined, () => {            // screw cap: it can stand
+      stillBottle({ x: 540, y: 940, s: 1.02, rot: 0, fill: .8, col: WINE.white, cork: 1, t });
+      c.fillStyle = '#b9bcc4'; rr(498, 548, 84, 150, 10); c.fill(); c.strokeStyle = 'rgba(0,0,0,.3)'; c.lineWidth = 3; for (let i = 0; i < 5; i++) { c.beginPath(); c.moveTo(500, 566 + i * 12); c.lineTo(580, 566 + i * 12); c.stroke(); }
+      chip(TX.c8, 800, 520, pop(t, T.f4 + .4), {}); tick(760, 760, pop(t, T.f4 + 1.5)); chip(TX.c9, 540, 1400, pop(t, T.f4 + 1.4), { bg: C.gold, col: C.ink, size: 50 });
+    });
   },
   brut(t, T) {                                   // Brut is drier than Extra Dry: sugar per litre
+    page(t, -1, T.f3, () => {
     const two = io(seg(t, T.a - .1, T.a + .6)), win = seg(t, T.a + .1, T.a + .5);
     const col = (n) => { const x = n ? lerp(1400, 790, two) : 290, n0 = n ? 14 : 6, grow = seg(t, (n ? T.f2 : T.f1) + .3, (n ? T.f2 : T.f1) + 1.8);
       glass({ x, y: 900 - (n ? 0 : 18 * win * Math.abs(Math.sin(t * 3))), s: .74, level: .55, col: WINE.gold, bubbles: 1, t: t + n * 3 });
@@ -114,8 +170,18 @@ const ILL = {
       for (let i = 0; i < n0; i++) { const kk = pop(t, (n ? T.f2 : T.f1) + .3 + i * .1, .25); if (kk > 0) sugar(x - 128 + (i % 5) * 64, 1310 - Math.floor(i / 5) * 62, 1.05 * Math.min(kk, 1.1), (rnd(i + n * 9) - .5) * .3); }
       chip(n ? TX.c2 : TX.c1, x, 1420, pop(t, (n ? T.f2 : T.f1) + .9), { bg: C.gold, col: C.ink, size: 46 }); return grow; };
     if (two > 0) col(1); col(0);
+    });
+    if (T.f3) page(t, T.f3, undefined, () => {            // the whole ladder, from Brut Nature to Doux
+      const rows = [['Brut Nature', '0–3', 3], ['Extra Brut', '0–6', 6], ['Brut', '< 12', 12], ['Extra Dry', '12–17', 17], ['Sec', '17–32', 32], ['Demi-Sec', '32–50', 50], ['Doux', '50 +', 62]];
+      const hi = T.f4 && t >= T.f4 ? 6 : 0;
+      rows.forEach(([n, g, v], i) => { const k = pop(t, T.f3 + .15 + i * .12, .3), y = 470 + i * 122; if (k <= 0) return; const on = i === hi, w = 40 + v * 7.4 * seg(t, T.f3 + .3 + i * .12, T.f3 + 1 + i * .12);
+        c.save(); c.globalAlpha = Math.min(1, k); rr(430, y - 36, w, 72, 18); c.fillStyle = on ? '#f3d488' : 'rgba(251,247,241,.3)'; c.fill();
+        c.shadowColor = 'rgba(10,2,6,.8)'; c.shadowBlur = 16; txt(n, 400, y, on ? 54 : 46, { al: 'right', serif: true, w: 800, col: on ? '#f3d488' : C.cream }); txt(g, 448 + w, y + 2, 38, { al: 'left', w: 700, col: on ? '#f3d488' : 'rgba(251,247,241,.8)' }); c.restore(); });
+      chip(TX.c3, 540, 1390, pop(t, T.f3 + 1.2), { size: 44 });
+    });
   },
   cold(t, T) {                                   // cold keeps the CO2 dissolved; warm = foam, then flat
+    page(t, -1, T.f3, () => {
     const warm = io(seg(t, T.f2 - .1, T.f2 + 1)), cool = io(seg(t, T.a - .2, T.a + 1)) * (1 - warm), foam = Math.sin(Math.PI * seg(t, T.f2 + .5, T.f2m + .6)), flat = seg(t, T.f2m + .2, T.f2m + 1.4);
     glass({ x: 640, y: 930, s: 1.06, level: .6, col: WINE.gold, bubbles: (1 - flat), foam: foam * .9, t: t * lerp(1, 2.4, warm) });
     thermo(250, 1010, .95, lerp(.78, .1, cool) + warm * .75, pop(t, .5, .5));
@@ -123,6 +189,13 @@ const ILL = {
     chip(TX.c2, 720, 520, pop(t, T.f1 + .8) * (1 - seg(t, T.f2 - .2, T.f2)), {});
     chip(TX.c3, 720, 520, pop(t, T.f2 + .7) * (1 - seg(t, T.f2m, T.f2m + .2)), {});
     chip(TX.c4, 720, 520, pop(t, T.f2m + .4), { bg: C.gold, col: C.ink, size: 52 });
+    });
+    if (T.f3) page(t, T.f3, undefined, () => {            // opening: cold bottle, tilted, turn the bottle not the cork
+      const tilt = io(seg(t, T.f3 + .3, T.f3 + 1.2)) * .5, turn = T.f4 ? seg(t, T.f4 + .3, T.f4 + .8) : 0;
+      c.save(); c.translate(520, 1330); c.rotate(tilt); bottle({ x: 0, y: 0, s: .66, solid: 1, label: 1, cap: 'cork', cage: 1 - turn, foil: 1 }); c.restore();
+      thermo(170, 760, .7, .12, pop(t, T.f3 + .2, .4)); chip(TX.c5, 300, 480, pop(t, T.f3 + 1), { bg: C.gold, col: C.ink, size: 48 });
+      if (turn > 0) { c.save(); c.translate(640, 1080); c.strokeStyle = '#f3d488'; c.lineWidth = 9; c.lineCap = 'round'; const a0 = t * 2.4; c.beginPath(); c.ellipse(0, 0, 250, 70, tilt, a0, a0 + 4.6); c.stroke(); c.restore(); chip(TX.c6, 540, 1400, pop(t, T.f4 + .5), { bg: C.gold, col: C.ink, size: 50 }); chip('30°', 880, 640, pop(t, T.f4 + 1.4), {}); }
+    });
   },
 };
 
@@ -156,10 +229,10 @@ window.draw = function (t) {
     bgDay();
     for (let i = 0; i < 22; i++) { const sp = 60 + rnd(i) * 120, y = 1700 - ((t * sp + rnd(i * 3) * 1500) % 1500), x = rnd(i * 7) * W + Math.sin(t * 1.2 + i) * 20; bubble(x, y, 4 + rnd(i * 5) * 9, .16); }
     const f2 = TL.lines.find((l) => l.scene === 'f2');
-    ILL[TX.kind](t, { a: S.a, f1: S.f1, f2: S.f2, f2m: f2.t + f2.d * (TX.split || .5), ask: S.ask });
+    ILL[TX.kind](t, { ...S, f2m: f2.t + f2.d * (TX.split || .5) });
     kQuestion(t); kKey(t);
   }
-  if (s !== 'end') brand(true, 1);
+  if (s !== 'end') { brand(true, 1); if (TX.level) { c.save(); c.font = '700 34px "DM Sans"'; const lw = c.measureText(TX.level).width + 52; rr(1016 - lw, 168, lw, 62, 31); c.fillStyle = 'rgba(28,6,15,.6)'; c.fill(); c.strokeStyle = 'rgba(232,199,122,.8)'; c.lineWidth = 2; c.stroke(); txt(TX.level, 1016 - lw / 2, 201, 34, { w: 700, col: '#f3d488' }); c.restore(); } }
   captions(t);
   const fin = seg(t, 0, .35); if (fin < 1) { c.fillStyle = `rgba(28,6,16,${1 - fin})`; c.fillRect(0, 0, W, H); }
 };

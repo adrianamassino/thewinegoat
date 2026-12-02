@@ -9,9 +9,13 @@
   "q2": "as lágrimas do vinho?",
   "key": "É o álcool.",
   "split": 0.5,
+  "split4": 0.55,
+  "level": "VINHO · NÍVEL 3",
   "c1": "o álcool evapora",
   "c2": "mais álcool, mais lágrimas",
-  "c3": "qualidade?"
+  "c3": "qualidade?",
+  "c4": "Porto",
+  "c5": "muito álcool, muito açúcar"
  },
  "lines": [
   {
@@ -29,6 +33,10 @@
   {
    "scene": "f2",
    "text": "Mais álcool ou mais açúcar, mais lágrimas. Mas elas não dizem nada sobre a qualidade."
+  },
+  {
+   "scene": "f3",
+   "text": "Num vinho fortificado e doce, como o Porto, elas são grossas e lentas."
   },
   {
    "scene": "ask",

@@ -9,9 +9,13 @@
   "q2": "die Tränen des Weins?",
   "key": "Es ist der Alkohol.",
   "split": 0.5,
+  "split4": 0.55,
+  "level": "WEIN · LEVEL 3",
   "c1": "Alkohol verdunstet",
   "c2": "mehr Alkohol, mehr Tränen",
-  "c3": "Qualität?"
+  "c3": "Qualität?",
+  "c4": "Portwein",
+  "c5": "viel Alkohol, viel Zucker"
  },
  "lines": [
   {
@@ -29,6 +33,10 @@
   {
    "scene": "f2",
    "text": "Mehr Alkohol oder mehr Zucker, mehr Tränen. Über die Qualität sagen sie aber nichts."
+  },
+  {
+   "scene": "f3",
+   "text": "Bei einem süßen, gespriteten Wein wie Portwein sind sie dicht und langsam."
   },
   {
    "scene": "ask",

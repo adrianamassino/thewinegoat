@@ -9,10 +9,14 @@
   "q2": "Schaumwein gut gekühlt?",
   "key": "Wegen der Bläschen.",
   "split": 0.45,
+  "split4": 0.55,
+  "level": "WEIN · LEVEL 1",
   "c1": "6–10 °C",
   "c2": "das CO₂ bleibt im Wein",
   "c3": "viel Schaum",
-  "c4": "schaler Wein"
+  "c4": "schaler Wein",
+  "c5": "gut gekühlte Flasche",
+  "c6": "Flasche drehen, nicht den Korken"
  },
  "lines": [
   {
@@ -30,6 +34,14 @@
   {
    "scene": "f2",
    "text": "Ist er warm, entweicht das Gas sofort: viel Schaum, und dann ein schaler Wein."
+  },
+  {
+   "scene": "f3",
+   "text": "Auch zum Öffnen muss er kalt sein: Der Druck ist niedriger, und es ist sicherer."
+  },
+  {
+   "scene": "f4",
+   "text": "Dann die Flasche schräg halten, den Korken festhalten und die Flasche drehen."
   },
   {
    "scene": "ask",

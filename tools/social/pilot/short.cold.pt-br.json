@@ -9,10 +9,14 @@
   "q2": "é servido bem gelado?",
   "key": "Pelas borbulhas.",
   "split": 0.45,
+  "split4": 0.55,
+  "level": "VINHO · NÍVEL 1",
   "c1": "6–10 °C",
   "c2": "o CO₂ fica no vinho",
   "c3": "muita espuma",
-  "c4": "vinho sem gás"
+  "c4": "vinho sem gás",
+  "c5": "garrafa bem gelada",
+  "c6": "gire a garrafa, não a rolha"
  },
  "lines": [
   {
@@ -30,6 +34,14 @@
   {
    "scene": "f2",
    "text": "Se estiver quente, o gás escapa de uma vez: muita espuma, e depois um vinho sem gás."
+  },
+  {
+   "scene": "f3",
+   "text": "Para abrir também precisa estar gelado: a pressão é menor, e é mais seguro."
+  },
+  {
+   "scene": "f4",
+   "text": "Depois incline a garrafa, segure a rolha e gire a garrafa."
   },
   {
    "scene": "ask",

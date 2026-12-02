@@ -9,8 +9,11 @@
   "q2": "which one is drier?",
   "key": "Brut.",
   "split": 0.5,
+  "split4": 0.55,
+  "level": "WINE · LEVEL 3",
   "c1": "under 12 g/L",
-  "c2": "12–17 g/L"
+  "c2": "12–17 g/L",
+  "c3": "grams of sugar per litre"
  },
  "lines": [
   {
@@ -28,6 +31,14 @@
   {
    "scene": "f2",
    "text": "Extra Dry, despite its name, is sweeter: twelve to seventeen grams."
+  },
+  {
+   "scene": "f3",
+   "text": "The full scale starts with Brut Nature, the driest: less than three grams."
+  },
+  {
+   "scene": "f4",
+   "text": "And it ends with Doux, the sweetest: more than fifty grams."
   },
   {
    "scene": "ask",

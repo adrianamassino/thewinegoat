@@ -9,10 +9,17 @@
   "q2": "il vino rosato?",
   "key": "Con uve nere.",
   "split": 0.42,
+  "split4": 0.62,
+  "level": "VINO · LIVELLO 3",
   "c1": "succo chiaro",
   "c2": "il colore è nelle bucce",
   "c3": "poche ore: rosato",
-  "c4": "giorni: rosso"
+  "c4": "giorni: rosso",
+  "c5": "pressatura diretta",
+  "c6": "più chiaro e delicato",
+  "c7": "bianco + rosso: vietato nell’UE",
+  "c8": "eccezione: Champagne rosé",
+  "c9": "7–10 °C"
  },
  "lines": [
   {
@@ -30,6 +37,18 @@
   {
    "scene": "f2",
    "text": "Poche ore con le bucce, ed è rosato. Giorni o settimane, ed è rosso."
+  },
+  {
+   "scene": "f3",
+   "text": "C’è anche la pressatura diretta: l’uva nera si pressa subito, e il rosato esce più chiaro e delicato."
+  },
+  {
+   "scene": "f4",
+   "text": "Mescolare vino bianco e vino rosso? In Europa è vietato. Con una sola eccezione: lo Champagne rosé."
+  },
+  {
+   "scene": "f5",
+   "text": "E il rosato si serve fresco, tra sette e dieci gradi."
   },
   {
    "scene": "ask",

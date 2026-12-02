@@ -9,9 +9,13 @@
   "q2": "łzy wina?",
   "key": "To alkohol.",
   "split": 0.5,
+  "split4": 0.55,
+  "level": "WINO · POZIOM 3",
   "c1": "alkohol paruje",
   "c2": "więcej alkoholu, więcej łez",
-  "c3": "jakość?"
+  "c3": "jakość?",
+  "c4": "Porto",
+  "c5": "dużo alkoholu, dużo cukru"
  },
  "lines": [
   {
@@ -29,6 +33,10 @@
   {
    "scene": "f2",
    "text": "Więcej alkoholu albo cukru to więcej łez. Ale o jakości nic nie mówią."
+  },
+  {
+   "scene": "f3",
+   "text": "W słodkim winie wzmacnianym, takim jak porto, są gęste i powolne."
   },
   {
    "scene": "ask",

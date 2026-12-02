@@ -9,10 +9,17 @@
   "q2": "Roséwein?",
   "key": "Aus roten Trauben.",
   "split": 0.42,
+  "split4": 0.62,
+  "level": "WEIN · LEVEL 3",
   "c1": "heller Saft",
   "c2": "die Farbe steckt in den Schalen",
   "c3": "wenige Stunden: Rosé",
-  "c4": "Tage: Rotwein"
+  "c4": "Tage: Rotwein",
+  "c5": "Direktpressung",
+  "c6": "heller und feiner",
+  "c7": "weiß + rot: in der EU verboten",
+  "c8": "Ausnahme: Rosé-Champagner",
+  "c9": "7–10 °C"
  },
  "lines": [
   {
@@ -30,6 +37,18 @@
   {
    "scene": "f2",
    "text": "Ein paar Stunden mit den Schalen, und es wird Rosé. Tage oder Wochen, und es wird Rotwein."
+  },
+  {
+   "scene": "f3",
+   "text": "Es gibt auch die Direktpressung: Die roten Trauben werden sofort gepresst, und der Rosé wird heller und feiner."
+  },
+  {
+   "scene": "f4",
+   "text": "Weißwein und Rotwein mischen? In Europa ist das verboten. Mit einer Ausnahme: Rosé-Champagner."
+  },
+  {
+   "scene": "f5",
+   "text": "Und Rosé serviert man gekühlt, bei sieben bis zehn Grad."
   },
   {
    "scene": "ask",

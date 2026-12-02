@@ -11,11 +11,12 @@ T = json.load(open(os.path.join(D, 'shorts.texts.json'), encoding='utf8'))
 
 def script(topic, lang):
     base = json.load(open(f'{D}/champagne.{lang}.json', encoding='utf8')); x = T[topic][lang]
-    lines = [{'scene': s, 'text': x[s]} for s in ('hook', 'a', 'f1', 'f2')]
+    lines = [{'scene': s, 'text': x[s]} for s in ('hook', 'a', 'f1', 'f2', 'f3', 'f4', 'f5') if s in x]
     for l in lines:
         if x.get('say', {}).get(l['scene']): l['say'] = x['say'][l['scene']]
     lines += [l for l in base['lines'] if l['scene'] in ('ask', 'end')]
-    lab = {'kind': topic, 'q1': x['q'][0], 'q2': x['q'][1], 'key': x['key'], 'split': T[topic].get('split', .5)}
+    lab = {'kind': topic, 'q1': x['q'][0], 'q2': x['q'][1], 'key': x['key'], 'split': T[topic].get('split', .5), 'split4': T[topic].get('split4', .55)}
+    if x.get('level'): lab['level'] = x['level']
     for i, c in enumerate(x['chips']): lab[f'c{i + 1}'] = c
     return {'id': f'short-{topic}', 'topic': 'short', 'lang': lang, 'voice': base['voice'], 'labels': lab, 'lines': lines}
 

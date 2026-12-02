@@ -9,9 +9,13 @@
   "q2": "o vinho na taça?",
   "key": "Pelos aromas.",
   "split": 0.5,
+  "split4": 0.55,
+  "level": "VINHO · NÍVEL 1",
   "c1": "mais ar",
   "c2": "mais aromas",
-  "c3": "um terço"
+  "c3": "um terço",
+  "c4": "mais fechada em cima",
+  "c5": "segure pela haste"
  },
  "lines": [
   {
@@ -29,6 +33,14 @@
   {
    "scene": "f2",
    "text": "Por isso a taça só é servida até um terço."
+  },
+  {
+   "scene": "f3",
+   "text": "Melhor uma taça que se fecha em cima: ela segura os aromas."
+  },
+  {
+   "scene": "f4",
+   "text": "E segure pela haste, para a mão não aquecer o vinho."
   },
   {
    "scene": "ask",

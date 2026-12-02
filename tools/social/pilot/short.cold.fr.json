@@ -9,10 +9,14 @@
   "q2": "effervescent bien frais ?",
   "key": "Pour les bulles.",
   "split": 0.45,
+  "split4": 0.55,
+  "level": "VIN · NIVEAU 1",
   "c1": "6–10 °C",
   "c2": "le CO₂ reste dans le vin",
   "c3": "beaucoup de mousse",
-  "c4": "vin plat"
+  "c4": "vin plat",
+  "c5": "bouteille bien froide",
+  "c6": "tournez la bouteille, pas le bouchon"
  },
  "lines": [
   {
@@ -30,6 +34,14 @@
   {
    "scene": "f2",
    "text": "S’il est chaud, le gaz s’échappe d’un coup : beaucoup de mousse, puis un vin plat."
+  },
+  {
+   "scene": "f3",
+   "text": "Pour l’ouvrir aussi, il doit être froid : la pression est plus basse, c’est plus sûr."
+  },
+  {
+   "scene": "f4",
+   "text": "Ensuite, inclinez la bouteille, tenez le bouchon, et tournez la bouteille."
   },
   {
    "scene": "ask",

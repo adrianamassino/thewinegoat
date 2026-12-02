@@ -9,10 +9,17 @@
   "q2": "são guardadas deitadas?",
   "key": "Por causa da rolha.",
   "split": 0.45,
+  "split4": 0.55,
+  "level": "VINHO · NÍVEL 2",
   "c1": "rolha úmida",
   "c2": "a rolha resseca",
   "c3": "ar",
-  "c4": "o vinho oxida"
+  "c4": "o vinho oxida",
+  "c5": "fresco",
+  "c6": "escuro",
+  "c7": "temperatura constante",
+  "c8": "tampa de rosca",
+  "c9": "pode ficar em pé"
  },
  "lines": [
   {
@@ -30,6 +37,14 @@
   {
    "scene": "f2",
    "text": "Em pé, a rolha resseca, deixa o ar entrar e o vinho oxida."
+  },
+  {
+   "scene": "f3",
+   "text": "O lugar certo é fresco, escuro e sem variações de temperatura."
+  },
+  {
+   "scene": "f4",
+   "text": "E com tampa de rosca? A garrafa pode ficar em pé."
   },
   {
    "scene": "ask",

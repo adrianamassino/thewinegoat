@@ -15,8 +15,17 @@
     "succo chiaro",
     "il colore è nelle bucce",
     "poche ore: rosato",
-    "giorni: rosso"
-   ]
+    "giorni: rosso",
+    "pressatura diretta",
+    "più chiaro e delicato",
+    "bianco + rosso: vietato nell’UE",
+    "eccezione: Champagne rosé",
+    "7–10 °C"
+   ],
+   "level": "VINO · LIVELLO 3",
+   "f3": "C’è anche la pressatura diretta: l’uva nera si pressa subito, e il rosato esce più chiaro e delicato.",
+   "f4": "Mescolare vino bianco e vino rosso? In Europa è vietato. Con una sola eccezione: lo Champagne rosé.",
+   "f5": "E il rosato si serve fresco, tra sette e dieci gradi."
   },
   "en": {
    "q": [
@@ -32,8 +41,17 @@
     "clear juice",
     "the colour is in the skins",
     "a few hours: rosé",
-    "days: red"
-   ]
+    "days: red",
+    "direct pressing",
+    "paler and more delicate",
+    "white + red: not allowed in the EU",
+    "exception: rosé Champagne",
+    "7–10 °C"
+   ],
+   "level": "WINE · LEVEL 3",
+   "f3": "There is also direct pressing: the black grapes are pressed at once, and the rosé is paler and more delicate.",
+   "f4": "Blending white wine and red wine? In Europe it is not allowed. With one exception: rosé Champagne.",
+   "f5": "And rosé is served chilled, between seven and ten degrees."
   },
   "fr": {
    "q": [
@@ -49,8 +67,17 @@
     "jus clair",
     "la couleur est dans les peaux",
     "quelques heures : rosé",
-    "des jours : rouge"
-   ]
+    "des jours : rouge",
+    "pressurage direct",
+    "plus pâle et plus délicat",
+    "blanc + rouge : interdit dans l’UE",
+    "exception : Champagne rosé",
+    "7–10 °C"
+   ],
+   "level": "VIN · NIVEAU 3",
+   "f3": "Il y a aussi le pressurage direct : on presse les raisins noirs tout de suite, et le rosé est plus pâle et plus délicat.",
+   "f4": "Mélanger du vin blanc et du vin rouge ? En Europe, c’est interdit. À une exception près : le Champagne rosé.",
+   "f5": "Et le rosé se sert frais, entre sept et dix degrés."
   },
   "es": {
    "q": [
@@ -66,8 +93,17 @@
     "mosto claro",
     "el color está en los hollejos",
     "unas horas: rosado",
-    "días: tinto"
-   ]
+    "días: tinto",
+    "prensado directo",
+    "más pálido y delicado",
+    "blanco + tinto: prohibido en la UE",
+    "excepción: Champagne rosado",
+    "7–10 °C"
+   ],
+   "level": "VINO · NIVEL 3",
+   "f3": "También existe el prensado directo: la uva tinta se prensa enseguida, y el rosado sale más pálido y delicado.",
+   "f4": "¿Mezclar vino blanco y vino tinto? En Europa está prohibido. Con una sola excepción: el Champagne rosado.",
+   "f5": "Y el rosado se sirve fresco, entre siete y diez grados."
   },
   "es-ar": {
    "q": [
@@ -83,8 +119,17 @@
     "jugo claro",
     "el color está en los hollejos",
     "unas horas: rosado",
-    "días: tinto"
-   ]
+    "días: tinto",
+    "prensado directo",
+    "más pálido y delicado",
+    "blanco + tinto: prohibido en la UE",
+    "excepción: Champagne rosado",
+    "7–10 °C"
+   ],
+   "level": "VINO · NIVEL 3",
+   "f3": "También existe el prensado directo: la uva tinta se prensa enseguida, y el rosado sale más pálido y delicado.",
+   "f4": "¿Mezclar vino blanco y vino tinto? En Europa está prohibido. Con una sola excepción: el Champagne rosado.",
+   "f5": "Y el rosado se sirve fresco, entre siete y diez grados."
   },
   "de": {
    "q": [
@@ -100,8 +145,17 @@
     "heller Saft",
     "die Farbe steckt in den Schalen",
     "wenige Stunden: Rosé",
-    "Tage: Rotwein"
-   ]
+    "Tage: Rotwein",
+    "Direktpressung",
+    "heller und feiner",
+    "weiß + rot: in der EU verboten",
+    "Ausnahme: Rosé-Champagner",
+    "7–10 °C"
+   ],
+   "level": "WEIN · LEVEL 3",
+   "f3": "Es gibt auch die Direktpressung: Die roten Trauben werden sofort gepresst, und der Rosé wird heller und feiner.",
+   "f4": "Weißwein und Rotwein mischen? In Europa ist das verboten. Mit einer Ausnahme: Rosé-Champagner.",
+   "f5": "Und Rosé serviert man gekühlt, bei sieben bis zehn Grad."
   },
   "pt-br": {
    "q": [
@@ -117,8 +171,17 @@
     "suco claro",
     "a cor está nas cascas",
     "poucas horas: rosé",
-    "dias: tinto"
-   ]
+    "dias: tinto",
+    "prensagem direta",
+    "mais claro e delicado",
+    "branco + tinto: proibido na UE",
+    "exceção: Champagne rosé",
+    "7–10 °C"
+   ],
+   "level": "VINHO · NÍVEL 3",
+   "f3": "Também existe a prensagem direta: a uva tinta é prensada na hora, e o rosé sai mais claro e delicado.",
+   "f4": "Misturar vinho branco e vinho tinto? Na Europa é proibido. Com uma única exceção: o Champagne rosé.",
+   "f5": "E o rosé se serve fresco, entre sete e dez graus."
   },
   "pl": {
    "q": [
@@ -134,9 +197,19 @@
     "jasny sok",
     "kolor jest w skórkach",
     "kilka godzin: różowe",
-    "dni: czerwone"
-   ]
-  }
+    "dni: czerwone",
+    "tłoczenie bezpośrednie",
+    "jaśniejsze i delikatniejsze",
+    "białe + czerwone: zabronione w UE",
+    "wyjątek: różowy szampan",
+    "7–10 °C"
+   ],
+   "level": "WINO · POZIOM 3",
+   "f3": "Jest też tłoczenie bezpośrednie: ciemne winogrona tłoczy się od razu, a wino różowe jest jaśniejsze i delikatniejsze.",
+   "f4": "Zmieszać wino białe z czerwonym? W Europie to zabronione. Z jednym wyjątkiem: różowy szampan.",
+   "f5": "A wino różowe podaje się schłodzone, w temperaturze od siedmiu do dziesięciu stopni."
+  },
+  "split4": 0.62
  },
  "swirl": {
   "it": {
@@ -152,8 +225,13 @@
    "chips": [
     "più aria",
     "più aromi",
-    "un terzo"
-   ]
+    "un terzo",
+    "si stringe in alto",
+    "tienilo per lo stelo"
+   ],
+   "level": "VINO · LIVELLO 1",
+   "f3": "Meglio un bicchiere che si stringe in alto: trattiene gli aromi.",
+   "f4": "E tienilo per lo stelo, così la mano non scalda il vino."
   },
   "en": {
    "q": [
@@ -168,8 +246,13 @@
    "chips": [
     "more air",
     "more aromas",
-    "one third"
-   ]
+    "one third",
+    "narrows at the top",
+    "hold it by the stem"
+   ],
+   "level": "WINE · LEVEL 1",
+   "f3": "A glass that narrows at the top is best: it holds the aromas.",
+   "f4": "And hold it by the stem, so your hand does not warm the wine."
   },
   "fr": {
    "q": [
@@ -184,8 +267,13 @@
    "chips": [
     "plus d’air",
     "plus d’arômes",
-    "un tiers"
-   ]
+    "un tiers",
+    "il se resserre vers le haut",
+    "tenez-le par le pied"
+   ],
+   "level": "VIN · NIVEAU 1",
+   "f3": "Mieux vaut un verre qui se resserre vers le haut : il retient les arômes.",
+   "f4": "Et tenez-le par le pied, pour que la main ne réchauffe pas le vin."
   },
   "es": {
    "q": [
@@ -200,8 +288,13 @@
    "chips": [
     "más aire",
     "más aromas",
-    "un tercio"
-   ]
+    "un tercio",
+    "se estrecha arriba",
+    "sujétala por el tallo"
+   ],
+   "level": "VINO · NIVEL 1",
+   "f3": "Mejor una copa que se estrecha arriba: retiene los aromas.",
+   "f4": "Y sujétala por el tallo, para que la mano no caliente el vino."
   },
   "es-ar": {
    "q": [
@@ -216,8 +309,13 @@
    "chips": [
     "más aire",
     "más aromas",
-    "un tercio"
-   ]
+    "un tercio",
+    "se angosta arriba",
+    "agarrala por el tallo"
+   ],
+   "level": "VINO · NIVEL 1",
+   "f3": "Mejor una copa que se angosta arriba: retiene los aromas.",
+   "f4": "Y agarrala por el tallo, así la mano no calienta el vino."
   },
   "de": {
    "q": [
@@ -232,8 +330,13 @@
    "chips": [
     "mehr Luft",
     "mehr Aromen",
-    "ein Drittel"
-   ]
+    "ein Drittel",
+    "oben schmaler",
+    "am Stiel halten"
+   ],
+   "level": "WEIN · LEVEL 1",
+   "f3": "Am besten ein Glas, das sich nach oben verjüngt: Es hält die Aromen fest.",
+   "f4": "Und halte es am Stiel, damit die Hand den Wein nicht erwärmt."
   },
   "pt-br": {
    "q": [
@@ -248,8 +351,13 @@
    "chips": [
     "mais ar",
     "mais aromas",
-    "um terço"
-   ]
+    "um terço",
+    "mais fechada em cima",
+    "segure pela haste"
+   ],
+   "level": "VINHO · NÍVEL 1",
+   "f3": "Melhor uma taça que se fecha em cima: ela segura os aromas.",
+   "f4": "E segure pela haste, para a mão não aquecer o vinho."
   },
   "pl": {
    "q": [
@@ -264,8 +372,13 @@
    "chips": [
     "więcej powietrza",
     "więcej aromatów",
-    "jedna trzecia"
-   ]
+    "jedna trzecia",
+    "zwęża się ku górze",
+    "trzymaj za nóżkę"
+   ],
+   "level": "WINO · POZIOM 1",
+   "f3": "Najlepszy jest kieliszek zwężający się ku górze: zatrzymuje aromaty.",
+   "f4": "I trzymaj go za nóżkę, żeby dłoń nie ogrzewała wina."
   }
  },
  "tears": {
@@ -283,8 +396,12 @@
    "chips": [
     "l’alcol evapora",
     "più alcol, più lacrime",
-    "qualità?"
-   ]
+    "qualità?",
+    "Porto",
+    "tanto alcol, tanto zucchero"
+   ],
+   "level": "VINO · LIVELLO 3",
+   "f3": "In un vino liquoroso e dolce, come il Porto, sono fitte e lente."
   },
   "en": {
    "q": [
@@ -299,8 +416,12 @@
    "chips": [
     "alcohol evaporates",
     "more alcohol, more tears",
-    "quality?"
-   ]
+    "quality?",
+    "Port",
+    "lots of alcohol, lots of sugar"
+   ],
+   "level": "WINE · LEVEL 3",
+   "f3": "In a sweet fortified wine, like Port, they are thick and slow."
   },
   "fr": {
    "q": [
@@ -315,8 +436,12 @@
    "chips": [
     "l’alcool s’évapore",
     "plus d’alcool, plus de larmes",
-    "qualité ?"
-   ]
+    "qualité ?",
+    "Porto",
+    "beaucoup d’alcool, beaucoup de sucre"
+   ],
+   "level": "VIN · NIVEAU 3",
+   "f3": "Dans un vin muté et doux, comme le Porto, elles sont épaisses et lentes."
   },
   "es": {
    "q": [
@@ -331,8 +456,12 @@
    "chips": [
     "el alcohol se evapora",
     "más alcohol, más lágrimas",
-    "¿calidad?"
-   ]
+    "¿calidad?",
+    "Oporto",
+    "mucho alcohol, mucho azúcar"
+   ],
+   "level": "VINO · NIVEL 3",
+   "f3": "En un vino fortificado y dulce, como el Oporto, son densas y lentas."
   },
   "es-ar": {
    "q": [
@@ -347,8 +476,12 @@
    "chips": [
     "el alcohol se evapora",
     "más alcohol, más lágrimas",
-    "¿calidad?"
-   ]
+    "¿calidad?",
+    "Oporto",
+    "mucho alcohol, mucho azúcar"
+   ],
+   "level": "VINO · NIVEL 3",
+   "f3": "En un vino fortificado y dulce, como el Oporto, son densas y lentas."
   },
   "de": {
    "q": [
@@ -363,8 +496,12 @@
    "chips": [
     "Alkohol verdunstet",
     "mehr Alkohol, mehr Tränen",
-    "Qualität?"
-   ]
+    "Qualität?",
+    "Portwein",
+    "viel Alkohol, viel Zucker"
+   ],
+   "level": "WEIN · LEVEL 3",
+   "f3": "Bei einem süßen, gespriteten Wein wie Portwein sind sie dicht und langsam."
   },
   "pt-br": {
    "q": [
@@ -379,8 +516,12 @@
    "chips": [
     "o álcool evapora",
     "mais álcool, mais lágrimas",
-    "qualidade?"
-   ]
+    "qualidade?",
+    "Porto",
+    "muito álcool, muito açúcar"
+   ],
+   "level": "VINHO · NÍVEL 3",
+   "f3": "Num vinho fortificado e doce, como o Porto, elas são grossas e lentas."
   },
   "pl": {
    "q": [
@@ -395,8 +536,12 @@
    "chips": [
     "alkohol paruje",
     "więcej alkoholu, więcej łez",
-    "jakość?"
-   ]
+    "jakość?",
+    "Porto",
+    "dużo alkoholu, dużo cukru"
+   ],
+   "level": "WINO · POZIOM 3",
+   "f3": "W słodkim winie wzmacnianym, takim jak porto, są gęste i powolne."
   }
  },
  "lying": {
@@ -415,8 +560,16 @@
     "sughero umido",
     "il sughero si secca",
     "aria",
-    "il vino si ossida"
-   ]
+    "il vino si ossida",
+    "fresco",
+    "buio",
+    "temperatura costante",
+    "tappo a vite",
+    "può stare in piedi"
+   ],
+   "level": "VINO · LIVELLO 2",
+   "f3": "Il posto giusto è fresco, buio, e senza sbalzi di temperatura.",
+   "f4": "E con il tappo a vite? La bottiglia può stare anche in piedi."
   },
   "en": {
    "q": [
@@ -432,8 +585,16 @@
     "moist cork",
     "the cork dries out",
     "air",
-    "the wine oxidises"
-   ]
+    "the wine oxidises",
+    "cool",
+    "dark",
+    "constant temperature",
+    "screw cap",
+    "it can stand"
+   ],
+   "level": "WINE · LEVEL 2",
+   "f3": "The right place is cool, dark, and without changes in temperature.",
+   "f4": "And with a screw cap? The bottle can stand upright."
   },
   "fr": {
    "q": [
@@ -449,8 +610,16 @@
     "liège humide",
     "le liège se dessèche",
     "air",
-    "le vin s’oxyde"
-   ]
+    "le vin s’oxyde",
+    "frais",
+    "sombre",
+    "température constante",
+    "capsule à vis",
+    "elle peut rester debout"
+   ],
+   "level": "VIN · NIVEAU 2",
+   "f3": "Le bon endroit est frais, sombre, et sans variations de température.",
+   "f4": "Et avec une capsule à vis ? La bouteille peut rester debout."
   },
   "es": {
    "q": [
@@ -466,8 +635,16 @@
     "corcho húmedo",
     "el corcho se seca",
     "aire",
-    "el vino se oxida"
-   ]
+    "el vino se oxida",
+    "fresco",
+    "oscuro",
+    "temperatura constante",
+    "tapón de rosca",
+    "puede estar de pie"
+   ],
+   "level": "VINO · NIVEL 2",
+   "f3": "El lugar ideal es fresco, oscuro y sin cambios de temperatura.",
+   "f4": "¿Y con tapón de rosca? La botella puede estar de pie."
   },
   "es-ar": {
    "q": [
@@ -483,8 +660,16 @@
     "corcho húmedo",
     "el corcho se seca",
     "aire",
-    "el vino se oxida"
-   ]
+    "el vino se oxida",
+    "fresco",
+    "oscuro",
+    "temperatura constante",
+    "tapa a rosca",
+    "puede estar parada"
+   ],
+   "level": "VINO · NIVEL 2",
+   "f3": "El lugar ideal es fresco, oscuro y sin cambios de temperatura.",
+   "f4": "¿Y con tapa a rosca? La botella puede estar parada."
   },
   "de": {
    "q": [
@@ -500,8 +685,16 @@
     "feuchter Korken",
     "der Korken trocknet aus",
     "Luft",
-    "der Wein oxidiert"
-   ]
+    "der Wein oxidiert",
+    "kühl",
+    "dunkel",
+    "konstante Temperatur",
+    "Schraubverschluss",
+    "sie darf stehen"
+   ],
+   "level": "WEIN · LEVEL 2",
+   "f3": "Der richtige Ort ist kühl, dunkel und ohne Temperaturschwankungen.",
+   "f4": "Und mit Schraubverschluss? Die Flasche darf auch stehen."
   },
   "pt-br": {
    "q": [
@@ -517,8 +710,16 @@
     "rolha úmida",
     "a rolha resseca",
     "ar",
-    "o vinho oxida"
-   ]
+    "o vinho oxida",
+    "fresco",
+    "escuro",
+    "temperatura constante",
+    "tampa de rosca",
+    "pode ficar em pé"
+   ],
+   "level": "VINHO · NÍVEL 2",
+   "f3": "O lugar certo é fresco, escuro e sem variações de temperatura.",
+   "f4": "E com tampa de rosca? A garrafa pode ficar em pé."
   },
   "pl": {
    "q": [
@@ -534,8 +735,16 @@
     "wilgotny korek",
     "korek wysycha",
     "powietrze",
-    "wino się utlenia"
-   ]
+    "wino się utlenia",
+    "chłodno",
+    "ciemno",
+    "stała temperatura",
+    "zakrętka",
+    "może stać"
+   ],
+   "level": "WINO · POZIOM 2",
+   "f3": "Najlepsze miejsce jest chłodne, ciemne i bez wahań temperatury.",
+   "f4": "A z zakrętką? Butelka może stać."
   }
  },
  "brut": {
@@ -551,8 +760,12 @@
    "f2": "Extra Dry, nonostante il nome, è più dolce: da dodici a diciassette grammi.",
    "chips": [
     "meno di 12 g/l",
-    "12–17 g/l"
-   ]
+    "12–17 g/l",
+    "grammi di zucchero per litro"
+   ],
+   "level": "VINO · LIVELLO 3",
+   "f3": "La scala completa parte dal Brut Nature, il più secco: meno di tre grammi.",
+   "f4": "E arriva al Doux, il più dolce: oltre cinquanta grammi."
   },
   "en": {
    "q": [
@@ -566,8 +779,12 @@
    "f2": "Extra Dry, despite its name, is sweeter: twelve to seventeen grams.",
    "chips": [
     "under 12 g/L",
-    "12–17 g/L"
-   ]
+    "12–17 g/L",
+    "grams of sugar per litre"
+   ],
+   "level": "WINE · LEVEL 3",
+   "f3": "The full scale starts with Brut Nature, the driest: less than three grams.",
+   "f4": "And it ends with Doux, the sweetest: more than fifty grams."
   },
   "fr": {
    "q": [
@@ -581,8 +798,12 @@
    "f2": "L’Extra Dry, malgré son nom, est plus sucré : de douze à dix-sept grammes.",
    "chips": [
     "moins de 12 g/l",
-    "12–17 g/l"
-   ]
+    "12–17 g/l",
+    "grammes de sucre par litre"
+   ],
+   "level": "VIN · NIVEAU 3",
+   "f3": "L’échelle complète commence par le Brut Nature, le plus sec : moins de trois grammes.",
+   "f4": "Et elle finit par le Doux, le plus sucré : plus de cinquante grammes."
   },
   "es": {
    "q": [
@@ -596,8 +817,12 @@
    "f2": "El Extra Dry, a pesar de su nombre, es más dulce: de doce a diecisiete gramos.",
    "chips": [
     "menos de 12 g/l",
-    "12–17 g/l"
-   ]
+    "12–17 g/l",
+    "gramos de azúcar por litro"
+   ],
+   "level": "VINO · NIVEL 3",
+   "f3": "La escala completa empieza en el Brut Nature, el más seco: menos de tres gramos.",
+   "f4": "Y llega hasta el Doux, el más dulce: más de cincuenta gramos."
   },
   "es-ar": {
    "q": [
@@ -611,12 +836,16 @@
    "f2": "El Extra Dry, a pesar del nombre, es más dulce: de doce a diecisiete gramos.",
    "chips": [
     "Europa: menos de 12 g/l",
-    "12–17 g/l"
+    "12–17 g/l",
+    "gramos de azúcar por litro"
    ],
    "say": {
     "hook": "Brut o <sub alias=\"extra drái\">Extra Dry</sub>: ¿cuál es más seco?",
     "f2": "El <sub alias=\"extra drái\">Extra Dry</sub>, a pesar del nombre, es más dulce: de doce a diecisiete gramos."
-   }
+   },
+   "level": "VINO · NIVEL 3",
+   "f3": "La escala europea completa empieza en el Brut Nature, el más seco: menos de tres gramos.",
+   "f4": "Y llega hasta el Doux, el más dulce: más de cincuenta gramos."
   },
   "de": {
    "q": [
@@ -630,8 +859,12 @@
    "f2": "Extra Dry ist, trotz des Namens, süßer: zwölf bis siebzehn Gramm.",
    "chips": [
     "unter 12 g/l",
-    "12–17 g/l"
-   ]
+    "12–17 g/l",
+    "Gramm Zucker pro Liter"
+   ],
+   "level": "WEIN · LEVEL 3",
+   "f3": "Die ganze Skala beginnt mit Brut Nature, dem trockensten: weniger als drei Gramm.",
+   "f4": "Und sie endet mit Doux, dem süßesten: mehr als fünfzig Gramm."
   },
   "pt-br": {
    "q": [
@@ -645,8 +878,12 @@
    "f2": "O Extra Dry, apesar do nome, é mais doce: de doze a dezessete gramas.",
    "chips": [
     "Europa: menos de 12 g/l",
-    "12–17 g/l"
-   ]
+    "12–17 g/l",
+    "gramas de açúcar por litro"
+   ],
+   "level": "VINHO · NÍVEL 3",
+   "f3": "A escala europeia completa começa no Brut Nature, o mais seco: menos de três gramas.",
+   "f4": "E vai até o Doux, o mais doce: mais de cinquenta gramas."
   },
   "pl": {
    "q": [
@@ -660,12 +897,16 @@
    "f2": "Extra Dry, wbrew nazwie, jest słodsze: od dwunastu do siedemnastu gramów.",
    "chips": [
     "poniżej 12 g/l",
-    "12–17 g/l"
+    "12–17 g/l",
+    "gramy cukru na litr"
    ],
    "say": {
     "hook": "Brut czy <sub alias=\"ekstra draj\">Extra Dry</sub>: które jest bardziej wytrawne?",
     "f2": "<sub alias=\"ekstra draj\">Extra Dry</sub>, wbrew nazwie, jest słodsze: od dwunastu do siedemnastu gramów."
-   }
+   },
+   "level": "WINO · POZIOM 3",
+   "f3": "Cała skala zaczyna się od Brut Nature, najbardziej wytrawnego: mniej niż trzy gramy.",
+   "f4": "A kończy na Doux, najsłodszym: ponad pięćdziesiąt gramów."
   }
  },
  "cold": {
@@ -684,8 +925,13 @@
     "6–10 °C",
     "la CO₂ resta nel vino",
     "tanta schiuma",
-    "vino piatto"
-   ]
+    "vino piatto",
+    "bottiglia ben fredda",
+    "gira la bottiglia, non il tappo"
+   ],
+   "level": "VINO · LIVELLO 1",
+   "f3": "Anche per aprirla dev’essere fredda: la pressione è più bassa, ed è più sicura.",
+   "f4": "Poi inclina la bottiglia, tieni fermo il tappo, e gira la bottiglia."
   },
   "en": {
    "q": [
@@ -701,8 +947,13 @@
     "6–10 °C",
     "CO₂ stays in the wine",
     "lots of foam",
-    "flat wine"
-   ]
+    "flat wine",
+    "well-chilled bottle",
+    "turn the bottle, not the cork"
+   ],
+   "level": "WINE · LEVEL 1",
+   "f3": "It must be cold to open it, too: the pressure is lower, so it is safer.",
+   "f4": "Then tilt the bottle, hold the cork still, and turn the bottle."
   },
   "fr": {
    "q": [
@@ -718,8 +969,13 @@
     "6–10 °C",
     "le CO₂ reste dans le vin",
     "beaucoup de mousse",
-    "vin plat"
-   ]
+    "vin plat",
+    "bouteille bien froide",
+    "tournez la bouteille, pas le bouchon"
+   ],
+   "level": "VIN · NIVEAU 1",
+   "f3": "Pour l’ouvrir aussi, il doit être froid : la pression est plus basse, c’est plus sûr.",
+   "f4": "Ensuite, inclinez la bouteille, tenez le bouchon, et tournez la bouteille."
   },
   "es": {
    "q": [
@@ -735,8 +991,13 @@
     "6–10 °C",
     "el CO₂ sigue en el vino",
     "mucha espuma",
-    "vino sin gas"
-   ]
+    "vino sin gas",
+    "botella bien fría",
+    "gira la botella, no el corcho"
+   ],
+   "level": "VINO · NIVEL 1",
+   "f3": "También para abrirlo debe estar frío: la presión es más baja y es más seguro.",
+   "f4": "Después inclina la botella, sujeta el corcho y gira la botella."
   },
   "es-ar": {
    "q": [
@@ -752,8 +1013,13 @@
     "6–10 °C",
     "el CO₂ sigue en el vino",
     "mucha espuma",
-    "vino sin gas"
-   ]
+    "vino sin gas",
+    "botella bien fría",
+    "girá la botella, no el corcho"
+   ],
+   "level": "VINO · NIVEL 1",
+   "f3": "También para abrirlo tiene que estar frío: la presión es más baja y es más seguro.",
+   "f4": "Después incliná la botella, sujetá el corcho y girá la botella."
   },
   "de": {
    "q": [
@@ -769,8 +1035,13 @@
     "6–10 °C",
     "das CO₂ bleibt im Wein",
     "viel Schaum",
-    "schaler Wein"
-   ]
+    "schaler Wein",
+    "gut gekühlte Flasche",
+    "Flasche drehen, nicht den Korken"
+   ],
+   "level": "WEIN · LEVEL 1",
+   "f3": "Auch zum Öffnen muss er kalt sein: Der Druck ist niedriger, und es ist sicherer.",
+   "f4": "Dann die Flasche schräg halten, den Korken festhalten und die Flasche drehen."
   },
   "pt-br": {
    "q": [
@@ -786,8 +1057,13 @@
     "6–10 °C",
     "o CO₂ fica no vinho",
     "muita espuma",
-    "vinho sem gás"
-   ]
+    "vinho sem gás",
+    "garrafa bem gelada",
+    "gire a garrafa, não a rolha"
+   ],
+   "level": "VINHO · NÍVEL 1",
+   "f3": "Para abrir também precisa estar gelado: a pressão é menor, e é mais seguro.",
+   "f4": "Depois incline a garrafa, segure a rolha e gire a garrafa."
   },
   "pl": {
    "q": [
@@ -803,8 +1079,13 @@
     "6–10 °C",
     "CO₂ zostaje w winie",
     "dużo piany",
-    "wino bez bąbelków"
-   ]
+    "wino bez bąbelków",
+    "dobrze schłodzona butelka",
+    "obracaj butelką, nie korkiem"
+   ],
+   "level": "WINO · POZIOM 1",
+   "f3": "Do otwierania też musi być zimne: ciśnienie jest niższe, więc jest bezpieczniej.",
+   "f4": "Potem przechyl butelkę, przytrzymaj korek i obracaj butelką."
   }
  }
 }

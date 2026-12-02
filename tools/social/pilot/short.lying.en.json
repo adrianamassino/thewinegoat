@@ -9,10 +9,17 @@
   "q2": "stored on their side?",
   "key": "For the cork.",
   "split": 0.45,
+  "split4": 0.55,
+  "level": "WINE · LEVEL 2",
   "c1": "moist cork",
   "c2": "the cork dries out",
   "c3": "air",
-  "c4": "the wine oxidises"
+  "c4": "the wine oxidises",
+  "c5": "cool",
+  "c6": "dark",
+  "c7": "constant temperature",
+  "c8": "screw cap",
+  "c9": "it can stand"
  },
  "lines": [
   {
@@ -30,6 +37,14 @@
   {
    "scene": "f2",
    "text": "Standing up, the cork dries out, lets air in, and the wine oxidises."
+  },
+  {
+   "scene": "f3",
+   "text": "The right place is cool, dark, and without changes in temperature."
+  },
+  {
+   "scene": "f4",
+   "text": "And with a screw cap? The bottle can stand upright."
   },
   {
    "scene": "ask",

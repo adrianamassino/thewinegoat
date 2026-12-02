@@ -9,8 +9,11 @@
   "q2": "qual è il più secco?",
   "key": "Il Brut.",
   "split": 0.5,
+  "split4": 0.55,
+  "level": "VINO · LIVELLO 3",
   "c1": "meno di 12 g/l",
-  "c2": "12–17 g/l"
+  "c2": "12–17 g/l",
+  "c3": "grammi di zucchero per litro"
  },
  "lines": [
   {
@@ -28,6 +31,14 @@
   {
    "scene": "f2",
    "text": "Extra Dry, nonostante il nome, è più dolce: da dodici a diciassette grammi."
+  },
+  {
+   "scene": "f3",
+   "text": "La scala completa parte dal Brut Nature, il più secco: meno di tre grammi."
+  },
+  {
+   "scene": "f4",
+   "text": "E arriva al Doux, il più dolce: oltre cinquanta grammi."
   },
   {
    "scene": "ask",

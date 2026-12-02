@@ -9,10 +9,14 @@
   "q2": "served well chilled?",
   "key": "For the bubbles.",
   "split": 0.45,
+  "split4": 0.55,
+  "level": "WINE · LEVEL 1",
   "c1": "6–10 °C",
   "c2": "CO₂ stays in the wine",
   "c3": "lots of foam",
-  "c4": "flat wine"
+  "c4": "flat wine",
+  "c5": "well-chilled bottle",
+  "c6": "turn the bottle, not the cork"
  },
  "lines": [
   {
@@ -30,6 +34,14 @@
   {
    "scene": "f2",
    "text": "If it’s warm, the gas escapes at once: lots of foam, then a flat wine."
+  },
+  {
+   "scene": "f3",
+   "text": "It must be cold to open it, too: the pressure is lower, so it is safer."
+  },
+  {
+   "scene": "f4",
+   "text": "Then tilt the bottle, hold the cork still, and turn the bottle."
   },
   {
    "scene": "ask",
