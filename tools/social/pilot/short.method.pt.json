@@ -1,0 +1,71 @@
+{
+ "id": "short-method",
+ "topic": "short",
+ "lang": "pt",
+ "voice": "pt-PT-RaquelNeural",
+ "labels": {
+  "kind": "method",
+  "q1": "Porque é que o Champagne",
+  "q2": "custa mais do que o Prosecco?",
+  "key": "As bolhas nascem em sítios diferentes.",
+  "split": 0.5,
+  "split4": 0.55,
+  "level": "VINHO · NÍVEL 2",
+  "c1": "vinho tranquilo",
+  "c2": "+ açúcar + leveduras",
+  "c3": "segunda fermentação",
+  "c4": "Prosecco: em cuba fechada",
+  "c5": "poucas semanas",
+  "c6": "fresco e frutado",
+  "c7": "Champagne: em cada garrafa",
+  "c8": "método clássico",
+  "c9": "meses sobre borras",
+  "c10": "pão · brioche",
+  "c11": "remuage",
+  "c12": "dégorgement",
+  "c13": "mais tempo, mais trabalho"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Porque é que o Champagne custa mais do que o Prosecco?"
+  },
+  {
+   "scene": "a",
+   "text": "As bolhas nascem em sítios diferentes."
+  },
+  {
+   "scene": "f1",
+   "text": "Ambos partem de um vinho tranquilo, ao qual se juntam açúcar e leveduras para uma segunda fermentação."
+  },
+  {
+   "scene": "f2",
+   "text": "No Prosecco ela acontece numa grande cuba fechada: poucas semanas, e o vinho fica fresco e frutado."
+  },
+  {
+   "scene": "f3",
+   "text": "No Champagne ela acontece dentro de cada garrafa: é o método clássico."
+  },
+  {
+   "scene": "f4",
+   "text": "Depois o vinho repousa sobre as borras durante pelo menos doze meses: é daí que vêm os aromas de pão e brioche."
+  },
+  {
+   "scene": "f5",
+   "text": "Por fim, cada garrafa é rodada e desgorjada, para retirar as borras. Mais tempo, mais trabalho: preço mais alto."
+  },
+  {
+   "scene": "ask",
+   "text": "Já sabia?"
+  },
+  {
+   "scene": "ask",
+   "text": "Diga-nos nos comentários."
+  },
+  {
+   "scene": "end",
+   "text": "No The Wine Goat treina para o exame WSET, ou descobre o vinho a jogar.",
+   "say": "No <sub alias=\"dâ uáin gout\">The Wine Goat</sub> treina para o exame <sub alias=\"dâbliu ésse i tê\">WSET</sub>, ou descobre o vinho a jogar."
+  }
+ ]
+}

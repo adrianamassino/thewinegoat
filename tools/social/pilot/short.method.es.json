@@ -1,0 +1,71 @@
+{
+ "id": "short-method",
+ "topic": "short",
+ "lang": "es",
+ "voice": "es-ES-XimenaMultilingualNeural",
+ "labels": {
+  "kind": "method",
+  "q1": "¿Por qué el Champagne",
+  "q2": "cuesta más que el Prosecco?",
+  "key": "Las burbujas nacen en lugares distintos.",
+  "split": 0.5,
+  "split4": 0.55,
+  "level": "VINO · NIVEL 2",
+  "c1": "vino tranquilo",
+  "c2": "+ azúcar + levaduras",
+  "c3": "segunda fermentación",
+  "c4": "Prosecco: en depósito",
+  "c5": "pocas semanas",
+  "c6": "fresco y afrutado",
+  "c7": "Champagne: en cada botella",
+  "c8": "método tradicional",
+  "c9": "meses sobre lías",
+  "c10": "pan · brioche",
+  "c11": "removido",
+  "c12": "degüelle",
+  "c13": "más tiempo, más trabajo"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "¿Por qué el Champagne cuesta más que el Prosecco?"
+  },
+  {
+   "scene": "a",
+   "text": "Las burbujas nacen en lugares distintos."
+  },
+  {
+   "scene": "f1",
+   "text": "Los dos parten de un vino tranquilo, al que se añaden azúcar y levaduras para una segunda fermentación."
+  },
+  {
+   "scene": "f2",
+   "text": "En el Prosecco ocurre en un gran depósito cerrado: pocas semanas, y el vino queda fresco y afrutado."
+  },
+  {
+   "scene": "f3",
+   "text": "En el Champagne ocurre dentro de cada botella: es el método tradicional."
+  },
+  {
+   "scene": "f4",
+   "text": "Después el vino reposa sobre sus lías al menos doce meses: de ahí vienen los aromas de pan y brioche."
+  },
+  {
+   "scene": "f5",
+   "text": "Por último, cada botella se remueve y se degüella, para quitar las lías. Más tiempo, más trabajo: precio más alto."
+  },
+  {
+   "scene": "ask",
+   "text": "¿Lo sabías?"
+  },
+  {
+   "scene": "ask",
+   "text": "Escríbelo en los comentarios."
+  },
+  {
+   "scene": "end",
+   "text": "En The Wine Goat entrenas para el examen WSET, o descubres el vino jugando.",
+   "say": "En The Wine Goat entrenas para el examen <sub alias=\"dábliu es i ti\">WSET</sub>, o descubres el vino jugando."
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "id": "short-method",
+ "topic": "short",
+ "lang": "pt-br",
+ "voice": "pt-BR-ThalitaMultilingualNeural",
+ "labels": {
+  "kind": "method",
+  "q1": "Por que o Champagne",
+  "q2": "custa mais que o Prosecco?",
+  "key": "As borbulhas nascem em lugares diferentes.",
+  "split": 0.5,
+  "split4": 0.55,
+  "level": "VINHO · NÍVEL 2",
+  "c1": "vinho tranquilo",
+  "c2": "+ açúcar + leveduras",
+  "c3": "segunda fermentação",
+  "c4": "Prosecco: em tanque",
+  "c5": "poucas semanas",
+  "c6": "fresco e frutado",
+  "c7": "Champagne: em cada garrafa",
+  "c8": "método tradicional",
+  "c9": "meses sobre as leveduras",
+  "c10": "pão · brioche",
+  "c11": "remuage",
+  "c12": "dégorgement",
+  "c13": "mais tempo, mais trabalho"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Por que o Champagne custa mais que o Prosecco?"
+  },
+  {
+   "scene": "a",
+   "text": "As borbulhas nascem em lugares diferentes."
+  },
+  {
+   "scene": "f1",
+   "text": "Os dois partem de um vinho tranquilo, ao qual se adicionam açúcar e leveduras para uma segunda fermentação."
+  },
+  {
+   "scene": "f2",
+   "text": "No Prosecco ela acontece em um grande tanque fechado: poucas semanas, e o vinho fica fresco e frutado."
+  },
+  {
+   "scene": "f3",
+   "text": "No Champagne ela acontece dentro de cada garrafa: é o método tradicional."
+  },
+  {
+   "scene": "f4",
+   "text": "Depois o vinho descansa sobre as leveduras por pelo menos doze meses: é daí que vêm os aromas de pão e brioche."
+  },
+  {
+   "scene": "f5",
+   "text": "Por fim, cada garrafa é girada e passa pelo dégorgement, para retirar as leveduras. Mais tempo, mais trabalho: preço mais alto."
+  },
+  {
+   "scene": "ask",
+   "text": "Você sabia?"
+  },
+  {
+   "scene": "ask",
+   "text": "Conta nos comentários."
+  },
+  {
+   "scene": "end",
+   "text": "No The Wine Goat você treina para a prova do WSET, ou descobre o vinho brincando.",
+   "say": "No The Wine Goat você treina para a prova do <sub alias=\"dâbliu és i ti\">WSET</sub>, ou descobre o vinho brincando."
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "id": "short-method",
+ "topic": "short",
+ "lang": "es-ar",
+ "voice": "es-AR-ElenaNeural",
+ "labels": {
+  "kind": "method",
+  "q1": "¿Por qué el Champagne",
+  "q2": "cuesta más que el Prosecco?",
+  "key": "Las burbujas nacen en lugares distintos.",
+  "split": 0.5,
+  "split4": 0.55,
+  "level": "VINO · NIVEL 2",
+  "c1": "vino tranquilo",
+  "c2": "+ azúcar + levaduras",
+  "c3": "segunda fermentación",
+  "c4": "Prosecco: en tanque",
+  "c5": "pocas semanas",
+  "c6": "fresco y frutado",
+  "c7": "Champagne: en cada botella",
+  "c8": "método tradicional",
+  "c9": "meses sobre lías",
+  "c10": "pan · brioche",
+  "c11": "removido",
+  "c12": "degüelle",
+  "c13": "más tiempo, más trabajo"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "¿Por qué el Champagne cuesta más que el Prosecco?"
+  },
+  {
+   "scene": "a",
+   "text": "Las burbujas nacen en lugares distintos."
+  },
+  {
+   "scene": "f1",
+   "text": "Los dos parten de un vino tranquilo, al que se le agregan azúcar y levaduras para una segunda fermentación."
+  },
+  {
+   "scene": "f2",
+   "text": "En el Prosecco ocurre en un gran tanque cerrado: pocas semanas, y el vino queda fresco y frutado."
+  },
+  {
+   "scene": "f3",
+   "text": "En el Champagne ocurre dentro de cada botella: es el método tradicional."
+  },
+  {
+   "scene": "f4",
+   "text": "Después el vino descansa sobre sus lías al menos doce meses: de ahí vienen los aromas a pan y brioche."
+  },
+  {
+   "scene": "f5",
+   "text": "Por último, cada botella se remueve y se degüella, para sacar las lías. Más tiempo, más trabajo: precio más alto."
+  },
+  {
+   "scene": "ask",
+   "text": "¿Lo sabías?"
+  },
+  {
+   "scene": "ask",
+   "text": "Escribilo en los comentarios."
+  },
+  {
+   "scene": "end",
+   "text": "En The Wine Goat entrenás para el examen WSET, o descubrís el vino jugando.",
+   "say": "En <sub alias=\"de uáin góut\">The Wine Goat</sub> entrenás para el examen <sub alias=\"dábliu es i ti\">WSET</sub>, o descubrís el vino jugando."
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "id": "short-method",
+ "topic": "short",
+ "lang": "fr",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "labels": {
+  "kind": "method",
+  "q1": "Pourquoi le Champagne",
+  "q2": "coûte plus cher que le Prosecco ?",
+  "key": "Les bulles ne naissent pas au même endroit.",
+  "split": 0.5,
+  "split4": 0.55,
+  "level": "VIN · NIVEAU 2",
+  "c1": "vin tranquille",
+  "c2": "+ sucre + levures",
+  "c3": "seconde fermentation",
+  "c4": "Prosecco : en cuve close",
+  "c5": "quelques semaines",
+  "c6": "frais et fruité",
+  "c7": "Champagne : dans chaque bouteille",
+  "c8": "méthode traditionnelle",
+  "c9": "mois sur lies",
+  "c10": "pain · brioche",
+  "c11": "remuage",
+  "c12": "dégorgement",
+  "c13": "plus de temps, plus de travail"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Pourquoi le Champagne coûte plus cher que le Prosecco ?"
+  },
+  {
+   "scene": "a",
+   "text": "Les bulles ne naissent pas au même endroit."
+  },
+  {
+   "scene": "f1",
+   "text": "Les deux partent d’un vin tranquille, auquel on ajoute du sucre et des levures pour une seconde fermentation."
+  },
+  {
+   "scene": "f2",
+   "text": "Pour le Prosecco, elle se fait dans une grande cuve close : quelques semaines, et le vin reste frais et fruité."
+  },
+  {
+   "scene": "f3",
+   "text": "Pour le Champagne, elle se fait dans chaque bouteille : c’est la méthode traditionnelle."
+  },
+  {
+   "scene": "f4",
+   "text": "Ensuite le vin repose sur ses lies pendant au moins douze mois : c’est de là que viennent les arômes de pain et de brioche."
+  },
+  {
+   "scene": "f5",
+   "text": "Enfin chaque bouteille est remuée puis dégorgée, pour retirer les lies. Plus de temps, plus de travail : un prix plus élevé."
+  },
+  {
+   "scene": "ask",
+   "text": "Le saviez-vous ?"
+  },
+  {
+   "scene": "ask",
+   "text": "Dites-le en commentaire."
+  },
+  {
+   "scene": "end",
+   "text": "Sur The Wine Goat, vous vous entraînez pour l’examen WSET, ou vous découvrez le vin en jouant.",
+   "say": "Sur The Wine Goat, vous vous entraînez pour l’examen <sub alias=\"dabeulyou esse i ti\">WSET</sub>, ou vous découvrez le vin en jouant."
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "id": "short-method",
+ "topic": "short",
+ "lang": "nl",
+ "voice": "nl-NL-FennaNeural",
+ "labels": {
+  "kind": "method",
+  "q1": "Waarom is champagne",
+  "q2": "duurder dan prosecco?",
+  "key": "De bubbels ontstaan op verschillende plekken.",
+  "split": 0.5,
+  "split4": 0.55,
+  "level": "WIJN · NIVEAU 2",
+  "c1": "stille wijn",
+  "c2": "+ suiker + gist",
+  "c3": "tweede gisting",
+  "c4": "prosecco: in een tank",
+  "c5": "een paar weken",
+  "c6": "fris en fruitig",
+  "c7": "champagne: in elke fles",
+  "c8": "traditionele methode",
+  "c9": "maanden op de gist",
+  "c10": "brood · brioche",
+  "c11": "remuage",
+  "c12": "dégorgement",
+  "c13": "meer tijd, meer werk"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Waarom is champagne duurder dan prosecco?"
+  },
+  {
+   "scene": "a",
+   "text": "De bubbels ontstaan op verschillende plekken."
+  },
+  {
+   "scene": "f1",
+   "text": "Beide beginnen als stille wijn, waaraan suiker en gist worden toegevoegd voor een tweede gisting."
+  },
+  {
+   "scene": "f2",
+   "text": "Bij prosecco gebeurt dat in een grote gesloten tank: een paar weken, en de wijn blijft fris en fruitig."
+  },
+  {
+   "scene": "f3",
+   "text": "Bij champagne gebeurt dat in elke fles apart: dat is de traditionele methode."
+  },
+  {
+   "scene": "f4",
+   "text": "Daarna rust de wijn minstens twaalf maanden op de gistresten: daar komen de aroma’s van brood en brioche vandaan."
+  },
+  {
+   "scene": "f5",
+   "text": "Tot slot wordt elke fles gedraaid en ontdaan van de gist. Meer tijd, meer werk: een hogere prijs."
+  },
+  {
+   "scene": "ask",
+   "text": "Wist je dat?"
+  },
+  {
+   "scene": "ask",
+   "text": "Laat het weten in de reacties."
+  },
+  {
+   "scene": "end",
+   "text": "Bij The Wine Goat train je voor het WSET-examen, of ontdek je wijn al spelend.",
+   "say": "Bij <sub alias=\"de wajn goot\">The Wine Goat</sub> train je voor het <sub alias=\"dubbeljoe es ie tie\">WSET</sub>-examen, of ontdek je wijn al spelend."
+  }
+ ]
+}

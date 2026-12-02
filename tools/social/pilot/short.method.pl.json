@@ -1,0 +1,71 @@
+{
+ "id": "short-method",
+ "topic": "short",
+ "lang": "pl",
+ "voice": "pl-PL-ZofiaNeural",
+ "labels": {
+  "kind": "method",
+  "q1": "Dlaczego szampan",
+  "q2": "kosztuje więcej niż prosecco?",
+  "key": "Bąbelki powstają w różnych miejscach.",
+  "split": 0.5,
+  "split4": 0.55,
+  "level": "WINO · POZIOM 2",
+  "c1": "wino spokojne",
+  "c2": "+ cukier + drożdże",
+  "c3": "druga fermentacja",
+  "c4": "prosecco: w zbiorniku",
+  "c5": "kilka tygodni",
+  "c6": "świeże i owocowe",
+  "c7": "szampan: w każdej butelce",
+  "c8": "metoda tradycyjna",
+  "c9": "miesięcy na osadzie",
+  "c10": "chleb · brioszka",
+  "c11": "remuage",
+  "c12": "dégorgement",
+  "c13": "więcej czasu, więcej pracy"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Dlaczego szampan kosztuje więcej niż prosecco?"
+  },
+  {
+   "scene": "a",
+   "text": "Bąbelki powstają w różnych miejscach."
+  },
+  {
+   "scene": "f1",
+   "text": "Oba zaczynają jako wino spokojne, do którego dodaje się cukier i drożdże, by wywołać drugą fermentację."
+  },
+  {
+   "scene": "f2",
+   "text": "W prosecco zachodzi ona w dużym zamkniętym zbiorniku: kilka tygodni, a wino pozostaje świeże i owocowe."
+  },
+  {
+   "scene": "f3",
+   "text": "W szampanie zachodzi ona w każdej butelce z osobna: to metoda tradycyjna."
+  },
+  {
+   "scene": "f4",
+   "text": "Potem wino leżakuje na osadzie drożdżowym co najmniej dwanaście miesięcy: stąd biorą się aromaty chleba i brioszki."
+  },
+  {
+   "scene": "f5",
+   "text": "Na koniec każdą butelkę obraca się i usuwa z niej osad. Więcej czasu, więcej pracy: wyższa cena."
+  },
+  {
+   "scene": "ask",
+   "text": "Wiedzieliście?"
+  },
+  {
+   "scene": "ask",
+   "text": "Napiszcie w komentarzach."
+  },
+  {
+   "scene": "end",
+   "text": "W The Wine Goat przygotujesz się do egzaminu WSET albo poznasz wino przez zabawę.",
+   "say": "W <sub alias=\"de łajn gołt\">The Wine Goat</sub> przygotujesz się do egzaminu <sub alias=\"dablju es i ti\">WSET</sub> albo poznasz wino przez zabawę."
+  }
+ ]
+}

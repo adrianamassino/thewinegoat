@@ -1,0 +1,71 @@
+{
+ "id": "short-method",
+ "topic": "short",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "labels": {
+  "kind": "method",
+  "q1": "Perché lo Champagne",
+  "q2": "costa più del Prosecco?",
+  "key": "Le bollicine nascono in posti diversi.",
+  "split": 0.5,
+  "split4": 0.55,
+  "level": "VINO · LIVELLO 2",
+  "c1": "vino fermo",
+  "c2": "+ zucchero + lieviti",
+  "c3": "seconda fermentazione",
+  "c4": "Prosecco: in autoclave",
+  "c5": "poche settimane",
+  "c6": "fresco e fruttato",
+  "c7": "Champagne: in ogni bottiglia",
+  "c8": "metodo classico",
+  "c9": "mesi sui lieviti",
+  "c10": "pane · brioche",
+  "c11": "remuage",
+  "c12": "sboccatura",
+  "c13": "più tempo, più lavoro"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Perché lo Champagne costa più del Prosecco?"
+  },
+  {
+   "scene": "a",
+   "text": "Le bollicine nascono in posti diversi."
+  },
+  {
+   "scene": "f1",
+   "text": "Tutti e due partono da un vino fermo, a cui si aggiungono zucchero e lieviti per una seconda fermentazione."
+  },
+  {
+   "scene": "f2",
+   "text": "Nel Prosecco avviene in una grande autoclave: poche settimane, e il vino resta fresco e fruttato."
+  },
+  {
+   "scene": "f3",
+   "text": "Nello Champagne avviene dentro ogni singola bottiglia: è il metodo classico."
+  },
+  {
+   "scene": "f4",
+   "text": "Poi il vino riposa sui lieviti per almeno dodici mesi: da lì arrivano i profumi di pane e brioche."
+  },
+  {
+   "scene": "f5",
+   "text": "Infine ogni bottiglia viene ruotata e sboccata, per togliere i lieviti. Più tempo, più lavoro: prezzo più alto."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "ask",
+   "text": "Scrivilo nei commenti."
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

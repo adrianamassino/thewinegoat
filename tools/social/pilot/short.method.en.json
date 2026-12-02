@@ -1,0 +1,70 @@
+{
+ "id": "short-method",
+ "topic": "short",
+ "lang": "en",
+ "voice": "bf_emma",
+ "labels": {
+  "kind": "method",
+  "q1": "Why does Champagne",
+  "q2": "cost more than Prosecco?",
+  "key": "The bubbles are born in different places.",
+  "split": 0.5,
+  "split4": 0.55,
+  "level": "WINE · LEVEL 2",
+  "c1": "still wine",
+  "c2": "+ sugar + yeast",
+  "c3": "second fermentation",
+  "c4": "Prosecco: in a tank",
+  "c5": "a few weeks",
+  "c6": "fresh and fruity",
+  "c7": "Champagne: in every bottle",
+  "c8": "traditional method",
+  "c9": "months on the yeast",
+  "c10": "bread · brioche",
+  "c11": "riddling",
+  "c12": "disgorgement",
+  "c13": "more time, more work"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Why does Champagne cost more than Prosecco?"
+  },
+  {
+   "scene": "a",
+   "text": "The bubbles are born in different places."
+  },
+  {
+   "scene": "f1",
+   "text": "Both start as a still wine, with sugar and yeast added for a second fermentation."
+  },
+  {
+   "scene": "f2",
+   "text": "For Prosecco it happens in a large sealed tank: a few weeks, and the wine stays fresh and fruity."
+  },
+  {
+   "scene": "f3",
+   "text": "For Champagne it happens inside every single bottle: that is the traditional method."
+  },
+  {
+   "scene": "f4",
+   "text": "Then the wine rests on its yeast for at least twelve months: that is where the bread and brioche aromas come from."
+  },
+  {
+   "scene": "f5",
+   "text": "Finally every bottle is riddled and disgorged, to remove the yeast. More time, more work: a higher price."
+  },
+  {
+   "scene": "ask",
+   "text": "Did you know?"
+  },
+  {
+   "scene": "ask",
+   "text": "Tell us in the comments."
+  },
+  {
+   "scene": "end",
+   "text": "On The Wine Goat you can train for your WSET exam, or simply learn about wine by playing."
+  }
+ ]
+}

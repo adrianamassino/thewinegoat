@@ -1,0 +1,73 @@
+{
+ "id": "short-method",
+ "topic": "short",
+ "lang": "tr",
+ "voice": "tr-TR-EmelNeural",
+ "labels": {
+  "kind": "method",
+  "q1": "Şampanya neden",
+  "q2": "Prosecco’dan pahalı?",
+  "key": "Kabarcıklar farklı yerlerde doğar.",
+  "split": 0.5,
+  "split4": 0.55,
+  "level": "ŞARAP · SEVİYE 2",
+  "c1": "sakin şarap",
+  "c2": "+ şeker + maya",
+  "c3": "ikinci fermantasyon",
+  "c4": "Prosecco: tankta",
+  "c5": "birkaç hafta",
+  "c6": "taze ve meyvemsi",
+  "c7": "Şampanya: her şişede",
+  "c8": "geleneksel yöntem",
+  "c9": "ay maya üzerinde",
+  "c10": "ekmek · çörek",
+  "c11": "remuage",
+  "c12": "dégorgement",
+  "c13": "daha çok zaman, daha çok emek"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Şampanya neden Prosecco’dan pahalı?",
+   "say": "Şampanya neden <sub alias=\"proseko\">Prosecco</sub>’dan pahalı?"
+  },
+  {
+   "scene": "a",
+   "text": "Kabarcıklar farklı yerlerde doğar."
+  },
+  {
+   "scene": "f1",
+   "text": "İkisi de sakin bir şarapla başlar; ikinci bir fermantasyon için şeker ve maya eklenir."
+  },
+  {
+   "scene": "f2",
+   "text": "Prosecco’da bu, büyük kapalı bir tankta olur: birkaç hafta sürer ve şarap taze ve meyvemsi kalır.",
+   "say": "<sub alias=\"proseko\">Prosecco</sub>’da bu, büyük kapalı bir tankta olur: birkaç hafta sürer ve şarap taze ve meyvemsi kalır."
+  },
+  {
+   "scene": "f3",
+   "text": "Şampanyada ise her bir şişenin içinde olur: buna geleneksel yöntem denir."
+  },
+  {
+   "scene": "f4",
+   "text": "Sonra şarap en az on iki ay mayasının üzerinde dinlenir: ekmek ve tereyağlı çörek aromaları buradan gelir."
+  },
+  {
+   "scene": "f5",
+   "text": "Son olarak her şişe çevrilir ve mayası alınır. Daha çok zaman, daha çok emek: daha yüksek fiyat."
+  },
+  {
+   "scene": "ask",
+   "text": "Bunu biliyor muydun?"
+  },
+  {
+   "scene": "ask",
+   "text": "Yorumlara yaz."
+  },
+  {
+   "scene": "end",
+   "text": "The Wine Goat’ta WSET sınavına hazırlanır ya da şarabı oynayarak keşfedersin.",
+   "say": "<sub alias=\"dı vayn got’ta\">The Wine Goat’ta</sub> <sub alias=\"dabılyu es i ti\">WSET</sub> sınavına hazırlanır ya da şarabı oynayarak keşfedersin."
+  }
+ ]
+}

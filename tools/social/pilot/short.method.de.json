@@ -1,0 +1,71 @@
+{
+ "id": "short-method",
+ "topic": "short",
+ "lang": "de",
+ "voice": "de-DE-SeraphinaMultilingualNeural",
+ "labels": {
+  "kind": "method",
+  "q1": "Warum kostet Champagner",
+  "q2": "mehr als Prosecco?",
+  "key": "Die Bläschen entstehen an verschiedenen Orten.",
+  "split": 0.5,
+  "split4": 0.55,
+  "level": "WEIN · LEVEL 2",
+  "c1": "Stillwein",
+  "c2": "+ Zucker + Hefe",
+  "c3": "zweite Gärung",
+  "c4": "Prosecco: im Tank",
+  "c5": "wenige Wochen",
+  "c6": "frisch und fruchtig",
+  "c7": "Champagner: in jeder Flasche",
+  "c8": "traditionelle Flaschengärung",
+  "c9": "Monate auf der Hefe",
+  "c10": "Brot · Brioche",
+  "c11": "Rütteln",
+  "c12": "Degorgieren",
+  "c13": "mehr Zeit, mehr Arbeit"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Warum kostet Champagner mehr als Prosecco?"
+  },
+  {
+   "scene": "a",
+   "text": "Die Bläschen entstehen an verschiedenen Orten."
+  },
+  {
+   "scene": "f1",
+   "text": "Beide beginnen als Stillwein, dem Zucker und Hefe für eine zweite Gärung zugesetzt werden."
+  },
+  {
+   "scene": "f2",
+   "text": "Beim Prosecco findet sie in einem großen Drucktank statt: wenige Wochen, und der Wein bleibt frisch und fruchtig."
+  },
+  {
+   "scene": "f3",
+   "text": "Beim Champagner findet sie in jeder einzelnen Flasche statt: Das ist die traditionelle Flaschengärung."
+  },
+  {
+   "scene": "f4",
+   "text": "Dann ruht der Wein mindestens zwölf Monate auf der Hefe: Daher kommen die Aromen von Brot und Brioche."
+  },
+  {
+   "scene": "f5",
+   "text": "Zum Schluss wird jede Flasche gerüttelt und degorgiert, um die Hefe zu entfernen. Mehr Zeit, mehr Arbeit: ein höherer Preis."
+  },
+  {
+   "scene": "ask",
+   "text": "Hast du das gewusst?"
+  },
+  {
+   "scene": "ask",
+   "text": "Schreib es in die Kommentare."
+  },
+  {
+   "scene": "end",
+   "text": "Bei The Wine Goat trainierst du für die WSET-Prüfung oder entdeckst Wein ganz spielerisch.",
+   "say": "Bei The Wine Goat trainierst du für die <sub alias=\"dabbelju es i ti\">WSET</sub>-Prüfung oder entdeckst Wein ganz spielerisch."
+  }
+ ]
+}

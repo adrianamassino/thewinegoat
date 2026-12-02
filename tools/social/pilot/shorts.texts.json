@@ -1757,7 +1757,8 @@
   "pt": {
    "Extra Dry": "extra drai",
    "Brut Nature": "brute natur",
-   "Doux": "du"
+   "Doux": "du",
+   "dégorgement": "degorjemã"
   },
   "nl": {
    "Brut Nature": "bruut natuur",
@@ -1767,19 +1768,413 @@
    "Extra Dry": "ekstra dray",
    "Brut Nature": "brüt natür",
    "Doux": "du",
-   "Champagne": "şampanya"
+   "Champagne": "şampanya",
+   "Prosecco": "proseko"
   },
   "el": {
    "Extra Dry": "έξτρα ντράι",
    "Brut Nature": "μπρουτ νατύρ",
    "Brut": "μπρουτ",
-   "Doux": "ντου"
+   "Doux": "ντου",
+   "Prosecco": "προσέκο"
   },
   "ru": {
    "Extra Dry": "экстра драй",
    "Brut Nature": "брют натюр",
    "Brut": "брют",
    "Doux": "ду"
+  }
+ },
+ "method": {
+  "it": {
+   "q": [
+    "Perché lo Champagne",
+    "costa più del Prosecco?"
+   ],
+   "key": "Le bollicine nascono in posti diversi.",
+   "hook": "Perché lo Champagne costa più del Prosecco?",
+   "a": "Le bollicine nascono in posti diversi.",
+   "f1": "Tutti e due partono da un vino fermo, a cui si aggiungono zucchero e lieviti per una seconda fermentazione.",
+   "f2": "Nel Prosecco avviene in una grande autoclave: poche settimane, e il vino resta fresco e fruttato.",
+   "f3": "Nello Champagne avviene dentro ogni singola bottiglia: è il metodo classico.",
+   "f4": "Poi il vino riposa sui lieviti per almeno dodici mesi: da lì arrivano i profumi di pane e brioche.",
+   "f5": "Infine ogni bottiglia viene ruotata e sboccata, per togliere i lieviti. Più tempo, più lavoro: prezzo più alto.",
+   "chips": [
+    "vino fermo",
+    "+ zucchero + lieviti",
+    "seconda fermentazione",
+    "Prosecco: in autoclave",
+    "poche settimane",
+    "fresco e fruttato",
+    "Champagne: in ogni bottiglia",
+    "metodo classico",
+    "mesi sui lieviti",
+    "pane · brioche",
+    "remuage",
+    "sboccatura",
+    "più tempo, più lavoro"
+   ],
+   "level": "VINO · LIVELLO 2"
+  },
+  "en": {
+   "q": [
+    "Why does Champagne",
+    "cost more than Prosecco?"
+   ],
+   "key": "The bubbles are born in different places.",
+   "hook": "Why does Champagne cost more than Prosecco?",
+   "a": "The bubbles are born in different places.",
+   "f1": "Both start as a still wine, with sugar and yeast added for a second fermentation.",
+   "f2": "For Prosecco it happens in a large sealed tank: a few weeks, and the wine stays fresh and fruity.",
+   "f3": "For Champagne it happens inside every single bottle: that is the traditional method.",
+   "f4": "Then the wine rests on its yeast for at least twelve months: that is where the bread and brioche aromas come from.",
+   "f5": "Finally every bottle is riddled and disgorged, to remove the yeast. More time, more work: a higher price.",
+   "chips": [
+    "still wine",
+    "+ sugar + yeast",
+    "second fermentation",
+    "Prosecco: in a tank",
+    "a few weeks",
+    "fresh and fruity",
+    "Champagne: in every bottle",
+    "traditional method",
+    "months on the yeast",
+    "bread · brioche",
+    "riddling",
+    "disgorgement",
+    "more time, more work"
+   ],
+   "level": "WINE · LEVEL 2"
+  },
+  "fr": {
+   "q": [
+    "Pourquoi le Champagne",
+    "coûte plus cher que le Prosecco ?"
+   ],
+   "key": "Les bulles ne naissent pas au même endroit.",
+   "hook": "Pourquoi le Champagne coûte plus cher que le Prosecco ?",
+   "a": "Les bulles ne naissent pas au même endroit.",
+   "f1": "Les deux partent d’un vin tranquille, auquel on ajoute du sucre et des levures pour une seconde fermentation.",
+   "f2": "Pour le Prosecco, elle se fait dans une grande cuve close : quelques semaines, et le vin reste frais et fruité.",
+   "f3": "Pour le Champagne, elle se fait dans chaque bouteille : c’est la méthode traditionnelle.",
+   "f4": "Ensuite le vin repose sur ses lies pendant au moins douze mois : c’est de là que viennent les arômes de pain et de brioche.",
+   "f5": "Enfin chaque bouteille est remuée puis dégorgée, pour retirer les lies. Plus de temps, plus de travail : un prix plus élevé.",
+   "chips": [
+    "vin tranquille",
+    "+ sucre + levures",
+    "seconde fermentation",
+    "Prosecco : en cuve close",
+    "quelques semaines",
+    "frais et fruité",
+    "Champagne : dans chaque bouteille",
+    "méthode traditionnelle",
+    "mois sur lies",
+    "pain · brioche",
+    "remuage",
+    "dégorgement",
+    "plus de temps, plus de travail"
+   ],
+   "level": "VIN · NIVEAU 2"
+  },
+  "es": {
+   "q": [
+    "¿Por qué el Champagne",
+    "cuesta más que el Prosecco?"
+   ],
+   "key": "Las burbujas nacen en lugares distintos.",
+   "hook": "¿Por qué el Champagne cuesta más que el Prosecco?",
+   "a": "Las burbujas nacen en lugares distintos.",
+   "f1": "Los dos parten de un vino tranquilo, al que se añaden azúcar y levaduras para una segunda fermentación.",
+   "f2": "En el Prosecco ocurre en un gran depósito cerrado: pocas semanas, y el vino queda fresco y afrutado.",
+   "f3": "En el Champagne ocurre dentro de cada botella: es el método tradicional.",
+   "f4": "Después el vino reposa sobre sus lías al menos doce meses: de ahí vienen los aromas de pan y brioche.",
+   "f5": "Por último, cada botella se remueve y se degüella, para quitar las lías. Más tiempo, más trabajo: precio más alto.",
+   "chips": [
+    "vino tranquilo",
+    "+ azúcar + levaduras",
+    "segunda fermentación",
+    "Prosecco: en depósito",
+    "pocas semanas",
+    "fresco y afrutado",
+    "Champagne: en cada botella",
+    "método tradicional",
+    "meses sobre lías",
+    "pan · brioche",
+    "removido",
+    "degüelle",
+    "más tiempo, más trabajo"
+   ],
+   "level": "VINO · NIVEL 2"
+  },
+  "es-ar": {
+   "q": [
+    "¿Por qué el Champagne",
+    "cuesta más que el Prosecco?"
+   ],
+   "key": "Las burbujas nacen en lugares distintos.",
+   "hook": "¿Por qué el Champagne cuesta más que el Prosecco?",
+   "a": "Las burbujas nacen en lugares distintos.",
+   "f1": "Los dos parten de un vino tranquilo, al que se le agregan azúcar y levaduras para una segunda fermentación.",
+   "f2": "En el Prosecco ocurre en un gran tanque cerrado: pocas semanas, y el vino queda fresco y frutado.",
+   "f3": "En el Champagne ocurre dentro de cada botella: es el método tradicional.",
+   "f4": "Después el vino descansa sobre sus lías al menos doce meses: de ahí vienen los aromas a pan y brioche.",
+   "f5": "Por último, cada botella se remueve y se degüella, para sacar las lías. Más tiempo, más trabajo: precio más alto.",
+   "chips": [
+    "vino tranquilo",
+    "+ azúcar + levaduras",
+    "segunda fermentación",
+    "Prosecco: en tanque",
+    "pocas semanas",
+    "fresco y frutado",
+    "Champagne: en cada botella",
+    "método tradicional",
+    "meses sobre lías",
+    "pan · brioche",
+    "removido",
+    "degüelle",
+    "más tiempo, más trabajo"
+   ],
+   "level": "VINO · NIVEL 2"
+  },
+  "de": {
+   "q": [
+    "Warum kostet Champagner",
+    "mehr als Prosecco?"
+   ],
+   "key": "Die Bläschen entstehen an verschiedenen Orten.",
+   "hook": "Warum kostet Champagner mehr als Prosecco?",
+   "a": "Die Bläschen entstehen an verschiedenen Orten.",
+   "f1": "Beide beginnen als Stillwein, dem Zucker und Hefe für eine zweite Gärung zugesetzt werden.",
+   "f2": "Beim Prosecco findet sie in einem großen Drucktank statt: wenige Wochen, und der Wein bleibt frisch und fruchtig.",
+   "f3": "Beim Champagner findet sie in jeder einzelnen Flasche statt: Das ist die traditionelle Flaschengärung.",
+   "f4": "Dann ruht der Wein mindestens zwölf Monate auf der Hefe: Daher kommen die Aromen von Brot und Brioche.",
+   "f5": "Zum Schluss wird jede Flasche gerüttelt und degorgiert, um die Hefe zu entfernen. Mehr Zeit, mehr Arbeit: ein höherer Preis.",
+   "chips": [
+    "Stillwein",
+    "+ Zucker + Hefe",
+    "zweite Gärung",
+    "Prosecco: im Tank",
+    "wenige Wochen",
+    "frisch und fruchtig",
+    "Champagner: in jeder Flasche",
+    "traditionelle Flaschengärung",
+    "Monate auf der Hefe",
+    "Brot · Brioche",
+    "Rütteln",
+    "Degorgieren",
+    "mehr Zeit, mehr Arbeit"
+   ],
+   "level": "WEIN · LEVEL 2"
+  },
+  "pt-br": {
+   "q": [
+    "Por que o Champagne",
+    "custa mais que o Prosecco?"
+   ],
+   "key": "As borbulhas nascem em lugares diferentes.",
+   "hook": "Por que o Champagne custa mais que o Prosecco?",
+   "a": "As borbulhas nascem em lugares diferentes.",
+   "f1": "Os dois partem de um vinho tranquilo, ao qual se adicionam açúcar e leveduras para uma segunda fermentação.",
+   "f2": "No Prosecco ela acontece em um grande tanque fechado: poucas semanas, e o vinho fica fresco e frutado.",
+   "f3": "No Champagne ela acontece dentro de cada garrafa: é o método tradicional.",
+   "f4": "Depois o vinho descansa sobre as leveduras por pelo menos doze meses: é daí que vêm os aromas de pão e brioche.",
+   "f5": "Por fim, cada garrafa é girada e passa pelo dégorgement, para retirar as leveduras. Mais tempo, mais trabalho: preço mais alto.",
+   "chips": [
+    "vinho tranquilo",
+    "+ açúcar + leveduras",
+    "segunda fermentação",
+    "Prosecco: em tanque",
+    "poucas semanas",
+    "fresco e frutado",
+    "Champagne: em cada garrafa",
+    "método tradicional",
+    "meses sobre as leveduras",
+    "pão · brioche",
+    "remuage",
+    "dégorgement",
+    "mais tempo, mais trabalho"
+   ],
+   "level": "VINHO · NÍVEL 2"
+  },
+  "pl": {
+   "q": [
+    "Dlaczego szampan",
+    "kosztuje więcej niż prosecco?"
+   ],
+   "key": "Bąbelki powstają w różnych miejscach.",
+   "hook": "Dlaczego szampan kosztuje więcej niż prosecco?",
+   "a": "Bąbelki powstają w różnych miejscach.",
+   "f1": "Oba zaczynają jako wino spokojne, do którego dodaje się cukier i drożdże, by wywołać drugą fermentację.",
+   "f2": "W prosecco zachodzi ona w dużym zamkniętym zbiorniku: kilka tygodni, a wino pozostaje świeże i owocowe.",
+   "f3": "W szampanie zachodzi ona w każdej butelce z osobna: to metoda tradycyjna.",
+   "f4": "Potem wino leżakuje na osadzie drożdżowym co najmniej dwanaście miesięcy: stąd biorą się aromaty chleba i brioszki.",
+   "f5": "Na koniec każdą butelkę obraca się i usuwa z niej osad. Więcej czasu, więcej pracy: wyższa cena.",
+   "chips": [
+    "wino spokojne",
+    "+ cukier + drożdże",
+    "druga fermentacja",
+    "prosecco: w zbiorniku",
+    "kilka tygodni",
+    "świeże i owocowe",
+    "szampan: w każdej butelce",
+    "metoda tradycyjna",
+    "miesięcy na osadzie",
+    "chleb · brioszka",
+    "remuage",
+    "dégorgement",
+    "więcej czasu, więcej pracy"
+   ],
+   "level": "WINO · POZIOM 2"
+  },
+  "pt": {
+   "q": [
+    "Porque é que o Champagne",
+    "custa mais do que o Prosecco?"
+   ],
+   "key": "As bolhas nascem em sítios diferentes.",
+   "hook": "Porque é que o Champagne custa mais do que o Prosecco?",
+   "a": "As bolhas nascem em sítios diferentes.",
+   "f1": "Ambos partem de um vinho tranquilo, ao qual se juntam açúcar e leveduras para uma segunda fermentação.",
+   "f2": "No Prosecco ela acontece numa grande cuba fechada: poucas semanas, e o vinho fica fresco e frutado.",
+   "f3": "No Champagne ela acontece dentro de cada garrafa: é o método clássico.",
+   "f4": "Depois o vinho repousa sobre as borras durante pelo menos doze meses: é daí que vêm os aromas de pão e brioche.",
+   "f5": "Por fim, cada garrafa é rodada e desgorjada, para retirar as borras. Mais tempo, mais trabalho: preço mais alto.",
+   "chips": [
+    "vinho tranquilo",
+    "+ açúcar + leveduras",
+    "segunda fermentação",
+    "Prosecco: em cuba fechada",
+    "poucas semanas",
+    "fresco e frutado",
+    "Champagne: em cada garrafa",
+    "método clássico",
+    "meses sobre borras",
+    "pão · brioche",
+    "remuage",
+    "dégorgement",
+    "mais tempo, mais trabalho"
+   ],
+   "level": "VINHO · NÍVEL 2"
+  },
+  "nl": {
+   "q": [
+    "Waarom is champagne",
+    "duurder dan prosecco?"
+   ],
+   "key": "De bubbels ontstaan op verschillende plekken.",
+   "hook": "Waarom is champagne duurder dan prosecco?",
+   "a": "De bubbels ontstaan op verschillende plekken.",
+   "f1": "Beide beginnen als stille wijn, waaraan suiker en gist worden toegevoegd voor een tweede gisting.",
+   "f2": "Bij prosecco gebeurt dat in een grote gesloten tank: een paar weken, en de wijn blijft fris en fruitig.",
+   "f3": "Bij champagne gebeurt dat in elke fles apart: dat is de traditionele methode.",
+   "f4": "Daarna rust de wijn minstens twaalf maanden op de gistresten: daar komen de aroma’s van brood en brioche vandaan.",
+   "f5": "Tot slot wordt elke fles gedraaid en ontdaan van de gist. Meer tijd, meer werk: een hogere prijs.",
+   "chips": [
+    "stille wijn",
+    "+ suiker + gist",
+    "tweede gisting",
+    "prosecco: in een tank",
+    "een paar weken",
+    "fris en fruitig",
+    "champagne: in elke fles",
+    "traditionele methode",
+    "maanden op de gist",
+    "brood · brioche",
+    "remuage",
+    "dégorgement",
+    "meer tijd, meer werk"
+   ],
+   "level": "WIJN · NIVEAU 2"
+  },
+  "tr": {
+   "q": [
+    "Şampanya neden",
+    "Prosecco’dan pahalı?"
+   ],
+   "key": "Kabarcıklar farklı yerlerde doğar.",
+   "hook": "Şampanya neden Prosecco’dan pahalı?",
+   "a": "Kabarcıklar farklı yerlerde doğar.",
+   "f1": "İkisi de sakin bir şarapla başlar; ikinci bir fermantasyon için şeker ve maya eklenir.",
+   "f2": "Prosecco’da bu, büyük kapalı bir tankta olur: birkaç hafta sürer ve şarap taze ve meyvemsi kalır.",
+   "f3": "Şampanyada ise her bir şişenin içinde olur: buna geleneksel yöntem denir.",
+   "f4": "Sonra şarap en az on iki ay mayasının üzerinde dinlenir: ekmek ve tereyağlı çörek aromaları buradan gelir.",
+   "f5": "Son olarak her şişe çevrilir ve mayası alınır. Daha çok zaman, daha çok emek: daha yüksek fiyat.",
+   "chips": [
+    "sakin şarap",
+    "+ şeker + maya",
+    "ikinci fermantasyon",
+    "Prosecco: tankta",
+    "birkaç hafta",
+    "taze ve meyvemsi",
+    "Şampanya: her şişede",
+    "geleneksel yöntem",
+    "ay maya üzerinde",
+    "ekmek · çörek",
+    "remuage",
+    "dégorgement",
+    "daha çok zaman, daha çok emek"
+   ],
+   "level": "ŞARAP · SEVİYE 2"
+  },
+  "el": {
+   "q": [
+    "Γιατί η σαμπάνια",
+    "κοστίζει περισσότερο από το Prosecco;"
+   ],
+   "key": "Οι φυσαλίδες γεννιούνται σε διαφορετικά μέρη.",
+   "hook": "Γιατί η σαμπάνια κοστίζει περισσότερο από το Prosecco;",
+   "a": "Οι φυσαλίδες γεννιούνται σε διαφορετικά μέρη.",
+   "f1": "Και τα δύο ξεκινούν από ένα ήρεμο κρασί, στο οποίο προστίθενται ζάχαρη και ζύμες για μια δεύτερη ζύμωση.",
+   "f2": "Στο Prosecco αυτή γίνεται σε μια μεγάλη κλειστή δεξαμενή: λίγες εβδομάδες, και το κρασί μένει φρέσκο και φρουτώδες.",
+   "f3": "Στη σαμπάνια γίνεται μέσα σε κάθε φιάλη ξεχωριστά: είναι η παραδοσιακή μέθοδος.",
+   "f4": "Έπειτα το κρασί ωριμάζει πάνω στις οινολάσπες του τουλάχιστον δώδεκα μήνες: από εκεί έρχονται τα αρώματα ψωμιού και μπριός.",
+   "f5": "Τέλος, κάθε φιάλη περιστρέφεται και αφαιρούνται οι οινολάσπες. Περισσότερος χρόνος, περισσότερη δουλειά: υψηλότερη τιμή.",
+   "chips": [
+    "ήρεμο κρασί",
+    "+ ζάχαρη + ζύμες",
+    "δεύτερη ζύμωση",
+    "Prosecco: σε δεξαμενή",
+    "λίγες εβδομάδες",
+    "φρέσκο και φρουτώδες",
+    "Σαμπάνια: σε κάθε φιάλη",
+    "παραδοσιακή μέθοδος",
+    "μήνες στις οινολάσπες",
+    "ψωμί · μπριός",
+    "remuage",
+    "dégorgement",
+    "περισσότερος χρόνος, περισσότερη δουλειά"
+   ],
+   "level": "ΚΡΑΣΙ · ΕΠΙΠΕΔΟ 2"
+  },
+  "ru": {
+   "q": [
+    "Почему шампанское",
+    "дороже просекко?"
+   ],
+   "key": "Пузырьки рождаются в разных местах.",
+   "hook": "Почему шампанское дороже просекко?",
+   "a": "Пузырьки рождаются в разных местах.",
+   "f1": "Оба начинаются с тихого вина, в которое добавляют сахар и дрожжи для второй ферментации.",
+   "f2": "У просекко она идёт в большом закрытом резервуаре: несколько недель, и вино остаётся свежим и фруктовым.",
+   "f3": "У шампанского она идёт в каждой бутылке отдельно: это традиционный метод.",
+   "f4": "Затем вино выдерживается на дрожжевом осадке не меньше двенадцати месяцев: отсюда ароматы хлеба и бриоши.",
+   "f5": "В конце каждую бутылку поворачивают и удаляют осадок. Больше времени, больше труда: выше цена.",
+   "chips": [
+    "тихое вино",
+    "+ сахар + дрожжи",
+    "вторая ферментация",
+    "Просекко: в резервуаре",
+    "несколько недель",
+    "свежее и фруктовое",
+    "Шампанское: в каждой бутылке",
+    "традиционный метод",
+    "месяцев на осадке",
+    "хлеб · бриошь",
+    "ремюаж",
+    "дегоржаж",
+    "больше времени, больше труда"
+   ],
+   "level": "ВИНО · УРОВЕНЬ 2"
   }
  }
 }
