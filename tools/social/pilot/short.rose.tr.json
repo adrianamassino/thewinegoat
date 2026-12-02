@@ -1,0 +1,68 @@
+{
+ "id": "short-rose",
+ "topic": "short",
+ "lang": "tr",
+ "voice": "tr-TR-EmelNeural",
+ "labels": {
+  "kind": "rose",
+  "q1": "Roze şarap",
+  "q2": "nasıl yapılır?",
+  "key": "Siyah üzümlerle.",
+  "split": 0.42,
+  "split4": 0.62,
+  "level": "ŞARAP · SEVİYE 3",
+  "c1": "berrak şıra",
+  "c2": "renk kabuklarda",
+  "c3": "birkaç saat: roze",
+  "c4": "günler: kırmızı",
+  "c5": "doğrudan presleme",
+  "c6": "daha açık ve zarif",
+  "c7": "beyaz + kırmızı: AB’de yasak",
+  "c8": "istisna: roze Champagne",
+  "c9": "7–10 °C"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Roze şarap nasıl yapılır?"
+  },
+  {
+   "scene": "a",
+   "text": "Siyah üzümlerle."
+  },
+  {
+   "scene": "f1",
+   "text": "Üzümün suyu neredeyse her zaman berraktır: renk kabuklardadır."
+  },
+  {
+   "scene": "f2",
+   "text": "Kabuklarla birkaç saat, ve roze olur. Günler ya da haftalar, ve kırmızı olur."
+  },
+  {
+   "scene": "f3",
+   "text": "Bir de doğrudan presleme var: siyah üzümler hemen sıkılır, roze daha açık ve daha zarif olur."
+  },
+  {
+   "scene": "f4",
+   "text": "Beyaz şarapla kırmızı şarabı karıştırmak mı? Avrupa’da yasak. Tek bir istisna var: roze Champagne.",
+   "say": "Beyaz şarapla kırmızı şarabı karıştırmak mı? Avrupa’da yasak. Tek bir istisna var: roze <sub alias=\"şampanya\">Champagne</sub>."
+  },
+  {
+   "scene": "f5",
+   "text": "Ve roze serin servis edilir, yedi ile on derece arasında."
+  },
+  {
+   "scene": "ask",
+   "text": "Bunu biliyor muydun?"
+  },
+  {
+   "scene": "ask",
+   "text": "Yorumlara yaz."
+  },
+  {
+   "scene": "end",
+   "text": "The Wine Goat’ta WSET sınavına hazırlanır ya da şarabı oynayarak keşfedersin.",
+   "say": "<sub alias=\"dı vayn got’ta\">The Wine Goat’ta</sub> <sub alias=\"dabılyu es i ti\">WSET</sub> sınavına hazırlanır ya da şarabı oynayarak keşfedersin."
+  }
+ ]
+}

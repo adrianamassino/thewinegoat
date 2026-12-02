@@ -1,0 +1,63 @@
+{
+ "id": "short-lying",
+ "topic": "short",
+ "lang": "pt",
+ "voice": "pt-PT-RaquelNeural",
+ "labels": {
+  "kind": "lying",
+  "q1": "Porque se guardam",
+  "q2": "as garrafas deitadas?",
+  "key": "Por causa da rolha.",
+  "split": 0.45,
+  "split4": 0.55,
+  "level": "VINHO · NÍVEL 2",
+  "c1": "rolha húmida",
+  "c2": "a rolha seca",
+  "c3": "ar",
+  "c4": "o vinho oxida",
+  "c5": "fresco",
+  "c6": "escuro",
+  "c7": "temperatura constante",
+  "c8": "cápsula de rosca",
+  "c9": "pode ficar de pé"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Porque se guardam as garrafas deitadas?"
+  },
+  {
+   "scene": "a",
+   "text": "Por causa da rolha de cortiça."
+  },
+  {
+   "scene": "f1",
+   "text": "Com a garrafa deitada, o vinho mantém a rolha húmida e elástica."
+  },
+  {
+   "scene": "f2",
+   "text": "De pé, a rolha seca, deixa entrar o ar e o vinho oxida."
+  },
+  {
+   "scene": "f3",
+   "text": "O sítio certo é fresco, escuro e sem variações de temperatura."
+  },
+  {
+   "scene": "f4",
+   "text": "E com cápsula de rosca? A garrafa pode ficar de pé."
+  },
+  {
+   "scene": "ask",
+   "text": "Já sabia?"
+  },
+  {
+   "scene": "ask",
+   "text": "Diga-nos nos comentários."
+  },
+  {
+   "scene": "end",
+   "text": "No The Wine Goat treina para o exame WSET, ou descobre o vinho a jogar.",
+   "say": "No <sub alias=\"dâ uáin gout\">The Wine Goat</sub> treina para o exame <sub alias=\"dâbliu ésse i tê\">WSET</sub>, ou descobre o vinho a jogar."
+  }
+ ]
+}

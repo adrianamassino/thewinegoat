@@ -1,0 +1,55 @@
+{
+ "id": "short-tears",
+ "topic": "short",
+ "lang": "pt",
+ "voice": "pt-PT-RaquelNeural",
+ "labels": {
+  "kind": "tears",
+  "q1": "O que são",
+  "q2": "as lágrimas do vinho?",
+  "key": "É o álcool.",
+  "split": 0.5,
+  "split4": 0.55,
+  "level": "VINHO · NÍVEL 3",
+  "c1": "o álcool evapora",
+  "c2": "mais álcool, mais lágrimas",
+  "c3": "qualidade?",
+  "c4": "Porto",
+  "c5": "muito álcool, muito açúcar"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "O que são as lágrimas do vinho?"
+  },
+  {
+   "scene": "a",
+   "text": "São um efeito do álcool."
+  },
+  {
+   "scene": "f1",
+   "text": "O álcool evapora mais depressa do que a água, e o vinho sobe e volta a escorrer pelo copo."
+  },
+  {
+   "scene": "f2",
+   "text": "Mais álcool ou mais açúcar, mais lágrimas. Mas não dizem nada sobre a qualidade."
+  },
+  {
+   "scene": "f3",
+   "text": "Num vinho fortificado e doce, como o Porto, são densas e lentas."
+  },
+  {
+   "scene": "ask",
+   "text": "Já sabia?"
+  },
+  {
+   "scene": "ask",
+   "text": "Diga-nos nos comentários."
+  },
+  {
+   "scene": "end",
+   "text": "No The Wine Goat treina para o exame WSET, ou descobre o vinho a jogar.",
+   "say": "No <sub alias=\"dâ uáin gout\">The Wine Goat</sub> treina para o exame <sub alias=\"dâbliu ésse i tê\">WSET</sub>, ou descobre o vinho a jogar."
+  }
+ ]
+}

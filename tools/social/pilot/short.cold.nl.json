@@ -1,0 +1,60 @@
+{
+ "id": "short-cold",
+ "topic": "short",
+ "lang": "nl",
+ "voice": "nl-NL-FennaNeural",
+ "labels": {
+  "kind": "cold",
+  "q1": "Waarom serveer je",
+  "q2": "mousserende wijn goed koud?",
+  "key": "Voor de bubbels.",
+  "split": 0.45,
+  "split4": 0.55,
+  "level": "WIJN · NIVEAU 1",
+  "c1": "6–10 °C",
+  "c2": "het koolzuur blijft in de wijn",
+  "c3": "veel schuim",
+  "c4": "vlakke wijn",
+  "c5": "goed gekoelde fles",
+  "c6": "draai de fles, niet de kurk"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Waarom serveer je mousserende wijn goed koud?"
+  },
+  {
+   "scene": "a",
+   "text": "Om de bubbels in de wijn te houden."
+  },
+  {
+   "scene": "f1",
+   "text": "In koude wijn blijft het koolzuur langer opgelost."
+  },
+  {
+   "scene": "f2",
+   "text": "Is hij warm, dan ontsnapt het gas meteen: veel schuim, en daarna een vlakke wijn."
+  },
+  {
+   "scene": "f3",
+   "text": "Ook om hem te openen moet hij koud zijn: de druk is lager, dus het is veiliger."
+  },
+  {
+   "scene": "f4",
+   "text": "Houd dan de fles schuin, houd de kurk vast en draai aan de fles."
+  },
+  {
+   "scene": "ask",
+   "text": "Wist je dat?"
+  },
+  {
+   "scene": "ask",
+   "text": "Laat het weten in de reacties."
+  },
+  {
+   "scene": "end",
+   "text": "Bij The Wine Goat train je voor het WSET-examen, of ontdek je wijn al spelend.",
+   "say": "Bij <sub alias=\"de wajn goot\">The Wine Goat</sub> train je voor het <sub alias=\"dubbeljoe es ie tie\">WSET</sub>-examen, of ontdek je wijn al spelend."
+  }
+ ]
+}

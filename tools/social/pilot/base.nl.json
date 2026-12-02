@@ -1,0 +1,19 @@
+{
+ "lang": "nl",
+ "voice": "nl-NL-FennaNeural",
+ "lines": [
+  {
+   "scene": "ask",
+   "text": "Wist je dat?"
+  },
+  {
+   "scene": "ask",
+   "text": "Laat het weten in de reacties."
+  },
+  {
+   "scene": "end",
+   "text": "Bij The Wine Goat train je voor het WSET-examen, of ontdek je wijn al spelend.",
+   "say": "Bij <sub alias=\"de wajn goot\">The Wine Goat</sub> train je voor het <sub alias=\"dubbeljoe es ie tie\">WSET</sub>-examen, of ontdek je wijn al spelend."
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "id": "short-rose",
+ "topic": "short",
+ "lang": "pt",
+ "voice": "pt-PT-RaquelNeural",
+ "labels": {
+  "kind": "rose",
+  "q1": "Como se faz",
+  "q2": "o vinho rosé?",
+  "key": "Com uvas tintas.",
+  "split": 0.42,
+  "split4": 0.62,
+  "level": "VINHO · NÍVEL 3",
+  "c1": "sumo claro",
+  "c2": "a cor está nas películas",
+  "c3": "poucas horas: rosé",
+  "c4": "dias: tinto",
+  "c5": "prensagem direta",
+  "c6": "mais claro e delicado",
+  "c7": "branco + tinto: proibido na UE",
+  "c8": "exceção: Champagne rosé",
+  "c9": "7–10 °C"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Como se faz o vinho rosé?"
+  },
+  {
+   "scene": "a",
+   "text": "Com uvas tintas."
+  },
+  {
+   "scene": "f1",
+   "text": "O sumo da uva é quase sempre claro: a cor está nas películas."
+  },
+  {
+   "scene": "f2",
+   "text": "Poucas horas com as películas, e é rosé. Dias ou semanas, e é tinto."
+  },
+  {
+   "scene": "f3",
+   "text": "Há também a prensagem direta: as uvas tintas são prensadas de imediato, e o rosé fica mais claro e delicado."
+  },
+  {
+   "scene": "f4",
+   "text": "Misturar vinho branco e vinho tinto? Na Europa é proibido. Com uma única exceção: o Champagne rosé."
+  },
+  {
+   "scene": "f5",
+   "text": "E o rosé serve-se fresco, entre sete e dez graus."
+  },
+  {
+   "scene": "ask",
+   "text": "Já sabia?"
+  },
+  {
+   "scene": "ask",
+   "text": "Diga-nos nos comentários."
+  },
+  {
+   "scene": "end",
+   "text": "No The Wine Goat treina para o exame WSET, ou descobre o vinho a jogar.",
+   "say": "No <sub alias=\"dâ uáin gout\">The Wine Goat</sub> treina para o exame <sub alias=\"dâbliu ésse i tê\">WSET</sub>, ou descobre o vinho a jogar."
+  }
+ ]
+}

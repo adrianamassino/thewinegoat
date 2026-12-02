@@ -1,0 +1,63 @@
+{
+ "id": "short-lying",
+ "topic": "short",
+ "lang": "nl",
+ "voice": "nl-NL-FennaNeural",
+ "labels": {
+  "kind": "lying",
+  "q1": "Waarom bewaar je",
+  "q2": "flessen liggend?",
+  "key": "Voor de kurk.",
+  "split": 0.45,
+  "split4": 0.55,
+  "level": "WIJN · NIVEAU 2",
+  "c1": "vochtige kurk",
+  "c2": "de kurk droogt uit",
+  "c3": "lucht",
+  "c4": "de wijn oxideert",
+  "c5": "koel",
+  "c6": "donker",
+  "c7": "constante temperatuur",
+  "c8": "schroefdop",
+  "c9": "mag blijven staan"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Waarom bewaar je flessen liggend?"
+  },
+  {
+   "scene": "a",
+   "text": "Vanwege de kurk."
+  },
+  {
+   "scene": "f1",
+   "text": "Als de fles ligt, houdt de wijn de kurk vochtig en soepel."
+  },
+  {
+   "scene": "f2",
+   "text": "Staand droogt de kurk uit, komt er lucht bij en oxideert de wijn."
+  },
+  {
+   "scene": "f3",
+   "text": "De juiste plek is koel, donker en zonder temperatuurschommelingen."
+  },
+  {
+   "scene": "f4",
+   "text": "En met een schroefdop? Dan mag de fles gewoon staan."
+  },
+  {
+   "scene": "ask",
+   "text": "Wist je dat?"
+  },
+  {
+   "scene": "ask",
+   "text": "Laat het weten in de reacties."
+  },
+  {
+   "scene": "end",
+   "text": "Bij The Wine Goat train je voor het WSET-examen, of ontdek je wijn al spelend.",
+   "say": "Bij <sub alias=\"de wajn goot\">The Wine Goat</sub> train je voor het <sub alias=\"dubbeljoe es ie tie\">WSET</sub>-examen, of ontdek je wijn al spelend."
+  }
+ ]
+}

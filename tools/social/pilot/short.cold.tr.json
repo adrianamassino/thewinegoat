@@ -1,0 +1,60 @@
+{
+ "id": "short-cold",
+ "topic": "short",
+ "lang": "tr",
+ "voice": "tr-TR-EmelNeural",
+ "labels": {
+  "kind": "cold",
+  "q1": "Köpüklü şarap neden",
+  "q2": "çok soğuk servis edilir?",
+  "key": "Kabarcıklar için.",
+  "split": 0.45,
+  "split4": 0.55,
+  "level": "ŞARAP · SEVİYE 1",
+  "c1": "6–10 °C",
+  "c2": "CO₂ şarapta kalır",
+  "c3": "çok köpük",
+  "c4": "gazı kaçmış şarap",
+  "c5": "iyi soğutulmuş şişe",
+  "c6": "mantarı değil, şişeyi çevir"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Köpüklü şarap neden çok soğuk servis edilir?"
+  },
+  {
+   "scene": "a",
+   "text": "Kabarcıklar şarapta kalsın diye."
+  },
+  {
+   "scene": "f1",
+   "text": "Soğuk şarapta karbondioksit daha uzun süre çözünmüş kalır."
+  },
+  {
+   "scene": "f2",
+   "text": "Sıcaksa gaz hemen kaçar: çok köpük, sonra da gazı kaçmış bir şarap."
+  },
+  {
+   "scene": "f3",
+   "text": "Açarken de soğuk olmalı: basınç daha düşüktür, daha güvenlidir."
+  },
+  {
+   "scene": "f4",
+   "text": "Sonra şişeyi eğ, mantarı sabit tut ve şişeyi çevir."
+  },
+  {
+   "scene": "ask",
+   "text": "Bunu biliyor muydun?"
+  },
+  {
+   "scene": "ask",
+   "text": "Yorumlara yaz."
+  },
+  {
+   "scene": "end",
+   "text": "The Wine Goat’ta WSET sınavına hazırlanır ya da şarabı oynayarak keşfedersin.",
+   "say": "<sub alias=\"dı vayn got’ta\">The Wine Goat’ta</sub> <sub alias=\"dabılyu es i ti\">WSET</sub> sınavına hazırlanır ya da şarabı oynayarak keşfedersin."
+  }
+ ]
+}

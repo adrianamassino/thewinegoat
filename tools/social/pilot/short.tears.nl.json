@@ -1,0 +1,55 @@
+{
+ "id": "short-tears",
+ "topic": "short",
+ "lang": "nl",
+ "voice": "nl-NL-FennaNeural",
+ "labels": {
+  "kind": "tears",
+  "q1": "Wat zijn",
+  "q2": "de tranen van wijn?",
+  "key": "Het is de alcohol.",
+  "split": 0.5,
+  "split4": 0.55,
+  "level": "WIJN · NIVEAU 3",
+  "c1": "alcohol verdampt",
+  "c2": "meer alcohol, meer tranen",
+  "c3": "kwaliteit?",
+  "c4": "Port",
+  "c5": "veel alcohol, veel suiker"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Wat zijn de tranen van wijn?"
+  },
+  {
+   "scene": "a",
+   "text": "Ze zijn een effect van alcohol."
+  },
+  {
+   "scene": "f1",
+   "text": "Alcohol verdampt sneller dan water, dus de wijn kruipt langs het glas omhoog en loopt weer terug."
+  },
+  {
+   "scene": "f2",
+   "text": "Meer alcohol of meer suiker, meer tranen. Maar over de kwaliteit zeggen ze niets."
+  },
+  {
+   "scene": "f3",
+   "text": "Bij een zoete versterkte wijn, zoals port, zijn ze dik en traag."
+  },
+  {
+   "scene": "ask",
+   "text": "Wist je dat?"
+  },
+  {
+   "scene": "ask",
+   "text": "Laat het weten in de reacties."
+  },
+  {
+   "scene": "end",
+   "text": "Bij The Wine Goat train je voor het WSET-examen, of ontdek je wijn al spelend.",
+   "say": "Bij <sub alias=\"de wajn goot\">The Wine Goat</sub> train je voor het <sub alias=\"dubbeljoe es ie tie\">WSET</sub>-examen, of ontdek je wijn al spelend."
+  }
+ ]
+}

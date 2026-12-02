@@ -1,0 +1,19 @@
+{
+ "lang": "tr",
+ "voice": "tr-TR-EmelNeural",
+ "lines": [
+  {
+   "scene": "ask",
+   "text": "Bunu biliyor muydun?"
+  },
+  {
+   "scene": "ask",
+   "text": "Yorumlara yaz."
+  },
+  {
+   "scene": "end",
+   "text": "The Wine Goat’ta WSET sınavına hazırlanır ya da şarabı oynayarak keşfedersin.",
+   "say": "<sub alias=\"dı vayn got’ta\">The Wine Goat’ta</sub> <sub alias=\"dabılyu es i ti\">WSET</sub> sınavına hazırlanır ya da şarabı oynayarak keşfedersin."
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "id": "short-cold",
+ "topic": "short",
+ "lang": "pt",
+ "voice": "pt-PT-RaquelNeural",
+ "labels": {
+  "kind": "cold",
+  "q1": "Porque se serve",
+  "q2": "o espumante bem fresco?",
+  "key": "Pelas bolhas.",
+  "split": 0.45,
+  "split4": 0.55,
+  "level": "VINHO · NÍVEL 1",
+  "c1": "6–10 °C",
+  "c2": "o CO₂ fica no vinho",
+  "c3": "muita espuma",
+  "c4": "vinho sem gás",
+  "c5": "garrafa bem fria",
+  "c6": "rode a garrafa, não a rolha"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Porque se serve o espumante bem fresco?"
+  },
+  {
+   "scene": "a",
+   "text": "Para manter as bolhas no vinho."
+  },
+  {
+   "scene": "f1",
+   "text": "No vinho frio, o dióxido de carbono fica dissolvido durante mais tempo."
+  },
+  {
+   "scene": "f2",
+   "text": "Se estiver quente, o gás escapa de imediato: muita espuma, e depois um vinho sem gás."
+  },
+  {
+   "scene": "f3",
+   "text": "Também para o abrir deve estar frio: a pressão é mais baixa e é mais seguro."
+  },
+  {
+   "scene": "f4",
+   "text": "Depois incline a garrafa, segure a rolha e rode a garrafa."
+  },
+  {
+   "scene": "ask",
+   "text": "Já sabia?"
+  },
+  {
+   "scene": "ask",
+   "text": "Diga-nos nos comentários."
+  },
+  {
+   "scene": "end",
+   "text": "No The Wine Goat treina para o exame WSET, ou descobre o vinho a jogar.",
+   "say": "No <sub alias=\"dâ uáin gout\">The Wine Goat</sub> treina para o exame <sub alias=\"dâbliu ésse i tê\">WSET</sub>, ou descobre o vinho a jogar."
+  }
+ ]
+}

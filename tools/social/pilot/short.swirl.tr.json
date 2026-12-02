@@ -1,0 +1,59 @@
+{
+ "id": "short-swirl",
+ "topic": "short",
+ "lang": "tr",
+ "voice": "tr-TR-EmelNeural",
+ "labels": {
+  "kind": "swirl",
+  "q1": "Şarap kadehte",
+  "q2": "neden çevrilir?",
+  "key": "Aromalar için.",
+  "split": 0.5,
+  "split4": 0.55,
+  "level": "ŞARAP · SEVİYE 1",
+  "c1": "daha çok hava",
+  "c2": "daha çok aroma",
+  "c3": "üçte bir",
+  "c4": "yukarı doğru daralır",
+  "c5": "sapından tut"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Şarap kadehte neden çevrilir?"
+  },
+  {
+   "scene": "a",
+   "text": "Kokusunu daha iyi almak için."
+  },
+  {
+   "scene": "f1",
+   "text": "Çevrildikçe şarap daha çok havayla buluşur ve aromalarını salar."
+  },
+  {
+   "scene": "f2",
+   "text": "Bu yüzden kadeh yalnızca üçte bire kadar doldurulur."
+  },
+  {
+   "scene": "f3",
+   "text": "En iyisi yukarı doğru daralan bir kadehtir: aromaları tutar."
+  },
+  {
+   "scene": "f4",
+   "text": "Ve kadehi sapından tut ki elin şarabı ısıtmasın."
+  },
+  {
+   "scene": "ask",
+   "text": "Bunu biliyor muydun?"
+  },
+  {
+   "scene": "ask",
+   "text": "Yorumlara yaz."
+  },
+  {
+   "scene": "end",
+   "text": "The Wine Goat’ta WSET sınavına hazırlanır ya da şarabı oynayarak keşfedersin.",
+   "say": "<sub alias=\"dı vayn got’ta\">The Wine Goat’ta</sub> <sub alias=\"dabılyu es i ti\">WSET</sub> sınavına hazırlanır ya da şarabı oynayarak keşfedersin."
+  }
+ ]
+}

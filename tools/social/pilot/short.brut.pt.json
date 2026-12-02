@@ -1,0 +1,61 @@
+{
+ "id": "short-brut",
+ "topic": "short",
+ "lang": "pt",
+ "voice": "pt-PT-RaquelNeural",
+ "labels": {
+  "kind": "brut",
+  "q1": "Brut ou Extra Dry:",
+  "q2": "qual é o mais seco?",
+  "key": "O Brut.",
+  "split": 0.5,
+  "split4": 0.55,
+  "level": "VINHO · NÍVEL 3",
+  "c1": "menos de 12 g/l",
+  "c2": "12–17 g/l",
+  "c3": "gramas de açúcar por litro"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Brut ou Extra Dry: qual é o mais seco?",
+   "say": "Brut ou <sub alias=\"extra drai\">Extra Dry</sub>: qual é o mais seco?"
+  },
+  {
+   "scene": "a",
+   "text": "O Brut."
+  },
+  {
+   "scene": "f1",
+   "text": "Brut significa menos de doze gramas de açúcar por litro."
+  },
+  {
+   "scene": "f2",
+   "text": "O Extra Dry, apesar do nome, é mais doce: de doze a dezassete gramas.",
+   "say": "O <sub alias=\"extra drai\">Extra Dry</sub>, apesar do nome, é mais doce: de doze a dezassete gramas."
+  },
+  {
+   "scene": "f3",
+   "text": "A escala completa começa no Brut Nature, o mais seco: menos de três gramas.",
+   "say": "A escala completa começa no <sub alias=\"brute natur\">Brut Nature</sub>, o mais seco: menos de três gramas."
+  },
+  {
+   "scene": "f4",
+   "text": "E vai até ao Doux, o mais doce: mais de cinquenta gramas.",
+   "say": "E vai até ao <sub alias=\"du\">Doux</sub>, o mais doce: mais de cinquenta gramas."
+  },
+  {
+   "scene": "ask",
+   "text": "Já sabia?"
+  },
+  {
+   "scene": "ask",
+   "text": "Diga-nos nos comentários."
+  },
+  {
+   "scene": "end",
+   "text": "No The Wine Goat treina para o exame WSET, ou descobre o vinho a jogar.",
+   "say": "No <sub alias=\"dâ uáin gout\">The Wine Goat</sub> treina para o exame <sub alias=\"dâbliu ésse i tê\">WSET</sub>, ou descobre o vinho a jogar."
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "id": "short-brut",
+ "topic": "short",
+ "lang": "tr",
+ "voice": "tr-TR-EmelNeural",
+ "labels": {
+  "kind": "brut",
+  "q1": "Brut mu, Extra Dry mı:",
+  "q2": "hangisi daha sek?",
+  "key": "Brut.",
+  "split": 0.5,
+  "split4": 0.55,
+  "level": "ŞARAP · SEVİYE 3",
+  "c1": "12 g/l’den az",
+  "c2": "12–17 g/l",
+  "c3": "litrede gram şeker"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Brut mu, Extra Dry mı: hangisi daha sek?",
+   "say": "Brut mu, <sub alias=\"ekstra dray\">Extra Dry</sub> mı: hangisi daha sek?"
+  },
+  {
+   "scene": "a",
+   "text": "Brut."
+  },
+  {
+   "scene": "f1",
+   "text": "Brut, litrede on iki gramdan az şeker demektir."
+  },
+  {
+   "scene": "f2",
+   "text": "Extra Dry ise adına rağmen daha tatlıdır: on iki ile on yedi gram arası.",
+   "say": "<sub alias=\"ekstra dray\">Extra Dry</sub> ise adına rağmen daha tatlıdır: on iki ile on yedi gram arası."
+  },
+  {
+   "scene": "f3",
+   "text": "Tam ölçek en sek olan Brut Nature ile başlar: üç gramdan az.",
+   "say": "Tam ölçek en sek olan <sub alias=\"brüt natür\">Brut Nature</sub> ile başlar: üç gramdan az."
+  },
+  {
+   "scene": "f4",
+   "text": "Ve en tatlı olan Doux ile biter: elli gramdan fazla.",
+   "say": "Ve en tatlı olan <sub alias=\"du\">Doux</sub> ile biter: elli gramdan fazla."
+  },
+  {
+   "scene": "ask",
+   "text": "Bunu biliyor muydun?"
+  },
+  {
+   "scene": "ask",
+   "text": "Yorumlara yaz."
+  },
+  {
+   "scene": "end",
+   "text": "The Wine Goat’ta WSET sınavına hazırlanır ya da şarabı oynayarak keşfedersin.",
+   "say": "<sub alias=\"dı vayn got’ta\">The Wine Goat’ta</sub> <sub alias=\"dabılyu es i ti\">WSET</sub> sınavına hazırlanır ya da şarabı oynayarak keşfedersin."
+  }
+ ]
+}

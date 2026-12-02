@@ -1,0 +1,19 @@
+{
+ "lang": "ru",
+ "voice": "ru-RU-SvetlanaNeural",
+ "lines": [
+  {
+   "scene": "ask",
+   "text": "А вы знали?"
+  },
+  {
+   "scene": "ask",
+   "text": "Напишите в комментариях."
+  },
+  {
+   "scene": "end",
+   "text": "В The Wine Goat вы готовитесь к экзамену WSET или открываете для себя вино, играя.",
+   "say": "В <sub alias=\"зэ вайн гоут\">The Wine Goat</sub> вы готовитесь к экзамену <sub alias=\"дабл-ю эс и ти\">WSET</sub> или открываете для себя вино, играя."
+  }
+ ]
+}

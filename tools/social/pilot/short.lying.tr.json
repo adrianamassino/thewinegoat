@@ -1,0 +1,63 @@
+{
+ "id": "short-lying",
+ "topic": "short",
+ "lang": "tr",
+ "voice": "tr-TR-EmelNeural",
+ "labels": {
+  "kind": "lying",
+  "q1": "Şişeler neden",
+  "q2": "yatık saklanır?",
+  "key": "Mantar için.",
+  "split": 0.45,
+  "split4": 0.55,
+  "level": "ŞARAP · SEVİYE 2",
+  "c1": "nemli mantar",
+  "c2": "mantar kurur",
+  "c3": "hava",
+  "c4": "şarap okside olur",
+  "c5": "serin",
+  "c6": "karanlık",
+  "c7": "sabit sıcaklık",
+  "c8": "vidalı kapak",
+  "c9": "dik durabilir"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Şişeler neden yatık saklanır?"
+  },
+  {
+   "scene": "a",
+   "text": "Mantar tıpa yüzünden."
+  },
+  {
+   "scene": "f1",
+   "text": "Şişe yatıkken şarap mantarı nemli ve esnek tutar."
+  },
+  {
+   "scene": "f2",
+   "text": "Dik durunca mantar kurur, içeri hava girer ve şarap okside olur."
+  },
+  {
+   "scene": "f3",
+   "text": "Doğru yer serin, karanlık ve sıcaklığı değişmeyen bir yerdir."
+  },
+  {
+   "scene": "f4",
+   "text": "Peki vidalı kapakta? Şişe dik de durabilir."
+  },
+  {
+   "scene": "ask",
+   "text": "Bunu biliyor muydun?"
+  },
+  {
+   "scene": "ask",
+   "text": "Yorumlara yaz."
+  },
+  {
+   "scene": "end",
+   "text": "The Wine Goat’ta WSET sınavına hazırlanır ya da şarabı oynayarak keşfedersin.",
+   "say": "<sub alias=\"dı vayn got’ta\">The Wine Goat’ta</sub> <sub alias=\"dabılyu es i ti\">WSET</sub> sınavına hazırlanır ya da şarabı oynayarak keşfedersin."
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "id": "short-swirl",
+ "topic": "short",
+ "lang": "pt",
+ "voice": "pt-PT-RaquelNeural",
+ "labels": {
+  "kind": "swirl",
+  "q1": "Porque se roda",
+  "q2": "o vinho no copo?",
+  "key": "Pelos aromas.",
+  "split": 0.5,
+  "split4": 0.55,
+  "level": "VINHO · NÍVEL 1",
+  "c1": "mais ar",
+  "c2": "mais aromas",
+  "c3": "um terço",
+  "c4": "fecha em cima",
+  "c5": "segure pelo pé"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Porque se roda o vinho no copo?"
+  },
+  {
+   "scene": "a",
+   "text": "Para sentir melhor os aromas."
+  },
+  {
+   "scene": "f1",
+   "text": "Ao rodar, o vinho encontra mais ar e liberta os seus aromas."
+  },
+  {
+   "scene": "f2",
+   "text": "Por isso o copo só se enche até um terço."
+  },
+  {
+   "scene": "f3",
+   "text": "O melhor é um copo que fecha em cima: retém os aromas."
+  },
+  {
+   "scene": "f4",
+   "text": "E segure-o pelo pé, para a mão não aquecer o vinho."
+  },
+  {
+   "scene": "ask",
+   "text": "Já sabia?"
+  },
+  {
+   "scene": "ask",
+   "text": "Diga-nos nos comentários."
+  },
+  {
+   "scene": "end",
+   "text": "No The Wine Goat treina para o exame WSET, ou descobre o vinho a jogar.",
+   "say": "No <sub alias=\"dâ uáin gout\">The Wine Goat</sub> treina para o exame <sub alias=\"dâbliu ésse i tê\">WSET</sub>, ou descobre o vinho a jogar."
+  }
+ ]
+}

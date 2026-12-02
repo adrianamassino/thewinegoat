@@ -1,0 +1,67 @@
+{
+ "id": "short-rose",
+ "topic": "short",
+ "lang": "nl",
+ "voice": "nl-NL-FennaNeural",
+ "labels": {
+  "kind": "rose",
+  "q1": "Hoe wordt",
+  "q2": "rosé gemaakt?",
+  "key": "Met blauwe druiven.",
+  "split": 0.42,
+  "split4": 0.62,
+  "level": "WIJN · NIVEAU 3",
+  "c1": "helder sap",
+  "c2": "de kleur zit in de schillen",
+  "c3": "een paar uur: rosé",
+  "c4": "dagen: rood",
+  "c5": "directe persing",
+  "c6": "lichter en fijner",
+  "c7": "wit + rood: verboden in de EU",
+  "c8": "uitzondering: rosé Champagne",
+  "c9": "7–10 °C"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Hoe wordt rosé gemaakt?"
+  },
+  {
+   "scene": "a",
+   "text": "Met blauwe druiven."
+  },
+  {
+   "scene": "f1",
+   "text": "Druivensap is bijna altijd helder: de kleur zit in de schillen."
+  },
+  {
+   "scene": "f2",
+   "text": "Een paar uur met de schillen, en het is rosé. Dagen of weken, en het is rood."
+  },
+  {
+   "scene": "f3",
+   "text": "Er is ook directe persing: de blauwe druiven worden meteen geperst, en de rosé is lichter en fijner."
+  },
+  {
+   "scene": "f4",
+   "text": "Witte en rode wijn mengen? In Europa is dat verboden. Met één uitzondering: rosé Champagne."
+  },
+  {
+   "scene": "f5",
+   "text": "En rosé serveer je gekoeld, tussen zeven en tien graden."
+  },
+  {
+   "scene": "ask",
+   "text": "Wist je dat?"
+  },
+  {
+   "scene": "ask",
+   "text": "Laat het weten in de reacties."
+  },
+  {
+   "scene": "end",
+   "text": "Bij The Wine Goat train je voor het WSET-examen, of ontdek je wijn al spelend.",
+   "say": "Bij <sub alias=\"de wajn goot\">The Wine Goat</sub> train je voor het <sub alias=\"dubbeljoe es ie tie\">WSET</sub>-examen, of ontdek je wijn al spelend."
+  }
+ ]
+}

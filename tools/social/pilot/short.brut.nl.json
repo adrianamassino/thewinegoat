@@ -1,0 +1,59 @@
+{
+ "id": "short-brut",
+ "topic": "short",
+ "lang": "nl",
+ "voice": "nl-NL-FennaNeural",
+ "labels": {
+  "kind": "brut",
+  "q1": "Brut of Extra Dry:",
+  "q2": "welke is droger?",
+  "key": "Brut.",
+  "split": 0.5,
+  "split4": 0.55,
+  "level": "WIJN · NIVEAU 3",
+  "c1": "minder dan 12 g/l",
+  "c2": "12–17 g/l",
+  "c3": "gram suiker per liter"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Brut of Extra Dry: welke is droger?"
+  },
+  {
+   "scene": "a",
+   "text": "Brut."
+  },
+  {
+   "scene": "f1",
+   "text": "Brut betekent minder dan twaalf gram suiker per liter."
+  },
+  {
+   "scene": "f2",
+   "text": "Extra Dry is, ondanks de naam, zoeter: twaalf tot zeventien gram."
+  },
+  {
+   "scene": "f3",
+   "text": "De hele schaal begint bij Brut Nature, de droogste: minder dan drie gram.",
+   "say": "De hele schaal begint bij <sub alias=\"bruut natuur\">Brut Nature</sub>, de droogste: minder dan drie gram."
+  },
+  {
+   "scene": "f4",
+   "text": "En eindigt bij Doux, de zoetste: meer dan vijftig gram.",
+   "say": "En eindigt bij <sub alias=\"doe\">Doux</sub>, de zoetste: meer dan vijftig gram."
+  },
+  {
+   "scene": "ask",
+   "text": "Wist je dat?"
+  },
+  {
+   "scene": "ask",
+   "text": "Laat het weten in de reacties."
+  },
+  {
+   "scene": "end",
+   "text": "Bij The Wine Goat train je voor het WSET-examen, of ontdek je wijn al spelend.",
+   "say": "Bij <sub alias=\"de wajn goot\">The Wine Goat</sub> train je voor het <sub alias=\"dubbeljoe es ie tie\">WSET</sub>-examen, of ontdek je wijn al spelend."
+  }
+ ]
+}

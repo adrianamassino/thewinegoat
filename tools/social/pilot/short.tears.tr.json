@@ -1,0 +1,55 @@
+{
+ "id": "short-tears",
+ "topic": "short",
+ "lang": "tr",
+ "voice": "tr-TR-EmelNeural",
+ "labels": {
+  "kind": "tears",
+  "q1": "Şarabın gözyaşları",
+  "q2": "nedir?",
+  "key": "Alkol.",
+  "split": 0.5,
+  "split4": 0.55,
+  "level": "ŞARAP · SEVİYE 3",
+  "c1": "alkol buharlaşır",
+  "c2": "çok alkol, çok gözyaşı",
+  "c3": "kalite?",
+  "c4": "Porto",
+  "c5": "çok alkol, çok şeker"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Şarabın gözyaşları nedir?"
+  },
+  {
+   "scene": "a",
+   "text": "Alkolün bir etkisidir."
+  },
+  {
+   "scene": "f1",
+   "text": "Alkol sudan daha hızlı buharlaşır; şarap kadehin kenarından yükselir ve geri süzülür."
+  },
+  {
+   "scene": "f2",
+   "text": "Daha çok alkol ya da şeker, daha çok gözyaşı. Ama kalite hakkında hiçbir şey söylemez."
+  },
+  {
+   "scene": "f3",
+   "text": "Porto gibi tatlı ve güçlendirilmiş bir şarapta yoğun ve yavaştır."
+  },
+  {
+   "scene": "ask",
+   "text": "Bunu biliyor muydun?"
+  },
+  {
+   "scene": "ask",
+   "text": "Yorumlara yaz."
+  },
+  {
+   "scene": "end",
+   "text": "The Wine Goat’ta WSET sınavına hazırlanır ya da şarabı oynayarak keşfedersin.",
+   "say": "<sub alias=\"dı vayn got’ta\">The Wine Goat’ta</sub> <sub alias=\"dabılyu es i ti\">WSET</sub> sınavına hazırlanır ya da şarabı oynayarak keşfedersin."
+  }
+ ]
+}

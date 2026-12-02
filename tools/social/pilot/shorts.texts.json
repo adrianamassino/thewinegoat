@@ -209,7 +209,137 @@
    "f4": "Zmieszać wino białe z czerwonym? W Europie to zabronione. Z jednym wyjątkiem: różowy szampan.",
    "f5": "A wino różowe podaje się schłodzone, w temperaturze od siedmiu do dziesięciu stopni."
   },
-  "split4": 0.62
+  "split4": 0.62,
+  "pt": {
+   "q": [
+    "Como se faz",
+    "o vinho rosé?"
+   ],
+   "key": "Com uvas tintas.",
+   "hook": "Como se faz o vinho rosé?",
+   "a": "Com uvas tintas.",
+   "chips": [
+    "sumo claro",
+    "a cor está nas películas",
+    "poucas horas: rosé",
+    "dias: tinto",
+    "prensagem direta",
+    "mais claro e delicado",
+    "branco + tinto: proibido na UE",
+    "exceção: Champagne rosé",
+    "7–10 °C"
+   ],
+   "level": "VINHO · NÍVEL 3",
+   "f1": "O sumo da uva é quase sempre claro: a cor está nas películas.",
+   "f2": "Poucas horas com as películas, e é rosé. Dias ou semanas, e é tinto.",
+   "f3": "Há também a prensagem direta: as uvas tintas são prensadas de imediato, e o rosé fica mais claro e delicado.",
+   "f4": "Misturar vinho branco e vinho tinto? Na Europa é proibido. Com uma única exceção: o Champagne rosé.",
+   "f5": "E o rosé serve-se fresco, entre sete e dez graus."
+  },
+  "nl": {
+   "q": [
+    "Hoe wordt",
+    "rosé gemaakt?"
+   ],
+   "key": "Met blauwe druiven.",
+   "hook": "Hoe wordt rosé gemaakt?",
+   "a": "Met blauwe druiven.",
+   "chips": [
+    "helder sap",
+    "de kleur zit in de schillen",
+    "een paar uur: rosé",
+    "dagen: rood",
+    "directe persing",
+    "lichter en fijner",
+    "wit + rood: verboden in de EU",
+    "uitzondering: rosé Champagne",
+    "7–10 °C"
+   ],
+   "level": "WIJN · NIVEAU 3",
+   "f1": "Druivensap is bijna altijd helder: de kleur zit in de schillen.",
+   "f2": "Een paar uur met de schillen, en het is rosé. Dagen of weken, en het is rood.",
+   "f3": "Er is ook directe persing: de blauwe druiven worden meteen geperst, en de rosé is lichter en fijner.",
+   "f4": "Witte en rode wijn mengen? In Europa is dat verboden. Met één uitzondering: rosé Champagne.",
+   "f5": "En rosé serveer je gekoeld, tussen zeven en tien graden."
+  },
+  "tr": {
+   "q": [
+    "Roze şarap",
+    "nasıl yapılır?"
+   ],
+   "key": "Siyah üzümlerle.",
+   "hook": "Roze şarap nasıl yapılır?",
+   "a": "Siyah üzümlerle.",
+   "chips": [
+    "berrak şıra",
+    "renk kabuklarda",
+    "birkaç saat: roze",
+    "günler: kırmızı",
+    "doğrudan presleme",
+    "daha açık ve zarif",
+    "beyaz + kırmızı: AB’de yasak",
+    "istisna: roze Champagne",
+    "7–10 °C"
+   ],
+   "level": "ŞARAP · SEVİYE 3",
+   "f1": "Üzümün suyu neredeyse her zaman berraktır: renk kabuklardadır.",
+   "f2": "Kabuklarla birkaç saat, ve roze olur. Günler ya da haftalar, ve kırmızı olur.",
+   "f3": "Bir de doğrudan presleme var: siyah üzümler hemen sıkılır, roze daha açık ve daha zarif olur.",
+   "f4": "Beyaz şarapla kırmızı şarabı karıştırmak mı? Avrupa’da yasak. Tek bir istisna var: roze Champagne.",
+   "f5": "Ve roze serin servis edilir, yedi ile on derece arasında."
+  },
+  "el": {
+   "q": [
+    "Πώς γίνεται",
+    "το ροζέ κρασί;"
+   ],
+   "key": "Με ερυθρά σταφύλια.",
+   "hook": "Πώς γίνεται το ροζέ κρασί;",
+   "a": "Με ερυθρά σταφύλια.",
+   "chips": [
+    "διαυγής χυμός",
+    "το χρώμα είναι στις φλούδες",
+    "λίγες ώρες: ροζέ",
+    "μέρες: ερυθρό",
+    "απευθείας πίεση",
+    "πιο ανοιχτό και λεπτό",
+    "λευκό + ερυθρό: απαγορεύεται στην ΕΕ",
+    "εξαίρεση: ροζέ Σαμπάνια",
+    "7–10 °C"
+   ],
+   "level": "ΚΡΑΣΙ · ΕΠΙΠΕΔΟ 3",
+   "f1": "Ο χυμός του σταφυλιού είναι σχεδόν πάντα διαυγής: το χρώμα βρίσκεται στις φλούδες.",
+   "f2": "Λίγες ώρες με τις φλούδες, και γίνεται ροζέ. Μέρες ή εβδομάδες, και γίνεται ερυθρό.",
+   "f3": "Υπάρχει και η απευθείας πίεση: τα ερυθρά σταφύλια πιέζονται αμέσως, και το ροζέ βγαίνει πιο ανοιχτό και λεπτό.",
+   "f4": "Ανάμειξη λευκού και ερυθρού κρασιού; Στην Ευρώπη απαγορεύεται. Με μία μόνο εξαίρεση: τη ροζέ Σαμπάνια.",
+   "f5": "Και το ροζέ σερβίρεται δροσερό, στους επτά με δέκα βαθμούς."
+  },
+  "ru": {
+   "q": [
+    "Как делают",
+    "розовое вино?"
+   ],
+   "key": "Из красного винограда.",
+   "hook": "Как делают розовое вино?",
+   "a": "Из красного винограда.",
+   "chips": [
+    "светлый сок",
+    "цвет — в кожице",
+    "несколько часов: розовое",
+    "дни: красное",
+    "прямое прессование",
+    "светлее и нежнее",
+    "белое + красное: запрещено в ЕС",
+    "исключение: розовое шампанское",
+    "7–10 °C"
+   ],
+   "level": "ВИНО · УРОВЕНЬ 3",
+   "f1": "Сок винограда почти всегда светлый: цвет находится в кожице.",
+   "f2": "Несколько часов с кожицей — и это розовое. Дни или недели — и это красное.",
+   "f3": "Есть ещё прямое прессование: красный виноград отжимают сразу, и розовое получается светлее и нежнее.",
+   "f4": "Смешать белое вино с красным? В Европе это запрещено. За одним исключением: розовое шампанское.",
+   "f5": "А подают розовое охлаждённым, от семи до десяти градусов."
+  }
  },
  "swirl": {
   "it": {
@@ -379,6 +509,111 @@
    "level": "WINO · POZIOM 1",
    "f3": "Najlepszy jest kieliszek zwężający się ku górze: zatrzymuje aromaty.",
    "f4": "I trzymaj go za nóżkę, żeby dłoń nie ogrzewała wina."
+  },
+  "pt": {
+   "q": [
+    "Porque se roda",
+    "o vinho no copo?"
+   ],
+   "key": "Pelos aromas.",
+   "hook": "Porque se roda o vinho no copo?",
+   "a": "Para sentir melhor os aromas.",
+   "chips": [
+    "mais ar",
+    "mais aromas",
+    "um terço",
+    "fecha em cima",
+    "segure pelo pé"
+   ],
+   "level": "VINHO · NÍVEL 1",
+   "f1": "Ao rodar, o vinho encontra mais ar e liberta os seus aromas.",
+   "f2": "Por isso o copo só se enche até um terço.",
+   "f3": "O melhor é um copo que fecha em cima: retém os aromas.",
+   "f4": "E segure-o pelo pé, para a mão não aquecer o vinho."
+  },
+  "nl": {
+   "q": [
+    "Waarom walsen we",
+    "wijn in het glas?"
+   ],
+   "key": "Voor de aroma’s.",
+   "hook": "Waarom walsen we wijn in het glas?",
+   "a": "Om hem beter te ruiken.",
+   "chips": [
+    "meer lucht",
+    "meer aroma’s",
+    "een derde",
+    "bovenaan smaller",
+    "houd de steel vast"
+   ],
+   "level": "WIJN · NIVEAU 1",
+   "f1": "Door te walsen komt de wijn met meer lucht in contact en komen de aroma’s vrij.",
+   "f2": "Daarom vul je een glas maar voor een derde.",
+   "f3": "Het beste is een glas dat bovenaan smaller wordt: het houdt de aroma’s vast.",
+   "f4": "En houd het vast bij de steel, zodat je hand de wijn niet opwarmt."
+  },
+  "tr": {
+   "q": [
+    "Şarap kadehte",
+    "neden çevrilir?"
+   ],
+   "key": "Aromalar için.",
+   "hook": "Şarap kadehte neden çevrilir?",
+   "a": "Kokusunu daha iyi almak için.",
+   "chips": [
+    "daha çok hava",
+    "daha çok aroma",
+    "üçte bir",
+    "yukarı doğru daralır",
+    "sapından tut"
+   ],
+   "level": "ŞARAP · SEVİYE 1",
+   "f1": "Çevrildikçe şarap daha çok havayla buluşur ve aromalarını salar.",
+   "f2": "Bu yüzden kadeh yalnızca üçte bire kadar doldurulur.",
+   "f3": "En iyisi yukarı doğru daralan bir kadehtir: aromaları tutar.",
+   "f4": "Ve kadehi sapından tut ki elin şarabı ısıtmasın."
+  },
+  "el": {
+   "q": [
+    "Γιατί στροβιλίζουμε",
+    "το κρασί στο ποτήρι;"
+   ],
+   "key": "Για τα αρώματα.",
+   "hook": "Γιατί στροβιλίζουμε το κρασί στο ποτήρι;",
+   "a": "Για να το μυρίσουμε καλύτερα.",
+   "chips": [
+    "περισσότερος αέρας",
+    "περισσότερα αρώματα",
+    "ένα τρίτο",
+    "στενεύει προς τα πάνω",
+    "κράτα το από το πόδι"
+   ],
+   "level": "ΚΡΑΣΙ · ΕΠΙΠΕΔΟ 1",
+   "f1": "Με το στροβίλισμα το κρασί έρχεται σε επαφή με περισσότερο αέρα και απελευθερώνει τα αρώματά του.",
+   "f2": "Γι’ αυτό το ποτήρι γεμίζει μόνο κατά το ένα τρίτο.",
+   "f3": "Καλύτερο είναι ένα ποτήρι που στενεύει προς τα πάνω: συγκρατεί τα αρώματα.",
+   "f4": "Και κράτα το από το πόδι, για να μη ζεσταίνει το χέρι το κρασί."
+  },
+  "ru": {
+   "q": [
+    "Зачем вращают",
+    "вино в бокале?"
+   ],
+   "key": "Ради ароматов.",
+   "hook": "Зачем вращают вино в бокале?",
+   "a": "Чтобы лучше почувствовать аромат.",
+   "chips": [
+    "больше воздуха",
+    "больше ароматов",
+    "одна треть",
+    "сужается кверху",
+    "держите за ножку"
+   ],
+   "level": "ВИНО · УРОВЕНЬ 1",
+   "f1": "При вращении вино больше соприкасается с воздухом и раскрывает ароматы.",
+   "f2": "Поэтому бокал наполняют только на треть.",
+   "f3": "Лучше всего бокал, который сужается кверху: он удерживает ароматы.",
+   "f4": "И держите его за ножку, чтобы рука не нагревала вино."
   }
  },
  "tears": {
@@ -542,6 +777,106 @@
    ],
    "level": "WINO · POZIOM 3",
    "f3": "W słodkim winie wzmacnianym, takim jak porto, są gęste i powolne."
+  },
+  "pt": {
+   "q": [
+    "O que são",
+    "as lágrimas do vinho?"
+   ],
+   "key": "É o álcool.",
+   "hook": "O que são as lágrimas do vinho?",
+   "a": "São um efeito do álcool.",
+   "chips": [
+    "o álcool evapora",
+    "mais álcool, mais lágrimas",
+    "qualidade?",
+    "Porto",
+    "muito álcool, muito açúcar"
+   ],
+   "level": "VINHO · NÍVEL 3",
+   "f1": "O álcool evapora mais depressa do que a água, e o vinho sobe e volta a escorrer pelo copo.",
+   "f2": "Mais álcool ou mais açúcar, mais lágrimas. Mas não dizem nada sobre a qualidade.",
+   "f3": "Num vinho fortificado e doce, como o Porto, são densas e lentas."
+  },
+  "nl": {
+   "q": [
+    "Wat zijn",
+    "de tranen van wijn?"
+   ],
+   "key": "Het is de alcohol.",
+   "hook": "Wat zijn de tranen van wijn?",
+   "a": "Ze zijn een effect van alcohol.",
+   "chips": [
+    "alcohol verdampt",
+    "meer alcohol, meer tranen",
+    "kwaliteit?",
+    "Port",
+    "veel alcohol, veel suiker"
+   ],
+   "level": "WIJN · NIVEAU 3",
+   "f1": "Alcohol verdampt sneller dan water, dus de wijn kruipt langs het glas omhoog en loopt weer terug.",
+   "f2": "Meer alcohol of meer suiker, meer tranen. Maar over de kwaliteit zeggen ze niets.",
+   "f3": "Bij een zoete versterkte wijn, zoals port, zijn ze dik en traag."
+  },
+  "tr": {
+   "q": [
+    "Şarabın gözyaşları",
+    "nedir?"
+   ],
+   "key": "Alkol.",
+   "hook": "Şarabın gözyaşları nedir?",
+   "a": "Alkolün bir etkisidir.",
+   "chips": [
+    "alkol buharlaşır",
+    "çok alkol, çok gözyaşı",
+    "kalite?",
+    "Porto",
+    "çok alkol, çok şeker"
+   ],
+   "level": "ŞARAP · SEVİYE 3",
+   "f1": "Alkol sudan daha hızlı buharlaşır; şarap kadehin kenarından yükselir ve geri süzülür.",
+   "f2": "Daha çok alkol ya da şeker, daha çok gözyaşı. Ama kalite hakkında hiçbir şey söylemez.",
+   "f3": "Porto gibi tatlı ve güçlendirilmiş bir şarapta yoğun ve yavaştır."
+  },
+  "el": {
+   "q": [
+    "Τι είναι",
+    "τα δάκρυα του κρασιού;"
+   ],
+   "key": "Είναι το αλκοόλ.",
+   "hook": "Τι είναι τα δάκρυα του κρασιού;",
+   "a": "Είναι αποτέλεσμα του αλκοόλ.",
+   "chips": [
+    "το αλκοόλ εξατμίζεται",
+    "πιο πολύ αλκοόλ, πιο πολλά δάκρυα",
+    "ποιότητα;",
+    "Πόρτο",
+    "πολύ αλκοόλ, πολλή ζάχαρη"
+   ],
+   "level": "ΚΡΑΣΙ · ΕΠΙΠΕΔΟ 3",
+   "f1": "Το αλκοόλ εξατμίζεται πιο γρήγορα από το νερό, και το κρασί ανεβαίνει στο ποτήρι και ξανακυλά.",
+   "f2": "Περισσότερο αλκοόλ ή ζάχαρη, περισσότερα δάκρυα. Όμως δεν λένε τίποτα για την ποιότητα.",
+   "f3": "Σε ένα γλυκό ενισχυμένο κρασί, όπως το Πόρτο, είναι πυκνά και αργά."
+  },
+  "ru": {
+   "q": [
+    "Что такое",
+    "слёзы вина?"
+   ],
+   "key": "Это алкоголь.",
+   "hook": "Что такое слёзы вина?",
+   "a": "Это эффект алкоголя.",
+   "chips": [
+    "спирт испаряется",
+    "больше алкоголя — больше слёз",
+    "качество?",
+    "Портвейн",
+    "много алкоголя, много сахара"
+   ],
+   "level": "ВИНО · УРОВЕНЬ 3",
+   "f1": "Спирт испаряется быстрее воды, и вино поднимается по стенке бокала и стекает обратно.",
+   "f2": "Больше алкоголя или сахара — больше слёз. Но о качестве они ничего не говорят.",
+   "f3": "У сладкого креплёного вина, например портвейна, они густые и медленные."
   }
  },
  "lying": {
@@ -745,6 +1080,131 @@
    "level": "WINO · POZIOM 2",
    "f3": "Najlepsze miejsce jest chłodne, ciemne i bez wahań temperatury.",
    "f4": "A z zakrętką? Butelka może stać."
+  },
+  "pt": {
+   "q": [
+    "Porque se guardam",
+    "as garrafas deitadas?"
+   ],
+   "key": "Por causa da rolha.",
+   "hook": "Porque se guardam as garrafas deitadas?",
+   "a": "Por causa da rolha de cortiça.",
+   "chips": [
+    "rolha húmida",
+    "a rolha seca",
+    "ar",
+    "o vinho oxida",
+    "fresco",
+    "escuro",
+    "temperatura constante",
+    "cápsula de rosca",
+    "pode ficar de pé"
+   ],
+   "level": "VINHO · NÍVEL 2",
+   "f1": "Com a garrafa deitada, o vinho mantém a rolha húmida e elástica.",
+   "f2": "De pé, a rolha seca, deixa entrar o ar e o vinho oxida.",
+   "f3": "O sítio certo é fresco, escuro e sem variações de temperatura.",
+   "f4": "E com cápsula de rosca? A garrafa pode ficar de pé."
+  },
+  "nl": {
+   "q": [
+    "Waarom bewaar je",
+    "flessen liggend?"
+   ],
+   "key": "Voor de kurk.",
+   "hook": "Waarom bewaar je flessen liggend?",
+   "a": "Vanwege de kurk.",
+   "chips": [
+    "vochtige kurk",
+    "de kurk droogt uit",
+    "lucht",
+    "de wijn oxideert",
+    "koel",
+    "donker",
+    "constante temperatuur",
+    "schroefdop",
+    "mag blijven staan"
+   ],
+   "level": "WIJN · NIVEAU 2",
+   "f1": "Als de fles ligt, houdt de wijn de kurk vochtig en soepel.",
+   "f2": "Staand droogt de kurk uit, komt er lucht bij en oxideert de wijn.",
+   "f3": "De juiste plek is koel, donker en zonder temperatuurschommelingen.",
+   "f4": "En met een schroefdop? Dan mag de fles gewoon staan."
+  },
+  "tr": {
+   "q": [
+    "Şişeler neden",
+    "yatık saklanır?"
+   ],
+   "key": "Mantar için.",
+   "hook": "Şişeler neden yatık saklanır?",
+   "a": "Mantar tıpa yüzünden.",
+   "chips": [
+    "nemli mantar",
+    "mantar kurur",
+    "hava",
+    "şarap okside olur",
+    "serin",
+    "karanlık",
+    "sabit sıcaklık",
+    "vidalı kapak",
+    "dik durabilir"
+   ],
+   "level": "ŞARAP · SEVİYE 2",
+   "f1": "Şişe yatıkken şarap mantarı nemli ve esnek tutar.",
+   "f2": "Dik durunca mantar kurur, içeri hava girer ve şarap okside olur.",
+   "f3": "Doğru yer serin, karanlık ve sıcaklığı değişmeyen bir yerdir.",
+   "f4": "Peki vidalı kapakta? Şişe dik de durabilir."
+  },
+  "el": {
+   "q": [
+    "Γιατί οι φιάλες",
+    "φυλάσσονται ξαπλωτές;"
+   ],
+   "key": "Για τον φελλό.",
+   "hook": "Γιατί οι φιάλες φυλάσσονται ξαπλωτές;",
+   "a": "Εξαιτίας του φελλού.",
+   "chips": [
+    "υγρός φελλός",
+    "ο φελλός στεγνώνει",
+    "αέρας",
+    "το κρασί οξειδώνεται",
+    "δροσερό",
+    "σκοτεινό",
+    "σταθερή θερμοκρασία",
+    "βιδωτό πώμα",
+    "μπορεί να στέκεται όρθια"
+   ],
+   "level": "ΚΡΑΣΙ · ΕΠΙΠΕΔΟ 2",
+   "f1": "Όταν η φιάλη είναι ξαπλωτή, το κρασί κρατά τον φελλό υγρό και ελαστικό.",
+   "f2": "Όρθια, ο φελλός στεγνώνει, αφήνει τον αέρα να μπει και το κρασί οξειδώνεται.",
+   "f3": "Το σωστό μέρος είναι δροσερό, σκοτεινό και χωρίς αλλαγές θερμοκρασίας.",
+   "f4": "Και με βιδωτό πώμα; Η φιάλη μπορεί να στέκεται όρθια."
+  },
+  "ru": {
+   "q": [
+    "Почему бутылки",
+    "хранят лёжа?"
+   ],
+   "key": "Из-за пробки.",
+   "hook": "Почему бутылки хранят лёжа?",
+   "a": "Из-за корковой пробки.",
+   "chips": [
+    "влажная пробка",
+    "пробка высыхает",
+    "воздух",
+    "вино окисляется",
+    "прохладно",
+    "темно",
+    "постоянная температура",
+    "винтовая крышка",
+    "может стоять"
+   ],
+   "level": "ВИНО · УРОВЕНЬ 2",
+   "f1": "Когда бутылка лежит, вино сохраняет пробку влажной и упругой.",
+   "f2": "Стоя пробка высыхает, пропускает воздух, и вино окисляется.",
+   "f3": "Правильное место — прохладное, тёмное и без перепадов температуры.",
+   "f4": "А с винтовой крышкой? Бутылка может стоять."
   }
  },
  "brut": {
@@ -907,6 +1367,101 @@
    "level": "WINO · POZIOM 3",
    "f3": "Cała skala zaczyna się od Brut Nature, najbardziej wytrawnego: mniej niż trzy gramy.",
    "f4": "A kończy na Doux, najsłodszym: ponad pięćdziesiąt gramów."
+  },
+  "pt": {
+   "q": [
+    "Brut ou Extra Dry:",
+    "qual é o mais seco?"
+   ],
+   "key": "O Brut.",
+   "hook": "Brut ou Extra Dry: qual é o mais seco?",
+   "a": "O Brut.",
+   "chips": [
+    "menos de 12 g/l",
+    "12–17 g/l",
+    "gramas de açúcar por litro"
+   ],
+   "level": "VINHO · NÍVEL 3",
+   "f1": "Brut significa menos de doze gramas de açúcar por litro.",
+   "f2": "O Extra Dry, apesar do nome, é mais doce: de doze a dezassete gramas.",
+   "f3": "A escala completa começa no Brut Nature, o mais seco: menos de três gramas.",
+   "f4": "E vai até ao Doux, o mais doce: mais de cinquenta gramas."
+  },
+  "nl": {
+   "q": [
+    "Brut of Extra Dry:",
+    "welke is droger?"
+   ],
+   "key": "Brut.",
+   "hook": "Brut of Extra Dry: welke is droger?",
+   "a": "Brut.",
+   "chips": [
+    "minder dan 12 g/l",
+    "12–17 g/l",
+    "gram suiker per liter"
+   ],
+   "level": "WIJN · NIVEAU 3",
+   "f1": "Brut betekent minder dan twaalf gram suiker per liter.",
+   "f2": "Extra Dry is, ondanks de naam, zoeter: twaalf tot zeventien gram.",
+   "f3": "De hele schaal begint bij Brut Nature, de droogste: minder dan drie gram.",
+   "f4": "En eindigt bij Doux, de zoetste: meer dan vijftig gram."
+  },
+  "tr": {
+   "q": [
+    "Brut mu, Extra Dry mı:",
+    "hangisi daha sek?"
+   ],
+   "key": "Brut.",
+   "hook": "Brut mu, Extra Dry mı: hangisi daha sek?",
+   "a": "Brut.",
+   "chips": [
+    "12 g/l’den az",
+    "12–17 g/l",
+    "litrede gram şeker"
+   ],
+   "level": "ŞARAP · SEVİYE 3",
+   "f1": "Brut, litrede on iki gramdan az şeker demektir.",
+   "f2": "Extra Dry ise adına rağmen daha tatlıdır: on iki ile on yedi gram arası.",
+   "f3": "Tam ölçek en sek olan Brut Nature ile başlar: üç gramdan az.",
+   "f4": "Ve en tatlı olan Doux ile biter: elli gramdan fazla."
+  },
+  "el": {
+   "q": [
+    "Brut ή Extra Dry:",
+    "ποιο είναι πιο ξηρό;"
+   ],
+   "key": "Το Brut.",
+   "hook": "Brut ή Extra Dry: ποιο είναι πιο ξηρό;",
+   "a": "Το Brut.",
+   "chips": [
+    "κάτω από 12 g/l",
+    "12–17 g/l",
+    "γραμμάρια ζάχαρης ανά λίτρο"
+   ],
+   "level": "ΚΡΑΣΙ · ΕΠΙΠΕΔΟ 3",
+   "f1": "Brut σημαίνει λιγότερα από δώδεκα γραμμάρια ζάχαρης ανά λίτρο.",
+   "f2": "Το Extra Dry, παρά το όνομά του, είναι πιο γλυκό: δώδεκα έως δεκαεπτά γραμμάρια.",
+   "f3": "Η πλήρης κλίμακα ξεκινά από το Brut Nature, το πιο ξηρό: λιγότερα από τρία γραμμάρια.",
+   "f4": "Και φτάνει στο Doux, το πιο γλυκό: πάνω από πενήντα γραμμάρια."
+  },
+  "ru": {
+   "q": [
+    "Brut или Extra Dry:",
+    "что суше?"
+   ],
+   "key": "Brut.",
+   "hook": "Brut или Extra Dry: что суше?",
+   "a": "Brut.",
+   "chips": [
+    "меньше 12 г/л",
+    "12–17 г/л",
+    "граммы сахара на литр"
+   ],
+   "level": "ВИНО · УРОВЕНЬ 3",
+   "f1": "Brut означает меньше двенадцати граммов сахара на литр.",
+   "f2": "Extra Dry, несмотря на название, слаще: от двенадцати до семнадцати граммов.",
+   "f3": "Вся шкала начинается с Brut Nature, самого сухого: меньше трёх граммов.",
+   "f4": "И заканчивается на Doux, самом сладком: больше пятидесяти граммов."
   }
  },
  "cold": {
@@ -1086,6 +1641,145 @@
    "level": "WINO · POZIOM 1",
    "f3": "Do otwierania też musi być zimne: ciśnienie jest niższe, więc jest bezpieczniej.",
    "f4": "Potem przechyl butelkę, przytrzymaj korek i obracaj butelką."
+  },
+  "pt": {
+   "q": [
+    "Porque se serve",
+    "o espumante bem fresco?"
+   ],
+   "key": "Pelas bolhas.",
+   "hook": "Porque se serve o espumante bem fresco?",
+   "a": "Para manter as bolhas no vinho.",
+   "chips": [
+    "6–10 °C",
+    "o CO₂ fica no vinho",
+    "muita espuma",
+    "vinho sem gás",
+    "garrafa bem fria",
+    "rode a garrafa, não a rolha"
+   ],
+   "level": "VINHO · NÍVEL 1",
+   "f1": "No vinho frio, o dióxido de carbono fica dissolvido durante mais tempo.",
+   "f2": "Se estiver quente, o gás escapa de imediato: muita espuma, e depois um vinho sem gás.",
+   "f3": "Também para o abrir deve estar frio: a pressão é mais baixa e é mais seguro.",
+   "f4": "Depois incline a garrafa, segure a rolha e rode a garrafa."
+  },
+  "nl": {
+   "q": [
+    "Waarom serveer je",
+    "mousserende wijn goed koud?"
+   ],
+   "key": "Voor de bubbels.",
+   "hook": "Waarom serveer je mousserende wijn goed koud?",
+   "a": "Om de bubbels in de wijn te houden.",
+   "chips": [
+    "6–10 °C",
+    "het koolzuur blijft in de wijn",
+    "veel schuim",
+    "vlakke wijn",
+    "goed gekoelde fles",
+    "draai de fles, niet de kurk"
+   ],
+   "level": "WIJN · NIVEAU 1",
+   "f1": "In koude wijn blijft het koolzuur langer opgelost.",
+   "f2": "Is hij warm, dan ontsnapt het gas meteen: veel schuim, en daarna een vlakke wijn.",
+   "f3": "Ook om hem te openen moet hij koud zijn: de druk is lager, dus het is veiliger.",
+   "f4": "Houd dan de fles schuin, houd de kurk vast en draai aan de fles."
+  },
+  "tr": {
+   "q": [
+    "Köpüklü şarap neden",
+    "çok soğuk servis edilir?"
+   ],
+   "key": "Kabarcıklar için.",
+   "hook": "Köpüklü şarap neden çok soğuk servis edilir?",
+   "a": "Kabarcıklar şarapta kalsın diye.",
+   "chips": [
+    "6–10 °C",
+    "CO₂ şarapta kalır",
+    "çok köpük",
+    "gazı kaçmış şarap",
+    "iyi soğutulmuş şişe",
+    "mantarı değil, şişeyi çevir"
+   ],
+   "level": "ŞARAP · SEVİYE 1",
+   "f1": "Soğuk şarapta karbondioksit daha uzun süre çözünmüş kalır.",
+   "f2": "Sıcaksa gaz hemen kaçar: çok köpük, sonra da gazı kaçmış bir şarap.",
+   "f3": "Açarken de soğuk olmalı: basınç daha düşüktür, daha güvenlidir.",
+   "f4": "Sonra şişeyi eğ, mantarı sabit tut ve şişeyi çevir."
+  },
+  "el": {
+   "q": [
+    "Γιατί ο αφρώδης οίνος",
+    "σερβίρεται πολύ κρύος;"
+   ],
+   "key": "Για τις φυσαλίδες.",
+   "hook": "Γιατί ο αφρώδης οίνος σερβίρεται πολύ κρύος;",
+   "a": "Για να μείνουν οι φυσαλίδες στο κρασί.",
+   "chips": [
+    "6–10 °C",
+    "το CO₂ μένει στο κρασί",
+    "πολύς αφρός",
+    "κρασί χωρίς φυσαλίδες",
+    "καλά παγωμένη φιάλη",
+    "γύρνα τη φιάλη, όχι τον φελλό"
+   ],
+   "level": "ΚΡΑΣΙ · ΕΠΙΠΕΔΟ 1",
+   "f1": "Στο κρύο κρασί το διοξείδιο του άνθρακα μένει διαλυμένο περισσότερη ώρα.",
+   "f2": "Αν είναι ζεστό, το αέριο φεύγει αμέσως: πολύς αφρός, και μετά ένα κρασί χωρίς φυσαλίδες.",
+   "f3": "Και για να ανοίξει πρέπει να είναι κρύο: η πίεση είναι χαμηλότερη και είναι πιο ασφαλές.",
+   "f4": "Μετά γείρε τη φιάλη, κράτα σταθερό τον φελλό και γύρνα τη φιάλη."
+  },
+  "ru": {
+   "q": [
+    "Почему игристое вино",
+    "подают хорошо охлаждённым?"
+   ],
+   "key": "Ради пузырьков.",
+   "hook": "Почему игристое вино подают хорошо охлаждённым?",
+   "a": "Чтобы пузырьки остались в вине.",
+   "chips": [
+    "6–10 °C",
+    "CO₂ остаётся в вине",
+    "много пены",
+    "вино без пузырьков",
+    "хорошо охлаждённая бутылка",
+    "вращайте бутылку, а не пробку"
+   ],
+   "level": "ВИНО · УРОВЕНЬ 1",
+   "f1": "В холодном вине углекислый газ дольше остаётся растворённым.",
+   "f2": "Если оно тёплое, газ уходит сразу: много пены, а потом вино без пузырьков.",
+   "f3": "Открывать его тоже нужно холодным: давление ниже, и это безопаснее.",
+   "f4": "Затем наклоните бутылку, придержите пробку и поворачивайте бутылку."
+  }
+ },
+ "_alias": {
+  "pt": {
+   "Extra Dry": "extra drai",
+   "Brut Nature": "brute natur",
+   "Doux": "du"
+  },
+  "nl": {
+   "Brut Nature": "bruut natuur",
+   "Doux": "doe"
+  },
+  "tr": {
+   "Extra Dry": "ekstra dray",
+   "Brut Nature": "brüt natür",
+   "Doux": "du",
+   "Champagne": "şampanya"
+  },
+  "el": {
+   "Extra Dry": "έξτρα ντράι",
+   "Brut Nature": "μπρουτ νατύρ",
+   "Brut": "μπρουτ",
+   "Doux": "ντου"
+  },
+  "ru": {
+   "Extra Dry": "экстра драй",
+   "Brut Nature": "брют натюр",
+   "Brut": "брют",
+   "Doux": "ду"
   }
  }
 }

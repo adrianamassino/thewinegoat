@@ -1,0 +1,59 @@
+{
+ "id": "short-swirl",
+ "topic": "short",
+ "lang": "nl",
+ "voice": "nl-NL-FennaNeural",
+ "labels": {
+  "kind": "swirl",
+  "q1": "Waarom walsen we",
+  "q2": "wijn in het glas?",
+  "key": "Voor de aroma’s.",
+  "split": 0.5,
+  "split4": 0.55,
+  "level": "WIJN · NIVEAU 1",
+  "c1": "meer lucht",
+  "c2": "meer aroma’s",
+  "c3": "een derde",
+  "c4": "bovenaan smaller",
+  "c5": "houd de steel vast"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Waarom walsen we wijn in het glas?"
+  },
+  {
+   "scene": "a",
+   "text": "Om hem beter te ruiken."
+  },
+  {
+   "scene": "f1",
+   "text": "Door te walsen komt de wijn met meer lucht in contact en komen de aroma’s vrij."
+  },
+  {
+   "scene": "f2",
+   "text": "Daarom vul je een glas maar voor een derde."
+  },
+  {
+   "scene": "f3",
+   "text": "Het beste is een glas dat bovenaan smaller wordt: het houdt de aroma’s vast."
+  },
+  {
+   "scene": "f4",
+   "text": "En houd het vast bij de steel, zodat je hand de wijn niet opwarmt."
+  },
+  {
+   "scene": "ask",
+   "text": "Wist je dat?"
+  },
+  {
+   "scene": "ask",
+   "text": "Laat het weten in de reacties."
+  },
+  {
+   "scene": "end",
+   "text": "Bij The Wine Goat train je voor het WSET-examen, of ontdek je wijn al spelend.",
+   "say": "Bij <sub alias=\"de wajn goot\">The Wine Goat</sub> train je voor het <sub alias=\"dubbeljoe es ie tie\">WSET</sub>-examen, of ontdek je wijn al spelend."
+  }
+ ]
+}

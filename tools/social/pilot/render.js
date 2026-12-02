@@ -21,6 +21,16 @@ const html = `<!doctype html><html><head><meta charset="utf-8"><base href="file:
 @font-face{font-family:"DM Sans";font-weight:500;src:url(fonts/dmsans-ext-500.woff2) format("woff2");unicode-range:U+0100-02AF,U+1E00-1EFF,U+2020,U+20A0-20AB,U+20AD-20CF,U+2113,U+2C60-2C7F,U+A720-A7FF}
 @font-face{font-family:"DM Sans";font-weight:700;src:url(fonts/dmsans-ext-700.woff2) format("woff2");unicode-range:U+0100-02AF,U+1E00-1EFF,U+2020,U+20A0-20AB,U+20AD-20CF,U+2113,U+2C60-2C7F,U+A720-A7FF}
 @font-face{font-family:"DM Sans";font-weight:800;src:url(fonts/dmsans-ext-800.woff2) format("woff2");unicode-range:U+0100-02AF,U+1E00-1EFF,U+2020,U+20A0-20AB,U+20AD-20CF,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Fraunces";font-weight:600;src:url(tools/social/pilot/fonts/serif-greek-600.woff2) format("woff2");unicode-range:U+0370-03FF,U+1F00-1FFF}
+@font-face{font-family:"Fraunces";font-weight:800;src:url(tools/social/pilot/fonts/serif-greek-800.woff2) format("woff2");unicode-range:U+0370-03FF,U+1F00-1FFF}
+@font-face{font-family:"DM Sans";font-weight:500;src:url(tools/social/pilot/fonts/sans-greek-500.woff2) format("woff2");unicode-range:U+0370-03FF,U+1F00-1FFF}
+@font-face{font-family:"DM Sans";font-weight:700;src:url(tools/social/pilot/fonts/sans-greek-700.woff2) format("woff2");unicode-range:U+0370-03FF,U+1F00-1FFF}
+@font-face{font-family:"DM Sans";font-weight:800;src:url(tools/social/pilot/fonts/sans-greek-800.woff2) format("woff2");unicode-range:U+0370-03FF,U+1F00-1FFF}
+@font-face{font-family:"Fraunces";font-weight:600;src:url(tools/social/pilot/fonts/serif-cyrillic-600.woff2) format("woff2");unicode-range:U+0400-052F,U+2116}
+@font-face{font-family:"Fraunces";font-weight:800;src:url(tools/social/pilot/fonts/serif-cyrillic-800.woff2) format("woff2");unicode-range:U+0400-052F,U+2116}
+@font-face{font-family:"DM Sans";font-weight:500;src:url(tools/social/pilot/fonts/sans-cyrillic-500.woff2) format("woff2");unicode-range:U+0400-052F,U+2116}
+@font-face{font-family:"DM Sans";font-weight:700;src:url(tools/social/pilot/fonts/sans-cyrillic-700.woff2) format("woff2");unicode-range:U+0400-052F,U+2116}
+@font-face{font-family:"DM Sans";font-weight:800;src:url(tools/social/pilot/fonts/sans-cyrillic-800.woff2) format("woff2");unicode-range:U+0400-052F,U+2116}
 html,body{margin:0;background:#000}canvas{display:block}</style></head><body><canvas id="c" width="1080" height="1920"></canvas>
 <script>window.TL=${JSON.stringify(TL)};window.TX=${JSON.stringify(TX)};</script><script src="tools/social/pilot/champagne.js"></script>${TOPIC}</body></html>`;
 (async () => {
