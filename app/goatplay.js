@@ -56,8 +56,8 @@ const TX={
  enter:["Invio","Entrée","Enter"],
  lvl:["Livello","Niveau","Level"],
  toNext:["{n} XP al prossimo livello","{n} XP avant le niveau suivant","{n} XP to the next level"],
- bridgeT:["Ti piace? Puoi andare oltre.","Ça vous plaît ? Vous pouvez aller plus loin.","Enjoying it? You can go further."],
- bridgeD:["Scopri la preparazione agli esami di vino: percorso, simulazioni a tempo e risposte corrette.","Découvrez la préparation aux examens de vin : parcours, examens blancs et corrigés.","Discover wine exam preparation: a study path, timed mock exams and model answers."],
+ bridgeT:["Vuoi prepararti a un esame di vino?","Vous voulez préparer un examen de vin ?","Want to prepare for a wine exam?"],
+ bridgeD:["Goat Academy è la parte dedicata agli esami: percorso di studio, simulazioni a tempo e risposte corrette.","Goat Academy est la partie dédiée aux examens : parcours d'étude, examens blancs et corrigés.","Goat Academy is the part made for exams: a study path, timed mock exams and model answers."],
  bridgeGo:["Vai alla preparazione esami","Voir la préparation aux examens","Go to exam prep"],
  obExam:["Preparo un esame di vino","Je prépare un examen de vin","I'm preparing a wine exam"],
  obExamD:["Percorso su misura, simulazioni, piano di studio","Parcours sur mesure, examens blancs, plan d'étude","Tailor-made path, mock exams, study plan"],
@@ -229,7 +229,8 @@ try{ GNAME.g_gp="gpTitleKey"; ["it","fr","en"].forEach((l,i)=>{ T[l].gpTitleKey=
 /* ---------- Goat Play home (the Play tab) ---------- */
 function homeHTML(rest){ const lad=ladder(), done=S.daily===today();
   const card=(g,ic,k)=>`<button type="button" class="gpgame" data-gp="start" data-v="${g}"><span class="gpgi">${ic}</span><b>${E(tx(k))}</b><small>${E(tx(k+"D"))}</small></button>`;
-  let extra=""; try{ const m=/<div class="(?:gamegrid|hublist)">[\s\S]*<\/div>(?=\s*<\/section>)/.exec(rest||""); if(m) extra=`<h2 class="hsec">${E(tx("more"))}</h2>${m[0]}`; }catch(e){}
+  const pm=mode()==="play";
+  let extra=""; if(!pm) try{ const m=/<div class="(?:gamegrid|hublist)">[\s\S]*<\/div>(?=\s*<\/section>)/.exec(rest||""); if(m) extra=`<h2 class="hsec">${E(tx("more"))}</h2>${m[0]}`; }catch(e){}
   return `<section class="view hub area-play gphome">
    <div class="gphero"><div><small>${E(tx("kick"))}</small><h1>${E(tx("title"))}</h1><p>${E(tx("intro"))}</p></div>${gfree("n33",110)}</div>
    <div class="gplv"><div class="gplvt"><b>${E(tx("lvl"))} ${lad.i+1} · ${E(lad.name)}</b><span>⚡ ${lad.xp} XP</span></div><div class="gplvb"><i style="width:${Math.round(lad.p*100)}%"></i></div>${lad.next?`<small>${E(tx("toNext").replace("{n}",lad.next))}</small>`:""}</div>
@@ -238,9 +239,13 @@ function homeHTML(rest){ const lad=ladder(), done=S.daily===today();
    <div class="gpgrid">${card("grape","🍇","gGrape")}${card("word","🔤","gWord")}${card("lie","🤥","gLie")}${card("pair","🍽️","gPair")}</div>
    ${extra}
    <h2 class="hsec">${E(tx("soon"))}</h2><ul class="gpsoon">${["soon1","soon2","soon3","soon4"].map(k=>`<li>${E(tx(k))}</li>`).join("")}</ul>
-   <div class="gpbridge"><b>${E(tx("bridgeT"))}</b><p>${E(tx("bridgeD"))}</p><button type="button" class="btn" data-gp="academy">${E(tx("bridgeGo"))}</button></div>
+   <div class="gpbridge"><small>Goat Academy</small><b>${E(tx("bridgeT"))}</b><p>${E(tx("bridgeD"))}</p><button type="button" class="btn" data-gp="academy">🎓 Goat Academy</button></div>
+   ${pm?`<button type="button" class="gpset" data-go="settings">⚙️ ${E(t("meSet"))}</button>`:""}
   </section>`; }
-{ const _rg=render; render=function(){ try{ document.body.classList.toggle("gpon",view==="g_gp"); }catch(e){} return _rg.apply(this,arguments); }; }
+/* Play mode is its own world: only Goat Play, its games and the settings; nothing from exam prep */
+const playOK=v=>v==="play"||v==="g_gp"||v==="settings"||v==="start";
+{ const _rg=render; render=function(){ try{ const pm=mode()==="play"; if(pm&&!playOK(view)){ view="play"; if(typeof quiz!=="undefined") quiz=null; }
+    document.body.classList.toggle("gpmode",pm&&view!=="start"); document.body.classList.toggle("gpon",view==="g_gp"); }catch(e){} return _rg.apply(this,arguments); }; }
 { const _rp=renderPlay; renderPlay=function(){ let rest=""; try{ rest=_rp.apply(this,arguments); }catch(e){} return homeHTML(rest); }; }
 
 /* ---------- entrance: two doors ---------- */
@@ -270,6 +275,10 @@ document.addEventListener("click",e=>{ const b=e.target.closest&&e.target.closes
 
 /* ---------- styles ---------- */
 try{ const st=document.createElement("style"); st.textContent=`
+body.gpmode .tabs,body.gpmode .bellb,body.gpmode .dkWalk,body.gpmode .appwalk,body.gpmode .lvsw{display:none!important}
+body.gpmode #main{padding-bottom:24px}
+.gpbridge small{display:block;font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:.72rem;color:#8c1d40;margin-bottom:4px}
+.gpset{font:inherit;display:block;margin:6px auto 18px;background:none;border:0;color:var(--muted,#6b5a5e);font-weight:700;cursor:pointer;padding:10px}
 body.gpon .scanfab,body.gpon .dkWalk,body.gpon .appwalk{display:none!important}
 .gphero{display:flex;align-items:center;justify-content:space-between;gap:10px;border-radius:26px;padding:20px 20px 18px;color:#fff;background:linear-gradient(135deg,#8c1d40 0%,#5c1f4f 60%,#3d2152 100%);box-shadow:0 18px 36px -22px rgba(60,10,40,.8)}
 .gphero small{font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:.72rem;color:#f3cf7a}
@@ -309,6 +318,6 @@ html body .gpdgo{width:auto!important;min-height:46px!important;padding:0 22px!i
 `; document.head.appendChild(st); }catch(e){}
 
 /* a play-mode visitor who lands on Today for the first time in a session goes to Goat Play */
-try{ if(mode()==="play"&&!/[#&]go=/.test(location.hash||"")&&!sessionStorage.getItem("gp-landed")){ sessionStorage.setItem("gp-landed","1"); setTimeout(()=>{ try{ if(view==="home"&&!quiz) go("play"); }catch(e){} },200); } }catch(e){}
-try{ if(view==="play"||view==="start") render(); }catch(e){}
+try{ if(mode()==="play"){ setTimeout(()=>{ try{ if(!playOK(view)) go("play"); }catch(e){} },150); } }catch(e){}
+try{ render(); }catch(e){}
 })();
