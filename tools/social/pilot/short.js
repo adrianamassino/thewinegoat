@@ -214,7 +214,7 @@ const ILL = {
     page(t, -1, T.f1, () => {                              // two bottles, two prices
       stillBottle({ x: 300, y: 1010, s: .78, fill: .86, col: WINE.gold, t }); stillBottle({ x: 780, y: 1010, s: .78, fill: .86, col: WINE.gold, t });
       fizz(300, 1290, 960, 120, 10, .8); fizz(780, 1290, 960, 120, 10, .8, 40);
-      chip('Champagne', 300, 1400, pop(t, .2, .4), { bg: C.gold, col: C.ink, size: 52 }); chip('Prosecco', 780, 1400, pop(t, .35, .4), { size: 52 });
+      chip('Champagne', 300, 1385, pop(t, .2, .4), { bg: C.gold, col: C.ink, size: 52 }); chip('Prosecco', 780, 1385, pop(t, .35, .4), { size: 52 });
       for (let i = 0; i < 4; i++) coin(300, 640 - i * 26, pop(t, .5 + i * .12, .3)); coin(780, 640, pop(t, .6, .3));
     });
     page(t, T.f1, T.f2, () => {                            // still wine + sugar + yeast
@@ -223,7 +223,7 @@ const ILL = {
       for (let i = 0; i < 3; i++) { const f = io(seg(go, i * .15, .6 + i * .15)); if (f > 0 && f < 1) sugar(470 + i * 70, lerp(470, 900, f), 1, f * 3 + i); }
       for (let i = 0; i < 14; i++) { const f = seg(go, .2 + rnd(i) * .3, .8 + rnd(i) * .2); if (f > 0 && f < 1) { c.fillStyle = '#e9dcb4'; c.beginPath(); c.arc(430 + rnd(i * 3) * 220, lerp(480, 900, f), 7, 0, 7); c.fill(); } }
       chip(TX.c1, 540, 480, pop(t, T.f1 + .5) * (1 - seg(t, T.f1 + 1.4, T.f1 + 1.6)), {}); chip(TX.c2, 540, 480, pop(t, T.f1 + 1.7), {});
-      chip(TX.c3, 540, 1440, pop(t, T.f1 + 3.2), { bg: C.gold, col: C.ink, size: 52 });
+      chip(TX.c3, 540, 1340, pop(t, T.f1 + 3.2), { bg: C.gold, col: C.ink, size: 52 });
     });
     page(t, T.f2, T.f3, () => {                            // Prosecco: one big pressure tank
       c.save(); c.translate(540, 980); c.fillStyle = '#7d8590'; rr(-200, 300, 40, 150, 8); c.fill(); rr(160, 300, 40, 150, 8); c.fill();
@@ -232,24 +232,24 @@ const ILL = {
       c.save(); c.beginPath(); c.arc(0, -20, 120, 0, 7); c.clip(); c.fillStyle = WINE.gold; c.fillRect(-130, -150, 260, 260); c.restore(); c.strokeStyle = '#4c535d'; c.lineWidth = 14; c.beginPath(); c.arc(0, -20, 120, 0, 7); c.stroke();
       c.fillStyle = '#fbf7f1'; c.beginPath(); c.arc(150, -300, 46, 0, 7); c.fill(); c.strokeStyle = '#4c535d'; c.lineWidth = 8; c.stroke(); c.strokeStyle = '#d8433c'; c.lineWidth = 7; c.lineCap = 'round'; const an = lerp(-2.4, -.5, io(seg(t, T.f2 + .4, T.f2 + 2))) + Math.sin(t * 9) * .03; c.beginPath(); c.moveTo(150, -300); c.lineTo(150 + Math.cos(an) * 32, -300 + Math.sin(an) * 32); c.stroke(); c.restore();
       fizz(540, 1060, 860, 190, 22, 1);
-      chip(TX.c4, 540, 470, pop(t, T.f2 + .3), { bg: C.gold, col: C.ink, size: 52 }); chip(TX.c5, 240, 1460, pop(t, T.f2m - .2), {}); chip(TX.c6, 800, 1460, pop(t, T.f2m + .9), {});
+      chip(TX.c4, 540, 470, pop(t, T.f2 + .3), { bg: C.gold, col: C.ink, size: 52 }); chip(TX.c5, 240, 1340, pop(t, T.f2m - .2), {}); chip(TX.c6, 800, 1340, pop(t, T.f2m + .9), {});
     });
     page(t, T.f3, T.f4, () => {                            // Champagne: in every single bottle
       [230, 540, 850].forEach((x, i) => { const k = pop(t, T.f3 + .2 + i * .18, .35); if (k <= 0) return; stillBottle({ x, y: 1000 + (1 - Math.min(k, 1)) * 200, s: .66, fill: .86, col: WINE.gold, t }); fizz(x, 1230, 950, 100, 12, Math.min(k, 1), i * 30); });
-      chip(TX.c7, 540, 470, pop(t, T.f3 + .5), { bg: C.gold, col: C.ink, size: 50 }); chip(TX.c8, 540, 1460, pop(t, T.f3 + 2), {});
+      chip(TX.c7, 540, 470, pop(t, T.f3 + .5), { bg: C.gold, col: C.ink, size: 50 }); chip(TX.c8, 540, 1340, pop(t, T.f3 + 2), {});
     });
     page(t, T.f4, T.f5, () => {                            // lees ageing: the months go by
-      stillBottle({ x: 540, y: 1080, s: .98, rot: Math.PI / 2, fill: .86, col: WINE.gold, t }); lees(600, 1168, 420, seg(t, T.f4 + .3, T.f4 + 1.2));
+      stillBottle({ x: 540, y: 1080, s: .98, rot: Math.PI / 2, fill: .86, col: WINE.gold, t }); lees(380, 1166, 380, seg(t, T.f4 + .3, T.f4 + 1.2));
       const f4 = TL.lines.find((l) => l.scene === 'f4'), n = Math.round(lerp(0, 12, io(seg(t, T.f4 + .5, T.f4 + f4.d * .55)))), k = pop(t, T.f4 + .3, .4);
       c.save(); c.translate(540, 640); c.scale(k, k); c.shadowColor = 'rgba(10,2,6,.8)'; c.shadowBlur = 30; txt(String(n), 0, -60, 240, { serif: true, w: 800, col: '#f3d488' }); fitTxt(TX.c9, 0, 90, 62, 900, { w: 700, col: C.cream }); c.restore();
-      wisps(540, 960, t, seg(t, T.f4 + f4.d * .6, T.f4 + f4.d * .6 + .6) * .8, 3); chip(TX.c10, 540, 1450, pop(t, T.f4 + f4.d * .62), { bg: C.gold, col: C.ink, size: 54 });
+      wisps(540, 960, t, seg(t, T.f4 + f4.d * .6, T.f4 + f4.d * .6 + .6) * .8, 3); chip(TX.c10, 540, 1340, pop(t, T.f4 + f4.d * .62), { bg: C.gold, col: C.ink, size: 54 });
     });
     page(t, T.f5, undefined, () => {                       // riddling: neck down, the yeast gathers in the neck; then it is removed
       const f5 = TL.lines.find((l) => l.scene === 'f5'), tip = io(seg(t, T.f5 + .2, T.f5 + 1.6)), rot = lerp(Math.PI / 2, Math.PI * .86, tip), out = seg(t, T.f5 + f5.d * .42, T.f5 + f5.d * .42 + .5);
       stillBottle({ x: 540, y: 960 + Math.sin(t * 8) * 5 * tip * (1 - out), s: .98, rot, fill: .86, col: WINE.gold, t });
-      const lx = 540 + Math.sin(rot) * 340, ly = 960 - Math.cos(rot) * 340; lees(lerp(600, lx, tip) + out * 260, lerp(1050, ly, tip) + out * 200, lerp(420, 50, tip), (1 - out) * .95);
+      const lx = 540 + Math.sin(rot) * 235, ly = 960 - Math.cos(rot) * 235; lees(lerp(380, lx, tip) + out * 260, lerp(1046, ly, tip) + out * 200, lerp(380, 44, tip), (1 - out) * .95);
       chip(TX.c11, 280, 520, pop(t, T.f5 + .5) * (1 - out), {}); chip(TX.c12, 280, 520, pop(t, T.f5 + f5.d * .42), {});
-      chip(TX.c13, 540, 1460, pop(t, T.f5 + f5.d * .62), { bg: C.gold, col: C.ink, size: 54 });
+      chip(TX.c13, 540, 1340, pop(t, T.f5 + f5.d * .62), { bg: C.gold, col: C.ink, size: 54 });
     });
   },
 };
