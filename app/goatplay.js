@@ -7,7 +7,10 @@
 (function(){
 "use strict";
 if(typeof render!=="function"||typeof GEXT==="undefined") return;
-const W=a=>a[Math.min(2,(typeof L==="function"?L():2))]||a[2];
+const GPL=()=>{ let c=""; try{ if(typeof lang==="string") c=lang; }catch(e){} if(!c){ try{ c=lsGet("twg-lang")||""; }catch(e){} } return c; };
+const GPD=()=>{ const c=GPL(); return (window.GPX&&window.GPX[c])||null; };
+const W=a=>{ const c=GPL(); if(c==="it") return a[0]; if(c==="fr") return a[1]; const d=GPD(); return (d&&d[a[2]])||a[2]; };
+(function(){ const c=GPL(); if(["es","es-ar","de","pt"].indexOf(c)<0) return; window.GPXready=function(){ try{ if(typeof view!=="undefined"&&(view==="play"||view==="g_gp")) render(); }catch(e){} }; const sc=document.createElement("script"); sc.src="gp-i18n/"+c+".js?v=1"; document.head.appendChild(sc); })();
 const E=s=>esc(s);
 const KEY="twg-play";
 let S=(()=>{ try{ const x=JSON.parse(lsGet(KEY)||"null"); if(x&&typeof x==="object") return x; }catch(e){} return {xp:0,daily:"",n:{},ww:{}}; })();
@@ -297,7 +300,7 @@ try{ GNAME.g_gp="gpTitleKey"; ["it","fr","en"].forEach((l,i)=>{ T[l].gpTitleKey=
   GEXT.g_gp={n:()=>({}),ic:"guess",gk:"n13",r:()=>{ const G=GM; if(!G||!G.g) return homeHTML(""); if(G.g==="word") return wordHTML(G); if(G.g==="league") return leagueHTML(); return G.fin?endHTML(G):roundHTML(G); }}; }catch(e){}
 
 /* ---------- Goat Play home (the Play tab) ---------- */
-function streakHTML(){ const n=streakN(), pt=playedToday(); let dots=""; try{ const ds=duoDays(); for(let i=6;i>=0;i--){ const d=new Date(Date.now()-i*864e5), on=ds.has(dayKey(d.getTime())); dots+=`<span class="${on?"on":""}${i===0?" td":""}">${E([["D","L","M","M","G","V","S"],["D","L","M","M","J","V","S"],["S","M","T","W","T","F","S"]][Math.min(2,typeof L==="function"?L():2)][d.getDay()])}</span>`; } }catch(e){}
+function streakHTML(){ const n=streakN(), pt=playedToday(); let dots=""; try{ const ds=duoDays(); for(let i=6;i>=0;i--){ const d=new Date(Date.now()-i*864e5), on=ds.has(dayKey(d.getTime())); dots+=`<span class="${on?"on":""}${i===0?" td":""}">${E((c=>c==="it"?"DLMMGVS":c==="fr"?"DLMMJVS":((GPD()||{}).__days||"SMTWTFS"))(GPL())[d.getDay()])}</span>`; } }catch(e){}
   let np=""; try{ np=typeof Notification==="undefined"?"":Notification.permission; }catch(e){}
   const rem=np==="granted"?`<small class="gprem on">🔔 ${E(tx("remindOn"))}</small>`:np==="denied"?`<small class="gprem">${E(tx("remindNo"))}</small>`:np==="default"?`<button type="button" class="gprem btnl" data-gp="remind">🔔 ${E(tx("remind"))}</button>`:"";
   return `<div class="gpstreak${pt?" done":""}"><div class="gpsn"><span class="gpfire">🔥</span><b>${n}</b><small>${E(tx("strk"))}</small></div><div class="gpsr"><div class="gpdots">${dots}</div><p>${E(tx(pt?"strkDone":n?"strkKeep":"strk0"))}</p>${rem}</div></div>`; }
