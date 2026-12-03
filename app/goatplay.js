@@ -7,10 +7,10 @@
 (function(){
 "use strict";
 if(typeof render!=="function"||typeof GEXT==="undefined") return;
-const GPL=()=>{ let c=""; try{ if(typeof lang==="string") c=lang; }catch(e){} if(!c){ try{ c=lsGet("twg-lang")||""; }catch(e){} } return c; };
+const GPX_ONLY=["pl"]; const GPL=()=>{ let c=""; try{ const q=new URLSearchParams(location.search).get("lang"); if(q&&GPX_ONLY.indexOf(q)>=0){ lsSet("twg-gplang",q); } else if(q){ localStorage.removeItem("twg-gplang"); } const g=lsGet("twg-gplang"); if(g&&GPX_ONLY.indexOf(g)>=0) return g; }catch(e){} try{ if(typeof lang==="string") c=lang; }catch(e){} if(!c){ try{ c=lsGet("twg-lang")||""; }catch(e){} } return c; };
 const GPD=()=>{ const c=GPL(); return (window.GPX&&window.GPX[c])||null; };
 const W=a=>{ const c=GPL(); if(c==="it") return a[0]; if(c==="fr") return a[1]; const d=GPD(); return (d&&d[a[2]])||a[2]; };
-(function(){ const c=GPL(); if(["es","es-ar","de","pt"].indexOf(c)<0) return; window.GPXready=function(){ try{ if(typeof view!=="undefined"&&(view==="play"||view==="g_gp")) render(); }catch(e){} }; const sc=document.createElement("script"); sc.src="gp-i18n/"+c+".js?v=1"; document.head.appendChild(sc); })();
+(function(){ const c=GPL(); if(["es","es-ar","de","pt","pl"].indexOf(c)<0) return; window.GPXready=function(){ try{ if(typeof view!=="undefined"&&(view==="play"||view==="g_gp")) render(); }catch(e){} }; const sc=document.createElement("script"); sc.src="gp-i18n/"+c+".js?v=3"; document.head.appendChild(sc); })();
 const E=s=>esc(s);
 const KEY="twg-play";
 let S=(()=>{ try{ const x=JSON.parse(lsGet(KEY)||"null"); if(x&&typeof x==="object") return x; }catch(e){} return {xp:0,daily:"",n:{},ww:{}}; })();
@@ -349,11 +349,33 @@ document.addEventListener("click",e=>{ const b=e.target.closest&&e.target.closes
   if(a==="league"){ GM={k:"g_gp",g:"league"}; view="g_gp"; render(); window.scrollTo(0,0); return; }
   if(a==="signin"){ try{ window.twgAccount.open(); }catch(x){} return; }
   if(a==="remind"){ try{ Notification.requestPermission().then(()=>render()); }catch(x){} return; }
+  if(a==="goplay"){ if(!setPlay()){ go("play"); window.scrollTo(0,0); } return; }
   if(a==="academy"){ try{ lsSet("twg-mode","exam"); localStorage.removeItem("wset3-onb"); }catch(x){} if(typeof OB!=="undefined") OB=null; go("start"); if(typeof OB!=="undefined"&&OB){ OB.s=1; render(); } window.scrollTo(0,0); return; }
 },true);
 
+/* ---------- Wine Goat Index: the level test (site: "Take the Wine Challenge") ends with one number out of 1000,
+   a title, and the question "what is your wine ambition?" that sends the visitor to Goat Play or Goat Academy ---------- */
+const IXT={k:["Il tuo Wine Goat Index","Votre Wine Goat Index","Your Wine Goat Index"],q:["Qual è il tuo obiettivo?","Quel est votre objectif ?","What is your wine ambition?"],
+  p:["Imparare il vino giocando","Apprendre le vin en jouant","Learn wine through play"],a:["Preparare un esame WSET®","Préparer un examen WSET®","Prepare for a WSET® exam"],
+  n:["Calcolato sulle tue risposte a questo test.","Calculé à partir de vos réponses à ce test.","Worked out from your answers in this test."]};
+const IXL=[[0,"Wine Curious"],[150,"Grape Explorer"],[300,"Wine Enthusiast"],[450,"Terroir Hunter"],[600,"Cellar Master"],[750,"Wine Scholar"],[870,"Grand Cru Master"],[950,"The Wine GOAT"]];
+function ixBox(r){ try{ if(!r) return ""; const p=r.k==="mix"?(r.n?r.c/r.n:0):(r.m?r.s/r.m:0), ix=Math.max(0,Math.min(1000,Math.round(p*1000)));
+  let nm=IXL[0][1]; IXL.forEach(x=>{ if(ix>=x[0]) nm=x[1]; }); try{ lsSet("twg-index",String(ix)); }catch(x){}
+  return `<div class="gpix"><small>${E(W(IXT.k))}</small><b>${ix}<i> / 1000</i></b><strong>${E(nm)}</strong><span>${E(W(IXT.n))}</span>
+    <p>${E(W(IXT.q))}</p><div class="gpixb"><button type="button" class="btn" data-gp="goplay">🎮 ${E(W(IXT.p))}</button><button type="button" class="btn primary" data-gp="academy">🎓 ${E(W(IXT.a))}</button></div></div>`; }catch(e){ return ""; } }
+try{ if(typeof lvResHTML==="function"){ const _r=lvResHTML; lvResHTML=function(r){ let h=_r.apply(this,arguments); if(!h) return h; const b=ixBox(r); if(!b) return h;
+  return h.indexOf('<div class="fcbox">')>=0?h.replace('<div class="fcbox">',b+'<div class="fcbox">'):h.replace(/<p class="aslvlp">/,b+'<p class="aslvlp">'); }; } }catch(e){}
+
 /* ---------- styles ---------- */
 try{ const st=document.createElement("style"); st.textContent=`
+[data-theme="dark"] #q-next,[data-theme="dark"] #m-next,[data-theme="dark"] #mk-next{background:#b52d5b!important;border-color:#b52d5b!important;color:#fff!important;box-shadow:0 10px 22px -10px rgba(181,45,91,.9)!important;opacity:1!important}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) #q-next,:root:not([data-theme="light"]) #m-next,:root:not([data-theme="light"]) #mk-next{background:#b52d5b!important;border-color:#b52d5b!important;color:#fff!important;box-shadow:0 10px 22px -10px rgba(181,45,91,.9)!important;opacity:1!important}}
+.gpix{margin:16px 0;padding:20px 18px;border-radius:22px;background:linear-gradient(180deg,#8f2146,#6c1532);color:#fff;text-align:center;display:flex;flex-direction:column;gap:4px}
+.gpix small{font:800 12px/1.2 inherit;letter-spacing:.1em;text-transform:uppercase;color:#f3d58c}
+.gpix b{font:800 58px/1 Fraunces,Georgia,serif}.gpix b i{font:600 18px/1 inherit;font-style:normal;opacity:.75}
+.gpix strong{font:800 20px/1.2 Fraunces,Georgia,serif;color:#f3d58c}.gpix span{font-size:13px;opacity:.8}
+.gpix p{margin:14px 0 8px;font:800 19px/1.2 Fraunces,Georgia,serif}
+.gpixb{display:grid;gap:8px}.gpixb .btn{width:100%;background:#fff;color:#6c1532;border:0}.gpixb .btn.primary{background:#f3d58c;color:#3e0f22}
 body.gpmode .tabs,body.gpmode .bellb,body.gpmode .dkWalk,body.gpmode .appwalk,body.gpmode .lvsw{display:none!important}
 body.gpmode #main{padding-bottom:24px}
 .gpbridge small{display:block;font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:.72rem;color:#8c1d40;margin-bottom:4px}

@@ -6,6 +6,9 @@ tools/site_i18n/build.py (sync step), so the Thai/Turkish homes rebuilt from the
 
 Usage from repo root:  python3 tools/home_diploma_live.py [--quiet] [lang ...]   (default: all 19 homes; English = "en")"""
 import os, re, sys, html
+# SUPERSEDED (Dec 2026): all six units are in the app; the wording is now set by tools/home_diploma_all.py.
+if __name__ == "__main__":
+    import subprocess; subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "home_diploma_all.py")]); sys.exit(0)
 # lang: (badge, sentence added to the card text, [(old, new) in the hero sentence])
 # earlier wording (D1 and D2 only), still recognised so that it is replaced
 OLD = {

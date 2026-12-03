@@ -157,6 +157,7 @@ CSS = r'''<style id="hv2css">
 def build(lang, app, pre):
     t = T[lang]; e = html.escape; ar = '←' if lang in RTL else '→'
     know = f'<p class="knowq"><a href="{app}#go=lvquick">{WS[lang]["know"]}</a></p>' if WS[lang].get('know') else ''
+    papp = app + '?lang=pl' if lang == 'pl' and '?' not in app else app   # Goat Play has Polish; the rest of the app does not yet
     li = lambda ic, tx: f'<li>{I[ic]}<span>{e(tx)}</span></li>'
     hero = f'''<!--hv2--><div class="w hv2">
  <div class="hv2top">
@@ -166,7 +167,7 @@ def build(lang, app, pre):
  <a class="hv2cta" href="{app}#go=lvquick">{I['target']}<span>{e(t['cta'])} {ar}</span></a>
  <ul class="hv2chips">{li('bolt', t['chips'][0])}{li('bars', t['chips'][1])}{li('path', t['chips'][2])}</ul>
  <div class="hv2cards">
-  <a class="hv2c play" href="{app}#go=play&amp;mode=play">{I['pad']}<b>Goat Play</b><span>{e(t['play'])}</span><i>{e(t['playb'])} {ar}</i></a>
+  <a class="hv2c play" href="{papp}#go=play&amp;mode=play">{I['pad']}<b>Goat Play</b><span>{e(t['play'])}</span><i>{e(t['playb'])} {ar}</i></a>
   <a class="hv2c acad" href="{app}#go=start&amp;mode=exam">{I['cap']}<b>Goat Academy</b><span>{e(t['acad'])}</span><i>{e(t['acadb'])} {ar}</i></a>
  </div>
  <div class="hv2ws"><p class="kick3">{WS[lang]['kick']}</p>{know}<h2>{WS[lang]['h']}</h2><p class="hv2wsp">{WS[lang]['sub']}</p></div>
@@ -176,7 +177,7 @@ def build(lang, app, pre):
     if lang in RTL: hero = hero.replace('WSET®', '<bdi>WSET®</bdi>')
     n = t['nav']
     nav = (f'<!--hv2nav--><nav class="hv2nav" aria-label="The Wine Goat"><a href="#main" aria-current="page">{I["home"]}<span>{e(n[0])}</span></a>'
-           f'<a href="{app}#go=play&amp;mode=play">{I["pad"]}<span>{e(n[1])}</span></a>'
+           f'<a href="{papp}#go=play&amp;mode=play">{I["pad"]}<span>{e(n[1])}</span></a>'
            f'<a href="{app}#go=start&amp;mode=exam">{I["cap"]}<span>{e(n[2])}</span></a>'
            f'<a href="{app}">{I["bars"]}<span>{e(n[3])}</span></a></nav><!--/hv2nav-->')
     return hero, nav
