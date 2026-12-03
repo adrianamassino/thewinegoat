@@ -62,6 +62,12 @@ T = {
    ben=["Śledź swoje postępy", "Skup się na swoich celach", "Pnij się w rankingu tygodnia"], nav=["Start", "Play", "Academy", "Postępy"],
    alt="Koza The Wine Goat puszcza oko, trzymając kieliszek czerwonego wina, obok kiści ciemnych winogron"),
 }
+# 35 more languages: lang|h1a|h1b|sub|chip2|chip3|play|playb|acad|acadb|ben1|ben2|ben3|home|progress|cta|chip1|alt
+for _l in (pathlib.Path(__file__).resolve().parent / 'site_i18n' / 'home_hero_v2.txt').read_text(encoding='utf-8').strip().split('\n'):
+    _f = _l.split('|')
+    T[_f[0]] = dict(h=[_f[1], _f[2]], sub=_f[3], cta=_f[15], chips=[_f[16], _f[4], _f[5]], play=_f[6], playb=_f[7], acad=_f[8], acadb=_f[9],
+                    ben=_f[10:13], nav=[_f[13], 'Play', 'Academy', _f[14]], alt=html.unescape(_f[17]))
+RTL = {'ar', 'he', 'dv'}
 FILES = {'en': 'index.html', **{k: f'{k}/index.html' for k in T if k != 'en'}}
 
 I = {  # line icons, 24px grid
@@ -80,7 +86,7 @@ CSS = r'''<style id="hv2css">
 .hero3 .hv2{padding-top:8px}
 .hv2top{display:grid;grid-template-columns:minmax(0,560px) 300px;gap:40px;align-items:center;max-width:900px}
 .hero3 .hv2 h1{font-family:Fraunces,Georgia,serif;font-weight:800;font-size:clamp(38px,5.4vw,68px)!important;line-height:1.04;color:var(--plum);letter-spacing:-.015em;margin:0}
-.hv2 h1 span{display:block}.hero3 .hv2 h1::after,.hero3 .hv2 h1::before{display:none!important;content:none!important}.hero3 .stats3 .g3{display:none}
+.hv2 h1 span{display:block;text-wrap:balance}.hero3 .hv2 h1::after,.hero3 .hv2 h1::before{display:none!important;content:none!important}.hero3 .stats3 .g3{display:none}
 .hv2ul{display:block;width:min(300px,62%);height:9px;margin:14px 0 18px;background:no-repeat left center/100% 100% url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 9' preserveAspectRatio='none'%3E%3Cpath d='M2 6.500C60 2 190 1.500 298 4' fill='none' stroke='%23d4a23a' stroke-width='3.500' stroke-linecap='round'/%3E%3C/svg%3E")}
 .hv2sub{font:400 clamp(17px,1.5vw,20px)/1.5 Fraunces,Georgia,serif;color:var(--ink);max-width:30em;margin:0}
 .hv2goat{width:100%;max-width:300px;height:auto;justify-self:center;filter:drop-shadow(0 22px 26px rgba(62,15,34,.18))}
@@ -124,7 +130,7 @@ CSS = r'''<style id="hv2css">
  .hv2top{grid-template-columns:1fr 30%;align-items:start;gap:4px}.hv2sub{grid-column:1/-1}.hv2tx{display:contents}.hv2tx h1{grid-column:1;align-self:center}.hv2ul{grid-column:1/-1;margin:10px 0 12px}.hv2goat{grid-column:2;grid-row:1}
  .hv2goat{margin-top:6px}
  .hv2cta{min-height:60px;font-size:19px;gap:10px;padding:12px 18px}
- .hv2chips{font-size:12.5px;flex-wrap:nowrap}.hv2chips li{padding:2px 7px;gap:5px;white-space:nowrap}.hv2chips svg{width:1.1em;height:1.1em}
+ .hv2chips{font-size:12.5px;row-gap:4px}.hv2chips li{padding:2px 7px;gap:5px;white-space:nowrap}.hv2chips svg{width:1.1em;height:1.1em}
  .hv2cards{gap:10px}
  .hv2c{min-height:280px;padding:16px 12px 12px;border-radius:20px}
  .hv2c>svg{width:42px;height:42px}
@@ -145,22 +151,23 @@ CSS = r'''<style id="hv2css">
 
 
 def build(lang, app, pre):
-    t = T[lang]; e = html.escape
+    t = T[lang]; e = html.escape; ar = '←' if lang in RTL else '→'
     li = lambda ic, tx: f'<li>{I[ic]}<span>{e(tx)}</span></li>'
     hero = f'''<!--hv2--><div class="w hv2">
  <div class="hv2top">
   <div class="hv2tx"><h1><span>{e(t['h'][0])}</span><span>{e(t['h'][1])}</span></h1><i class="hv2ul" aria-hidden="true"></i><p class="hv2sub">{e(t['sub'])}</p></div>
   <img class="hv2goat" src="{pre}img/goat-cheers.webp" alt="{e(t['alt'])}" width="560" height="760" fetchpriority="high" decoding="async">
  </div>
- <a class="hv2cta" href="{app}#go=lvquick">{I['target']}<span>{e(t['cta'])} →</span></a>
+ <a class="hv2cta" href="{app}#go=lvquick">{I['target']}<span>{e(t['cta'])} {ar}</span></a>
  <ul class="hv2chips">{li('bolt', t['chips'][0])}{li('bars', t['chips'][1])}{li('path', t['chips'][2])}</ul>
  <div class="hv2cards">
-  <a class="hv2c play" href="{app}#go=play&amp;mode=play">{I['pad']}<b>Goat Play</b><span>{e(t['play'])}</span><i>{e(t['playb'])} →</i></a>
-  <a class="hv2c acad" href="{app}#go=start&amp;mode=exam">{I['cap']}<b>Goat Academy</b><span>{e(t['acad'])}</span><i>{e(t['acadb'])} →</i></a>
+  <a class="hv2c play" href="{app}#go=play&amp;mode=play">{I['pad']}<b>Goat Play</b><span>{e(t['play'])}</span><i>{e(t['playb'])} {ar}</i></a>
+  <a class="hv2c acad" href="{app}#go=start&amp;mode=exam">{I['cap']}<b>Goat Academy</b><span>{e(t['acad'])}</span><i>{e(t['acadb'])} {ar}</i></a>
  </div>
  <ul class="hv2ben">{li('cup', t['ben'][0])}{li('target', t['ben'][1])}{li('rank', t['ben'][2])}</ul>
 </div><!--/hv2-->
 '''
+    if lang in RTL: hero = hero.replace('WSET®', '<bdi>WSET®</bdi>')
     n = t['nav']
     nav = (f'<!--hv2nav--><nav class="hv2nav" aria-label="The Wine Goat"><a href="#main" aria-current="page">{I["home"]}<span>{e(n[0])}</span></a>'
            f'<a href="{app}#go=play&amp;mode=play">{I["pad"]}<span>{e(n[1])}</span></a>'
