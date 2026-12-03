@@ -5,15 +5,15 @@ The app keeps the choice, so each visitor lands on their own screen afterwards.
 Idempotent; run from the repo root. Add a language by adding its texts to T (homes without texts are left untouched)."""
 import os, re
 T = {
- 'en': ('', 'Mock exams, flashcards and a study plan built on your exam date.', 'Start studying free', 'How much do you know about wine? Find out by playing, a few minutes a day.', 'Take the challenge'),
- 'it': ('it/', "Simulazioni, flashcard e un piano di studio costruito sulla tua data d'esame.", 'Inizia a studiare gratis', 'Quanto ne sai di vino? Scoprilo giocando, pochi minuti al giorno.', 'Accetta la sfida'),
- 'fr': ('fr/', "Examens blancs, flashcards et un plan d'étude calé sur votre date d'examen.", 'Commencer à réviser gratuitement', 'Que savez-vous vraiment du vin ? Découvrez-le en jouant, quelques minutes par jour.', 'Relever le défi'),
- 'es': ('es/', 'Simulacros, tarjetas y un plan de estudio a medida de tu fecha de examen.', 'Empieza a estudiar gratis', '¿Cuánto sabes de vino? Descúbrelo jugando, unos minutos al día.', 'Acepta el reto'),
- 'es-ar': ('es-ar/', 'Simulacros, flashcards y un plan de estudio a medida de tu fecha de examen.', 'Empezá a estudiar gratis', '¿Cuánto sabés de vino? Descubrilo jugando, unos minutos por día.', 'Aceptá el desafío'),
- 'de': ('de/', 'Probeprüfungen, Lernkarten und ein Lernplan, abgestimmt auf deinen Prüfungstermin.', 'Kostenlos lernen', 'Wie viel weißt du über Wein? Finde es spielerisch heraus, ein paar Minuten am Tag.', 'Nimm die Herausforderung an'),
- 'pt-br': ('pt-br/', 'Simulados, flashcards e um plano de estudo feito para a data da sua prova.', 'Comece a estudar grátis', 'Quanto você sabe de vinho? Descubra jogando, alguns minutos por dia.', 'Aceite o desafio'),
- 'pt': ('pt/', 'Exames simulados, flashcards e um plano de estudo feito para a data do seu exame.', 'Comece a estudar grátis', 'Quanto sabe de vinho? Descubra a jogar, alguns minutos por dia.', 'Aceite o desafio'),
- 'pl': ('pl/', 'Egzaminy próbne, fiszki i plan nauki dopasowany do daty twojego egzaminu.', 'Zacznij naukę za darmo', 'Ile wiesz o winie? Sprawdź, grając kilka minut dziennie.', 'Podejmij wyzwanie'),
+ 'en': ('', 'Mock exams, flashcards and a study plan built on your exam date.', 'Start studying free', 'How much do you know about wine? Find out by playing, a few minutes a day. Free.', 'Take the challenge'),
+ 'it': ('it/', "Simulazioni, flashcard e un piano di studio costruito sulla tua data d'esame.", 'Inizia a studiare gratis', 'Quanto ne sai di vino? Scoprilo giocando, pochi minuti al giorno. Gratis.', 'Accetta la sfida'),
+ 'fr': ('fr/', "Examens blancs, flashcards et un plan d'étude calé sur votre date d'examen.", 'Commencer à réviser gratuitement', 'Que savez-vous vraiment du vin ? Découvrez-le en jouant, quelques minutes par jour. Gratuit.', 'Relever le défi'),
+ 'es': ('es/', 'Simulacros, tarjetas y un plan de estudio a medida de tu fecha de examen.', 'Empieza a estudiar gratis', '¿Cuánto sabes de vino? Descúbrelo jugando, unos minutos al día. Gratis.', 'Acepta el reto'),
+ 'es-ar': ('es-ar/', 'Simulacros, flashcards y un plan de estudio a medida de tu fecha de examen.', 'Empezá a estudiar gratis', '¿Cuánto sabés de vino? Descubrilo jugando, unos minutos por día. Gratis.', 'Aceptá el desafío'),
+ 'de': ('de/', 'Probeprüfungen, Lernkarten und ein Lernplan, abgestimmt auf deinen Prüfungstermin.', 'Kostenlos lernen', 'Wie viel weißt du über Wein? Finde es spielerisch heraus, ein paar Minuten am Tag. Kostenlos.', 'Nimm die Herausforderung an'),
+ 'pt-br': ('pt-br/', 'Simulados, flashcards e um plano de estudo feito para a data da sua prova.', 'Comece a estudar grátis', 'Quanto você sabe de vinho? Descubra jogando, alguns minutos por dia. Grátis.', 'Aceite o desafio'),
+ 'pt': ('pt/', 'Exames simulados, flashcards e um plano de estudo feito para a data do seu exame.', 'Comece a estudar grátis', 'Quanto sabe de vinho? Descubra a jogar, alguns minutos por dia. Grátis.', 'Aceite o desafio'),
+ 'pl': ('pl/', 'Egzaminy próbne, fiszki i plan nauki dopasowany do daty twojego egzaminu.', 'Zacznij naukę za darmo', 'Ile wiesz o winie? Sprawdź, grając kilka minut dziennie. Za darmo.', 'Podejmij wyzwanie'),
 }
 LEVELS = 'WSET® 1 · 2 · 3 · Diploma'
 CSS = ('<style id="doors3-css">.doors3{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:22px 0 6px;max-width:680px}'

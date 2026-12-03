@@ -19,7 +19,7 @@ const mode=()=>lsGet("twg-mode")||"";
 const TX={
  title:["Goat Play","Goat Play","Goat Play"],
  kick:["Impara il vino giocando","Apprenez le vin en jouant","Learn wine by playing"],
- intro:["Pochi minuti al giorno. Nessun esame, solo curiosità.","Quelques minutes par jour. Pas d'examen, juste de la curiosité.","A few minutes a day. No exam, just curiosity."],
+ intro:["Gratis. Pochi minuti al giorno, nessun esame.","Gratuit. Quelques minutes par jour, sans examen.","Free. A few minutes a day, no exam."],
  daily:["Sfida del giorno","Défi du jour","Daily challenge"],
  dailyD:["5 domande · 2 minuti · +50 XP","5 questions · 2 minutes · +50 XP","5 questions · 2 minutes · +50 XP"],
  dailyDone:["Fatta! Torna domani per la prossima.","C'est fait ! Revenez demain pour la suivante.","Done! Come back tomorrow for the next one."],
@@ -65,6 +65,29 @@ const TX={
  obPlayD:["Giochi brevi ogni giorno, nessun esame","Des jeux courts chaque jour, sans examen","Short games every day, no exam"],
  obAsk:["Cosa ti porta qui?","Qu'est-ce qui vous amène ?","What brings you here?"],
  obHello:["Ti accompagno nel mondo del vino, un passo alla volta.","Je vous accompagne dans le monde du vin, pas à pas.","I'll guide you through the world of wine, one step at a time."],
+ free:["Gratis","Gratuit","Free"],
+ strk:["giorni di fila","jours d'affilée","day streak"],
+ strk0:["Gioca oggi e inizia la tua serie","Jouez aujourd'hui et lancez votre série","Play today and start your streak"],
+ strkKeep:["Gioca oggi per non perdere la serie","Jouez aujourd'hui pour garder votre série","Play today to keep your streak"],
+ strkDone:["Serie salva per oggi. A domani!","Série sauvée pour aujourd'hui. À demain !","Streak safe for today. See you tomorrow!"],
+ remind:["Ricordamelo la sera","Me le rappeler le soir","Remind me in the evening"],
+ remindOn:["Promemoria serale attivo","Rappel du soir activé","Evening reminder on"],
+ remindNo:["Le notifiche sono bloccate nel browser","Les notifications sont bloquées dans le navigateur","Notifications are blocked in the browser"],
+ lgT:["Classifica della settimana","Classement de la semaine","This week's ranking"],
+ lgD:["Si riparte da zero ogni lunedì","On repart de zéro chaque lundi","It starts again from zero every Monday"],
+ lgSee:["Vedi la classifica","Voir le classement","See the ranking"],
+ lgJoin:["Crea il tuo profilo per entrare in classifica","Créez votre profil pour entrer au classement","Create your profile to join the ranking"],
+ lgJoinGo:["Crea il profilo","Créer le profil","Create profile"],
+ lgEmpty:["Nessuno ha ancora giocato questa settimana. Il primo posto è libero.","Personne n'a encore joué cette semaine. La première place est libre.","Nobody has played yet this week. First place is open."],
+ lgLoad:["Carico la classifica…","Chargement du classement…","Loading the ranking…"],
+ lgErr:["Classifica non disponibile in questo momento.","Classement indisponible pour le moment.","The ranking is not available right now."],
+ lgYou:["tu","vous","you"],
+ share:["Condividi il risultato","Partager le résultat","Share your result"],
+ shGot:["Ho fatto {s}/{n} a «{g}»","J'ai fait {s}/{n} à « {g} »","I scored {s}/{n} at “{g}”"],
+ shWord:["Ho trovato la parola del vino di oggi in {n} tentativi","J'ai trouvé le mot du vin du jour en {n} essais","I got today's wine word in {n} tries"],
+ shStreak:["{n} giorni di fila","{n} jours d'affilée","{n}-day streak"],
+ shAsk:["E tu, batti la capra?","Et vous, vous battez la chèvre ?","Can you beat the goat?"],
+ shSaved:["Immagine salvata: condividila dove vuoi","Image enregistrée : partagez-la où vous voulez","Image saved: share it anywhere"],
  soon1:["WineGuessr: trova la regione sulla mappa","WineGuessr : trouvez la région sur la carte","WineGuessr: find the region on the map"],
  soon2:["Label Detective: decifra l'etichetta","Label Detective : déchiffrez l'étiquette","Label Detective: decode the label"],
  soon3:["Goat Party: gioca a tavola con gli amici","Goat Party : jouez à table entre amis","Goat Party: play at the table with friends"],
@@ -75,7 +98,52 @@ const tx=k=>W(TX[k]);
 /* ---------- player ladder (activity, not a qualification) ---------- */
 const LAD=[[0,"Wine Curious"],[500,"Grape Explorer"],[1500,"Wine Enthusiast"],[3500,"Terroir Hunter"],[7000,"Cellar Master"],[12000,"Wine Scholar"],[20000,"Grand Cru Master"],[35000,"The Wine GOAT"]];
 function ladder(){ const xp=S.xp||0; let i=0; LAD.forEach((x,j)=>{ if(xp>=x[0]) i=j; }); const nx=LAD[i+1]; return {i,name:LAD[i][1],xp,next:nx?nx[0]-xp:0,p:nx?(xp-LAD[i][0])/(nx[0]-LAD[i][0]):1}; }
-function award(game,score,xp){ S.xp=(S.xp||0)+xp; S.n[game]=(S.n[game]||0)+1; save(); try{ gAward("gp_"+game,score,xp); }catch(e){} }
+const weekId=()=>{ try{ return prISOWeek(); }catch(e){ return ""; } };
+function award(game,score,xp){ S.xp=(S.xp||0)+xp; S.n[game]=(S.n[game]||0)+1; const w=weekId(); S.wk=(S.wk&&S.wk.w===w)?{w,xp:S.wk.xp+xp}:{w,xp}; save();
+  try{ gAward("gp_"+game,score,xp); }catch(e){} LG.t=0; try{ prSync(); }catch(e){} }
+/* the weekly points sent to the ranking include the Goat Play games */
+try{ const _pw=prWeekXP; prWeekXP=function(){ let x=0; try{ x=_pw.apply(this,arguments)||0; }catch(e){} return x+((S.wk&&S.wk.w===weekId())?S.wk.xp:0); }; }catch(e){}
+const streakN=()=>{ try{ return duoStreak(); }catch(e){ return 0; } };
+const playedToday=()=>{ try{ return duoDays().has(today()); }catch(e){ return false; } };
+
+/* ---------- weekly ranking (signed-in players; nickname, goat, country and weekly points only) ---------- */
+const LG={t:0,rows:null,err:false,busy:false};
+const signed=()=>{ try{ return !!(window.twgAccount&&window.twgAccount.signedIn()); }catch(e){ return false; } };
+async function lgLoad(){ if(LG.busy||!signed()||Date.now()-LG.t<60000) return; LG.busy=true;
+  try{ const sb=window.twgAccount.client(); const r=await sb.rpc("twg_league",{p_week:weekId()}); if(r.error) throw r.error; LG.rows=r.data||[]; LG.err=false; }catch(e){ LG.err=true; }
+  LG.t=Date.now(); LG.busy=false; try{ if(view==="play"||(view==="g_gp"&&GM&&GM.g==="league")) render(); }catch(e){} }
+function lgRows(max){ const rows=LG.rows||[]; let list=rows.slice(0,max); const me=rows.find(r=>r.me); if(me&&!list.includes(me)) list=[...list.slice(0,max-1),me];
+  return list.map(r=>`<li class="${r.me?"me":""}"><span class="lgr">${r.rank<=3?["🥇","🥈","🥉"][r.rank-1]:r.rank}</span><span class="lgn">${E(r.nickname)}${r.me?` <em>(${E(tx("lgYou"))})</em>`:""}</span>${r.streak>1?`<span class="lgs">🔥 ${+r.streak}</span>`:""}<b>${+r.xp_week} XP</b></li>`).join(""); }
+function lgCard(){ let body;
+  if(!signed()) body=`<p>${E(tx("lgJoin"))}</p><button type="button" class="btn" data-gp="signin">${E(tx("lgJoinGo"))}</button>`;
+  else { lgLoad(); body=LG.rows===null?`<p>${E(tx(LG.err?"lgErr":"lgLoad"))}</p>`:LG.rows.length?`<ol class="lglist">${lgRows(3)}</ol><button type="button" class="btn" data-gp="league">${E(tx("lgSee"))}</button>`:`<p>${E(tx("lgEmpty"))}</p>`; }
+  return `<div class="gplg"><div class="gplgh"><b>🏆 ${E(tx("lgT"))}</b><small>${E(tx("lgD"))}</small></div>${body}</div>`; }
+function leagueHTML(){ lgLoad(); return `<section class="view gpv">${topBar(1,"")}<h2 class="gph">🏆 ${E(tx("lgT"))}</h2><p class="gpsub">${E(tx("lgD"))}</p>
+  ${LG.rows===null?`<p>${E(tx(LG.err?"lgErr":"lgLoad"))}</p>`:LG.rows.length?`<ol class="lglist full">${lgRows(31)}</ol>`:`<p>${E(tx("lgEmpty"))}</p>`}
+  <div class="row"><button type="button" class="btn" data-go="play">${E(tx("back"))}</button></div></section>`; }
+
+/* ---------- share card: a picture of the result, ready for stories or a chat ---------- */
+function shareText(G){ const st=streakN(); let head, sub="";
+  if(G.g==="word") head=tx("shWord").replace("{n}",G.rows.length);
+  else head=tx("shGot").replace("{s}",G.score).replace("{n}",G.R.length).replace("{g}",tx({grape:"gGrape",lie:"gLie",pair:"gPair",daily:"daily"}[G.g]||"title"));
+  if(st>1) sub="🔥 "+tx("shStreak").replace("{n}",st); return {head,sub}; }
+function wrapText(c,text,x,y,maxW,lh){ const ws=String(text).split(/\s+/); let line="", yy=y; ws.forEach(w=>{ const tl=line?line+" "+w:w; if(c.measureText(tl).width>maxW&&line){ c.fillText(line,x,yy); line=w; yy+=lh; } else line=tl; }); if(line) c.fillText(line,x,yy); return yy; }
+async function shareCard(){ const G=GM; if(!G) return; const {head,sub}=shareText(G);
+  const cv=document.createElement("canvas"); cv.width=1080; cv.height=1350; const c=cv.getContext("2d");
+  const g=c.createLinearGradient(0,0,1080,1350); g.addColorStop(0,"#8c1d40"); g.addColorStop(.6,"#5c1f4f"); g.addColorStop(1,"#3d2152"); c.fillStyle=g; c.fillRect(0,0,1080,1350);
+  c.fillStyle="rgba(255,255,255,.06)"; for(let i=0;i<7;i++){ c.beginPath(); c.arc(140+i*150,1180+((i%2)*60),90,0,7); c.fill(); }
+  c.textAlign="center"; c.fillStyle="#f3cf7a"; c.font="800 44px Inter,system-ui,sans-serif"; c.fillText("GOAT PLAY",540,150);
+  try{ const m=/src="([^"]+)"/.exec(gfree("n33",300)||""); if(m){ const im=new Image(); im.crossOrigin="anonymous"; await new Promise((ok,no)=>{ im.onload=ok; im.onerror=no; im.src=m[1]; }); const h=380, w=h*im.naturalWidth/im.naturalHeight; c.drawImage(im,540-w/2,210,w,h); } }catch(e){}
+  c.fillStyle="#fff"; c.font="800 78px Fraunces,Georgia,serif"; let y=wrapText(c,head,540,720,900,92);
+  if(sub){ c.fillStyle="#f3cf7a"; c.font="800 56px Inter,system-ui,sans-serif"; c.fillText(sub,540,y+110); y+=110; }
+  c.fillStyle="#f6e6ec"; c.font="600 50px Inter,system-ui,sans-serif"; c.fillText(tx("shAsk"),540,y+120);
+  c.fillStyle="#fff"; c.font="800 52px Inter,system-ui,sans-serif"; c.fillText("thewinegoat.com",540,1230); c.fillStyle="#f3cf7a"; c.font="700 38px Inter,system-ui,sans-serif"; c.fillText(tx("free"),540,1290);
+  const blob=await new Promise(r=>cv.toBlob(r,"image/png")); if(!blob) return; const file=new File([blob],"the-wine-goat.png",{type:"image/png"}), text=head+". "+tx("shAsk")+" thewinegoat.com";
+  try{ if(navigator.canShare&&navigator.canShare({files:[file]})){ await navigator.share({files:[file],text}); return; } }catch(e){ if(e&&e.name==="AbortError") return; }
+  try{ const a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download="the-wine-goat.png"; document.body.appendChild(a); a.click(); a.remove(); setTimeout(()=>URL.revokeObjectURL(a.href),4000);
+    const tst=document.createElement("div"); tst.className="chtoast"; tst.textContent=tx("shSaved"); document.body.appendChild(tst); setTimeout(()=>tst.remove(),2600); }catch(e){} }
+window.twgShareCard=shareCard;
+window.addEventListener("twg-account",()=>{ LG.t=0; LG.rows=null; setTimeout(()=>{ try{ if(view==="play") render(); }catch(e){} },600); });
 
 /* ---------- content ---------- */
 /* grapes: name, colour (w/r), four clues from vague to obvious */
@@ -195,6 +263,7 @@ function endHTML(G){ const lad=ladder();
   return `<section class="view"><div class="card mtend">${gfree(G.score>=G.R.length/2?"n14":"n03",150)}<h2>${E(tx("over"))}</h2>
    <div class="mtstats"><div><b>${G.score}/${G.R.length}</b><span>${E(tx("score"))}</span></div><div><b>+${G.xp}</b><span>XP</span></div><div><b>${lad.i+1}</b><span>${E(tx("lvl"))}</span></div></div>
    <p class="gplad">${E(lad.name)}${lad.next?` · ${E(tx("toNext").replace("{n}",lad.next))}`:""}</p>
+   <button type="button" class="obgo gpshare" data-gp="share">📣 ${E(tx("share"))}</button>
    <div class="row">${G.g==="daily"?"":`<button type="button" class="btn primary" data-gp="start" data-v="${G.g}">${E(tx("again"))}</button>`}<button type="button" class="btn" data-go="play">${E(tx("back"))}</button></div></div></section>`; }
 
 /* ---------- WineWord ---------- */
@@ -210,6 +279,7 @@ function wordHTML(G){ const w=G.w[0], n=w.length, keys={};
     grid+=`<div class="wwrow" style="--n:${n}">${Array.from({length:n},(_,i)=>`<span class="wwc ${m?m[i]:""}">${E(s[i]||"")}</span>`).join("")}</div>`; }
   const kb=["QWERTYUIOP","ASDFGHJKL","ZXCVBNM"].map((row,ri)=>`<div class="wwkr">${ri===2?`<button type="button" class="wwk wide" data-gp="wk" data-v="ENTER">${E(tx("enter"))}</button>`:""}${row.split("").map(c=>`<button type="button" class="wwk ${keys[c]||""}" data-gp="wk" data-v="${c}">${c}</button>`).join("")}${ri===2?`<button type="button" class="wwk wide" data-gp="wk" data-v="DEL" aria-label="⌫">⌫</button>`:""}</div>`).join("");
   let end=""; if(G.fin){ end=`<div class="gpfb ${G.fin===1?"ok":"no"}"><b>${E(G.fin===1?tx("wwWin"):tx("wwLose")+" "+w+".")}</b> <span>${E(W(G.w[1]))}</span></div>
+    ${G.fin===1?`<button type="button" class="obgo gpshare" data-gp="share">📣 ${E(tx("share"))}</button>`:""}
     <div class="row"><button type="button" class="btn primary" data-gp="wmore">${E(tx("wwMore"))}</button><button type="button" class="btn" data-go="play">${E(tx("back"))}</button></div>`; }
   return `<section class="view gpv wwv">${topBar(G.rows.length/6,"")}<h2 class="gph">${E(tx("gWord"))}</h2><p class="gpsub">${E(tx("wwQ"))} · ${E(tx("wwLen").replace("{n}",n))}</p><div class="wwgrid">${grid}</div>${end||`<div class="wwkb">${kb}</div>`}</section>`; }
 function wwKey(k){ const G=GM; if(!G||G.g!=="word"||G.fin) return; const n=G.w[0].length;
@@ -224,9 +294,13 @@ document.addEventListener("keydown",e=>{ if(typeof GM==="undefined"||!GM||GM.k!=
 
 /* ---------- registry ---------- */
 try{ GNAME.g_gp="gpTitleKey"; ["it","fr","en"].forEach((l,i)=>{ T[l].gpTitleKey=TX.title[i]; }); TABG.g_gp="play"; SUBV.g_gp="play"; SUBT.g_gp="gpTitleKey";
-  GEXT.g_gp={n:()=>({}),ic:"guess",gk:"n13",r:()=>{ const G=GM; if(!G||!G.g) return homeHTML(""); if(G.g==="word") return wordHTML(G); return G.fin?endHTML(G):roundHTML(G); }}; }catch(e){}
+  GEXT.g_gp={n:()=>({}),ic:"guess",gk:"n13",r:()=>{ const G=GM; if(!G||!G.g) return homeHTML(""); if(G.g==="word") return wordHTML(G); if(G.g==="league") return leagueHTML(); return G.fin?endHTML(G):roundHTML(G); }}; }catch(e){}
 
 /* ---------- Goat Play home (the Play tab) ---------- */
+function streakHTML(){ const n=streakN(), pt=playedToday(); let dots=""; try{ const ds=duoDays(); for(let i=6;i>=0;i--){ const d=new Date(Date.now()-i*864e5), on=ds.has(dayKey(d.getTime())); dots+=`<span class="${on?"on":""}${i===0?" td":""}">${E([["D","L","M","M","G","V","S"],["D","L","M","M","J","V","S"],["S","M","T","W","T","F","S"]][Math.min(2,typeof L==="function"?L():2)][d.getDay()])}</span>`; } }catch(e){}
+  let np=""; try{ np=typeof Notification==="undefined"?"":Notification.permission; }catch(e){}
+  const rem=np==="granted"?`<small class="gprem on">🔔 ${E(tx("remindOn"))}</small>`:np==="denied"?`<small class="gprem">${E(tx("remindNo"))}</small>`:np==="default"?`<button type="button" class="gprem btnl" data-gp="remind">🔔 ${E(tx("remind"))}</button>`:"";
+  return `<div class="gpstreak${pt?" done":""}"><div class="gpsn"><span class="gpfire">🔥</span><b>${n}</b><small>${E(tx("strk"))}</small></div><div class="gpsr"><div class="gpdots">${dots}</div><p>${E(tx(pt?"strkDone":n?"strkKeep":"strk0"))}</p>${rem}</div></div>`; }
 function homeHTML(rest){ const lad=ladder(), done=S.daily===today();
   const card=(g,ic,k)=>`<button type="button" class="gpgame" data-gp="start" data-v="${g}"><span class="gpgi">${ic}</span><b>${E(tx(k))}</b><small>${E(tx(k+"D"))}</small></button>`;
   const pm=mode()==="play";
@@ -234,10 +308,12 @@ function homeHTML(rest){ const lad=ladder(), done=S.daily===today();
   return `<section class="view hub area-play gphome">
    <div class="gphero"><div><small>${E(tx("kick"))}</small><h1>${E(tx("title"))}</h1><p>${E(tx("intro"))}</p></div>${gfree("n33",110)}</div>
    <div class="gplv"><div class="gplvt"><b>${E(tx("lvl"))} ${lad.i+1} · ${E(lad.name)}</b><span>⚡ ${lad.xp} XP</span></div><div class="gplvb"><i style="width:${Math.round(lad.p*100)}%"></i></div>${lad.next?`<small>${E(tx("toNext").replace("{n}",lad.next))}</small>`:""}</div>
+   ${streakHTML()}
    <div class="gpdaily${done?" done":""}"><div><small>${E(tx("daily"))}</small><b>${E(done?tx("dailyDone"):tx("dailyD"))}</b></div>${done?`<span class="gpchk">✓</span>`:`<button type="button" class="obgo gpdgo" data-gp="start" data-v="daily">${E(tx("playNow"))}</button>`}</div>
    <h2 class="hsec">${E(tx("choose"))}</h2>
    <div class="gpgrid">${card("grape","🍇","gGrape")}${card("word","🔤","gWord")}${card("lie","🤥","gLie")}${card("pair","🍽️","gPair")}</div>
    ${extra}
+   ${lgCard()}
    <h2 class="hsec">${E(tx("soon"))}</h2><ul class="gpsoon">${["soon1","soon2","soon3","soon4"].map(k=>`<li>${E(tx(k))}</li>`).join("")}</ul>
    <div class="gpbridge"><small>Goat Academy</small><b>${E(tx("bridgeT"))}</b><p>${E(tx("bridgeD"))}</p><button type="button" class="btn" data-gp="academy">🎓 Goat Academy</button></div>
    ${pm?`<button type="button" class="gpset" data-go="settings">⚙️ ${E(t("meSet"))}</button>`:""}
@@ -266,6 +342,10 @@ document.addEventListener("click",e=>{ const b=e.target.closest&&e.target.closes
   if(a==="next"){ nextRound(); return; }
   if(a==="wk"){ wwKey(v); return; }
   if(a==="wmore"){ startWord(true); return; }
+  if(a==="share"){ shareCard(); return; }
+  if(a==="league"){ GM={k:"g_gp",g:"league"}; view="g_gp"; render(); window.scrollTo(0,0); return; }
+  if(a==="signin"){ try{ window.twgAccount.open(); }catch(x){} return; }
+  if(a==="remind"){ try{ Notification.requestPermission().then(()=>render()); }catch(x){} return; }
   if(a==="academy"){ try{ lsSet("twg-mode","exam"); localStorage.removeItem("wset3-onb"); }catch(x){} if(typeof OB!=="undefined") OB=null; go("start"); if(typeof OB!=="undefined"&&OB){ OB.s=1; render(); } window.scrollTo(0,0); return; }
 },true);
 
@@ -276,6 +356,19 @@ body.gpmode #main{padding-bottom:24px}
 .gpbridge small{display:block;font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:.72rem;color:#8c1d40;margin-bottom:4px}
 .gpset{font:inherit;display:block;margin:6px auto 18px;background:none;border:0;color:var(--muted,#6b5a5e);font-weight:700;cursor:pointer;padding:10px}
 body.gpon .scanfab,body.gpon .dkWalk,body.gpon .appwalk{display:none!important}
+.gpstreak{margin:14px 0 0;display:flex;gap:14px;align-items:center;padding:14px 16px;border-radius:22px;background:linear-gradient(135deg,#fff3d6,#ffe1c2);color:#5a2a00}
+.gpstreak.done{background:linear-gradient(135deg,#e6f4e7,#d6efd9);color:#174a1d}
+.gpsn{display:flex;flex-direction:column;align-items:center;min-width:78px}.gpfire{font-size:1.6rem;line-height:1}.gpsn b{font-size:2.3rem;line-height:1;font-weight:900}.gpsn small{font-size:.7rem;font-weight:800;text-align:center;line-height:1.15}
+.gpsr{flex:1;min-width:0}.gpsr p{margin:6px 0 4px;font-weight:700;font-size:.95rem;line-height:1.3}
+.gpdots{display:flex;gap:5px}.gpdots span{flex:1;max-width:34px;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;font-size:.7rem;font-weight:800;background:rgba(255,255,255,.65);color:inherit;text-transform:uppercase}
+.gpdots span.on{background:#e8590c;color:#fff}.gpstreak.done .gpdots span.on{background:#2e7d32}.gpdots span.td{outline:2px solid currentColor;outline-offset:1px}
+.gprem{font-size:.82rem;font-weight:700}.gprem.btnl{font:inherit;font-size:.85rem;font-weight:800;background:none;border:0;padding:4px 0;color:inherit;text-decoration:underline;cursor:pointer}
+.gplg{margin:18px 0 4px;padding:16px 18px;border-radius:22px;background:var(--surface,#fff);border:2px solid var(--line,#eadfd4)}.gplgh{display:flex;flex-direction:column;gap:2px;margin-bottom:8px}.gplgh b{font-size:1.05rem}.gplgh small{color:var(--muted,#6b5a5e)}.gplg p{margin:6px 0 10px;color:var(--muted,#6b5a5e)}
+.lglist{list-style:none;margin:0 0 12px;padding:0;display:flex;flex-direction:column;gap:6px}.lglist li{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:14px;background:var(--sunk,#f4ebe1)}
+.lglist li.me{outline:2px solid #8c1d40}.lgr{min-width:28px;text-align:center;font-weight:800}.lgn{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:700}.lgn em{font-style:normal;color:var(--muted,#6b5a5e);font-weight:600}.lgs{font-size:.85rem;white-space:nowrap}.lglist b{white-space:nowrap}
+html body .gpshare{margin:4px 0 10px}
+:root[data-theme="dark"] .gpstreak{background:linear-gradient(135deg,#4a3410,#51290f);color:#ffe2b8}:root[data-theme="dark"] .gpstreak.done{background:linear-gradient(135deg,#1d3a22,#17401f);color:#cdeed1}:root[data-theme="dark"] .gpdots span{background:rgba(255,255,255,.14)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .gpstreak{background:linear-gradient(135deg,#4a3410,#51290f);color:#ffe2b8}:root:not([data-theme="light"]) .gpstreak.done{background:linear-gradient(135deg,#1d3a22,#17401f);color:#cdeed1}:root:not([data-theme="light"]) .gpdots span{background:rgba(255,255,255,.14)}}
 .gphero{display:flex;align-items:center;justify-content:space-between;gap:10px;border-radius:26px;padding:20px 20px 18px;color:#fff;background:linear-gradient(135deg,#8c1d40 0%,#5c1f4f 60%,#3d2152 100%);box-shadow:0 18px 36px -22px rgba(60,10,40,.8)}
 .gphero small{font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:.72rem;color:#f3cf7a}
 .gphero h1{margin:4px 0 6px;font-size:clamp(1.8rem,7vw,2.4rem);line-height:1.05;color:#fff}.gphero p{margin:0;color:#f6e6ec;font-size:.98rem;max-width:300px}
