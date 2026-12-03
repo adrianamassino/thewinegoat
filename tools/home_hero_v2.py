@@ -68,6 +68,8 @@ for _l in (pathlib.Path(__file__).resolve().parent / 'site_i18n' / 'home_hero_v2
     T[_f[0]] = dict(h=[_f[1], _f[2]], sub=_f[3], cta=_f[15], chips=[_f[16], _f[4], _f[5]], play=_f[6], playb=_f[7], acad=_f[8], acadb=_f[9],
                     ben=_f[10:13], nav=[_f[13], 'Play', 'Academy', _f[14]], alt=html.unescape(_f[17]))
 RTL = {'ar', 'he', 'dv'}
+import json
+WS = json.loads((pathlib.Path(__file__).resolve().parent / 'site_i18n' / 'home_wset_block.json').read_text(encoding='utf-8'))  # previous hero texts on WSET levels 1-4 (already HTML-escaped)
 FILES = {'en': 'index.html', **{k: f'{k}/index.html' for k in T if k != 'en'}}
 
 I = {  # line icons, 24px grid
@@ -115,6 +117,7 @@ CSS = r'''<style id="hv2css">
 .hv2c i{font-style:normal;margin-top:auto;align-self:stretch;text-align:center;border-radius:999px;padding:13px 16px;font:700 18px/1.2 "DM Sans",system-ui,sans-serif}
 .hv2c.play i{border:2px solid #8c1d40;color:#7d1838;background:rgba(255,250,240,.55)}
 .hv2c.acad i{background:#fff;color:#7d1838}
+.hv2ws{max-width:900px;margin:34px 0 0}.hv2ws .kick3{margin:0 0 8px}.hero3 .hv2ws h2{text-align:start;font:800 clamp(25px,3vw,36px)/1.12 Fraunces,Georgia,serif;color:var(--plum);margin:0 0 10px;letter-spacing:-.01em}.hv2wsp{margin:0;color:var(--mut);font-size:17px;line-height:1.6;max-width:46em}
 .hv2ben{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);margin:30px 0 4px;padding:0;max-width:900px;text-align:center;font-weight:600;color:var(--ink);font-size:16px;line-height:1.3}
 .hv2ben li{display:flex;flex-direction:column;align-items:center;gap:10px;padding:4px 14px}
 .hv2ben li+li{border-left:1px solid var(--line)}
@@ -137,6 +140,7 @@ CSS = r'''<style id="hv2css">
  .hv2c b{font-size:clamp(17px,5.1vw,21px);margin:10px 0 6px;letter-spacing:-.02em;white-space:nowrap}.hero3{padding-top:8px!important}
  .hv2c>span{font-size:13.5px;margin-bottom:14px}
  .hv2c i{font-size:14.5px;padding:11px 6px}
+ .hv2ws{margin-top:26px}.hv2wsp{font-size:15.5px}
  .hv2ben{font-size:13.5px}.hv2ben li{padding:4px 6px}.hv2ben svg{width:32px;height:32px}
  .hv2nav{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(253,248,243,.96);backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
  .hv2nav a{display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 2px;color:#6b4a3a;text-decoration:none;font:600 12px/1.2 "DM Sans",system-ui,sans-serif;border-top:3px solid transparent;margin-top:-7px}
@@ -164,6 +168,7 @@ def build(lang, app, pre):
   <a class="hv2c play" href="{app}#go=play&amp;mode=play">{I['pad']}<b>Goat Play</b><span>{e(t['play'])}</span><i>{e(t['playb'])} {ar}</i></a>
   <a class="hv2c acad" href="{app}#go=start&amp;mode=exam">{I['cap']}<b>Goat Academy</b><span>{e(t['acad'])}</span><i>{e(t['acadb'])} {ar}</i></a>
  </div>
+ <div class="hv2ws"><p class="kick3">{WS[lang]['kick']}</p><h2>{WS[lang]['h']}</h2><p class="hv2wsp">{WS[lang]['sub']}</p></div>
  <ul class="hv2ben">{li('cup', t['ben'][0])}{li('target', t['ben'][1])}{li('rank', t['ben'][2])}</ul>
 </div><!--/hv2-->
 '''
