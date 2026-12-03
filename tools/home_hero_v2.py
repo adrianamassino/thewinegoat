@@ -117,7 +117,7 @@ CSS = r'''<style id="hv2css">
 .hv2c i{font-style:normal;margin-top:auto;align-self:stretch;text-align:center;border-radius:999px;padding:13px 16px;font:700 18px/1.2 "DM Sans",system-ui,sans-serif}
 .hv2c.play i{border:2px solid #8c1d40;color:#7d1838;background:rgba(255,250,240,.55)}
 .hv2c.acad i{background:#fff;color:#7d1838}
-.hv2ws{max-width:900px;margin:34px 0 0}.hv2ws .kick3{margin:0 0 8px}.hero3 .hv2ws h2{text-align:start;font:800 clamp(25px,3vw,36px)/1.12 Fraunces,Georgia,serif;color:var(--plum);margin:0 0 10px;letter-spacing:-.01em}.hv2wsp{margin:0;color:var(--mut);font-size:17px;line-height:1.6;max-width:46em}
+.hv2ws{max-width:900px;margin:34px 0 0}.hv2ws .kick3{margin:0 0 8px}.hero3 .hv2ws h2{text-align:start;font:800 clamp(25px,3vw,36px)/1.12 Fraunces,Georgia,serif;color:var(--plum);margin:0 0 10px;letter-spacing:-.01em}.hv2ws .knowq{margin:6px 0 8px;text-align:start}.hv2wsp{margin:0;color:var(--mut);font-size:17px;line-height:1.6;max-width:46em}
 .hv2ben{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);margin:30px 0 4px;padding:0;max-width:900px;text-align:center;font-weight:600;color:var(--ink);font-size:16px;line-height:1.3}
 .hv2ben li{display:flex;flex-direction:column;align-items:center;gap:10px;padding:4px 14px}
 .hv2ben li+li{border-left:1px solid var(--line)}
@@ -156,6 +156,7 @@ CSS = r'''<style id="hv2css">
 
 def build(lang, app, pre):
     t = T[lang]; e = html.escape; ar = '←' if lang in RTL else '→'
+    know = f'<p class="knowq"><a href="{app}#go=lvquick">{WS[lang]["know"]}</a></p>' if WS[lang].get('know') else ''
     li = lambda ic, tx: f'<li>{I[ic]}<span>{e(tx)}</span></li>'
     hero = f'''<!--hv2--><div class="w hv2">
  <div class="hv2top">
@@ -168,7 +169,7 @@ def build(lang, app, pre):
   <a class="hv2c play" href="{app}#go=play&amp;mode=play">{I['pad']}<b>Goat Play</b><span>{e(t['play'])}</span><i>{e(t['playb'])} {ar}</i></a>
   <a class="hv2c acad" href="{app}#go=start&amp;mode=exam">{I['cap']}<b>Goat Academy</b><span>{e(t['acad'])}</span><i>{e(t['acadb'])} {ar}</i></a>
  </div>
- <div class="hv2ws"><p class="kick3">{WS[lang]['kick']}</p><h2>{WS[lang]['h']}</h2><p class="hv2wsp">{WS[lang]['sub']}</p></div>
+ <div class="hv2ws"><p class="kick3">{WS[lang]['kick']}</p>{know}<h2>{WS[lang]['h']}</h2><p class="hv2wsp">{WS[lang]['sub']}</p></div>
  <ul class="hv2ben">{li('cup', t['ben'][0])}{li('target', t['ben'][1])}{li('rank', t['ben'][2])}</ul>
 </div><!--/hv2-->
 '''
