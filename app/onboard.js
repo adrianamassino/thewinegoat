@@ -13,7 +13,7 @@
 "use strict";
 if(typeof render!=="function") return;
 const D=window.TWG_ONB||{en:{}};
-const OL=()=>{ try{ if(lsGet("twg-gplang")==="pl") return "pl"; }catch(e){} return (typeof lang==="string"&&D[lang])?lang:"en"; };
+const OL=()=>(typeof lang==="string"&&D[lang])?lang:"en";
 const o=k=>{ const v=(D[OL()]||{})[k]; return v!=null?v:(D.en[k]!=null?D.en[k]:k); };
 const E=s=>esc(String(s));
 const track=(e,x)=>{ try{ if(window.twgTrack) window.twgTrack(e,x); }catch(_){} };

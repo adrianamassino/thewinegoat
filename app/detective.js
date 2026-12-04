@@ -290,7 +290,7 @@ TX["es-ar"]=Object.assign({},TX.es,{story:"Llegó a la bodega una botella sin et
 const GN={ja:{Chardonnay:"シャルドネ",Riesling:"リースリング","Sauvignon Blanc":"ソーヴィニヨン・ブラン","Chenin Blanc":"シュナン・ブラン",Tempranillo:"テンプラニーリョ",Merlot:"メルロ","Pinot Noir":"ピノ・ノワール","Cabernet Sauvignon":"カベルネ・ソーヴィニヨン"},
  ko:{Chardonnay:"샤르도네",Riesling:"리슬링","Sauvignon Blanc":"소비뇽 블랑","Chenin Blanc":"슈냉 블랑",Tempranillo:"템프라니요",Merlot:"메를로","Pinot Noir":"피노 누아","Cabernet Sauvignon":"카베르네 소비뇽"},
  "zh-hant":{Chardonnay:"夏多內",Riesling:"麗絲玲","Sauvignon Blanc":"白蘇維濃","Chenin Blanc":"白梢楠",Tempranillo:"田帕尼優",Merlot:"梅洛","Pinot Noir":"黑皮諾","Cabernet Sauvignon":"卡本內蘇維濃"}};
-const WL=()=>{ try{ if(lsGet("twg-gplang")==="pl") return "pl"; }catch(e){} const l=typeof lang==="string"?lang:"en"; return TX[l]?l:"en"; };
+const WL=()=>{ const l=typeof lang==="string"?lang:"en"; return TX[l]?l:"en"; };
 Object.entries({"en": "Too easy? Move up a level", "it": "Troppo facile? Passa al livello superiore", "fr": "Trop facile ? Passez au niveau supérieur", "es": "¿Demasiado fácil? Sube de nivel", "es-ar": "¿Muy fácil? Subí de nivel", "de": "Zu leicht? Eine Stufe höher", "nl": "Te makkelijk? Ga een niveau omhoog", "el": "Πολύ εύκολο; Ανέβα επίπεδο", "ja": "簡単すぎた？ レベルを上げよう", "ko": "너무 쉬웠나요? 레벨 올리기", "zh-hant": "太簡單了？提升難度", "pt": "Fácil demais? Suba de nível", "tr": "Çok mu kolaydı? Seviye atla", "th": "ง่ายไปไหม? เลื่อนระดับขึ้น", "pl": "Za łatwe? Przejdź poziom wyżej"}).forEach(([l,v])=>{ if(TX[l]) TX[l].up=v; });
 const x=k=>{ const v=TX[WL()][k]; return v!=null?v:(TX.en[k]!=null?TX.en[k]:k); };
 const gname=n=>((GN[WL()]||{})[n])||n;

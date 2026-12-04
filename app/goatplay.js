@@ -7,10 +7,10 @@
 (function(){
 "use strict";
 if(typeof render!=="function"||typeof GEXT==="undefined") return;
-const GPX_ONLY=["pl"]; const GPL=()=>{ let c=""; try{ const q=new URLSearchParams(location.search).get("lang"); if(q&&GPX_ONLY.indexOf(q)>=0){ lsSet("twg-gplang",q); } else if(q){ localStorage.removeItem("twg-gplang"); } const g=lsGet("twg-gplang"); if(g&&GPX_ONLY.indexOf(g)>=0) return g; }catch(e){} try{ if(typeof lang==="string") c=lang; }catch(e){} if(!c){ try{ c=lsGet("twg-lang")||""; }catch(e){} } return c; };
+const GPL=()=>{ let c=""; try{ if(typeof lang==="string") c=lang; }catch(e){} if(!c){ try{ c=lsGet("wset3-lang")||lsGet("twg-lang")||""; }catch(e){} } return c; };   /* Polish is a full app language now: games follow the app language */
 const GPD=()=>{ const c=GPL(); return (window.GPX&&window.GPX[c])||null; };
 const W=a=>{ const c=GPL(); if(c==="it") return a[0]; if(c==="fr") return a[1]; const d=GPD(); return (d&&d[a[2]])||a[2]; };
-(function(){ const c=GPL(); if(["es","es-ar","de","pt","pl"].indexOf(c)<0) return; window.GPXready=function(){ try{ if(typeof view!=="undefined"&&(view==="play"||view==="g_gp")) render(); }catch(e){} }; const sc=document.createElement("script"); sc.src="gp-i18n/"+c+".js?v=9"; document.head.appendChild(sc); })();
+(function(){ const c=GPL(); if(["es","es-ar","de","pt","pl"].indexOf(c)<0) return; window.GPXready=function(){ try{ if(typeof view!=="undefined"&&(view==="play"||view==="g_gp")) render(); }catch(e){} }; const sc=document.createElement("script"); sc.src="gp-i18n/"+c+".js?v=10"; document.head.appendChild(sc); })();
 const E=s=>esc(s);
 const KEY="twg-play";
 let S=(()=>{ try{ const x=JSON.parse(lsGet(KEY)||"null"); if(x&&typeof x==="object") return x; }catch(e){} return {xp:0,daily:"",n:{},ww:{}}; })();
@@ -102,7 +102,9 @@ const tx=k=>W(TX[k]);
 
 /* ---------- player ladder (activity, not a qualification) ---------- */
 const LAD=[[0,"Wine Curious"],[500,"Grape Explorer"],[1500,"Wine Enthusiast"],[3500,"Terroir Hunter"],[7000,"Cellar Master"],[12000,"Wine Scholar"],[20000,"Grand Cru Master"],[35000,"The Wine GOAT"]];
-function ladder(){ const xp=S.xp||0; let i=0; LAD.forEach((x,j)=>{ if(xp>=x[0]) i=j; }); const nx=LAD[i+1]; return {i,name:LAD[i][1],xp,next:nx?nx[0]-xp:0,p:nx?(xp-LAD[i][0])/(nx[0]-LAD[i][0]):1}; }
+/* the ladder names in the player's language (the last, "The Wine GOAT", is the brand's pun and stays) */
+const LADN={"Wine Curious": ["Curioso del vino", "Curieux du vin", "Wine Curious"], "Grape Explorer": ["Esploratore di vitigni", "Explorateur de cépages", "Grape Explorer"], "Wine Enthusiast": ["Appassionato di vino", "Passionné de vin", "Wine Enthusiast"], "Terroir Hunter": ["Cacciatore di terroir", "Chasseur de terroirs", "Terroir Hunter"], "Cellar Master": ["Maestro di cantina", "Maître de chai", "Cellar Master"], "Wine Scholar": ["Studioso del vino", "Érudit du vin", "Wine Scholar"], "Grand Cru Master": ["Maestro Grand Cru", "Maître Grand Cru", "Grand Cru Master"], "The Wine GOAT": ["The Wine GOAT", "The Wine GOAT", "The Wine GOAT"]};
+function ladder(){ const xp=S.xp||0; let i=0; LAD.forEach((x,j)=>{ if(xp>=x[0]) i=j; }); const nx=LAD[i+1]; return {i,name:W(LADN[LAD[i][1]]||[LAD[i][1],LAD[i][1],LAD[i][1]]),xp,next:nx?nx[0]-xp:0,p:nx?(xp-LAD[i][0])/(nx[0]-LAD[i][0]):1}; }
 const weekId=()=>{ try{ return prISOWeek(); }catch(e){ return ""; } };
 function award(game,score,xp){ S.xp=(S.xp||0)+xp; S.n[game]=(S.n[game]||0)+1; const w=weekId(); S.wk=(S.wk&&S.wk.w===w)?{w,xp:S.wk.xp+xp}:{w,xp}; save();
   try{ gAward("gp_"+game,score,xp); }catch(e){} LG.t=0; try{ prSync(); }catch(e){} clearTimeout(award.t); award.t=setTimeout(playSync,2500); }

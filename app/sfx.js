@@ -161,6 +161,7 @@
     ko: ["소리", "켜기", "끄기", "버튼을 누르면 작은 소리가 나고, 정답을 맞히면 염소가 웁니다. 모의시험 중에는 항상 무음입니다.", "소리 들어 보기"],
     "zh-hant": ["音效", "開啟", "關閉", "點按按鈕時有輕柔的提示音，答對時山羊會咩咩叫。模擬考試期間一律靜音。", "試聽音效"],
     pt: ["Sons", "Ligados", "Desligados", "Um toque suave nos botões e a cabra bale quando acertas. Sempre em silêncio durante os exames simulados.", "Experimentar os sons"],
+    pl: ["Dźwięki", "Włączone", "Wyłączone", "Delikatne kliknięcie przy przyciskach, a koza beczy, gdy odpowiesz dobrze. Podczas egzaminów próbnych zawsze cisza.", "Wypróbuj dźwięki"],
     tr: ["Sesler", "Açık", "Kapalı", "Düğmelerde hafif bir tık sesi; doğru bildiğinde keçi meler. Deneme sınavlarında her zaman sessiz.", "Sesleri dene"],
     th: ["เสียง", "เปิด", "ปิด", "เสียงแตะเบา ๆ ที่ปุ่ม และแพะจะร้องเมื่อคุณตอบถูก เงียบเสมอระหว่างการสอบจำลอง", "ลองฟังเสียง"]
   };
