@@ -47,8 +47,8 @@
   "eAnc": "Pét-nat",
   "eGas": "spumanti economici",
   "cBottle": "in bottiglia",
-  "cLees": "mesi o anni sui lieviti",
-  "cBread": "pane e brioche",
+  "cLees": "mesi o anni con il lievito",
+  "cBread": "profumi di pane e brioche",
   "cFilter": "poi filtrato in autoclave",
   "cTank": "in autoclave",
   "cWeeks": "poche settimane",
@@ -60,10 +60,29 @@
   "cBig": "bolle grosse, durano poco",
   "cmpT": "Le bollicine, metodo per metodo",
   "tUnique": "un territorio unico",
-  "tChalk": "gesso · craie",
+  "tChalk": "gesso",
   "tChamp": "Champagne",
   "tEng": "Sud dell’Inghilterra",
-  "tSame": "lo stesso gesso"
+  "tSame": "lo stesso gesso",
+  "howT": "Come nascono le bollicine",
+  "hYeast": "lievito",
+  "hSugar": "zucchero",
+  "hAlc": "alcol",
+  "hCO2": "anidride carbonica",
+  "hBub": "= bollicine",
+  "listT": "I 6 metodi principali",
+  "cStop": "fermata con il freddo",
+  "cEnds": "finisce in bottiglia",
+  "cBottle2": "2ª fermentazione in bottiglia",
+  "tMarl": "marne",
+  "tLime": "calcare",
+  "tFoss": "fossili marini",
+  "tSea": "antichi fondali marini",
+  "hStill": "vino fermo, senza bolle",
+  "hGone": "il gas se ne va",
+  "hFirst": "1ª fermentazione · in vasca",
+  "hTrap": "il gas resta chiuso: bollicine",
+  "cDose": "dosaggio: vino e zucchero"
  },
  "lines": [
   {
@@ -76,8 +95,11 @@
   },
   {
    "scene": "terroir",
-   "text": "E un territorio unico: un sottosuolo di gesso, la craie, che nel mondo del vino si ritrova quasi solo nel sud dell'Inghilterra.",
-   "say": "E un territorio unico: un sottosuolo di gesso, la <lang xml:lang=\"fr-FR\">craie</lang>, che nel mondo del vino si ritrova quasi solo nel sud dell'Inghilterra."
+   "text": "E un territorio unico: sotto le vigne c'è un mosaico di suoli, soprattutto gesso, marne e calcare, nati sul fondo di antichi mari e ricchi di fossili."
+  },
+  {
+   "scene": "eng",
+   "text": "Lo stesso gesso passa sotto la Manica e riaffiora nel sud dell'Inghilterra."
   },
   {
    "scene": "hand",
@@ -88,8 +110,16 @@
    "text": "E da 160 chili di uva si possono spremere al massimo 102 litri di mosto."
   },
   {
+   "scene": "how",
+   "text": "Ma come nascono le bollicine? Il lievito mangia lo zucchero e lo trasforma in alcol e anidride carbonica."
+  },
+  {
+   "scene": "how",
+   "text": "Nella prima fermentazione, in vasca o in botte, il gas se ne va: nasce un vino fermo, senza bolle."
+  },
+  {
    "scene": "bottle",
-   "text": "Poi la seconda fermentazione avviene dentro ogni singola bottiglia."
+   "text": "Poi si aggiungono zucchero e lievito, e la seconda fermentazione avviene dentro ogni singola bottiglia: il gas resta chiuso e diventa bollicine."
   },
   {
    "scene": "wait",
@@ -97,45 +127,49 @@
   },
   {
    "scene": "wait",
-   "text": "Un millesimato, almeno tre anni."
+   "text": "Un millesimato, fatto con l'uva di una sola annata, almeno tre anni."
   },
   {
    "scene": "cellar",
-   "text": "Milioni di bottiglie ferme, in chilometri di gallerie scavate nel gesso."
+   "text": "Milioni di bottiglie aspettano in chilometri di gallerie scavate nel gesso."
   },
   {
    "scene": "riddle",
-   "text": "Ogni bottiglia va girata e inclinata, finché il deposito scende nel collo."
+   "text": "Ogni bottiglia va girata e inclinata, finché il deposito di lievito scende nel collo."
   },
   {
    "scene": "disg",
-   "text": "Poi si ghiaccia il collo, si toglie il deposito e si aggiunge il dosaggio."
+   "text": "Poi si ghiaccia il collo, si toglie il deposito e si aggiunge il dosaggio: un goccio di vino e zucchero."
+  },
+  {
+   "scene": "list",
+   "text": "Ma questo è solo uno dei modi per fare le bollicine. I metodi principali sono sei: classico, trasferimento, Martinotti, Asti, ancestrale e gassificazione."
   },
   {
    "scene": "classic",
-   "text": "Questo è il metodo classico, lo stesso di Franciacorta, Trento e Cava: profumi di pane e brioche.",
-   "say": "Questo è il metodo classico, lo stesso di Franciacorta, Trento e Cava: profumi di pane e <lang xml:lang=\"fr-FR\">brioche</lang>."
+   "text": "Uno: il metodo classico, quello appena visto. Il lievito resta nel vino per mesi o anni, si scompone e gli regala profumi di pane e brioche. Così nascono Champagne, Franciacorta, Trento e Cava.",
+   "say": "Uno: il metodo classico, quello appena visto. Il lievito resta nel vino per mesi o anni, si scompone e gli regala profumi di pane e <lang xml:lang=\"fr-FR\">brioche</lang>. Così nascono Champagne, Franciacorta, Trento e Cava."
   },
   {
    "scene": "transfer",
-   "text": "Con il metodo trasferimento si rifermenta in bottiglia, ma poi il vino si filtra in autoclave."
+   "text": "Due: il metodo trasferimento. La seconda fermentazione è in bottiglia, poi il vino passa in una vasca sotto pressione, l'autoclave, e si filtra tutto insieme."
   },
   {
    "scene": "charmat",
-   "text": "Con il metodo Martinotti, o Charmat, la seconda fermentazione avviene in autoclave, in poche settimane: così nasce gran parte del Prosecco.",
-   "say": "Con il metodo Martinotti, o <lang xml:lang=\"fr-FR\">Charmat</lang>, la seconda fermentazione avviene in autoclave, in poche settimane: così nasce gran parte del Prosecco."
+   "text": "Tre: il metodo Martinotti, o Charmat. La seconda fermentazione avviene in autoclave, in poche settimane: il vino resta fresco e fruttato, come gran parte del Prosecco.",
+   "say": "Tre: il metodo Martinotti, o <lang xml:lang=\"fr-FR\">Charmat</lang>. La seconda fermentazione avviene in autoclave, in poche settimane: il vino resta fresco e fruttato, come gran parte del Prosecco."
   },
   {
    "scene": "asti",
-   "text": "Il metodo Asti fa una sola fermentazione in autoclave, fermata presto: il vino resta dolce e poco alcolico."
+   "text": "Quattro: il metodo Asti. Una sola fermentazione in autoclave, fermata presto con il freddo: resta zucchero, quindi il vino è dolce e poco alcolico."
   },
   {
    "scene": "ancestral",
-   "text": "Nel metodo ancestrale la fermentazione si conclude in bottiglia: spesso il lievito resta nel vino."
+   "text": "Cinque: il metodo ancestrale. Si imbottiglia prima che la fermentazione finisca: il vino spesso resta torbido, perché il lievito rimane dentro."
   },
   {
    "scene": "gas",
-   "text": "E le bollicine più economiche? Anidride carbonica aggiunta, come in una bibita."
+   "text": "Sei: la gassificazione. Nessuna seconda fermentazione: si aggiunge anidride carbonica, come in una bibita. Costa poco, ma le bolle sono grosse e svaniscono presto."
   },
   {
    "scene": "pay",

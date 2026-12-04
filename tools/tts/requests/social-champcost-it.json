@@ -1,5 +1,5 @@
 {
- "note": "reel why Champagne costs so much (it), v5: ancestral line, clearer for the listen-back",
+ "note": "reel why Champagne costs so much (it), v6: terroir verified (gesso, marne, calcare, fossili), how bubbles are born, the six methods listed then explained for beginners",
  "clips": [
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -11,8 +11,11 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "E un territorio unico: un sottosuolo di gesso, la <lang xml:lang=\"fr-FR\">craie</lang>, che nel mondo del vino si ritrova quasi solo nel sud dell'Inghilterra.",
-   "ssml": "E un territorio unico: un sottosuolo di gesso, la <lang xml:lang=\"fr-FR\">craie</lang>, che nel mondo del vino si ritrova quasi solo nel sud dell'Inghilterra."
+   "text": "E un territorio unico: sotto le vigne c'è un mosaico di suoli, soprattutto gesso, marne e calcare, nati sul fondo di antichi mari e ricchi di fossili."
+  },
+  {
+   "voice": "it-IT-IsabellaMultilingualNeural",
+   "text": "Lo stesso gesso passa sotto la Manica e riaffiora nel sud dell'Inghilterra."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -24,7 +27,15 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Poi la seconda fermentazione avviene dentro ogni singola bottiglia."
+   "text": "Ma come nascono le bollicine? Il lievito mangia lo zucchero e lo trasforma in alcol e anidride carbonica."
+  },
+  {
+   "voice": "it-IT-IsabellaMultilingualNeural",
+   "text": "Nella prima fermentazione, in vasca o in botte, il gas se ne va: nasce un vino fermo, senza bolle."
+  },
+  {
+   "voice": "it-IT-IsabellaMultilingualNeural",
+   "text": "Poi si aggiungono zucchero e lievito, e la seconda fermentazione avviene dentro ogni singola bottiglia: il gas resta chiuso e diventa bollicine."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -32,45 +43,49 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Un millesimato, almeno tre anni."
+   "text": "Un millesimato, fatto con l'uva di una sola annata, almeno tre anni."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Milioni di bottiglie ferme, in chilometri di gallerie scavate nel gesso."
+   "text": "Milioni di bottiglie aspettano in chilometri di gallerie scavate nel gesso."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Ogni bottiglia va girata e inclinata, finché il deposito scende nel collo."
+   "text": "Ogni bottiglia va girata e inclinata, finché il deposito di lievito scende nel collo."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Poi si ghiaccia il collo, si toglie il deposito e si aggiunge il dosaggio."
+   "text": "Poi si ghiaccia il collo, si toglie il deposito e si aggiunge il dosaggio: un goccio di vino e zucchero."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Questo è il metodo classico, lo stesso di Franciacorta, Trento e Cava: profumi di pane e <lang xml:lang=\"fr-FR\">brioche</lang>.",
-   "ssml": "Questo è il metodo classico, lo stesso di Franciacorta, Trento e Cava: profumi di pane e <lang xml:lang=\"fr-FR\">brioche</lang>."
+   "text": "Ma questo è solo uno dei modi per fare le bollicine. I metodi principali sono sei: classico, trasferimento, Martinotti, Asti, ancestrale e gassificazione."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Con il metodo trasferimento si rifermenta in bottiglia, ma poi il vino si filtra in autoclave."
+   "text": "Uno: il metodo classico, quello appena visto. Il lievito resta nel vino per mesi o anni, si scompone e gli regala profumi di pane e <lang xml:lang=\"fr-FR\">brioche</lang>. Così nascono Champagne, Franciacorta, Trento e Cava.",
+   "ssml": "Uno: il metodo classico, quello appena visto. Il lievito resta nel vino per mesi o anni, si scompone e gli regala profumi di pane e <lang xml:lang=\"fr-FR\">brioche</lang>. Così nascono Champagne, Franciacorta, Trento e Cava."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Con il metodo Martinotti, o <lang xml:lang=\"fr-FR\">Charmat</lang>, la seconda fermentazione avviene in autoclave, in poche settimane: così nasce gran parte del Prosecco.",
-   "ssml": "Con il metodo Martinotti, o <lang xml:lang=\"fr-FR\">Charmat</lang>, la seconda fermentazione avviene in autoclave, in poche settimane: così nasce gran parte del Prosecco."
+   "text": "Due: il metodo trasferimento. La seconda fermentazione è in bottiglia, poi il vino passa in una vasca sotto pressione, l'autoclave, e si filtra tutto insieme."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Il metodo Asti fa una sola fermentazione in autoclave, fermata presto: il vino resta dolce e poco alcolico."
+   "text": "Tre: il metodo Martinotti, o <lang xml:lang=\"fr-FR\">Charmat</lang>. La seconda fermentazione avviene in autoclave, in poche settimane: il vino resta fresco e fruttato, come gran parte del Prosecco.",
+   "ssml": "Tre: il metodo Martinotti, o <lang xml:lang=\"fr-FR\">Charmat</lang>. La seconda fermentazione avviene in autoclave, in poche settimane: il vino resta fresco e fruttato, come gran parte del Prosecco."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Nel metodo ancestrale la fermentazione si conclude in bottiglia: spesso il lievito resta nel vino."
+   "text": "Quattro: il metodo Asti. Una sola fermentazione in autoclave, fermata presto con il freddo: resta zucchero, quindi il vino è dolce e poco alcolico."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "E le bollicine più economiche? Anidride carbonica aggiunta, come in una bibita."
+   "text": "Cinque: il metodo ancestrale. Si imbottiglia prima che la fermentazione finisca: il vino spesso resta torbido, perché il lievito rimane dentro."
+  },
+  {
+   "voice": "it-IT-IsabellaMultilingualNeural",
+   "text": "Sei: la gassificazione. Nessuna seconda fermentazione: si aggiunge anidride carbonica, come in una bibita. Costa poco, ma le bolle sono grosse e svaniscono presto."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
