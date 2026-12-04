@@ -145,9 +145,54 @@ function viewHTML(){ const w=CUR, d=w.db, c=d?ctry(d.c):["",""], pr=profOf(w), y
     ${drink?`<div><small>${es(y("drink"))}</small><b>${es(drink)}</b></div>`:""}
     ${w.q?`<div><small>${es(x("qual"))}</small><b>${es(x("q_"+w.q))}</b></div>`:""}
    </div>
+   ${wqBox()}
    ${w.pal||w.notes?`<div class="vv-card">${w.pal?`<h2>${es(x("pal"))}</h2><p>${es(w.pal)}</p>`:""}${w.notes?`<h2>${es(x("notes"))}</h2><p>${es(w.notes)}</p>`:""}</div>`:""}
    <div class="cl-act"><button type="button" class="btn primary" data-cel="edit">${es(x("edit"))}</button><button type="button" class="btn ghost cl-del" data-cel="del">${es(x("del"))}</button></div>
   </section>`; }
+/* ---------- quiz on the scanned wine: questions built from the wine's own facts (country, region, grape, structure, aromas, food, serving) ---------- */
+const WQT={
+ it:{t:"Quanto ne sai di questo vino?",d:"5 domande su questo vino, da quello che c'è nella sua scheda.",go:"🧠 Fai il quiz",c:"Da quale paese viene {w}?",r:"In quale zona si produce {w}?",g:"Qual è il vitigno principale di {w}?",
+  ac:"Che acidità ha di solito {w}?",tn:"Che tannino ha di solito {w}?",bd:"Che corpo ha di solito {w}?",lo:"Bassa / leggero",me:"Media",hi:"Alta / pieno",a:"Quale di questi aromi è tipico di {w}?",f:"Con quale piatto si abbina meglio {w}?",tp:"A che temperatura si serve {w}?",
+  ok:"Giusto!",no:"Era: {a}",nx:"Avanti",end:"Hai fatto {s}/{n}",again:"Rifai il quiz",back:"‹ Torna al vino",msg:["Ripassa la scheda e riprova.","Buona base: un altro giro?","Ottimo, conosci bene questo vino!"]},
+ fr:{t:"Que savez-vous de ce vin ?",d:"5 questions sur ce vin, d'après sa fiche.",go:"🧠 Faire le quiz",c:"De quel pays vient {w} ?",r:"Dans quelle région produit-on {w} ?",g:"Quel est le cépage principal de {w} ?",
+  ac:"Quelle acidité a généralement {w} ?",tn:"Quels tanins a généralement {w} ?",bd:"Quel corps a généralement {w} ?",lo:"Faible / léger",me:"Moyen",hi:"Élevé / corsé",a:"Lequel de ces arômes est typique de {w} ?",f:"Avec quel plat {w} s'accorde-t-il le mieux ?",tp:"À quelle température sert-on {w} ?",
+  ok:"Exact !",no:"C'était : {a}",nx:"Suivant",end:"Score : {s}/{n}",again:"Refaire le quiz",back:"‹ Retour au vin",msg:["Relisez la fiche et réessayez.","Bonne base : un autre tour ?","Bravo, vous connaissez bien ce vin !"]},
+ en:{t:"How much do you know about this wine?",d:"5 questions on this wine, from its own card.",go:"🧠 Take the quiz",c:"Which country does {w} come from?",r:"Which area is {w} made in?",g:"What is the main grape of {w}?",
+  ac:"What acidity does {w} usually have?",tn:"What tannin does {w} usually have?",bd:"What body does {w} usually have?",lo:"Low / light",me:"Medium",hi:"High / full",a:"Which of these aromas is typical of {w}?",f:"Which dish goes best with {w}?",tp:"At what temperature is {w} served?",
+  ok:"Correct!",no:"It was: {a}",nx:"Next",end:"You scored {s}/{n}",again:"Take it again",back:"‹ Back to the wine",msg:["Read the card again and retry.","Good start: another round?","Great, you know this wine well!"]},
+ es:{t:"¿Cuánto sabes de este vino?",d:"5 preguntas sobre este vino, a partir de su ficha.",go:"🧠 Hacer el quiz",c:"¿De qué país viene {w}?",r:"¿En qué zona se elabora {w}?",g:"¿Cuál es la uva principal de {w}?",
+  ac:"¿Qué acidez suele tener {w}?",tn:"¿Qué tanino suele tener {w}?",bd:"¿Qué cuerpo suele tener {w}?",lo:"Baja / ligero",me:"Media",hi:"Alta / con cuerpo",a:"¿Cuál de estos aromas es típico de {w}?",f:"¿Con qué plato marida mejor {w}?",tp:"¿A qué temperatura se sirve {w}?",
+  ok:"¡Correcto!",no:"Era: {a}",nx:"Siguiente",end:"Resultado: {s}/{n}",again:"Repetir el quiz",back:"‹ Volver al vino",msg:["Repasa la ficha y vuelve a intentarlo.","Buena base: ¿otra ronda?","¡Muy bien, conoces bien este vino!"]}};
+const wq=k=>{ const T=WQT[LL()]||WQT.en, v=T[k]; return LL()==="en"||WQT[LL()]?(Array.isArray(v)?v.map(XT):XT(v)):v; };
+const sh=a=>{ a=a.slice(); for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; };
+const uniq=a=>[...new Set(a.filter(Boolean))];
+let QZ=null;
+function wqBuild(d){ const D=DBX(); if(!D||!d) return [];
+  const all=Object.values(D.all||{}), others=all.filter(e=>e.name!==d.name), w=d.name, Q=[];
+  const mk=(k,ok,pool)=>{ const wrong=sh(uniq(pool).filter(z=>z&&z!==ok)).slice(0,3); if(!ok||wrong.length<2) return; Q.push({q:wq(k).replace("{w}",w),ok,o:sh([ok,...wrong])}); };
+  if(d.c){ const cn=c=>ctry(c)[1]; mk("c",cn(d.c),Object.keys(D.L.country).filter(c=>c!==d.c).map(cn)); }
+  if(d.region&&d.k==="a"){ const r=regL(d.region); mk("r",r,others.filter(e=>e.region&&e.region!==d.region).map(e=>regL(e.region))); }
+  if(d.grapes&&d.grapes.length){ mk("g",d.grapes[0],others.filter(e=>e.col===d.col).flatMap(e=>e.grapes).filter(g=>!d.grapes.includes(g))); }
+  if(d.prof){ const [b,t,a]=d.prof, W3={ac:"aw",bd:"bw",tn:"tw"};
+    const dims=[["ac",a],["bd",b]]; if(d.col==="r"||d.col==="f") dims.push(["tn",t]);
+    const pd=dims.sort((x,z)=>Math.abs(z[1]-3)-Math.abs(x[1]-3))[0], words=y(W3[pd[0]])||[], three=[words[0],words[2],words[4]];
+    if(three.every(Boolean)) Q.push({q:wq(pd[0]).replace("{w}",w),ok:pd[1]<=2?three[0]:pd[1]===3?three[1]:three[2],o:three}); }
+  if(d.aro&&d.aro.length){ const ok=aroL(sh(d.aro)[0]); mk("a",ok,others.filter(e=>e.col!==d.col).flatMap(e=>e.aro).filter(x=>!d.aro.includes(x)).map(aroL)); }
+  if(d.food&&d.food.length){ const ok=foodL(sh(d.food)[0]); mk("f",ok,others.filter(e=>e.col!==d.col).flatMap(e=>e.food).filter(x=>!d.food.includes(x)).map(foodL)); }
+  if(d.t&&D.L.temp[d.t]){ mk("tp",D.L.temp[d.t],Object.values(D.L.temp)); }
+  return sh(Q).slice(0,5); }
+function wqBox(){ if(!CUR||!CUR.db) return ""; return `<div class="vv-card wq-box"><h2>🧠 ${es(wq("t"))}</h2><p>${es(wq("d"))}</p><button type="button" class="btn primary" data-cel="wq">${es(wq("go"))}</button></div>`; }
+function wqHTML(){ const Z=QZ; if(!Z) return "";
+  if(Z.i>=Z.qs.length){ const n=Z.qs.length, r=Z.ok/n; return `<section class="view cellar vv wq"><button type="button" class="cl-back" data-cel="wqx">${es(wq("back"))}</button>
+    <div class="vv-card wq-end"><h1>${es(wq("end").replace("{s}",Z.ok).replace("{n}",n))}</h1><p>${es(wq("msg")[r<.5?0:r<.8?1:2])}</p>
+    <div class="cl-act"><button type="button" class="btn primary" data-cel="wq">${es(wq("again"))}</button><button type="button" class="btn" data-cel="wqx">${es(wq("back"))}</button></div></div></section>`; }
+  const q=Z.qs[Z.i], done=Z.pick!==null;
+  return `<section class="view cellar vv wq"><button type="button" class="cl-back" data-cel="wqx">${es(wq("back"))}</button>
+   <p class="wq-n">${Z.i+1}/${Z.qs.length}</p><h2 class="wq-q">${es(q.q)}</h2>
+   <div class="wq-o">${q.o.map((o,i)=>`<button type="button" class="wq-b${done?(o===q.ok?" ok":i===Z.pick?" no":""):""}" data-cel="wqa" data-i="${i}" ${done?"disabled":""}>${es(o)}</button>`).join("")}</div>
+   ${done?`<p class="wq-fb ${q.o[Z.pick]===q.ok?"ok":"no"}">${es(q.o[Z.pick]===q.ok?wq("ok"):wq("no").replace("{a}",q.ok))}</p><div class="cl-act"><button type="button" class="btn primary" data-cel="wqn">${es(wq("nx"))}</button></div>`:""}
+  </section>`; }
+
 let SQ="";
 function searchBox(){ const D=DBX(); const res=D&&SQ?D.search(SQ):[];
   return `<div class="vv-srch"><label class="cl-in"><span>${es(y("srch"))}</span><input id="cl-db" placeholder="${es(y("srchH"))}" value="${es(SQ)}" autocomplete="off"></label>
@@ -228,7 +273,7 @@ function editHTML(){ const w=CUR;
   return `<section class="view cellar">
    <button type="button" class="cl-back" data-cel="list">${es(x("back"))}</button>
    <div class="cl-phs">${photo("label")}${photo("glass")}</div>
-   <div class="cl-form">${CUR.db?`<p class="vv-found">✓ ${es(y("found"))}: <b>${es(CUR.db.name)}</b>${CUR.db.c?" "+ctry(CUR.db.c)[0]:""}</p>`:""}${searchBox()}
+   <div class="cl-form">${CUR.db?`<p class="vv-found">✓ ${es(y("found"))}: <b>${es(CUR.db.name)}</b>${CUR.db.c?" "+ctry(CUR.db.c)[0]:""}</p><div class="vv-card wq-info"><p>${es(styleText(CUR))}</p></div>${wqBox()}`:""}${searchBox()}
     ${inp("name","name")}${inp("prod","prod")}
     <div class="cl-2">${inp("vint","vint")}${inp("date","when","date")}</div>
     <div class="cl-in"><span>${es(x("type"))}</span><div class="cl-seg">${TYPES.map(k=>`<button type="button" data-cel="type" data-v="${k}" aria-pressed="${w.type===k}">${es(typeLbl(k))}</button>`).join("")}</div></div>
@@ -242,7 +287,7 @@ function editHTML(){ const w=CUR;
     ${MSG?`<p class="cl-msg">${es(MSG)}</p>`:""}
     <div class="cl-act"><button type="button" class="btn primary" data-cel="save">${es(x("save"))}</button>${LIST.some(z=>z.id===w.id)?`<button type="button" class="btn ghost cl-del" data-cel="del">${es(x("del"))}</button>`:""}</div>
    </div></section>`; }
-W.renderCellar=function(){ return MODE==="edit"&&CUR?editHTML():MODE==="view"&&CUR?viewHTML():listHTML(); };
+W.renderCellar=function(){ return MODE==="quiz"&&QZ?wqHTML():MODE==="edit"&&CUR?editHTML():MODE==="view"&&CUR?viewHTML():listHTML(); };
 function after(){ if(MODE==="edit"&&CUR&&CUR.glass){ const cv=document.getElementById("cl-cv"); if(!cv) return; const im=new Image(); im.onload=()=>{ const s=Math.min(1,900/Math.max(im.width,im.height)); cv.width=Math.round(im.width*s); cv.height=Math.round(im.height*s); cv.getContext("2d").drawImage(im,0,0,cv.width,cv.height); }; im.src=CUR.glass; } }
 function rr(){ if(typeof W.render==="function") W.render(); }
 
@@ -258,6 +303,10 @@ document.addEventListener("click",async e=>{
     if(k==="edit"){ MODE="edit"; SQ=""; rr(); return; }
     if(k==="pick"){ const D=DBX(); const e=D&&D.search(SQ)[+b.dataset.i]; if(e){ if(!CUR.name) CUR.name=e.name; applyDB(e,""); SQ=""; rr(); } return; }
     if(k==="list"){ MODE="list"; CUR=null; rr(); return; }
+    if(k==="wq"){ const qs=wqBuild(CUR&&CUR.db); if(!qs.length) return; QZ={qs,i:0,ok:0,pick:null,back:MODE==="quiz"&&QZ?QZ.back:MODE}; MODE="quiz"; rr(); window.scrollTo(0,0); return; }
+    if(k==="wqa"){ if(!QZ||QZ.pick!==null) return; QZ.pick=+b.dataset.i; const q=QZ.qs[QZ.i]; if(q.o[QZ.pick]===q.ok) QZ.ok++; rr(); return; }
+    if(k==="wqn"){ if(!QZ) return; QZ.i++; QZ.pick=null; rr(); window.scrollTo(0,0); return; }
+    if(k==="wqx"){ MODE=QZ&&QZ.back||"view"; QZ=null; rr(); return; }
     if(k==="f"){ F=b.dataset.f; rr(); return; }
     if(k==="type"){ CUR.type=CUR.type===b.dataset.v?"":b.dataset.v; rr(); return; }
     if(k==="q"){ CUR.q=CUR.q===b.dataset.v?"":b.dataset.v; rr(); return; }
@@ -329,7 +378,7 @@ const st=document.createElement("style"); st.textContent=`
 .vv-head h1{margin:2px 0 4px;font-size:26px;line-height:1.15}.vv-head h1 span{color:var(--muted,#5d6660);font-weight:500}.vv-prod{margin:0;font-weight:700;color:var(--wine,#7a1f3d);text-transform:uppercase;letter-spacing:.06em;font-size:12.5px}
 .vv-reg{margin:0 0 8px;color:var(--muted,#5d6660)}.vv-tags{display:flex;flex-wrap:wrap;gap:6px}.vv-tag{font-style:normal;font-size:12px;padding:3px 9px;border-radius:999px;border:1px solid var(--line,#e5ddd3);display:inline-flex;align-items:center;gap:5px}
 .vv-rate{font-size:24px;color:#d4a017;margin:8px 0 0;letter-spacing:2px}.vv-rate span{color:var(--line2,#d8cfc4)}
-.vv-card{margin-top:14px;padding:16px;border-radius:18px;border:1px solid var(--line,#e5ddd3);background:var(--surface,#fff)}.vv-card h2{margin:0 0 10px;font-size:16px}.vv-card p{margin:0 0 6px;line-height:1.5}
+.wq-q{font-size:21px;line-height:1.3;margin:6px 0 14px}.wq-n{opacity:.7;margin:8px 0 0}.wq-o{display:grid;gap:8px}.wq-b{padding:13px 14px;border-radius:14px;border:1.5px solid var(--line,#ddd);background:var(--card,#fff);color:inherit;font:inherit;text-align:start}.wq-b.ok{border-color:#2e8b57;background:rgba(46,139,87,.14)}.wq-b.no{border-color:#c0392b;background:rgba(192,57,43,.12)}.wq-fb{font-weight:700;margin:12px 0}.wq-fb.ok{color:#2e8b57}.wq-fb.no{color:#c0392b}.wq-end{text-align:center}.wq-box .btn{margin-top:6px}.vv-card{margin-top:14px;padding:16px;border-radius:18px;border:1px solid var(--line,#e5ddd3);background:var(--surface,#fff)}.vv-card h2{margin:0 0 10px;font-size:16px}.vv-card p{margin:0 0 6px;line-height:1.5}
 .vv-bar{display:grid;grid-template-columns:84px 1fr 84px;align-items:center;gap:10px;margin:10px 0;font-size:13px}.vv-bar span:last-child{text-align:right}.vv-bar i{position:relative;height:8px;border-radius:99px;background:var(--sunk,#efe8e0)}.vv-bar b{position:absolute;top:50%;width:34px;height:12px;margin:-6px 0 0 -17px;border-radius:99px;background:var(--wine,#7a1f3d)}
 .vv-chips{display:flex;flex-wrap:wrap;gap:8px}.vv-chips span{padding:6px 12px;border-radius:999px;background:var(--wine-s,#f6e3ea);font-size:13.5px}.vv-chips.food span{background:var(--sunk,#f3eee8)}
 .vv-facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}.vv-facts small{display:block;color:var(--muted,#5d6660);font-size:12px}.vv-facts b{font-size:15px}`;
