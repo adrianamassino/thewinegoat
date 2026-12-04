@@ -333,10 +333,12 @@ function newRound(C,k,hard){ const r={k,hard,miss:0,done:false,ok:false,xp:0,bad
   if(k==="label"){ r.q=hard?C.label.hardQ:"q5v"; r.okz=hard?C.label.hardOk:["vin"]; }
   return r; }
 const prompt=r=>r.k==="grape"?x("q1"):r.k==="aroma"?x("q2").replace("{n}",r.need.length):r.k==="map"?x("q3"):r.k==="pair"?x("q4"):x(r.q);
-function start(id){ const C=CASES.find(c=>c.id===+id)||CASES[0]; loadMap();
+function start(id,direct){ const C=CASES.find(c=>c.id===+id)||CASES[0]; loadMap();
   try{ if(typeof quiz!=="undefined") quiz=null; if(typeof GM!=="undefined") GM=null; }catch(e){}
-  M={C,i:-1,xp:0,hard:false,t0:Date.now(),fin:false,res:[]}; view="wd"; render(); window.scrollTo(0,0);
-  track("onb","wd_open"+(C.id>1?C.id:"")); }
+  M={C,i:-1,xp:0,hard:false,t0:Date.now(),fin:false,res:[],direct:!!direct}; view="wd";
+  track("onb","wd_open"+(C.id>1?C.id:""));
+  if(direct){ begin(); return; }   // from the goal card: straight into the first challenge, the story told above it
+  render(); window.scrollTo(0,0); }
 function begin(){ M.i=0; M.t0=Date.now(); M.r=newRound(M.C,"grape",false); M.say=prompt(M.r); M.mood="n10"; render(); window.scrollTo(0,0); track("onb","wd_start"+(M.C.id>1?M.C.id:"")); }
 
 /* ---------- answers ---------- */
@@ -421,7 +423,8 @@ function playHTML(){ const r=M.r; let body="";
   if(r.k==="grape") body=grapeHTML(r); else if(r.k==="aroma") body=aromaHTML(r); else if(r.k==="map") body=mapHTML(r); else if(r.k==="pair") body=pairHTML(r); else body=labelHTML(r);
   const last=M.i===ROUNDS.length-1;
   const fb=r.done?`<div class="wdfb ${r.ok?"ok":"rev"}"><p><b>+${r.xp} XP</b> ${E(x(r.exp))}</p><button type="button" class="obgo wdnext" data-wd="next">${E(last?x("solve"):x("next"))}</button></div>`:"";
-  return `<section class="view wdv">${head()}${say()}<div class="wdplay k-${r.k}">${body}</div>${fb}</section>`; }
+  const lead=M.direct&&M.i===0&&!r.done?`<p class="wdlead"><b>🔎 ${E(x("case").replace("{n}",M.C.id))} · ${E(x(M.C.n))}</b>${E(x("story"))}</p>`:"";
+  return `<section class="view wdv">${head()}${lead}${say()}<div class="wdplay k-${r.k}">${body}</div>${fb}</section>`; }
 function introHTML(){ const C=M.C;
   return `<section class="view wdv wdin"><div class="wdtop"><button type="button" class="wdx" data-wd="quit" aria-label="✕">✕</button></div>
    <div class="wdcase"><div class="wdbot" aria-hidden="true"><svg viewBox="0 0 90 220"><defs><linearGradient id="wdbt" x1="0" x2="1"><stop offset="0" stop-color="#173b2a"/><stop offset=".45" stop-color="#2f6b4c"/><stop offset="1" stop-color="#173b2a"/></linearGradient></defs>
@@ -570,6 +573,7 @@ body.wdon #main{padding-top:8px;padding-bottom:0}
 .wdcase{flex:1;display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px}
 .wdbot svg{width:74px;height:auto;filter:drop-shadow(0 12px 14px rgba(20,40,30,.28));animation:wdbob 2.6s ease-in-out infinite}
 .wdk{margin:4px 0 0;font-weight:800;color:#a87b22}
+.wdlead{margin:2px 2px 0;font-size:.93rem;line-height:1.4;color:var(--muted,#6b5a5e)}.wdlead b{display:block;color:#a87b22;font-weight:800}
 .wdcase h1{margin:0;font:800 clamp(1.7rem,7vw,2.3rem)/1.1 var(--f-display,"Fraunces",Georgia,serif);color:var(--fg,#2b1a1f)}
 .wdst{margin:0;max-width:400px;font-size:1.05rem;line-height:1.45;color:var(--muted,#6b5a5e)}
 .wdfoot{position:sticky;bottom:0;padding:10px 0 6px;background:linear-gradient(transparent,var(--bg,#fbf7f1) 30%)}

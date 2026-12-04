@@ -61,7 +61,7 @@ function acadHTML(){ const cur=acadLv(), step=AC.s==="lvl"?1:2;
 const DG=()=>!!(typeof LVS!=="undefined"&&LVS&&LVS.diag&&typeof quiz!=="undefined"&&quiz);
 function runDiag(lv,unit){ let pool=BANK.slice();
   if(lv==="4"&&unit){ const g=GROUPS.find(G=>G.k===unit); if(g) pool=BANK.filter(b=>g.c.indexOf(b.c)>=0); }
-  const ids=lvSpread(pool.map(b=>b.id),Math.min(20,pool.length),id=>{ const b=BY[id]; return b?b.c:""; });
+  const ids=lvSpread(pool.map(b=>b.id),Math.min(20,pool.length),id=>{ const b=BY[id]; return b?b.c:""; }).sort((a,b)=>(BY[a]&&BY[a].h?1:0)-(BY[b]&&BY[b].h?1:0));   // base questions first, advanced ones last
   hold(false); if(!ids.length){ go("home"); return; }
   try{ OB=null; GM=null; }catch(e){}
   LVS={k:"mix",quick:true,diag:{lv,unit:unit||"",t0:Date.now(),seen:{}}}; view="home";
@@ -129,7 +129,7 @@ function showGoal(){ AC.s="lvl"; track("onb","goal"); show("goal"); }
 function showAcad(){ AC.s="lvl"; track("onb","acad"); show("acad"); }
 function toPlay(){ markFirst("play"); track("onb","pick_play");
   try{ const cur=lsGet("twg-level"); if(cur&&lsGet("twg-mode")!=="play") lsSet("twg-acad-lvl",cur); lsSet("twg-mode","play"); lsSet("wset3-onb","1"); }catch(e){}
-  if(window.twgWD) window.twgWD.start(1); else go("play"); }
+  if(window.twgWD) window.twgWD.start(1,true); else go("play"); }
 document.addEventListener("click",e=>{ const b=e.target.closest&&e.target.closest("[data-onb],[data-onblv],[data-onbs]"); if(!b) return; e.preventDefault(); e.stopPropagation();
   const d=b.dataset, k=d.onb;
   if(d.onbs){ AC.s=d.onbs; track("onb","lvl_"+(d.onbs==="d4"?"4":"s")); render(); window.scrollTo(0,0); return; }
