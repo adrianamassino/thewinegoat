@@ -33,7 +33,36 @@
   "p2": "poche settimane",
   "dosage": "dosaggio",
   "kgN": "160 kg",
-  "lN": "102 L"
+  "lN": "102 L",
+  "mClassic": "Metodo classico",
+  "mTransfer": "Metodo trasferimento",
+  "mCharmat": "Metodo Martinotti · Charmat",
+  "mAsti": "Metodo Asti",
+  "mAnc": "Metodo ancestrale",
+  "mGas": "Gassificazione",
+  "eClassic": "Champagne · Franciacorta · Trento · Cava",
+  "eCharmat": "Prosecco",
+  "eAsti": "Asti · Moscato d’Asti",
+  "eAnc": "Pét-nat",
+  "eGas": "spumanti economici",
+  "cBottle": "in bottiglia",
+  "cLees": "mesi o anni sui lieviti",
+  "cBread": "pane e brioche",
+  "cFilter": "poi filtrato in autoclave",
+  "cTank": "in autoclave",
+  "cWeeks": "poche settimane",
+  "cFresh": "fresco e fruttato",
+  "cOne": "una sola fermentazione",
+  "cSweet": "dolce, poco alcol",
+  "cCloudy": "spesso torbido",
+  "cCO2": "CO₂ aggiunta",
+  "cBig": "bolle grosse, durano poco",
+  "cmpT": "Le bollicine, metodo per metodo",
+  "tUnique": "un territorio unico",
+  "tChalk": "gesso · craie",
+  "tChamp": "Champagne",
+  "tEng": "Sud dell’Inghilterra",
+  "tSame": "lo stesso gesso"
  },
  "lines": [
   {
@@ -52,96 +81,138 @@
   },
   {
    "i": 2,
-   "scene": "hand",
-   "text": "In Champagne la vendemmia si fa solo a mano, grappolo per grappolo.",
+   "scene": "terroir",
+   "text": "E un territorio unico: un sottosuolo di gesso, la craie, che nel mondo del vino si ritrova quasi solo nel sud dell'Inghilterra.",
    "t": 5.608,
-   "d": 3.886
+   "d": 7.412
   },
   {
    "i": 3,
-   "scene": "juice",
-   "text": "E da 160 chili di uva si possono spremere al massimo 102 litri di mosto.",
-   "t": 9.913,
-   "d": 4.568
+   "scene": "hand",
+   "text": "In Champagne la vendemmia si fa solo a mano, grappolo per grappolo.",
+   "t": 13.439,
+   "d": 3.886
   },
   {
    "i": 4,
-   "scene": "bottle",
-   "text": "Poi la seconda fermentazione avviene dentro ogni singola bottiglia.",
-   "t": 14.901,
-   "d": 3.605
+   "scene": "juice",
+   "text": "E da 160 chili di uva si possono spremere al massimo 102 litri di mosto.",
+   "t": 17.745,
+   "d": 4.568
   },
   {
    "i": 5,
-   "scene": "wait",
-   "text": "In cantina il vino riposa almeno quindici mesi.",
-   "t": 18.927,
-   "d": 2.809
+   "scene": "bottle",
+   "text": "Poi la seconda fermentazione avviene dentro ogni singola bottiglia.",
+   "t": 22.733,
+   "d": 3.605
   },
   {
    "i": 6,
    "scene": "wait",
-   "text": "Un millesimato, almeno tre anni.",
-   "t": 21.935,
-   "d": 2.368
+   "text": "In cantina il vino riposa almeno quindici mesi.",
+   "t": 26.759,
+   "d": 2.809
   },
   {
    "i": 7,
-   "scene": "cellar",
-   "text": "Milioni di bottiglie ferme, in chilometri di gallerie scavate nel gesso.",
-   "t": 24.724,
-   "d": 4.317
+   "scene": "wait",
+   "text": "Un millesimato, almeno tre anni.",
+   "t": 29.767,
+   "d": 2.368
   },
   {
    "i": 8,
-   "scene": "riddle",
-   "text": "Ogni bottiglia va girata e inclinata, finché il deposito scende nel collo.",
-   "t": 29.461,
-   "d": 4.481
+   "scene": "cellar",
+   "text": "Milioni di bottiglie ferme, in chilometri di gallerie scavate nel gesso.",
+   "t": 32.556,
+   "d": 4.317
   },
   {
    "i": 9,
-   "scene": "disg",
-   "text": "Poi si ghiaccia il collo, si toglie il deposito e si aggiunge il dosaggio.",
-   "t": 34.361,
-   "d": 3.978
+   "scene": "riddle",
+   "text": "Ogni bottiglia va girata e inclinata, finché il deposito scende nel collo.",
+   "t": 37.293,
+   "d": 4.481
   },
   {
    "i": 10,
-   "scene": "pros",
-   "text": "Il Prosecco, invece, prende le bollicine in grandi autoclavi, in poche settimane.",
-   "t": 38.76,
-   "d": 5.296
+   "scene": "disg",
+   "text": "Poi si ghiaccia il collo, si toglie il deposito e si aggiunge il dosaggio.",
+   "t": 42.193,
+   "d": 3.978
   },
   {
    "i": 11,
-   "scene": "pay",
-   "text": "Ecco cosa paghi in un calice di Champagne: anni di attesa.",
-   "t": 44.476,
-   "d": 3.365
+   "scene": "classic",
+   "text": "Questo è il metodo classico, lo stesso di Franciacorta, Trento e Cava: profumi di pane e brioche.",
+   "t": 46.592,
+   "d": 6.125
   },
   {
    "i": 12,
-   "scene": "ask",
-   "text": "Lo sapevi?",
-   "t": 48.541,
-   "d": 0.902
+   "scene": "transfer",
+   "text": "Con il metodo trasferimento si rifermenta in bottiglia, ma poi il vino si filtra in autoclave.",
+   "t": 53.136,
+   "d": 5.004
   },
   {
    "i": 13,
-   "scene": "ask",
-   "text": "Mandalo all’amico che dice che lo Champagne è solo marketing.",
-   "t": 49.643,
-   "d": 3.362
+   "scene": "charmat",
+   "text": "Con il metodo Martinotti, o Charmat, la seconda fermentazione avviene in autoclave, in poche settimane: così nasce gran parte del Prosecco.",
+   "t": 58.561,
+   "d": 8.228
   },
   {
    "i": 14,
+   "scene": "asti",
+   "text": "Il metodo Asti fa una sola fermentazione in autoclave, fermata presto: il vino resta dolce e poco alcolico.",
+   "t": 67.209,
+   "d": 6.72
+  },
+  {
+   "i": 15,
+   "scene": "ancestral",
+   "text": "Nel metodo ancestrale la fermentazione si conclude in bottiglia: spesso il lievito resta nel vino.",
+   "t": 74.349,
+   "d": 5.493
+  },
+  {
+   "i": 16,
+   "scene": "gas",
+   "text": "E le bollicine più economiche? Anidride carbonica aggiunta, come in una bibita.",
+   "t": 80.262,
+   "d": 5.18
+  },
+  {
+   "i": 17,
+   "scene": "pay",
+   "text": "Ecco cosa paghi in un calice di Champagne: un territorio unico e anni di attesa.",
+   "t": 85.862,
+   "d": 4.58
+  },
+  {
+   "i": 18,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 91.142,
+   "d": 0.902
+  },
+  {
+   "i": 19,
+   "scene": "ask",
+   "text": "Mandalo all’amico che dice che lo Champagne è solo marketing.",
+   "t": 92.244,
+   "d": 3.362
+  },
+  {
+   "i": 20,
    "scene": "end",
    "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
-   "t": 53.906,
+   "t": 96.506,
    "d": 5.154
   }
  ],
- "dur": 62.26,
- "voiceEnd": 59.06
+ "dur": 104.86,
+ "voiceEnd": 101.66
 }

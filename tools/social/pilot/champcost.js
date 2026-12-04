@@ -4,9 +4,15 @@
    a flute) — cut in GitHub Actions by footage.py and shown under the drawings — and, for the cellar steps that have no
    free footage, full-resolution photos framed in a gold arch over their own blurred light. Drawn scenes (bottle, riddling,
    disgorging, the big Prosecco autoclave) stay on champagne paper. Every step leaves a round picture badge at the top;
-   at the end they all drop into the glass. Text on screen: the opening question, the spoken captions, a few numbers. */
+   at the end they all drop into the glass. Text on screen: the opening question, the spoken captions, a few numbers.
+   v5 (owner, Dec 2026: "the Prosecco part must go deeper: compare all the methods for sparkling wine"): the one Prosecco line
+   becomes six — classic, transfer, Martinotti/Charmat, Asti, ancestral, carbonation — each with its own drawing, a row of
+   six method badges at the top (the current one in gold) and two or three facts as chips.
+   Then (owner: "it is also the terroir, unique in the world but for a bit of southern England: chalk"): a line on the chalk,
+   over the vineyard hills and a map of the Channel where the chalk of Champagne and of southern England light up; the
+   ending names it too, and a chalk badge joins the row of what you pay for. */
 'use strict';
-const CO = ['hook', 'hand', 'juice', 'bottle', 'wait', 'cellar', 'riddle', 'disg', 'pros', 'pay', 'ask', 'end'];
+const CO = ['hook', 'terroir', 'hand', 'juice', 'bottle', 'wait', 'cellar', 'riddle', 'disg', 'classic', 'transfer', 'charmat', 'asti', 'ancestral', 'gas', 'pay', 'ask', 'end'];
 const CE = {}; CO.forEach((s, i) => { CE[s] = i + 1 < CO.length ? S[CO[i + 1]] : TL.dur; });
 const LN = (scene, n = 0) => TL.lines.filter((l) => l.scene === scene)[n];
 const LI = (scene, n = 0) => TL.lines.indexOf(LN(scene, n));
@@ -26,14 +32,15 @@ function wordT(li, word, frac) { const l = TL.lines[li]; if (!l) return 0; const
   const wt = words.map((w) => w.length + (/[,:.?]$/.test(w) ? 3 : 0) + 1.5), tot = wt.reduce((a, b) => a + b, 0);
   return l.t + wt.slice(0, i).reduce((a, b) => a + b, 0) / tot * l.d; }
 const T = {
-  hand1: S.hand + 1.45,
+  map: wordT(LI('terroir'), 'sottosuolo', .25) - .15, chalk: wordT(LI('terroir'), 'gesso', .45), craie: wordT(LI('terroir'), 'craie', .55), eng: wordT(LI('terroir'), 'sud', .85),
+  hand1: S.hand,
   kg: wordT(LI('juice'), '160', .07), press: wordT(LI('juice'), 'spremere', .45), litres: wordT(LI('juice'), '102', .71),
   each: wordT(LI('bottle'), 'ogni', .56) - .1,
   m15: wordT(LI('wait'), 'quindici', .72), vint: LN('wait', 1).t, y3: wordT(LI('wait', 1), 'anni', .82),
   gal: wordT(LI('cellar'), 'in', .39) - .1,
   dep: wordT(LI('riddle'), 'finché', .5) - .3,
   plug: wordT(LI('disg'), 'toglie', .34), dose: wordT(LI('disg'), 'aggiunge', .6),
-  auto: S.pros + 1.55, big: wordT(LI('pros'), 'grandi', .53), weeks: wordT(LI('pros'), 'poche', .76),
+  auto: S.charmat, big: wordT(LI('charmat'), 'autoclave', .45), weeks: wordT(LI('charmat'), 'poche', .6),
   years: wordT(LI('pay'), 'anni', .72),
 };
 
@@ -126,6 +133,10 @@ function icon(n, col = K.bronze) { c.save(); c.strokeStyle = col; c.fillStyle = 
     const a0 = -.3 * Math.PI, a1 = 1.35 * Math.PI, r = 24; c.beginPath(); c.arc(0, 0, r, a0, a1); c.stroke();
     const ex = Math.cos(a1) * r, ey = Math.sin(a1) * r, dx = -Math.sin(a1), dy = Math.cos(a1);
     for (const sd of [-1, 1]) { const an = Math.atan2(-dy, -dx) + sd * .6; c.beginPath(); c.moveTo(ex, ey); c.lineTo(ex + Math.cos(an) * 14, ey + Math.sin(an) * 14); c.stroke(); } }
+  else if (n === 7) {   // chalk under the vines: the terroir
+    c.beginPath(); c.moveTo(-34, -6); c.lineTo(34, -6); c.stroke(); rr(-34, 0, 68, 34, 8); c.lineWidth = 5; c.stroke();
+    for (const [x, y] of [[-20, 12], [-2, 22], [16, 10], [24, 26], [-24, 27]]) { c.beginPath(); c.arc(x, y, 3.2, 0, 7); c.fill(); }
+    c.lineWidth = 5; c.beginPath(); c.moveTo(0, -6); c.lineTo(0, -26); c.moveTo(0, -18); c.quadraticCurveTo(-12, -30, -18, -22); c.moveTo(0, -22); c.quadraticCurveTo(12, -36, 18, -28); c.stroke(); }
   else if (n === 6) {   // ice: disgorging
     for (let i = 0; i < 3; i++) { c.save(); c.rotate(i * Math.PI / 3); c.beginPath(); c.moveTo(0, -32); c.lineTo(0, 32); c.moveTo(-9, -23); c.lineTo(0, -14); c.lineTo(9, -23); c.moveTo(-9, 23); c.lineTo(0, 14); c.lineTo(9, 23); c.stroke(); c.restore(); } }
   c.restore(); }
@@ -164,12 +175,12 @@ function jug(x, y, k, fill, t) { if (k <= 0) return; c.save(); c.translate(x, y)
   lock(-180, ly, '#a5322a'); c.restore(); }
 
 /* ---------- the row of picture badges: one per step that adds to the price ---------- */
-const BT = [CE.hand - .55, T.litres + .55, CE.bottle - .45, CE.wait - .55, CE.cellar - .55, CE.riddle - .55, CE.disg - .45];
-const BX = (i) => 540 + (i - 3) * 122, BY = 330;
+const BT = [CE.terroir - .5, CE.hand - .55, T.litres + .55, CE.bottle - .45, CE.wait - .55, CE.cellar - .55, CE.riddle - .55, CE.disg - .45], BI = [7, 0, 1, 2, 3, 4, 5, 6];
+const BX = (i) => 540 + (i - 3.5) * 118, BY = 330;
 function badgeIcon(i, x, y, k, a = 1, dark = false) { if (k <= 0 || a <= 0) return; c.save(); c.globalAlpha = a; c.translate(x, y); c.scale(k, k);
   c.shadowColor = 'rgba(20,12,4,.45)'; c.shadowBlur = 16; c.shadowOffsetY = 5; c.fillStyle = dark ? 'rgba(26,15,4,.66)' : K.foam; c.beginPath(); c.arc(0, 0, 44, 0, 7); c.fill(); c.shadowColor = 'transparent';
-  c.strokeStyle = dark ? K.goldL : K.gold; c.lineWidth = dark ? 3 : 5; c.beginPath(); c.arc(0, 0, 38, 0, 7); c.stroke(); c.scale(.8, .8); icon(i, dark ? K.goldL : K.bronze); c.restore(); }
-function badgeRow(t, dark) { if (t >= S.pay) return; const vis = 1 - seg(t, S.pros - .05, S.pros + .25); if (vis <= 0) return;
+  c.strokeStyle = dark ? K.goldL : K.gold; c.lineWidth = dark ? 3 : 5; c.beginPath(); c.arc(0, 0, 38, 0, 7); c.stroke(); c.scale(.8, .8); icon(BI[i], dark ? K.goldL : K.bronze); c.restore(); }
+function badgeRow(t, dark) { if (t >= S.pay) return; const vis = 1 - seg(t, S.classic - .05, S.classic + .25); if (vis <= 0) return;
   BT.forEach((bt, i) => { const k = pop(t, bt, .4); if (k > 0) { badgeIcon(i, BX(i), BY, k, vis, dark); sparkle(BX(i), BY, seg(t, bt, bt + .55), 9, 40, dark ? '#f3d488' : '#d9a93a'); } }); }
 /* ---------- shots: each draws a full frame; consecutive shots cross-dissolve ---------- */
 function hourglassLine(x, y, s, k) {   // the same hourglass, drawn as fine gold lines over footage
@@ -265,8 +276,8 @@ function shDisg(t) { bgChamp(t, 0); const a = S.disg, up = io(seg(t, T.plug - .5
     pitcher(650, top - 150, -.62 * out(seg(dr, 0, .3)), 1.2 * pop(t, T.dose, .3));
     const dy = lerp(top - 165, top + 40, seg(dr, .3, .8) ** 2); if (dr > .3 && dr < .82) { c.fillStyle = '#e2b84a'; c.beginPath(); c.arc(542, dy, 15, 0, 7); c.fill(); c.beginPath(); c.moveTo(542 - 15, dy); c.quadraticCurveTo(542, dy - 40, 542 + 15, dy); c.fill(); } }
 }
-function shTank(t) { inArch(t, [['tank-steel-1-hd', S.pros, T.auto + .3, { s0: 1.3, s1: 1.22, x0: .5, y0: .78, x1: .45, y1: .22 }]]); }
-function autoclave(t, press) {   // world coordinates: tank from x 300 to 900, dome top ~ y 250, floor at y 1430
+function shTank(t) { inArch(t, [["tank-steel-1-hd", S.charmat, T.auto + .3, { s0: 1.3, s1: 1.22, x0: .5, y0: .78, x1: .45, y1: .22 }]]); }
+function autoclave(t, press, plate = TX.prosecco) {   // world coordinates: tank from x 300 to 900, dome top ~ y 250, floor at y 1430
   const X = 600, L = 300, R = 900, top = 380, bot = 1230, floor = 1430, rx = (R - L) / 2;
   c.fillStyle = 'rgba(80,55,20,.2)'; c.beginPath(); c.ellipse(X, floor + 4, 430, 34, 0, 0, 7); c.fill();
   for (const lx of [L + 80, X, R - 80]) { c.fillStyle = '#7f868d'; rr(lx - 17, bot + 40, 34, floor - bot - 40, 6); c.fill(); c.fillStyle = '#5f666d'; rr(lx - 34, floor - 16, 68, 20, 6); c.fill(); }
@@ -279,8 +290,8 @@ function autoclave(t, press) {   // world coordinates: tank from x 300 to 900, d
   c.strokeStyle = '#8a9198'; c.lineWidth = 26; c.lineCap = 'round'; c.beginPath(); c.moveTo(X + 40, top - 120); c.lineTo(X + 40, top - 190); c.lineTo(R + 70, top - 190); c.lineTo(R + 70, 1180); c.lineTo(R, 1180); c.stroke();
   c.fillStyle = '#b3261e'; c.beginPath(); c.arc(R + 70, 700, 34, 0, 7); c.fill(); c.strokeStyle = '#7d1913'; c.lineWidth = 7; c.beginPath(); c.arc(R + 70, 700, 34, 0, 7); c.moveTo(R + 36, 700); c.lineTo(R + 104, 700); c.moveTo(R + 70, 666); c.lineTo(R + 70, 734); c.stroke();
   // the name plate
-  c.save(); c.shadowColor = 'rgba(40,30,10,.3)'; c.shadowBlur = 12; rr(X - 190, 640, 380, 110, 16); c.fillStyle = K.foam; c.fill(); c.shadowColor = 'transparent'; c.strokeStyle = K.gold; c.lineWidth = 6; rr(X - 176, 654, 352, 82, 10); c.stroke();
-  fitTxt(TX.prosecco, X, 697, 64, 320, { serif: true, w: 800, col: K.bronze }); c.restore();
+  if (plate) { c.save(); c.shadowColor = 'rgba(40,30,10,.3)'; c.shadowBlur = 12; rr(X - 190, 640, 380, 110, 16); c.fillStyle = K.foam; c.fill(); c.shadowColor = 'transparent'; c.strokeStyle = K.gold; c.lineWidth = 6; rr(X - 176, 654, 352, 82, 10); c.stroke();
+  fitTxt(plate, X, 697, 64, 320, { serif: true, w: 800, col: K.bronze }); c.restore(); }
   // the pressure gauge: the needle rises as the bubbles build up
   c.save(); c.translate(L + 130, 520); c.fillStyle = '#4b5157'; c.beginPath(); c.arc(0, 0, 70, 0, 7); c.fill(); c.fillStyle = K.foam; c.beginPath(); c.arc(0, 0, 58, 0, 7); c.fill();
   c.strokeStyle = '#b3261e'; c.lineWidth = 9; c.beginPath(); c.arc(0, 0, 46, -.35, .75); c.stroke();
@@ -304,15 +315,16 @@ function calendarWeeks(x, y, k, u) { if (k <= 0) return; c.save(); c.translate(x
   for (let r = 0; r < 3; r++) { for (let d = 0; d < 7; d++) { c.fillStyle = 'rgba(122,83,32,.45)'; c.beginPath(); c.arc(-63 + d * 21, -8 + r * 34, 6, 0, 7); c.fill(); }
     const s = seg(u, r * .22, r * .22 + .2); if (s > 0) { c.strokeStyle = '#2f7a4a'; c.lineWidth = 7; c.lineCap = 'round'; c.beginPath(); c.moveTo(-74, -8 + r * 34); c.lineTo(lerp(-74, 74, s), -8 + r * 34); c.stroke(); } }
   c.restore(); }
-function shAutoclave(t) { bgChamp(t, 0); const a = T.auto, z = io(seg(t, a, T.big + .45)), zoom = lerp(1.75, 1, z), fx = lerp(600, 540, z), fy = lerp(1260, 960, z);
+function shAutoclave(t) { bgChamp(t, 0); const a = T.auto, z = io(seg(t, a, T.big + .45)), zoom = lerp(1.75, .62, z), fx = lerp(600, 540, z), fy = lerp(1260, 820, z);
   // starts at the foot of the tank, next to a goat and a Champagne bottle, then pulls back to show how big it is
   c.save(); c.translate(540, 960); c.scale(zoom, zoom); c.translate(-fx, -fy);
-  autoclave(t, seg(t, T.big, CE.pros));
+  autoclave(t, seg(t, T.big, CE.charmat));
   bottle({ x: 440, y: 1430 - 75, s: .145, cap: 'cork', cage: 1, foil: 1, solid: 1, label: 1, noShadow: true });
   img(IMG.gBunch, 760, 1430 - 140, 170, 1, Math.sin(t * 2.4) * .02);
   c.restore();
-  const wk = seg(t, T.weeks, CE.pros - .25); calendarWeeks(930, 330, pop(t, T.weeks - .1, .4), wk);
-  const hg = pop(t, T.weeks + .5, .4); if (hg > 0) { c.save(); c.translate(170, 1250); c.scale(hg, hg); disc(0, 0, 80); hourglass(0, 0, .52, .08 + seg(t, T.weeks, CE.pros + 4) * .2); c.restore(); }
+  const wk = seg(t, T.weeks, CE.charmat - .25); calendarWeeks(190, 760, pop(t, T.weeks - .1, .4), wk);
+  const hg = pop(t, T.weeks + .5, .4); if (hg > 0) { c.save(); c.translate(890, 760); c.scale(hg, hg); disc(0, 0, 80); hourglass(0, 0, .52, .08 + seg(t, T.weeks, CE.charmat + 4) * .2); c.restore(); }
+  facts(t, [[TX.cTank, a + .5], [TX.cWeeks, T.weeks], [TX.cFresh, wordT(LI('charmat'), 'prosecco', .9) - .2]]);
 }
 function shPay(t) { const a = S.pay, s0 = (i) => a + .2 + i * .26, arr = (i) => s0(i) + .5;   // footage: a flute; every badge drops into it
   const glow = seg(t, T.years - .1, T.years + .5); if (glow > 0) { const gg = c.createRadialGradient(540, 780, 40, 540, 820, 620); gg.addColorStop(0, `rgba(255,225,150,${.35 * glow})`); gg.addColorStop(1, 'rgba(255,225,150,0)'); c.fillStyle = gg; c.fillRect(0, 200, W, 1300); }
@@ -347,9 +359,155 @@ function shEnd(t) {
 }
 
 /* shots: [start, draw, dark look (captions, badges, brand), opaque (1) or footage showing through (0)] */
-const SH = [[0, shHook, 1, 0], [LN('hook', 1).t - .02, shTower, 1, 0], [S.hand, shHills, 1, 0], [T.hand1, shHand, 1, 1], [S.juice - .05, shJuice, 1, 0],
+
+/* ---------- the terroir: chalk, the same as in southern England ---------- */
+const CM = {"w":1000,"h":900,"p":{"FR":"M74,940L71,938L76,935L81,934L82,928L82,921L83,917L88,915L99,915L108,919L112,918L114,920L111,922L116,926L120,927L123,931L126,933L132,934L126,930L121,924L112,916L109,915L106,913L102,911L86,910L82,912L79,916L75,916L72,919L65,918L61,912L58,911L55,911L54,914L50,913L40,906L40,905L48,909L53,907L48,899L46,903L45,896L41,892L51,888L55,889L54,892L61,887L54,885L56,883L50,880L52,873L59,874L59,873L51,868L43,868L37,867L41,865L35,864L37,866L32,864L31,868L29,869L24,867L18,868L14,868L11,865L9,860L4,857L10,856L11,860L15,859L16,856L20,860L23,860L31,852L32,849L28,850L28,852L22,847L26,848L24,845L13,846L10,849L4,850L5,848L2,849L2,843L0,838L-1,848L2,853L1,855L-4,849L-6,852L-10,849L-14,851L-18,846L-21,855L-21,860L-17,867L-23,866L-24,861L-21,853L-22,843L-27,838L-24,831L-15,828L-15,824L-18,824L-19,821L-22,821L-20,826L-26,828L-25,830L-29,835L-33,829L-38,824L-40,824L-40,818L-40,818L-38,819L-34,813L-39,817L-40,817L-40,646L-40,646L-36,646L-40,640L-40,637L-40,637L-39,635L-36,634L-32,629L-27,631L-23,634L-24,636L-20,637L-16,635L-3,632L1,628L3,632L0,642L1,638L10,632L13,630L16,631L15,637L17,639L13,644L10,648L10,649L18,639L23,640L24,643L19,645L23,649L31,651L29,657L32,660L34,664L40,672L41,679L40,681L45,686L51,690L48,694L50,695L53,699L54,694L61,694L68,687L71,686L81,681L78,678L86,678L86,680L90,680L96,675L98,672L99,676L102,678L95,684L97,686L105,682L105,687L108,694L110,690L112,694L114,689L117,689L116,686L127,685L129,690L130,698L133,705L132,709L137,706L134,703L135,702L134,696L132,694L129,686L134,682L136,679L141,679L140,678L152,677L152,681L149,685L148,689L150,692L155,694L163,695L172,695L178,693L189,695L201,694L205,696L201,691L197,690L195,687L190,685L189,680L185,675L185,662L181,658L186,653L188,645L189,645L190,641L188,639L192,626L188,630L186,625L188,618L186,616L189,608L189,595L190,593L195,595L196,594L188,591L187,594L185,585L185,582L182,579L180,574L183,575L182,570L180,572L174,566L175,564L171,565L169,561L171,553L168,542L165,539L166,535L170,533L172,523L170,516L162,512L164,504L168,504L171,507L174,507L177,511L188,515L199,521L203,519L206,521L209,520L214,515L221,513L236,517L239,528L239,531L236,532L236,535L231,537L230,541L233,553L240,564L241,571L239,577L243,576L246,579L248,579L248,574L252,571L266,574L279,580L298,584L305,586L310,585L317,588L324,589L329,593L335,595L345,602L348,600L366,597L377,593L381,588L389,583L417,580L423,578L427,574L419,578L410,578L400,576L393,573L388,572L384,570L381,564L382,561L389,551L395,536L403,531L420,525L421,523L444,513L453,511L463,512L509,501L515,498L520,494L535,484L544,475L547,466L551,461L555,461L565,467L568,465L565,463L567,461L563,460L560,455L555,452L555,445L556,438L559,434L563,434L558,429L561,422L562,407L566,405L563,400L563,390L563,382L564,376L569,364L567,353L567,350L571,348L575,347L581,341L584,339L606,331L608,332L612,330L629,329L648,324L649,324L656,325L665,323L671,321L671,321L673,324L674,336L679,343L679,346L675,351L677,359L675,362L679,368L685,369L688,373L692,377L694,383L696,385L706,390L711,384L716,380L731,377L735,379L740,390L743,391L745,397L743,399L743,405L746,414L746,422L747,424L755,429L763,427L767,424L770,425L770,430L777,430L782,432L786,438L786,453L787,460L790,464L795,456L802,456L806,456L812,460L815,460L822,458L826,459L829,463L834,467L836,473L839,474L841,471L845,474L845,476L841,479L836,492L836,495L842,496L844,507L837,512L835,514L835,522L841,525L851,525L868,530L871,530L887,523L891,523L894,520L896,512L896,506L908,494L911,493L912,496L916,495L917,497L916,506L914,505L912,510L912,514L906,527L908,530L913,532L915,536L914,541L912,545L913,549L912,556L913,557L919,558L923,556L928,557L932,562L938,564L943,572L947,576L950,576L957,575L962,580L960,587L961,589L964,589L965,587L972,591L978,603L977,607L980,610L988,605L994,607L995,605L999,602L1006,604L1010,601L1015,603L1021,610L1030,613L1034,620L1040,620L1040,940ZM-40,880L-38,878L-31,884L-25,891L-25,891L-20,893L-20,897L-23,898L-32,896L-39,891L-39,889L-40,882L-40,880Z","DE":"M1040,358L1039,357L1031,359L1031,355L1029,346L1032,345L1036,348L1038,348L1040,346L1040,358Z","LU":"M1040,620L1034,620L1030,613L1021,610L1015,603L1018,602L1022,597L1021,595L1024,589L1026,587L1026,583L1021,580L1024,576L1023,574L1018,572L1018,569L1015,563L1010,560L1009,554L1011,552L1010,548L1013,549L1009,544L1014,534L1018,531L1020,528L1019,524L1023,521L1023,517L1025,514L1027,508L1035,503L1037,497L1040,495L1040,620Z","BE":"M1040,495L1037,497L1035,503L1027,508L1025,514L1023,517L1023,521L1019,524L1020,528L1018,531L1014,534L1009,544L1013,549L1010,548L1011,552L1009,554L1010,560L1015,563L1018,569L1018,572L1023,574L1024,576L1021,580L1026,583L1026,587L1024,589L1021,595L1022,597L1018,602L1015,603L1010,601L1006,604L999,602L995,605L994,607L988,605L980,610L977,607L978,603L972,591L965,587L964,589L961,589L960,587L962,580L957,575L950,576L947,576L943,572L938,564L932,562L928,557L923,556L919,558L913,557L912,556L913,549L912,545L914,541L915,536L913,532L908,530L906,527L912,514L912,510L914,505L916,506L917,497L916,495L912,496L911,493L908,494L896,506L896,512L894,520L891,523L887,523L871,530L868,530L851,525L841,525L835,522L835,514L837,512L844,507L842,496L836,495L836,492L841,479L845,476L845,474L841,471L839,474L836,473L834,467L829,463L826,459L822,458L815,460L812,460L806,456L802,456L795,456L790,464L787,460L786,453L786,438L782,432L777,430L770,430L770,425L767,424L763,427L755,429L747,424L746,422L746,414L743,405L743,399L745,397L743,391L740,390L735,379L731,377L716,380L711,384L706,390L696,385L694,383L692,377L688,373L685,369L679,368L675,362L677,359L675,351L679,346L679,343L674,336L673,324L671,321L671,321L678,318L693,308L716,296L739,283L763,277L764,284L763,292L764,296L767,299L773,302L778,301L779,295L780,294L790,293L806,299L808,303L808,306L811,309L823,310L826,309L831,305L845,299L850,296L854,290L856,283L859,286L860,290L865,296L864,301L867,296L864,295L863,289L861,284L864,284L870,287L875,287L877,286L877,282L874,279L875,273L873,271L885,266L891,268L889,275L891,276L895,276L901,277L903,276L912,266L917,264L921,267L922,271L920,276L921,278L915,276L917,279L924,280L930,283L935,280L940,274L941,270L943,269L947,271L949,276L947,281L947,286L951,291L952,296L954,298L960,298L962,301L962,307L968,306L980,307L989,303L994,305L996,307L997,315L999,317L1006,319L1009,322L1016,321L1019,322L1022,327L1027,327L1028,329L1026,333L1029,336L1024,337L1025,339L1023,344L1020,345L1021,349L1019,353L1015,360L1019,360L1015,368L1011,369L1003,378L1005,384L1012,388L1010,394L1015,395L1018,392L1022,396L1031,395L1033,396L1040,396L1040,495Z","GB":"M-40,146L-39,146L-36,142L-35,146L-21,145L-18,142L-18,139L-21,141L-26,140L-31,136L-33,137L-40,137L-40,49L-40,49L-40,49L-35,44L-28,44L-14,36L-7,28L-1,19L2,8L6,2L6,-3L8,-5L11,-3L18,-6L16,-8L8,-7L6,-8L2,-18L2,-22L5,-26L13,-34L19,-38L13,-37L11,-40L467,-40L467,-40L465,-39L455,-31L452,-29L442,-18L436,-14L434,-10L444,-10L450,-4L457,8L459,7L465,8L471,14L471,10L477,2L480,-6L484,-13L488,-17L493,-19L499,-19L504,-18L505,-20L512,-18L521,-17L529,-13L534,-11L539,-13L534,-16L565,-5L577,3L601,25L606,33L607,41L610,51L608,67L610,75L608,78L604,90L599,102L592,111L592,123L585,143L573,146L572,150L567,155L557,165L550,155L547,154L542,149L539,149L545,155L551,158L550,161L543,161L537,158L529,160L532,161L549,164L551,163L551,166L542,174L548,177L551,174L549,180L542,186L533,190L524,190L518,180L511,184L507,188L506,193L501,195L494,193L486,196L491,199L492,201L496,199L502,198L511,194L513,198L511,201L512,206L511,208L510,212L507,215L511,216L508,221L502,225L496,229L491,230L482,228L478,227L475,229L464,229L457,230L453,237L448,238L455,238L458,235L465,233L482,238L484,241L483,244L476,243L472,246L466,247L469,251L478,252L482,254L482,248L484,248L485,253L487,258L510,262L523,259L558,259L561,261L559,266L557,270L552,270L553,277L554,281L554,288L553,295L550,300L547,303L540,305L536,307L533,307L526,311L517,310L510,315L503,325L503,336L499,337L484,330L480,331L469,341L464,342L440,345L435,347L433,350L429,352L424,358L418,357L412,354L408,354L404,350L397,348L378,339L374,338L371,339L368,337L353,341L334,339L316,343L314,341L312,342L312,346L309,348L298,340L298,337L303,334L296,327L289,326L285,329L282,336L279,336L277,333L282,325L280,324L271,324L275,328L274,334L272,335L268,333L267,330L261,325L257,322L253,317L242,309L245,311L254,325L254,330L243,330L244,333L231,334L226,340L222,337L212,335L203,337L195,335L190,336L185,340L184,336L177,334L174,331L170,336L175,334L178,340L183,342L182,346L185,348L180,352L180,354L178,355L167,354L160,349L140,344L137,341L130,342L127,346L126,352L129,355L125,360L126,354L124,349L104,328L86,319L76,319L71,321L65,319L57,323L53,321L42,323L38,328L29,331L24,328L22,320L20,319L22,331L16,337L12,345L12,348L13,356L7,355L4,359L6,363L11,364L10,368L7,369L4,374L1,372L0,375L-5,377L-10,384L-11,393L-19,394L-25,391L-27,392L-30,388L-35,379L-40,374L-40,217L-40,217L-39,217L-19,218L-15,217L-3,219L3,218L16,223L25,224L38,229L42,234L54,235L66,234L77,235L81,234L79,237L81,239L84,234L85,219L87,217L88,213L92,209L90,207L93,205L96,206L101,202L109,194L113,192L121,191L123,189L134,175L138,173L141,166L152,157L161,153L162,149L158,152L151,153L146,159L139,162L129,172L129,172L123,176L118,177L111,180L106,181L98,180L95,176L90,181L81,184L76,188L74,191L71,192L72,196L69,201L65,200L57,202L31,195L29,194L25,186L20,180L16,181L11,175L12,170L10,161L4,152L-8,152L-11,153L-13,155L-11,161L-16,160L-19,158L-22,160L-25,158L-31,161L-34,159L-36,161L-40,159L-40,146ZM278,347L279,351L278,353L273,354L268,357L266,365L254,367L250,366L232,349L228,349L224,350L227,346L232,343L242,339L241,342L246,340L253,334L256,335L271,343L276,345ZM293,333L294,338L286,335L292,329L294,331ZM504,251L506,254L506,258L503,259L491,257L487,254L485,249L487,245L489,243L502,249Z","NL":"M1040,346L1038,348L1036,348L1032,345L1029,346L1031,355L1031,359L1039,357L1040,358L1040,396L1040,396L1033,396L1031,395L1022,396L1018,392L1015,395L1010,394L1012,388L1005,384L1003,378L1011,369L1015,368L1019,360L1015,360L1019,353L1021,349L1020,345L1023,344L1025,339L1024,337L1029,336L1026,333L1028,329L1027,327L1022,327L1019,322L1016,321L1009,322L1006,319L999,317L997,315L996,307L994,305L989,303L980,307L968,306L962,307L962,301L960,298L954,298L952,296L951,291L947,286L947,281L949,276L947,271L943,269L941,270L940,274L935,280L930,283L924,280L917,279L915,276L921,278L920,276L922,271L921,267L917,264L912,266L903,276L901,277L895,276L891,276L889,275L891,268L885,266L873,271L875,273L874,279L877,282L877,286L875,287L870,287L864,284L861,284L859,276L854,277L845,276L841,274L835,269L829,267L824,274L821,276L815,277L811,273L804,270L800,266L792,267L786,265L782,261L780,257L776,251L777,247L788,241L817,240L822,242L824,247L821,251L831,252L836,255L840,258L843,267L847,270L853,270L855,271L864,270L865,266L865,263L860,258L849,254L844,254L841,252L833,244L842,241L851,242L857,245L855,241L849,240L847,238L847,231L851,229L854,229L851,226L843,223L842,221L842,215L840,211L835,207L830,209L823,210L822,205L825,203L835,200L842,203L845,201L841,193L842,187L839,178L841,175L846,176L850,176L853,174L869,156L883,138L895,119L902,101L903,94L905,90L911,57L915,41L920,30L921,24L922,17L924,12L932,14L930,19L933,22L937,23L941,23L948,18L958,16L980,-2L983,-6L990,-8L992,-12L996,-24L998,-29L1004,-35L1008,-36L1011,-40L1040,-40ZM763,277L781,273L784,271L791,276L801,280L804,283L815,286L817,285L828,281L831,275L838,277L840,282L845,285L849,285L852,282L856,283L854,290L850,296L845,299L831,305L826,309L823,310L811,309L808,306L808,303L806,299L790,293L780,294L779,295L778,301L773,302L767,299L764,296L763,292L764,284ZM840,228L846,231L845,236L841,237L831,238L825,235L823,230L814,224L810,228L806,228L803,225L803,219L807,217L816,216L832,219ZM940,-12L942,-11L940,-6L937,-2L932,2L930,7L926,7L922,6L921,1L924,-8L926,-12L931,-16L937,-25L940,-25L942,-13ZM954,-40L943,-30L940,-31L940,-31L944,-36L948,-40L954,-40Z"},"champ":[[788,609],[843,617],[879,682],[870,759],[828,817],[797,786],[805,713],[793,652]],"eng":[[[150,308],[189,261],[237,224],[294,196],[350,168],[429,134]],[[264,262],[318,263],[383,263],[447,265],[510,288],[546,303]],[[260,296],[312,314],[365,329],[422,354]]],"artois":[[571,354],[620,400],[693,449]],"link":[[546,303],[597,339],[670,464],[762,573],[812,633]],"lab":{"reims":[817,643],"london":[395,225],"paris":[625,700]}};
+const CMP = {}; Object.keys(CM.p).forEach((k) => { CMP[k] = new Path2D(CM.p[k]); });
+function smooth(pts, closed) { const n = pts.length; c.beginPath(); if (!n) return;
+  const P = (i) => pts[closed ? (i + n) % n : Math.max(0, Math.min(n - 1, i))];
+  c.moveTo(P(0)[0], P(0)[1]);
+  for (let i = 0; i < (closed ? n : n - 1); i++) { const p0 = P(i - 1), p1 = P(i), p2 = P(i + 1), p3 = P(i + 2);
+    c.bezierCurveTo(p1[0] + (p2[0] - p0[0]) / 6, p1[1] + (p2[1] - p0[1]) / 6, p2[0] - (p3[0] - p1[0]) / 6, p2[1] - (p3[1] - p1[1]) / 6, p2[0], p2[1]); }
+  if (closed) c.closePath(); }
+function partial(pts, k) { if (k >= 1) return pts; const L = []; let tot = 0; for (let i = 1; i < pts.length; i++) { const d = Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]); L.push(d); tot += d; }
+  let left = tot * k; const out = [pts[0]]; for (let i = 1; i < pts.length; i++) { if (left >= L[i - 1]) { out.push(pts[i]); left -= L[i - 1]; } else { const f = left / L[i - 1]; out.push([lerp(pts[i - 1][0], pts[i][0], f), lerp(pts[i - 1][1], pts[i][1], f)]); break; } } return out; }
+function chalkBand(pts, k, closed) { if (k <= 0) return; c.save(); c.lineCap = 'round'; c.lineJoin = 'round';
+  if (closed) { c.globalAlpha = Math.min(1, k * 1.6); smooth(pts, true); c.shadowColor = 'rgba(255,255,255,.95)'; c.shadowBlur = 30 * k; c.fillStyle = '#fffdf6'; c.fill(); c.shadowColor = 'transparent'; c.strokeStyle = K.gold; c.lineWidth = 6; c.stroke();
+    c.save(); smooth(pts, true); c.clip(); c.fillStyle = 'rgba(201,164,99,.35)'; for (let i = 0; i < 40; i++) { c.beginPath(); c.arc(760 + rnd(i) * 160, 590 + rnd(i * 3) * 240, 2.5 + rnd(i * 7) * 3, 0, 7); c.fill(); } c.restore(); }
+  else { const q = partial(pts, k); smooth(q, false); c.strokeStyle = K.gold; c.lineWidth = 50; c.stroke(); smooth(q, false); c.shadowColor = 'rgba(255,255,255,.9)'; c.shadowBlur = 22; c.strokeStyle = '#fffdf6'; c.lineWidth = 38; c.stroke(); }
+  c.restore(); }
+function shTerroir(t) { topShade(.5); bottomShade(.5);   // footage: vineyard hills; the title says what the hills hide
+  const k = pop(t, S.terroir + .15, .5), a = 1 - seg(t, T.map - .35, T.map); if (k > 0 && a > 0) { c.save(); c.globalAlpha = a; c.shadowColor = 'rgba(15,8,2,.9)'; c.shadowBlur = 36; titleTxt(TX.tUnique, 560, 104, '#f3d488', Math.min(k, 1)); c.restore(); } }
+function shChalk(t) { bgChamp(t, 0); const ox = 40, oy = 430, sc = .86, mk = io(seg(t, T.map - .1, T.map + .5));
+  c.save(); c.translate(540, oy + CM.h * sc / 2); c.scale(lerp(.94, 1, mk), lerp(.94, 1, mk)); c.translate(-540, -(oy + CM.h * sc / 2));
+  c.save(); c.translate(540 - CM.w * sc / 2, oy); c.scale(sc, sc);
+  c.save(); rr(0, 0, CM.w, CM.h, 40); c.clip(); c.fillStyle = '#dbe8ee'; c.fillRect(0, 0, CM.w, CM.h);
+  for (let i = 0; i < 9; i++) { c.strokeStyle = 'rgba(255,255,255,.5)'; c.lineWidth = 3; c.beginPath(); const yy = 380 + i * 22 + Math.sin(t * 1.2 + i) * 4; c.moveTo(60 + i * 18, yy); c.quadraticCurveTo(200 + i * 18, yy - 10, 330 + i * 18, yy); c.stroke(); }
+  Object.keys(CMP).forEach((k) => { c.fillStyle = k === 'FR' || k === 'GB' ? '#f1e3c4' : '#e4d9c6'; c.fill(CMP[k]); c.strokeStyle = 'rgba(160,120,50,.75)'; c.lineWidth = 3; c.stroke(CMP[k]); });
+  chalkBand(CM.champ, seg(t, T.chalk - .1, T.chalk + .5), true);
+  chalkBand(CM.artois, seg(t, T.craie, T.craie + .6), false);
+  CM.eng.forEach((b, i) => chalkBand(b, seg(t, T.eng - .2 + i * .18, T.eng + .5 + i * .18), false));
+  const lk = seg(t, T.eng + .5, T.eng + 1.5); if (lk > 0) { c.save(); smooth(partial(CM.link, lk), false); c.setLineDash([14, 16]); c.lineDashOffset = -t * 40; c.strokeStyle = '#7a1838'; c.lineWidth = 7; c.lineCap = 'round'; c.stroke(); c.restore(); }
+  c.restore(); c.strokeStyle = K.edge; c.lineWidth = 6; rr(0, 0, CM.w, CM.h, 40); c.stroke(); c.restore();
+  const pin = (x, y, s, k, dark) => { if (k <= 0) return; c.save(); c.translate(540 - CM.w * sc / 2 + x * sc, oy + y * sc); const z = Math.min(k, 1.05); c.scale(z, z); c.font = '800 40px "DM Sans"'; const w = c.measureText(s).width + 48;
+    c.shadowColor = 'rgba(40,25,5,.3)'; c.shadowBlur = 14; c.shadowOffsetY = 5; rr(-w / 2, -32, w, 64, 32); c.fillStyle = dark ? '#7a1838' : K.foam; c.fill(); c.shadowColor = 'transparent'; c.strokeStyle = K.gold; c.lineWidth = 4; c.stroke();
+    txt(s, 0, 2, 40, { w: 800, col: dark ? K.foam : K.bronze }); c.restore(); };
+  pin(CM.lab.reims[0] - 60, CM.lab.reims[1] - 120, TX.tChamp, pop(t, T.chalk + .2, .4), true);
+  pin(CM.lab.london[0] - 40, CM.lab.london[1] - 110, TX.tEng, pop(t, T.eng + .2, .4), true);
+  pin(700, 330, TX.tSame, pop(t, T.eng + 1.2, .4), false);
+  c.restore();
+  // the ground: a thin soil, then chalk; the vine roots go down into it
+  const gk = io(seg(t, T.craie - .2, T.craie + .5)); if (gk > 0) { c.save(); c.globalAlpha = gk; const gy = 1250, gh = 150;
+    c.save(); rr(70, gy, 940, gh, 26); c.clip(); c.fillStyle = '#fbf8ef'; c.fillRect(70, gy, 940, gh);
+    for (let i = 0; i < 60; i++) { c.fillStyle = `rgba(190,170,120,${.25 + rnd(i) * .3})`; c.beginPath(); c.arc(80 + rnd(i * 3) * 920, gy + 30 + rnd(i * 5) * (gh - 30), 2 + rnd(i * 7) * 4, 0, 7); c.fill(); }
+    c.fillStyle = '#8a6a3c'; c.beginPath(); c.moveTo(70, gy); for (let x = 70; x <= 1010; x += 20) c.lineTo(x, gy + 18 + Math.sin(x * .05) * 4); c.lineTo(1010, gy); c.closePath(); c.fill();
+    c.strokeStyle = 'rgba(110,80,40,.55)'; c.lineWidth = 4; c.lineCap = 'round'; for (let v = 0; v < 6; v++) { const x = 160 + v * 150; c.beginPath(); c.moveTo(x, gy + 10); c.quadraticCurveTo(x - 20, gy + 60 * gk, x + 6, gy + (90 + rnd(v) * 40) * gk); c.stroke(); c.beginPath(); c.moveTo(x, gy + 30); c.quadraticCurveTo(x + 30, gy + 70 * gk, x + 22, gy + 110 * gk); c.stroke(); }
+    c.restore(); c.strokeStyle = K.edge; c.lineWidth = 5; rr(70, gy, 940, gh, 26); c.stroke();
+    for (let v = 0; v < 6; v++) { const x = 160 + v * 150; c.strokeStyle = '#5b3d1e'; c.lineWidth = 9; c.beginPath(); c.moveTo(x, gy + 6); c.quadraticCurveTo(x + 6, gy - 40, x - 4, gy - 70); c.stroke();
+      c.fillStyle = '#6f9a4c'; c.beginPath(); c.ellipse(x - 26, gy - 74, 26, 15, -.4, 0, 7); c.fill(); c.beginPath(); c.ellipse(x + 20, gy - 82, 24, 14, .5, 0, 7); c.fill(); }
+    const ck = pop(t, T.craie + .1, .4); if (ck > 0) { c.save(); c.translate(860, gy + 96); c.scale(Math.min(ck, 1.05), Math.min(ck, 1.05)); c.font = '800 38px "DM Sans"'; const w = c.measureText(TX.tChalk).width + 44; rr(-w / 2, -30, w, 60, 30); c.fillStyle = K.gold; c.fill(); txt(TX.tChalk, 0, 2, 38, { w: 800, col: K.foam }); c.restore(); }
+    c.restore(); } }
+
+/* ---------- the sparkling methods compared (v5) ---------- */
+const MK = ['classic', 'transfer', 'charmat', 'asti', 'ancestral', 'gas'];
+const MN = { classic: 'mClassic', transfer: 'mTransfer', charmat: 'mCharmat', asti: 'mAsti', ancestral: 'mAnc', gas: 'mGas' };
+const ME = { classic: 'eClassic', charmat: 'eCharmat', asti: 'eAsti', ancestral: 'eAnc', gas: 'eGas' };
+const MX = (i) => 540 + (i - 2.5) * 132, MY = 330;
+function micon(k, col) { c.save(); c.strokeStyle = col; c.fillStyle = col; c.lineWidth = 5; c.lineCap = 'round'; c.lineJoin = 'round';
+  const bpath = () => { c.beginPath(); c.moveTo(-12, 30); c.lineTo(-12, -2); c.quadraticCurveTo(-12, -12, -5, -16); c.lineTo(-5, -30); c.lineTo(5, -30); c.lineTo(5, -16); c.quadraticCurveTo(12, -12, 12, -2); c.lineTo(12, 30); c.closePath(); };
+  const bot = (x, y, s, inside) => { c.save(); c.translate(x, y); c.scale(s, s); if (inside) { c.save(); bpath(); c.clip(); inside(); c.restore(); } bpath(); c.stroke(); c.restore(); };
+  const tank = (x, y, s) => { c.save(); c.translate(x, y); c.scale(s, s); rr(-16, -24, 32, 46, 10); c.stroke(); c.beginPath(); c.moveTo(-10, 22); c.lineTo(-10, 32); c.moveTo(10, 22); c.lineTo(10, 32); c.stroke();
+    c.lineWidth = 3.5; c.beginPath(); c.arc(-3, -9, 6, 0, 7); c.stroke(); c.restore(); };
+  if (k === 'classic') bot(0, 0, 1, () => { for (const [a, b] of [[-6, 25], [2, 26], [8, 22], [-1, 19], [-8, 19]]) { c.beginPath(); c.arc(a, b, 3.4, 0, 7); c.fill(); } });
+  else if (k === 'transfer') { bot(-19, 3, .72); c.lineWidth = 4; c.beginPath(); c.moveTo(-14, -22); c.quadraticCurveTo(0, -38, 14, -24); c.stroke(); c.beginPath(); c.moveTo(14, -24); c.lineTo(6, -26); c.moveTo(14, -24); c.lineTo(12, -16); c.stroke(); tank(20, 6, .72); }
+  else if (k === 'charmat') tank(0, 0, 1.1);
+  else if (k === 'asti') { tank(-8, 3, .95); c.save(); c.translate(20, -18); c.lineWidth = 3.5; for (let i = 0; i < 3; i++) { c.rotate(Math.PI / 3); c.beginPath(); c.moveTo(0, -11); c.lineTo(0, 11); c.stroke(); } c.restore(); }
+  else if (k === 'ancestral') bot(0, 0, 1, () => { c.globalAlpha = .42; c.fillRect(-14, -6, 28, 40); c.globalAlpha = 1; for (const [a, b] of [[-5, 8], [4, 14], [-2, 22], [6, 2]]) { c.beginPath(); c.arc(a, b, 2.4, 0, 7); c.fill(); } });
+  else if (k === 'gas') { rr(-13, -20, 26, 52, 11); c.stroke(); c.beginPath(); c.moveTo(-6, -20); c.lineTo(-6, -29); c.lineTo(6, -29); c.lineTo(6, -20); c.stroke(); c.font = '800 13px "DM Sans"'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('CO₂', 0, 7); }
+  c.restore(); }
+/* the row of six method badges, the current one in gold, and the method's name with its best-known wines */
+function methodRow(t) { if (t < S.classic - .3 || t >= S.pay) return;
+  const vis = seg(t, S.classic - .3, S.classic + .2) * (1 - seg(t, S.pay - .4, S.pay - .05)); if (vis <= 0) return;
+  let cur = -1; MK.forEach((k, i) => { if (t >= S[k] - .05) cur = i; });
+  MK.forEach((k, i) => { const kk = pop(t, S.classic - .1 + i * .07, .35); if (kk <= 0) return; const on = i === cur, past = i < cur, sc = (on ? 1 : .74) * Math.min(kk, 1.05);
+    c.save(); c.globalAlpha = vis * (on ? 1 : past ? .85 : .45); c.translate(MX(i), MY); c.scale(sc, sc);
+    c.shadowColor = 'rgba(40,25,5,.32)'; c.shadowBlur = 14; c.shadowOffsetY = 4; c.fillStyle = on ? K.gold : K.foam; c.beginPath(); c.arc(0, 0, 46, 0, 7); c.fill(); c.shadowColor = 'transparent';
+    c.strokeStyle = on ? K.foam : K.goldL; c.lineWidth = 4; c.beginPath(); c.arc(0, 0, 39, 0, 7); c.stroke(); micon(k, on ? K.foam : K.bronze); c.restore();
+    if (on) sparkle(MX(i), MY, seg(t, S[k] - .05, S[k] + .5), 9, 40, '#d9a93a'); });
+  MK.forEach((k, i) => { const a0 = S[k], a1 = i < MK.length - 1 ? S[MK[i + 1]] : S.pay, a = Math.min(seg(t, a0 - .12, a0 + .22), 1 - seg(t, a1 - .18, a1 + .02)) * vis; if (a <= 0) return;
+    const dy = (1 - out(seg(t, a0 - .12, a0 + .4))) * 26; c.save(); c.globalAlpha = a;
+    c.save(); c.shadowColor = 'rgba(60,40,10,.18)'; c.shadowBlur = 18; c.shadowOffsetY = 6; rr(110, 400 + dy, 860, ME[k] ? 160 : 108, 34); c.fillStyle = 'rgba(251,246,232,.94)'; c.fill(); c.restore();   // a paper plaque: the name reads over any drawing
+    fitTxt(TX[MN[k]], 540, 452 + dy, 70, 800, { serif: true, w: 800, col: K.bronze });
+    if (ME[k]) fitTxt(TX[ME[k]], 540, 520 + dy, 36, 800, { w: 700, col: K.gold }); c.restore(); }); }
+/* the facts of a method: pills that pop in one after the other, wrapped on two lines above the captions */
+function facts(t, list) { const pad = 30, size = 40, gap = 16, maxW = 980; c.font = `700 ${size}px "DM Sans"`;
+  const it = list.filter((f) => f[0]).map(([s, at]) => ({ s, at, w: c.measureText(s).width + pad * 2 })); const rows = [[]]; let rw = 0;
+  it.forEach((f) => { if (rows[rows.length - 1].length && rw + gap + f.w > maxW) { rows.push([]); rw = 0; } rows[rows.length - 1].push(f); rw += (rw ? gap : 0) + f.w; });
+  rows.forEach((row, r) => { const tw = row.reduce((a, f) => a + f.w, 0) + gap * (row.length - 1); let x = 540 - tw / 2; const y = 1372 + r * 84 - (rows.length - 1) * 30;
+    row.forEach((f) => { const k = pop(t, f.at, .38); if (k > 0) { c.save(); c.translate(x + f.w / 2, y); const sc = Math.min(k, 1.06); c.scale(sc, sc); c.globalAlpha = Math.min(1, k * 1.4);
+      c.shadowColor = 'rgba(60,40,10,.22)'; c.shadowBlur = 14; c.shadowOffsetY = 5; rr(-f.w / 2, -34, f.w, 68, 34); c.fillStyle = K.foam; c.fill(); c.shadowColor = 'transparent';
+      c.strokeStyle = K.goldL; c.lineWidth = 4; c.stroke(); txt(f.s, 0, 2, size, { w: 700, col: K.bronze }); c.restore(); } x += f.w + gap; }); }); }
+function bread(x, y, s) { c.save(); c.translate(x, y); c.scale(s, s);   // a brioche: the smell that comes from the lees
+  const g = c.createRadialGradient(-14, -24, 6, 0, 0, 74); g.addColorStop(0, '#f0b45a'); g.addColorStop(.6, '#c97a26'); g.addColorStop(1, '#8a4c12');
+  c.fillStyle = '#b07a3a'; c.beginPath(); c.moveTo(-50, 8); for (let i = 0; i <= 10; i++) { const xx = -50 + i * 10; c.lineTo(xx, i % 2 ? 44 : 40); } c.lineTo(50, 8); c.closePath(); c.fill();
+  c.fillStyle = g; c.beginPath(); c.ellipse(0, 4, 58, 34, 0, 0, 7); c.fill(); c.beginPath(); c.arc(0, -34, 24, 0, 7); c.fill();
+  c.strokeStyle = 'rgba(110,60,10,.6)'; c.lineWidth = 4; c.beginPath(); c.ellipse(0, 4, 58, 34, 0, 0, 7); c.stroke(); c.beginPath(); c.arc(0, -34, 24, 0, 7); c.stroke();
+  c.fillStyle = 'rgba(255,240,200,.55)'; c.beginPath(); c.ellipse(-20, -6, 16, 7, -.4, 0, 7); c.fill(); c.beginPath(); c.ellipse(-7, -42, 8, 5, -.4, 0, 7); c.fill(); c.restore(); }
+function funnel(x, y, s) { c.save(); c.translate(x, y); c.scale(s, s); c.strokeStyle = K.bronze; c.fillStyle = K.goldL; c.lineWidth = 6; c.lineJoin = 'round';
+  c.beginPath(); c.moveTo(-40, -30); c.lineTo(40, -30); c.lineTo(8, 10); c.lineTo(8, 36); c.lineTo(-8, 36); c.lineTo(-8, 10); c.closePath(); c.fill(); c.stroke();
+  c.strokeStyle = 'rgba(122,83,32,.6)'; c.lineWidth = 3; for (const xx of [-24, -12, 0, 12, 24]) { c.beginPath(); c.moveTo(xx, -24); c.lineTo(xx * .4, 2); c.stroke(); } c.restore(); }
+function cylinder(t, k) {   // a CO2 gas cylinder with its valve
+  const g = c.createLinearGradient(-80, 0, 80, 0); [[0, '#5b6670'], [.25, '#a9b6c0'], [.45, '#e3eaef'], [.7, '#8e9ba6'], [1, '#4c5660']].forEach(([o, col]) => g.addColorStop(o, col));
+  c.fillStyle = 'rgba(60,40,10,.18)'; c.beginPath(); c.ellipse(0, 236, 110, 16, 0, 0, 7); c.fill();
+  c.fillStyle = g; c.beginPath(); c.moveTo(-78, 228); c.lineTo(-78, -170); c.bezierCurveTo(-78, -240, 78, -240, 78, -170); c.lineTo(78, 228); c.quadraticCurveTo(0, 244, -78, 228); c.fill();
+  c.strokeStyle = 'rgba(40,48,56,.6)'; c.lineWidth = 5; c.stroke();
+  c.fillStyle = '#2f6e8f'; rr(-78, -60, 156, 120, 6); c.fill(); txt('CO₂', 0, 2, 62, { w: 800, col: '#fff' });
+  c.fillStyle = '#6d7780'; rr(-20, -262, 40, 46, 6); c.fill(); c.fillStyle = '#b3261e'; c.beginPath(); c.arc(0, -276, 26, 0, 7); c.fill(); c.strokeStyle = '#7d1913'; c.lineWidth = 6; c.beginPath(); c.moveTo(-26, -276); c.lineTo(26, -276); c.stroke(); }
+function shClassic(t) { bgChamp(t, 0); const a = S.classic, li = LI('classic'), bt = wordT(li, 'pane', .82);
+  // one bottle, standing, its lees resting at the bottom: the method just seen, now with its name
+  const bk = pop(t, a + .05, .5); if (bk > 0) bottle({ x: 540, y: 990, s: .56 * Math.min(1, bk), cap: 'crown', inside: () => {
+    for (let i = 0; i < 13; i++) yeast(-118 + (i % 7) * 39 + (i > 6 ? 20 : 0), -34 - (i > 6 ? 44 : 0), 22, { sleep: 1, rot: rnd(i) * 1.2 - .6 }); fizz(t, 18, .9, 4); } });
+  const tk = pop(t, a + .55, .45); if (tk > 0) { c.save(); c.translate(205, 800); c.scale(tk, tk); disc(0, 0, 92); hourglass(0, 0, .55, .12 + seg(t, a, CE.classic) * .75); c.restore(); }
+  const k2 = pop(t, bt - .1, .45); if (k2 > 0) { c.save(); c.translate(875, 800); c.scale(k2, k2); disc(0, 0, 92); bread(0, 6, 1); c.restore(); }
+  facts(t, [[TX.cBottle, a + .35], [TX.cLees, a + 1.1], [TX.cBread, bt]]); }
+function shTransfer(t) { bgChamp(t, 0); const a = S.transfer, li = LI('transfer'), ft = wordT(li, 'filtra', .72);
+  // the second fermentation in the bottle, then the wine poured through a filter into a tank
+  const bk = pop(t, a + .05, .45); if (bk > 0) bottle({ x: 290, y: 1010, s: .42 * Math.min(1, bk), cap: 'crown', inside: () => { for (let i = 0; i < 8; i++) yeast(-92 + i * 26, -34, 19, { sleep: 1 }); fizz(t, 12, .9, 7); } });
+  const tk = pop(t, a + .45, .5); if (tk > 0) { const s = .4 * Math.min(1, tk); c.save(); c.translate(790, 1010); c.scale(s, s); c.translate(-600, -840); autoclave(t, .55 + seg(t, ft, CE.transfer) * .3, null); c.restore(); }
+  const fl = seg(t, ft - 1.2, ft - .2); if (fl > 0) { c.save(); c.globalAlpha = Math.min(1, fl * 3); c.strokeStyle = K.gold; c.lineWidth = 16; c.lineCap = 'round'; c.setLineDash([2, 28]); c.lineDashOffset = -t * 140;
+    c.beginPath(); c.moveTo(290, 760); c.quadraticCurveTo(540, 520, 745, 735); c.stroke(); c.setLineDash([]); c.restore(); }
+  const fk = pop(t, ft - .35, .45); if (fk > 0) { c.save(); c.translate(530, 640); c.scale(fk, fk); disc(0, 0, 76); funnel(0, -2, 1); c.restore(); }
+  facts(t, [[TX.cBottle, a + .9], [TX.cFilter, ft]]); }
+function shAsti(t) { bgChamp(t, 0); const a = S.asti, li = LI('asti'), st = wordT(li, 'fermata', .5), sw = wordT(li, 'dolce', .78);
+  // one fermentation in the tank, stopped by the cold: sweet and low in alcohol
+  const tk = pop(t, a + .05, .5); if (tk > 0) { const s = .52 * Math.min(1, tk); c.save(); c.translate(540, 1000); c.scale(s, s); c.translate(-600, -840); autoclave(t, seg(t, a, st) * .8, 'Asti'); c.restore(); }
+  const sk = pop(t, st - .1, .45); if (sk > 0) { c.save(); c.translate(870, 720); c.scale(sk, sk); disc(0, 0, 88, { ring: '#9ccbe0' }); c.rotate(t * .6); c.scale(1.7, 1.7); icon(6, '#2c6e8f'); c.restore(); }
+  const gk = pop(t, sw - .1, .45); if (gk > 0) { c.save(); c.translate(210, 720); c.scale(gk, gk); disc(0, 0, 88); sugar(-16, 8, 1.3, .25); sugar(22, -14, 1.05, -.2); c.restore(); }
+  facts(t, [[TX.cOne, a + .7], [TX.cSweet, sw]]); }
+function shAncestral(t) { bgChamp(t, 0); const a = S.ancestral, li = LI('ancestral'), bt = wordT(li, 'bottiglia', .6), lt = wordT(li, 'lievito', .88);
+  // a single fermentation that ends in the bottle: hazy, with its yeast still inside
+  const bk = pop(t, a + .05, .5); if (bk > 0) bottle({ x: 540, y: 990, s: .56 * Math.min(1, bk), cap: 'crown', inside: () => {
+    c.fillStyle = 'rgba(236,212,150,.62)'; c.fillRect(-170, -950, 340, 960);
+    for (let i = 0; i < 80; i++) { const x = (rnd(i * 3) - .5) * 250, y = -930 + ((rnd(i) * 880 + t * (18 + rnd(i * 5) * 26)) % 890); c.fillStyle = `rgba(140,100,45,${.3 + rnd(i * 7) * .35})`; c.beginPath(); c.arc(x, y, 3 + rnd(i * 11) * 5, 0, 7); c.fill(); }
+    for (let i = 0; i < 9; i++) yeast(-104 + i * 26, -30, 19, { mouth: .3 }); fizz(t, 10, .7, 2); } });
+  const ok = pop(t, a + .6, .45); if (ok > 0) { c.save(); c.translate(205, 800); c.scale(ok, ok); disc(0, 0, 88); txt('1', -6, 4, 96, { serif: true, w: 800, col: K.bronze }); txt('×', 34, 22, 44, { w: 800, col: K.gold }); c.restore(); }
+  const yk = pop(t, lt - .1, .45); if (yk > 0) { c.save(); c.translate(875, 800); c.scale(yk, yk); disc(0, 0, 88); yeast(0, 4, 40, { mouth: .7 }); c.restore(); }
+  facts(t, [[TX.cOne, bt - .3], [TX.cCloudy, lt]]); }
+function shGas(t) { bgChamp(t, 0); const a = S.gas, li = LI('gas'), ct = wordT(li, 'anidride', .42), bt = wordT(li, 'bibita', .9);
+  // carbon dioxide from a cylinder, straight into the wine: big bubbles that do not last
+  const ck = pop(t, a + .05, .5); if (ck > 0) { c.save(); c.translate(310, 1020); const s = Math.min(1, ck); c.scale(s, s); cylinder(t); c.restore(); }
+  const bk = pop(t, a + .35, .5); if (bk > 0) bottle({ x: 770, y: 1010, s: .44 * Math.min(1, bk), cap: 'crown', inside: () => { const on = seg(t, ct + .2, ct + .7);
+    for (let i = 0; i < 16; i++) { const sp = 420 + rnd(i) * 260, k = ((t * sp / 900 + rnd(i * 3) * 6) % 1), y = lerp(-40, -900, k), x = (rnd(i * 7) - .5) * 210; bubble(x, y, 15 + rnd(i * 5) * 18, on * (1 - k)); } } });
+  const hk = seg(t, ct - .3, ct + .3); if (hk > 0) { c.save(); c.strokeStyle = '#3c4650'; c.lineWidth = 14; c.lineCap = 'round'; c.beginPath(); c.moveTo(310, 1020 - 276 * Math.min(1, ck));
+    const ex = lerp(330, 770, hk), ey = lerp(700, 792, hk); c.bezierCurveTo(320, 640, ex - 160, 610, ex, ey); c.stroke(); c.restore(); }
+  const sk = pop(t, bt - .1, .45); if (sk > 0) { c.save(); c.translate(540, 1150); c.scale(sk, sk); disc(0, 0, 72); c.fillStyle = '#b3261e'; rr(-26, -42, 52, 84, 12); c.fill(); c.fillStyle = K.foam; rr(-26, -10, 52, 20, 2); c.fill();
+    c.fillStyle = '#d9dde1'; rr(-20, -50, 40, 10, 4); c.fill(); for (let i = 0; i < 5; i++) bubble(-10 + rnd(i) * 30, -62 - ((t * 60 + i * 14) % 40), 4 + rnd(i * 3) * 3, .9); c.restore(); }
+  facts(t, [[TX.cCO2, ct], [TX.cBig, ct + 1.2]]); }
+
+const SH = [[0, shHook, 1, 0], [LN('hook', 1).t - .02, shTower, 1, 0], [S.terroir - .05, shTerroir, 1, 0], [T.map, shChalk, 0, 1], [S.hand, shHand, 1, 1], [S.juice - .05, shJuice, 1, 0],
   [S.bottle, shBottle, 0, 1], [S.wait, shWait, 1, 1], [S.cellar, shCellar, 1, 1], [S.riddle, shRiddle1, 1, 1], [T.dep, shRiddle2, 0, 1], [S.disg, shDisg, 0, 1],
-  [S.pros, shTank, 1, 1], [T.auto, shAutoclave, 0, 1], [S.pay - .05, shPay, 0, 0], [S.ask, shAsk, 0, 1], [S.end, shEnd, 0, 1]];
+  [S.classic, shClassic, 0, 1], [S.transfer, shTransfer, 0, 1], [S.charmat, shAutoclave, 0, 1], [S.asti, shAsti, 0, 1], [S.ancestral, shAncestral, 0, 1], [S.gas, shGas, 0, 1],
+  [S.pay - .05, shPay, 0, 0], [S.ask, shAsk, 0, 1], [S.end, shEnd, 0, 1]];
 const XF = .24, OFF = document.createElement('canvas'), OFF2 = document.createElement('canvas'); OFF.width = OFF2.width = W; OFF.height = OFF2.height = H;
 const oc = OFF.getContext('2d'), oc2 = OFF2.getContext('2d');
 function drawShots(t) { let i = 0; SH.forEach((s, j) => { if (t >= s[0]) i = j; });
@@ -365,7 +523,7 @@ window.draw = function (t) {
   c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1; c.clearRect(0, 0, W, H); NOW = t;
   const dark = drawShots(t);
   c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1;
-  badgeRow(t, dark);
+  badgeRow(t, dark); methodRow(t);
   // the logo steps aside while the autoclave pulls back, so the tank and its label never run under it
   if (t < S.end) brandX(dark, t > T.auto - .15 && t < T.big + .75 ? Math.max(1 - seg(t, T.auto - .15, T.auto + .15), seg(t, T.big + .35, T.big + .75)) : 1);
   capsLight(t, dark);
