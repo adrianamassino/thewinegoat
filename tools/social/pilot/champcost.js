@@ -1,37 +1,74 @@
-/* Reel "why does Champagne cost so much?" — v2 after the owner's review (Dec 2026): it must not look like the first
-   Champagne reel, and the backgrounds must be champagne-coloured, not red.
-   Look: pale champagne paper, warm gold light, dark bronze ink. Idea that runs through the reel: a long receipt prints one
-   line for every reason that adds to the price, until the total: "years of waiting".
-   Uses the shared kit in champagne.js only for low-level drawing (bottle, bubbles, yeast, sugar, ring, text) — no shared scene. */
+/* Reel "why does Champagne cost so much?" — v3 after the owner's second review (Dec 2026): "many more pictures, much
+   less text, and show the big autoclave for Prosecco".
+   Look: real photos of each step (Unsplash, warm champagne grade, slow Ken Burns) cut with drawn scenes on champagne
+   paper. Instead of the written receipt, every step leaves a round picture badge in a row at the top; at the end all the
+   badges drop into the glass. Text on screen: only the opening question, the spoken captions and a few big numbers.
+   Photos: tools/social/assets/photos (credits.json). Shared low-level drawing (bottle, bubbles, yeast, ring, text) comes
+   from champagne.js. */
 'use strict';
 const CO = ['hook', 'hand', 'juice', 'bottle', 'wait', 'cellar', 'riddle', 'disg', 'pros', 'pay', 'ask', 'end'];
 const CE = {}; CO.forEach((s, i) => { CE[s] = i + 1 < CO.length ? S[CO[i + 1]] : TL.dur; });
-const LN = (scene, n) => TL.lines.filter((l) => l.scene === scene)[n];
+const LN = (scene, n = 0) => TL.lines.filter((l) => l.scene === scene)[n];
+const LI = (scene, n = 0) => TL.lines.indexOf(LN(scene, n));
 const K = { paper: '#f6ecd4', paper2: '#ead7aa', edge: '#c9a463', ink: '#33240f', bronze: '#7a5320', gold: '#b8862b', goldL: '#e9c979', foam: '#fffaf0', green: '#2f5a3f' };
+const PH = ['pour-flutes-tray', 'harvest-secateurs', 'harvest-hand-bunch', 'cellar-chalk-tunnel', 'cellar-dusty-tour', 'cellar-racks-ay', 'bottles-shelf', 'tank-steel-1'];
 
 window.ready = (async (prev) => { await prev;
   const load = (k, src) => new Promise((ok, no) => { const i = new Image(); i.onload = () => { IMG[k] = i; ok(); }; i.onerror = () => no(new Error(src)); i.src = src; });
-  await Promise.all([load('wmd', 'img/wordmark.webp'), load('gCut', 'img/goats/goat-cutting-grapes-with-secateurs.webp'), load('gPress', 'img/goats/goat-pressing-grapes-in-basket-press.webp'),
-    load('gSleep', 'img/goats/goat-sleeping-on-grape-bunches.webp'), load('gBunch', 'img/goats/goat-looking-back-with-grape-bunch.webp')]);
+  await Promise.all([load('wmd', 'img/wordmark.webp'), load('gPress', 'img/goats/goat-pressing-grapes-in-basket-press.webp'), load('gBunch', 'img/goats/goat-looking-back-with-grape-bunch.webp'),
+    ...PH.map((n) => load('p:' + n, `tools/social/assets/photos/${n}.jpg`))]);
   return true; })(window.ready);
+
+/* ---------- timing: when a word is said (same estimate as the captions; a fraction of the line if the word is not found) ---------- */
+function wordT(li, word, frac) { const l = TL.lines[li]; if (!l) return 0; const words = l.text.split(' ');
+  const i = words.findIndex((w) => w.toLowerCase().replace(/[^\p{L}\d]/gu, '') === word);
+  if (i < 0) return l.t + frac * l.d;
+  const wt = words.map((w) => w.length + (/[,:.?]$/.test(w) ? 3 : 0) + 1.5), tot = wt.reduce((a, b) => a + b, 0);
+  return l.t + wt.slice(0, i).reduce((a, b) => a + b, 0) / tot * l.d; }
+const T = {
+  hand2: wordT(LI('hand'), 'grappolo', .66) - .3,
+  kg: wordT(LI('juice'), '160', .07), press: wordT(LI('juice'), 'spremere', .45), litres: wordT(LI('juice'), '102', .71),
+  each: wordT(LI('bottle'), 'ogni', .56) - .1,
+  m15: wordT(LI('wait'), 'quindici', .72), vint: LN('wait', 1).t, y3: wordT(LI('wait', 1), 'anni', .82),
+  gal: wordT(LI('cellar'), 'in', .39) - .1,
+  dep: wordT(LI('riddle'), 'finché', .5) - .3,
+  plug: wordT(LI('disg'), 'toglie', .34), dose: wordT(LI('disg'), 'aggiunge', .6),
+  auto: S.pros + 1.55, big: wordT(LI('pros'), 'grandi', .53), weeks: wordT(LI('pros'), 'poche', .76),
+  years: wordT(LI('pay'), 'anni', .72),
+};
+
+/* ---------- photos: cover the frame, slow zoom/pan, warm champagne grade ---------- */
+function photo(name, u, o = {}) { const im = IMG['p:' + name];
+  const s = lerp(o.s0 || 1.04, o.s1 || 1.16, u), fx = lerp(o.x0 ?? .5, o.x1 ?? o.x0 ?? .5, u), fy = lerp(o.y0 ?? .5, o.y1 ?? o.y0 ?? .5, u);
+  const sc = Math.max(W / im.width, H / im.height) * s, w = im.width * sc, h = im.height * sc;
+  c.drawImage(im, Math.min(0, Math.max(W - w, W / 2 - fx * w)), Math.min(0, Math.max(H - h, H / 2 - fy * h)), w, h);
+  c.save();
+  if (o.desat) { c.globalCompositeOperation = 'saturation'; c.fillStyle = `rgba(128,128,128,${o.desat})`; c.fillRect(0, 0, W, H); }
+  c.globalCompositeOperation = 'soft-light'; c.fillStyle = `rgba(233,201,121,${o.warm ?? .45})`; c.fillRect(0, 0, W, H);
+  c.globalCompositeOperation = 'source-over';
+  const v = c.createRadialGradient(540, 860, 280, 540, 960, 1250); v.addColorStop(0, 'rgba(25,14,4,0)'); v.addColorStop(1, `rgba(25,14,4,${o.vig ?? .55})`); c.fillStyle = v; c.fillRect(0, 0, W, H);
+  const b = c.createLinearGradient(0, 1250, 0, H); b.addColorStop(0, 'rgba(25,14,4,0)'); b.addColorStop(1, 'rgba(25,14,4,.6)'); c.fillStyle = b; c.fillRect(0, 1250, W, H - 1250);
+  const tp = c.createLinearGradient(0, 0, 0, 440); tp.addColorStop(0, 'rgba(25,14,4,.5)'); tp.addColorStop(1, 'rgba(25,14,4,0)'); c.fillStyle = tp; c.fillRect(0, 0, W, 440);
+  c.restore(); }
 
 /* ---------- look ---------- */
 function bgChamp(t, warm = 0) {
   const g = c.createRadialGradient(540, 820, 80, 540, 900, 1300); g.addColorStop(0, '#fbf3df'); g.addColorStop(.5, K.paper); g.addColorStop(.85, K.paper2); g.addColorStop(1, '#d9bd82');
   c.fillStyle = g; c.fillRect(0, 0, W, H);
   if (warm > 0) { c.fillStyle = `rgba(201,164,99,${.22 * warm})`; c.fillRect(0, 0, W, H); }
-  // fine diagonal light and slow rising golden bubbles
   c.save(); c.globalAlpha = .35; const lg = c.createLinearGradient(0, 0, W, H); lg.addColorStop(0, 'rgba(255,255,255,.7)'); lg.addColorStop(.5, 'rgba(255,255,255,0)'); c.fillStyle = lg; c.fillRect(0, 0, W, H); c.restore();
   for (let i = 0; i < 34; i++) { const sp = 18 + rnd(i) * 34, y = H - ((t * sp + rnd(i * 3) * H) % H), x = rnd(i * 7) * W + Math.sin(t * .7 + i) * 26, r = 3 + rnd(i * 5) * 7;
     c.strokeStyle = `rgba(184,134,43,${.18 + .2 * rnd(i * 2)})`; c.lineWidth = 2; c.beginPath(); c.arc(x, y, r, 0, 7); c.stroke(); }
 }
-function brandD() { const im = IMG.logo; c.drawImage(im, 64, 150, 96, 96 * im.height / im.width); const wm = IMG.wmd, wh = 92; c.drawImage(wm, 170, 204 - wh / 2, wh * wm.width / wm.height, wh); }
-function tag(s, x, y, k, o = {}) { if (k <= 0) return; const size = o.size || 44; c.save(); c.translate(x, y); c.scale(k, k);
-  c.font = `${o.w || 700} ${size}px "DM Sans"`; const w = c.measureText(s).width + size * 1.1, h = size * 1.75;
-  c.shadowColor = 'rgba(80,50,10,.25)'; c.shadowBlur = 18; c.shadowOffsetY = 6; rr(-w / 2, -h / 2, w, h, h / 2); c.fillStyle = o.bg || K.ink; c.fill(); c.shadowColor = 'transparent';
-  txt(s, 0, 2, size, { w: o.w || 700, col: o.col || K.goldL }); c.restore(); }
+function brandX(dark) { const im = IMG.logo; c.save(); if (dark) { c.shadowColor = 'rgba(0,0,0,.55)'; c.shadowBlur = 18; }
+  c.drawImage(im, 64, 150, 96, 96 * im.height / im.width); const wm = dark ? IMG.wm : IMG.wmd, wh = 92; c.drawImage(wm, 170, 204 - wh / 2, wh * wm.width / wm.height, wh); c.restore(); }
 function titleTxt(s, y, size, col, k = 1) { if (k <= 0) return; c.save(); c.globalAlpha = Math.min(1, k); fitTxt(s, 540, y, size, 960, { serif: true, w: 800, col }); c.restore(); }
-function capsLight(t) {   // the spoken words, a few at a time: dark ink, the current word in deep gold
+function bigNum(s, x, y, k, col) { if (k <= 0) return; c.save(); c.translate(x, y); c.scale(k, k); c.shadowColor = 'rgba(255,250,235,.95)'; c.shadowBlur = 26; fitTxt(s, 0, 0, 116, 460, { serif: true, w: 800, col }); c.restore(); }
+function disc(x, y, r, o = {}) { c.save(); c.shadowColor = 'rgba(40,25,5,.38)'; c.shadowBlur = 34; c.shadowOffsetY = 10; c.fillStyle = o.bg || 'rgba(251,246,232,.97)';
+  c.beginPath(); c.arc(x, y, r, 0, 7); c.fill(); c.shadowColor = 'transparent'; c.strokeStyle = o.ring || K.goldL; c.lineWidth = 8; c.beginPath(); c.arc(x, y, r - 14, 0, 7); c.stroke(); c.restore(); }
+function sparkle(x, y, k, n = 9, r0 = 40, col = '#d9a93a') { if (k <= 0 || k >= 1) return; c.save(); c.fillStyle = col; c.globalAlpha = 1 - k;
+  for (let i = 0; i < n; i++) { const an = i / n * 7 + .3, r = r0 + out(k) * 70; c.beginPath(); c.arc(x + Math.cos(an) * r, y + Math.sin(an) * r, 7 * (1 - k) + 2, 0, 7); c.fill(); } c.restore(); }
+function capsLight(t, dark) {   // the spoken words, a few at a time; the current word in gold
   const l = TL.lines.find((x) => t >= x.t - .05 && t < x.t + x.d + .18); if (!l || l.scene === 'end' || l.scene === 'ask' || l.i === 0) return;
   const words = l.text.split(' '), wt = words.map((w) => w.length + (/[,:.?]$/.test(w) ? 3 : 0) + 1.5), tot = wt.reduce((a, b) => a + b, 0);
   let acc = 0; const st = wt.map((x) => { const s = acc; acc += x; return l.t + (s / tot) * l.d; });
@@ -40,34 +77,48 @@ function capsLight(t) {   // the spoken words, a few at a time: dark ink, the cu
   if (cur.length) chunks.push(cur);
   let act = 0; st.forEach((s, i) => { if (t >= s) act = i; });
   const ch = chunks.find((g) => g.includes(act)), k = pop(t, st[ch[0]], .22);
-  c.save(); c.translate(540, 1540); const sc = .92 + .08 * Math.min(k, 1.05); c.scale(sc, sc);
-  let size = 92; c.font = `800 ${size}px "DM Sans"`; let up = ch.map((i) => words[i].toUpperCase()), ws = up.map((w) => c.measureText(w).width), sp = 26, tw = ws.reduce((a, b) => a + b, 0) + sp * (ch.length - 1);
+  c.save(); c.translate(540, 1560); const sc = .92 + .08 * Math.min(k, 1.05); c.scale(sc, sc);
+  let size = 84; c.font = `800 ${size}px "DM Sans"`; const up = ch.map((i) => words[i].toUpperCase()); let ws = up.map((w) => c.measureText(w).width); const sp = 26; let tw = ws.reduce((a, b) => a + b, 0) + sp * (ch.length - 1);
   if (tw > 980) { size *= 980 / tw; c.font = `800 ${size}px "DM Sans"`; ws = up.map((w) => c.measureText(w).width); tw = ws.reduce((a, b) => a + b, 0) + sp * (ch.length - 1); }
-  c.shadowColor = 'rgba(255,250,235,.95)'; c.shadowBlur = 22;
-  let x = -tw / 2; ch.forEach((i, n) => { txt(up[n], x, 0, size, { al: 'left', w: 800, col: i === act ? K.gold : (i < act ? K.ink : 'rgba(51,36,15,.35)') }); x += ws[n] + sp; });
+  if (dark) { c.shadowColor = 'rgba(15,8,2,.9)'; c.shadowBlur = 24; c.shadowOffsetY = 4; } else { c.shadowColor = 'rgba(255,250,235,.95)'; c.shadowBlur = 22; }
+  const now = dark ? '#f3d488' : K.gold, past = dark ? K.foam : K.ink, next = dark ? 'rgba(255,250,240,.5)' : 'rgba(51,36,15,.35)';
+  let x = -tw / 2; ch.forEach((i, n) => { txt(up[n], x, 0, size, { al: 'left', w: 800, col: i === act ? now : (i < act ? past : next) }); x += ws[n] + sp; });
   c.restore(); }
 
-/* ---------- the receipt that grows through the reel ---------- */
-const RC = [['hand', 'r1'], ['juice', 'r2'], ['bottle', 'r3'], ['wait', 'r4'], ['cellar', 'r5'], ['riddle', 'r6'], ['disg', 'r7']];
-function receipt(t, mode) {   // mode 0: small, top right; 1: big, centre (the total)
-  const n = RC.filter(([s]) => t >= CE[s] - .7).length; if (!n && !mode) return;
-  const big = io(seg(t, S.pay - .1, S.pay + .7)) * (mode ? 1 : 0);
-  const x = lerp(800, 540, big), y = lerp(300, 330, big), w = lerp(400, 860, big), rowH = lerp(46, 92, big), fs = lerp(23, 44, big);
-  const rows = Math.max(1, n), h = 96 + rows * rowH + (mode ? lerp(0, 230, big) : 30);
-  c.save(); c.shadowColor = 'rgba(80,50,10,.22)'; c.shadowBlur = 24; c.shadowOffsetY = 8;
-  c.beginPath(); c.moveTo(x - w / 2, y); c.lineTo(x + w / 2, y); c.lineTo(x + w / 2, y + h);
-  for (let i = 0; i <= 14; i++) c.lineTo(x + w / 2 - i * w / 14, y + h + (i % 2 ? 14 : 0));
-  c.closePath(); c.fillStyle = K.foam; c.fill(); c.shadowColor = 'transparent';
-  txt(TX.rTitle, x, y + 48, fs * 1.15, { w: 800, col: K.ink });
-  c.strokeStyle = 'rgba(51,36,15,.35)'; c.setLineDash([8, 8]); c.lineWidth = 2; c.beginPath(); c.moveTo(x - w / 2 + 24, y + 78); c.lineTo(x + w / 2 - 24, y + 78); c.stroke(); c.setLineDash([]);
-  RC.slice(0, n).forEach(([s, k], i) => { const a = pop(t, CE[s] - .7, .35); c.save(); c.globalAlpha = Math.min(1, a);
-    txt('+ ' + TX[k], x - w / 2 + 28, y + 110 + i * rowH, fs, { al: 'left', w: 600, col: K.ink }); c.restore(); });
-  if (mode && big > .5) { const ty = y + 120 + rows * rowH; c.strokeStyle = K.ink; c.lineWidth = 3; c.beginPath(); c.moveTo(x - w / 2 + 24, ty - 20); c.lineTo(x + w / 2 - 24, ty - 20); c.stroke();
-    txt(TX.total, x - w / 2 + 28, ty + 40, fs * 1.05, { al: 'left', w: 800, col: K.ink });
-    const tk = pop(t, S.pay + 1.1, .45); if (tk > 0) { c.save(); c.translate(x + 150, ty + 120); c.rotate(-.08); c.scale(tk, tk); fitTxt(TX.pay, 0, 0, 74, 520, { serif: true, w: 800, col: K.gold }); c.restore(); } }
+/* ---------- small pictures ---------- */
+function hourglass(x, y, s, k) { c.save(); c.translate(x, y); c.scale(s, s); const w = 70, h = 92;
+  const glass = () => { c.beginPath(); c.moveTo(-w, -h); c.lineTo(w, -h); c.bezierCurveTo(w, -h * .3, 14, -16, 12, 0); c.bezierCurveTo(14, 16, w, h * .3, w, h); c.lineTo(-w, h);
+    c.bezierCurveTo(-w, h * .3, -14, 16, -12, 0); c.bezierCurveTo(-14, -16, -w, -h * .3, -w, -h); c.closePath(); };
+  glass(); c.fillStyle = 'rgba(255,255,255,.6)'; c.fill();
+  c.save(); glass(); c.clip(); c.fillStyle = K.gold;
+  const topH = (1 - k) * (h - 10); if (topH > 1) c.fillRect(-w, -topH, 2 * w, topH);
+  const bh = k * (h - 12); c.beginPath(); c.moveTo(-w, h); c.lineTo(-w, h - bh * .5); c.quadraticCurveTo(0, h - bh * 1.5, w, h - bh * .5); c.lineTo(w, h); c.closePath(); c.fill();
+  if (k > 0 && k < 1) c.fillRect(-3, -2, 6, h - bh * .9);
+  c.restore();
+  glass(); c.strokeStyle = K.bronze; c.lineWidth = 8; c.lineJoin = 'round'; c.stroke();
+  c.fillStyle = K.bronze; rr(-w - 16, -h - 24, 2 * w + 32, 20, 8); c.fill(); rr(-w - 16, h + 4, 2 * w + 32, 20, 8); c.fill();
+  c.strokeStyle = 'rgba(255,255,255,.85)'; c.lineWidth = 6; c.lineCap = 'round'; c.beginPath(); c.moveTo(-w + 18, -h + 16); c.lineTo(-w + 26, -h * .42); c.stroke();
   c.restore(); }
-
-/* ---------- drawings ---------- */
+function icon(n, col = K.bronze) { c.save(); c.strokeStyle = col; c.fillStyle = col; c.lineWidth = 6; c.lineCap = 'round'; c.lineJoin = 'round';
+  if (n === 0) {        // a bunch of grapes: picked by hand
+    c.beginPath(); c.moveTo(2, -22); c.quadraticCurveTo(6, -32, 16, -36); c.stroke(); c.beginPath(); c.ellipse(-10, -30, 12, 6, -.5, 0, 7); c.fill();
+    for (const [x, y] of [[-17, -12], [0, -12], [17, -12], [-8.5, 4], [8.5, 4], [0, 20]]) { c.beginPath(); c.arc(x, y, 9, 0, 7); c.fill(); } }
+  else if (n === 1) {   // a drop of must: little juice from a lot of grapes
+    c.beginPath(); c.moveTo(0, -34); c.bezierCurveTo(10, -18, 24, -4, 24, 10); c.arc(0, 10, 24, 0, Math.PI); c.bezierCurveTo(-24, -4, -10, -18, 0, -34); c.fill();
+    c.fillStyle = 'rgba(255,255,255,.65)'; c.beginPath(); c.ellipse(-9, 8, 5, 9, .3, 0, 7); c.fill(); }
+  else if (n === 2) {   // a bottle: the bubbles are made inside it
+    rr(-15, -4, 30, 42, 8); c.fill(); c.beginPath(); c.moveTo(-15, 2); c.quadraticCurveTo(-14, -14, -7, -18); c.lineTo(7, -18); c.quadraticCurveTo(14, -14, 15, 2); c.fill(); rr(-6, -34, 12, 20, 3); c.fill(); rr(-8, -40, 16, 8, 3); c.fill(); }
+  else if (n === 3) hourglass(0, 0, .3, .55);   // time
+  else if (n === 4) {   // a gallery dug into the chalk
+    c.beginPath(); c.moveTo(-28, 34); c.lineTo(-28, 2); c.arc(0, 2, 28, Math.PI, 0); c.lineTo(28, 34); c.stroke(); c.lineWidth = 4;
+    c.beginPath(); c.moveTo(-14, 34); c.lineTo(-14, 6); c.arc(0, 6, 14, Math.PI, 0); c.lineTo(14, 34); c.stroke(); c.lineWidth = 6; c.beginPath(); c.moveTo(-38, 36); c.lineTo(38, 36); c.stroke(); }
+  else if (n === 5) {   // turning: riddling
+    const a0 = -.3 * Math.PI, a1 = 1.35 * Math.PI, r = 24; c.beginPath(); c.arc(0, 0, r, a0, a1); c.stroke();
+    const ex = Math.cos(a1) * r, ey = Math.sin(a1) * r, dx = -Math.sin(a1), dy = Math.cos(a1);
+    for (const sd of [-1, 1]) { const an = Math.atan2(-dy, -dx) + sd * .6; c.beginPath(); c.moveTo(ex, ey); c.lineTo(ex + Math.cos(an) * 14, ey + Math.sin(an) * 14); c.stroke(); } }
+  else if (n === 6) {   // ice: disgorging
+    for (let i = 0; i < 3; i++) { c.save(); c.rotate(i * Math.PI / 3); c.beginPath(); c.moveTo(0, -32); c.lineTo(0, 32); c.moveTo(-9, -23); c.lineTo(0, -14); c.lineTo(9, -23); c.moveTo(-9, 23); c.lineTo(0, 14); c.lineTo(9, 23); c.stroke(); c.restore(); } }
+  c.restore(); }
 function bunch(x, y, s, col, rot = 0) { c.save(); c.translate(x, y); c.rotate(rot); c.scale(s, s);
   c.strokeStyle = '#6b4a22'; c.lineWidth = 8; c.beginPath(); c.moveTo(0, -95); c.quadraticCurveTo(8, -120, 26, -130); c.stroke();
   c.fillStyle = '#6f9a4c'; c.beginPath(); c.ellipse(-34, -104, 34, 20, -.5, 0, 7); c.fill();
@@ -78,121 +129,193 @@ function bunch(x, y, s, col, rot = 0) { c.save(); c.translate(x, y); c.rotate(ro
 function img(im, x, y, w, k, rot = 0) { if (k <= 0 || !im) return; c.save(); c.translate(x, y); c.scale(k, k); c.rotate(rot); c.drawImage(im, -w / 2, -w / 2 * im.height / im.width, w, w * im.height / im.width); c.restore(); }
 function flute(x, y, s, f, t) { c.save(); c.translate(x, y); c.scale(s, s);
   c.save(); c.beginPath(); c.moveTo(-90, -440); c.quadraticCurveTo(-96, -40, -10, 40); c.lineTo(10, 40); c.quadraticCurveTo(96, -40, 90, -440); c.closePath(); c.clip();
+  c.fillStyle = 'rgba(255,255,255,.35)'; c.fillRect(-100, -450, 200, 500);
   const h = 470 * f; const g = c.createLinearGradient(0, 40 - h, 0, 40); g.addColorStop(0, '#fbefb8'); g.addColorStop(1, '#e2c25c'); c.fillStyle = g; c.fillRect(-100, 40 - h, 200, h);
-  for (let i = 0; i < 16; i++) { const sp = 120 + rnd(i) * 160, yy = 30 - ((t * sp + rnd(i * 3) * 400) % Math.max(1, h)), xx = (rnd(i * 7) - .5) * 120; if (h > 20) bubble(xx, yy, 4 + rnd(i) * 6, .9); } c.restore();
+  for (let i = 0; i < 18; i++) { const sp = 120 + rnd(i) * 160, yy = 30 - ((t * sp + rnd(i * 3) * 400) % Math.max(1, h)), xx = (rnd(i * 7) - .5) * 120; if (h > 20) bubble(xx, yy, 4 + rnd(i) * 6, .9); } c.restore();
   c.beginPath(); c.moveTo(-90, -440); c.quadraticCurveTo(-96, -40, -10, 40); c.lineTo(-10, 330); c.lineTo(-110, 360); c.lineTo(110, 360); c.lineTo(10, 330); c.lineTo(10, 40); c.quadraticCurveTo(96, -40, 90, -440); c.closePath();
-  c.strokeStyle = 'rgba(122,83,32,.65)'; c.lineWidth = 7; c.stroke(); c.restore(); }
-
-/* ---------- scenes ---------- */
-function cHook(t) {
-  const l2 = LN('hook', 1).t;
-  // two flutes clink, then the question
-  const ck = io(seg(t, .2, 1.1)), hit = seg(t, 1.0, 1.4);
-  flute(lerp(160, 430, ck), 980, .9, .75, t); flute(lerp(920, 650, ck), 980, .9, .75, t);
-  if (hit > 0 && hit < 1) for (let i = 0; i < 10; i++) { const an = i / 10 * 7, r = 40 + hit * 160; c.fillStyle = `rgba(184,134,43,${1 - hit})`; c.beginPath(); c.arc(540 + Math.cos(an) * r, 600 + Math.sin(an) * r, 8, 0, 7); c.fill(); }
-  const qa = 1 - seg(t, l2 - .25, l2); titleTxt(TX.q1, 340, 92, K.ink, qa * pop(t, .3, .4)); titleTxt(TX.q2, 450, 100, K.gold, qa * pop(t, .7, .4));
-  const k2 = pop(t, l2 + .1, .4); if (k2 > 0) { titleTxt(TX.notwine, 340, 70, K.ink, k2); titleTxt(TX.time, 450, 104, K.gold, pop(t, l2 + .9, .4)); }
-  receipt(t, 0);
-}
-function cHand(t) {
-  const a = S.hand, d = CE.hand - a;
-  for (let r = 0; r < 4; r++) { const y = 1230 - r * 80; c.strokeStyle = `rgba(122,83,32,${.5 - r * .1})`; c.lineWidth = 5; c.beginPath(); c.moveTo(0, y); c.lineTo(W, y); c.stroke();
-    for (let i = 0; i < 8; i++) { c.fillStyle = `rgba(111,154,76,${.8 - r * .15})`; const x = 60 + i * 140 + (r % 2) * 70; c.beginPath(); c.ellipse(x, y - 30, 46 - r * 6, 26 - r * 3, 0, 0, 7); c.fill(); } }
-  img(IMG.gCut, 330, 940, 470, pop(t, a + .2, .5), Math.sin(t * 2) * .02);
-  const n = Math.floor(seg(t, a + .6, CE.hand - .3) * 6);
-  for (let i = 0; i < n; i++) bunch(690 + (i % 3) * 95, 1140 - Math.floor(i / 3) * 60, .55, i % 2 ? 'w' : 'b', (rnd(i) - .5) * .6);
-  c.fillStyle = '#a7773f'; rr(600, 1150, 330, 90, 14); c.fill(); c.fillStyle = '#7d5526'; rr(600, 1185, 330, 12, 4); c.fill();
-  tag(TX.hand, 540, 1340, pop(t, a + .3), { size: 46 });
-  receipt(t, 0);
-}
-function cJuice(t) {
-  const a = S.juice, d = CE.juice - a, fill = io(seg(t, a + 1.2, a + d - .6));
-  img(IMG.gPress, 300, 960, 460, pop(t, a + .15, .5));
-  tag(TX.kg, 300, 1260, pop(t, a + .5), { size: 40 });
-  const jk = pop(t, a + .9, .5); if (jk > 0) { c.save(); c.translate(790, 980); c.scale(jk, jk);
-    c.save(); rr(-130, -230, 260, 380, 34); c.clip(); const h = 380 * .8 * fill; const g = c.createLinearGradient(0, 150 - h, 0, 150); g.addColorStop(0, '#f6e7a0'); g.addColorStop(1, '#d8b24a'); c.fillStyle = g; c.fillRect(-130, 150 - h, 260, h); c.restore();
-    rr(-130, -230, 260, 380, 34); c.strokeStyle = K.bronze; c.lineWidth = 8; c.stroke();
-    c.strokeStyle = '#b3261e'; c.lineWidth = 5; c.setLineDash([16, 10]); c.beginPath(); c.moveTo(-150, 150 - 380 * .8); c.lineTo(150, 150 - 380 * .8); c.stroke(); c.setLineDash([]); c.restore(); }
-  tag(TX.litres, 790, 1260, pop(t, a + d - .9), { size: 46, bg: K.gold, col: K.foam });
-  tag(TX.max, 790, 760, pop(t, a + d - .5), { size: 34, bg: '#b3261e', col: K.foam });
-  receipt(t, 0);
-}
-function cBottle(t) {
-  const a = S.bottle, d = CE.bottle - a;
-  for (let i = 0; i < 7; i++) { const k = pop(t, a + .1 + i * .08, .35); if (k <= 0) continue; const x = 90 + i * 150, big = i === 3;
-    c.save(); c.globalAlpha = big ? 1 : .6; bottle({ x, y: 1000, s: (big ? .62 : .4) * k, cap: 'crown', noShadow: true, inside: () => {
-      if (!big) { fizz(t, 6, .6, i); return; } YST.slice(0, 4).forEach((q, j) => yeast(q[0] * .8, q[1] + Math.sin(t * 2 + j) * 4, 26));
-      CUBES.forEach((q, j) => sugar(q[0], q[1] - 40, .8 * (1 - seg(t, a + 1.2, a + d)), t + j)); fizz(t, 24, seg(t, a + 1, a + 2), 3); } }); c.restore(); }
-  tag(TX.second, 540, 1300, pop(t, a + .3), { size: 42 });
-  receipt(t, 0);
-}
-function cWait(t) {
-  const a = S.wait, l2 = LN('wait', 1).t;
-  img(IMG.gSleep, 540, 1090, 520, pop(t, a + .15, .5));
-  const months = Math.round(lerp(lerp(0, 15, out(seg(t, a + .4, a + 1.8))), 36, io(seg(t, l2 + .1, l2 + 1.3))));
-  const ck = pop(t, a + .2, .4); if (ck > 0) { c.save(); c.translate(540, 720); c.scale(ck, ck); ring(0, 0, 150, months / 36, K.gold);
-    txt(String(months), 0, -12, 130, { serif: true, w: 800, col: K.ink }); txt(TX.months, 0, 74, 38, { w: 700, col: K.bronze }); c.restore(); }
-  for (let i = 0; i < 3; i++) { const z = ((t * .5 + i * .33) % 1); c.save(); c.globalAlpha = (1 - z) * .8; txt('z', 700 + z * 60 + i * 22, 980 - z * 120, 40 + i * 12, { w: 800, col: K.bronze }); c.restore(); }
-  receipt(t, 0);
-}
-function cCellar(t) {
-  const a = S.cellar, u = t - a;
-  // a chalk gallery drawn in warm light: arches receding, bottles sleeping on both sides
-  for (let k = 0; k < 8; k++) { const z = ((k + u * .4) % 8) / 8, sc = 1 / (1 - z * .9), r = 80 * sc; c.save(); c.globalAlpha = Math.min(1, (1 - z) * 1.5);
-    c.strokeStyle = 'rgba(122,83,32,.45)'; c.lineWidth = 3 * sc; c.beginPath(); c.ellipse(540, 930, r * 1.15, r * 1.5, 0, Math.PI, 2 * Math.PI); c.stroke();
-    c.beginPath(); c.moveTo(540 - r * 1.15, 930); c.lineTo(540 - r * 1.15, 930 + r * 1.4); c.moveTo(540 + r * 1.15, 930); c.lineTo(540 + r * 1.15, 930 + r * 1.4); c.stroke();
-    for (const sd of [-1, 1]) for (let j = 0; j < 4; j++) { const x = 540 + sd * r * .9, y = 930 - r * .3 + j * r * .34; c.fillStyle = 'rgba(47,90,63,.85)'; c.beginPath(); c.arc(x, y, r * .07, 0, 7); c.fill(); }
-    c.restore(); }
-  tag(TX.chalk, 400, 1300, pop(t, a + .3), { size: 42 });
-  tag(TX.millions, 540, 1390, pop(t, a + 1.6), { size: 40, bg: K.gold, col: K.foam });
-  receipt(t, 0);
-}
-function cRiddle(t) {
-  const a = S.riddle;
-  // a wall of bottle bases, as seen from behind the riddling rack: every day each one turns an eighth, with a chalk mark
-  const turn = Math.floor((t - a) / .55), sub = io(((t - a) % .55) / .3);
-  for (let r = 0; r < 4; r++) for (let q = 0; q < 5; q++) { const x = 150 + q * 195, y = 820 + r * 150, k = pop(t, a + (r * 5 + q) * .03, .3); if (k <= 0) continue;
-    c.save(); c.translate(x, y); c.scale(k, k); c.rotate((turn + sub) * Math.PI / 4 * ((r + q) % 2 ? 1 : -1));
-    c.fillStyle = '#d9c59a'; c.beginPath(); c.arc(0, 0, 76, 0, 7); c.fill(); c.fillStyle = K.green; c.beginPath(); c.arc(0, 0, 60, 0, 7); c.fill();
-    c.fillStyle = '#1f3d2a'; c.beginPath(); c.arc(0, 0, 26, 0, 7); c.fill(); c.strokeStyle = K.foam; c.lineWidth = 8; c.lineCap = 'round'; c.beginPath(); c.moveTo(0, -56); c.lineTo(0, -36); c.stroke(); c.restore(); }
-  tag(TX.riddling, 540, 1390, pop(t, a + .3), { size: 42 });
-  receipt(t, 0);
-}
-function cDisg(t) {
-  const a = S.disg, d = CE.disg - a, pp = seg(t, a + 1.6, a + 2.3), drop = seg(t, a + d - 1.4, a + d - .7);
-  // the neck upside down in an ice bath, the frozen plug of deposit shoots out, then a drop of dosage
-  c.save(); c.translate(420, 900);
-  c.fillStyle = 'rgba(190,225,240,.85)'; rr(-260, 120, 520, 160, 30); c.fill(); for (let i = 0; i < 9; i++) { c.fillStyle = 'rgba(255,255,255,.8)'; rr(-230 + i * 52, 140 + (i % 2) * 30, 40, 34, 8); c.fill(); }
-  c.fillStyle = K.green; rr(-62, -420, 124, 560, 50); c.fill(); c.fillStyle = 'rgba(255,255,255,.25)'; rr(-44, -400, 18, 520, 9); c.fill();
-  if (pp < 1) { c.fillStyle = '#c9ccd3'; rr(-48, 120 + pp * 0, 96, 40, 10); c.fill(); }
+  c.strokeStyle = 'rgba(122,83,32,.65)'; c.lineWidth = 7; c.stroke();
+  c.strokeStyle = 'rgba(255,255,255,.8)'; c.lineWidth = 6; c.lineCap = 'round'; c.beginPath(); c.moveTo(-62, -400); c.quadraticCurveTo(-66, -150, -30, -40); c.stroke();
+  c.restore(); }
+function lock(x, y, col) { c.save(); c.translate(x, y); c.fillStyle = col; c.strokeStyle = col; c.lineWidth = 6; rr(-16, -6, 32, 26, 5); c.fill(); c.beginPath(); c.arc(0, -8, 11, Math.PI, 0); c.stroke(); c.restore(); }
+function pitcher(x, y, rot, k) { if (k <= 0) return; c.save(); c.translate(x, y); c.rotate(rot); c.scale(k, k);   // the small jug of dosage liqueur
+  c.fillStyle = K.foam; c.strokeStyle = K.bronze; c.lineWidth = 6; c.lineJoin = 'round';
+  c.beginPath(); c.moveTo(-40, -50); c.lineTo(-66, -62); c.lineTo(-46, -26); c.quadraticCurveTo(-54, 14, -36, 50); c.lineTo(36, 50); c.quadraticCurveTo(52, 10, 40, -50); c.closePath(); c.fill(); c.stroke();
+  c.beginPath(); c.moveTo(42, -36); c.bezierCurveTo(82, -36, 84, 22, 44, 26); c.stroke();
+  c.fillStyle = K.goldL; c.beginPath(); c.ellipse(-2, -48, 36, 6, 0, 0, 7); c.fill(); c.fillStyle = K.gold; rr(-46, -4, 92, 14, 4); c.fill(); c.restore(); }
+function jug(x, y, k, fill, t) { if (k <= 0) return; c.save(); c.translate(x, y); c.scale(k, k);   // a glass measuring jug
+  const body = () => { c.beginPath(); c.moveTo(-112, -230); c.lineTo(-150, -262); c.lineTo(-120, -196); c.lineTo(-140, 132); c.quadraticCurveTo(-142, 160, -112, 160); c.lineTo(112, 160); c.quadraticCurveTo(142, 160, 140, 132); c.lineTo(112, -230); c.closePath(); };
+  c.save(); body(); c.clip(); c.fillStyle = 'rgba(255,255,255,.5)'; c.fillRect(-160, -270, 320, 440);
+  const h = 380 * .8 * fill, g = c.createLinearGradient(0, 160 - h, 0, 160); g.addColorStop(0, '#f6e7a0'); g.addColorStop(1, '#d8b24a'); c.fillStyle = g; c.fillRect(-160, 160 - h, 320, h);
   c.restore();
-  if (pp > 0) { const y = 1020 - pp * 600, x = 420 + pp * 260; c.save(); c.translate(x, y); c.rotate(pp * 6); c.fillStyle = '#e7eef2'; rr(-36, -26, 72, 52, 12); c.fill(); c.fillStyle = '#a58c62'; rr(-20, -10, 40, 22, 8); c.fill(); c.restore(); }
-  tag('−27 °C', 250, 1250, pop(t, a + .4), { size: 40, bg: '#2c6e8f', col: K.foam });
-  tag(TX.disg, 540, 1390, pop(t, a + 1.8), { size: 42 });
-  if (drop > 0) { c.fillStyle = K.goldL; c.beginPath(); c.arc(420, lerp(820, 1020, drop), 22, 0, 7); c.fill(); tag(TX.dosage, 830, 1250, pop(t, a + d - 1.2), { size: 40, bg: K.gold, col: K.foam }); }
-  receipt(t, 0);
+  body(); c.strokeStyle = K.bronze; c.lineWidth = 8; c.lineJoin = 'round'; c.stroke();
+  c.beginPath(); c.moveTo(116, -190); c.bezierCurveTo(215, -190, 225, 60, 136, 80); c.stroke();
+  c.lineWidth = 5; for (let i = 0; i < 6; i++) { const yy = 120 - i * 56, w = i % 2 ? 26 : 46; c.beginPath(); c.moveTo(-104, yy); c.lineTo(-104 + w, yy); c.stroke(); }
+  const ly = 160 - 380 * .8; c.strokeStyle = '#a5322a'; c.lineWidth = 6; c.setLineDash([18, 10]); c.beginPath(); c.moveTo(-150, ly); c.lineTo(150, ly); c.stroke(); c.setLineDash([]);
+  lock(-180, ly, '#a5322a'); c.restore(); }
+
+/* ---------- the row of picture badges: one per step that adds to the price ---------- */
+const BT = [CE.hand - .55, T.litres + .55, CE.bottle - .45, CE.wait - .55, CE.cellar - .55, CE.riddle - .55, CE.disg - .45];
+const BX = (i) => 540 + (i - 3) * 122, BY = 330;
+function badgeIcon(i, x, y, k, a = 1) { if (k <= 0 || a <= 0) return; c.save(); c.globalAlpha = a; c.translate(x, y); c.scale(k, k);
+  c.shadowColor = 'rgba(30,18,4,.42)'; c.shadowBlur = 16; c.shadowOffsetY = 5; c.fillStyle = K.foam; c.beginPath(); c.arc(0, 0, 46, 0, 7); c.fill(); c.shadowColor = 'transparent';
+  c.strokeStyle = K.gold; c.lineWidth = 5; c.beginPath(); c.arc(0, 0, 39, 0, 7); c.stroke(); c.scale(.82, .82); icon(i); c.restore(); }
+function badgeRow(t) { if (t >= S.pay) return; const vis = 1 - seg(t, S.pros - .05, S.pros + .25); if (vis <= 0) return;
+  BT.forEach((bt, i) => { const k = pop(t, bt, .4); if (k > 0) { badgeIcon(i, BX(i), BY, k, vis); sparkle(BX(i), BY, seg(t, bt, bt + .55)); } }); }
+
+/* ---------- shots: each draws a full frame; consecutive shots cross-dissolve ---------- */
+function shHook(t) { const l2 = LN('hook', 1).t;
+  photo('pour-flutes-tray', seg(t, 0, S.hand), { s0: 1.0, s1: 1.14, x0: .47, x1: .45, y0: .46, y1: .4, warm: .4 });
+  const qa = 1 - seg(t, l2 - .3, l2 - .05);
+  if (qa > 0) { c.save(); c.shadowColor = 'rgba(20,10,2,.9)'; c.shadowBlur = 36; titleTxt(TX.q1, 400, 96, K.foam, qa * pop(t, .3, .4)); titleTxt(TX.q2, 515, 106, '#f3d488', qa * pop(t, .7, .4)); c.restore(); }
+  const hk = pop(t, l2 + .05, .45); if (hk > 0) {   // "you pay for time": an hourglass
+    c.save(); c.fillStyle = `rgba(20,12,4,${.4 * Math.min(1, hk)})`; c.fillRect(0, 0, W, H); c.restore();
+    c.save(); c.translate(540, 840); c.scale(hk, hk); disc(0, 0, 260); hourglass(0, 0, 1.75, seg(t, l2 + .3, S.hand + .6)); c.restore(); }
 }
-function cPros(t) {
-  const a = S.pros, d = CE.pros - a;
-  // two receipts side by side: Champagne's long one, Prosecco's short one
-  const k1 = pop(t, a + .2, .4), k2 = pop(t, a + .7, .4);
-  const mini = (x, k, title, rows, col) => { if (k <= 0) return; c.save(); c.translate(x, 330); c.scale(k, k); const w = 420, h = 110 + rows.length * 60;
-    c.shadowColor = 'rgba(80,50,10,.22)'; c.shadowBlur = 24; c.beginPath(); c.moveTo(-w / 2, 0); c.lineTo(w / 2, 0); c.lineTo(w / 2, h); for (let i = 0; i <= 12; i++) c.lineTo(w / 2 - i * w / 12, h + (i % 2 ? 14 : 0)); c.closePath(); c.fillStyle = K.foam; c.fill(); c.shadowColor = 'transparent';
-    txt(title, 0, 52, 44, { serif: true, w: 800, col }); rows.forEach((r, i) => txt(r, -w / 2 + 26, 120 + i * 60, 30, { al: 'left', w: 600, col: K.ink })); c.restore(); };
-  mini(290, k1, TX.champagne, RC.map(([, k]) => '+ ' + TX[k]), K.gold);
-  mini(790, k2, TX.prosecco, ['+ ' + TX.p1, '+ ' + TX.p2], K.green);
-  tag(TX.years, 290, 1320, pop(t, a + 1.4), { size: 46, bg: K.gold, col: K.foam });
-  tag(TX.weeks, 790, 1320, pop(t, a + d - 1.2), { size: 46, bg: K.green, col: K.foam });
+function shHand1(t) { photo('harvest-secateurs', seg(t, S.hand, T.hand2 + .3), { s0: 1.05, s1: 1.17, x0: .42, y0: .42, x1: .46, y1: .37 }); }
+function shHand2(t) { photo('harvest-hand-bunch', seg(t, T.hand2, S.juice + .3), { s0: 1.16, s1: 1.03, x0: .56, y0: .33, x1: .53, y1: .36 }); }
+function shJuice(t) { bgChamp(t, 0); const a = S.juice, press = seg(t, T.press - .2, T.litres + .3), fill = io(seg(t, T.press, T.litres + .25));
+  // bunches drop into the press, the goat squeezes, the must fills the jug up to the limit line
+  for (let i = 0; i < 6; i++) { const d = seg(t, a + .1 + i * .2, a + .6 + i * .2); if (d <= 0 || d >= 1) continue; bunch(310 + (i % 3 - 1) * 46, lerp(420, 1030, d * d), .52, i % 2 ? 'w' : 'b', (rnd(i) - .5) * 1.2 + d * 2); }
+  const sq = press > 0 && press < 1 ? Math.abs(Math.sin(press * 22)) : 0;
+  c.save(); c.translate(300, 1300); c.scale(1 + sq * .03, 1 - sq * .05); c.translate(-300, -1300); img(IMG.gPress, 300, 1040, 480, pop(t, a + .05, .5)); c.restore();
+  bigNum(TX.kgN, 300, 640, pop(t, T.kg, .45), K.ink);
+  const jk = pop(t, a + .5, .5);
+  if (press > 0 && fill < 1) for (let i = 0; i < 4; i++) { const ph = (t * 1.6 + i / 4) % 1, yy = lerp(700, 1270 - 304 * fill, ph); c.fillStyle = '#e2c25c'; c.beginPath(); c.arc(790 + (i - 1.5) * 18, yy, 11, 0, 7); c.fill(); }
+  jug(790, 1110, jk, fill, t);
+  bigNum(TX.lN, 790, 640, pop(t, T.litres, .45), K.gold);
 }
-function cPay(t) { const a = S.pay; flute(200, 1060, .55, io(seg(t, a + .3, CE.pay - .3)), t); receipt(t, 1); }
-function cAsk(t) {
-  const a = S.ask, cm = LN('ask', 1); bgChamp(t, .4);
+const GX = (q) => 540 + (q - 2) * 190, GY = (r) => 720 + r * 280;
+function shBottle(t) { bgChamp(t, 0); const a = S.bottle, e = T.each, g = io(seg(t, e, e + .7)), capT = a + 1.25;
+  // one bottle: sugar and yeast go in, the crown cap closes it, the bubbles are born inside ... and so in every single bottle
+  if (g > 0) for (let r = 0; r < 3; r++) for (let q = 0; q < 5; q++) { if (r === 1 && q === 2) continue; const k = pop(t, e + .3 + (r * 5 + q) * .045, .35);
+    if (k > 0) bottle({ x: GX(q), y: GY(r), s: .2 * k, cap: 'crown', noShadow: true, inside: () => fizz(t, 12, 1, r * 5 + q) }); }
+  bottle({ x: lerp(540, GX(2), g), y: lerp(980, GY(1), g), s: lerp(.78, .2, g), cap: t > capT ? 'crown' : 'none', capY: t > capT ? -70 * (1 - out(seg(t, capT, capT + .25))) : 0, noShadow: g > .05, inside: () => {
+    YST.slice(0, 4).forEach((q, j) => { const d = out(seg(t, a + .25 + j * .14, a + .85 + j * .14)); yeast(q[0] * .8, lerp(-1300, q[1], d) + Math.sin(t * 2 + j) * 4, 28, { mouth: .3 }); });
+    CUBES.forEach((q, j) => { const d = out(seg(t, a + .1 + j * .12, a + .6 + j * .12)); sugar(q[0], lerp(-1300, q[1] - 40, d), .85 * (1 - seg(t, a + 1.7, e)), t + j); });
+    fizz(t, 30, seg(t, a + 1.4, a + 2.3), 3); } });
+}
+function shWait(t) { photo('cellar-chalk-tunnel', seg(t, S.wait, S.cellar + .3), { s0: 1.02, s1: 1.2, x0: .5, y0: .56, y1: .5 });
+  const months = Math.round(lerp(lerp(0, 15, out(seg(t, S.wait + .3, T.m15 + .3))), 36, io(seg(t, T.vint + .1, T.y3 - .1)))), yrs = seg(t, T.y3, T.y3 + .3);
+  const k = pop(t, S.wait + .15, .45); if (k <= 0) return;
+  c.save(); c.translate(540, 820); c.scale(k, k); disc(0, 0, 250);
+  c.lineWidth = 24; c.lineCap = 'round'; c.strokeStyle = 'rgba(184,134,43,.18)'; c.beginPath(); c.arc(0, 0, 186, 0, 7); c.stroke();
+  c.strokeStyle = K.gold; c.beginPath(); c.arc(0, 0, 186, -Math.PI / 2, -Math.PI / 2 + months / 36 * Math.PI * 2); c.stroke();
+  if (yrs < 1) { c.save(); c.globalAlpha = 1 - yrs; txt(String(months), 0, -18, 156, { serif: true, w: 800, col: K.ink }); txt(TX.months, 0, 84, 46, { w: 700, col: K.bronze }); c.restore(); }
+  if (yrs > 0) { c.save(); c.globalAlpha = Math.min(1, yrs * 1.5); const s = back(yrs); c.scale(s, s); txt('3', 0, -20, 180, { serif: true, w: 800, col: K.gold }); txt(TX.years, 0, 88, 50, { w: 700, col: K.bronze }); c.restore(); }
+  c.restore(); }
+function shCellar1(t) { photo('cellar-dusty-tour', seg(t, S.cellar, T.gal + .3), { s0: 1.36, s1: 1.48, x0: .2, x1: .24, y0: .52, y1: .48, desat: .75, warm: .5 }); }
+function shCellar2(t) { photo('cellar-racks-ay', seg(t, T.gal, S.riddle + .3), { s0: 1.0, s1: 1.24, x0: .36, y0: .44, x1: .33, y1: .42 }); }
+function shRiddle1(t) { photo('bottles-shelf', seg(t, S.riddle, T.dep + .3), { s0: 1.1, s1: 1.24, x0: .44, y0: .62, x1: .52, y1: .5 }); }
+function shRiddle2(t) { bgChamp(t, .25); const a = T.dep + .15, n = 4, st = Math.max(.45, (CE.riddle - a - .35) / n);
+  // a turn and a bit more tilt every day, until the bottle stands on its head and the deposit rests on the cap
+  const step = Math.max(0, Math.min(n, Math.floor((t - a) / st))), sub = t < a ? 0 : step >= n ? 0 : io(seg(t - a - step * st, 0, .3)), p = Math.min(1, (step + sub) / n);
+  const th = lerp(.6, .94, p) * Math.PI, s = .62, H0 = { x: 780, y: 1200 };     // the neck pivots in the hole of the rack
+  const cx = H0.x - 515 * s * Math.sin(th), cy = H0.y + 515 * s * Math.cos(th);
+  // the plank of the riddling rack behind, with its holes
+  c.save(); c.translate(H0.x + 30, H0.y - 40); c.rotate(-.18); const wg = c.createLinearGradient(-170, 0, 170, 0); wg.addColorStop(0, '#9b6d3c'); wg.addColorStop(.5, '#c79a63'); wg.addColorStop(1, '#8a5f31');
+  c.fillStyle = wg; c.shadowColor = 'rgba(60,35,10,.35)'; c.shadowBlur = 24; rr(-150, -560, 300, 900, 18); c.fill(); c.shadowColor = 'transparent';
+  c.fillStyle = 'rgba(60,35,12,.55)'; for (const yy of [-430, 300]) { c.beginPath(); c.ellipse(0, yy, 70, 46, 0, 0, 7); c.fill(); }
+  c.strokeStyle = 'rgba(90,60,25,.35)'; c.lineWidth = 3; for (let i = 0; i < 6; i++) { c.beginPath(); c.moveTo(-130 + i * 52, -540); c.lineTo(-130 + i * 52 + 8, 320); c.stroke(); } c.restore();
+  c.save(); c.translate(H0.x, H0.y); c.rotate(-.18); c.fillStyle = 'rgba(60,35,12,.6)'; c.beginPath(); c.ellipse(0, 0, 70, 46, 0, 0, 7); c.fill(); c.restore();
+  bottle({ x: cx, y: cy, s, rot: th, cap: 'crown', noShadow: true, inside: () => {
+    const yc = lerp(-300, -945, io(p)), spread = lerp(190, 30, p);
+    for (let i = 0; i < 52; i++) { const yy = Math.min(-60, yc + (rnd(i) - .5) * 2 * spread), hw = yy > -500 ? 118 : yy > -790 ? lerp(118, 32, (-500 - yy) / 290) : 30;
+      const xx = hw * lerp(.9, .1, p) * (.82 + rnd(i * 3) * .18) + (rnd(i * 5) - .5) * lerp(10, 40, p);
+      c.fillStyle = `rgba(110,80,40,${.75 + rnd(i * 7) * .2})`; c.beginPath(); c.arc(xx, yy, 5 + rnd(i * 2) * 5, 0, 7); c.fill(); }
+    const tw = (step + sub) * Math.PI / 2; c.strokeStyle = 'rgba(255,255,255,.9)'; c.lineWidth = 16; c.lineCap = 'round'; const mx = Math.sin(tw) * 92;   // the chalk mark shows each quarter turn
+    c.beginPath(); c.moveTo(mx, -50); c.lineTo(mx, -170); c.stroke(); } });
+  // the front edge of the hole, over the neck
+  c.save(); c.translate(H0.x, H0.y); c.rotate(-.18); c.strokeStyle = '#8a5f31'; c.lineWidth = 16; c.beginPath(); c.ellipse(0, 0, 66, 42, 0, .15, Math.PI - .15); c.stroke(); c.restore();
+  // the turning arrow by the base, a little jump on every turn
+  const bx = cx - 515 * s * Math.sin(th) * .95, by = cy + 515 * s * Math.cos(th) * .95, jk = step < n ? 1 + .25 * Math.sin(seg(t - a - step * st, 0, .3) * Math.PI) : 1;
+  c.save(); c.translate(Math.max(120, bx - 40), Math.max(470, by - 60)); c.scale(jk * pop(t, a, .35), jk * pop(t, a, .35)); disc(0, 0, 70); c.rotate(t * 1.5); c.scale(1.1, 1.1); icon(5); c.restore();
+}
+function shDisg(t) { bgChamp(t, 0); const a = S.disg, up = io(seg(t, T.plug - .5, T.plug)), pp = seg(t, T.plug, T.plug + .8), dr = seg(t, T.dose, T.dose + .75), ck = seg(t, CE.disg - 1.05, CE.disg - .65);
+  // the neck, head down, in a bath of ice; the bottle turns up, the frozen plug of deposit shoots out, a drop of dosage, the cork
+  const tray = 1 - io(seg(t, T.plug - .55, T.plug - .1));
+  if (tray > 0) { c.save(); c.globalAlpha = tray; c.translate(540, 1270 + (1 - tray) * 200);
+    c.fillStyle = 'rgba(170,215,235,.9)'; rr(-300, -70, 600, 150, 30); c.fill(); for (let i = 0; i < 10; i++) { c.fillStyle = 'rgba(255,255,255,.85)'; rr(-270 + i * 56, -60 + (i % 2) * 34, 44, 38, 9); c.fill(); }
+    c.restore();
+    c.save(); c.globalAlpha = tray; c.translate(880, 1120); const sk = pop(t, a + .3, .4); c.scale(sk, sk); disc(0, 0, 74, { ring: '#9ccbe0' }); c.rotate(t * .8); icon(6, '#2c6e8f'); c.restore(); }
+  const rot = lerp(Math.PI, 2 * Math.PI, up), by = lerp(900, 1000, up), BS = .7;
+  bottle({ x: 540, y: by, s: BS, rot, ice: seg(t, a + .2, a + 1.1) * (1 - pp), cap: pp > 0 ? (ck > 0 ? 'cork' : 'none') : 'crown', cage: ck, capY: ck > 0 ? -90 * (1 - out(ck)) : 0, level: lerp(.88, .95, dr),
+    solid: seg(t, CE.disg - .55, CE.disg - .15) * .9, label: seg(t, CE.disg - .5, CE.disg - .1), noShadow: up < .9, inside: () => {
+      if (pp <= 0) { c.fillStyle = 'rgba(110,80,40,.95)'; c.beginPath(); c.ellipse(0, -950, 28, 34, 0, 0, 7); c.fill(); }
+      fizz(t, 16, .7, 9); } });
+  if (pp > 0 && pp < 1) { const top = by - 515 * BS, x = 540 + out(pp) * 360, y = top - out(pp) * 330 + pp * pp * 420;   // the frozen plug flies away
+    c.save(); c.translate(x, y); c.rotate(pp * 7); c.fillStyle = '#e9f4f8'; rr(-40, -30, 80, 60, 14); c.fill(); c.fillStyle = 'rgba(110,80,40,.9)'; rr(-22, -12, 44, 26, 9); c.fill(); c.restore();
+    for (let i = 0; i < 12; i++) { const an = -Math.PI / 2 + (rnd(i) - .5) * 1.6, r = out(pp) * (120 + rnd(i * 3) * 140); bubble(540 + Math.cos(an) * r, top + Math.sin(an) * r, 6 + rnd(i) * 8, 1 - pp); } }
+  if (dr > 0 && dr < 1) { const top = by - 515 * BS;   // a small jug tips one golden drop into the neck
+    pitcher(650, top - 150, -.62 * out(seg(dr, 0, .3)), 1.2 * pop(t, T.dose, .3));
+    const dy = lerp(top - 165, top + 40, seg(dr, .3, .8) ** 2); if (dr > .3 && dr < .82) { c.fillStyle = '#e2b84a'; c.beginPath(); c.arc(542, dy, 15, 0, 7); c.fill(); c.beginPath(); c.moveTo(542 - 15, dy); c.quadraticCurveTo(542, dy - 40, 542 + 15, dy); c.fill(); } }
+}
+function shTank(t) { photo('tank-steel-1', seg(t, S.pros, T.auto + .3), { s0: 1.3, s1: 1.22, x0: .5, y0: .78, x1: .44, y1: .2, warm: .3 }); }
+function autoclave(t, press) {   // world coordinates: tank from x 300 to 900, dome top ~ y 250, floor at y 1430
+  const X = 600, L = 300, R = 900, top = 380, bot = 1230, floor = 1430, rx = (R - L) / 2;
+  c.fillStyle = 'rgba(80,55,20,.2)'; c.beginPath(); c.ellipse(X, floor + 4, 430, 34, 0, 0, 7); c.fill();
+  for (const lx of [L + 80, X, R - 80]) { c.fillStyle = '#7f868d'; rr(lx - 17, bot + 40, 34, floor - bot - 40, 6); c.fill(); c.fillStyle = '#5f666d'; rr(lx - 34, floor - 16, 68, 20, 6); c.fill(); }
+  const g = c.createLinearGradient(L, 0, R, 0); [[0, '#5d646b'], [.1, '#9aa2a9'], [.26, '#eef2f4'], [.4, '#b2b9bf'], [.56, '#f4f7f8'], [.72, '#a1a8af'], [.88, '#798087'], [1, '#555b61']].forEach(([o, col]) => g.addColorStop(o, col));
+  c.fillStyle = g; c.beginPath(); c.moveTo(L, top); c.lineTo(L, bot); c.ellipse(X, bot, rx, 92, 0, Math.PI, 0, true); c.lineTo(R, top); c.ellipse(X, top, rx, 130, 0, 0, Math.PI, true); c.closePath(); c.fill();
+  c.strokeStyle = 'rgba(50,56,62,.55)'; c.lineWidth = 4; c.stroke();
+  c.strokeStyle = 'rgba(50,56,62,.3)'; c.lineWidth = 3; for (const y of [560, 760, 960, 1160]) { c.beginPath(); c.ellipse(X, y, rx, 26, 0, 0, Math.PI); c.stroke(); }
+  c.fillStyle = 'rgba(255,255,255,.35)'; c.beginPath(); c.ellipse(X - 70, top - 60, 120, 30, -.1, 0, 7); c.fill();
+  // pipe and valve on the dome, pipe down the side
+  c.strokeStyle = '#8a9198'; c.lineWidth = 26; c.lineCap = 'round'; c.beginPath(); c.moveTo(X + 40, top - 120); c.lineTo(X + 40, top - 190); c.lineTo(R + 70, top - 190); c.lineTo(R + 70, 1180); c.lineTo(R, 1180); c.stroke();
+  c.fillStyle = '#b3261e'; c.beginPath(); c.arc(R + 70, 700, 34, 0, 7); c.fill(); c.strokeStyle = '#7d1913'; c.lineWidth = 7; c.beginPath(); c.arc(R + 70, 700, 34, 0, 7); c.moveTo(R + 36, 700); c.lineTo(R + 104, 700); c.moveTo(R + 70, 666); c.lineTo(R + 70, 734); c.stroke();
+  // the name plate
+  c.save(); c.shadowColor = 'rgba(40,30,10,.3)'; c.shadowBlur = 12; rr(X - 190, 640, 380, 110, 16); c.fillStyle = K.foam; c.fill(); c.shadowColor = 'transparent'; c.strokeStyle = K.gold; c.lineWidth = 6; rr(X - 176, 654, 352, 82, 10); c.stroke();
+  fitTxt(TX.prosecco, X, 697, 64, 320, { serif: true, w: 800, col: K.bronze }); c.restore();
+  // the pressure gauge: the needle rises as the bubbles build up
+  c.save(); c.translate(L + 130, 520); c.fillStyle = '#4b5157'; c.beginPath(); c.arc(0, 0, 70, 0, 7); c.fill(); c.fillStyle = K.foam; c.beginPath(); c.arc(0, 0, 58, 0, 7); c.fill();
+  c.strokeStyle = '#b3261e'; c.lineWidth = 9; c.beginPath(); c.arc(0, 0, 46, -.35, .75); c.stroke();
+  c.strokeStyle = K.ink; c.lineWidth = 4; for (let i = 0; i <= 8; i++) { const an = lerp(-3.9, .75, i / 8); c.beginPath(); c.moveTo(Math.cos(an) * 40, Math.sin(an) * 40); c.lineTo(Math.cos(an) * 52, Math.sin(an) * 52); c.stroke(); }
+  const na = lerp(-3.9, .45, out(press)) + Math.sin(t * 40) * .02 * (press > 0 && press < 1); c.strokeStyle = '#b3261e'; c.lineWidth = 6; c.beginPath(); c.moveTo(0, 0); c.lineTo(Math.cos(na) * 46, Math.sin(na) * 46); c.stroke();
+  c.fillStyle = K.ink; c.beginPath(); c.arc(0, 0, 8, 0, 7); c.fill(); c.restore();
+  // the sight glass: wine full of bubbles racing up
+  c.save(); rr(R - 120, 500, 52, 640, 26); c.fillStyle = '#3e454b'; c.fill(); rr(R - 112, 508, 36, 624, 18); c.clip();
+  const sg = c.createLinearGradient(0, 520, 0, 1130); sg.addColorStop(0, '#f6e7a0'); sg.addColorStop(1, '#d8b24a'); c.fillStyle = sg; c.fillRect(R - 112, 560, 36, 580);
+  for (let i = 0; i < 26; i++) { const sp = 300 + rnd(i) * 300 + press * 300, y = 1130 - ((t * sp + rnd(i * 3) * 600) % 580), x = R - 94 + (rnd(i * 7) - .5) * 20; bubble(x, y, 3 + rnd(i) * 4, .5 + press * .5); }
+  c.restore();
+  // the manhole door
+  c.save(); c.translate(X, 1110); const dg = c.createLinearGradient(-110, 0, 110, 0); dg.addColorStop(0, '#8d949b'); dg.addColorStop(.5, '#e4e9ec'); dg.addColorStop(1, '#8d949b');
+  c.fillStyle = dg; c.beginPath(); c.ellipse(0, 0, 112, 84, 0, 0, 7); c.fill(); c.strokeStyle = '#4b5157'; c.lineWidth = 8; c.stroke();
+  c.fillStyle = '#4b5157'; for (let i = 0; i < 12; i++) { const an = i / 12 * Math.PI * 2; c.beginPath(); c.arc(Math.cos(an) * 96, Math.sin(an) * 70, 6, 0, 7); c.fill(); }
+  c.strokeStyle = '#5d646b'; c.lineWidth = 12; c.lineCap = 'round'; c.beginPath(); c.moveTo(-60, 0); c.lineTo(60, 0); c.stroke(); c.restore();
+}
+function calendarWeeks(x, y, k, u) { if (k <= 0) return; c.save(); c.translate(x, y); c.scale(k, k);
+  c.shadowColor = 'rgba(40,25,5,.3)'; c.shadowBlur = 16; c.shadowOffsetY = 6; c.fillStyle = K.foam; rr(-86, -76, 172, 160, 18); c.fill(); c.shadowColor = 'transparent';
+  c.fillStyle = K.gold; rr(-86, -76, 172, 40, [18, 18, 0, 0]); c.fill(); c.fillStyle = K.bronze; rr(-50, -92, 14, 32, 6); c.fill(); rr(36, -92, 14, 32, 6); c.fill();
+  for (let r = 0; r < 3; r++) { for (let d = 0; d < 7; d++) { c.fillStyle = 'rgba(122,83,32,.45)'; c.beginPath(); c.arc(-63 + d * 21, -8 + r * 34, 6, 0, 7); c.fill(); }
+    const s = seg(u, r * .22, r * .22 + .2); if (s > 0) { c.strokeStyle = '#2f7a4a'; c.lineWidth = 7; c.lineCap = 'round'; c.beginPath(); c.moveTo(-74, -8 + r * 34); c.lineTo(lerp(-74, 74, s), -8 + r * 34); c.stroke(); } }
+  c.restore(); }
+function shAutoclave(t) { bgChamp(t, 0); const a = T.auto, z = io(seg(t, a, T.big + .45)), zoom = lerp(1.75, 1, z), fx = lerp(600, 540, z), fy = lerp(1260, 960, z);
+  // starts at the foot of the tank, next to a goat and a Champagne bottle, then pulls back to show how big it is
+  c.save(); c.translate(540, 960); c.scale(zoom, zoom); c.translate(-fx, -fy);
+  autoclave(t, seg(t, T.big, CE.pros));
+  bottle({ x: 440, y: 1430 - 75, s: .145, cap: 'cork', cage: 1, foil: 1, solid: 1, label: 1, noShadow: true });
+  img(IMG.gBunch, 760, 1430 - 140, 170, 1, Math.sin(t * 2.4) * .02);
+  c.restore();
+  const wk = seg(t, T.weeks, CE.pros - .25); calendarWeeks(930, 330, pop(t, T.weeks - .1, .4), wk);
+  const hg = pop(t, T.weeks + .5, .4); if (hg > 0) { c.save(); c.translate(170, 1250); c.scale(hg, hg); disc(0, 0, 80); hourglass(0, 0, .52, .08 + seg(t, T.weeks, CE.pros + 4) * .2); c.restore(); }
+}
+function shPay(t) { bgChamp(t, .2); const a = S.pay, s0 = (i) => a + .2 + i * .26, arr = (i) => s0(i) + .5;
+  // every badge drops into the glass and fills it a little more; at "years of waiting" the glass shines
+  const fill = BT.reduce((acc, _, i) => acc + out(seg(t, arr(i), arr(i) + .4)), 0) / BT.length * .9;
+  const glow = seg(t, T.years - .1, T.years + .5); if (glow > 0) { const gg = c.createRadialGradient(540, 900, 40, 540, 900, 560); gg.addColorStop(0, `rgba(255,220,130,${.55 * glow})`); gg.addColorStop(1, 'rgba(255,220,130,0)'); c.fillStyle = gg; c.fillRect(0, 300, W, 1200); }
+  flute(540, 1070, 1.15, fill, t);
+  BT.forEach((_, i) => { const f = seg(t, s0(i), arr(i)); if (f >= 1) { sparkle(540, 580, seg(t, arr(i), arr(i) + .5), 8, 30); return; }
+    const x = lerp(BX(i), 540, io(f)), y = lerp(BY, 600, io(f)) - Math.sin(f * Math.PI) * 150; badgeIcon(i, x, y, lerp(1, .4, f) * seg(t, a - .15, a + .15), 1 - seg(f, .8, 1)); });
+  if (glow > 0) for (let i = 0; i < 10; i++) { const an = i / 10 * Math.PI * 2 + t * .6, r = 330 + Math.sin(t * 3 + i) * 30, k = .5 + .5 * Math.sin(t * 5 + i * 2);
+    c.save(); c.globalAlpha = glow * k; c.translate(540 + Math.cos(an) * r * .75, 900 + Math.sin(an) * r); c.rotate(.785); c.fillStyle = '#d9a93a'; rr(-9, -9, 18, 18, 3); c.fill(); c.restore(); }
+}
+function shAsk(t) { const a = S.ask, cm = LN('ask', 1); bgChamp(t, .4);
   const k = pop(t, a + .05, .4); c.save(); c.translate(540, 470); c.scale(k, k); fitTxt(TX.ask1, 0, -90, 170, 960, { serif: true, w: 800, col: K.ink }); fitTxt(TX.ask2, 0, 90, 170, 960, { serif: true, w: 800, col: K.gold }); c.restore();
   img(IMG.gBunch, 540, 1110, 420, pop(t, a + .35, .45), Math.sin(t * 2.5) * .03);
-  if (cm) tag(TX.comment, 540, 1440 + Math.sin(t * 6) * 5, pop(t, cm.t, .35), { size: 54, bg: K.gold, col: K.foam });
+  if (cm) { const ck = pop(t, cm.t, .35); if (ck > 0) { c.save(); c.translate(540, 1440 + Math.sin(t * 6) * 5); c.scale(ck, ck); c.font = '700 54px "DM Sans"'; const w = c.measureText(TX.comment).width + 70, h = 96;
+    c.shadowColor = 'rgba(80,50,10,.25)'; c.shadowBlur = 18; c.shadowOffsetY = 6; rr(-w / 2, -h / 2, w, h, h / 2); c.fillStyle = K.gold; c.fill(); c.shadowColor = 'transparent'; txt(TX.comment, 0, 2, 54, { w: 700, col: K.foam }); c.restore(); } }
 }
-/* the ending keeps the brand's four screens (logo, exam training, learning wine, where to find it), redrawn in champagne colours */
-function cEnd(t) {
+/* the ending keeps the brand's screens (logo, exam training, learning wine, where to find it), in champagne colours */
+function shEnd(t) {
   const a = S.end, u = t - a, l = LN('end', 0), T1 = l.t + l.d * .2, T2 = l.t + l.d * .58, T3 = l.t + l.d + .15; bgChamp(t, .25);
   const logo = (x, y, w, k) => { if (k <= 0) return; c.save(); c.translate(x, y); c.scale(k, k); c.fillStyle = K.foam; c.beginPath(); c.arc(0, w * .02, w * .64, 0, 7); c.fill(); c.strokeStyle = K.goldL; c.lineWidth = 6; c.stroke();
     const im = IMG.logo; c.drawImage(im, -w / 2, -w / 2 * im.height / im.width + 6, w, w * im.height / im.width); c.restore(); };
@@ -210,15 +333,22 @@ function cEnd(t) {
   badge(310, 1330, pop(t, T3 + .5, .4), TX.soon, 'App Store', false); badge(770, 1330, pop(t, T3 + .65, .4), TX.soon, 'Google Play', true);
 }
 
-const CS = { hook: cHook, hand: cHand, juice: cJuice, bottle: cBottle, wait: cWait, cellar: cCellar, riddle: cRiddle, disg: cDisg, pros: cPros, pay: cPay, ask: cAsk, end: cEnd };
+const SH = [[0, shHook, 1], [S.hand, shHand1, 1], [T.hand2, shHand2, 1], [S.juice, shJuice, 0], [S.bottle, shBottle, 0], [S.wait, shWait, 1],
+  [S.cellar, shCellar1, 1], [T.gal, shCellar2, 1], [S.riddle, shRiddle1, 1], [T.dep, shRiddle2, 0], [S.disg, shDisg, 0], [S.pros, shTank, 1],
+  [T.auto, shAutoclave, 0], [S.pay, shPay, 0], [S.ask, shAsk, 0], [S.end, shEnd, 0]];
+const XF = .24, OFF = document.createElement('canvas'); OFF.width = W; OFF.height = H; const oc = OFF.getContext('2d');
+function drawShots(t) { let i = 0; SH.forEach((s, j) => { if (t >= s[0]) i = j; });
+  const k = i ? seg(t, SH[i][0], SH[i][0] + XF) : 1;
+  if (k < 1) { SH[i - 1][1](t); c.setTransform(1, 0, 0, 1, 0, 0); oc.clearRect(0, 0, W, H); oc.drawImage(cv, 0, 0); c.clearRect(0, 0, W, H);
+    SH[i][1](t); c.setTransform(1, 0, 0, 1, 0, 0); c.save(); c.globalAlpha = 1 - io(k); c.drawImage(OFF, 0, 0); c.restore(); }
+  else SH[i][1](t);
+  return (k < .5 ? SH[i - 1][2] : SH[i][2]) === 1; }
 window.draw = function (t) {
   c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1; c.clearRect(0, 0, W, H); NOW = t;
-  let s = CO[0]; for (const n of CO) if (t >= S[n]) s = n;
-  if (s !== 'ask' && s !== 'end') bgChamp(t, s === 'cellar' || s === 'wait' ? .5 : 0);
-  CS[s](t);
-  // a soft flash of light between scenes, like a camera flash on bubbles
-  const st = S[s], fl = 1 - seg(t, st, st + .25); if (s !== 'hook' && fl > 0) { c.fillStyle = `rgba(255,250,235,${fl * .8})`; c.fillRect(0, 0, W, H); }
-  if (s !== 'end') brandD();
-  capsLight(t);
-  const fin = seg(t, 0, .35); if (fin < 1) { c.fillStyle = `rgba(246,236,212,${1 - fin})`; c.fillRect(0, 0, W, H); }
+  const dark = drawShots(t);
+  c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1;
+  badgeRow(t);
+  if (t < S.end) brandX(dark);
+  capsLight(t, dark);
+  const fin = seg(t, 0, .35); if (fin < 1) { c.fillStyle = `rgba(20,12,4,${1 - fin})`; c.fillRect(0, 0, W, H); }
 };
