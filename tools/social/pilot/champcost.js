@@ -10,9 +10,15 @@
    six method badges at the top (the current one in gold) and two or three facts as chips.
    Then (owner: "it is also the terroir, unique in the world but for a bit of southern England: chalk"): a line on the chalk,
    over the vineyard hills and a map of the Channel where the chalk of Champagne and of southern England light up; the
-   ending names it too, and a chalk badge joins the row of what you pay for. */
+   ending names it too, and a chalk badge joins the row of what you pay for.
+   v6 (owner: "a beginner does not understand: list the methods first, explain bread and brioche; 'craie' in Italian, and check
+   it, the soils are a mix with fossils"): the terroir, checked against the Comité Champagne, is a cut through a Champagne
+   hillside (marl, limestone, a little sand, then the chalk, "gesso" as in the Comité's Italian material; fossils pop when
+   named) and then the map, where the same chalk crosses the Channel; before the bottle a drawn scene says how bubbles are
+   born (yeast eats sugar, makes alcohol and carbon dioxide; in an open vat the gas leaves: a still wine); before the
+   methods a numbered list of the six, whose icons then fly up into the row of method badges. */
 'use strict';
-const CO = ['hook', 'terroir', 'hand', 'juice', 'bottle', 'wait', 'cellar', 'riddle', 'disg', 'classic', 'transfer', 'charmat', 'asti', 'ancestral', 'gas', 'pay', 'ask', 'end'];
+const CO = ['hook', 'terroir', 'eng', 'hand', 'juice', 'how', 'bottle', 'wait', 'cellar', 'riddle', 'disg', 'list', 'classic', 'transfer', 'charmat', 'asti', 'ancestral', 'gas', 'pay', 'ask', 'end'];
 const CE = {}; CO.forEach((s, i) => { CE[s] = i + 1 < CO.length ? S[CO[i + 1]] : TL.dur; });
 const LN = (scene, n = 0) => TL.lines.filter((l) => l.scene === scene)[n];
 const LI = (scene, n = 0) => TL.lines.indexOf(LN(scene, n));
@@ -32,9 +38,15 @@ function wordT(li, word, frac) { const l = TL.lines[li]; if (!l) return 0; const
   const wt = words.map((w) => w.length + (/[,:.?]$/.test(w) ? 3 : 0) + 1.5), tot = wt.reduce((a, b) => a + b, 0);
   return l.t + wt.slice(0, i).reduce((a, b) => a + b, 0) / tot * l.d; }
 const T = {
-  map: wordT(LI('terroir'), 'sottosuolo', .25) - .15, chalk: wordT(LI('terroir'), 'gesso', .45), craie: wordT(LI('terroir'), 'craie', .55), eng: wordT(LI('terroir'), 'sud', .85),
+  soil: wordT(LI('terroir'), 'mosaico', .3) - .3, gesso: wordT(LI('terroir'), 'gesso', .5), marne: wordT(LI('terroir'), 'marne', .56), calc: wordT(LI('terroir'), 'calcare', .62),
+  mari: wordT(LI('terroir'), 'mari', .82), foss: wordT(LI('terroir'), 'fossili', .95),
+  passa: wordT(LI('eng'), 'passa', .3), manica: wordT(LI('eng'), 'manica', .45), riaff: wordT(LI('eng'), 'riaffiora', .6), sud: wordT(LI('eng'), 'sud', .8),
   hand1: S.hand,
   kg: wordT(LI('juice'), '160', .07), press: wordT(LI('juice'), 'spremere', .45), litres: wordT(LI('juice'), '102', .71),
+  hLiev: wordT(LI('how'), 'lievito', .4), hMang: wordT(LI('how'), 'mangia', .46), hZuc: wordT(LI('how'), 'zucchero', .55), hTras: wordT(LI('how'), 'trasforma', .64),
+  hAlc: wordT(LI('how'), 'alcol', .78), hCO2: wordT(LI('how'), 'anidride', .86),
+  hVasca: wordT(LI('how', 1), 'vasca', .3), hGas: wordT(LI('how', 1), 'gas', .55), hFermo: wordT(LI('how', 1), 'fermo', .82),
+  bZuc: wordT(LI('bottle'), 'zucchero', .12), bLiev: wordT(LI('bottle'), 'lievito', .22), bSec: wordT(LI('bottle'), 'seconda', .36), trap: wordT(LI('bottle'), 'chiuso', .86),
   each: wordT(LI('bottle'), 'ogni', .56) - .1,
   m15: wordT(LI('wait'), 'quindici', .72), vint: LN('wait', 1).t, y3: wordT(LI('wait', 1), 'anni', .82),
   gal: wordT(LI('cellar'), 'in', .39) - .1,
@@ -175,12 +187,12 @@ function jug(x, y, k, fill, t) { if (k <= 0) return; c.save(); c.translate(x, y)
   lock(-180, ly, '#a5322a'); c.restore(); }
 
 /* ---------- the row of picture badges: one per step that adds to the price ---------- */
-const BT = [CE.terroir - .5, CE.hand - .55, T.litres + .55, CE.bottle - .45, CE.wait - .55, CE.cellar - .55, CE.riddle - .55, CE.disg - .45], BI = [7, 0, 1, 2, 3, 4, 5, 6];
+const BT = [CE.eng - .5, CE.hand - .55, T.litres + .55, CE.bottle - .45, CE.wait - .55, CE.cellar - .55, CE.riddle - .55, CE.disg - .45], BI = [7, 0, 1, 2, 3, 4, 5, 6];
 const BX = (i) => 540 + (i - 3.5) * 118, BY = 330;
 function badgeIcon(i, x, y, k, a = 1, dark = false) { if (k <= 0 || a <= 0) return; c.save(); c.globalAlpha = a; c.translate(x, y); c.scale(k, k);
   c.shadowColor = 'rgba(20,12,4,.45)'; c.shadowBlur = 16; c.shadowOffsetY = 5; c.fillStyle = dark ? 'rgba(26,15,4,.66)' : K.foam; c.beginPath(); c.arc(0, 0, 44, 0, 7); c.fill(); c.shadowColor = 'transparent';
   c.strokeStyle = dark ? K.goldL : K.gold; c.lineWidth = dark ? 3 : 5; c.beginPath(); c.arc(0, 0, 38, 0, 7); c.stroke(); c.scale(.8, .8); icon(BI[i], dark ? K.goldL : K.bronze); c.restore(); }
-function badgeRow(t, dark) { if (t >= S.pay) return; const vis = 1 - seg(t, S.classic - .05, S.classic + .25); if (vis <= 0) return;
+function badgeRow(t, dark) { if (t >= S.pay) return; const vis = 1 - seg(t, S.list - .05, S.list + .25); if (vis <= 0) return;
   BT.forEach((bt, i) => { const k = pop(t, bt, .4); if (k > 0) { badgeIcon(i, BX(i), BY, k, vis, dark); sparkle(BX(i), BY, seg(t, bt, bt + .55), 9, 40, dark ? '#f3d488' : '#d9a93a'); } }); }
 /* ---------- shots: each draws a full frame; consecutive shots cross-dissolve ---------- */
 function hourglassLine(x, y, s, k) {   // the same hourglass, drawn as fine gold lines over footage
@@ -211,15 +223,16 @@ function shJuice(t) {   // footage: white grapes on the vine (160 kg), then spar
   const num = (s, x, k, col, size) => { if (k <= 0) return; c.save(); c.globalAlpha = Math.min(1, k); c.shadowColor = 'rgba(15,8,2,.85)'; c.shadowBlur = 34; c.translate(x, 470); c.scale(Math.min(k, 1.06), Math.min(k, 1.06)); fitTxt(s, 0, 0, size, 900, { serif: true, w: 800, col }); c.restore(); };
   num(TX.kgN, 540 - sw * 260, k1, K.foam, 150); num(TX.lN, 540 + (1 - Math.min(1, k2)) * 260, k2, '#f3d488', 170); }
 
-const GX = (q) => 540 + (q - 2) * 190, GY = (r) => 720 + r * 280;
-function shBottle(t) { bgChamp(t, 0); const a = S.bottle, e = T.each, g = io(seg(t, e, e + .7)), capT = a + 1.25;
-  // one bottle: sugar and yeast go in, the crown cap closes it, the bubbles are born inside ... and so in every single bottle
+const GX = (q) => 540 + (q - 2) * 190, GY = (r) => 750 + r * 280;
+function shBottle(t) { bgChamp(t, 0); const e = T.each, g = io(seg(t, e, e + .7)), zt = T.bZuc - .3, lt = T.bLiev - .3, capT = T.bSec, tr = T.trap, fz = seg(t, tr - .15, tr + .6);
+  // one bottle: sugar and yeast go in, the crown cap closes it, the second fermentation ... in every single bottle; the gas stays in: bubbles
   if (g > 0) for (let r = 0; r < 3; r++) for (let q = 0; q < 5; q++) { if (r === 1 && q === 2) continue; const k = pop(t, e + .3 + (r * 5 + q) * .045, .35);
-    if (k > 0) bottle({ x: GX(q), y: GY(r), s: .2 * k, cap: 'crown', noShadow: true, inside: () => fizz(t, 12, 1, r * 5 + q) }); }
-  bottle({ x: lerp(540, GX(2), g), y: lerp(980, GY(1), g), s: lerp(.78, .2, g), cap: t > capT ? 'crown' : 'none', capY: t > capT ? -70 * (1 - out(seg(t, capT, capT + .25))) : 0, noShadow: g > .05, inside: () => {
-    YST.slice(0, 4).forEach((q, j) => { const d = out(seg(t, a + .25 + j * .14, a + .85 + j * .14)); yeast(q[0] * .8, lerp(-1300, q[1], d) + Math.sin(t * 2 + j) * 4, 28, { mouth: .3 }); });
-    CUBES.forEach((q, j) => { const d = out(seg(t, a + .1 + j * .12, a + .6 + j * .12)); sugar(q[0], lerp(-1300, q[1] - 40, d), .85 * (1 - seg(t, a + 1.7, e)), t + j); });
-    fizz(t, 30, seg(t, a + 1.4, a + 2.3), 3); } });
+    if (k > 0) bottle({ x: GX(q), y: GY(r), s: .2 * k, cap: 'crown', noShadow: true, inside: () => fizz(t, 12, fz, r * 5 + q) }); }
+  bottle({ x: lerp(540, GX(2), g), y: lerp(1010, GY(1), g), s: lerp(.78, .2, g), cap: t > capT ? 'crown' : 'none', capY: t > capT ? -70 * (1 - out(seg(t, capT, capT + .25))) : 0, noShadow: g > .05, inside: () => {
+    YST.slice(0, 4).forEach((q, j) => { const d = out(seg(t, lt + j * .14, lt + .6 + j * .14)); yeast(q[0] * .8, lerp(-1300, q[1], d) + Math.sin(t * 2 + j) * 4, 28, { mouth: .3 }); });
+    CUBES.forEach((q, j) => { const d = out(seg(t, zt + j * .12, zt + .5 + j * .12)); sugar(q[0], lerp(-1300, q[1] - 40, d), .85 * (1 - seg(t, capT + .4, tr)), t + j); });
+    fizz(t, 30, fz, 3); } });
+  facts(t, [[TX.cBottle2, capT + .15], [TX.hTrap, tr]], 470);
 }
 function shWait(t) { inArch(t, [['cellar-chalk-tunnel-hd', S.wait, S.cellar + .3, { s0: 1.0, s1: 1.12, x0: .5, y0: .58, y1: .5 }]]);
   const months = Math.round(lerp(lerp(0, 15, out(seg(t, S.wait + .3, T.m15 + .3))), 36, io(seg(t, T.vint + .1, T.y3 - .1)))), yrs = seg(t, T.y3, T.y3 + .3);
@@ -275,6 +288,7 @@ function shDisg(t) { bgChamp(t, 0); const a = S.disg, up = io(seg(t, T.plug - .5
   if (dr > 0 && dr < 1) { const top = by - 515 * BS;   // a small jug tips one golden drop into the neck
     pitcher(650, top - 150, -.62 * out(seg(dr, 0, .3)), 1.2 * pop(t, T.dose, .3));
     const dy = lerp(top - 165, top + 40, seg(dr, .3, .8) ** 2); if (dr > .3 && dr < .82) { c.fillStyle = '#e2b84a'; c.beginPath(); c.arc(542, dy, 15, 0, 7); c.fill(); c.beginPath(); c.moveTo(542 - 15, dy); c.quadraticCurveTo(542, dy - 40, 542 + 15, dy); c.fill(); } }
+  facts(t, [[TX.cDose, T.dose + .35]], 470);
 }
 function shTank(t) { inArch(t, [["tank-steel-1-hd", S.charmat, T.auto + .3, { s0: 1.3, s1: 1.22, x0: .5, y0: .78, x1: .45, y1: .22 }]]); }
 function autoclave(t, press, plate = TX.prosecco) {   // world coordinates: tank from x 300 to 900, dome top ~ y 250, floor at y 1430
@@ -376,37 +390,95 @@ function chalkBand(pts, k, closed) { if (k <= 0) return; c.save(); c.lineCap = '
     c.save(); smooth(pts, true); c.clip(); c.fillStyle = 'rgba(201,164,99,.35)'; for (let i = 0; i < 40; i++) { c.beginPath(); c.arc(760 + rnd(i) * 160, 590 + rnd(i * 3) * 240, 2.5 + rnd(i * 7) * 3, 0, 7); c.fill(); } c.restore(); }
   else { const q = partial(pts, k); smooth(q, false); c.strokeStyle = K.gold; c.lineWidth = 50; c.stroke(); smooth(q, false); c.shadowColor = 'rgba(255,255,255,.9)'; c.shadowBlur = 22; c.strokeStyle = '#fffdf6'; c.lineWidth = 38; c.stroke(); }
   c.restore(); }
+/* a label pill: dark (places, the key word) or light (facts) */
+function tag(s, x, y, k, dark, size = 40) { if (k <= 0) return; c.save(); c.translate(x, y); const z = Math.min(k, 1.05); c.scale(z, z); c.font = `800 ${size}px "DM Sans"`; const w = c.measureText(s).width + size * 1.2, h = size * 1.6;
+  c.shadowColor = 'rgba(40,25,5,.3)'; c.shadowBlur = 14; c.shadowOffsetY = 5; rr(-w / 2, -h / 2, w, h, h / 2); c.fillStyle = dark ? '#7a1838' : K.foam; c.fill(); c.shadowColor = 'transparent'; c.strokeStyle = K.gold; c.lineWidth = 4; c.stroke();
+  txt(s, 0, 2, size, { w: 800, col: dark ? K.foam : K.bronze }); c.restore(); }
 function shTerroir(t) { topShade(.5); bottomShade(.5);   // footage: vineyard hills; the title says what the hills hide
-  const k = pop(t, S.terroir + .15, .5), a = 1 - seg(t, T.map - .35, T.map); if (k > 0 && a > 0) { c.save(); c.globalAlpha = a; c.shadowColor = 'rgba(15,8,2,.9)'; c.shadowBlur = 36; titleTxt(TX.tUnique, 560, 104, '#f3d488', Math.min(k, 1)); c.restore(); } }
-function shChalk(t) { bgChamp(t, 0); const ox = 40, oy = 430, sc = .86, mk = io(seg(t, T.map - .1, T.map + .5));
+  const k = pop(t, S.terroir + .15, .5), a = 1 - seg(t, T.soil - .35, T.soil); if (k > 0 && a > 0) { c.save(); c.globalAlpha = a; c.shadowColor = 'rgba(15,8,2,.9)'; c.shadowBlur = 36; titleTxt(TX.tUnique, 560, 104, '#f3d488', Math.min(k, 1) * a); c.restore(); } }
+
+/* v6: a cut through a Champagne hillside, woods on the plateau and vines on the slope; under them marl, limestone, a little
+   sand, then the chalk. Each is lit when it is named, the ancient sea washes over them, and their fossils appear. */
+const SB = { x: 70, y: 450, w: 940, h: 880 }, SBB = SB.y + SB.h;
+const surf = (x) => { const u = cl((x - 300) / 600); return 640 + 380 * u * u * (3 - 2 * u); }, sdip = (x) => (x - SB.x) * .05;
+const SL = [['tMarl', 640, '#d9d0bd'], ['tLime', 728, '#eee2c4'], [null, 812, '#e2c48e'], ['tChalk', 848, '#fbf8ef']];
+const VN = [470, 552, 634, 716, 798, 880, 962];
+function layerPath(i) { const top = (x) => SL[i][1] + sdip(x), bot = (x) => (i + 1 < SL.length ? SL[i + 1][1] + sdip(x) : SBB + 10);
+  c.beginPath(); c.moveTo(SB.x - 10, top(SB.x - 10)); for (let x = SB.x; x <= SB.x + SB.w + 10; x += 20) c.lineTo(x, top(x));
+  for (let x = SB.x + SB.w + 10; x >= SB.x - 10; x -= 20) c.lineTo(x, bot(x)); c.closePath(); }
+function groundPath() { c.beginPath(); c.moveTo(SB.x - 10, surf(SB.x)); for (let x = SB.x; x <= SB.x + SB.w + 10; x += 10) c.lineTo(x, surf(x)); c.lineTo(SB.x + SB.w + 10, SBB + 10); c.lineTo(SB.x - 10, SBB + 10); c.closePath(); }
+function belemnite(x, y, rot, s) { c.save(); c.translate(x, y); c.rotate(rot); c.scale(s, s); const g = c.createLinearGradient(0, -7, 0, 7); g.addColorStop(0, '#c08a4a'); g.addColorStop(1, '#7a4f22');
+  c.fillStyle = g; c.beginPath(); c.moveTo(-30, -6); c.lineTo(16, -6); c.quadraticCurveTo(36, 0, 16, 6); c.lineTo(-30, 6); c.quadraticCurveTo(-35, 0, -30, -6); c.fill();
+  c.strokeStyle = 'rgba(255,240,210,.7)'; c.lineWidth = 2; c.beginPath(); c.moveTo(-26, -2); c.lineTo(14, -2); c.stroke(); c.restore(); }
+function urchin(x, y, rot, s) { c.save(); c.translate(x, y); c.rotate(rot); c.scale(s, s);   // a heart-shaped sea urchin, as found in the chalk
+  c.fillStyle = '#dcc89a'; c.strokeStyle = '#9b7d45'; c.lineWidth = 3; c.beginPath(); c.moveTo(0, -20); c.bezierCurveTo(14, -30, 32, -16, 26, 4); c.bezierCurveTo(20, 22, 6, 26, 0, 26);
+  c.bezierCurveTo(-6, 26, -20, 22, -26, 4); c.bezierCurveTo(-32, -16, -14, -30, 0, -20); c.closePath(); c.fill(); c.stroke();
+  c.strokeStyle = 'rgba(120,90,40,.75)'; c.lineWidth = 2.5; for (let i = 0; i < 5; i++) { c.save(); c.rotate(i * Math.PI * 2 / 5); c.beginPath(); c.ellipse(0, -11, 3.5, 9, 0, 0, 7); c.stroke(); c.restore(); } c.restore(); }
+function shell(x, y, rot, s) { c.save(); c.translate(x, y); c.rotate(rot); c.scale(s, s);   // a small ribbed shell
+  c.fillStyle = '#e6d3a6'; c.strokeStyle = '#9b7d45'; c.lineWidth = 3; c.beginPath(); c.moveTo(0, 16); c.lineTo(-24, -6); c.arc(0, -6, 24, Math.PI, 0); c.closePath(); c.fill(); c.stroke();
+  c.lineWidth = 2; for (let i = 1; i < 6; i++) { const an = Math.PI + i * Math.PI / 6; c.beginPath(); c.moveTo(0, 16); c.lineTo(Math.cos(an) * 24, -6 + Math.sin(an) * 24); c.stroke(); } c.restore(); }
+const FOS = [['b', 520, 1110, .4], ['b', 700, 1215, -.3], ['b', 880, 1090, .9], ['b', 430, 1262, .2], ['b', 950, 1250, -.6], ['b', 330, 1190, 1.2], ['b', 620, 1300, -.1],
+  ['u', 610, 1015, .2], ['u', 800, 1160, -.3], ['u', 410, 1110, .5], ['u', 960, 1010, .1], ['s', 470, 790, .3], ['s', 150, 790, -.4], ['s', 420, 712, .6], ['s', 140, 700, -.2]];
+function shSoil(t) { bgChamp(t, 0); const bk = io(seg(t, T.soil - .05, T.soil + .45));
+  c.save(); c.translate(540, SB.y + SB.h / 2); c.scale(lerp(.95, 1, bk), lerp(.95, 1, bk)); c.translate(-540, -(SB.y + SB.h / 2));
+  c.save(); c.shadowColor = 'rgba(60,40,10,.25)'; c.shadowBlur = 40; c.shadowOffsetY = 14; rr(SB.x, SB.y, SB.w, SB.h, 36); c.fillStyle = '#f4ead2'; c.fill(); c.restore();
+  c.save(); rr(SB.x, SB.y, SB.w, SB.h, 36); c.clip();
+  const sky = c.createLinearGradient(0, SB.y, 0, 1000); sky.addColorStop(0, '#fbf5e6'); sky.addColorStop(1, '#f1e4c5'); c.fillStyle = sky; c.fillRect(SB.x, SB.y, SB.w, SB.h);
+  // the layers, cut by the slope
+  c.save(); groundPath(); c.clip();
+  SL.forEach((L, i) => { layerPath(i); c.fillStyle = L[2]; c.fill(); });
+  c.save(); layerPath(0); c.clip(); c.strokeStyle = 'rgba(120,105,80,.35)'; c.lineWidth = 3;   // marl: fine wavy beds
+  for (let y = 650; y < 800; y += 18) { c.beginPath(); for (let x = SB.x; x <= SB.x + SB.w; x += 20) c.lineTo(x, y + sdip(x) + Math.sin(x * .03 + y) * 3); c.stroke(); } c.restore();
+  c.save(); layerPath(1); c.clip(); c.strokeStyle = 'rgba(150,120,70,.4)'; c.lineWidth = 3;   // limestone: blocks
+  for (let r = 0; r < 3; r++) { const y0 = 728 + r * 28; c.beginPath(); for (let x = SB.x; x <= SB.x + SB.w; x += 20) c.lineTo(x, y0 + sdip(x)); c.stroke();
+    for (let x = SB.x + (r % 2) * 45; x <= SB.x + SB.w; x += 90) { c.beginPath(); c.moveTo(x, y0 + sdip(x)); c.lineTo(x, y0 + 28 + sdip(x)); c.stroke(); } } c.restore();
+  c.save(); layerPath(2); c.clip(); for (let i = 0; i < 140; i++) { c.fillStyle = `rgba(150,110,50,${.3 + rnd(i) * .3})`; c.beginPath(); c.arc(SB.x + rnd(i * 3) * SB.w, 812 + rnd(i * 5) * 90, 1.6 + rnd(i * 7) * 2, 0, 7); c.fill(); } c.restore();
+  c.save(); layerPath(3); c.clip(); for (let i = 0; i < 160; i++) { c.fillStyle = `rgba(200,182,140,${.18 + rnd(i) * .22})`; c.beginPath(); c.arc(SB.x + rnd(i * 11) * SB.w, 850 + rnd(i * 13) * 500, 1.5 + rnd(i * 17) * 2.5, 0, 7); c.fill(); }
+    c.fillStyle = 'rgba(95,95,105,.3)'; for (let r = 0; r < 2; r++) for (let i = 0; i < 16; i++) { const x = SB.x + 30 + i * 60 + (r ? 30 : 0), y = 1040 + r * 150 + sdip(x) + Math.sin(i * 1.7) * 6; c.beginPath(); c.ellipse(x, y, 16, 7, .2, 0, 7); c.fill(); } c.restore();
+  // a layer lights up when it is named
+  [[0, T.marne], [1, T.calc], [3, T.gesso]].forEach(([i, w]) => { const h = seg(t, w - .1, w + .3) * (1 - seg(t, w + 1.3, w + 2)); if (h <= 0) return;
+    c.save(); layerPath(i); c.fillStyle = `rgba(233,201,121,${.4 * h})`; c.fill(); c.strokeStyle = `rgba(184,134,43,${h})`; c.lineWidth = 5; c.stroke(); c.restore(); });
+  // the roots of the vines, down into the rock
+  VN.forEach((x, v) => { const y = surf(x); c.strokeStyle = 'rgba(92,60,28,.6)'; c.lineCap = 'round';
+    for (const [dx, len] of [[-26, 140 + rnd(v) * 80], [22, 100 + rnd(v * 3) * 90], [-4, 190 + rnd(v * 5) * 70]]) { const ex = x + dx, ey = y + len; c.lineWidth = 4.5; c.beginPath(); c.moveTo(x, y + 4); c.bezierCurveTo(x + dx * .2, y + len * .3, ex - dx * .6, y + len * .65, ex, ey); c.stroke();
+      c.lineWidth = 2.5; for (const f of [.45, .7]) { const bx = lerp(x, ex, f), by = lerp(y, ey, f), sd = rnd(v * 7 + len) > .5 ? 1 : -1; c.beginPath(); c.moveTo(bx, by); c.quadraticCurveTo(bx + sd * 18, by + 8, bx + sd * 26, by + 30); c.stroke(); } } });
+  // fossils, when they are named
+  FOS.forEach(([k, x, y, rot], j) => { const a0 = T.foss - .12 + j * .05, fk = pop(t, a0, .4); if (fk <= 0) return; const s = Math.min(fk, 1.08);
+    if (k === 'b') belemnite(x, y, rot, s * 1.35); else if (k === 'u') urchin(x, y, rot, s * 1.2); else shell(x, y, rot, s * 1.05);
+    sparkle(x, y, seg(t, a0, a0 + .6), 7, 22, '#d9a93a'); });
+  c.restore();
+  // the ground line, the woods on the plateau and the vines on the slope
+  c.strokeStyle = '#6b4a22'; c.lineWidth = 10; c.lineJoin = 'round'; c.beginPath(); for (let x = SB.x; x <= SB.x + SB.w; x += 10) c.lineTo(x, surf(x) + 2); c.stroke();
+  for (const [x, r] of [[110, 40], [168, 48], [232, 42], [292, 36]]) { const y = surf(x); c.fillStyle = '#6b4a22'; rr(x - 6, y - 40, 12, 40, 3); c.fill();
+    c.fillStyle = '#4f7a45'; c.beginPath(); c.arc(x, y - 40 - r * .6, r, 0, 7); c.fill(); c.fillStyle = 'rgba(255,255,255,.12)'; c.beginPath(); c.arc(x - r * .3, y - 40 - r * .9, r * .45, 0, 7); c.fill(); }
+  VN.forEach((x, v) => { const y = surf(x); c.strokeStyle = '#5b3d1e'; c.lineWidth = 8; c.lineCap = 'round'; c.beginPath(); c.moveTo(x, y); c.quadraticCurveTo(x + 6, y - 34, x - 3, y - 58); c.stroke();
+    c.fillStyle = '#6f9a4c'; c.beginPath(); c.ellipse(x - 20, y - 62, 21, 12, -.4, 0, 7); c.fill(); c.beginPath(); c.ellipse(x + 17, y - 70, 19, 11, .5, 0, 7); c.fill();
+    c.fillStyle = v % 3 ? '#c9c46a' : '#5a3a6e'; for (const [a, b] of [[-3, -44], [5, -44], [1, -36]]) { c.beginPath(); c.arc(x + a, y + b, 5, 0, 7); c.fill(); } });
+  // the ancient sea: a blue wash and a wave line, while it is named
+  const sk = seg(t, T.mari - .35, T.mari + .15) * (1 - seg(t, T.foss + .5, T.foss + 1.2)); if (sk > 0) { c.fillStyle = `rgba(96,160,196,${.3 * sk})`; c.fillRect(SB.x, SB.y + 40, SB.w, SB.h);
+    c.strokeStyle = `rgba(255,255,255,${.85 * sk})`; c.lineWidth = 6; c.beginPath(); for (let x = SB.x; x <= SB.x + SB.w; x += 10) c.lineTo(x, SB.y + 40 + Math.sin(x * .03 + t * 3) * 9); c.stroke(); }
+  c.restore(); c.strokeStyle = K.edge; c.lineWidth = 6; rr(SB.x, SB.y, SB.w, SB.h, 36); c.stroke();
+  c.restore();
+  tag(TX.tMarl, 250, 693, pop(t, T.marne - .1, .4), false); tag(TX.tLime, 250, 779, pop(t, T.calc - .1, .4), false); tag(TX.tChalk, 250, 1000, pop(t, T.gesso - .1, .4), true, 46);
+  facts(t, [[TX.tSea, T.mari - .1], [TX.tFoss, T.foss]]); }
+
+/* the map: the same chalk runs under the Channel and comes up again in southern England */
+function shChalk(t) { bgChamp(t, 0); const a = S.eng, oy = 440, sc = .94, mk = io(seg(t, a - .1, a + .5));
   c.save(); c.translate(540, oy + CM.h * sc / 2); c.scale(lerp(.94, 1, mk), lerp(.94, 1, mk)); c.translate(-540, -(oy + CM.h * sc / 2));
   c.save(); c.translate(540 - CM.w * sc / 2, oy); c.scale(sc, sc);
   c.save(); rr(0, 0, CM.w, CM.h, 40); c.clip(); c.fillStyle = '#dbe8ee'; c.fillRect(0, 0, CM.w, CM.h);
   for (let i = 0; i < 9; i++) { c.strokeStyle = 'rgba(255,255,255,.5)'; c.lineWidth = 3; c.beginPath(); const yy = 380 + i * 22 + Math.sin(t * 1.2 + i) * 4; c.moveTo(60 + i * 18, yy); c.quadraticCurveTo(200 + i * 18, yy - 10, 330 + i * 18, yy); c.stroke(); }
   Object.keys(CMP).forEach((k) => { c.fillStyle = k === 'FR' || k === 'GB' ? '#f1e3c4' : '#e4d9c6'; c.fill(CMP[k]); c.strokeStyle = 'rgba(160,120,50,.75)'; c.lineWidth = 3; c.stroke(CMP[k]); });
-  chalkBand(CM.champ, seg(t, T.chalk - .1, T.chalk + .5), true);
-  chalkBand(CM.artois, seg(t, T.craie, T.craie + .6), false);
-  CM.eng.forEach((b, i) => chalkBand(b, seg(t, T.eng - .2 + i * .18, T.eng + .5 + i * .18), false));
-  const lk = seg(t, T.eng + .5, T.eng + 1.5); if (lk > 0) { c.save(); smooth(partial(CM.link, lk), false); c.setLineDash([14, 16]); c.lineDashOffset = -t * 40; c.strokeStyle = '#7a1838'; c.lineWidth = 7; c.lineCap = 'round'; c.stroke(); c.restore(); }
+  chalkBand(CM.champ, seg(t, a + .05, a + .6), true);
+  chalkBand(CM.artois, seg(t, T.passa - .1, T.passa + .5), false);
+  const lk = seg(t, T.manica - .35, T.manica + .65); if (lk > 0) { c.save(); smooth(partial(CM.link.slice().reverse(), lk), false); c.setLineDash([14, 16]); c.lineDashOffset = -t * 40; c.strokeStyle = '#7a1838'; c.lineWidth = 7; c.lineCap = 'round'; c.stroke(); c.restore(); }
+  CM.eng.forEach((b, i) => chalkBand(b, seg(t, T.riaff - .2 + i * .18, T.riaff + .5 + i * .18), false));
   c.restore(); c.strokeStyle = K.edge; c.lineWidth = 6; rr(0, 0, CM.w, CM.h, 40); c.stroke(); c.restore();
-  const pin = (x, y, s, k, dark) => { if (k <= 0) return; c.save(); c.translate(540 - CM.w * sc / 2 + x * sc, oy + y * sc); const z = Math.min(k, 1.05); c.scale(z, z); c.font = '800 40px "DM Sans"'; const w = c.measureText(s).width + 48;
-    c.shadowColor = 'rgba(40,25,5,.3)'; c.shadowBlur = 14; c.shadowOffsetY = 5; rr(-w / 2, -32, w, 64, 32); c.fillStyle = dark ? '#7a1838' : K.foam; c.fill(); c.shadowColor = 'transparent'; c.strokeStyle = K.gold; c.lineWidth = 4; c.stroke();
-    txt(s, 0, 2, 40, { w: 800, col: dark ? K.foam : K.bronze }); c.restore(); };
-  pin(CM.lab.reims[0] - 60, CM.lab.reims[1] - 120, TX.tChamp, pop(t, T.chalk + .2, .4), true);
-  pin(CM.lab.london[0] - 40, CM.lab.london[1] - 110, TX.tEng, pop(t, T.eng + .2, .4), true);
-  pin(700, 330, TX.tSame, pop(t, T.eng + 1.2, .4), false);
-  c.restore();
-  // the ground: a thin soil, then chalk; the vine roots go down into it
-  const gk = io(seg(t, T.craie - .2, T.craie + .5)); if (gk > 0) { c.save(); c.globalAlpha = gk; const gy = 1250, gh = 150;
-    c.save(); rr(70, gy, 940, gh, 26); c.clip(); c.fillStyle = '#fbf8ef'; c.fillRect(70, gy, 940, gh);
-    for (let i = 0; i < 60; i++) { c.fillStyle = `rgba(190,170,120,${.25 + rnd(i) * .3})`; c.beginPath(); c.arc(80 + rnd(i * 3) * 920, gy + 30 + rnd(i * 5) * (gh - 30), 2 + rnd(i * 7) * 4, 0, 7); c.fill(); }
-    c.fillStyle = '#8a6a3c'; c.beginPath(); c.moveTo(70, gy); for (let x = 70; x <= 1010; x += 20) c.lineTo(x, gy + 18 + Math.sin(x * .05) * 4); c.lineTo(1010, gy); c.closePath(); c.fill();
-    c.strokeStyle = 'rgba(110,80,40,.55)'; c.lineWidth = 4; c.lineCap = 'round'; for (let v = 0; v < 6; v++) { const x = 160 + v * 150; c.beginPath(); c.moveTo(x, gy + 10); c.quadraticCurveTo(x - 20, gy + 60 * gk, x + 6, gy + (90 + rnd(v) * 40) * gk); c.stroke(); c.beginPath(); c.moveTo(x, gy + 30); c.quadraticCurveTo(x + 30, gy + 70 * gk, x + 22, gy + 110 * gk); c.stroke(); }
-    c.restore(); c.strokeStyle = K.edge; c.lineWidth = 5; rr(70, gy, 940, gh, 26); c.stroke();
-    for (let v = 0; v < 6; v++) { const x = 160 + v * 150; c.strokeStyle = '#5b3d1e'; c.lineWidth = 9; c.beginPath(); c.moveTo(x, gy + 6); c.quadraticCurveTo(x + 6, gy - 40, x - 4, gy - 70); c.stroke();
-      c.fillStyle = '#6f9a4c'; c.beginPath(); c.ellipse(x - 26, gy - 74, 26, 15, -.4, 0, 7); c.fill(); c.beginPath(); c.ellipse(x + 20, gy - 82, 24, 14, .5, 0, 7); c.fill(); }
-    const ck = pop(t, T.craie + .1, .4); if (ck > 0) { c.save(); c.translate(860, gy + 96); c.scale(Math.min(ck, 1.05), Math.min(ck, 1.05)); c.font = '800 38px "DM Sans"'; const w = c.measureText(TX.tChalk).width + 44; rr(-w / 2, -30, w, 60, 30); c.fillStyle = K.gold; c.fill(); txt(TX.tChalk, 0, 2, 38, { w: 800, col: K.foam }); c.restore(); }
-    c.restore(); } }
+  const pin = (x, y, s, k, dark) => tag(s, 540 - CM.w * sc / 2 + x * sc, oy + y * sc, k, dark);
+  pin(CM.lab.reims[0] - 60, CM.lab.reims[1] - 120, TX.tChamp, pop(t, a + .3, .4), true);
+  pin(CM.lab.london[0] - 40, CM.lab.london[1] - 110, TX.tEng, pop(t, T.sud + .1, .4), true);
+  pin(700, 330, TX.tSame, pop(t, T.sud + .7, .4), false);
+  c.restore(); }
 
 /* ---------- the sparkling methods compared (v5) ---------- */
 const MK = ['classic', 'transfer', 'charmat', 'asti', 'ancestral', 'gas'];
@@ -425,25 +497,92 @@ function micon(k, col) { c.save(); c.strokeStyle = col; c.fillStyle = col; c.lin
   else if (k === 'ancestral') bot(0, 0, 1, () => { c.globalAlpha = .42; c.fillRect(-14, -6, 28, 40); c.globalAlpha = 1; for (const [a, b] of [[-5, 8], [4, 14], [-2, 22], [6, 2]]) { c.beginPath(); c.arc(a, b, 2.4, 0, 7); c.fill(); } });
   else if (k === 'gas') { rr(-13, -20, 26, 52, 11); c.stroke(); c.beginPath(); c.moveTo(-6, -20); c.lineTo(-6, -29); c.lineTo(6, -29); c.lineTo(6, -20); c.stroke(); c.font = '800 13px "DM Sans"'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('CO₂', 0, 7); }
   c.restore(); }
-/* the row of six method badges, the current one in gold, and the method's name with its best-known wines */
-function methodRow(t) { if (t < S.classic - .3 || t >= S.pay) return;
-  const vis = seg(t, S.classic - .3, S.classic + .2) * (1 - seg(t, S.pay - .4, S.pay - .05)); if (vis <= 0) return;
-  let cur = -1; MK.forEach((k, i) => { if (t >= S[k] - .05) cur = i; });
-  MK.forEach((k, i) => { const kk = pop(t, S.classic - .1 + i * .07, .35); if (kk <= 0) return; const on = i === cur, past = i < cur, sc = (on ? 1 : .74) * Math.min(kk, 1.05);
-    c.save(); c.globalAlpha = vis * (on ? 1 : past ? .85 : .45); c.translate(MX(i), MY); c.scale(sc, sc);
+/* v6: the list of the six methods, named one by one; then their icons fly up into the row of method badges */
+const LT = ['classico', 'trasferimento', 'martinotti', 'asti', 'ancestrale', 'gassificazione'].map((w, i) => wordT(LI('list'), w, .55 + i * .08));
+const LX = 262, LY = (i) => 600 + i * 128;
+function shList(t) { bgChamp(t, 0); const a = S.list, fl = seg(t, S.classic - .7, S.classic - .3);
+  const tk = pop(t, a + .2, .45); if (tk > 0) titleTxt(TX.listT, 470, 84, K.bronze, Math.min(tk, 1) * (1 - fl));
+  let named = -1; LT.forEach((x, i) => { if (t >= x - .1) named = i; });
+  MK.forEach((k, i) => { const sk = pop(t, a + .3 + i * .1, .35), sa = .35 * Math.min(1, sk) * (1 - fl) * (1 - seg(t, LT[i] - .1, LT[i] + .15)); if (sa > 0) { c.save(); c.globalAlpha = sa; c.translate(150, LY(i)); c.scale(Math.min(sk, 1.05), Math.min(sk, 1.05));   // six empty numbered places first: the one just seen is only one of them
+    c.strokeStyle = K.bronze; c.lineWidth = 4; c.beginPath(); c.arc(0, 0, 34, 0, 7); c.stroke(); txt(String(i + 1), 0, 3, 44, { serif: true, w: 800, col: K.bronze });
+    c.strokeStyle = 'rgba(122,83,32,.6)'; c.lineWidth = 4; c.setLineDash([3, 14]); c.lineCap = 'round'; c.beginPath(); c.moveTo(70, 0); c.lineTo(700, 0); c.stroke(); c.restore(); }
+    const kk = pop(t, LT[i] - .1, .4); if (kk <= 0) return; c.save(); c.globalAlpha = Math.min(1, kk) * (1 - fl);
+    c.save(); c.translate(150, LY(i)); c.scale(Math.min(kk, 1.05), Math.min(kk, 1.05)); c.fillStyle = i === named ? K.gold : K.bronze; c.beginPath(); c.arc(0, 0, 34, 0, 7); c.fill(); txt(String(i + 1), 0, 3, 44, { serif: true, w: 800, col: K.foam }); c.restore();
+    let size = 58; c.font = `800 ${size}px "DM Sans"`; const m = c.measureText(TX[MN[k]]).width; if (m > 690) size *= 690 / m;
+    txt(TX[MN[k]], 330 + (1 - Math.min(1, kk)) * 40, LY(i) + 2, size, { al: 'left', w: 800, col: i === named ? K.gold : K.ink }); c.restore(); }); }
+/* the row of six method badges, the current one in gold, and the method's number, name and best-known wines */
+function methodRow(t) { if (t < S.list || t >= S.pay) return;
+  const vis = 1 - seg(t, S.pay - .4, S.pay - .05); if (vis <= 0) return;
+  const fly = io(seg(t, S.classic - .6, S.classic - .05)); let cur = -1, named = -1;
+  if (t >= S.classic - .05) MK.forEach((k, i) => { if (t >= S[k] - .05) cur = i; }); else if (t < S.classic - .6) LT.forEach((x, i) => { if (t >= x - .1) named = i; });
+  MK.forEach((k, i) => { const kk = pop(t, LT[i] - .1, .4); if (kk <= 0) return; const on = cur >= 0 ? i === cur : i === named, past = cur >= 0 && i < cur;
+    const sc = lerp(1, on ? 1 : .74, fly) * Math.min(kk, 1.05), x = lerp(LX, MX(i), fly), y = lerp(LY(i), MY, fly) - Math.sin(fly * Math.PI) * 60;
+    c.save(); c.globalAlpha = vis * (cur < 0 || on ? 1 : past ? .85 : .45); c.translate(x, y); c.scale(sc, sc);
     c.shadowColor = 'rgba(40,25,5,.32)'; c.shadowBlur = 14; c.shadowOffsetY = 4; c.fillStyle = on ? K.gold : K.foam; c.beginPath(); c.arc(0, 0, 46, 0, 7); c.fill(); c.shadowColor = 'transparent';
     c.strokeStyle = on ? K.foam : K.goldL; c.lineWidth = 4; c.beginPath(); c.arc(0, 0, 39, 0, 7); c.stroke(); micon(k, on ? K.foam : K.bronze); c.restore();
-    if (on) sparkle(MX(i), MY, seg(t, S[k] - .05, S[k] + .5), 9, 40, '#d9a93a'); });
+    if (on && cur >= 0) sparkle(MX(i), MY, seg(t, S[k] - .05, S[k] + .5), 9, 40, '#d9a93a'); });
   MK.forEach((k, i) => { const a0 = S[k], a1 = i < MK.length - 1 ? S[MK[i + 1]] : S.pay, a = Math.min(seg(t, a0 - .12, a0 + .22), 1 - seg(t, a1 - .18, a1 + .02)) * vis; if (a <= 0) return;
     const dy = (1 - out(seg(t, a0 - .12, a0 + .4))) * 26; c.save(); c.globalAlpha = a;
     c.save(); c.shadowColor = 'rgba(60,40,10,.18)'; c.shadowBlur = 18; c.shadowOffsetY = 6; rr(110, 400 + dy, 860, ME[k] ? 160 : 108, 34); c.fillStyle = 'rgba(251,246,232,.94)'; c.fill(); c.restore();   // a paper plaque: the name reads over any drawing
-    fitTxt(TX[MN[k]], 540, 452 + dy, 70, 800, { serif: true, w: 800, col: K.bronze });
-    if (ME[k]) fitTxt(TX[ME[k]], 540, 520 + dy, 36, 800, { w: 700, col: K.gold }); c.restore(); }); }
+    c.fillStyle = K.gold; c.beginPath(); c.arc(180, 454 + dy, 32, 0, 7); c.fill(); txt(String(i + 1), 180, 457 + dy, 40, { serif: true, w: 800, col: K.foam });
+    fitTxt(TX[MN[k]], 577, 452 + dy, 70, 690, { serif: true, w: 800, col: K.bronze });
+    if (ME[k]) fitTxt(TX[ME[k]], 577, 520 + dy, 36, 690, { w: 700, col: K.gold }); c.restore(); }); }
+
+/* v6: how bubbles are born. The yeast eats the sugar and makes alcohol and carbon dioxide; in an open vat the gas leaves */
+function arrowQ(x0, y0, x1, y1, cx, cy, k) { if (k <= 0) return; const q = (u) => [(1 - u) * (1 - u) * x0 + 2 * (1 - u) * u * cx + u * u * x1, (1 - u) * (1 - u) * y0 + 2 * (1 - u) * u * cy + u * u * y1];
+  c.save(); c.strokeStyle = K.gold; c.lineWidth = 12; c.lineCap = 'round'; c.beginPath(); for (let i = 0; i <= 24; i++) { const [x, y] = q(i / 24 * k); if (i) c.lineTo(x, y); else c.moveTo(x, y); } c.stroke();
+  if (k > .9) { const [xa, ya] = q(.92), [xb, yb] = q(1), an = Math.atan2(yb - ya, xb - xa); c.fillStyle = K.gold; c.beginPath(); c.moveTo(xb + Math.cos(an) * 16, yb + Math.sin(an) * 16);
+    c.lineTo(xb + Math.cos(an + 2.4) * 30, yb + Math.sin(an + 2.4) * 30); c.lineTo(xb + Math.cos(an - 2.4) * 30, yb + Math.sin(an - 2.4) * 30); c.closePath(); c.fill(); } c.restore(); }
+function gasBubble(x, y, r, a) { if (a <= 0) return; c.save(); c.globalAlpha = a; c.fillStyle = 'rgba(156,203,224,.4)'; c.strokeStyle = 'rgba(47,110,143,.85)'; c.lineWidth = Math.max(2, r * .2);
+  c.beginPath(); c.arc(x, y, r, 0, 7); c.fill(); c.stroke(); c.fillStyle = '#fff'; c.beginPath(); c.arc(x - r * .35, y - r * .35, r * .22, 0, 7); c.fill(); c.restore(); }
+function vat(t, k, bub, gone) { c.save(); c.translate(540, 1255); c.scale(k, k); c.translate(0, -1300);
+  c.fillStyle = 'rgba(80,55,20,.2)'; c.beginPath(); c.ellipse(0, 1302, 260, 22, 0, 0, 7); c.fill();
+  c.fillStyle = '#7f868d'; for (const lx of [-150, 0, 150]) { rr(lx - 14, 1230, 28, 70, 6); c.fill(); }
+  const g = c.createLinearGradient(-210, 0, 210, 0); [[0, '#5d646b'], [.12, '#a6aeb5'], [.3, '#eef2f4'], [.5, '#b8bfc5'], [.7, '#f1f4f6'], [.88, '#8c939a'], [1, '#5a6066']].forEach(([o, col]) => g.addColorStop(o, col));
+  c.fillStyle = g; c.beginPath(); c.moveTo(-210, 790); c.lineTo(-210, 1210); c.ellipse(0, 1210, 210, 40, 0, Math.PI, 0, true); c.lineTo(210, 790); c.ellipse(0, 790, 210, 40, 0, 0, Math.PI, false); c.closePath(); c.fill();
+  c.strokeStyle = 'rgba(50,56,62,.55)'; c.lineWidth = 4; c.stroke();
+  // a window: the wine full of rising bubbles while it ferments
+  c.save(); rr(-130, 880, 260, 300, 26); c.fillStyle = '#3e454b'; c.fill(); rr(-120, 890, 240, 280, 20); c.clip(); const wg = c.createLinearGradient(0, 890, 0, 1170); wg.addColorStop(0, '#f6e7a0'); wg.addColorStop(1, '#d8b24a'); c.fillStyle = wg; c.fillRect(-120, 890, 240, 280);
+  for (let i = 0; i < 22; i++) { const kk = ((t * (.45 + rnd(i) * .5) + rnd(i * 3)) % 1); bubble((rnd(i * 7) - .5) * 210, lerp(1170, 885, kk), 4 + rnd(i * 5) * 6, bub * .9 * Math.min(1, kk * 5) * (1 - kk * kk)); } c.restore();
+  // the open top: the wine's surface, and the gas leaving it
+  c.fillStyle = '#4b5157'; c.beginPath(); c.ellipse(0, 790, 210, 40, 0, 0, 7); c.fill(); const sg = c.createLinearGradient(0, 770, 0, 830); sg.addColorStop(0, '#f3dc8c'); sg.addColorStop(1, '#d8b24a');
+  c.fillStyle = sg; c.beginPath(); c.ellipse(0, 800, 194, 30, 0, 0, 7); c.fill(); c.strokeStyle = '#8a9198'; c.lineWidth = 10; c.beginPath(); c.ellipse(0, 790, 210, 40, 0, 0, 7); c.stroke();
+  for (let i = 0; i < 26; i++) { const sp = .35 + rnd(i) * .4 + gone * .25, kk = ((t * sp + rnd(i * 3)) % 1), x = (rnd(i * 7) - .5) * 330 + Math.sin(t * 2 + i) * 14 + kk * kk * (rnd(i * 11) - .5) * 260, y = lerp(800, 450, kk);
+    gasBubble(x, y, 7 + rnd(i * 5) * 9, bub * Math.min(1, kk * 6) * (1 - kk)); }
+  c.restore(); }
+function stillGlass(x, y, k) { if (k <= 0) return; c.save(); c.translate(x, y); c.scale(k, k);   // a glass of still wine: a flat surface, no bubbles
+  const bowl = () => { c.beginPath(); c.moveTo(-70, -150); c.quadraticCurveTo(-78, 10, 0, 22); c.quadraticCurveTo(78, 10, 70, -150); };
+  c.save(); bowl(); c.closePath(); c.clip(); c.fillStyle = 'rgba(255,255,255,.5)'; c.fillRect(-90, -160, 180, 200);
+  const g = c.createLinearGradient(0, -70, 0, 22); g.addColorStop(0, '#f6e7a0'); g.addColorStop(1, '#d8b24a'); c.fillStyle = g; c.fillRect(-90, -70, 180, 100); c.restore();
+  c.strokeStyle = 'rgba(184,134,43,.9)'; c.lineWidth = 4; c.beginPath(); c.moveTo(-66, -70); c.lineTo(66, -70); c.stroke();
+  c.strokeStyle = K.bronze; c.lineWidth = 6; c.lineCap = 'round'; bowl(); c.stroke(); c.beginPath(); c.moveTo(0, 22); c.lineTo(0, 130); c.stroke(); c.beginPath(); c.ellipse(0, 136, 60, 12, 0, 0, 7); c.stroke();
+  c.strokeStyle = 'rgba(255,255,255,.85)'; c.lineWidth = 5; c.beginPath(); c.moveTo(-48, -128); c.quadraticCurveTo(-56, -40, -26, -6); c.stroke(); c.restore(); }
+const CUBES3 = [[-46, 26], [44, 34], [-2, -40]];
+function shHow(t) { bgChamp(t, 0); const l2 = LN('how', 1).t, f1 = 1 - io(seg(t, l2 - .4, l2 + .05));
+  if (f1 > 0) { c.save(); c.globalAlpha = f1;
+    const yk = pop(t, T.hLiev - .15, .45), zk = pop(t, T.hZuc - .15, .4), eat = (j) => io(seg(t, T.hZuc + .3 + j * .2, T.hZuc + .85 + j * .2)), chew = seg(t, T.hZuc + .35, T.hZuc + 1.4), chewing = chew > 0 && chew < 1;
+    const tk = pop(t, S.how + .15, .45); if (tk > 0) titleTxt(TX.howT + '?', 480, 84, K.bronze, Math.min(tk, 1) * f1);
+    c.save(); c.shadowColor = 'rgba(60,40,10,.35)'; c.shadowBlur = 14; c.shadowOffsetY = 5;
+    CUBES3.forEach(([dx, dy], j) => { const e = eat(j); if (zk <= 0 || e >= 1) return; sugar(lerp(760 + dx * 1.2, 345, e), lerp(720 + dy * 1.2, 762, e), 1.9 * Math.min(zk, 1.04) * (1 - e * .8), (j - 1) * .35 * (1 - e)); }); c.restore();
+    if (yk > 0) { c.save(); c.translate(330, 720); const z = Math.min(yk, 1.05) * (1 + (chewing ? .04 * Math.sin(t * 9) : 0)); c.scale(z, z); yeast(0, 0, 105, { mouth: chewing ? .55 + .45 * Math.abs(Math.sin(t * 10)) : .25 }); c.restore(); }
+    tag(TX.hYeast, 330, 890, yk, false); tag(TX.hSugar, 760, 890, zk * (1 - eat(2)), false);
+    const ak = seg(t, T.hTras - .1, T.hTras + .45); arrowQ(330, 935, 330, 1035, 330, 985, ak); arrowQ(400, 930, 705, 1050, 640, 930, ak);
+    const alk = pop(t, T.hAlc - .1, .45); if (alk > 0) { c.save(); c.translate(330, 1160); c.scale(Math.min(alk, 1.05), Math.min(alk, 1.05)); disc(0, 0, 105); c.save(); c.scale(2.3, 2.3); icon(1, K.gold); c.restore(); txt('%', 0, 28, 46, { w: 800, col: K.foam }); c.restore(); }
+    tag(TX.hAlc, 330, 1305, alk, false);
+    const cok = pop(t, T.hCO2 - .1, .45); if (cok > 0) { c.save(); c.translate(760, 1160); c.scale(Math.min(cok, 1.05), Math.min(cok, 1.05)); disc(0, 0, 105, { bg: '#2f6e8f', ring: '#9ccbe0' });
+      c.save(); c.beginPath(); c.arc(0, 0, 84, 0, 7); c.clip(); for (let i = 0; i < 14; i++) { const kk = ((t * (.5 + rnd(i) * .5) + rnd(i * 3)) % 1); bubble((rnd(i * 7) - .5) * 130, lerp(80, -90, kk), 6 + rnd(i * 5) * 7, .55 * f1 * (1 - kk * kk)); } c.restore();
+      txt('CO₂', 0, 4, 66, { w: 800, col: '#fff' }); c.restore(); }
+    tag(TX.hCO2, 760, 1305, cok, false);
+    c.restore(); }
+  // the first fermentation, in an open vat: the gas leaves, the wine stays still
+  const vk = pop(t, l2 - .1, .5), bub = 1 - seg(t, T.hFermo - .2, T.hFermo + .5); if (vk > 0) vat(t, Math.min(vk, 1.03), bub, seg(t, T.hGas - .3, T.hGas + .3));
+  stillGlass(880, 1110, pop(t, T.hFermo - .05, .45));
+  facts(t, [[TX.hFirst, l2 + .35], [TX.hGone, T.hGas], [TX.hStill, T.hFermo]]); }
 /* the facts of a method: pills that pop in one after the other, wrapped on two lines above the captions */
-function facts(t, list) { const pad = 30, size = 40, gap = 16, maxW = 980; c.font = `700 ${size}px "DM Sans"`;
+function facts(t, list, y0 = 1372) { const pad = 30, size = 40, gap = 16, maxW = 980; c.font = `700 ${size}px "DM Sans"`;
   const it = list.filter((f) => f[0]).map(([s, at]) => ({ s, at, w: c.measureText(s).width + pad * 2 })); const rows = [[]]; let rw = 0;
   it.forEach((f) => { if (rows[rows.length - 1].length && rw + gap + f.w > maxW) { rows.push([]); rw = 0; } rows[rows.length - 1].push(f); rw += (rw ? gap : 0) + f.w; });
-  rows.forEach((row, r) => { const tw = row.reduce((a, f) => a + f.w, 0) + gap * (row.length - 1); let x = 540 - tw / 2; const y = 1372 + r * 84 - (rows.length - 1) * 30;
+  rows.forEach((row, r) => { const tw = row.reduce((a, f) => a + f.w, 0) + gap * (row.length - 1); let x = 540 - tw / 2; const y = y0 + r * 84 - (rows.length - 1) * 30;
     row.forEach((f) => { const k = pop(t, f.at, .38); if (k > 0) { c.save(); c.translate(x + f.w / 2, y); const sc = Math.min(k, 1.06); c.scale(sc, sc); c.globalAlpha = Math.min(1, k * 1.4);
       c.shadowColor = 'rgba(60,40,10,.22)'; c.shadowBlur = 14; c.shadowOffsetY = 5; rr(-f.w / 2, -34, f.w, 68, 34); c.fillStyle = K.foam; c.fill(); c.shadowColor = 'transparent';
       c.strokeStyle = K.goldL; c.lineWidth = 4; c.stroke(); txt(f.s, 0, 2, size, { w: 700, col: K.bronze }); c.restore(); } x += f.w + gap; }); }); }
@@ -469,7 +608,7 @@ function shClassic(t) { bgChamp(t, 0); const a = S.classic, li = LI('classic'), 
     for (let i = 0; i < 13; i++) yeast(-118 + (i % 7) * 39 + (i > 6 ? 20 : 0), -34 - (i > 6 ? 44 : 0), 22, { sleep: 1, rot: rnd(i) * 1.2 - .6 }); fizz(t, 18, .9, 4); } });
   const tk = pop(t, a + .55, .45); if (tk > 0) { c.save(); c.translate(205, 800); c.scale(tk, tk); disc(0, 0, 92); hourglass(0, 0, .55, .12 + seg(t, a, CE.classic) * .75); c.restore(); }
   const k2 = pop(t, bt - .1, .45); if (k2 > 0) { c.save(); c.translate(875, 800); c.scale(k2, k2); disc(0, 0, 92); bread(0, 6, 1); c.restore(); }
-  facts(t, [[TX.cBottle, a + .35], [TX.cLees, a + 1.1], [TX.cBread, bt]]); }
+  facts(t, [[TX.cBottle, a + .35], [TX.cLees, wordT(li, 'mesi', .45)], [TX.cBread, bt]]); }
 function shTransfer(t) { bgChamp(t, 0); const a = S.transfer, li = LI('transfer'), ft = wordT(li, 'filtra', .72);
   // the second fermentation in the bottle, then the wine poured through a filter into a tank
   const bk = pop(t, a + .05, .45); if (bk > 0) bottle({ x: 290, y: 1010, s: .42 * Math.min(1, bk), cap: 'crown', inside: () => { for (let i = 0; i < 8; i++) yeast(-92 + i * 26, -34, 19, { sleep: 1 }); fizz(t, 12, .9, 7); } });
@@ -484,7 +623,7 @@ function shAsti(t) { bgChamp(t, 0); const a = S.asti, li = LI('asti'), st = word
   const sk = pop(t, st - .1, .45); if (sk > 0) { c.save(); c.translate(870, 720); c.scale(sk, sk); disc(0, 0, 88, { ring: '#9ccbe0' }); c.rotate(t * .6); c.scale(1.7, 1.7); icon(6, '#2c6e8f'); c.restore(); }
   const gk = pop(t, sw - .1, .45); if (gk > 0) { c.save(); c.translate(210, 720); c.scale(gk, gk); disc(0, 0, 88); sugar(-16, 8, 1.3, .25); sugar(22, -14, 1.05, -.2); c.restore(); }
   facts(t, [[TX.cOne, a + .7], [TX.cSweet, sw]]); }
-function shAncestral(t) { bgChamp(t, 0); const a = S.ancestral, li = LI('ancestral'), bt = wordT(li, 'bottiglia', .6), lt = wordT(li, 'lievito', .88);
+function shAncestral(t) { bgChamp(t, 0); const a = S.ancestral, li = LI('ancestral'), bt = wordT(li, 'imbottiglia', .3), lt = wordT(li, 'lievito', .88);
   // a single fermentation that ends in the bottle: hazy, with its yeast still inside
   const bk = pop(t, a + .05, .5); if (bk > 0) bottle({ x: 540, y: 990, s: .56 * Math.min(1, bk), cap: 'crown', inside: () => {
     c.fillStyle = 'rgba(236,212,150,.62)'; c.fillRect(-170, -950, 340, 960);
@@ -504,9 +643,9 @@ function shGas(t) { bgChamp(t, 0); const a = S.gas, li = LI('gas'), ct = wordT(l
     c.fillStyle = '#d9dde1'; rr(-20, -50, 40, 10, 4); c.fill(); for (let i = 0; i < 5; i++) bubble(-10 + rnd(i) * 30, -62 - ((t * 60 + i * 14) % 40), 4 + rnd(i * 3) * 3, .9); c.restore(); }
   facts(t, [[TX.cCO2, ct], [TX.cBig, ct + 1.2]]); }
 
-const SH = [[0, shHook, 1, 0], [LN('hook', 1).t - .02, shTower, 1, 0], [S.terroir - .05, shTerroir, 1, 0], [T.map, shChalk, 0, 1], [S.hand, shHand, 1, 1], [S.juice - .05, shJuice, 1, 0],
-  [S.bottle, shBottle, 0, 1], [S.wait, shWait, 1, 1], [S.cellar, shCellar, 1, 1], [S.riddle, shRiddle1, 1, 1], [T.dep, shRiddle2, 0, 1], [S.disg, shDisg, 0, 1],
-  [S.classic, shClassic, 0, 1], [S.transfer, shTransfer, 0, 1], [S.charmat, shAutoclave, 0, 1], [S.asti, shAsti, 0, 1], [S.ancestral, shAncestral, 0, 1], [S.gas, shGas, 0, 1],
+const SH = [[0, shHook, 1, 0], [LN('hook', 1).t - .02, shTower, 1, 0], [S.terroir - .05, shTerroir, 1, 0], [T.soil, shSoil, 0, 1], [S.eng - .05, shChalk, 0, 1], [S.hand, shHand, 1, 1], [S.juice - .05, shJuice, 1, 0],
+  [S.how - .05, shHow, 0, 1], [S.bottle, shBottle, 0, 1], [S.wait, shWait, 1, 1], [S.cellar, shCellar, 1, 1], [S.riddle, shRiddle1, 1, 1], [T.dep, shRiddle2, 0, 1], [S.disg, shDisg, 0, 1],
+  [S.list, shList, 0, 1], [S.classic, shClassic, 0, 1], [S.transfer, shTransfer, 0, 1], [S.charmat, shAutoclave, 0, 1], [S.asti, shAsti, 0, 1], [S.ancestral, shAncestral, 0, 1], [S.gas, shGas, 0, 1],
   [S.pay - .05, shPay, 0, 0], [S.ask, shAsk, 0, 1], [S.end, shEnd, 0, 1]];
 const XF = .24, OFF = document.createElement('canvas'), OFF2 = document.createElement('canvas'); OFF.width = OFF2.width = W; OFF.height = OFF2.height = H;
 const oc = OFF.getContext('2d'), oc2 = OFF2.getContext('2d');

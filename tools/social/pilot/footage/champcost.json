@@ -1,20 +1,20 @@
 {
  "name": "champcost",
- "dur": 104.86,
+ "dur": 171.58,
  "proxies": [
   0.5,
   2.0,
   3.5,
   5.0,
-  6.2,
-  6.2,
-  18.1,
-  19.6,
-  21.0,
-  22.4,
-  86.4,
-  88.4,
-  90.8
+  6.5,
+  7.9,
+  24.15,
+  25.65,
+  26.95,
+  28.54,
+  153.18,
+  155.18,
+  157.46
  ],
  "shots": [
   {
@@ -37,7 +37,7 @@
   },
   {
    "at": 5.41,
-   "end": 7.4,
+   "end": 8.28,
    "src": "pixabay",
    "id": 276356,
    "in": 0.3,
@@ -45,8 +45,8 @@
    "note": "vineyard hills at sunset (vertical)"
   },
   {
-   "at": 17.68,
-   "end": 20.43,
+   "at": 23.69,
+   "end": 26.44,
    "src": "pixabay",
    "id": 179344,
    "in": 2.0,
@@ -55,8 +55,8 @@
    "note": "white grapes on the vine (4K, vertical crop)"
   },
   {
-   "at": 20.13,
-   "end": 23.03,
+   "at": 26.14,
+   "end": 29.04,
    "src": "mixkit",
    "id": 52415,
    "q": "1080",
@@ -65,8 +65,8 @@
    "note": "sparkling wine poured into a glass, dark (vertical)"
   },
   {
-   "at": 85.78,
-   "end": 91.35,
+   "at": 152.5,
+   "end": 158.07,
    "src": "pixabay",
    "id": 337476,
    "in": 0.0,

@@ -46,8 +46,8 @@
   "eAnc": "Pét-nat",
   "eGas": "spumanti economici",
   "cBottle": "in bottiglia",
-  "cLees": "mesi o anni sui lieviti",
-  "cBread": "pane e brioche",
+  "cLees": "mesi o anni con il lievito",
+  "cBread": "profumi di pane e brioche",
   "cFilter": "poi filtrato in autoclave",
   "cTank": "in autoclave",
   "cWeeks": "poche settimane",
@@ -59,10 +59,29 @@
   "cBig": "bolle grosse, durano poco",
   "cmpT": "Le bollicine, metodo per metodo",
   "tUnique": "un territorio unico",
-  "tChalk": "gesso · craie",
+  "tChalk": "gesso",
   "tChamp": "Champagne",
   "tEng": "Sud dell’Inghilterra",
-  "tSame": "lo stesso gesso"
+  "tSame": "lo stesso gesso",
+  "howT": "Come nascono le bollicine",
+  "hYeast": "lievito",
+  "hSugar": "zucchero",
+  "hAlc": "alcol",
+  "hCO2": "anidride carbonica",
+  "hBub": "= bollicine",
+  "listT": "I 6 metodi principali",
+  "cStop": "fermata con il freddo",
+  "cEnds": "finisce in bottiglia",
+  "cBottle2": "2ª fermentazione in bottiglia",
+  "tMarl": "marne",
+  "tLime": "calcare",
+  "tFoss": "fossili marini",
+  "tSea": "antichi fondali marini",
+  "hStill": "vino fermo, senza bolle",
+  "hGone": "il gas se ne va",
+  "hFirst": "1ª fermentazione: in vasca o in botte",
+  "hTrap": "il gas resta chiuso: bollicine",
+  "cDose": "dosaggio: vino e zucchero"
  },
  "lines": [
   {
@@ -82,137 +101,165 @@
   {
    "i": 2,
    "scene": "terroir",
-   "text": "E un territorio unico: un sottosuolo di gesso, la craie, che nel mondo del vino si ritrova quasi solo nel sud dell'Inghilterra.",
+   "text": "E un territorio unico: sotto le vigne c'è un mosaico di suoli, soprattutto gesso, marne e calcare, nati sul fondo di antichi mari e ricchi di fossili.",
    "t": 5.608,
-   "d": 7.412
+   "d": 8.953
   },
   {
    "i": 3,
-   "scene": "hand",
-   "text": "In Champagne la vendemmia si fa solo a mano, grappolo per grappolo.",
-   "t": 13.439,
-   "d": 3.886
+   "scene": "eng",
+   "text": "Lo stesso gesso passa sotto la Manica e riaffiora nel sud dell'Inghilterra.",
+   "t": 14.981,
+   "d": 4.047
   },
   {
    "i": 4,
-   "scene": "juice",
-   "text": "E da 160 chili di uva si possono spremere al massimo 102 litri di mosto.",
-   "t": 17.745,
-   "d": 4.568
+   "scene": "hand",
+   "text": "In Champagne la vendemmia si fa solo a mano, grappolo per grappolo.",
+   "t": 19.448,
+   "d": 3.886
   },
   {
    "i": 5,
-   "scene": "bottle",
-   "text": "Poi la seconda fermentazione avviene dentro ogni singola bottiglia.",
-   "t": 22.733,
-   "d": 3.605
+   "scene": "juice",
+   "text": "E da 160 chili di uva si possono spremere al massimo 102 litri di mosto.",
+   "t": 23.753,
+   "d": 4.568
   },
   {
    "i": 6,
-   "scene": "wait",
-   "text": "In cantina il vino riposa almeno quindici mesi.",
-   "t": 26.759,
-   "d": 2.809
+   "scene": "how",
+   "text": "Ma come nascono le bollicine? Il lievito mangia lo zucchero e lo trasforma in alcol e anidride carbonica.",
+   "t": 28.742,
+   "d": 6.109
   },
   {
    "i": 7,
-   "scene": "wait",
-   "text": "Un millesimato, almeno tre anni.",
-   "t": 29.767,
-   "d": 2.368
+   "scene": "how",
+   "text": "Nella prima fermentazione, in vasca o in botte, il gas se ne va: nasce un vino fermo, senza bolle.",
+   "t": 35.051,
+   "d": 6.662
   },
   {
    "i": 8,
-   "scene": "cellar",
-   "text": "Milioni di bottiglie ferme, in chilometri di gallerie scavate nel gesso.",
-   "t": 32.556,
-   "d": 4.317
+   "scene": "bottle",
+   "text": "Poi si aggiungono zucchero e lievito, e la seconda fermentazione avviene dentro ogni singola bottiglia: il gas resta chiuso e diventa bollicine.",
+   "t": 42.133,
+   "d": 8.25
   },
   {
    "i": 9,
-   "scene": "riddle",
-   "text": "Ogni bottiglia va girata e inclinata, finché il deposito scende nel collo.",
-   "t": 37.293,
-   "d": 4.481
+   "scene": "wait",
+   "text": "In cantina il vino riposa almeno quindici mesi.",
+   "t": 50.803,
+   "d": 2.809
   },
   {
    "i": 10,
-   "scene": "disg",
-   "text": "Poi si ghiaccia il collo, si toglie il deposito e si aggiunge il dosaggio.",
-   "t": 42.193,
-   "d": 3.978
+   "scene": "wait",
+   "text": "Un millesimato, fatto con l'uva di una sola annata, almeno tre anni.",
+   "t": 53.812,
+   "d": 4.324
   },
   {
    "i": 11,
-   "scene": "classic",
-   "text": "Questo è il metodo classico, lo stesso di Franciacorta, Trento e Cava: profumi di pane e brioche.",
-   "t": 46.592,
-   "d": 6.125
+   "scene": "cellar",
+   "text": "Milioni di bottiglie aspettano in chilometri di gallerie scavate nel gesso.",
+   "t": 58.556,
+   "d": 4.009
   },
   {
    "i": 12,
-   "scene": "transfer",
-   "text": "Con il metodo trasferimento si rifermenta in bottiglia, ma poi il vino si filtra in autoclave.",
-   "t": 53.136,
-   "d": 5.004
+   "scene": "riddle",
+   "text": "Ogni bottiglia va girata e inclinata, finché il deposito di lievito scende nel collo.",
+   "t": 62.984,
+   "d": 4.965
   },
   {
    "i": 13,
-   "scene": "charmat",
-   "text": "Con il metodo Martinotti, o Charmat, la seconda fermentazione avviene in autoclave, in poche settimane: così nasce gran parte del Prosecco.",
-   "t": 58.561,
-   "d": 8.228
+   "scene": "disg",
+   "text": "Poi si ghiaccia il collo, si toglie il deposito e si aggiunge il dosaggio: un goccio di vino e zucchero.",
+   "t": 68.37,
+   "d": 5.67
   },
   {
    "i": 14,
-   "scene": "asti",
-   "text": "Il metodo Asti fa una sola fermentazione in autoclave, fermata presto: il vino resta dolce e poco alcolico.",
-   "t": 67.209,
-   "d": 6.72
+   "scene": "list",
+   "text": "Ma questo è solo uno dei modi per fare le bollicine. I metodi principali sono sei: classico, trasferimento, Martinotti, Asti, ancestrale e gassificazione.",
+   "t": 74.46,
+   "d": 10.944
   },
   {
    "i": 15,
-   "scene": "ancestral",
-   "text": "Nel metodo ancestrale la fermentazione si conclude in bottiglia: spesso il lievito resta nel vino.",
-   "t": 74.349,
-   "d": 5.493
+   "scene": "classic",
+   "text": "Uno: il metodo classico, quello appena visto. Il lievito resta nel vino per mesi o anni, si scompone e gli regala profumi di pane e brioche. Così nascono Champagne, Franciacorta, Trento e Cava.",
+   "t": 85.823,
+   "d": 13.022
   },
   {
    "i": 16,
-   "scene": "gas",
-   "text": "E le bollicine più economiche? Anidride carbonica aggiunta, come in una bibita.",
-   "t": 80.262,
-   "d": 5.18
+   "scene": "transfer",
+   "text": "Due: il metodo trasferimento. La seconda fermentazione è in bottiglia, poi il vino passa in una vasca sotto pressione, l'autoclave, e si filtra tutto insieme.",
+   "t": 99.265,
+   "d": 10.169
   },
   {
    "i": 17,
-   "scene": "pay",
-   "text": "Ecco cosa paghi in un calice di Champagne: un territorio unico e anni di attesa.",
-   "t": 85.862,
-   "d": 4.58
+   "scene": "charmat",
+   "text": "Tre: il metodo Martinotti, o Charmat. La seconda fermentazione avviene in autoclave, in poche settimane: il vino resta fresco e fruttato, come gran parte del Prosecco.",
+   "t": 109.854,
+   "d": 10.823
   },
   {
    "i": 18,
-   "scene": "ask",
-   "text": "Lo sapevi?",
-   "t": 91.142,
-   "d": 0.902
+   "scene": "asti",
+   "text": "Quattro: il metodo Asti. Una sola fermentazione in autoclave, fermata presto con il freddo: resta zucchero, quindi il vino è dolce e poco alcolico.",
+   "t": 121.098,
+   "d": 9.845
   },
   {
    "i": 19,
-   "scene": "ask",
-   "text": "Mandalo all’amico che dice che lo Champagne è solo marketing.",
-   "t": 92.244,
-   "d": 3.362
+   "scene": "ancestral",
+   "text": "Cinque: il metodo ancestrale. Si imbottiglia prima che la fermentazione finisca: il vino spesso resta torbido, perché il lievito rimane dentro.",
+   "t": 131.363,
+   "d": 8.902
   },
   {
    "i": 20,
+   "scene": "gas",
+   "text": "Sei: la gassificazione. Nessuna seconda fermentazione: si aggiunge anidride carbonica, come in una bibita. Costa poco, ma le bolle sono grosse e svaniscono presto.",
+   "t": 140.685,
+   "d": 11.477
+  },
+  {
+   "i": 21,
+   "scene": "pay",
+   "text": "Ecco cosa paghi in un calice di Champagne: un territorio unico e anni di attesa.",
+   "t": 152.582,
+   "d": 4.58
+  },
+  {
+   "i": 22,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 157.862,
+   "d": 0.902
+  },
+  {
+   "i": 23,
+   "scene": "ask",
+   "text": "Mandalo all’amico che dice che lo Champagne è solo marketing.",
+   "t": 158.964,
+   "d": 3.362
+  },
+  {
+   "i": 24,
    "scene": "end",
    "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
-   "t": 96.506,
+   "t": 163.226,
    "d": 5.154
   }
  ],
- "dur": 104.86,
- "voiceEnd": 101.66
+ "dur": 171.58,
+ "voiceEnd": 168.38
 }
