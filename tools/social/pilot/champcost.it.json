@@ -112,8 +112,8 @@
   },
   {
    "scene": "charmat",
-   "text": "Con il metodo Martinotti, o Charmat, si rifermenta in autoclave in poche settimane: così nasce gran parte del Prosecco.",
-   "say": "Con il metodo Martinotti, o <lang xml:lang=\"fr-FR\">Charmat</lang>, si rifermenta in autoclave in poche settimane: così nasce gran parte del Prosecco."
+   "text": "Con il metodo Martinotti, o Charmat, la seconda fermentazione avviene in autoclave, in poche settimane: così nasce gran parte del Prosecco.",
+   "say": "Con il metodo Martinotti, o <lang xml:lang=\"fr-FR\">Charmat</lang>, la seconda fermentazione avviene in autoclave, in poche settimane: così nasce gran parte del Prosecco."
   },
   {
    "scene": "asti",
@@ -121,7 +121,7 @@
   },
   {
    "scene": "ancestral",
-   "text": "Con il metodo ancestrale il vino finisce di fermentare in bottiglia, spesso con i lieviti dentro."
+   "text": "Con il metodo ancestrale la fermentazione finisce in bottiglia, e spesso i lieviti restano nel vino."
   },
   {
    "scene": "gas",
