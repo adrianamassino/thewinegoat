@@ -9,7 +9,8 @@
   6.2,
   7.0,
   10.5,
-  12.5,
+  11.8,
+  13.0,
   14.5,
   45.0,
   46.5,
@@ -45,12 +46,23 @@
   },
   {
    "at": 9.85,
-   "end": 15.0,
+   "end": 12.6,
+   "src": "pixabay",
+   "id": 179344,
+   "in": 2.0,
+   "fx": 0.32,
+   "fy": 0.5,
+   "note": "white grapes on the vine (4K, vertical crop)"
+  },
+  {
+   "at": 12.3,
+   "end": 15.2,
    "src": "mixkit",
-   "id": 22744,
-   "q": "2160",
-   "in": 9.0,
-   "note": "grapes dripping into a glass (4K vertical)"
+   "id": 52415,
+   "q": "1080",
+   "in": 4.5,
+   "fade": 0.3,
+   "note": "sparkling wine poured into a glass, dark (vertical)"
   },
   {
    "at": 44.4,

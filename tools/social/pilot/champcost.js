@@ -1,17 +1,17 @@
-/* Reel "why does Champagne cost so much?" — v3 after the owner's second review (Dec 2026): "many more pictures, much
-   less text, and show the big autoclave for Prosecco".
-   Look: real photos of each step (Unsplash, warm champagne grade, slow Ken Burns) cut with drawn scenes on champagne
-   paper. Instead of the written receipt, every step leaves a round picture badge in a row at the top; at the end all the
-   badges drop into the glass. Text on screen: only the opening question, the spoken captions and a few big numbers.
-   Photos: tools/social/assets/photos (credits.json). Shared low-level drawing (bottle, bubbles, yeast, ring, text) comes
-   from champagne.js. */
+/* Reel "why does Champagne cost so much?" — v4 after the owner's third review (Dec 2026): "the photos are blurry and
+   low quality, and placed in a banal way: make something of high quality".
+   Look: real footage where good free footage exists (pour, champagne tower, vineyard hills, grapes dripping into a glass,
+   a flute) — cut in GitHub Actions by footage.py and shown under the drawings — and, for the cellar steps that have no
+   free footage, full-resolution photos framed in a gold arch over their own blurred light. Drawn scenes (bottle, riddling,
+   disgorging, the big Prosecco autoclave) stay on champagne paper. Every step leaves a round picture badge at the top;
+   at the end they all drop into the glass. Text on screen: the opening question, the spoken captions, a few numbers. */
 'use strict';
 const CO = ['hook', 'hand', 'juice', 'bottle', 'wait', 'cellar', 'riddle', 'disg', 'pros', 'pay', 'ask', 'end'];
 const CE = {}; CO.forEach((s, i) => { CE[s] = i + 1 < CO.length ? S[CO[i + 1]] : TL.dur; });
 const LN = (scene, n = 0) => TL.lines.filter((l) => l.scene === scene)[n];
 const LI = (scene, n = 0) => TL.lines.indexOf(LN(scene, n));
 const K = { paper: '#f6ecd4', paper2: '#ead7aa', edge: '#c9a463', ink: '#33240f', bronze: '#7a5320', gold: '#b8862b', goldL: '#e9c979', foam: '#fffaf0', green: '#2f5a3f' };
-const PH = ['pour-flutes-tray', 'harvest-secateurs', 'harvest-hand-bunch', 'cellar-chalk-tunnel', 'cellar-dusty-tour', 'cellar-racks-ay', 'bottles-shelf', 'tank-steel-1'];
+const PH = ['harvest-secateurs-hd', 'cellar-chalk-tunnel-hd', 'cellar-dusty-tour-hd', 'cellar-racks-ay-hd', 'bottles-shelf-hd', 'tank-steel-1-hd'];
 
 window.ready = (async (prev) => { await prev;
   const load = (k, src) => new Promise((ok, no) => { const i = new Image(); i.onload = () => { IMG[k] = i; ok(); }; i.onerror = () => no(new Error(src)); i.src = src; });
@@ -26,7 +26,7 @@ function wordT(li, word, frac) { const l = TL.lines[li]; if (!l) return 0; const
   const wt = words.map((w) => w.length + (/[,:.?]$/.test(w) ? 3 : 0) + 1.5), tot = wt.reduce((a, b) => a + b, 0);
   return l.t + wt.slice(0, i).reduce((a, b) => a + b, 0) / tot * l.d; }
 const T = {
-  hand2: wordT(LI('hand'), 'grappolo', .66) - .3,
+  hand1: S.hand + 1.45,
   kg: wordT(LI('juice'), '160', .07), press: wordT(LI('juice'), 'spremere', .45), litres: wordT(LI('juice'), '102', .71),
   each: wordT(LI('bottle'), 'ogni', .56) - .1,
   m15: wordT(LI('wait'), 'quindici', .72), vint: LN('wait', 1).t, y3: wordT(LI('wait', 1), 'anni', .82),
@@ -37,19 +37,29 @@ const T = {
   years: wordT(LI('pay'), 'anni', .72),
 };
 
-/* ---------- photos: cover the frame, slow zoom/pan, warm champagne grade ---------- */
-function photo(name, u, o = {}) { const im = IMG['p:' + name];
-  const s = lerp(o.s0 || 1.04, o.s1 || 1.16, u), fx = lerp(o.x0 ?? .5, o.x1 ?? o.x0 ?? .5, u), fy = lerp(o.y0 ?? .5, o.y1 ?? o.y0 ?? .5, u);
-  const sc = Math.max(W / im.width, H / im.height) * s, w = im.width * sc, h = im.height * sc;
-  c.drawImage(im, Math.min(0, Math.max(W - w, W / 2 - fx * w)), Math.min(0, Math.max(H - h, H / 2 - fy * h)), w, h);
-  c.save();
-  if (o.desat) { c.globalCompositeOperation = 'saturation'; c.fillStyle = `rgba(128,128,128,${o.desat})`; c.fillRect(0, 0, W, H); }
-  c.globalCompositeOperation = 'soft-light'; c.fillStyle = `rgba(233,201,121,${o.warm ?? .45})`; c.fillRect(0, 0, W, H);
-  c.globalCompositeOperation = 'source-over';
-  const v = c.createRadialGradient(540, 860, 280, 540, 960, 1250); v.addColorStop(0, 'rgba(25,14,4,0)'); v.addColorStop(1, `rgba(25,14,4,${o.vig ?? .55})`); c.fillStyle = v; c.fillRect(0, 0, W, H);
-  const b = c.createLinearGradient(0, 1250, 0, H); b.addColorStop(0, 'rgba(25,14,4,0)'); b.addColorStop(1, 'rgba(25,14,4,.6)'); c.fillStyle = b; c.fillRect(0, 1250, W, H - 1250);
-  const tp = c.createLinearGradient(0, 0, 0, 440); tp.addColorStop(0, 'rgba(25,14,4,.5)'); tp.addColorStop(1, 'rgba(25,14,4,0)'); c.fillStyle = tp; c.fillRect(0, 0, W, 440);
-  c.restore(); }
+/* ---------- photos: framed in a gold arch over their own blurred, dimmed light ---------- */
+const ARCH = { x: 100, y: 430, w: 880, h: 1010 };
+function archPath(g = 0) { const { x, y, w, h } = ARCH; c.beginPath(); c.moveTo(x + g, y + h - g); c.lineTo(x + g, y + w / 2); c.arc(x + w / 2, y + w / 2, w / 2 - g, Math.PI, 0); c.lineTo(x + w - g, y + h - g); c.closePath(); }
+function coverAt(im, x, y, w, h, s, fx, fy) { const sc = Math.max(w / im.width, h / im.height) * s, dw = im.width * sc, dh = im.height * sc;
+  c.drawImage(im, x + Math.min(0, Math.max(w - dw, w / 2 - fx * dw)), y + Math.min(0, Math.max(h - dh, h / 2 - fy * dh)), dw, dh); }
+function inArch(t, ph) {   // ph: [[photo, from, to, {s0, s1, x0, y0, x1, y1, desat}], ...] shown one after the other, dissolving
+  let i = 0; ph.forEach((p, j) => { if (t >= p[1]) i = j; });
+  const k = i ? seg(t, ph[i][1], ph[i][1] + .45) : 1;
+  const at = (p) => { const [n, a, b, q = {}] = p, u = seg(t, a, b);
+    return { im: IMG['p:' + n], s: lerp(q.s0 || 1.0, q.s1 || 1.08, u), fx: lerp(q.x0 ?? .5, q.x1 ?? q.x0 ?? .5, u), fy: lerp(q.y0 ?? .5, q.y1 ?? q.y0 ?? .5, u), desat: q.desat || 0 }; };
+  const layers = i && k < 1 ? [[at(ph[i - 1]), 1], [at(ph[i]), k]] : [[at(ph[i]), 1]];
+  for (const [p, a] of layers) { c.save(); c.globalAlpha = a; c.filter = 'blur(36px) brightness(.48) saturate(1.2)'; coverAt(p.im, -80, -80, W + 160, H + 160, 1.1 + (p.s - 1) * .6, 1 - p.fx, p.fy); c.restore(); }
+  c.save(); c.fillStyle = 'rgba(40,24,6,.22)'; c.fillRect(0, 0, W, H); c.restore();
+  c.save(); c.shadowColor = 'rgba(0,0,0,.6)'; c.shadowBlur = 70; c.shadowOffsetY = 26; archPath(); c.fillStyle = '#1a1006'; c.fill(); c.restore();
+  c.save(); archPath(); c.clip();
+  for (const [p, a] of layers) { c.save(); c.globalAlpha = a; coverAt(p.im, ARCH.x, ARCH.y, ARCH.w, ARCH.h, p.s, p.fx, p.fy);
+    if (p.desat) { c.globalCompositeOperation = 'saturation'; c.fillStyle = `rgba(128,128,128,${p.desat})`; c.fillRect(ARCH.x, ARCH.y, ARCH.w, ARCH.h); } c.restore(); }
+  c.globalCompositeOperation = 'soft-light'; c.fillStyle = 'rgba(233,201,121,.22)'; c.fillRect(ARCH.x, ARCH.y, ARCH.w, ARCH.h); c.globalCompositeOperation = 'source-over';
+  const ig = c.createLinearGradient(0, ARCH.y + ARCH.h - 300, 0, ARCH.y + ARCH.h); ig.addColorStop(0, 'rgba(20,12,4,0)'); ig.addColorStop(1, 'rgba(20,12,4,.3)'); c.fillStyle = ig; c.fillRect(ARCH.x, ARCH.y, ARCH.w, ARCH.h);
+  c.restore();
+  c.save(); archPath(); c.strokeStyle = 'rgba(233,201,121,.95)'; c.lineWidth = 3; c.stroke(); archPath(-16); c.strokeStyle = 'rgba(233,201,121,.45)'; c.lineWidth = 1.5; c.stroke(); c.restore(); }
+function topShade(a) { const g = c.createLinearGradient(0, 0, 0, 760); g.addColorStop(0, `rgba(15,8,2,${a})`); g.addColorStop(1, 'rgba(15,8,2,0)'); c.fillStyle = g; c.fillRect(0, 0, W, 760); }
+function bottomShade(a) { const g = c.createLinearGradient(0, 1250, 0, H); g.addColorStop(0, 'rgba(15,8,2,0)'); g.addColorStop(1, `rgba(15,8,2,${a})`); c.fillStyle = g; c.fillRect(0, 1250, W, H - 1250); }
 
 /* ---------- look ---------- */
 function bgChamp(t, warm = 0) {
@@ -78,7 +88,7 @@ function capsLight(t, dark) {   // the spoken words, a few at a time; the curren
   let act = 0; st.forEach((s, i) => { if (t >= s) act = i; });
   const ch = chunks.find((g) => g.includes(act)), k = pop(t, st[ch[0]], .22);
   c.save(); c.translate(540, 1560); const sc = .92 + .08 * Math.min(k, 1.05); c.scale(sc, sc);
-  let size = 84; c.font = `800 ${size}px "DM Sans"`; const up = ch.map((i) => words[i].toUpperCase()); let ws = up.map((w) => c.measureText(w).width); const sp = 26; let tw = ws.reduce((a, b) => a + b, 0) + sp * (ch.length - 1);
+  let size = 80; c.font = `800 ${size}px "DM Sans"`; const up = ch.map((i) => words[i]); let ws = up.map((w) => c.measureText(w).width); const sp = 26; let tw = ws.reduce((a, b) => a + b, 0) + sp * (ch.length - 1);
   if (tw > 980) { size *= 980 / tw; c.font = `800 ${size}px "DM Sans"`; ws = up.map((w) => c.measureText(w).width); tw = ws.reduce((a, b) => a + b, 0) + sp * (ch.length - 1); }
   if (dark) { c.shadowColor = 'rgba(15,8,2,.9)'; c.shadowBlur = 24; c.shadowOffsetY = 4; } else { c.shadowColor = 'rgba(255,250,235,.95)'; c.shadowBlur = 22; }
   const now = dark ? '#f3d488' : K.gold, past = dark ? K.foam : K.ink, next = dark ? 'rgba(255,250,240,.5)' : 'rgba(51,36,15,.35)';
@@ -156,34 +166,40 @@ function jug(x, y, k, fill, t) { if (k <= 0) return; c.save(); c.translate(x, y)
 /* ---------- the row of picture badges: one per step that adds to the price ---------- */
 const BT = [CE.hand - .55, T.litres + .55, CE.bottle - .45, CE.wait - .55, CE.cellar - .55, CE.riddle - .55, CE.disg - .45];
 const BX = (i) => 540 + (i - 3) * 122, BY = 330;
-function badgeIcon(i, x, y, k, a = 1) { if (k <= 0 || a <= 0) return; c.save(); c.globalAlpha = a; c.translate(x, y); c.scale(k, k);
-  c.shadowColor = 'rgba(30,18,4,.42)'; c.shadowBlur = 16; c.shadowOffsetY = 5; c.fillStyle = K.foam; c.beginPath(); c.arc(0, 0, 46, 0, 7); c.fill(); c.shadowColor = 'transparent';
-  c.strokeStyle = K.gold; c.lineWidth = 5; c.beginPath(); c.arc(0, 0, 39, 0, 7); c.stroke(); c.scale(.82, .82); icon(i); c.restore(); }
-function badgeRow(t) { if (t >= S.pay) return; const vis = 1 - seg(t, S.pros - .05, S.pros + .25); if (vis <= 0) return;
-  BT.forEach((bt, i) => { const k = pop(t, bt, .4); if (k > 0) { badgeIcon(i, BX(i), BY, k, vis); sparkle(BX(i), BY, seg(t, bt, bt + .55)); } }); }
-
+function badgeIcon(i, x, y, k, a = 1, dark = false) { if (k <= 0 || a <= 0) return; c.save(); c.globalAlpha = a; c.translate(x, y); c.scale(k, k);
+  c.shadowColor = 'rgba(20,12,4,.45)'; c.shadowBlur = 16; c.shadowOffsetY = 5; c.fillStyle = dark ? 'rgba(26,15,4,.66)' : K.foam; c.beginPath(); c.arc(0, 0, 44, 0, 7); c.fill(); c.shadowColor = 'transparent';
+  c.strokeStyle = dark ? K.goldL : K.gold; c.lineWidth = dark ? 3 : 5; c.beginPath(); c.arc(0, 0, 38, 0, 7); c.stroke(); c.scale(.8, .8); icon(i, dark ? K.goldL : K.bronze); c.restore(); }
+function badgeRow(t, dark) { if (t >= S.pay) return; const vis = 1 - seg(t, S.pros - .05, S.pros + .25); if (vis <= 0) return;
+  BT.forEach((bt, i) => { const k = pop(t, bt, .4); if (k > 0) { badgeIcon(i, BX(i), BY, k, vis, dark); sparkle(BX(i), BY, seg(t, bt, bt + .55), 9, 40, dark ? '#f3d488' : '#d9a93a'); } }); }
 /* ---------- shots: each draws a full frame; consecutive shots cross-dissolve ---------- */
-function shHook(t) { const l2 = LN('hook', 1).t;
-  photo('pour-flutes-tray', seg(t, 0, S.hand), { s0: 1.0, s1: 1.14, x0: .47, x1: .45, y0: .46, y1: .4, warm: .4 });
+function hourglassLine(x, y, s, k) {   // the same hourglass, drawn as fine gold lines over footage
+  c.save(); c.translate(x, y); c.scale(s, s); const w = 70, h = 92, gold = '#f3d488';
+  const glass = () => { c.beginPath(); c.moveTo(-w, -h); c.lineTo(w, -h); c.bezierCurveTo(w, -h * .3, 14, -16, 12, 0); c.bezierCurveTo(14, 16, w, h * .3, w, h); c.lineTo(-w, h);
+    c.bezierCurveTo(-w, h * .3, -14, 16, -12, 0); c.bezierCurveTo(-14, -16, -w, -h * .3, -w, -h); c.closePath(); };
+  c.save(); glass(); c.clip(); c.fillStyle = 'rgba(243,212,136,.85)';
+  const topH = (1 - k) * (h - 10); if (topH > 1) c.fillRect(-w, -topH, 2 * w, topH);
+  const bh = k * (h - 12); c.beginPath(); c.moveTo(-w, h); c.lineTo(-w, h - bh * .5); c.quadraticCurveTo(0, h - bh * 1.5, w, h - bh * .5); c.lineTo(w, h); c.closePath(); c.fill();
+  if (k > 0 && k < 1) for (let i = 0; i < 9; i++) { const yy = ((NOW * 3 + i / 9) % 1) * (h - bh * .9); c.beginPath(); c.arc((rnd(i) - .5) * 4, yy, 2.2, 0, 7); c.fill(); }
+  c.restore();
+  c.shadowColor = 'rgba(243,212,136,.8)'; c.shadowBlur = 18; glass(); c.strokeStyle = gold; c.lineWidth = 3.5; c.lineJoin = 'round'; c.stroke();
+  c.beginPath(); c.moveTo(-w - 18, -h - 12); c.lineTo(w + 18, -h - 12); c.moveTo(-w - 18, h + 12); c.lineTo(w + 18, h + 12); c.lineWidth = 5; c.lineCap = 'round'; c.stroke();
+  for (const sd of [-1, 1]) { c.beginPath(); c.moveTo(sd * (w + 8), -h - 12); c.lineTo(sd * (w + 8), h + 12); c.lineWidth = 3; c.stroke(); }
+  c.restore(); }
+function shHook(t) { const l2 = LN('hook', 1).t;   // footage: champagne poured into a crystal glass
+  topShade(.6); bottomShade(.35);
   const qa = 1 - seg(t, l2 - .3, l2 - .05);
-  if (qa > 0) { c.save(); c.shadowColor = 'rgba(20,10,2,.9)'; c.shadowBlur = 36; titleTxt(TX.q1, 400, 96, K.foam, qa * pop(t, .3, .4)); titleTxt(TX.q2, 515, 106, '#f3d488', qa * pop(t, .7, .4)); c.restore(); }
-  const hk = pop(t, l2 + .05, .45); if (hk > 0) {   // "you pay for time": an hourglass
-    c.save(); c.fillStyle = `rgba(20,12,4,${.4 * Math.min(1, hk)})`; c.fillRect(0, 0, W, H); c.restore();
-    c.save(); c.translate(540, 840); c.scale(hk, hk); disc(0, 0, 260); hourglass(0, 0, 1.75, seg(t, l2 + .3, S.hand + .6)); c.restore(); }
-}
-function shHand1(t) { photo('harvest-secateurs', seg(t, S.hand, T.hand2 + .3), { s0: 1.05, s1: 1.17, x0: .42, y0: .42, x1: .46, y1: .37 }); }
-function shHand2(t) { photo('harvest-hand-bunch', seg(t, T.hand2, S.juice + .3), { s0: 1.16, s1: 1.03, x0: .56, y0: .33, x1: .53, y1: .36 }); }
-function shJuice(t) { bgChamp(t, 0); const a = S.juice, press = seg(t, T.press - .2, T.litres + .3), fill = io(seg(t, T.press, T.litres + .25));
-  // bunches drop into the press, the goat squeezes, the must fills the jug up to the limit line
-  for (let i = 0; i < 6; i++) { const d = seg(t, a + .1 + i * .2, a + .6 + i * .2); if (d <= 0 || d >= 1) continue; bunch(310 + (i % 3 - 1) * 46, lerp(420, 1030, d * d), .52, i % 2 ? 'w' : 'b', (rnd(i) - .5) * 1.2 + d * 2); }
-  const sq = press > 0 && press < 1 ? Math.abs(Math.sin(press * 22)) : 0;
-  c.save(); c.translate(300, 1300); c.scale(1 + sq * .03, 1 - sq * .05); c.translate(-300, -1300); img(IMG.gPress, 300, 1040, 480, pop(t, a + .05, .5)); c.restore();
-  bigNum(TX.kgN, 300, 640, pop(t, T.kg, .45), K.ink);
-  const jk = pop(t, a + .5, .5);
-  if (press > 0 && fill < 1) for (let i = 0; i < 4; i++) { const ph = (t * 1.6 + i / 4) % 1, yy = lerp(700, 1270 - 304 * fill, ph); c.fillStyle = '#e2c25c'; c.beginPath(); c.arc(790 + (i - 1.5) * 18, yy, 11, 0, 7); c.fill(); }
-  jug(790, 1110, jk, fill, t);
-  bigNum(TX.lN, 790, 640, pop(t, T.litres, .45), K.gold);
-}
+  if (qa > 0) { c.save(); c.shadowColor = 'rgba(15,8,2,.9)'; c.shadowBlur = 40; titleTxt(TX.q1, 420, 98, K.foam, qa * pop(t, .3, .4)); titleTxt(TX.q2, 535, 108, '#f3d488', qa * pop(t, .7, .4)); c.restore(); } }
+function shTower(t) { const l2 = LN('hook', 1).t;   // footage: a champagne tower; "you pay for time": a fine gold hourglass
+  topShade(.45); bottomShade(.5);
+  const k = pop(t, l2 + .15, .5); if (k > 0) { c.save(); c.globalAlpha = Math.min(1, k); hourglassLine(540, 560, 1.25 * Math.min(k, 1.04), seg(t, l2 + .3, S.hand + .4)); c.restore(); } }
+function shHills(t) { topShade(.4); bottomShade(.55); }   // footage: vineyard hills at sunset
+function shHand(t) { inArch(t, [['harvest-secateurs-hd', T.hand1, S.juice + .3, { s0: 1.02, s1: 1.12, x0: .42, y0: .42, x1: .45, y1: .38 }]]); }
+function shJuice(t) {   // footage: white grapes on the vine (160 kg), then sparkling wine poured into a glass (at most 102 litres)
+  topShade(.45); bottomShade(.45);
+  const sw = io(seg(t, T.litres - .25, T.litres + .25)), k1 = pop(t, T.kg, .45) * (1 - sw), k2 = pop(t, T.litres, .45);
+  const num = (s, x, k, col, size) => { if (k <= 0) return; c.save(); c.globalAlpha = Math.min(1, k); c.shadowColor = 'rgba(15,8,2,.85)'; c.shadowBlur = 34; c.translate(x, 470); c.scale(Math.min(k, 1.06), Math.min(k, 1.06)); fitTxt(s, 0, 0, size, 900, { serif: true, w: 800, col }); c.restore(); };
+  num(TX.kgN, 540 - sw * 260, k1, K.foam, 150); num(TX.lN, 540 + (1 - Math.min(1, k2)) * 260, k2, '#f3d488', 170); }
+
 const GX = (q) => 540 + (q - 2) * 190, GY = (r) => 720 + r * 280;
 function shBottle(t) { bgChamp(t, 0); const a = S.bottle, e = T.each, g = io(seg(t, e, e + .7)), capT = a + 1.25;
   // one bottle: sugar and yeast go in, the crown cap closes it, the bubbles are born inside ... and so in every single bottle
@@ -194,18 +210,18 @@ function shBottle(t) { bgChamp(t, 0); const a = S.bottle, e = T.each, g = io(seg
     CUBES.forEach((q, j) => { const d = out(seg(t, a + .1 + j * .12, a + .6 + j * .12)); sugar(q[0], lerp(-1300, q[1] - 40, d), .85 * (1 - seg(t, a + 1.7, e)), t + j); });
     fizz(t, 30, seg(t, a + 1.4, a + 2.3), 3); } });
 }
-function shWait(t) { photo('cellar-chalk-tunnel', seg(t, S.wait, S.cellar + .3), { s0: 1.02, s1: 1.2, x0: .5, y0: .56, y1: .5 });
+function shWait(t) { inArch(t, [['cellar-chalk-tunnel-hd', S.wait, S.cellar + .3, { s0: 1.0, s1: 1.12, x0: .5, y0: .58, y1: .5 }]]);
   const months = Math.round(lerp(lerp(0, 15, out(seg(t, S.wait + .3, T.m15 + .3))), 36, io(seg(t, T.vint + .1, T.y3 - .1)))), yrs = seg(t, T.y3, T.y3 + .3);
-  const k = pop(t, S.wait + .15, .45); if (k <= 0) return;
-  c.save(); c.translate(540, 820); c.scale(k, k); disc(0, 0, 250);
-  c.lineWidth = 24; c.lineCap = 'round'; c.strokeStyle = 'rgba(184,134,43,.18)'; c.beginPath(); c.arc(0, 0, 186, 0, 7); c.stroke();
-  c.strokeStyle = K.gold; c.beginPath(); c.arc(0, 0, 186, -Math.PI / 2, -Math.PI / 2 + months / 36 * Math.PI * 2); c.stroke();
-  if (yrs < 1) { c.save(); c.globalAlpha = 1 - yrs; txt(String(months), 0, -18, 156, { serif: true, w: 800, col: K.ink }); txt(TX.months, 0, 84, 46, { w: 700, col: K.bronze }); c.restore(); }
-  if (yrs > 0) { c.save(); c.globalAlpha = Math.min(1, yrs * 1.5); const s = back(yrs); c.scale(s, s); txt('3', 0, -20, 180, { serif: true, w: 800, col: K.gold }); txt(TX.years, 0, 88, 50, { w: 700, col: K.bronze }); c.restore(); }
+  const k = pop(t, S.wait + .3, .45); if (k <= 0) return;
+  c.save(); c.translate(540, ARCH.y + ARCH.h - 210); c.scale(k * .72, k * .72); disc(0, 0, 230);
+  c.lineWidth = 22; c.lineCap = 'round'; c.strokeStyle = 'rgba(184,134,43,.18)'; c.beginPath(); c.arc(0, 0, 172, 0, 7); c.stroke();
+  c.strokeStyle = K.gold; c.beginPath(); c.arc(0, 0, 172, -Math.PI / 2, -Math.PI / 2 + months / 36 * Math.PI * 2); c.stroke();
+  if (yrs < 1) { c.save(); c.globalAlpha = 1 - yrs; txt(String(months), 0, -18, 150, { serif: true, w: 800, col: K.ink }); txt(TX.months, 0, 80, 44, { w: 700, col: K.bronze }); c.restore(); }
+  if (yrs > 0) { c.save(); c.globalAlpha = Math.min(1, yrs * 1.5); const s = back(yrs); c.scale(s, s); txt('3', 0, -20, 172, { serif: true, w: 800, col: K.gold }); txt(TX.years, 0, 84, 48, { w: 700, col: K.bronze }); c.restore(); }
   c.restore(); }
-function shCellar1(t) { photo('cellar-dusty-tour', seg(t, S.cellar, T.gal + .3), { s0: 1.36, s1: 1.48, x0: .2, x1: .24, y0: .52, y1: .48, desat: .75, warm: .5 }); }
-function shCellar2(t) { photo('cellar-racks-ay', seg(t, T.gal, S.riddle + .3), { s0: 1.0, s1: 1.24, x0: .36, y0: .44, x1: .33, y1: .42 }); }
-function shRiddle1(t) { photo('bottles-shelf', seg(t, S.riddle, T.dep + .3), { s0: 1.1, s1: 1.24, x0: .44, y0: .62, x1: .52, y1: .5 }); }
+function shCellar(t) { inArch(t, [['cellar-dusty-tour-hd', S.cellar, T.gal + .45, { s0: 1.5, s1: 1.58, x0: .12, x1: .16, y0: .52, y1: .48, desat: .72 }],
+  ['cellar-racks-ay-hd', T.gal, S.riddle + .3, { s0: 1.0, s1: 1.16, x0: .36, y0: .46, x1: .34, y1: .43 }]]); }
+function shRiddle1(t) { inArch(t, [['bottles-shelf-hd', S.riddle, T.dep + .3, { s0: 1.06, s1: 1.16, x0: .44, y0: .6, x1: .52, y1: .5 }]]); }
 function shRiddle2(t) { bgChamp(t, .25); const a = T.dep + .15, n = 4, st = Math.max(.45, (CE.riddle - a - .35) / n);
   // a turn and a bit more tilt every day, until the bottle stands on its head and the deposit rests on the cap
   const step = Math.max(0, Math.min(n, Math.floor((t - a) / st))), sub = t < a ? 0 : step >= n ? 0 : io(seg(t - a - step * st, 0, .3)), p = Math.min(1, (step + sub) / n);
@@ -249,7 +265,7 @@ function shDisg(t) { bgChamp(t, 0); const a = S.disg, up = io(seg(t, T.plug - .5
     pitcher(650, top - 150, -.62 * out(seg(dr, 0, .3)), 1.2 * pop(t, T.dose, .3));
     const dy = lerp(top - 165, top + 40, seg(dr, .3, .8) ** 2); if (dr > .3 && dr < .82) { c.fillStyle = '#e2b84a'; c.beginPath(); c.arc(542, dy, 15, 0, 7); c.fill(); c.beginPath(); c.moveTo(542 - 15, dy); c.quadraticCurveTo(542, dy - 40, 542 + 15, dy); c.fill(); } }
 }
-function shTank(t) { photo('tank-steel-1', seg(t, S.pros, T.auto + .3), { s0: 1.3, s1: 1.22, x0: .5, y0: .78, x1: .44, y1: .2, warm: .3 }); }
+function shTank(t) { inArch(t, [['tank-steel-1-hd', S.pros, T.auto + .3, { s0: 1.3, s1: 1.22, x0: .5, y0: .78, x1: .45, y1: .22 }]]); }
 function autoclave(t, press) {   // world coordinates: tank from x 300 to 900, dome top ~ y 250, floor at y 1430
   const X = 600, L = 300, R = 900, top = 380, bot = 1230, floor = 1430, rx = (R - L) / 2;
   c.fillStyle = 'rgba(80,55,20,.2)'; c.beginPath(); c.ellipse(X, floor + 4, 430, 34, 0, 0, 7); c.fill();
@@ -298,16 +314,13 @@ function shAutoclave(t) { bgChamp(t, 0); const a = T.auto, z = io(seg(t, a, T.bi
   const wk = seg(t, T.weeks, CE.pros - .25); calendarWeeks(930, 330, pop(t, T.weeks - .1, .4), wk);
   const hg = pop(t, T.weeks + .5, .4); if (hg > 0) { c.save(); c.translate(170, 1250); c.scale(hg, hg); disc(0, 0, 80); hourglass(0, 0, .52, .08 + seg(t, T.weeks, CE.pros + 4) * .2); c.restore(); }
 }
-function shPay(t) { bgChamp(t, .2); const a = S.pay, s0 = (i) => a + .2 + i * .26, arr = (i) => s0(i) + .5;
-  // every badge drops into the glass and fills it a little more; at "years of waiting" the glass shines
-  const fill = BT.reduce((acc, _, i) => acc + out(seg(t, arr(i), arr(i) + .4)), 0) / BT.length * .9;
-  const glow = seg(t, T.years - .1, T.years + .5); if (glow > 0) { const gg = c.createRadialGradient(540, 900, 40, 540, 900, 560); gg.addColorStop(0, `rgba(255,220,130,${.55 * glow})`); gg.addColorStop(1, 'rgba(255,220,130,0)'); c.fillStyle = gg; c.fillRect(0, 300, W, 1200); }
-  flute(540, 1070, 1.15, fill, t);
-  BT.forEach((_, i) => { const f = seg(t, s0(i), arr(i)); if (f >= 1) { sparkle(540, 580, seg(t, arr(i), arr(i) + .5), 8, 30); return; }
-    const x = lerp(BX(i), 540, io(f)), y = lerp(BY, 600, io(f)) - Math.sin(f * Math.PI) * 150; badgeIcon(i, x, y, lerp(1, .4, f) * seg(t, a - .15, a + .15), 1 - seg(f, .8, 1)); });
-  if (glow > 0) for (let i = 0; i < 10; i++) { const an = i / 10 * Math.PI * 2 + t * .6, r = 330 + Math.sin(t * 3 + i) * 30, k = .5 + .5 * Math.sin(t * 5 + i * 2);
-    c.save(); c.globalAlpha = glow * k; c.translate(540 + Math.cos(an) * r * .75, 900 + Math.sin(an) * r); c.rotate(.785); c.fillStyle = '#d9a93a'; rr(-9, -9, 18, 18, 3); c.fill(); c.restore(); }
-}
+function shPay(t) { const a = S.pay, s0 = (i) => a + .2 + i * .26, arr = (i) => s0(i) + .5;   // footage: a flute; every badge drops into it
+  const glow = seg(t, T.years - .1, T.years + .5); if (glow > 0) { const gg = c.createRadialGradient(540, 780, 40, 540, 820, 620); gg.addColorStop(0, `rgba(255,225,150,${.35 * glow})`); gg.addColorStop(1, 'rgba(255,225,150,0)'); c.fillStyle = gg; c.fillRect(0, 200, W, 1300); }
+  BT.forEach((_, i) => { const f = seg(t, s0(i), arr(i)); if (f >= 1) { sparkle(540, PAY.rim, seg(t, arr(i), arr(i) + .5), 8, 30, '#b8862b'); return; }
+    const x = lerp(BX(i), 540, io(f)), y = lerp(BY, PAY.rim, io(f)) - Math.sin(f * Math.PI) * 120; badgeIcon(i, x, y, lerp(1, .38, f) * seg(t, a - .15, a + .15), 1 - seg(f, .8, 1), false); });
+  if (glow > 0) for (let i = 0; i < 12; i++) { const an = i / 12 * Math.PI * 2 + t * .6, r = 340 + Math.sin(t * 3 + i) * 30, k = .5 + .5 * Math.sin(t * 5 + i * 2);
+    c.save(); c.globalAlpha = glow * k; c.translate(540 + Math.cos(an) * r * .7, 860 + Math.sin(an) * r); c.rotate(.785); c.fillStyle = '#b8862b'; rr(-8, -8, 16, 16, 3); c.fill(); c.restore(); } }
+const PAY = { rim: 700 };
 function shAsk(t) { const a = S.ask, cm = LN('ask', 1); bgChamp(t, .4);
   const k = pop(t, a + .05, .4); c.save(); c.translate(540, 470); c.scale(k, k); fitTxt(TX.ask1, 0, -90, 170, 960, { serif: true, w: 800, col: K.ink }); fitTxt(TX.ask2, 0, 90, 170, 960, { serif: true, w: 800, col: K.gold }); c.restore();
   img(IMG.gBunch, 540, 1110, 420, pop(t, a + .35, .45), Math.sin(t * 2.5) * .03);
@@ -333,21 +346,26 @@ function shEnd(t) {
   badge(310, 1330, pop(t, T3 + .5, .4), TX.soon, 'App Store', false); badge(770, 1330, pop(t, T3 + .65, .4), TX.soon, 'Google Play', true);
 }
 
-const SH = [[0, shHook, 1], [S.hand, shHand1, 1], [T.hand2, shHand2, 1], [S.juice, shJuice, 0], [S.bottle, shBottle, 0], [S.wait, shWait, 1],
-  [S.cellar, shCellar1, 1], [T.gal, shCellar2, 1], [S.riddle, shRiddle1, 1], [T.dep, shRiddle2, 0], [S.disg, shDisg, 0], [S.pros, shTank, 1],
-  [T.auto, shAutoclave, 0], [S.pay, shPay, 0], [S.ask, shAsk, 0], [S.end, shEnd, 0]];
-const XF = .24, OFF = document.createElement('canvas'); OFF.width = W; OFF.height = H; const oc = OFF.getContext('2d');
+/* shots: [start, draw, dark look (captions, badges, brand), opaque (1) or footage showing through (0)] */
+const SH = [[0, shHook, 1, 0], [LN('hook', 1).t - .02, shTower, 1, 0], [S.hand, shHills, 1, 0], [T.hand1, shHand, 1, 1], [S.juice - .05, shJuice, 1, 0],
+  [S.bottle, shBottle, 0, 1], [S.wait, shWait, 1, 1], [S.cellar, shCellar, 1, 1], [S.riddle, shRiddle1, 1, 1], [T.dep, shRiddle2, 0, 1], [S.disg, shDisg, 0, 1],
+  [S.pros, shTank, 1, 1], [T.auto, shAutoclave, 0, 1], [S.pay - .05, shPay, 0, 0], [S.ask, shAsk, 0, 1], [S.end, shEnd, 0, 1]];
+const XF = .24, OFF = document.createElement('canvas'), OFF2 = document.createElement('canvas'); OFF.width = OFF2.width = W; OFF.height = OFF2.height = H;
+const oc = OFF.getContext('2d'), oc2 = OFF2.getContext('2d');
 function drawShots(t) { let i = 0; SH.forEach((s, j) => { if (t >= s[0]) i = j; });
   const k = i ? seg(t, SH[i][0], SH[i][0] + XF) : 1;
-  if (k < 1) { SH[i - 1][1](t); c.setTransform(1, 0, 0, 1, 0, 0); oc.clearRect(0, 0, W, H); oc.drawImage(cv, 0, 0); c.clearRect(0, 0, W, H);
-    SH[i][1](t); c.setTransform(1, 0, 0, 1, 0, 0); c.save(); c.globalAlpha = 1 - io(k); c.drawImage(OFF, 0, 0); c.restore(); }
+  if (k < 1) { const A = SH[i - 1], B = SH[i];
+    A[1](t); c.setTransform(1, 0, 0, 1, 0, 0); oc.clearRect(0, 0, W, H); oc.drawImage(cv, 0, 0); c.clearRect(0, 0, W, H);
+    B[1](t); c.setTransform(1, 0, 0, 1, 0, 0);
+    if (A[3] && B[3]) { c.save(); c.globalAlpha = 1 - io(k); c.drawImage(OFF, 0, 0); c.restore(); }   // paper over paper: no dip through the footage
+    else { oc2.clearRect(0, 0, W, H); oc2.drawImage(cv, 0, 0); c.clearRect(0, 0, W, H); c.save(); c.globalAlpha = 1 - io(k); c.drawImage(OFF, 0, 0); c.globalAlpha = io(k); c.drawImage(OFF2, 0, 0); c.restore(); } }
   else SH[i][1](t);
   return (k < .5 ? SH[i - 1][2] : SH[i][2]) === 1; }
 window.draw = function (t) {
   c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1; c.clearRect(0, 0, W, H); NOW = t;
   const dark = drawShots(t);
   c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1;
-  badgeRow(t);
+  badgeRow(t, dark);
   if (t < S.end) brandX(dark);
   capsLight(t, dark);
   const fin = seg(t, 0, .35); if (fin < 1) { c.fillStyle = `rgba(20,12,4,${1 - fin})`; c.fillRect(0, 0, W, H); }
