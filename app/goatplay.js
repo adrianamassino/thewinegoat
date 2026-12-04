@@ -104,7 +104,23 @@ const LAD=[[0,"Wine Curious"],[500,"Grape Explorer"],[1500,"Wine Enthusiast"],[3
 function ladder(){ const xp=S.xp||0; let i=0; LAD.forEach((x,j)=>{ if(xp>=x[0]) i=j; }); const nx=LAD[i+1]; return {i,name:LAD[i][1],xp,next:nx?nx[0]-xp:0,p:nx?(xp-LAD[i][0])/(nx[0]-LAD[i][0]):1}; }
 const weekId=()=>{ try{ return prISOWeek(); }catch(e){ return ""; } };
 function award(game,score,xp){ S.xp=(S.xp||0)+xp; S.n[game]=(S.n[game]||0)+1; const w=weekId(); S.wk=(S.wk&&S.wk.w===w)?{w,xp:S.wk.xp+xp}:{w,xp}; save();
-  try{ gAward("gp_"+game,score,xp); }catch(e){} LG.t=0; try{ prSync(); }catch(e){} }
+  try{ gAward("gp_"+game,score,xp); }catch(e){} LG.t=0; try{ prSync(); }catch(e){} clearTimeout(award.t); award.t=setTimeout(playSync,2500); }
+/* the Goat Play progress (XP, stamps, badges, missions) is kept in the account too ("user_docs", doc "play"): merged both ways at sign-in */
+async function playSync(){ const A=window.twgAccount; if(!A||!A.signedIn||!A.signedIn()) return; let sb=null, uid=""; try{ sb=A.client(); uid=A.uid(); }catch(e){} if(!sb||!uid) return;
+  try{ const r=await sb.from("user_docs").select("data").eq("user_id",uid).eq("doc_id","play").maybeSingle(); const R=r&&r.data&&r.data.data;
+    if(R&&typeof R==="object"){ const mx=(a,b)=>Math.max(+a||0,+b||0), early=(a,b)=>!a?b:!b?a:(a<b?a:b);
+      S.xp=mx(S.xp,R.xp); S.n=S.n||{}; Object.keys(R.n||{}).forEach(k=>{ S.n[k]=mx(S.n[k],R.n[k]); });
+      ["pass","badge"].forEach(f=>{ if(R[f]){ S[f]=S[f]||{}; Object.keys(R[f]).forEach(k=>{ S[f][k]=early(S[f][k],R[f][k]); }); } });
+      if(R.wd){ S.wd=S.wd||{}; Object.keys(R.wd).forEach(k=>{ const a=S.wd[k], b=R.wd[k]; S.wd[k]=!a?b:{d:early(a.d,b.d),xp:mx(a.xp,b.xp),n:mx(a.n,b.n)}; }); }
+      if(R.st){ S.st=S.st||{}; Object.keys(R.st).forEach(k=>{ S.st[k]=mx(S.st[k],R.st[k]); }); }
+      if(R.wk&&S.wk&&R.wk.w===S.wk.w) S.wk.xp=mx(S.wk.xp,R.wk.xp); else if(R.wk&&!S.wk) S.wk=R.wk;
+      save(); }
+    await sb.from("user_docs").upsert({user_id:uid,doc_id:"play",data:S,updated_at:new Date().toISOString()},{onConflict:"user_id,doc_id"}); }catch(e){} }
+window.addEventListener("twg-account",()=>{ setTimeout(playSync,900); });
+window.twgGP={award,ladder,save,state:()=>S,
+  stamp(id){ S.pass=S.pass||{}; const fresh=!S.pass[id]; if(fresh) S.pass[id]=today(); save(); return fresh; },
+  badge(k){ S.badge=S.badge||{}; if(!S.badge[k]){ S.badge[k]=today(); save(); return true; } return false; },
+  mission(id,xp,secs){ S.wd=S.wd||{}; const p=S.wd[id]; S.wd[id]={d:(p&&p.d)||today(),xp:Math.max(xp,(p&&p.xp)||0),n:((p&&p.n)||0)+1,s:secs||0}; save(); }};
 /* the weekly points sent to the ranking include the Goat Play games */
 try{ const _pw=prWeekXP; prWeekXP=function(){ let x=0; try{ x=_pw.apply(this,arguments)||0; }catch(e){} return x+((S.wk&&S.wk.w===weekId())?S.wk.xp:0); }; }catch(e){}
 const streakN=()=>{ try{ return duoStreak(); }catch(e){ return 0; } };
@@ -381,6 +397,7 @@ function homeHTML(rest){ const lad=ladder(), done=S.daily===today();
    <div class="gphero"><div><small>${E(tx("kick"))}</small><h1>${E(tx("title"))}</h1><p>${E(tx("intro"))}</p></div>${gfree("n33",110)}</div>
    <div class="gplv"><div class="gplvt"><b>${E(tx("lvl"))} ${lad.i+1} · ${E(lad.name)}</b><span>⚡ ${lad.xp} XP</span></div><div class="gplvb"><i style="width:${Math.round(lad.p*100)}%"></i></div>${lad.next?`<small>${E(tx("toNext").replace("{n}",lad.next))}</small>`:""}</div>
    ${streakHTML()}
+   ${window.twgWD?window.twgWD.card():""}
    <div class="gpdaily${done?" done":""}"><div><small>${E(tx("daily"))}</small><b>${E(done?tx("dailyDone"):tx("dailyD"))}</b></div>${done?`<span class="gpchk">✓</span>`:`<button type="button" class="obgo gpdgo" data-gp="start" data-v="daily">${E(tx("playNow"))}</button>`}</div>
    <h2 class="hsec">${E(tx("choose"))}</h2>
    <div class="gpgrid">${card("grape","🍇","gGrape")}${card("word","🔤","gWord")}${card("lie","🤥","gLie")}${card("pair","🍽️","gPair")}${window.GP2?card("bluff","🎭","gBluff")+card("aroma","👃","gAroma")+card("label","🏷️","gLabel")+card("blind","🥂","gBlind")+card("pass","🛂","gPass")+card("party","🎉","gParty"):""}</div>
@@ -392,14 +409,14 @@ function homeHTML(rest){ const lad=ladder(), done=S.daily===today();
    ${pm?`<button type="button" class="gpset" data-go="settings">⚙️ ${E(t("meSet"))}</button>`:""}
   </section>`; }
 /* Play mode is its own world: only Goat Play, its games and the settings; nothing from exam prep */
-const playOK=v=>v==="play"||v==="g_gp"||v==="settings"||v==="start";
+const playOK=v=>v==="play"||v==="g_gp"||v==="settings"||v==="start"||v==="wd"||v==="goal"||v==="acad";
 { const _rg=render; render=function(){ try{ const pm=mode()==="play"; if(pm&&!playOK(view)){ view="play"; if(typeof quiz!=="undefined") quiz=null; }
     document.body.classList.toggle("gpmode",pm&&view!=="start"); document.body.classList.toggle("gpon",view==="g_gp"); }catch(e){} return _rg.apply(this,arguments); }; }
 { const _rp=renderPlay; renderPlay=function(){ let rest=""; try{ rest=_rp.apply(this,arguments); }catch(e){} return homeHTML(rest); }; }
 
 /* ---------- entrance: the choice is made on the site home (Goat Academy / Goat Play cards).
    The link carries #mode=play or #mode=exam; the app keeps it, so each visitor opens on their own screen. ---------- */
-function setPlay(){ try{ lsSet("twg-mode","play"); lsSet("wset3-onb","1"); }catch(x){}
+function setPlay(){ try{ const cur=lsGet("twg-level"); if(cur&&lsGet("twg-mode")!=="play") lsSet("twg-acad-lvl",cur); lsSet("twg-mode","play"); lsSet("wset3-onb","1"); }catch(x){}
   if(lsGet("twg-level")!=="1"){ try{ lsSet("twg-level","1"); }catch(x){} const dm=/[#&](duel=[0-9a-f-]{36}|party=[A-Z0-9]{5})/i.exec(location.hash||""); location.hash="#go=play"+(dm?"&"+dm[1]:""); location.reload(); return true; } return false; }
 try{ const mm=/[#&]mode=(play|exam)/.exec(location.hash||"");
   if(mm){ const clean=(location.hash||"").replace(/[#&]mode=(?:play|exam)/,"").replace(/^&/,"#"); try{ history.replaceState(null,"",location.pathname+location.search+clean); }catch(x){}
@@ -420,6 +437,7 @@ document.addEventListener("click",e=>{ const b=e.target.closest&&e.target.closes
   if(a==="signin"){ try{ window.twgAccount.open(); }catch(x){} return; }
   if(a==="remind"){ try{ Notification.requestPermission().then(()=>render()); }catch(x){} return; }
   if(a==="goplay"){ if(!setPlay()){ go("play"); window.scrollTo(0,0); } return; }
+  if(a==="academy"&&window.twgOnb){ try{ lsSet("twg-mode","exam"); }catch(x){} window.twgOnb.acad(); return; }
   if(a==="academy"){ try{ lsSet("twg-mode","exam"); localStorage.removeItem("wset3-onb"); }catch(x){} if(typeof OB!=="undefined") OB=null; go("start"); if(typeof OB!=="undefined"&&OB){ OB.s=1; render(); } window.scrollTo(0,0); return; }
 },true);
 

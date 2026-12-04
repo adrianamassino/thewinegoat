@@ -50,7 +50,9 @@ security definer
 set search_path = ''
 as $$
 begin
-  if p_ev is null or p_ev not in ('view', 'quiz_start', 'quiz_done', 'signup', 'buy_click') then return; end if;
+  -- 'challenge': click on a Take the Challenge button; 'onb': a step of the app's onboarding (goal, Academy, Wine Detective);
+  -- 'return': back on day 1 / 7 / 30 after the first experience; 'buy_paid': back from a completed Stripe payment.
+  if p_ev is null or p_ev not in ('view', 'quiz_start', 'quiz_done', 'signup', 'buy_click', 'challenge', 'onb', 'return', 'buy_paid') then return; end if;
   if p_lang is null or p_lang !~ '^[a-z]{2}(-[a-z]{2,4})?$' then return; end if;
   if p_path is null or p_path !~ '^/[A-Za-z0-9/_.%-]{0,200}$' then return; end if;
   if p_src is null or p_src not in ('google', 'bing', 'other-search', 'instagram', 'social', 'ai', 'site', 'direct', 'internal') then return; end if;
@@ -93,7 +95,11 @@ begin
       from public.twg_events where at >= since group by 1) t), '[]'::jsonb),
     'top_entry', coalesce((select jsonb_agg(jsonb_build_object('path', path, 'visits', n, 'search', s) order by n desc) from (
       select path, count(*) n, count(*) filter (where src in ('google', 'bing', 'other-search')) s
-      from public.twg_events where at >= since and ev = 'view' and entry group by path order by 2 desc limit 40) t), '[]'::jsonb)
+      from public.twg_events where at >= since and ev = 'view' and entry group by path order by 2 desc limit 40) t), '[]'::jsonb),
+    -- the Take the Challenge funnel: every step and choice, with its count
+    'funnel', coalesce((select jsonb_agg(jsonb_build_object('ev', ev, 'extra', extra, 'n', n) order by ev, n desc) from (
+      select ev, coalesce(extra, '') as extra, count(*) n from public.twg_events
+      where at >= since and ev in ('challenge', 'onb', 'return', 'buy_paid', 'buy_click', 'signup') group by 1, 2) t), '[]'::jsonb)
   );
 end $$;
 revoke all on function public.admin_stats(integer) from public, anon;

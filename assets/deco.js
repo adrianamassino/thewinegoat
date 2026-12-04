@@ -1,5 +1,6 @@
 /* Anonymous statistics (no cookies, no IP, no visitor id): one event per page view, home-quiz start/finish,
-   sign-up and buy click, with the page language, the path and where the visit came from. See supabase/stats.sql. */
+   sign-up and buy click, clicks on "Take the Challenge" (and, from the app, the steps of the new onboarding),
+   with the page language, the path and where the visit came from. See supabase/stats.sql. */
 (function () {
   try {
     if (window.twgTrack) return;
@@ -38,6 +39,8 @@
     send("view");
     document.addEventListener("click", function (e) {
       var a = e.target && e.target.closest && e.target.closest('a[href*="buy.stripe.com"]'); if (a) send("buy_click");
+      var ch = e.target && e.target.closest && e.target.closest('a[href*="go=lvquick"]');   // the "Take the Challenge" buttons
+      if (ch) { var m = /[#&]lvl=([1234]|s[12])/.exec(ch.getAttribute("href") || ""); send("challenge", m ? "l" + m[1] : "any"); }
     }, true);
     if (app) {
       var n = 0, iv = setInterval(function () {

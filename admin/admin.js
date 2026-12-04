@@ -398,6 +398,17 @@
       $("st-lang").innerHTML = L.length ? L.concat([T]).map(function (x) {
         return "<tr><td><strong>" + esc(x.lang) + "</strong></td><td>" + x.visits + "</td><td>" + pc(x.search, x.visits) + "</td><td>" + x.views + "</td><td>" + pc(x.quiz_start, x.visits) + "</td><td>" + pc(x.quiz_done, x.visits) + "</td><td>" + pc(x.signup, x.visits) + "</td><td>" + pc(x.buy_click, x.visits) + "</td></tr>";
       }).join("") : none(8);
+      /* the Take the Challenge funnel, in the order a visitor walks it */
+      var FN = { "challenge any": "Clic su Take the Challenge", "onb goal": "Vede la scelta Goat Play / Goat Academy", "onb pick_play": "Sceglie Goat Play", "onb pick_acad": "Sceglie Goat Academy",
+        "onb wd_open": "Apre la missione Wine Detective", "onb wd_start": "Inizia la missione", "onb wd_r1": "Missione: indizio 1 (vitigno)", "onb wd_r2": "Missione: indizio 2 (aromi)", "onb wd_r3": "Missione: indizio 3 (mappa)",
+        "onb wd_r4": "Missione: indizio 4 (abbinamento)", "onb wd_r5": "Missione: indizio 5 (etichetta)", "onb wd_done": "Missione finita (ricompensa vista)", "onb wd_save": "Ricompensa: «Salva i progressi»", "onb wd_guest": "Ricompensa: «Continua come ospite»",
+        "onb acad": "Vede la scelta del livello WSET", "onb diag_start": "Inizia le 20 domande", "onb diag_5": "Valutazione: 5 risposte", "onb diag_10": "Valutazione: 10 risposte", "onb diag_15": "Valutazione: 15 risposte", "onb diag_skip": "Valutazione saltata",
+        "onb diag_done": "Valutazione finita", "onb res_view": "Vede i risultati", "onb plan_cta": "Clic su «Crea il mio piano»", "onb plan_acct": "Si apre la creazione dell’account", "onb plan_open": "Entra nella creazione del piano", "onb prem_view": "Vede l’offerta Premium",
+        "signup ": "Registrazioni (tutte)", "buy_click app": "Clic su acquista (app)", "buy_click onb": "Clic su acquista dopo la valutazione", "buy_paid app": "Pagamenti completati", "buy_paid acad": "Pagamenti completati (percorso Academy)", "buy_paid play": "Pagamenti completati (percorso Play)" };
+      var F = {}; (D.funnel || []).forEach(function (x) { F[x.ev + " " + x.extra] = x.n; });
+      var rows = Object.keys(FN).filter(function (k) { return F[k]; }).map(function (k) { return "<tr><td>" + esc(FN[k]) + "</td><td>" + F[k] + "</td></tr>"; });
+      var other = (D.funnel || []).filter(function (x) { return !FN[x.ev + " " + x.extra]; }).map(function (x) { return "<tr><td><code>" + esc(x.ev + (x.extra ? " · " + x.extra : "")) + "</code></td><td>" + x.n + "</td></tr>"; });
+      $("st-funnel").innerHTML = rows.concat(other).join("") || none(2);
       $("st-src").innerHTML = (D.by_src || []).map(function (x) { return "<tr><td>" + esc(SRC[x.src] || x.src) + "</td><td>" + x.visits + "</td></tr>"; }).join("") || none(2);
       $("st-top").innerHTML = (D.top_entry || []).map(function (x) { return "<tr><td><code>" + esc(x.path) + "</code></td><td>" + x.visits + "</td><td>" + x.search + "</td></tr>"; }).join("") || none(3);
       $("st-day").innerHTML = (D.by_day || []).slice().reverse().map(function (x) { return "<tr><td>" + esc(fmtDate(x.day)) + "</td><td>" + x.visits + "</td><td>" + x.quiz_start + "</td><td>" + x.signup + "</td></tr>"; }).join("") || none(4);
