@@ -1,0 +1,39 @@
+# Searches free stock videos (Pixabay, Pexels) for the reels and commits contact sheets to choose from.
+name: Stock videos for reels (search)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["tools/social/assets/videos/search.json", "tools/photos/vidsearch.py", ".github/workflows/video-search.yml"]
+permissions:
+  contents: write
+concurrency: { group: video-search, cancel-in-progress: false }
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            tools/photos
+            tools/social/assets/videos
+            .github
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg fonts-dejavu-core >/dev/null && pip install -q requests pillow
+      - name: Search
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+        run: python3 tools/photos/vidsearch.py
+      - name: Commit
+        run: |
+          git config user.name "twg-bot"
+          git config user.email "twg-bot@users.noreply.github.com"
+          git add tools/social/assets/videos
+          if ! git diff --cached --quiet; then
+            git commit -qm "Stock video candidates for reels [skip ci]"
+            for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 6; done
+          fi
