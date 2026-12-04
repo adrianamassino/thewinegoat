@@ -1,0 +1,49 @@
+# Renders a reel that mixes stock footage and drawings: footage.py cuts the clips into a background track (clips are
+# downloaded here and never committed), render.js draws the scenes over it. Small preview frames go to main; the
+# silent render goes to the branch reel-renders (one file, replaced at each render). Voice and music are mixed after.
+name: Reel render (footage + drawings)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["tools/social/pilot/requests/**"]
+permissions:
+  contents: write
+concurrency: { group: reel-render, cancel-in-progress: false }
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main, fetch-depth: 2 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - run: sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null && pip install -q requests
+      - name: Read the request
+        run: |
+          R=$(git diff --name-only HEAD~1 HEAD -- tools/social/pilot/requests | head -1); [ -z "$R" ] && R=$(ls -t tools/social/pilot/requests/*.json | head -1)
+          get() { python3 -c "import json;v=json.load(open('$R')).get('$1','');print(int(v) if isinstance(v,bool) else v)"; }
+          echo "EDIT=$(get edit)" >> $GITHUB_ENV; echo "TLF=$(get timeline)" >> $GITHUB_ENV; echo "OUT=$(get out)" >> $GITHUB_ENV; echo "RENDER=$(get render)" >> $GITHUB_ENV
+          echo "WD=$RUNNER_TEMP/wd" >> $GITHUB_ENV
+      - name: Footage track
+        run: python3 tools/social/pilot/footage.py "$EDIT" "$WD" && cp "$TLF" "$WD/timeline.json"
+      - name: Save the preview frames
+        run: |
+          git config user.name "twg-bot"; git config user.email "twg-bot@users.noreply.github.com"
+          git add tools/social/assets/videos/proxy
+          if ! git diff --cached --quiet; then git commit -qm "Reel footage preview frames [skip ci]"; for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 6; done; fi
+      - name: Draw the scenes over the footage
+        if: env.RENDER == '1'
+        run: |
+          npm i --silent --prefix "$RUNNER_TEMP/pw" playwright@1.63.0
+          "$RUNNER_TEMP/pw/node_modules/.bin/playwright" install --with-deps chromium > /dev/null
+          NODE_PATH="$RUNNER_TEMP/pw/node_modules" node tools/social/pilot/render.js "$WD" video
+      - name: Publish the silent render on branch reel-renders
+        if: env.RENDER == '1'
+        run: |
+          mkdir -p "$RUNNER_TEMP/out" && cd "$RUNNER_TEMP/out" && git init -q && git checkout -q -b reel-renders
+          cp "$WD/video.mp4" "$OUT.mp4" && git add "$OUT.mp4" && git -c user.name=twg-bot -c user.email=twg-bot@users.noreply.github.com commit -qm "Render $OUT"
+          git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" reel-renders

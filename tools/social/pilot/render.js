@@ -1,7 +1,9 @@
 #!/usr/bin/env node
 /* Pilot reel renderer: draws tools/social/pilot/<scene>.js frame by frame in Chromium and pipes the frames to ffmpeg.
    node render.js <workdir> stills 1.2,4,7      -> <workdir>/still-<t>.jpg  (to look at single moments)
-   node render.js <workdir> video               -> <workdir>/video.mp4 (silent, 30 fps, 1080x1920) */
+   node render.js <workdir> pngs 1.2,4,7        -> <workdir>/still-<t>.png  (transparent where the footage shows through)
+   node render.js <workdir> video               -> <workdir>/video.mp4 (silent, 30 fps, 1080x1920)
+   With <workdir>/bg.mp4 (footage track from footage.py) the page is drawn on a transparent background and laid over it. */
 'use strict';
 const fs = require('fs'), path = require('path'), { spawn } = require('child_process');
 const { chromium } = require('playwright');
@@ -9,6 +11,7 @@ const ROOT = path.resolve(__dirname, '..', '..', '..');
 const [wd, mode, arg] = process.argv.slice(2);
 const TL = JSON.parse(fs.readFileSync(path.join(wd, 'timeline.json'), 'utf8'));
 const TX = Object.assign(JSON.parse(fs.readFileSync(path.join(__dirname, `labels.${TL.lang}.json`), 'utf8')), TL.labels || {});   // shared labels (ending, stores), then the topic's own
+const BG = path.join(wd, 'bg.mp4'), OVER = mode === 'pngs' || (mode === 'video' && fs.existsSync(BG));
 const TOPIC = TL.topic && TL.topic !== 'champagne' ? `<script src="tools/social/pilot/goat.js"></script><script src="tools/social/pilot/${TL.topic}.js"></script>` : '';
 const html = `<!doctype html><html><head><meta charset="utf-8"><base href="file://${ROOT}/"><style>
 @font-face{font-family:"Fraunces";font-weight:600;src:url(fonts/fraunces-600.woff2) format("woff2")}
@@ -31,7 +34,7 @@ const html = `<!doctype html><html><head><meta charset="utf-8"><base href="file:
 @font-face{font-family:"DM Sans";font-weight:500;src:url(tools/social/pilot/fonts/sans-cyrillic-500.woff2) format("woff2");unicode-range:U+0400-052F,U+2116}
 @font-face{font-family:"DM Sans";font-weight:700;src:url(tools/social/pilot/fonts/sans-cyrillic-700.woff2) format("woff2");unicode-range:U+0400-052F,U+2116}
 @font-face{font-family:"DM Sans";font-weight:800;src:url(tools/social/pilot/fonts/sans-cyrillic-800.woff2) format("woff2");unicode-range:U+0400-052F,U+2116}
-html,body{margin:0;background:#000}canvas{display:block}</style></head><body><canvas id="c" width="1080" height="1920"></canvas>
+html,body{margin:0;background:${OVER ? 'transparent' : '#000'}}canvas{display:block}</style></head><body><canvas id="c" width="1080" height="1920"></canvas>
 <script>window.TL=${JSON.stringify(TL)};window.TX=${JSON.stringify(TX)};</script><script src="tools/social/pilot/champagne.js"></script>${TOPIC}</body></html>`;
 (async () => {
   const page = path.join(wd, 'page.html'); fs.writeFileSync(page, html);
@@ -39,10 +42,13 @@ html,body{margin:0;background:#000}canvas{display:block}</style></head><body><ca
   const p = await b.newPage({ viewport: { width: 1080, height: 1920 } });
   p.on('pageerror', (e) => { console.error('PAGE ERROR', e.message); process.exitCode = 1; });
   await p.goto('file://' + page); await p.evaluate(() => window.ready);
-  const shot = async (t) => { await p.evaluate((x) => window.draw(x), t); return p.screenshot({ type: 'jpeg', quality: 93 }); };
-  if (mode === 'stills') { for (const t of arg.split(',').map(Number)) fs.writeFileSync(path.join(wd, `still-${t.toFixed(2)}.jpg`), await shot(t)); }
+  const shot = async (t) => { await p.evaluate((x) => window.draw(x), t); return OVER ? p.screenshot({ type: 'png', omitBackground: true }) : p.screenshot({ type: 'jpeg', quality: 93 }); };
+  if (mode === 'stills' || mode === 'pngs') { for (const t of arg.split(',').map(Number)) fs.writeFileSync(path.join(wd, `still-${t.toFixed(2)}.${OVER ? 'png' : 'jpg'}`), await shot(t)); }
   else { const fps = 30, n = Math.round(TL.dur * fps);
-    const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(fps), '-c:v', 'mjpeg', '-i', '-', '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', path.join(wd, 'video.mp4')], { stdio: ['pipe', 'inherit', 'inherit'] });
+    const ff = spawn('ffmpeg', OVER
+      ? ['-y', '-loglevel', 'error', '-i', BG, '-f', 'image2pipe', '-framerate', String(fps), '-c:v', 'png', '-i', '-', '-filter_complex', '[0:v][1:v]overlay=format=auto:shortest=1,format=yuv420p',
+        '-c:v', 'libx264', '-preset', 'slow', '-crf', '17', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', path.join(wd, 'video.mp4')]
+      : ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(fps), '-c:v', 'mjpeg', '-i', '-', '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', path.join(wd, 'video.mp4')], { stdio: ['pipe', 'inherit', 'inherit'] });
     for (let i = 0; i < n; i++) { const buf = await shot(i / fps); if (!ff.stdin.write(buf)) await new Promise((r) => ff.stdin.once('drain', r)); if (i % 300 === 0) console.log(`frame ${i}/${n}`); }
     ff.stdin.end(); await new Promise((r) => ff.on('close', r)); }
   await b.close();

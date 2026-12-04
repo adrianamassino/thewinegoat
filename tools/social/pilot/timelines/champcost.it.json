@@ -1,0 +1,147 @@
+{
+ "id": "champagne-costa",
+ "lang": "it",
+ "topic": "champcost",
+ "labels": {
+  "q1": "Perché lo Champagne",
+  "q2": "costa così tanto?",
+  "time": "paghi il tempo",
+  "hand": "vendemmia solo a mano",
+  "kg": "160 kg di uva",
+  "litres": "102 litri",
+  "max": "il massimo consentito",
+  "second": "2ª fermentazione in bottiglia",
+  "chalk": "gallerie scavate nel gesso",
+  "millions": "milioni di bottiglie in attesa",
+  "years": "anni",
+  "weeks": "settimane",
+  "prosecco": "Prosecco",
+  "champagne": "Champagne",
+  "pay": "anni di attesa",
+  "comment": "Mandalo a quell’amico",
+  "notwine": "Non paghi solo il vino:",
+  "rTitle": "Il conto dello Champagne",
+  "r1": "vendemmia a mano",
+  "r2": "resa limitata",
+  "r3": "fermentazione in bottiglia",
+  "r4": "15–36 mesi di attesa",
+  "r5": "gallerie nel gesso",
+  "r6": "remuage",
+  "r7": "sboccatura e dosaggio",
+  "total": "Totale",
+  "p1": "autoclave",
+  "p2": "poche settimane",
+  "dosage": "dosaggio",
+  "kgN": "160 kg",
+  "lN": "102 L"
+ },
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Perché lo Champagne costa così tanto?",
+   "t": 0.35,
+   "d": 2.233
+  },
+  {
+   "i": 1,
+   "scene": "hook",
+   "text": "Non paghi solo il vino: paghi il tempo.",
+   "t": 2.783,
+   "d": 2.404
+  },
+  {
+   "i": 2,
+   "scene": "hand",
+   "text": "In Champagne la vendemmia si fa solo a mano, grappolo per grappolo.",
+   "t": 5.608,
+   "d": 3.886
+  },
+  {
+   "i": 3,
+   "scene": "juice",
+   "text": "E da 160 chili di uva si possono spremere al massimo 102 litri di mosto.",
+   "t": 9.913,
+   "d": 4.568
+  },
+  {
+   "i": 4,
+   "scene": "bottle",
+   "text": "Poi la seconda fermentazione avviene dentro ogni singola bottiglia.",
+   "t": 14.901,
+   "d": 3.605
+  },
+  {
+   "i": 5,
+   "scene": "wait",
+   "text": "In cantina il vino riposa almeno quindici mesi.",
+   "t": 18.927,
+   "d": 2.809
+  },
+  {
+   "i": 6,
+   "scene": "wait",
+   "text": "Un millesimato, almeno tre anni.",
+   "t": 21.935,
+   "d": 2.368
+  },
+  {
+   "i": 7,
+   "scene": "cellar",
+   "text": "Milioni di bottiglie ferme, in chilometri di gallerie scavate nel gesso.",
+   "t": 24.724,
+   "d": 4.317
+  },
+  {
+   "i": 8,
+   "scene": "riddle",
+   "text": "Ogni bottiglia va girata e inclinata, finché il deposito scende nel collo.",
+   "t": 29.461,
+   "d": 4.481
+  },
+  {
+   "i": 9,
+   "scene": "disg",
+   "text": "Poi si ghiaccia il collo, si toglie il deposito e si aggiunge il dosaggio.",
+   "t": 34.361,
+   "d": 3.978
+  },
+  {
+   "i": 10,
+   "scene": "pros",
+   "text": "Il Prosecco, invece, prende le bollicine in grandi autoclavi, in poche settimane.",
+   "t": 38.76,
+   "d": 5.296
+  },
+  {
+   "i": 11,
+   "scene": "pay",
+   "text": "Ecco cosa paghi in un calice di Champagne: anni di attesa.",
+   "t": 44.476,
+   "d": 3.365
+  },
+  {
+   "i": 12,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 48.541,
+   "d": 0.902
+  },
+  {
+   "i": 13,
+   "scene": "ask",
+   "text": "Mandalo all’amico che dice che lo Champagne è solo marketing.",
+   "t": 49.643,
+   "d": 3.362
+  },
+  {
+   "i": 14,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 53.906,
+   "d": 5.154
+  }
+ ],
+ "dur": 62.26,
+ "voiceEnd": 59.06
+}

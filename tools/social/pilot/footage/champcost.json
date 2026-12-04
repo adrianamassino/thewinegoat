@@ -1,0 +1,64 @@
+{
+ "name": "champcost",
+ "dur": 62.26,
+ "proxies": [
+  0.5,
+  2.0,
+  3.5,
+  5.0,
+  6.2,
+  7.0,
+  10.5,
+  12.5,
+  14.5,
+  45.0,
+  46.5,
+  48.0
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "end": 2.95,
+   "src": "mixkit",
+   "id": 51571,
+   "q": "1080",
+   "in": 3.0,
+   "note": "pour into a crystal glass (vertical)"
+  },
+  {
+   "at": 2.75,
+   "end": 5.85,
+   "src": "pixabay",
+   "id": 360174,
+   "in": 1.0,
+   "fade": 0.3,
+   "note": "champagne tower (vertical)"
+  },
+  {
+   "at": 5.65,
+   "end": 7.25,
+   "src": "pixabay",
+   "id": 276356,
+   "in": 0.3,
+   "fade": 0.3,
+   "note": "vineyard hills at sunset (vertical)"
+  },
+  {
+   "at": 9.85,
+   "end": 15.0,
+   "src": "mixkit",
+   "id": 22744,
+   "q": "2160",
+   "in": 9.0,
+   "note": "grapes dripping into a glass (4K vertical)"
+  },
+  {
+   "at": 44.4,
+   "end": 48.75,
+   "src": "pixabay",
+   "id": 337476,
+   "in": 0.0,
+   "note": "flute on beige (4K vertical)"
+  }
+ ]
+}
