@@ -58,7 +58,12 @@
   "cCloudy": "spesso torbido",
   "cCO2": "CO₂ aggiunta",
   "cBig": "bolle grosse, durano poco",
-  "cmpT": "Le bollicine, metodo per metodo"
+  "cmpT": "Le bollicine, metodo per metodo",
+  "tUnique": "un territorio unico",
+  "tChalk": "gesso · craie",
+  "tChamp": "Champagne",
+  "tEng": "Sud dell’Inghilterra",
+  "tSame": "lo stesso gesso"
  },
  "lines": [
   {
@@ -68,6 +73,11 @@
   {
    "scene": "hook",
    "text": "Non paghi solo il vino: paghi il tempo."
+  },
+  {
+   "scene": "terroir",
+   "text": "E un territorio unico: un sottosuolo di gesso, la craie, che nel mondo del vino si ritrova quasi solo nel sud dell'Inghilterra.",
+   "say": "E un territorio unico: un sottosuolo di gesso, la <lang xml:lang=\"fr-FR\">craie</lang>, che nel mondo del vino si ritrova quasi solo nel sud dell'Inghilterra."
   },
   {
    "scene": "hand",
@@ -129,7 +139,7 @@
   },
   {
    "scene": "pay",
-   "text": "Ecco cosa paghi in un calice di Champagne: anni di attesa."
+   "text": "Ecco cosa paghi in un calice di Champagne: un territorio unico e anni di attesa."
   },
   {
    "scene": "ask",

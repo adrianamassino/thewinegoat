@@ -1,5 +1,5 @@
 {
- "note": "reel why Champagne costs so much (it), v5: ancestral line rephrased",
+ "note": "reel why Champagne costs so much (it), v5: the chalk terroir added",
  "clips": [
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -8,6 +8,11 @@
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
    "text": "Non paghi solo il vino: paghi il tempo."
+  },
+  {
+   "voice": "it-IT-IsabellaMultilingualNeural",
+   "text": "E un territorio unico: un sottosuolo di gesso, la <lang xml:lang=\"fr-FR\">craie</lang>, che nel mondo del vino si ritrova quasi solo nel sud dell'Inghilterra.",
+   "ssml": "E un territorio unico: un sottosuolo di gesso, la <lang xml:lang=\"fr-FR\">craie</lang>, che nel mondo del vino si ritrova quasi solo nel sud dell'Inghilterra."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -69,7 +74,7 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Ecco cosa paghi in un calice di Champagne: anni di attesa."
+   "text": "Ecco cosa paghi in un calice di Champagne: un territorio unico e anni di attesa."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
