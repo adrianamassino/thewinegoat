@@ -23,7 +23,8 @@ for i, l in enumerate(s['lines']):
         subprocess.run(['python3', os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'lib', 'voice.py'), 'synth', jf, of], check=True, stdout=subprocess.DEVNULL)
         src = json.load(open(of))['x']['wav']; x, sr = sf.read(src); x = x if x.ndim == 1 else x.mean(axis=1); sf.write(wav, x, sr)
     x, sr = sf.read(wav); e = np.abs(x) > 0.012; ix = np.nonzero(e)[0]   # trim the silence Azure leaves around a sentence
-    a, b = max(0, ix[0] - int(.03 * sr)), min(len(x), ix[-1] + int(.12 * sr)); x = x[a:b]; sf.write(wav, x, sr); d = len(x) / sr
+    ie = np.nonzero(np.abs(x) > 0.004)[0]   # the end uses a lower threshold: a soft last word ("dosaggio") must not be cut
+    a, b = max(0, ix[0] - int(.03 * sr)), min(len(x), ie[-1] + int(.15 * sr)); x = x[a:b]; sf.write(wav, x, sr); d = len(x) / sr
     if prev is not None: t += {'ask': 0.7, 'end': 0.9}.get(l['scene'], 0.42) if l['scene'] != prev else 0.2
     out.append({'i': i, 'scene': l['scene'], 'text': l['text'], 't': round(t, 3), 'd': round(d, 3), 'wav': wav})
     t += d; prev = l['scene']
