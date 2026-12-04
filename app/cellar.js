@@ -401,7 +401,7 @@ const CAM='<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="c
 function openScan(){ try{ go("cellar"); }catch(e){ try{ window.go&&window.go("cellar"); }catch(_){} } setTimeout(()=>{ const b=document.querySelector('[data-cel="new"]'); if(b) b.click(); },120); }
 let fab=null;
 function sync(){ if(!fab){ fab=document.createElement("button"); fab.type="button"; fab.className="scanfab"; fab.addEventListener("click",openScan); document.body.appendChild(fab); }
-  fab.innerHTML=CAM+"<span>"+lb(0)+"</span>"; fab.setAttribute("aria-label",lb(2));
+  const fh=CAM+"<span>"+lb(0)+"</span>"; if(fab._h!==fh){ fab.innerHTML=fh; fab._h=fh; } const fl=lb(2); if(fab.getAttribute("aria-label")!==fl) fab.setAttribute("aria-label",fl);   // only when it changes: rewriting it on every pass fed the DOM observer in a loop, and a tap could land on a label that had just been replaced
   const v=(typeof view!=="undefined")?view:""; const busy=(typeof quiz!=="undefined"&&quiz)||document.querySelector(".ob,.onb,.quizview,.view.quiz,.view.exam");
   fab.hidden=HIDE.has(v)||!!busy||typing()||document.body.classList.contains("obon");
   const m=document.getElementById("main"); if(m&&v==="home"&&!m.querySelector(".scanhero")){ const h=document.createElement("button"); h.type="button"; h.className="scanhero"; h.innerHTML='<span class="sh-ic">'+CAM+'</span><span class="sh-tx"><b>'+lb(2)+'</b><small>'+lb(1)+'</small></span><span class="sh-go">'+lb(0)+' ›</span>'; h.addEventListener("click",openScan);

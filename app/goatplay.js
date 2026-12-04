@@ -409,7 +409,7 @@ function homeHTML(rest){ const lad=ladder(), done=S.daily===today();
    ${pm?`<button type="button" class="gpset" data-go="settings">⚙️ ${E(t("meSet"))}</button>`:""}
   </section>`; }
 /* Play mode is its own world: only Goat Play, its games and the settings; nothing from exam prep */
-const playOK=v=>v==="play"||v==="g_gp"||v==="settings"||v==="start"||v==="wd"||v==="goal"||v==="acad";
+const playOK=v=>v==="play"||v==="g_gp"||v==="settings"||v==="start"||v==="wd"||v==="goal"||v==="acad"||v==="cellar";   // "cellar": the wine scanner and My wines work in Goat Play too
 { const _rg=render; render=function(){ try{ const pm=mode()==="play"; if(pm&&!playOK(view)){ view="play"; if(typeof quiz!=="undefined") quiz=null; }
     document.body.classList.toggle("gpmode",pm&&view!=="start"); document.body.classList.toggle("gpon",view==="g_gp"); }catch(e){} return _rg.apply(this,arguments); }; }
 { const _rp=renderPlay; renderPlay=function(){ let rest=""; try{ rest=_rp.apply(this,arguments); }catch(e){} return homeHTML(rest); }; }
