@@ -10,7 +10,7 @@ if(typeof render!=="function"||typeof GEXT==="undefined") return;
 const GPX_ONLY=["pl"]; const GPL=()=>{ let c=""; try{ const q=new URLSearchParams(location.search).get("lang"); if(q&&GPX_ONLY.indexOf(q)>=0){ lsSet("twg-gplang",q); } else if(q){ localStorage.removeItem("twg-gplang"); } const g=lsGet("twg-gplang"); if(g&&GPX_ONLY.indexOf(g)>=0) return g; }catch(e){} try{ if(typeof lang==="string") c=lang; }catch(e){} if(!c){ try{ c=lsGet("twg-lang")||""; }catch(e){} } return c; };
 const GPD=()=>{ const c=GPL(); return (window.GPX&&window.GPX[c])||null; };
 const W=a=>{ const c=GPL(); if(c==="it") return a[0]; if(c==="fr") return a[1]; const d=GPD(); return (d&&d[a[2]])||a[2]; };
-(function(){ const c=GPL(); if(["es","es-ar","de","pt","pl"].indexOf(c)<0) return; window.GPXready=function(){ try{ if(typeof view!=="undefined"&&(view==="play"||view==="g_gp")) render(); }catch(e){} }; const sc=document.createElement("script"); sc.src="gp-i18n/"+c+".js?v=4"; document.head.appendChild(sc); })();
+(function(){ const c=GPL(); if(["es","es-ar","de","pt","pl"].indexOf(c)<0) return; window.GPXready=function(){ try{ if(typeof view!=="undefined"&&(view==="play"||view==="g_gp")) render(); }catch(e){} }; const sc=document.createElement("script"); sc.src="gp-i18n/"+c+".js?v=5"; document.head.appendChild(sc); })();
 const E=s=>esc(s);
 const KEY="twg-play";
 let S=(()=>{ try{ const x=JSON.parse(lsGet(KEY)||"null"); if(x&&typeof x==="object") return x; }catch(e){} return {xp:0,daily:"",n:{},ww:{}}; })();
@@ -96,6 +96,7 @@ const TX={
  soon3:["Goat Party: gioca a tavola con gli amici","Goat Party : jouez à table entre amis","Goat Party: play at the table with friends"],
  soon4:["Passaporto del vino: conquista le regioni","Passeport du vin : conquérez les régions","Wine passport: conquer the regions"]
 };
+try{ if(window.GP2&&GP2.UI) Object.assign(TX,GP2.UI); }catch(e){}
 const tx=k=>W(TX[k]);
 
 /* ---------- player ladder (activity, not a qualification) ---------- */
@@ -128,7 +129,7 @@ function leagueHTML(){ lgLoad(); return `<section class="view gpv">${topBar(1,""
 /* ---------- share card: a picture of the result, ready for stories or a chat ---------- */
 function shareText(G){ const st=streakN(); let head, sub="";
   if(G.g==="word") head=tx("shWord").replace("{n}",G.rows.length);
-  else head=tx("shGot").replace("{s}",G.score).replace("{n}",G.R.length).replace("{g}",tx({grape:"gGrape",lie:"gLie",pair:"gPair",daily:"daily"}[G.g]||"title"));
+  else head=tx("shGot").replace("{s}",G.score).replace("{n}",G.R.length).replace("{g}",tx({grape:"gGrape",lie:"gLie",pair:"gPair",daily:"daily",bluff:"gBluff",aroma:"gAroma",label:"gLabel",blind:"gBlind",pass:"gPass"}[G.g]||"title"));
   if(st>1) sub="🔥 "+tx("shStreak").replace("{n}",st); return {head,sub}; }
 function wrapText(c,text,x,y,maxW,lh){ const ws=String(text).split(/\s+/); let line="", yy=y; ws.forEach(w=>{ const tl=line?line+" "+w:w; if(c.measureText(tl).width>maxW&&line){ c.fillText(line,x,yy); line=w; yy+=lh; } else line=tl; }); if(line) c.fillText(line,x,yy); return yy; }
 async function shareCard(){ const G=GM; if(!G) return; const {head,sub}=shareText(G);
@@ -230,12 +231,17 @@ function start(g,daily){ let R=[];
   if(g==="pair") R=pick(PAIR,6).map(x=>({t:"pair",x}));
   if(g==="daily") R=shuffle([...pick(GR,2).map(x=>({t:"grape",x})),...pick(LIE,2).map(x=>({t:"lie",x})),...pick(PAIR,1).map(x=>({t:"pair",x}))]);
   if(g==="word"){ startWord(false); return; }
+  const GK={bluff:"BLUFF",aroma:"AROMA",label:"LABEL",blind:"BLIND"};
+  if(GK[g]){ if(!window.GP2) return; R=pick(GP2[GK[g]],6).map(x=>({t:"mc",gm:g,x})); }
+  if(g==="pass"){ GM={k:"g_gp",g:"pass"}; view="g_gp"; render(); window.scrollTo(0,0); return; }
+  if(g.indexOf("reg:")===0){ const reg=(window.GP2?GP2.PASS:[]).find(z=>z.id===g.slice(4)); if(!reg) return; R=reg.q.map(x=>({t:"mc",gm:"pass",x,reg})); g="pass"; R.forEach(prep); GM={k:"g_gp",g,R,i:0,score:0,xp:0,fin:false,reg:reg.id}; view="g_gp"; render(); window.scrollTo(0,0); return; }
   R.forEach(prep);
   GM={k:"g_gp",g,R,i:0,score:0,xp:0,fin:false}; view="g_gp"; render(); window.scrollTo(0,0); }
 function prep(r){ r.done=false; r.ok=null; r.pickd=null;
   if(r.t==="grape"){ r.clues=1; const others=pick(GR.filter(z=>z!==r.x&&z[1]===r.x[1]),3); r.opts=shuffle([r.x,...others]).map(z=>z[0]); }
   if(r.t==="lie"){ r.ord=shuffle([0,1,2]); }
-  if(r.t==="pair"){ r.ord=shuffle([0,1,2]); } }
+  if(r.t==="pair"){ r.ord=shuffle([0,1,2]); }
+  if(r.t==="mc"){ r.ord=shuffle(r.x.o.map((_,i)=>i)); } }
 function roundHTML(G){ const r=G.R[G.i], p=(G.i+(r.done?1:0))/G.R.length; let h=`<section class="view gpv">${topBar(p,`<span class="gpxp">⚡ ${G.xp}</span>`)}`;
   if(r.t==="grape"){
     h+=`<h2 class="gph">${E(tx("whoAmI"))}</h2><ol class="gpclues">${r.x[2].slice(0,r.clues).map(c=>`<li>${E(W(c))}</li>`).join("")}</ol>`;
@@ -251,6 +257,15 @@ function roundHTML(G){ const r=G.R[G.i], p=(G.i+(r.done?1:0))/G.R.length; let h=
     h+=`<p class="gpdishk">🍽️</p><h2 class="gph">${E(W(r.x[0]))}</h2><p class="gpsub">${E(tx("pairQ"))}</p><div class="oblist">${r.ord.map(j=>`<button type="button" class="obopt gpopt${r.done?(j===0?" ok":j===r.pickd?" no":""):""}" data-gp="ans" data-v="${j}"${r.done?" disabled":""}><span class="obic">🍷</span><span class="obtx"><b>${E(W(r.x[1][j]))}</b></span></button>`).join("")}</div>`;
     if(r.done) h+=fb(r.ok,W(r.x[2]));
   }
+  if(r.t==="mc"){ const x=r.x;
+    if(r.gm==="bluff") h+=`<p class="gpdishk">🎭</p><h2 class="gph">${E(W(x.p))}</h2><p class="gpsub">${E(tx("bluffQ"))}</p>`;
+    else if(r.gm==="aroma") h+=`<p class="gpdishk">👃</p><h2 class="gph">${E(W(x.p))}</h2>`;
+    else if(r.gm==="label") h+=`<div class="gplab">${(x.lab||[]).map((l,i)=>`<span class="l${i}">${E(l)}</span>`).join("")}</div><h2 class="gph">${E(W(x.p))}</h2><p class="gpsub gpsm">${E(tx("labelNote"))}</p>`;
+    else if(r.gm==="blind") h+=`<div class="gpnote"><span>🥂</span><p>${E(W(x.p))}</p></div><h2 class="gph">${E(tx("blindQ"))}</h2>`;
+    else h+=`<p class="gpsub gpreg">${E(r.reg.flag)} ${E(W(r.reg.n))}</p><h2 class="gph">${E(W(x.p))}</h2>`;
+    h+=`<div class="oblist">${r.ord.map(j=>`<button type="button" class="obopt gpopt${r.done?(j===0?" ok":j===r.pickd?" no":""):""}" data-gp="ans" data-v="${j}"${r.done?" disabled":""}><span class="obtx"><b>${E(W(x.o[j]))}</b></span></button>`).join("")}</div>`;
+    if(r.done) h+=fb(r.ok,W(x.w));
+  }
   if(r.done) h+=`<div class="obfoot gpfoot"><button type="button" class="obgo" data-gp="next">${E(tx("next"))}</button></div>`;
   return h+`</section>`; }
 function fb(ok,txt){ return `<div class="gpfb ${ok?"ok":"no"}"><b>${E(ok?tx("right"):tx("wrong"))}</b>${txt?` <span>${E(txt)}</span>`:""}</div>`; }
@@ -261,8 +276,14 @@ function answer(v){ const G=GM, r=G.R[G.i]; if(r.done) return; let ok=false, xp=
   r.done=true; r.ok=ok; if(ok){ G.score++; G.xp+=xp; } render(); }
 function nextRound(){ const G=GM; if(G.i<G.R.length-1){ G.i++; render(); window.scrollTo(0,0); return; }
   let bonus=0; if(G.g==="daily"&&S.daily!==today()){ S.daily=today(); bonus=50; }
+  if(G.g==="pass"&&G.reg){ S.pass=S.pass||{}; G.stamp=G.score>=2; if(G.stamp&&!S.pass[G.reg]){ S.pass[G.reg]=today(); bonus+=30; } save(); }
   G.xp+=bonus+5; G.fin=true; award(G.g,G.score,G.xp); if(G.g==="duel"&&G.ch) duelSave(G); render(); window.scrollTo(0,0); }
 function endHTML(G){ const lad=ladder();
+  if(G.g==="pass"&&G.reg){ const reg=GP2.PASS.find(z=>z.id===G.reg);
+    return `<section class="view"><div class="card mtend">${gfree(G.stamp?"n14":"n03",150)}<h2>${E(G.stamp?tx("passGot"):tx("over"))}</h2>
+     ${G.stamp?`<div class="gpstamp big"><span>${E(reg.flag)}</span><b>${E(W(reg.n))}</b></div>`:`<p>${E(tx("passMiss"))}</p>`}
+     <div class="mtstats"><div><b>${G.score}/${G.R.length}</b><span>${E(tx("score"))}</span></div><div><b>+${G.xp}</b><span>XP</span></div><div><b>${lad.i+1}</b><span>${E(tx("lvl"))}</span></div></div>
+     <div class="row"><button type="button" class="btn primary" data-gp="start" data-v="${G.stamp?"pass":"reg:"+G.reg}">${E(G.stamp?tx("passAll"):tx("again"))}</button><button type="button" class="btn" data-go="play">${E(tx("back"))}</button></div></div></section>`; }
   return `<section class="view"><div class="card mtend">${gfree(G.score>=G.R.length/2?"n14":"n03",150)}<h2>${E(tx("over"))}</h2>
    <div class="mtstats"><div><b>${G.score}/${G.R.length}</b><span>${E(tx("score"))}</span></div><div><b>+${G.xp}</b><span>XP</span></div><div><b>${lad.i+1}</b><span>${E(tx("lvl"))}</span></div></div>
    <p class="gplad">${E(lad.name)}${lad.next?` · ${E(tx("toNext").replace("{n}",lad.next))}`:""}</p>
@@ -295,9 +316,16 @@ function wwKey(k){ const G=GM; if(!G||G.g!=="word"||G.fin) return; const n=G.w[0
 document.addEventListener("keydown",e=>{ if(typeof GM==="undefined"||!GM||GM.k!=="g_gp"||GM.g!=="word"||view!=="g_gp") return; if(e.metaKey||e.ctrlKey||e.altKey) return;
   const k=e.key==="Backspace"?"DEL":e.key==="Enter"?"ENTER":e.key.length===1?e.key.toUpperCase():""; if(k){ e.preventDefault(); wwKey(k); } });
 
+/* ---------- Wine passport: a stamp per region, won with 2 of 3 right answers ---------- */
+function passHTML(){ const P=(window.GP2&&GP2.PASS)||[], got=S.pass||{}, n=P.filter(z=>got[z.id]).length;
+  return `<section class="view gpv">${topBar(P.length?n/P.length:0,"")}<h2 class="gph">🛂 ${E(tx("gPass"))}</h2><p class="gpsub">${E(tx("passPick"))}</p>
+   <p class="gppn">${E(tx("passN").replace("{n}",n).replace("{t}",P.length))}</p>
+   <div class="gppass">${P.map(z=>`<button type="button" class="gpstamp${got[z.id]?" on":""}" data-gp="start" data-v="reg:${z.id}"><span>${E(z.flag)}</span><b>${E(W(z.n))}</b>${got[z.id]?"<i>✓</i>":""}</button>`).join("")}</div>
+   <div class="row"><button type="button" class="btn" data-go="play">${E(tx("back"))}</button></div></section>`; }
+
 /* ---------- registry ---------- */
 try{ GNAME.g_gp="gpTitleKey"; ["it","fr","en"].forEach((l,i)=>{ T[l].gpTitleKey=TX.title[i]; }); TABG.g_gp="play"; SUBV.g_gp="play"; SUBT.g_gp="gpTitleKey";
-  GEXT.g_gp={n:()=>({}),ic:"guess",gk:"n13",r:()=>{ const G=GM; if(!G||!G.g) return homeHTML(""); if(G.g==="word") return wordHTML(G); if(G.g==="league") return leagueHTML(); if(G.g==="players") return playersHTML(); if(G.g==="player") return playerHTML(); if(G.g==="duels") return duelsHTML(); if(G.g==="invite") return inviteHTML(); if(G.g==="duel"&&G.fin) return duelEndHTML(G); return G.fin?endHTML(G):roundHTML(G); }}; }catch(e){}
+  GEXT.g_gp={n:()=>({}),ic:"guess",gk:"n13",r:()=>{ const G=GM; if(!G||!G.g) return homeHTML(""); if(G.g==="word") return wordHTML(G); if(G.g==="league") return leagueHTML(); if(G.g==="pass"&&!G.R) return passHTML(); if(G.g==="players") return playersHTML(); if(G.g==="player") return playerHTML(); if(G.g==="duels") return duelsHTML(); if(G.g==="invite") return inviteHTML(); if(G.g==="duel"&&G.fin) return duelEndHTML(G); return G.fin?endHTML(G):roundHTML(G); }}; }catch(e){}
 
 /* ---------- Goat Play home (the Play tab) ---------- */
 function streakHTML(){ const n=streakN(), pt=playedToday(); let dots=""; try{ const ds=duoDays(); for(let i=6;i>=0;i--){ const d=new Date(Date.now()-i*864e5), on=ds.has(dayKey(d.getTime())); dots+=`<span class="${on?"on":""}${i===0?" td":""}">${E((c=>c==="it"?"DLMMGVS":c==="fr"?"DLMMJVS":((GPD()||{}).__days||"SMTWTFS"))(GPL())[d.getDay()])}</span>`; } }catch(e){}
@@ -314,11 +342,11 @@ function homeHTML(rest){ const lad=ladder(), done=S.daily===today();
    ${streakHTML()}
    <div class="gpdaily${done?" done":""}"><div><small>${E(tx("daily"))}</small><b>${E(done?tx("dailyDone"):tx("dailyD"))}</b></div>${done?`<span class="gpchk">✓</span>`:`<button type="button" class="obgo gpdgo" data-gp="start" data-v="daily">${E(tx("playNow"))}</button>`}</div>
    <h2 class="hsec">${E(tx("choose"))}</h2>
-   <div class="gpgrid">${card("grape","🍇","gGrape")}${card("word","🔤","gWord")}${card("lie","🤥","gLie")}${card("pair","🍽️","gPair")}</div>
+   <div class="gpgrid">${card("grape","🍇","gGrape")}${card("word","🔤","gWord")}${card("lie","🤥","gLie")}${card("pair","🍽️","gPair")}${window.GP2?card("bluff","🎭","gBluff")+card("aroma","👃","gAroma")+card("label","🏷️","gLabel")+card("blind","🥂","gBlind")+card("pass","🛂","gPass"):""}</div>
    ${extra}
    ${socialCard()}
    ${lgCard()}
-   <h2 class="hsec">${E(tx("soon"))}</h2><ul class="gpsoon">${["soon1","soon2","soon3","soon4"].map(k=>`<li>${E(tx(k))}</li>`).join("")}</ul>
+   <h2 class="hsec">${E(tx("soon"))}</h2><ul class="gpsoon">${(window.GP2?["soonGeo","soonParty","soonSomm","soonVine"]:["soon1","soon2","soon3","soon4"]).map(k=>`<li>${E(tx(k))}</li>`).join("")}</ul>
    <div class="gpbridge"><small>Goat Academy</small><b>${E(tx("bridgeT"))}</b><p>${E(tx("bridgeD"))}</p><button type="button" class="btn" data-gp="academy">🎓 Goat Academy</button></div>
    ${pm?`<button type="button" class="gpset" data-go="settings">⚙️ ${E(t("meSet"))}</button>`:""}
   </section>`; }
@@ -525,6 +553,15 @@ html body .gpdgo{width:auto!important;min-height:46px!important;padding:0 22px!i
 .gpgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .gpgame{font:inherit;color:inherit;text-align:left;display:flex;flex-direction:column;gap:4px;padding:16px;border-radius:22px;border:2px solid var(--line,#eadfd4);border-bottom-width:5px;background:var(--surface,#fff);cursor:pointer;min-height:132px}
 .gpgame:active{transform:translateY(2px);border-bottom-width:3px}.gpgi{font-size:2rem;line-height:1}.gpgame b{font-size:1.05rem;line-height:1.2}.gpgame small{color:var(--muted,#6b5a5e);font-size:.88rem;line-height:1.3}
+.gplab{margin:6px auto 16px;max-width:320px;padding:22px 18px;border-radius:6px;background:#fbf6ec;color:#2b1a14;border:1px solid #d9c9a8;box-shadow:0 14px 30px -18px rgba(40,20,10,.55);text-align:center;font-family:Fraunces,Georgia,serif;display:flex;flex-direction:column;gap:6px}
+.gplab span{display:block;font-size:.86rem;letter-spacing:.02em}.gplab .l0{font-style:italic;font-size:.95rem}.gplab .l1{font-weight:800;font-size:1.45rem;letter-spacing:.06em;color:#6d1530}
+.gpsm{font-size:.78rem!important;opacity:.75}
+.gpnote{display:flex;gap:12px;align-items:flex-start;margin:4px 0 14px;padding:16px 18px;border-radius:18px;background:var(--card,#fff);border:1.5px solid var(--line,#eadfd4)}.gpnote span{font-size:1.6rem;line-height:1}.gpnote p{margin:0;font-size:1.05rem;line-height:1.45;font-style:italic}
+.gpreg{font-weight:700}.gppn{margin:0 0 12px;font-weight:700;color:var(--accent,#8c1d40)}
+.gppass{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:16px}
+.gpstamp{position:relative;display:flex;flex-direction:column;align-items:center;gap:4px;padding:16px 10px;border-radius:18px;border:2px dashed var(--line,#d8c8bb);background:transparent;color:inherit;font:inherit;cursor:pointer}
+.gpstamp span{font-size:1.7rem}.gpstamp b{font-size:.95rem}.gpstamp.on{border-style:solid;border-color:#8c1d40;background:rgba(140,29,64,.07)}.gpstamp i{position:absolute;top:6px;right:10px;font-style:normal;color:#8c1d40;font-weight:800}
+.gpstamp.big{margin:8px auto 12px;max-width:200px;border-style:solid;border-color:#8c1d40;transform:rotate(-4deg);cursor:default}
 .gpsoon{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}.gpsoon li{padding:12px 14px;border-radius:16px;border:1.5px dashed var(--line,#eadfd4);color:var(--muted,#6b5a5e);font-size:.95rem}
 .gpbridge{margin:22px 0 8px;padding:18px;border-radius:22px;background:var(--sunk,#f4ebe1)}.gpbridge b{font-size:1.08rem}.gpbridge p{margin:6px 0 12px;color:var(--muted,#6b5a5e)}
 .gpv{max-width:560px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
