@@ -38,5 +38,17 @@ const UI = {
  ptHost: S('host', 'organizza', 'hôte', 'anfitrión', 'anfitrião', 'Gastgeber', 'gospodarz'),
  ptYou: S('you', 'tu', 'vous', 'tú', 'você', 'du', 'ty', 'vos'),
  ptLeave: S('Leave the room', 'Esci dalla stanza', 'Quitter la salle', 'Salir de la sala', 'Sair da sala', 'Raum verlassen', 'Opuść pokój')
+ ,egCombo: S('combo', 'combo', 'combo', 'combo', 'combo', 'Combo', 'combo'),
+ egFast: S('Fast! +5 XP', 'Veloce! +5 XP', 'Rapide ! +5 XP', '¡Rápido! +5 XP', 'Rápido! +5 XP', 'Schnell! +5 XP', 'Szybko! +5 XP'),
+ egNew: S('New record!', 'Nuovo record!', 'Nouveau record !', '¡Nuevo récord!', 'Novo recorde!', 'Neuer Rekord!', 'Nowy rekord!'),
+ egPerfect: S('Perfect game!', 'Partita perfetta!', 'Partie parfaite !', '¡Partida perfecta!', 'Partida perfeita!', 'Perfektes Spiel!', 'Idealna gra!'),
+ egBest: S('Best', 'Record', 'Record', 'Récord', 'Recorde', 'Rekord', 'Rekord'),
+ egReview: S('Review your mistakes', 'Rivedi gli errori', 'Revoir vos erreurs', 'Repasa tus errores', 'Reveja seus erros', 'Deine Fehler', 'Przejrzyj błędy', 'Repasá tus errores'),
+ egRight: S('Right answer:', 'Risposta giusta:', 'Bonne réponse :', 'Respuesta correcta:', 'Resposta certa:', 'Richtige Antwort:', 'Poprawna odpowiedź:'),
+ egChest: S('Daily wine crate', 'Cassa del giorno', 'Caisse du jour', 'Caja del día', 'Caixa do dia', 'Kiste des Tages', 'Skrzynka dnia'),
+ egChestN: S('Finish {n} more games today to open it', 'Finisci altre {n} partite oggi per aprirla', 'Terminez encore {n} parties aujourd’hui pour l’ouvrir', 'Termina {n} partidas más hoy para abrirla', 'Termine mais {n} partidas hoje para abri-la', 'Spiel heute noch {n} Runden, um sie zu öffnen', 'Ukończ dziś jeszcze {n} gry, by ją otworzyć', 'Terminá {n} partidas más hoy para abrirla'),
+ egChestOpen: S('Crate opened: +{n} XP!', 'Cassa aperta: +{n} XP!', 'Caisse ouverte : +{n} XP !', '¡Caja abierta: +{n} XP!', 'Caixa aberta: +{n} XP!', 'Kiste geöffnet: +{n} XP!', 'Skrzynka otwarta: +{n} XP!'),
+ egChestDone: S('Today’s crate is open. A new one tomorrow!', 'La cassa di oggi è aperta. Domani ce n’è una nuova!', 'La caisse du jour est ouverte. Une nouvelle demain !', 'La caja de hoy ya está abierta. ¡Mañana hay otra!', 'A caixa de hoje está aberta. Amanhã tem outra!', 'Die heutige Kiste ist offen. Morgen gibt es eine neue!', 'Dzisiejsza skrzynka otwarta. Jutro nowa!'),
+ egNext3: S('Get {n} stars to master this level', 'Prendi {n} stelle per padroneggiare il livello', 'Obtenez {n} étoiles pour maîtriser ce niveau', 'Consigue {n} estrellas para dominar el nivel', 'Ganhe {n} estrelas para dominar o nível', 'Hol {n} Sterne, um das Level zu meistern', 'Zdobądź {n} gwiazdki, by opanować poziom', 'Conseguí {n} estrellas para dominar el nivel')
 };
 module.exports = { UI };

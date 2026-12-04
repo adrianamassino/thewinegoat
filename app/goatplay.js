@@ -10,7 +10,7 @@ if(typeof render!=="function"||typeof GEXT==="undefined") return;
 const GPX_ONLY=["pl"]; const GPL=()=>{ let c=""; try{ const q=new URLSearchParams(location.search).get("lang"); if(q&&GPX_ONLY.indexOf(q)>=0){ lsSet("twg-gplang",q); } else if(q){ localStorage.removeItem("twg-gplang"); } const g=lsGet("twg-gplang"); if(g&&GPX_ONLY.indexOf(g)>=0) return g; }catch(e){} try{ if(typeof lang==="string") c=lang; }catch(e){} if(!c){ try{ c=lsGet("twg-lang")||""; }catch(e){} } return c; };
 const GPD=()=>{ const c=GPL(); return (window.GPX&&window.GPX[c])||null; };
 const W=a=>{ const c=GPL(); if(c==="it") return a[0]; if(c==="fr") return a[1]; const d=GPD(); return (d&&d[a[2]])||a[2]; };
-(function(){ const c=GPL(); if(["es","es-ar","de","pt","pl"].indexOf(c)<0) return; window.GPXready=function(){ try{ if(typeof view!=="undefined"&&(view==="play"||view==="g_gp")) render(); }catch(e){} }; const sc=document.createElement("script"); sc.src="gp-i18n/"+c+".js?v=7"; document.head.appendChild(sc); })();
+(function(){ const c=GPL(); if(["es","es-ar","de","pt","pl"].indexOf(c)<0) return; window.GPXready=function(){ try{ if(typeof view!=="undefined"&&(view==="play"||view==="g_gp")) render(); }catch(e){} }; const sc=document.createElement("script"); sc.src="gp-i18n/"+c+".js?v=8"; document.head.appendChild(sc); })();
 const E=s=>esc(s);
 const KEY="twg-play";
 let S=(()=>{ try{ const x=JSON.parse(lsGet(KEY)||"null"); if(x&&typeof x==="object") return x; }catch(e){} return {xp:0,daily:"",n:{},ww:{}}; })();
@@ -232,8 +232,20 @@ function lvPool(g,lv){ const H=(window.GP2&&GP2.HARD)||{}, M=(window.GP2&&GP2.ME
     const med=(x,i)=>g==="grape"?M.grape.indexOf(x[0])>=0:M[g].indexOf(i)>=0; return base.filter((x,i)=>lv===2?med(x,i):!med(x,i)); }
   const arr=GP2[{bluff:"BLUFF",aroma:"AROMA",label:"LABEL",blind:"BLIND"}[g]]; return arr.filter(x=>(x.d||1)===lv); }
 function lvPick(g,lv,n){ let a=pick(lvPool(g,lv),n); if(a.length<n){ const near=lv===1?[2]:lv===2?[1,3]:[2]; near.forEach(l=>{ if(a.length<n) a=a.concat(pick(lvPool(g,l),n-a.length)); }); } return a; }
+const stars=n=>"★".repeat(n)+(n<3?`<span class="gpst0">${"★".repeat(3-n)}</span>`:"");
+function egRev(G){ const bad=(G.R||[]).filter(r=>r.done&&!r.ok); if(!bad.length) return "";
+  const row=r=>{ let q="",a=""; const x=r.x;
+    if(r.t==="grape"){ q=W(x[2][0]); a=x[0]; } else if(r.t==="lie"){ q=tx("lieQ"); a=W(x[0][x[1]]); } else if(r.t==="pair"){ q=W(x[0]); a=W(x[1][0]); }
+    else if(r.t==="mc"){ q=(x.lab?x.lab[1]+" · ":"")+W(x.p); a=W(x.o[0]); } else return "";
+    return `<li><span>${E(q)}</span><b>${E(tx("egRight"))} ${E(a)}</b></li>`; };
+  return `<details class="gprev"><summary>📝 ${E(tx("egReview"))} (${bad.length})</summary><ol>${bad.map(row).join("")}</ol></details>`; }
+function egEnd(G){ if(G.stars===undefined) return ""; let h=`<div class="gpstars s${G.stars}">${[1,2,3].map(i=>`<span class="${i<=G.stars?"on":""}" style="animation-delay:${i*0.18}s">★</span>`).join("")}</div>`;
+  if(G.stars===3) h+=`<p class="gprec">🏆 ${E(tx("egPerfect"))}</p>`; else if(G.newRec) h+=`<p class="gprec">🎉 ${E(tx("egNew"))}</p>`;
+  if(G.maxc>=3) h+=`<p class="gpsub">🔥 ${G.maxc} ${E(tx("egCombo"))}</p>`;
+  const ch=S.ch||{n:0}; h+=`<div class="gpchest${G.chest?" open":""}"><span>${G.chest?"🎁":"📦"}</span><div><b>${E(tx("egChest"))}</b><small>${G.chest?E(fill(tx("egChestOpen"),{n:G.chest})):ch.open?E(tx("egChestDone")):E(fill(tx("egChestN"),{n:Math.max(0,3-ch.n)}))}</small>${!ch.open?`<i style="--p:${Math.min(1,ch.n/3)}"></i>`:""}</div></div>`;
+  return h+egRev(G); }
 function lvlHTML(g){ const k={grape:"gGrape",lie:"gLie",pair:"gPair",bluff:"gBluff",aroma:"gAroma",label:"gLabel",blind:"gBlind"}[g]; const cur=(S.lv&&S.lv[g])||1;
-  return `<section class="view gpv">${topBar(0,"")}<h2 class="gph">${E(tx(k))}</h2><p class="gpsub">${E(tx("lvT"))}</p><div class="gplvl">${[1,2,3].map(l=>`<button type="button" class="gplvb l${l}${l===cur?" cur":""}" data-gp="start" data-v="${g}:${l}"><span>${["","🌱","🍇","🏆"][l]}</span><b>${E(tx("lv"+l))}</b><small>${E(tx("lv"+l+"D"))}</small></button>`).join("")}</div>
+  return `<section class="view gpv">${topBar(0,"")}<h2 class="gph">${E(tx(k))}</h2><p class="gpsub">${E(tx("lvT"))}</p><div class="gplvl">${[1,2,3].map(l=>`<button type="button" class="gplvb l${l}${l===cur?" cur":""}" data-gp="start" data-v="${g}:${l}"><span>${["","🌱","🍇","🏆"][l]}</span><b>${E(tx("lv"+l))} <em class="gpst">${stars((S.st||{})[g+":"+l]||0)}</em></b><small>${E(tx("lv"+l+"D"))}</small></button>`).join("")}</div>
    <div class="row"><button type="button" class="btn" data-go="play">${E(tx("back"))}</button></div></section>`; }
 function start(g,daily){ let R=[], lv=0;
   if(g.indexOf(":")>0&&g.indexOf("reg:")!==0){ lv=+g.split(":")[1]||1; g=g.split(":")[0]; }
@@ -257,7 +269,8 @@ function prep(r){ r.done=false; r.ok=null; r.pickd=null;
   if(r.t==="lie"){ r.ord=shuffle([0,1,2]); }
   if(r.t==="pair"){ r.ord=shuffle([0,1,2]); }
   if(r.t==="mc"){ r.ord=shuffle(r.x.o.map((_,i)=>i)); } }
-function roundHTML(G){ const r=G.R[G.i], p=(G.i+(r.done?1:0))/G.R.length; let h=`<section class="view gpv">${topBar(p,`${G.lv?`<span class="gplvc">${["","🌱","🍇","🏆"][G.lv]}</span>`:""}<span class="gpxp">⚡ ${G.xp}</span>`)}`;
+function roundHTML(G){ const r=G.R[G.i], p=(G.i+(r.done?1:0))/G.R.length; if(!r.t0) r.t0=Date.now(); let h=`<section class="view gpv">${topBar(p,`${G.combo>=2?`<span class="gpcombo${G.combo>=5?" hot":""}">🔥${G.combo}</span>`:""}${G.lv?`<span class="gplvc">${["","🌱","🍇","🏆"][G.lv]}</span>`:""}<span class="gpxp">⚡ ${G.xp}</span>`)}`;
+  if(r.done&&r.ok&&r.xpg) h+=`<p class="gpxpg">+${r.xpg} XP${r.fast?` · ⚡ ${E(tx("egFast").replace(/\s*\+5 XP/,""))}`:""}${G.combo>=3?` · 🔥 ${G.combo} ${E(tx("egCombo"))}${G.combo>=5?" ×2":" ×1,5"}`:""}</p>`;
   if(r.t==="grape"){
     h+=`<h2 class="gph">${E(tx("whoAmI"))}</h2><ol class="gpclues">${r.x[2].slice(0,r.clues).map(c=>`<li>${E(W(c))}</li>`).join("")}</ol>`;
     if(!r.done&&r.clues<4) h+=`<button type="button" class="btn ghost gpmore" data-gp="clue">💡 ${E(tx("another"))}</button>`;
@@ -289,10 +302,20 @@ function answer(v){ const G=GM, r=G.R[G.i]; if(r.done) return; let ok=false, xp=
   else if(r.t==="lie"){ ok=+v===r.x[1]; r.pickd=+v; xp=ok?10:0; }
   else { ok=+v===0; r.pickd=+v; xp=ok?10:0; }
   if(G.lv) xp=Math.round(xp*LVX[G.lv]);
+  /* engagement: combo (3 right in a row ×1.5, 5 ×2), quick answer +5, sound and a small vibration */
+  G.combo=ok?(G.combo||0)+1:0; G.maxc=Math.max(G.maxc||0,G.combo); r.fast=ok&&r.t!=="grape"&&r.t0&&Date.now()-r.t0<8000;
+  if(ok){ if(G.combo>=5) xp*=2; else if(G.combo>=3) xp=Math.round(xp*1.5); if(r.fast) xp+=5; } r.xpg=xp;
+  try{ const sf=window.TWG_SFX; if(sf) sf.play(ok?(G.combo>=3&&G.combo%2===1?"streak":"correct"):"wrong"); }catch(e){}
+  try{ if(navigator.vibrate) navigator.vibrate(ok?15:[30,40,30]); }catch(e){}
   r.done=true; r.ok=ok; if(ok){ G.score++; G.xp+=xp; } render(); }
 function nextRound(){ const G=GM; if(G.i<G.R.length-1){ G.i++; render(); window.scrollTo(0,0); return; }
   let bonus=0; if(G.g==="daily"&&S.daily!==today()){ S.daily=today(); bonus=50; }
   if(G.g==="pass"&&G.reg){ S.pass=S.pass||{}; G.stamp=G.score>=2; if(G.stamp&&!S.pass[G.reg]){ S.pass[G.reg]=today(); bonus+=30; } save(); }
+  if(G.R&&G.R.length&&G.g!=="duel"){ const ratio=G.score/G.R.length; G.stars=ratio>=1?3:ratio>=.8?2:ratio>=.5?1:0;
+    if(G.lv){ S.st=S.st||{}; const k=G.g+":"+G.lv, prev=S.st[k]||0; G.newRec=G.stars>prev&&G.stars>0; if(G.newRec) S.st[k]=G.stars; }
+    const td=today(); if(!S.ch||S.ch.d!==td) S.ch={d:td,n:0,open:false}; S.ch.n++;
+    if(S.ch.n>=3&&!S.ch.open){ S.ch.open=true; G.chest=20+Math.floor(Math.random()*5)*10; bonus+=G.chest; } save();
+    try{ const sf=window.TWG_SFX; if(sf) sf.play(G.stars===3?"fanfare":"complete"); }catch(e){} }
   G.xp+=bonus+5; G.fin=true; award(G.g,G.score,G.xp); if(G.g==="duel"&&G.ch) duelSave(G); render(); window.scrollTo(0,0); }
 function endHTML(G){ const lad=ladder();
   if(G.g==="pass"&&G.reg){ const reg=GP2.PASS.find(z=>z.id===G.reg);
@@ -304,6 +327,7 @@ function endHTML(G){ const lad=ladder();
    <div class="mtstats"><div><b>${G.score}/${G.R.length}</b><span>${E(tx("score"))}</span></div><div><b>+${G.xp}</b><span>XP</span></div><div><b>${lad.i+1}</b><span>${E(tx("lvl"))}</span></div></div>
    <p class="gplad">${E(lad.name)}${lad.next?` · ${E(tx("toNext").replace("{n}",lad.next))}`:""}</p>
    <button type="button" class="obgo gpshare" data-gp="share">📣 ${E(tx("share"))}</button>
+   ${egEnd(G)}
    ${G.lv?`<p class="gplvtag">${["","🌱","🍇","🏆"][G.lv]} ${E(tx("lv"+G.lv))}</p>`:""}
    <div class="row">${G.g==="daily"?"":`<button type="button" class="btn primary" data-gp="start" data-v="${G.lv?G.g+":"+G.lv:G.g}">${E(tx(G.lv?"lvAgain":"again"))}</button>`}${G.lv&&G.lv<3&&G.score>=G.R.length/2?`<button type="button" class="btn primary" data-gp="start" data-v="${G.g}:${G.lv+1}">${E(tx("lvUp"))}</button>`:""}<button type="button" class="btn" data-go="play">${E(tx("back"))}</button></div></div></section>`; }
 
@@ -682,6 +706,16 @@ html body .gpdgo{width:auto!important;min-height:46px!important;padding:0 22px!i
 .ptpl li.me{border-color:#8c1d40}.ptr{width:26px;text-align:center}.ptn{flex:1}.ptn em{font-style:normal;opacity:.6;font-size:.85em}.pta{font-weight:700;font-size:.9rem}.ptpl b{min-width:40px;text-align:right}
 .ptgo{width:100%;margin:6px 0 12px}.ptwait{text-align:center;opacity:.85;margin:10px 0}.ptqn{margin:0 0 6px;font-weight:700;opacity:.75}.ptwin{font-weight:700;font-size:1.1rem}
 .ptclues{margin:6px 0 14px;padding-left:1.2em;display:flex;flex-direction:column;gap:6px}.gpopt.pick{border-color:#8c1d40;background:rgba(140,29,64,.08)}
+.gpcombo{font-weight:800;margin-right:6px;color:#c2410c;animation:gppop .35s ease}.gpcombo.hot{color:#dc2626;text-shadow:0 0 8px rgba(255,120,0,.45)}
+.gpxpg{margin:8px 0 0;text-align:center;font-weight:800;color:#8c1d40;animation:gppop .35s ease}
+@keyframes gppop{0%{transform:scale(.6);opacity:0}70%{transform:scale(1.12)}100%{transform:scale(1);opacity:1}}
+.gpstars{display:flex;justify-content:center;gap:8px;margin:6px 0 4px;font-size:2.4rem;line-height:1}.gpstars span{color:#d9cfc5;transform:scale(.6);animation:gpstar .45s forwards}.gpstars span.on{color:#e0a526}
+@keyframes gpstar{to{transform:scale(1)}}.gplvb .gpst0{display:inline;font-size:inherit;grid-row:auto;color:#d9cfc5}.gplvb .gpst{display:inline;background:none;height:auto;width:auto;font-style:normal;color:#e0a526;font-size:.9rem;letter-spacing:1px}
+.gprec{margin:4px 0 8px;font-weight:800;font-size:1.05rem;text-align:center}
+.gpchest{display:flex;gap:12px;align-items:center;margin:10px 0;padding:12px 14px;border-radius:16px;background:rgba(224,165,38,.12);text-align:left}.gpchest span{font-size:1.8rem}.gpchest div{flex:1;display:flex;flex-direction:column;gap:3px}
+.gpchest small{opacity:.85}.gpchest i{display:block;height:6px;border-radius:9px;background:rgba(0,0,0,.08);position:relative;overflow:hidden}.gpchest i:after{content:"";position:absolute;inset:0;width:calc(var(--p)*100%);background:#e0a526;border-radius:9px}
+.gpchest.open{background:rgba(140,29,64,.1);animation:gppop .5s ease}
+.gprev{margin:10px 0;text-align:left}.gprev summary{cursor:pointer;font-weight:700}.gprev ol{margin:8px 0 0;padding-left:1.2em;display:flex;flex-direction:column;gap:8px}.gprev li span{display:block;font-size:.9rem;opacity:.85}.gprev li b{font-size:.9rem;color:#1f7a3a}
 .gplvl{display:flex;flex-direction:column;gap:10px;margin:6px 0 16px}
 .gplvb{display:grid!important;grid-template-columns:44px 1fr;grid-template-rows:auto auto;column-gap:10px;align-items:center;text-align:left;height:auto!important;min-height:84px;max-height:none!important;overflow:visible!important;white-space:normal;line-height:1.3;padding:16px 18px;border-radius:20px;border:2px solid var(--line,#eadfd4);background:var(--card,#fff);color:inherit;font:inherit;cursor:pointer}
 .gplvb span{grid-row:1/3;font-size:1.9rem;text-align:center}.gplvb b{font-size:1.1rem}.gplvb small{opacity:.75}
