@@ -10,7 +10,7 @@ if(typeof render!=="function"||typeof GEXT==="undefined") return;
 const GPX_ONLY=["pl"]; const GPL=()=>{ let c=""; try{ const q=new URLSearchParams(location.search).get("lang"); if(q&&GPX_ONLY.indexOf(q)>=0){ lsSet("twg-gplang",q); } else if(q){ localStorage.removeItem("twg-gplang"); } const g=lsGet("twg-gplang"); if(g&&GPX_ONLY.indexOf(g)>=0) return g; }catch(e){} try{ if(typeof lang==="string") c=lang; }catch(e){} if(!c){ try{ c=lsGet("twg-lang")||""; }catch(e){} } return c; };
 const GPD=()=>{ const c=GPL(); return (window.GPX&&window.GPX[c])||null; };
 const W=a=>{ const c=GPL(); if(c==="it") return a[0]; if(c==="fr") return a[1]; const d=GPD(); return (d&&d[a[2]])||a[2]; };
-(function(){ const c=GPL(); if(["es","es-ar","de","pt","pl"].indexOf(c)<0) return; window.GPXready=function(){ try{ if(typeof view!=="undefined"&&(view==="play"||view==="g_gp")) render(); }catch(e){} }; const sc=document.createElement("script"); sc.src="gp-i18n/"+c+".js?v=5"; document.head.appendChild(sc); })();
+(function(){ const c=GPL(); if(["es","es-ar","de","pt","pl"].indexOf(c)<0) return; window.GPXready=function(){ try{ if(typeof view!=="undefined"&&(view==="play"||view==="g_gp")) render(); }catch(e){} }; const sc=document.createElement("script"); sc.src="gp-i18n/"+c+".js?v=6"; document.head.appendChild(sc); })();
 const E=s=>esc(s);
 const KEY="twg-play";
 let S=(()=>{ try{ const x=JSON.parse(lsGet(KEY)||"null"); if(x&&typeof x==="object") return x; }catch(e){} return {xp:0,daily:"",n:{},ww:{}}; })();
@@ -225,24 +225,38 @@ const WW=[
 /* ---------- game shell ---------- */
 const pick=(a,n)=>shuffle(a).slice(0,n);
 function topBar(p,right){ return `<div class="mthead"><button type="button" class="btn ghost mtq" data-gp="quit" aria-label="✕">✕</button><div class="mtprog"><i style="width:${Math.round(p*100)}%"></i></div>${right||""}</div>`; }
-function start(g,daily){ let R=[];
-  if(g==="grape") R=pick(GR,6).map(x=>({t:"grape",x}));
-  if(g==="lie") R=pick(LIE,6).map(x=>({t:"lie",x}));
-  if(g==="pair") R=pick(PAIR,6).map(x=>({t:"pair",x}));
+/* difficulty levels: 1 easy, 2 medium, 3 hard (hard content in gp2-data.js) */
+const LVG=["grape","lie","pair","bluff","aroma","label","blind"], LVX=[1,1,1.5,2];
+function lvPool(g,lv){ const H=(window.GP2&&GP2.HARD)||{}, M=(window.GP2&&GP2.MED)||{grape:[],lie:[],pair:[]};
+  const base={grape:GR,lie:LIE,pair:PAIR}[g]; if(base){ if(lv===3&&H[g]&&H[g].length) return H[g];
+    const med=(x,i)=>g==="grape"?M.grape.indexOf(x[0])>=0:M[g].indexOf(i)>=0; return base.filter((x,i)=>lv===2?med(x,i):!med(x,i)); }
+  const arr=GP2[{bluff:"BLUFF",aroma:"AROMA",label:"LABEL",blind:"BLIND"}[g]]; return arr.filter(x=>(x.d||1)===lv); }
+function lvPick(g,lv,n){ let a=pick(lvPool(g,lv),n); if(a.length<n){ const near=lv===1?[2]:lv===2?[1,3]:[2]; near.forEach(l=>{ if(a.length<n) a=a.concat(pick(lvPool(g,l),n-a.length)); }); } return a; }
+function lvlHTML(g){ const k={grape:"gGrape",lie:"gLie",pair:"gPair",bluff:"gBluff",aroma:"gAroma",label:"gLabel",blind:"gBlind"}[g]; const cur=(S.lv&&S.lv[g])||1;
+  return `<section class="view gpv">${topBar(0,"")}<h2 class="gph">${E(tx(k))}</h2><p class="gpsub">${E(tx("lvT"))}</p><div class="gplvl">${[1,2,3].map(l=>`<button type="button" class="gplvb l${l}${l===cur?" cur":""}" data-gp="start" data-v="${g}:${l}"><span>${["","🌱","🍇","🏆"][l]}</span><b>${E(tx("lv"+l))}</b><small>${E(tx("lv"+l+"D"))}</small></button>`).join("")}</div>
+   <div class="row"><button type="button" class="btn" data-go="play">${E(tx("back"))}</button></div></section>`; }
+function start(g,daily){ let R=[], lv=0;
+  if(g.indexOf(":")>0&&g.indexOf("reg:")!==0){ lv=+g.split(":")[1]||1; g=g.split(":")[0]; }
+  if(LVG.indexOf(g)>=0&&window.GP2&&!lv){ GM={k:"g_gp",g:"lvl",game:g}; view="g_gp"; render(); window.scrollTo(0,0); return; }
+  if(lv){ S.lv=S.lv||{}; S.lv[g]=lv; save(); }
+  if(g==="grape") R=(lv?lvPick("grape",lv,6):pick(GR,6)).map(x=>({t:"grape",x,lv}));
+  if(g==="lie") R=(lv?lvPick("lie",lv,6):pick(LIE,6)).map(x=>({t:"lie",x}));
+  if(g==="pair") R=(lv?lvPick("pair",lv,6):pick(PAIR,6)).map(x=>({t:"pair",x}));
   if(g==="daily") R=shuffle([...pick(GR,2).map(x=>({t:"grape",x})),...pick(LIE,2).map(x=>({t:"lie",x})),...pick(PAIR,1).map(x=>({t:"pair",x}))]);
   if(g==="word"){ startWord(false); return; }
   const GK={bluff:"BLUFF",aroma:"AROMA",label:"LABEL",blind:"BLIND"};
-  if(GK[g]){ if(!window.GP2) return; R=pick(GP2[GK[g]],6).map(x=>({t:"mc",gm:g,x})); }
+  if(GK[g]){ if(!window.GP2) return; R=lvPick(g,lv||1,6).map(x=>({t:"mc",gm:g,x})); }
   if(g==="pass"){ GM={k:"g_gp",g:"pass"}; view="g_gp"; render(); window.scrollTo(0,0); return; }
   if(g.indexOf("reg:")===0){ const reg=(window.GP2?GP2.PASS:[]).find(z=>z.id===g.slice(4)); if(!reg) return; R=reg.q.map(x=>({t:"mc",gm:"pass",x,reg})); g="pass"; R.forEach(prep); GM={k:"g_gp",g,R,i:0,score:0,xp:0,fin:false,reg:reg.id}; view="g_gp"; render(); window.scrollTo(0,0); return; }
   R.forEach(prep);
-  GM={k:"g_gp",g,R,i:0,score:0,xp:0,fin:false}; view="g_gp"; render(); window.scrollTo(0,0); }
+  GM={k:"g_gp",g,R,i:0,score:0,xp:0,fin:false,lv}; view="g_gp"; render(); window.scrollTo(0,0); }
 function prep(r){ r.done=false; r.ok=null; r.pickd=null;
-  if(r.t==="grape"){ r.clues=1; const others=pick(GR.filter(z=>z!==r.x&&z[1]===r.x[1]),3); r.opts=shuffle([r.x,...others]).map(z=>z[0]); }
+  if(r.t==="grape"){ const all=GR.concat((window.GP2&&GP2.HARD&&GP2.HARD.grape)||[]), pool=r.lv===3?all:r.lv?GR:GR; r.clues=r.lv===1?2:1;
+    const others=pick(pool.filter(z=>z[0]!==r.x[0]&&z[1]===r.x[1]),r.lv===3?5:3); r.opts=shuffle([r.x,...others]).map(z=>z[0]); }
   if(r.t==="lie"){ r.ord=shuffle([0,1,2]); }
   if(r.t==="pair"){ r.ord=shuffle([0,1,2]); }
   if(r.t==="mc"){ r.ord=shuffle(r.x.o.map((_,i)=>i)); } }
-function roundHTML(G){ const r=G.R[G.i], p=(G.i+(r.done?1:0))/G.R.length; let h=`<section class="view gpv">${topBar(p,`<span class="gpxp">⚡ ${G.xp}</span>`)}`;
+function roundHTML(G){ const r=G.R[G.i], p=(G.i+(r.done?1:0))/G.R.length; let h=`<section class="view gpv">${topBar(p,`${G.lv?`<span class="gplvc">${["","🌱","🍇","🏆"][G.lv]}</span>`:""}<span class="gpxp">⚡ ${G.xp}</span>`)}`;
   if(r.t==="grape"){
     h+=`<h2 class="gph">${E(tx("whoAmI"))}</h2><ol class="gpclues">${r.x[2].slice(0,r.clues).map(c=>`<li>${E(W(c))}</li>`).join("")}</ol>`;
     if(!r.done&&r.clues<4) h+=`<button type="button" class="btn ghost gpmore" data-gp="clue">💡 ${E(tx("another"))}</button>`;
@@ -273,6 +287,7 @@ function answer(v){ const G=GM, r=G.R[G.i]; if(r.done) return; let ok=false, xp=
   if(r.t==="grape"){ ok=v===r.x[0]; r.pickd=v; xp=ok?[0,20,15,10,5][r.clues]:0; }
   else if(r.t==="lie"){ ok=+v===r.x[1]; r.pickd=+v; xp=ok?10:0; }
   else { ok=+v===0; r.pickd=+v; xp=ok?10:0; }
+  if(G.lv) xp=Math.round(xp*LVX[G.lv]);
   r.done=true; r.ok=ok; if(ok){ G.score++; G.xp+=xp; } render(); }
 function nextRound(){ const G=GM; if(G.i<G.R.length-1){ G.i++; render(); window.scrollTo(0,0); return; }
   let bonus=0; if(G.g==="daily"&&S.daily!==today()){ S.daily=today(); bonus=50; }
@@ -288,7 +303,8 @@ function endHTML(G){ const lad=ladder();
    <div class="mtstats"><div><b>${G.score}/${G.R.length}</b><span>${E(tx("score"))}</span></div><div><b>+${G.xp}</b><span>XP</span></div><div><b>${lad.i+1}</b><span>${E(tx("lvl"))}</span></div></div>
    <p class="gplad">${E(lad.name)}${lad.next?` · ${E(tx("toNext").replace("{n}",lad.next))}`:""}</p>
    <button type="button" class="obgo gpshare" data-gp="share">📣 ${E(tx("share"))}</button>
-   <div class="row">${G.g==="daily"?"":`<button type="button" class="btn primary" data-gp="start" data-v="${G.g}">${E(tx("again"))}</button>`}<button type="button" class="btn" data-go="play">${E(tx("back"))}</button></div></div></section>`; }
+   ${G.lv?`<p class="gplvtag">${["","🌱","🍇","🏆"][G.lv]} ${E(tx("lv"+G.lv))}</p>`:""}
+   <div class="row">${G.g==="daily"?"":`<button type="button" class="btn primary" data-gp="start" data-v="${G.lv?G.g+":"+G.lv:G.g}">${E(tx(G.lv?"lvAgain":"again"))}</button>`}${G.lv&&G.lv<3&&G.score>=G.R.length/2?`<button type="button" class="btn primary" data-gp="start" data-v="${G.g}:${G.lv+1}">${E(tx("lvUp"))}</button>`:""}<button type="button" class="btn" data-go="play">${E(tx("back"))}</button></div></div></section>`; }
 
 /* ---------- WineWord ---------- */
 const dayN=()=>Math.floor(Date.now()/864e5);
@@ -325,7 +341,7 @@ function passHTML(){ const P=(window.GP2&&GP2.PASS)||[], got=S.pass||{}, n=P.fil
 
 /* ---------- registry ---------- */
 try{ GNAME.g_gp="gpTitleKey"; ["it","fr","en"].forEach((l,i)=>{ T[l].gpTitleKey=TX.title[i]; }); TABG.g_gp="play"; SUBV.g_gp="play"; SUBT.g_gp="gpTitleKey";
-  GEXT.g_gp={n:()=>({}),ic:"guess",gk:"n13",r:()=>{ const G=GM; if(!G||!G.g) return homeHTML(""); if(G.g==="word") return wordHTML(G); if(G.g==="league") return leagueHTML(); if(G.g==="pass"&&!G.R) return passHTML(); if(G.g==="players") return playersHTML(); if(G.g==="player") return playerHTML(); if(G.g==="duels") return duelsHTML(); if(G.g==="invite") return inviteHTML(); if(G.g==="duel"&&G.fin) return duelEndHTML(G); return G.fin?endHTML(G):roundHTML(G); }}; }catch(e){}
+  GEXT.g_gp={n:()=>({}),ic:"guess",gk:"n13",r:()=>{ const G=GM; if(!G||!G.g) return homeHTML(""); if(G.g==="word") return wordHTML(G); if(G.g==="league") return leagueHTML(); if(G.g==="pass"&&!G.R) return passHTML(); if(G.g==="lvl") return lvlHTML(G.game); if(G.g==="players") return playersHTML(); if(G.g==="player") return playerHTML(); if(G.g==="duels") return duelsHTML(); if(G.g==="invite") return inviteHTML(); if(G.g==="duel"&&G.fin) return duelEndHTML(G); return G.fin?endHTML(G):roundHTML(G); }}; }catch(e){}
 
 /* ---------- Goat Play home (the Play tab) ---------- */
 function streakHTML(){ const n=streakN(), pt=playedToday(); let dots=""; try{ const ds=duoDays(); for(let i=6;i>=0;i--){ const d=new Date(Date.now()-i*864e5), on=ds.has(dayKey(d.getTime())); dots+=`<span class="${on?"on":""}${i===0?" td":""}">${E((c=>c==="it"?"DLMMGVS":c==="fr"?"DLMMJVS":((GPD()||{}).__days||"SMTWTFS"))(GPL())[d.getDay()])}</span>`; } }catch(e){}
@@ -553,6 +569,11 @@ html body .gpdgo{width:auto!important;min-height:46px!important;padding:0 22px!i
 .gpgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .gpgame{font:inherit;color:inherit;text-align:left;display:flex;flex-direction:column;gap:4px;padding:16px;border-radius:22px;border:2px solid var(--line,#eadfd4);border-bottom-width:5px;background:var(--surface,#fff);cursor:pointer;min-height:132px}
 .gpgame:active{transform:translateY(2px);border-bottom-width:3px}.gpgi{font-size:2rem;line-height:1}.gpgame b{font-size:1.05rem;line-height:1.2}.gpgame small{color:var(--muted,#6b5a5e);font-size:.88rem;line-height:1.3}
+.gplvl{display:flex;flex-direction:column;gap:10px;margin:6px 0 16px}
+.gplvb{display:grid!important;grid-template-columns:44px 1fr;grid-template-rows:auto auto;column-gap:10px;align-items:center;text-align:left;height:auto!important;min-height:84px;max-height:none!important;overflow:visible!important;white-space:normal;line-height:1.3;padding:16px 18px;border-radius:20px;border:2px solid var(--line,#eadfd4);background:var(--card,#fff);color:inherit;font:inherit;cursor:pointer}
+.gplvb span{grid-row:1/3;font-size:1.9rem;text-align:center}.gplvb b{font-size:1.1rem}.gplvb small{opacity:.75}
+.gplvb.l1{border-color:#9cc59a}.gplvb.l2{border-color:#c99aa9}.gplvb.l3{border-color:#d9b25a}.gplvb.cur{box-shadow:0 0 0 3px rgba(140,29,64,.18)}
+.gplvc{font-size:1.05rem;margin-right:6px}.gplvtag{margin:4px 0 10px;font-weight:700;text-align:center}
 .gplab{margin:6px auto 16px;max-width:320px;padding:22px 18px;border-radius:6px;background:#fbf6ec;color:#2b1a14;border:1px solid #d9c9a8;box-shadow:0 14px 30px -18px rgba(40,20,10,.55);text-align:center;font-family:Fraunces,Georgia,serif;display:flex;flex-direction:column;gap:6px}
 .gplab span{display:block;font-size:.86rem;letter-spacing:.02em}.gplab .l0{font-style:italic;font-size:.95rem}.gplab .l1{font-weight:800;font-size:1.45rem;letter-spacing:.06em;color:#6d1530}
 .gpsm{font-size:.78rem!important;opacity:.75}
