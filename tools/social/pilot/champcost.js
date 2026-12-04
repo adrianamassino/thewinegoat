@@ -70,7 +70,7 @@ function bgChamp(t, warm = 0) {
   for (let i = 0; i < 34; i++) { const sp = 18 + rnd(i) * 34, y = H - ((t * sp + rnd(i * 3) * H) % H), x = rnd(i * 7) * W + Math.sin(t * .7 + i) * 26, r = 3 + rnd(i * 5) * 7;
     c.strokeStyle = `rgba(184,134,43,${.18 + .2 * rnd(i * 2)})`; c.lineWidth = 2; c.beginPath(); c.arc(x, y, r, 0, 7); c.stroke(); }
 }
-function brandX(dark) { const im = IMG.logo; c.save(); if (dark) { c.shadowColor = 'rgba(0,0,0,.55)'; c.shadowBlur = 18; }
+function brandX(dark, a = 1) { if (a <= 0) return; const im = IMG.logo; c.save(); c.globalAlpha = Math.min(1, a); if (dark) { c.shadowColor = 'rgba(0,0,0,.55)'; c.shadowBlur = 18; }
   c.drawImage(im, 64, 150, 96, 96 * im.height / im.width); const wm = dark ? IMG.wm : IMG.wmd, wh = 92; c.drawImage(wm, 170, 204 - wh / 2, wh * wm.width / wm.height, wh); c.restore(); }
 function titleTxt(s, y, size, col, k = 1) { if (k <= 0) return; c.save(); c.globalAlpha = Math.min(1, k); fitTxt(s, 540, y, size, 960, { serif: true, w: 800, col }); c.restore(); }
 function bigNum(s, x, y, k, col) { if (k <= 0) return; c.save(); c.translate(x, y); c.scale(k, k); c.shadowColor = 'rgba(255,250,235,.95)'; c.shadowBlur = 26; fitTxt(s, 0, 0, 116, 460, { serif: true, w: 800, col }); c.restore(); }
@@ -366,7 +366,8 @@ window.draw = function (t) {
   const dark = drawShots(t);
   c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1;
   badgeRow(t, dark);
-  if (t < S.end) brandX(dark);
+  // the logo steps aside while the autoclave pulls back, so the tank and its label never run under it
+  if (t < S.end) brandX(dark, t > T.auto - .15 && t < T.big + .75 ? Math.max(1 - seg(t, T.auto - .15, T.auto + .15), seg(t, T.big + .35, T.big + .75)) : 1);
   capsLight(t, dark);
   const fin = seg(t, 0, .35); if (fin < 1) { c.fillStyle = `rgba(20,12,4,${1 - fin})`; c.fillRect(0, 0, W, H); }
 };
