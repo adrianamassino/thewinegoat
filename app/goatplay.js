@@ -10,7 +10,7 @@ if(typeof render!=="function"||typeof GEXT==="undefined") return;
 const GPX_ONLY=["pl"]; const GPL=()=>{ let c=""; try{ const q=new URLSearchParams(location.search).get("lang"); if(q&&GPX_ONLY.indexOf(q)>=0){ lsSet("twg-gplang",q); } else if(q){ localStorage.removeItem("twg-gplang"); } const g=lsGet("twg-gplang"); if(g&&GPX_ONLY.indexOf(g)>=0) return g; }catch(e){} try{ if(typeof lang==="string") c=lang; }catch(e){} if(!c){ try{ c=lsGet("twg-lang")||""; }catch(e){} } return c; };
 const GPD=()=>{ const c=GPL(); return (window.GPX&&window.GPX[c])||null; };
 const W=a=>{ const c=GPL(); if(c==="it") return a[0]; if(c==="fr") return a[1]; const d=GPD(); return (d&&d[a[2]])||a[2]; };
-(function(){ const c=GPL(); if(["es","es-ar","de","pt","pl"].indexOf(c)<0) return; window.GPXready=function(){ try{ if(typeof view!=="undefined"&&(view==="play"||view==="g_gp")) render(); }catch(e){} }; const sc=document.createElement("script"); sc.src="gp-i18n/"+c+".js?v=3"; document.head.appendChild(sc); })();
+(function(){ const c=GPL(); if(["es","es-ar","de","pt","pl"].indexOf(c)<0) return; window.GPXready=function(){ try{ if(typeof view!=="undefined"&&(view==="play"||view==="g_gp")) render(); }catch(e){} }; const sc=document.createElement("script"); sc.src="gp-i18n/"+c+".js?v=4"; document.head.appendChild(sc); })();
 const E=s=>esc(s);
 const KEY="twg-play";
 let S=(()=>{ try{ const x=JSON.parse(lsGet(KEY)||"null"); if(x&&typeof x==="object") return x; }catch(e){} return {xp:0,daily:"",n:{},ww:{}}; })();
@@ -261,7 +261,7 @@ function answer(v){ const G=GM, r=G.R[G.i]; if(r.done) return; let ok=false, xp=
   r.done=true; r.ok=ok; if(ok){ G.score++; G.xp+=xp; } render(); }
 function nextRound(){ const G=GM; if(G.i<G.R.length-1){ G.i++; render(); window.scrollTo(0,0); return; }
   let bonus=0; if(G.g==="daily"&&S.daily!==today()){ S.daily=today(); bonus=50; }
-  G.xp+=bonus+5; G.fin=true; award(G.g,G.score,G.xp); render(); window.scrollTo(0,0); }
+  G.xp+=bonus+5; G.fin=true; award(G.g,G.score,G.xp); if(G.g==="duel"&&G.ch) duelSave(G); render(); window.scrollTo(0,0); }
 function endHTML(G){ const lad=ladder();
   return `<section class="view"><div class="card mtend">${gfree(G.score>=G.R.length/2?"n14":"n03",150)}<h2>${E(tx("over"))}</h2>
    <div class="mtstats"><div><b>${G.score}/${G.R.length}</b><span>${E(tx("score"))}</span></div><div><b>+${G.xp}</b><span>XP</span></div><div><b>${lad.i+1}</b><span>${E(tx("lvl"))}</span></div></div>
@@ -297,7 +297,7 @@ document.addEventListener("keydown",e=>{ if(typeof GM==="undefined"||!GM||GM.k!=
 
 /* ---------- registry ---------- */
 try{ GNAME.g_gp="gpTitleKey"; ["it","fr","en"].forEach((l,i)=>{ T[l].gpTitleKey=TX.title[i]; }); TABG.g_gp="play"; SUBV.g_gp="play"; SUBT.g_gp="gpTitleKey";
-  GEXT.g_gp={n:()=>({}),ic:"guess",gk:"n13",r:()=>{ const G=GM; if(!G||!G.g) return homeHTML(""); if(G.g==="word") return wordHTML(G); if(G.g==="league") return leagueHTML(); return G.fin?endHTML(G):roundHTML(G); }}; }catch(e){}
+  GEXT.g_gp={n:()=>({}),ic:"guess",gk:"n13",r:()=>{ const G=GM; if(!G||!G.g) return homeHTML(""); if(G.g==="word") return wordHTML(G); if(G.g==="league") return leagueHTML(); if(G.g==="players") return playersHTML(); if(G.g==="player") return playerHTML(); if(G.g==="duels") return duelsHTML(); if(G.g==="invite") return inviteHTML(); if(G.g==="duel"&&G.fin) return duelEndHTML(G); return G.fin?endHTML(G):roundHTML(G); }}; }catch(e){}
 
 /* ---------- Goat Play home (the Play tab) ---------- */
 function streakHTML(){ const n=streakN(), pt=playedToday(); let dots=""; try{ const ds=duoDays(); for(let i=6;i>=0;i--){ const d=new Date(Date.now()-i*864e5), on=ds.has(dayKey(d.getTime())); dots+=`<span class="${on?"on":""}${i===0?" td":""}">${E((c=>c==="it"?"DLMMGVS":c==="fr"?"DLMMJVS":((GPD()||{}).__days||"SMTWTFS"))(GPL())[d.getDay()])}</span>`; } }catch(e){}
@@ -316,6 +316,7 @@ function homeHTML(rest){ const lad=ladder(), done=S.daily===today();
    <h2 class="hsec">${E(tx("choose"))}</h2>
    <div class="gpgrid">${card("grape","🍇","gGrape")}${card("word","🔤","gWord")}${card("lie","🤥","gLie")}${card("pair","🍽️","gPair")}</div>
    ${extra}
+   ${socialCard()}
    ${lgCard()}
    <h2 class="hsec">${E(tx("soon"))}</h2><ul class="gpsoon">${["soon1","soon2","soon3","soon4"].map(k=>`<li>${E(tx(k))}</li>`).join("")}</ul>
    <div class="gpbridge"><small>Goat Academy</small><b>${E(tx("bridgeT"))}</b><p>${E(tx("bridgeD"))}</p><button type="button" class="btn" data-gp="academy">🎓 Goat Academy</button></div>
@@ -330,7 +331,7 @@ const playOK=v=>v==="play"||v==="g_gp"||v==="settings"||v==="start";
 /* ---------- entrance: the choice is made on the site home (Goat Academy / Goat Play cards).
    The link carries #mode=play or #mode=exam; the app keeps it, so each visitor opens on their own screen. ---------- */
 function setPlay(){ try{ lsSet("twg-mode","play"); lsSet("wset3-onb","1"); }catch(x){}
-  if(lsGet("twg-level")!=="1"){ try{ lsSet("twg-level","1"); }catch(x){} location.hash="#go=play"; location.reload(); return true; } return false; }
+  if(lsGet("twg-level")!=="1"){ try{ lsSet("twg-level","1"); }catch(x){} const dm=/[#&](duel=[0-9a-f-]{36})/i.exec(location.hash||""); location.hash="#go=play"+(dm?"&"+dm[1]:""); location.reload(); return true; } return false; }
 try{ const mm=/[#&]mode=(play|exam)/.exec(location.hash||"");
   if(mm){ const clean=(location.hash||"").replace(/[#&]mode=(?:play|exam)/,"").replace(/^&/,"#"); try{ history.replaceState(null,"",location.pathname+location.search+clean); }catch(x){}
     if(mm[1]==="play"){ if(setPlay()) return; }
@@ -353,6 +354,115 @@ document.addEventListener("click",e=>{ const b=e.target.closest&&e.target.closes
   if(a==="academy"){ try{ lsSet("twg-mode","exam"); localStorage.removeItem("wset3-onb"); }catch(x){} if(typeof OB!=="undefined") OB=null; go("start"); if(typeof OB!=="undefined"&&OB){ OB.s=1; render(); } window.scrollTo(0,0); return; }
 },true);
 
+/* ---------- players and challenges: see other players and their points, open a player, challenge them on the same 6 questions ---------- */
+Object.assign(TX,{
+ plT:["Giocatori","Joueurs","Players"], plD:["Guarda i punti degli altri giocatori e sfidali.","Voyez les points des autres joueurs et défiez-les.","See other players' points and challenge them."],
+ plWeek:["Questa settimana","Cette semaine","This week"], plAll:["Di sempre","Depuis toujours","All time"], plSearch:["Cerca un nickname","Chercher un pseudo","Search a nickname"],
+ plNone:["Nessun giocatore trovato.","Aucun joueur trouvé.","No players found."], plStreak:["giorni di fila","jours d'affilée","day streak"], plTot:["punti totali","points au total","total points"], plWk:["punti questa settimana","points cette semaine","points this week"],
+ plVs:["Tu contro {n}","Vous contre {n}","You vs {n}"], plW:["vinte","gagnées","won"], plL:["perse","perdues","lost"], plD2:["pari","nulles","drawn"],
+ chGo:["⚔️ Sfida","⚔️ Défier","⚔️ Challenge"], chT:["Sfide","Défis","Challenges"], chD:["Stesse 6 domande per tutti e due: vince chi ne indovina di più.","Les 6 mêmes questions pour vous deux : celui qui en réussit le plus gagne.","The same 6 questions for both of you: whoever gets more right wins."],
+ chFriend:["Sfida un amico","Défier un ami","Challenge a friend"], chFriendD:["Gioca 6 domande, poi mandagli il link.","Jouez 6 questions, puis envoyez-lui le lien.","Play 6 questions, then send them the link."],
+ chPlayers:["Trova giocatori","Trouver des joueurs","Find players"], chMine:["Le mie sfide","Mes défis","My challenges"],
+ chWait:["In attesa di {n}","En attente de {n}","Waiting for {n}"], chOpen:["Link non ancora aperto","Lien pas encore ouvert","Link not opened yet"], chYourTurn:["{n} ti sfida: tocca a te","{n} vous défie : à vous de jouer","{n} challenged you: your turn"],
+ chPlay:["Gioca","Jouer","Play"], chWon:["Hai vinto","Vous avez gagné","You won"], chLost:["Hai perso","Vous avez perdu","You lost"], chDraw:["Pareggio","Égalité","Draw"],
+ chSent:["Sfida inviata a {n}. Vedrai il risultato quando avrà giocato.","Défi envoyé à {n}. Vous verrez le résultat quand il aura joué.","Challenge sent to {n}. You'll see the result once they have played."],
+ chLink:["Manda questo link: chi lo apre gioca le tue stesse 6 domande.","Envoyez ce lien : la personne qui l'ouvre joue vos 6 mêmes questions.","Send this link: whoever opens it plays your same 6 questions."],
+ chShare:["📨 Manda la sfida","📨 Envoyer le défi","📨 Send the challenge"], chCopied:["Link copiato","Lien copié","Link copied"],
+ chInv:["{n} ti sfida!","{n} vous défie !","{n} challenges you!"], chInvD:["Ha fatto {s}/{t}. Riesci a fare meglio con le stesse domande?","A fait {s}/{t}. Ferez-vous mieux avec les mêmes questions ?","Scored {s}/{t}. Can you beat it with the same questions?"],
+ chAccept:["Accetta la sfida","Relever le défi","Accept the challenge"], chGone:["Questa sfida non è più disponibile.","Ce défi n'est plus disponible.","This challenge is no longer available."],
+ chSign:["Crea il tuo profilo gratuito per sfidare gli altri giocatori.","Créez votre profil gratuit pour défier les autres joueurs.","Create your free profile to challenge other players."],
+ chErr:["Non riesco a salvare la sfida. Controlla la connessione e riprova.","Impossible d'enregistrer le défi. Vérifiez la connexion et réessayez.","Couldn't save the challenge. Check your connection and try again."],
+ chSaving:["Salvo il risultato…","J'enregistre le résultat…","Saving the result…"], chNone:["Ancora nessuna sfida.","Aucun défi pour l'instant.","No challenges yet."], chRes:["{a} – {b}","{a} – {b}","{a} – {b}"]
+});
+const fill=(s,o)=>String(s).replace(/\{(\w)\}/g,(m,k)=>o[k]!==undefined?o[k]:m);
+const sbc=()=>{ try{ return window.twgAccount.client(); }catch(e){ return null; } };
+async function rpc(fn,args){ const sb=sbc(); if(!sb) throw new Error("no client"); const r=await sb.rpc(fn,args||{}); if(r.error) throw r.error; return r.data; }
+const AVK=new Set(["n05","n09","n13","g07","n04","dance","g01","n11","n01","n17"]);
+const av=(k,s)=>{ try{ return gfree(AVK.has(k)?k:"n05",s); }catch(e){ return "🐐"; } };
+function seeded(seed,fn){ const o=Math.random; let a=seed>>>0; Math.random=()=>{ a=(a+0x6D2B79F5)|0; let t=Math.imul(a^(a>>>15),1|a); t=(t+Math.imul(t^(t>>>7),61|t))^t; return ((t^(t>>>14))>>>0)/4294967296; };
+  try{ return fn(); }finally{ Math.random=o; } }
+function startDuel(ch){ const seed=ch.seed||Math.floor(Math.random()*2e9);
+  const R=seeded(seed,()=>{ const r=shuffle([...pick(GR,2).map(x=>({t:"grape",x})),...pick(LIE,2).map(x=>({t:"lie",x})),...pick(PAIR,2).map(x=>({t:"pair",x}))]); r.forEach(prep); return r; });
+  GM={k:"g_gp",g:"duel",R,i:0,score:0,xp:0,fin:false,ch:Object.assign({},ch,{seed})}; view="g_gp"; render(); window.scrollTo(0,0); }
+async function duelSave(G){ const c=G.ch; c.busy=true; c.err=false;
+  try{ if(c.id){ const d=await rpc("gp_challenge_play",{p_id:c.id,p_score:G.score}); c.res=d&&d[0]; }
+    else { c.id=await rpc("gp_challenge_create",{p_to:c.to||null,p_seed:c.seed,p_n:G.R.length,p_score:G.score}); }
+    PL.mine=null; }catch(e){ c.err=true; }
+  c.busy=false; if(GM===G) render(); }
+const dLink=id=>location.origin+"/app/"+(GPL()==="pl"?"?lang=pl":"")+"#go=play&mode=play&duel="+id;
+function verdict(me,them){ return me>them?tx("chWon"):me<them?tx("chLost"):tx("chDraw"); }
+function duelEndHTML(G){ const c=G.ch; let box;
+  if(c.busy) box=`<p>${E(tx("chSaving"))}</p>`;
+  else if(c.err) box=`<p>${E(tx("chErr"))}</p><button type="button" class="btn primary" data-gp="dretry">↻</button>`;
+  else if(c.res){ const r=c.res; box=`<div class="gpvs">${av(r.from_avatar,64)}<b>${E(fill(tx("chRes"),{a:r.to_score,b:r.from_score}))}</b>${av(r.from_avatar===r.to_avatar?"n13":r.from_avatar,64)}</div><h3>${E(verdict(r.to_score,r.from_score))}</h3><p>${E(fill(tx("plVs"),{n:r.from_nick}))}</p>`; }
+  else if(c.to) box=`<p>${E(fill(tx("chSent"),{n:c.toNick||""}))}</p>`;
+  else box=`<p>${E(tx("chLink"))}</p><button type="button" class="obgo gpshare" data-gp="dshare" data-v="${E(c.id||"")}">${E(tx("chShare"))}</button>`;
+  return `<section class="view"><div class="card mtend">${gfree(G.score>=G.R.length/2?"n14":"n03",120)}<h2>⚔️ ${G.score}/${G.R.length}</h2>${box}
+   <div class="row"><button type="button" class="btn" data-gp="duels">${E(tx("chMine"))}</button><button type="button" class="btn" data-go="play">${E(tx("back"))}</button></div></div></section>`; }
+async function dShare(id){ const url=dLink(id), text=fill(tx("chInv"),{n:"🐐"})+" "+url;
+  try{ if(navigator.share){ await navigator.share({title:"The Wine Goat",text:tx("chFriendD"),url}); return; } }catch(e){ if(e&&e.name==="AbortError") return; }
+  try{ await navigator.clipboard.writeText(url); }catch(e){ prompt("",url); return; } try{ (window.toast||alert)(tx("chCopied")); }catch(e){} }
+/* players list, player card, my challenges, invitation */
+const PL={tab:"w",q:"",rows:null,t:0,busy:false,err:false,card:null,mine:null,inv:null};
+async function plLoad(force){ if(PL.busy||!signed()) return; if(!force&&PL.rows&&Date.now()-PL.t<30000) return; PL.busy=true;
+  try{ PL.rows=await rpc("twg_players",{p_week:weekId(),p_q:PL.q,p_all:PL.tab==="a"})||[]; PL.err=false; }catch(e){ PL.err=true; PL.rows=PL.rows||[]; }
+  PL.t=Date.now(); PL.busy=false; if(GM&&GM.g==="players") render(); }
+async function mineLoad(){ if(!signed()||PL.mineBusy) return; PL.mineBusy=true; try{ PL.mine=await rpc("gp_challenges_mine")||[]; }catch(e){ PL.mine=PL.mine||[]; } PL.mineBusy=false; try{ if(view==="play"||(GM&&GM.g==="duels")) render(); }catch(e){} }
+const head=(t,d)=>`<section class="view gpv">${topBar(1,"")}<h2 class="gph">${t}</h2>${d?`<p class="gpsub">${E(d)}</p>`:""}`;
+const signBox=()=>`<div class="gplg"><p>${E(tx("chSign"))}</p><button type="button" class="btn primary" data-gp="signin">${E(tx("lgJoinGo"))}</button></div>`;
+function playersHTML(){ if(!signed()) return head("👥 "+E(tx("plT")),tx("plD"))+signBox()+`</section>`; plLoad(false);
+  const rows=(PL.rows||[]).slice().sort((a,b)=>PL.tab==="a"?b.xp_total-a.xp_total:b.xp_week-a.xp_week);
+  return head("👥 "+E(tx("plT")),tx("plD"))+`<div class="gptabs"><button type="button" data-gp="ptab" data-v="w" aria-pressed="${PL.tab==="w"}">${E(tx("plWeek"))}</button><button type="button" data-gp="ptab" data-v="a" aria-pressed="${PL.tab==="a"}">${E(tx("plAll"))}</button></div>
+   <input id="gp-q" class="gpq" type="search" placeholder="${E(tx("plSearch"))}" value="${E(PL.q)}" autocomplete="off">
+   ${PL.rows===null?`<p>${E(tx("lgLoad"))}</p>`:rows.length?`<ol class="gppl">${rows.map((r,i)=>`<li class="${r.me?"me":""}"><button type="button" data-gp="player" data-v="${E(r.pid)}"><span class="gpr">${i<3&&!PL.q?["🥇","🥈","🥉"][i]:i+1}</span>${av(r.avatar,40)}<span class="gpn"><b>${E(r.nickname)}${r.me?` <em>(${E(tx("lgYou"))})</em>`:""}</b><small>${r.streak>1?`🔥 ${+r.streak} · `:""}${E(r.country||"")}</small></span><b class="gpx">${+(PL.tab==="a"?r.xp_total:r.xp_week)} XP</b></button></li>`).join("")}</ol>`:`<p>${E(tx(PL.err?"lgErr":"plNone"))}</p>`}
+   <div class="row"><button type="button" class="btn" data-go="play">${E(tx("back"))}</button></div></section>`; }
+async function cardLoad(pid){ PL.card={pid,row:null}; try{ const d=await rpc("twg_player",{p_pid:pid}); if(PL.card&&PL.card.pid===pid) PL.card.row=(d&&d[0])||false; }catch(e){ if(PL.card) PL.card.row=false; } if(GM&&GM.g==="player") render(); }
+function playerHTML(){ const c=PL.card; if(!c||c.row===null) return head("👤","")+`<p>${E(tx("lgLoad"))}</p></section>`; if(!c.row) return head("👤","")+`<p>${E(tx("lgErr"))}</p></section>`;
+  const r=c.row, lv=(()=>{ let i=0; LAD.forEach((x,j)=>{ if(r.xp_total>=x[0]) i=j; }); return i; })(), wk=r.week===weekId()?r.xp_week:0;
+  return `<section class="view gpv">${topBar(1,"")}<div class="gppc">${av(r.avatar,110)}<h2>${E(r.nickname)}</h2><p class="gplad">${E(tx("lvl"))} ${lv+1} · ${E(LAD[lv][1])}${r.country?` · ${E(r.country)}`:""}</p>
+   <div class="mtstats"><div><b>${+r.xp_total}</b><span>${E(tx("plTot"))}</span></div><div><b>${+wk}</b><span>${E(tx("plWk"))}</span></div><div><b>${+r.streak}</b><span>${E(tx("plStreak"))}</span></div></div>
+   ${r.me?"":`<p class="gph2h">${E(fill(tx("plVs"),{n:r.nickname}))}: <b>${+r.wins}</b> ${E(tx("plW"))} · <b>${+r.losses}</b> ${E(tx("plL"))} · <b>${+r.draws}</b> ${E(tx("plD2"))}</p>
+   <button type="button" class="obgo" data-gp="duel" data-v="${E(r.pid)}" data-n="${E(r.nickname)}">${E(tx("chGo"))} ${E(r.nickname)}</button>`}</div>
+   <div class="row"><button type="button" class="btn" data-gp="players">${E(tx("plT"))}</button><button type="button" class="btn" data-go="play">${E(tx("back"))}</button></div></section>`; }
+function chRow(c){ const me=c.role==="from"?c.from_score:c.to_score, th=c.role==="from"?c.to_score:c.from_score, other=c.role==="from"?(c.to_nick||""):c.from_nick, oav=c.role==="from"?c.to_avatar:c.from_avatar;
+  let st, btn="";
+  if(c.to_score===null||c.to_score===undefined){ if(c.role==="to"){ st=fill(tx("chYourTurn"),{n:other}); btn=`<button type="button" class="btn primary" data-gp="dplay" data-v="${E(c.id)}" data-s="${+c.seed}">${E(tx("chPlay"))}</button>`; }
+    else { st=c.to_nick?fill(tx("chWait"),{n:other}):tx("chOpen"); if(!c.to_nick) btn=`<button type="button" class="btn" data-gp="dshare" data-v="${E(c.id)}">📨</button>`; } }
+  else st=`${verdict(me,th)} · ${me}–${th}`;
+  return `<li>${av(oav,36)}<span class="gpn"><b>${E(other||"?")}</b><small>${E(st)}</small></span>${btn}</li>`; }
+function duelsHTML(){ if(!signed()) return head("⚔️ "+E(tx("chT")),tx("chD"))+signBox()+`</section>`; if(PL.mine===null) mineLoad();
+  return head("⚔️ "+E(tx("chT")),tx("chD"))+`<div class="row"><button type="button" class="btn primary" data-gp="duel" data-v="">${E(tx("chFriend"))}</button><button type="button" class="btn" data-gp="players">👥 ${E(tx("chPlayers"))}</button></div>
+   ${PL.mine===null?`<p>${E(tx("lgLoad"))}</p>`:PL.mine.length?`<ul class="gpch">${PL.mine.map(chRow).join("")}</ul>`:`<p>${E(tx("chNone"))}</p>`}
+   <div class="row"><button type="button" class="btn" data-go="play">${E(tx("back"))}</button></div></section>`; }
+async function invLoad(id){ PL.inv={id,row:null}; try{ const d=await rpc("gp_challenge_get",{p_id:id}); PL.inv.row=(d&&d[0])||false; }catch(e){ PL.inv.row=false; } if(GM&&GM.g==="invite") render(); }
+function inviteHTML(){ const v=PL.inv; if(!signed()){ PL.invTry=(PL.invTry||0)+1; if(PL.invTry<8) setTimeout(()=>{ if(signed()&&GM&&GM.g==="invite") render(); },1500); return head("⚔️","")+signBox()+`</section>`; } if(!v||v.row===null){ if(v&&v.row===null&&!v.asked){ v.asked=1; invLoad(v.id); } return head("⚔️","")+`<p>${E(tx("lgLoad"))}</p></section>`; }
+  const r=v.row; if(!r||r.role==="from"||(r.to_score!==null&&r.to_score!==undefined&&r.role!=="to")) return head("⚔️","")+`<p>${E(tx("chGone"))}</p><div class="row"><button type="button" class="btn" data-gp="duels">${E(tx("chMine"))}</button></div></section>`;
+  if(r.to_score!==null&&r.to_score!==undefined) return head("⚔️","")+`<div class="gppc"><div class="gpvs">${av(r.to_avatar,64)}<b>${r.to_score} – ${r.from_score}</b>${av(r.from_avatar,64)}</div><h3>${E(verdict(r.to_score,r.from_score))}</h3></div><div class="row"><button type="button" class="btn" data-gp="duels">${E(tx("chMine"))}</button></div></section>`;
+  return `<section class="view gpv">${topBar(0,"")}<div class="gppc">${av(r.from_avatar,110)}<h2>${E(fill(tx("chInv"),{n:r.from_nick}))}</h2><p>${E(fill(tx("chInvD"),{s:r.from_score,t:r.n}))}</p>
+   <button type="button" class="obgo" data-gp="dplay" data-v="${E(r.id)}" data-s="${+r.seed}">${E(tx("chAccept"))}</button></div></section>`; }
+function socialCard(){ const pend=(PL.mine||[]).filter(c=>c.role==="to"&&(c.to_score===null||c.to_score===undefined)).length; if(signed()&&PL.mine===null) mineLoad();
+  return `<div class="gpsoc"><div class="gplgh"><b>⚔️ ${E(tx("chT"))}${pend?` <span class="gpbadge">${pend}</span>`:""}</b><small>${E(tx("chD"))}</small></div>
+   <div class="gpsocb"><button type="button" class="gpgame" data-gp="duel" data-v=""><span class="gpgi">🤝</span><b>${E(tx("chFriend"))}</b><small>${E(tx("chFriendD"))}</small></button>
+   <button type="button" class="gpgame" data-gp="players"><span class="gpgi">👥</span><b>${E(tx("chPlayers"))}</b><small>${E(tx("plD"))}</small></button></div>
+   <button type="button" class="btn gpsocm" data-gp="duels">${E(tx("chMine"))}${pend?` · ${pend}`:""}</button></div>`; }
+/* a challenge link opens the invitation (#duel=<id>) */
+try{ const m=/[#&]duel=([0-9a-f-]{36})/i.exec(location.hash||""); if(m){ PL.inv={id:m[1],row:null}; PL.invPending=true;
+  try{ history.replaceState(null,"",location.pathname+location.search+(location.hash||"").replace(/[#&]duel=[0-9a-f-]{36}/i,"").replace(/^&/,"#")); }catch(x){} } }catch(e){}
+{ const _r2=render; render=function(){ try{ if(PL.invPending&&view!=="start"){ PL.invPending=false; GM={k:"g_gp",g:"invite"}; view="g_gp"; } }catch(e){} return _r2.apply(this,arguments); }; }
+document.addEventListener("input",e=>{ if(e.target&&e.target.id==="gp-q"){ clearTimeout(PL.qt); PL.qt=setTimeout(()=>{ PL.q=e.target.value.trim(); plLoad(true); },400); } });
+document.addEventListener("click",e=>{ const b=e.target.closest&&e.target.closest("[data-gp]"); if(!b) return; const a=b.dataset.gp, v=b.dataset.v;
+  const open=g=>{ GM={k:"g_gp",g}; view="g_gp"; render(); window.scrollTo(0,0); };
+  if(a==="players"){ e.preventDefault(); e.stopImmediatePropagation(); PL.rows=null; open("players"); plLoad(true); }
+  else if(a==="ptab"){ e.preventDefault(); e.stopImmediatePropagation(); PL.tab=v; PL.rows=null; render(); plLoad(true); }
+  else if(a==="player"){ e.preventDefault(); e.stopImmediatePropagation(); open("player"); cardLoad(v); }
+  else if(a==="duels"){ e.preventDefault(); e.stopImmediatePropagation(); PL.mine=null; open("duels"); }
+  else if(a==="duel"){ e.preventDefault(); e.stopImmediatePropagation(); if(!signed()){ open("duels"); return; } startDuel({to:v||null,toNick:b.dataset.n||""}); }
+  else if(a==="dplay"){ e.preventDefault(); e.stopImmediatePropagation(); startDuel({id:v,seed:+b.dataset.s}); }
+  else if(a==="dshare"){ e.preventDefault(); e.stopImmediatePropagation(); if(v) dShare(v); }
+  else if(a==="dretry"){ e.preventDefault(); e.stopImmediatePropagation(); if(GM&&GM.ch) duelSave(GM); render(); }
+  else if(a==="league"){ e.preventDefault(); e.stopImmediatePropagation(); PL.tab="w"; PL.rows=null; open("players"); plLoad(true); }
+},true);
+
 /* ---------- Wine Goat Index: the level test (site: "Take the Wine Challenge") ends with one number out of 1000,
    a title, and the question "what is your wine ambition?" that sends the visitor to Goat Play or Goat Academy ---------- */
 const IXT={k:["Il tuo Wine Goat Index","Votre Wine Goat Index","Your Wine Goat Index"],q:["Qual è il tuo obiettivo?","Quel est votre objectif ?","What is your wine ambition?"],
@@ -370,6 +480,14 @@ try{ if(typeof lvResHTML==="function"){ const _r=lvResHTML; lvResHTML=function(r
 try{ const st=document.createElement("style"); st.textContent=`
 [data-theme="dark"] #q-next,[data-theme="dark"] #m-next,[data-theme="dark"] #mk-next{background:#b52d5b!important;border-color:#b52d5b!important;color:#fff!important;box-shadow:0 10px 22px -10px rgba(181,45,91,.9)!important;opacity:1!important}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) #q-next,:root:not([data-theme="light"]) #m-next,:root:not([data-theme="light"]) #mk-next{background:#b52d5b!important;border-color:#b52d5b!important;color:#fff!important;box-shadow:0 10px 22px -10px rgba(181,45,91,.9)!important;opacity:1!important}}
+.gpsoc{margin:18px 0;padding:16px;border-radius:20px;background:var(--card,#fff);border:1px solid var(--line,#eadfd3)}.gpsocb{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}.gpsocm{width:100%}
+.gpbadge{display:inline-block;min-width:20px;padding:1px 7px;border-radius:999px;background:#b52d5b;color:#fff;font-size:12px;vertical-align:middle}
+.gptabs{display:flex;gap:6px;margin:6px 0 10px}.gptabs button{flex:1;padding:9px;border-radius:999px;border:1px solid var(--line,#ddd);background:transparent;color:inherit;font-weight:700}.gptabs button[aria-pressed=true]{background:#8c1d40;color:#fff;border-color:#8c1d40}
+.gpq{width:100%;box-sizing:border-box;padding:11px 14px;border-radius:12px;border:1px solid var(--line,#ddd);background:var(--card,#fff);color:inherit;font:inherit;margin-bottom:10px}
+.gppl,.gpch{list-style:none;margin:0;padding:0;display:grid;gap:8px}.gppl button{display:flex;align-items:center;gap:10px;width:100%;padding:8px 12px;border-radius:14px;border:1px solid var(--line,#eadfd3);background:var(--card,#fff);color:inherit;text-align:start;font:inherit}
+.gppl li.me button{border-color:#d4a23a;box-shadow:0 0 0 2px rgba(212,162,58,.25)}.gpr{width:26px;text-align:center;font-weight:800}.gpn{flex:1;min-width:0;display:flex;flex-direction:column}.gpn b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.gpn small{opacity:.7}.gpx{white-space:nowrap}
+.gpch li{display:flex;align-items:center;gap:10px;padding:8px 12px;border-radius:14px;border:1px solid var(--line,#eadfd3);background:var(--card,#fff)}
+.gppc{text-align:center;display:flex;flex-direction:column;align-items:center;gap:8px;padding:8px 0}.gph2h{margin:6px 0}.gpvs{display:flex;align-items:center;justify-content:center;gap:14px}.gpvs b{font:800 36px/1 Fraunces,Georgia,serif}
 .gpix{margin:16px 0;padding:20px 18px;border-radius:22px;background:linear-gradient(180deg,#8f2146,#6c1532);color:#fff;text-align:center;display:flex;flex-direction:column;gap:4px}
 .gpix small{font:800 12px/1.2 inherit;letter-spacing:.1em;text-transform:uppercase;color:#f3d58c}
 .gpix b{font:800 58px/1 Fraunces,Georgia,serif}.gpix b i{font:600 18px/1 inherit;font-style:normal;opacity:.75}
