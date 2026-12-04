@@ -1,0 +1,36 @@
+# Downloads the Unsplash photos listed in tools/social/assets/photos/fetch.json (used by the videos) and commits them.
+name: Photos for videos (Unsplash)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["tools/social/assets/photos/fetch.json", "tools/photos/grab.py", ".github/workflows/grab-photos.yml"]
+permissions:
+  contents: write
+concurrency: { group: grab-photos, cancel-in-progress: false }
+jobs:
+  grab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            tools/photos
+            tools/social/assets/photos
+            .github
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests pillow
+      - name: Download
+        run: python3 tools/photos/grab.py
+      - name: Commit
+        run: |
+          git config user.name "twg-bot"
+          git config user.email "twg-bot@users.noreply.github.com"
+          git add tools/social/assets/photos
+          if ! git diff --cached --quiet; then
+            git commit -qm "Photos for videos (Unsplash) [skip ci]"
+            for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 6; done
+          fi
