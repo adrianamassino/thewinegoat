@@ -13,7 +13,7 @@ const C2 = require('./content2.js');
 /* levels: d=1 easy, d=2 medium (C2.MED indexes), d=3 hard (new items in content2.js) */
 const lv = (arr, key, hard) => [...arr.map((x, i) => Object.assign(item(x), { d: C2.MED[key].includes(i) ? 2 : 1 })), ...hard.map(x => Object.assign(item(x), { d: 3 }))];
 const out = {
-  UI: Object.fromEntries(Object.entries(Object.assign({}, C.UI, C2.UI)).map(([k, v]) => [k, A(v)])),
+  UI: Object.fromEntries(Object.entries(Object.assign({}, C.UI, C2.UI, require('./content3.js').UI)).map(([k, v]) => [k, A(v)])),
   BLUFF: lv(C.BLUFF, 'bluff', C2.HBLUFF), AROMA: lv(C.AROMA, 'aroma', C2.HAROMA), LABEL: lv(C.LABEL, 'label', C2.HLABEL), BLIND: lv(C.BLIND, 'blind', C2.HBLIND),
   PASS: C.PASS.map(r => ({ id: r.id, flag: r.flag, n: A(r.n), q: r.q.map(item) })),
   MED: { grape: C2.MED.grape, lie: C2.MED.lie, pair: C2.MED.pair },

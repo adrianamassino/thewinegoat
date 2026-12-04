@@ -10,7 +10,7 @@ if(typeof render!=="function"||typeof GEXT==="undefined") return;
 const GPX_ONLY=["pl"]; const GPL=()=>{ let c=""; try{ const q=new URLSearchParams(location.search).get("lang"); if(q&&GPX_ONLY.indexOf(q)>=0){ lsSet("twg-gplang",q); } else if(q){ localStorage.removeItem("twg-gplang"); } const g=lsGet("twg-gplang"); if(g&&GPX_ONLY.indexOf(g)>=0) return g; }catch(e){} try{ if(typeof lang==="string") c=lang; }catch(e){} if(!c){ try{ c=lsGet("twg-lang")||""; }catch(e){} } return c; };
 const GPD=()=>{ const c=GPL(); return (window.GPX&&window.GPX[c])||null; };
 const W=a=>{ const c=GPL(); if(c==="it") return a[0]; if(c==="fr") return a[1]; const d=GPD(); return (d&&d[a[2]])||a[2]; };
-(function(){ const c=GPL(); if(["es","es-ar","de","pt","pl"].indexOf(c)<0) return; window.GPXready=function(){ try{ if(typeof view!=="undefined"&&(view==="play"||view==="g_gp")) render(); }catch(e){} }; const sc=document.createElement("script"); sc.src="gp-i18n/"+c+".js?v=6"; document.head.appendChild(sc); })();
+(function(){ const c=GPL(); if(["es","es-ar","de","pt","pl"].indexOf(c)<0) return; window.GPXready=function(){ try{ if(typeof view!=="undefined"&&(view==="play"||view==="g_gp")) render(); }catch(e){} }; const sc=document.createElement("script"); sc.src="gp-i18n/"+c+".js?v=7"; document.head.appendChild(sc); })();
 const E=s=>esc(s);
 const KEY="twg-play";
 let S=(()=>{ try{ const x=JSON.parse(lsGet(KEY)||"null"); if(x&&typeof x==="object") return x; }catch(e){} return {xp:0,daily:"",n:{},ww:{}}; })();
@@ -246,6 +246,7 @@ function start(g,daily){ let R=[], lv=0;
   if(g==="word"){ startWord(false); return; }
   const GK={bluff:"BLUFF",aroma:"AROMA",label:"LABEL",blind:"BLIND"};
   if(GK[g]){ if(!window.GP2) return; R=lvPick(g,lv||1,6).map(x=>({t:"mc",gm:g,x})); }
+  if(g==="party"){ ptOpen(); return; }
   if(g==="pass"){ GM={k:"g_gp",g:"pass"}; view="g_gp"; render(); window.scrollTo(0,0); return; }
   if(g.indexOf("reg:")===0){ const reg=(window.GP2?GP2.PASS:[]).find(z=>z.id===g.slice(4)); if(!reg) return; R=reg.q.map(x=>({t:"mc",gm:"pass",x,reg})); g="pass"; R.forEach(prep); GM={k:"g_gp",g,R,i:0,score:0,xp:0,fin:false,reg:reg.id}; view="g_gp"; render(); window.scrollTo(0,0); return; }
   R.forEach(prep);
@@ -341,7 +342,7 @@ function passHTML(){ const P=(window.GP2&&GP2.PASS)||[], got=S.pass||{}, n=P.fil
 
 /* ---------- registry ---------- */
 try{ GNAME.g_gp="gpTitleKey"; ["it","fr","en"].forEach((l,i)=>{ T[l].gpTitleKey=TX.title[i]; }); TABG.g_gp="play"; SUBV.g_gp="play"; SUBT.g_gp="gpTitleKey";
-  GEXT.g_gp={n:()=>({}),ic:"guess",gk:"n13",r:()=>{ const G=GM; if(!G||!G.g) return homeHTML(""); if(G.g==="word") return wordHTML(G); if(G.g==="league") return leagueHTML(); if(G.g==="pass"&&!G.R) return passHTML(); if(G.g==="lvl") return lvlHTML(G.game); if(G.g==="players") return playersHTML(); if(G.g==="player") return playerHTML(); if(G.g==="duels") return duelsHTML(); if(G.g==="invite") return inviteHTML(); if(G.g==="duel"&&G.fin) return duelEndHTML(G); return G.fin?endHTML(G):roundHTML(G); }}; }catch(e){}
+  GEXT.g_gp={n:()=>({}),ic:"guess",gk:"n13",r:()=>{ const G=GM; if(!G||!G.g) return homeHTML(""); if(G.g==="word") return wordHTML(G); if(G.g==="league") return leagueHTML(); if(G.g==="pass"&&!G.R) return passHTML(); if(G.g==="lvl") return lvlHTML(G.game); if(G.g==="party") return partyHTML(); if(G.g==="players") return playersHTML(); if(G.g==="player") return playerHTML(); if(G.g==="duels") return duelsHTML(); if(G.g==="invite") return inviteHTML(); if(G.g==="duel"&&G.fin) return duelEndHTML(G); return G.fin?endHTML(G):roundHTML(G); }}; }catch(e){}
 
 /* ---------- Goat Play home (the Play tab) ---------- */
 function streakHTML(){ const n=streakN(), pt=playedToday(); let dots=""; try{ const ds=duoDays(); for(let i=6;i>=0;i--){ const d=new Date(Date.now()-i*864e5), on=ds.has(dayKey(d.getTime())); dots+=`<span class="${on?"on":""}${i===0?" td":""}">${E((c=>c==="it"?"DLMMGVS":c==="fr"?"DLMMJVS":((GPD()||{}).__days||"SMTWTFS"))(GPL())[d.getDay()])}</span>`; } }catch(e){}
@@ -358,11 +359,11 @@ function homeHTML(rest){ const lad=ladder(), done=S.daily===today();
    ${streakHTML()}
    <div class="gpdaily${done?" done":""}"><div><small>${E(tx("daily"))}</small><b>${E(done?tx("dailyDone"):tx("dailyD"))}</b></div>${done?`<span class="gpchk">✓</span>`:`<button type="button" class="obgo gpdgo" data-gp="start" data-v="daily">${E(tx("playNow"))}</button>`}</div>
    <h2 class="hsec">${E(tx("choose"))}</h2>
-   <div class="gpgrid">${card("grape","🍇","gGrape")}${card("word","🔤","gWord")}${card("lie","🤥","gLie")}${card("pair","🍽️","gPair")}${window.GP2?card("bluff","🎭","gBluff")+card("aroma","👃","gAroma")+card("label","🏷️","gLabel")+card("blind","🥂","gBlind")+card("pass","🛂","gPass"):""}</div>
+   <div class="gpgrid">${card("grape","🍇","gGrape")}${card("word","🔤","gWord")}${card("lie","🤥","gLie")}${card("pair","🍽️","gPair")}${window.GP2?card("bluff","🎭","gBluff")+card("aroma","👃","gAroma")+card("label","🏷️","gLabel")+card("blind","🥂","gBlind")+card("pass","🛂","gPass")+card("party","🎉","gParty"):""}</div>
    ${extra}
    ${socialCard()}
    ${lgCard()}
-   <h2 class="hsec">${E(tx("soon"))}</h2><ul class="gpsoon">${(window.GP2?["soonGeo","soonParty","soonSomm","soonVine"]:["soon1","soon2","soon3","soon4"]).map(k=>`<li>${E(tx(k))}</li>`).join("")}</ul>
+   <h2 class="hsec">${E(tx("soon"))}</h2><ul class="gpsoon">${(window.GP2?["soonGeo","soonSomm","soonVine"]:["soon1","soon2","soon3","soon4"]).map(k=>`<li>${E(tx(k))}</li>`).join("")}</ul>
    <div class="gpbridge"><small>Goat Academy</small><b>${E(tx("bridgeT"))}</b><p>${E(tx("bridgeD"))}</p><button type="button" class="btn" data-gp="academy">🎓 Goat Academy</button></div>
    ${pm?`<button type="button" class="gpset" data-go="settings">⚙️ ${E(t("meSet"))}</button>`:""}
   </section>`; }
@@ -375,7 +376,7 @@ const playOK=v=>v==="play"||v==="g_gp"||v==="settings"||v==="start";
 /* ---------- entrance: the choice is made on the site home (Goat Academy / Goat Play cards).
    The link carries #mode=play or #mode=exam; the app keeps it, so each visitor opens on their own screen. ---------- */
 function setPlay(){ try{ lsSet("twg-mode","play"); lsSet("wset3-onb","1"); }catch(x){}
-  if(lsGet("twg-level")!=="1"){ try{ lsSet("twg-level","1"); }catch(x){} const dm=/[#&](duel=[0-9a-f-]{36})/i.exec(location.hash||""); location.hash="#go=play"+(dm?"&"+dm[1]:""); location.reload(); return true; } return false; }
+  if(lsGet("twg-level")!=="1"){ try{ lsSet("twg-level","1"); }catch(x){} const dm=/[#&](duel=[0-9a-f-]{36}|party=[A-Z0-9]{5})/i.exec(location.hash||""); location.hash="#go=play"+(dm?"&"+dm[1]:""); location.reload(); return true; } return false; }
 try{ const mm=/[#&]mode=(play|exam)/.exec(location.hash||"");
   if(mm){ const clean=(location.hash||"").replace(/[#&]mode=(?:play|exam)/,"").replace(/^&/,"#"); try{ history.replaceState(null,"",location.pathname+location.search+clean); }catch(x){}
     if(mm[1]==="play"){ if(setPlay()) return; }
@@ -507,6 +508,106 @@ document.addEventListener("click",e=>{ const b=e.target.closest&&e.target.closes
   else if(a==="league"){ e.preventDefault(); e.stopImmediatePropagation(); PL.tab="w"; PL.rows=null; open("players"); plLoad(true); }
 },true);
 
+/* ---------- Goat Party: a room code (and QR), everyone at the table plays on their own phone, no account needed.
+   The server keeps only the room, names and points (party_* functions); every phone builds the same questions from the room seed. ---------- */
+const PT={st:null,me:null,code:"",err:"",ans:{},mode:"mix",lv:1,nq:8,timer:null,last:"",busy:false,pending:false,qs:null,qsk:"",paid:false};
+try{ PT.me=JSON.parse(sessionStorage.getItem("twg-party")||"null"); }catch(e){}
+const ptSave=()=>{ try{ if(PT.me) sessionStorage.setItem("twg-party",JSON.stringify(PT.me)); else sessionStorage.removeItem("twg-party"); }catch(e){} };
+const ptLink=c=>location.origin+"/app/"+(GPL()==="pl"?"?lang=pl":"")+"#go=play&mode=play&party="+c;
+const PTM=[["mix","🎉","mMix"],["blind","🥂","gBlind"],["pair","🍽️","gPair"],["label","🏷️","gLabel"],["bluff","🎭","gBluff"],["grape","🍇","gGrape"],["lie","🤥","gLie"],["aroma","👃","gAroma"]];
+function ptBuild(st){ const k=st.code+":"+st.seed; if(PT.qsk===k) return PT.qs;
+  const kinds=st.mode==="mix"?["blind","pair","label","bluff","grape","lie","aroma"]:[st.mode];
+  const qs=seeded(st.seed,()=>{ const per={}; kinds.forEach(kd=>{ per[kd]=lvPick(kd,st.lv,Math.ceil(st.nq/kinds.length)+1); });
+    const out=[]; const ks=shuffle(kinds.slice()); let i=0;
+    while(out.length<st.nq&&i<st.nq*kinds.length+5){ const kd=ks[i%ks.length]; i++; const x=per[kd].shift(); if(!x) continue; let q;
+      if(kd==="pair") q={kind:kd,p:x[0],o:x[1],w:x[2]};
+      else if(kd==="lie") q={kind:kd,p:null,o:[x[0][x[1]],...x[0].filter((_,j)=>j!==x[1])],w:x[2]};
+      else if(kd==="grape"){ const all=GR.concat((GP2.HARD&&GP2.HARD.grape)||[]); const oth=pick(all.filter(z=>z[0]!==x[0]&&z[1]===x[1]),3).map(z=>[z[0],z[0],z[0]]);
+        q={kind:kd,clues:x[2].slice(0,st.lv===3?1:2),o:[[x[0],x[0],x[0]],...oth],w:null}; }
+      else q={kind:kd,p:x.p,o:x.o,w:x.w,lab:x.lab};
+      q.ord=shuffle(q.o.map((_,j)=>j)); out.push(q); }
+    return out; });
+  PT.qs=qs; PT.qsk=k; return qs; }
+async function ptCall(fn,args){ try{ PT.err=""; const d=await rpc(fn,args); return d; }catch(e){ const m=String(e&&e.message||e);
+  PT.err=/nocode|started/.test(m)?"ptErrCode":/full/.test(m)?"ptErrFull":"ptErrNet"; render(); return null; } }
+function ptApply(d){ if(!d) return; const s=JSON.stringify(d); if(s===PT.last) return; PT.last=s; PT.st=d;
+  if(d.state==="done"&&!PT.paid&&PT.me){ PT.paid=true; const me=(d.players||[]).find(p=>p.pid===PT.me.pid); if(me){ const ok=Math.round(me.score/120); award("party",ok,Math.min(200,Math.round(me.score/10))); } }
+  if(view==="g_gp"&&GM&&GM.g==="party") render(); }
+function ptPoll(){ clearInterval(PT.timer); PT.timer=setInterval(async()=>{
+    if(!(view==="g_gp"&&GM&&GM.g==="party"&&PT.me)){ clearInterval(PT.timer); PT.timer=null; return; }
+    if(PT.busy||document.hidden) return; PT.busy=true; try{ ptApply(await rpc("party_state",{p_code:PT.me.code})); }catch(e){} PT.busy=false; },1500); }
+function ptOpen(){ GM={k:"g_gp",g:"party"}; view="g_gp"; render(); window.scrollTo(0,0);
+  if(PT.me){ rpc("party_state",{p_code:PT.me.code}).then(ptApply).catch(()=>{ PT.me=null; ptSave(); render(); }); ptPoll(); } }
+function ptQR(){ const el=document.querySelector(".ptv .ptqr"); if(!el||!PT.me) return;
+  const draw=()=>{ try{ const q=window.qrcode(0,"M"); q.addData(ptLink(PT.me.code)); q.make(); el.innerHTML=q.createSvgTag({cellSize:5,margin:2,scalable:true}); }catch(e){} };
+  if(window.qrcode) draw(); else { const s=document.createElement("script"); s.src="vendor/qrcode-1.4.4.js"; s.onload=draw; document.head.appendChild(s); } }
+function ptPlayers(st,showAns){ const me=PT.me&&PT.me.pid;
+  return `<ol class="ptpl">${(st.players||[]).map((p,i)=>`<li class="${p.pid===me?"me":""}"><span class="ptr">${st.state==="lobby"?"🐐":i<3&&st.state==="done"?["🥇","🥈","🥉"][i]:i+1}</span><span class="ptn">${E(p.name)}${p.pid===1?` <em>(${E(tx("ptHost"))})</em>`:""}${p.pid===me?` <em>(${E(tx("ptYou"))})</em>`:""}</span>${showAns?`<span class="pta">${p.ans?(p.ans.ok?`✓ +${+p.ans.pts}`:"✗"):"…"}</span>`:""}${st.state!=="lobby"?`<b>${+p.score}</b>`:""}</li>`).join("")}</ol>`; }
+function ptQHTML(st,q,showRes){ let h="";
+  if(q.kind==="grape") h+=`<p class="gpdishk">🍇</p><h2 class="gph">${E(tx("gGrape"))}</h2><ol class="ptclues">${q.clues.map(c=>`<li>${E(W(c))}</li>`).join("")}</ol>`;
+  else if(q.kind==="lie") h+=`<p class="gpdishk">🤥</p><h2 class="gph">${E(tx("lieQ"))}</h2>`;
+  else if(q.kind==="pair") h+=`<p class="gpdishk">🍽️</p><h2 class="gph">${E(W(q.p))}</h2><p class="gpsub">${E(tx("pairQ"))}</p>`;
+  else if(q.kind==="label") h+=`<div class="gplab">${(q.lab||[]).map((l,i)=>`<span class="l${i}">${E(l)}</span>`).join("")}</div><h2 class="gph">${E(W(q.p))}</h2>`;
+  else if(q.kind==="blind") h+=`<div class="gpnote"><span>🥂</span><p>${E(W(q.p))}</p></div><h2 class="gph">${E(tx("blindQ"))}</h2>`;
+  else if(q.kind==="bluff") h+=`<p class="gpdishk">🎭</p><h2 class="gph">${E(W(q.p))}</h2><p class="gpsub">${E(tx("bluffQ"))}</p>`;
+  else h+=`<p class="gpdishk">👃</p><h2 class="gph">${E(W(q.p))}</h2>`;
+  const mine=PT.ans[st.code+":"+st.q], locked=showRes||mine!==undefined;
+  h+=`<div class="oblist">${q.ord.map(j=>`<button type="button" class="obopt gpopt${showRes?(j===0?" ok":j===mine?" no":""):j===mine?" pick":""}" data-pt="ans" data-v="${j}"${locked?" disabled":""}><span class="obtx"><b>${E(W(q.o[j]))}</b></span></button>`).join("")}</div>`;
+  if(showRes&&q.w) h+=`<div class="gpfb"><p>${E(W(q.w))}</p></div>`;
+  return h; }
+function partyHTML(){ const st=PT.st, me=PT.me, host=me&&me.host;
+  const err=PT.err?`<p class="pterr">${E(tx(PT.err))}</p>`:"";
+  const head=`<section class="view gpv ptv">${topBar(st&&st.nq&&st.state!=="lobby"?Math.min(1,(st.q+(st.state==="reveal"||st.state==="done"?1:0))/st.nq):0,"")}`;
+  if(!me||!st){ const nm=E(lsGet("twg-party-name")||"");
+    return head+`<div class="pthero"><span>🎉🐐🍷</span><h2>${E(tx("gParty"))}</h2><p>${E(tx("ptTag"))}</p></div>${err}
+     <div class="card ptcard"><h3>${E(tx("ptJoin"))}</h3><label>${E(tx("ptCode"))}<input id="pt-code" class="ptin ptcode" maxlength="5" autocomplete="off" autocapitalize="characters" value="${E(PT.code||"")}"></label>
+      <label>${E(tx("ptName"))}<input id="pt-name2" class="ptin" maxlength="24" value="${nm}"></label><button type="button" class="btn primary" data-pt="join">${E(tx("ptEnter"))}</button></div>
+     <div class="card ptcard"><h3>${E(tx("ptCreate"))}</h3><label>${E(tx("ptName"))}<input id="pt-name" class="ptin" maxlength="24" value="${nm}"></label>
+      <p class="ptlab">${E(tx("ptMode"))}</p><div class="ptchips">${PTM.map(m=>`<button type="button" class="ptchip${PT.mode===m[0]?" on":""}" data-pt="mode" data-v="${m[0]}">${m[1]} ${E(tx(m[2]))}</button>`).join("")}</div>
+      <p class="ptlab">${E(tx("lvT"))}</p><div class="ptchips">${[1,2,3].map(l=>`<button type="button" class="ptchip${PT.lv===l?" on":""}" data-pt="lv" data-v="${l}">${["","🌱","🍇","🏆"][l]} ${E(tx("lv"+l))}</button>`).join("")}</div>
+      <p class="ptlab">${E(tx("ptQ"))}</p><div class="ptchips">${[6,8,10].map(n=>`<button type="button" class="ptchip${PT.nq===n?" on":""}" data-pt="nq" data-v="${n}">${n}</button>`).join("")}</div>
+      <button type="button" class="btn primary" data-pt="create">${E(tx("ptGo"))}</button></div>
+     <p class="ptsober">${E(tx("ptSober"))} ${E(tx("ptFast"))}</p>
+     <div class="row"><button type="button" class="btn" data-go="play">${E(tx("back"))}</button></div></section>`; }
+  if(st.state==="lobby"){ return head+`<div class="card ptlobby"><p class="ptlab">${E(tx("ptCode"))}</p><p class="ptbig">${E(st.code)}</p>
+     <div class="ptqr" aria-hidden="true"><span>▦</span></div><p class="ptinv">${E(tx("ptInvite"))}</p><button type="button" class="btn" data-pt="share">🔗 ${E(tx("ptShare"))}</button></div>
+     <h3 class="ptlab">${E(tx("ptPlayers"))} · ${(st.players||[]).length}</h3>${ptPlayers(st,false)}${err}
+     ${host?((st.players||[]).length<2?`<p class="gpsub">${E(tx("ptNeed2"))}</p>`:"")+`<button type="button" class="btn primary ptgo" data-pt="start"${(st.players||[]).length<2?" disabled":""}>🎉 ${E(tx("ptStart"))}</button>`:`<p class="ptwait">${E(tx("ptWaitHost"))}</p>`}
+     <p class="ptsober">${E(tx("ptSober"))}</p><div class="row"><button type="button" class="btn" data-pt="leave">${E(tx("ptLeave"))}</button></div></section>`; }
+  const qs=ptBuild(st);
+  if(st.state==="done"){ const w=(st.players||[])[0]; return head+`<div class="card mtend">${gfree("n14",140)}<h2>${E(tx("ptFinal"))}</h2>${w?`<p class="ptwin">${E(fill(tx("ptWins"),{n:w.name}))}</p>`:""}</div>
+     ${ptPlayers(st,false)}<div class="row">${host?`<button type="button" class="btn primary" data-pt="again">${E(tx("ptNew"))}</button>`:""}<button type="button" class="btn" data-pt="leave">${E(tx("ptLeave"))}</button></div></section>`; }
+  const q=qs[st.q]; if(!q) return head+`<p>${E(tx("ptWaitNext"))}</p></section>`;
+  const n=(st.players||[]).filter(p=>p.ans).length, t=(st.players||[]).length, rev=st.state==="reveal", mine=PT.ans[st.code+":"+st.q];
+  let h=head+`<p class="ptqn">${E(fill(tx("ptQn"),{i:st.q+1,n:st.nq}))}</p>`+ptQHTML(st,q,rev);
+  if(!rev) h+=`<p class="ptwait">${mine!==undefined?E(tx("ptWaitAns"))+" · ":""}${E(fill(tx("ptAnswered"),{n,t}))}</p>`+(host?`<button type="button" class="btn primary ptgo" data-pt="reveal">${E(tx("ptReveal"))}</button>`:"");
+  else h+=ptPlayers(st,true)+(host?`<button type="button" class="btn primary ptgo" data-pt="next">${E(tx(st.q+1>=st.nq?"ptEnd":"ptNext"))}</button>`:`<p class="ptwait">${E(tx("ptWaitNext"))}</p>`);
+  return h+`</section>`; }
+document.addEventListener("click",async e=>{ const b=e.target.closest&&e.target.closest("[data-pt]"); if(!b) return; e.preventDefault(); e.stopPropagation();
+  const a=b.dataset.pt, v=b.dataset.v, val=id=>{ const x=document.getElementById(id); return x?x.value.trim():""; };
+  if(a==="mode"){ PT.mode=v; render(); return; } if(a==="lv"){ PT.lv=+v; render(); return; } if(a==="nq"){ PT.nq=+v; render(); return; }
+  if(a==="create"){ const nm=val("pt-name"); if(!nm){ document.getElementById("pt-name").focus(); return; } try{ lsSet("twg-party-name",nm); }catch(x){}
+    const d=await ptCall("party_create",{p_name:nm,p_mode:PT.mode,p_lv:PT.lv,p_nq:PT.nq}); if(!d) return;
+    PT.me={code:d.code,token:d.token,pid:d.pid,host:d.host}; ptSave(); PT.last=""; PT.paid=false; ptApply(await ptCall("party_state",{p_code:d.code})); ptPoll(); return; }
+  if(a==="join"){ const c=val("pt-code").toUpperCase(), nm=val("pt-name2"); if(c.length<5){ document.getElementById("pt-code").focus(); return; } if(!nm){ document.getElementById("pt-name2").focus(); return; }
+    try{ lsSet("twg-party-name",nm); }catch(x){} const d=await ptCall("party_join",{p_code:c,p_name:nm}); if(!d) return;
+    PT.me={code:d.code,token:d.token,pid:d.pid}; ptSave(); PT.last=""; PT.paid=false; ptApply(await ptCall("party_state",{p_code:d.code})); ptPoll(); return; }
+  if(a==="share"){ const u=ptLink(PT.me.code), t=tx("ptShareT")+" "+PT.me.code; try{ if(navigator.share){ await navigator.share({title:"Goat Party",text:t,url:u}); return; } }catch(x){ return; }
+    try{ await navigator.clipboard.writeText(t+" "+u); b.textContent="✓ "+tx("chCopied"); }catch(x){} return; }
+  if(a==="start"||a==="reveal"||a==="next"){ if(!PT.me||!PT.me.host) return; b.disabled=true; ptApply(await ptCall("party_host",{p_code:PT.me.code,p_host:PT.me.host,p_act:a})); return; }
+  if(a==="ans"){ const st=PT.st; if(!st||st.state!=="q") return; const k=st.code+":"+st.q; if(PT.ans[k]!==undefined) return; PT.ans[k]=+v; render();
+    ptApply(await ptCall("party_answer",{p_code:st.code,p_token:PT.me.token,p_q:st.q,p_ok:+v===0})); return; }
+  if(a==="again"){ const keep={mode:PT.st.mode,lv:PT.st.lv,nq:PT.st.nq}; const nm=((PT.st.players||[]).find(p=>p.pid===PT.me.pid)||{}).name||lsGet("twg-party-name")||"Host";
+    const d=await ptCall("party_create",{p_name:nm,p_mode:keep.mode,p_lv:keep.lv,p_nq:keep.nq}); if(!d) return;
+    PT.me={code:d.code,token:d.token,pid:d.pid,host:d.host}; ptSave(); PT.last=""; PT.paid=false; ptApply(await ptCall("party_state",{p_code:d.code})); return; }
+  if(a==="leave"){ PT.me=null; PT.st=null; PT.last=""; ptSave(); clearInterval(PT.timer); render(); return; }
+},true);
+/* the invitation link (#party=CODE) opens the join form with the code filled in */
+try{ const m=/[#&]party=([A-Z0-9]{5})/i.exec(location.hash||""); if(m){ PT.code=m[1].toUpperCase(); PT.pending=true; if(PT.me&&PT.me.code!==PT.code){ PT.me=null; ptSave(); }
+  try{ history.replaceState(null,"",location.pathname+location.search+(location.hash||"").replace(/[#&]party=[A-Z0-9]{5}/i,"").replace(/^&/,"#")); }catch(x){} } }catch(e){}
+{ const _r3=render; render=function(){ try{ if(PT.pending&&(view!=="start"||mode()==="play")){ PT.pending=false; GM={k:"g_gp",g:"party"}; view="g_gp"; setTimeout(ptOpen,0); } }catch(e){} const out=_r3.apply(this,arguments);
+  try{ if(view==="g_gp"&&GM&&GM.g==="party"&&PT.st&&PT.st.state==="lobby"){ ptQR(); setTimeout(ptQR,60); } }catch(e){} return out; }; }
+
 /* ---------- Wine Goat Index: the level test (site: "Take the Wine Challenge") ends with one number out of 1000,
    a title, and the question "what is your wine ambition?" that sends the visitor to Goat Play or Goat Academy ---------- */
 const IXT={k:["Il tuo Wine Goat Index","Votre Wine Goat Index","Your Wine Goat Index"],q:["Qual è il tuo obiettivo?","Quel est votre objectif ?","What is your wine ambition?"],
@@ -569,6 +670,18 @@ html body .gpdgo{width:auto!important;min-height:46px!important;padding:0 22px!i
 .gpgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .gpgame{font:inherit;color:inherit;text-align:left;display:flex;flex-direction:column;gap:4px;padding:16px;border-radius:22px;border:2px solid var(--line,#eadfd4);border-bottom-width:5px;background:var(--surface,#fff);cursor:pointer;min-height:132px}
 .gpgame:active{transform:translateY(2px);border-bottom-width:3px}.gpgi{font-size:2rem;line-height:1}.gpgame b{font-size:1.05rem;line-height:1.2}.gpgame small{color:var(--muted,#6b5a5e);font-size:.88rem;line-height:1.3}
+ .ptv .pthero{text-align:center;margin:6px 0 14px}.pthero span{font-size:2.2rem}.pthero h2{margin:.2em 0;font-family:Fraunces,Georgia,serif}.pthero p{margin:0;opacity:.8;font-style:italic}
+.ptcard{display:flex;flex-direction:column;gap:10px;margin:0 0 14px;padding:18px}.ptcard h3{margin:0}.ptcard label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:.9rem}
+.ptin{font:inherit;font-size:1.05rem;padding:12px 14px;border-radius:14px;border:1.5px solid var(--line,#e2d6cb);background:var(--bg,#fff);color:inherit}.ptcode{text-transform:uppercase;letter-spacing:.3em;font-weight:800;font-size:1.4rem;text-align:center}
+.ptlab{margin:6px 0 0;font-weight:700;font-size:.85rem;opacity:.8}.ptchips{display:flex;flex-wrap:wrap;gap:8px}
+.ptchip{font:inherit;font-size:.88rem;padding:8px 12px;border-radius:999px;border:1.5px solid var(--line,#e2d6cb);background:transparent;color:inherit;cursor:pointer}.ptchip.on{border-color:#8c1d40;background:rgba(140,29,64,.1);font-weight:700}
+.ptsober{font-size:.8rem;opacity:.75;text-align:center;margin:6px 0 14px}.pterr{color:#b3261e;font-weight:600}
+.ptlobby{text-align:center;padding:18px;margin:0 0 14px}.ptbig{font:800 2.6rem/1 Fraunces,Georgia,serif;letter-spacing:.18em;margin:4px 0 10px;color:#8c1d40}
+.ptqr{width:190px;height:190px;margin:0 auto 10px;background:#fff;border-radius:12px;padding:6px}.ptqr svg{width:100%;height:100%}.ptinv{font-size:.88rem;opacity:.85}
+.ptpl{list-style:none;margin:6px 0 14px;padding:0;display:flex;flex-direction:column;gap:6px}.ptpl li{display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:14px;background:var(--card,#fff);border:1.5px solid var(--line,#eadfd4)}
+.ptpl li.me{border-color:#8c1d40}.ptr{width:26px;text-align:center}.ptn{flex:1}.ptn em{font-style:normal;opacity:.6;font-size:.85em}.pta{font-weight:700;font-size:.9rem}.ptpl b{min-width:40px;text-align:right}
+.ptgo{width:100%;margin:6px 0 12px}.ptwait{text-align:center;opacity:.85;margin:10px 0}.ptqn{margin:0 0 6px;font-weight:700;opacity:.75}.ptwin{font-weight:700;font-size:1.1rem}
+.ptclues{margin:6px 0 14px;padding-left:1.2em;display:flex;flex-direction:column;gap:6px}.gpopt.pick{border-color:#8c1d40;background:rgba(140,29,64,.08)}
 .gplvl{display:flex;flex-direction:column;gap:10px;margin:6px 0 16px}
 .gplvb{display:grid!important;grid-template-columns:44px 1fr;grid-template-rows:auto auto;column-gap:10px;align-items:center;text-align:left;height:auto!important;min-height:84px;max-height:none!important;overflow:visible!important;white-space:normal;line-height:1.3;padding:16px 18px;border-radius:20px;border:2px solid var(--line,#eadfd4);background:var(--card,#fff);color:inherit;font:inherit;cursor:pointer}
 .gplvb span{grid-row:1/3;font-size:1.9rem;text-align:center}.gplvb b{font-size:1.1rem}.gplvb small{opacity:.75}
