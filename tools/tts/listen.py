@@ -27,7 +27,11 @@ def hear(lang, path):
     a, sr = sf.read(w, dtype='float32'); r = rec(lang); s = r.create_stream(); s.accept_waveform(sr, a); r.decode_stream(s); return s.result.text.strip()
 def norm(t):
     t = unicodedata.normalize('NFKD', t.lower()); t = ''.join(c for c in t if not unicodedata.combining(c))
-    return re.findall(r"[a-z0-9]+", t.replace('’', "'").replace("'", ' '))
+    out = []
+    for w in re.findall(r"[^\W_]+", t.replace('’', "'").replace("'", ' ')):   # letters and digits of any script (Greek, Cyrillic, Polish ł…)
+        if re.search(r"[\u0e00-\u0e7f\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]", w): out.extend(w)   # Thai, Japanese, Chinese, Korean: character by character
+        else: out.append(w)
+    return out
 def diff(want, got):
     a, b = norm(want), norm(got); out = []
     for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, a, b).get_opcodes():

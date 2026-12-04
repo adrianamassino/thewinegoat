@@ -1,0 +1,214 @@
+{
+ "id": "champagne-costa",
+ "topic": "champcost",
+ "lang": "es",
+ "voice": "es-ES-XimenaMultilingualNeural",
+ "labels": {
+  "q1": "¿Por qué el champán",
+  "q2": "es tan caro?",
+  "years": "años",
+  "prosecco": "Prosecco",
+  "comment": "Envíaselo a ese amigo",
+  "kgN": "160 kg",
+  "lN": "102 L",
+  "mClassic": "Método tradicional",
+  "mTransfer": "Método transfer",
+  "mCharmat": "Método Charmat · Martinotti",
+  "mAsti": "Método Asti",
+  "mAnc": "Método ancestral",
+  "mGas": "Gasificación",
+  "eClassic": "Champán · Franciacorta · Trento · Cava",
+  "eCharmat": "Prosecco",
+  "eAsti": "Asti · Moscato d’Asti",
+  "eAnc": "Pét-nat",
+  "eGas": "espumosos baratos",
+  "cBottle": "en botella",
+  "cLees": "meses o años con la levadura",
+  "cBread": "aromas de pan y brioche",
+  "cFilter": "luego filtrado a presión",
+  "cTank": "en depósito presurizado",
+  "cWeeks": "pocas semanas",
+  "cFresh": "fresco y afrutado",
+  "cOne": "una sola fermentación",
+  "cSweet": "dulce, poco alcohol",
+  "cCloudy": "suele ser turbio",
+  "cCO2": "CO₂ añadido",
+  "cBig": "burbujas grandes, duran poco",
+  "tUnique": "un territorio único",
+  "tChalk": "creta",
+  "tChamp": "Champaña",
+  "tEng": "Sur de Inglaterra",
+  "tSame": "la misma creta",
+  "howT": "¿Cómo nacen las burbujas?",
+  "hYeast": "levadura",
+  "hSugar": "azúcar",
+  "hAlc": "alcohol",
+  "hCO2": "dióxido de carbono",
+  "listT": "Los 6 métodos principales",
+  "cBottle2": "2.ª fermentación en botella",
+  "tMarl": "margas",
+  "tLime": "caliza",
+  "tFoss": "fósiles marinos",
+  "tSea": "fondos de mares antiguos",
+  "hStill": "vino tranquilo, sin burbujas",
+  "hGone": "el gas se escapa",
+  "hFirst": "1.ª fermentación: en depósito o barrica",
+  "hTrap": "el gas queda atrapado: burbujas",
+  "cDose": "licor de expedición: vino y azúcar"
+ },
+ "anchors": {
+  "mosaico": "mosaico",
+  "gesso": "creta",
+  "marne": "margas",
+  "calcare": "caliza",
+  "mari": "mares",
+  "fossili": "fósiles",
+  "passa": "pasa",
+  "manica": "Mancha",
+  "riaffiora": "aflorar",
+  "sud": "sur",
+  "spremere": "prensar",
+  "how:lievito": "levadura",
+  "mangia": "come",
+  "how:zucchero": "azúcar",
+  "trasforma": "transforma",
+  "alcol": "alcohol",
+  "how:anidride": "dióxido",
+  "vasca": "depósito",
+  "gas": "gas",
+  "fermo": "tranquilo",
+  "bottle:zucchero": "azúcar",
+  "bottle:lievito": "levadura",
+  "seconda": "segunda",
+  "chiuso": "atrapado",
+  "ogni": "cada",
+  "quindici": "quince",
+  "wait:anni": "años",
+  "cellar:in": "en",
+  "finché": "hasta",
+  "toglie": "retira",
+  "aggiunge": "añade",
+  "classico": "tradicional",
+  "trasferimento": "transfer",
+  "martinotti": "Charmat",
+  "asti": "Asti",
+  "ancestrale": "ancestral",
+  "gassificazione": "gasificación",
+  "pane": "pan",
+  "mesi": "meses",
+  "filtra": "filtra",
+  "autoclave": "presurizado",
+  "poche": "pocas",
+  "prosecco": "prosecco",
+  "fermata": "detenida",
+  "dolce": "dulce",
+  "imbottiglia": "embotella",
+  "ancestral:lievito": "levadura",
+  "gas:anidride": "dióxido",
+  "bibita": "refresco",
+  "pay:anni": "años"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "¿Por qué el champán es tan caro?"
+  },
+  {
+   "scene": "hook",
+   "text": "No pagas solo el vino: pagas el tiempo."
+  },
+  {
+   "scene": "terroir",
+   "text": "Y un territorio único: bajo las viñas hay un mosaico de suelos, sobre todo creta, margas y caliza, nacidos en el fondo de mares antiguos y ricos en fósiles."
+  },
+  {
+   "scene": "eng",
+   "text": "La misma creta pasa bajo el canal de la Mancha y vuelve a aflorar en el sur de Inglaterra."
+  },
+  {
+   "scene": "hand",
+   "text": "En Champaña la vendimia se hace solo a mano, racimo a racimo."
+  },
+  {
+   "scene": "juice",
+   "text": "Y de 160 kilos de uva se pueden prensar como máximo 102 litros de mosto."
+  },
+  {
+   "scene": "how",
+   "text": "Pero ¿cómo nacen las burbujas? La levadura se come el azúcar y lo transforma en alcohol y dióxido de carbono."
+  },
+  {
+   "scene": "how",
+   "text": "En la primera fermentación, en depósito o en barrica, el gas se escapa: nace un vino tranquilo, sin burbujas."
+  },
+  {
+   "scene": "bottle",
+   "text": "Después se añaden azúcar y levadura, y la segunda fermentación ocurre dentro de cada botella: el gas queda atrapado y se convierte en burbujas."
+  },
+  {
+   "scene": "wait",
+   "text": "En la bodega, el vino reposa al menos quince meses."
+  },
+  {
+   "scene": "wait",
+   "text": "Un champán de añada, hecho con uva de una sola cosecha, al menos tres años."
+  },
+  {
+   "scene": "cellar",
+   "text": "Millones de botellas esperan en kilómetros de galerías excavadas en la creta."
+  },
+  {
+   "scene": "riddle",
+   "text": "Cada botella se gira y se inclina, hasta que el sedimento de levaduras baja al cuello."
+  },
+  {
+   "scene": "disg",
+   "text": "Luego se congela el cuello, se retira el sedimento y se añade el licor de expedición: un poco de vino con azúcar."
+  },
+  {
+   "scene": "list",
+   "text": "Pero esta es solo una de las formas de hacer burbujas. Hay seis métodos principales: tradicional, transfer, Charmat, Asti, ancestral y gasificación."
+  },
+  {
+   "scene": "classic",
+   "text": "Uno: el método tradicional, el que acabas de ver. La levadura se queda en el vino durante meses o años, se descompone y le da aromas de pan y brioche. Así nacen el champán, el franciacorta, el trento y el cava."
+  },
+  {
+   "scene": "transfer",
+   "text": "Dos: el método transfer. La segunda fermentación es en botella, luego el vino pasa a un depósito a presión y se filtra todo a la vez."
+  },
+  {
+   "scene": "charmat",
+   "text": "Tres: el método Charmat, o Martinotti. La segunda fermentación ocurre en depósito presurizado, en pocas semanas: el vino queda fresco y afrutado, como la mayoría del prosecco."
+  },
+  {
+   "scene": "asti",
+   "text": "Cuatro: el método Asti. Una sola fermentación en depósito, detenida pronto con frío: queda azúcar, así que el vino es dulce y de poco alcohol."
+  },
+  {
+   "scene": "ancestral",
+   "text": "Cinco: el método ancestral. Se embotella antes de que termine la fermentación: el vino suele quedar turbio, porque la levadura sigue dentro."
+  },
+  {
+   "scene": "gas",
+   "text": "Seis: la gasificación. Sin segunda fermentación: se añade dióxido de carbono, como en un refresco. Es barato, pero las burbujas son grandes y desaparecen pronto."
+  },
+  {
+   "scene": "pay",
+   "text": "Esto es lo que pagas en una copa de champán: un territorio único y años de espera."
+  },
+  {
+   "scene": "ask",
+   "text": "¿Lo sabías?"
+  },
+  {
+   "scene": "ask",
+   "text": "Envíaselo al amigo que dice que el champán es puro marketing."
+  },
+  {
+   "scene": "end",
+   "text": "En The Wine Goat entrenas para el examen WSET, o descubres el vino jugando.",
+   "say": "En The Wine Goat entrenas para el examen <sub alias=\"dábliu es i ti\">WSET</sub>, o descubres el vino jugando."
+  }
+ ]
+}

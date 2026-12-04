@@ -32,8 +32,12 @@ window.ready = (async (prev) => { await prev;
   return true; })(window.ready);
 
 /* ---------- timing: when a word is said (same estimate as the captions; a fraction of the line if the word is not found) ---------- */
+/* the scenes are timed on Italian words; another language's script names its own word for each in "anchors"
+   ({"gesso": "craie"} or, for one line only, {"bottle:lievito": "levure"}); a number there is a fraction of the line */
+const ANC = TL.anchors || {}, nw = (w) => w.toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
 function wordT(li, word, frac) { const l = TL.lines[li]; if (!l) return 0; const words = l.text.split(' ');
-  const i = words.findIndex((w) => w.toLowerCase().replace(/[^\p{L}\d]/gu, '') === word);
+  const a = ANC[l.scene + ':' + word] ?? ANC[word]; if (typeof a === 'number') return l.t + a * l.d; if (a) word = nw(a);
+  const i = words.findIndex((w) => nw(w) === word);
   if (i < 0) return l.t + frac * l.d;
   const wt = words.map((w) => w.length + (/[,:.?]$/.test(w) ? 3 : 0) + 1.5), tot = wt.reduce((a, b) => a + b, 0);
   return l.t + wt.slice(0, i).reduce((a, b) => a + b, 0) / tot * l.d; }
@@ -102,7 +106,8 @@ function capsLight(t, dark) {   // the spoken words, a few at a time; the curren
   const words = l.text.split(' '), wt = words.map((w) => w.length + (/[,:.?]$/.test(w) ? 3 : 0) + 1.5), tot = wt.reduce((a, b) => a + b, 0);
   let acc = 0; const st = wt.map((x) => { const s = acc; acc += x; return l.t + (s / tot) * l.d; });
   const chunks = []; let cur = [];
-  words.forEach((w, i) => { const len = cur.reduce((a, j) => a + words[j].length + 1, 0); if (cur.length && (len + w.length > 17 || cur.length >= 3)) { chunks.push(cur); cur = []; } cur.push(i); if (/[,:.?]$/.test(w)) { chunks.push(cur); cur = []; } });
+  const wl = (w) => [...w].reduce((a, ch) => a + (/[\u3000-\u9fff\uac00-\ud7af\uff00-\uffef]/.test(ch) ? 1.7 : 1), 0);   // CJK characters are twice as wide
+  words.forEach((w, i) => { const len = cur.reduce((a, j) => a + wl(words[j]) + 1, 0); if (cur.length && (len + wl(w) > 17 || cur.length >= 3)) { chunks.push(cur); cur = []; } cur.push(i); if (/[,:.?、。，！？]$/.test(w)) { chunks.push(cur); cur = []; } });
   if (cur.length) chunks.push(cur);
   let act = 0; st.forEach((s, i) => { if (t >= s) act = i; });
   const ch = chunks.find((g) => g.includes(act)), k = pop(t, st[ch[0]], .22);
@@ -561,7 +566,7 @@ const CUBES3 = [[-46, 26], [44, 34], [-2, -40]];
 function shHow(t) { bgChamp(t, 0); const l2 = LN('how', 1).t, f1 = 1 - io(seg(t, l2 - .4, l2 + .05));
   if (f1 > 0) { c.save(); c.globalAlpha = f1;
     const yk = pop(t, T.hLiev - .15, .45), zk = pop(t, T.hZuc - .15, .4), eat = (j) => io(seg(t, T.hZuc + .3 + j * .2, T.hZuc + .85 + j * .2)), chew = seg(t, T.hZuc + .35, T.hZuc + 1.4), chewing = chew > 0 && chew < 1;
-    const tk = pop(t, S.how + .15, .45); if (tk > 0) titleTxt(TX.howT + '?', 480, 84, K.bronze, Math.min(tk, 1) * f1);
+    const tk = pop(t, S.how + .15, .45); if (tk > 0) titleTxt(TX.howT, 480, 84, K.bronze, Math.min(tk, 1) * f1);
     c.save(); c.shadowColor = 'rgba(60,40,10,.35)'; c.shadowBlur = 14; c.shadowOffsetY = 5;
     CUBES3.forEach(([dx, dy], j) => { const e = eat(j); if (zk <= 0 || e >= 1) return; sugar(lerp(760 + dx * 1.2, 345, e), lerp(720 + dy * 1.2, 762, e), 1.9 * Math.min(zk, 1.04) * (1 - e * .8), (j - 1) * .35 * (1 - e)); }); c.restore();
     if (yk > 0) { c.save(); c.translate(330, 720); const z = Math.min(yk, 1.05) * (1 + (chewing ? .04 * Math.sin(t * 9) : 0)); c.scale(z, z); yeast(0, 0, 105, { mouth: chewing ? .55 + .45 * Math.abs(Math.sin(t * 10)) : .25 }); c.restore(); }
