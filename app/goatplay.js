@@ -10,7 +10,7 @@ if(typeof render!=="function"||typeof GEXT==="undefined") return;
 const GPX_ONLY=["pl"]; const GPL=()=>{ let c=""; try{ const q=new URLSearchParams(location.search).get("lang"); if(q&&GPX_ONLY.indexOf(q)>=0){ lsSet("twg-gplang",q); } else if(q){ localStorage.removeItem("twg-gplang"); } const g=lsGet("twg-gplang"); if(g&&GPX_ONLY.indexOf(g)>=0) return g; }catch(e){} try{ if(typeof lang==="string") c=lang; }catch(e){} if(!c){ try{ c=lsGet("twg-lang")||""; }catch(e){} } return c; };
 const GPD=()=>{ const c=GPL(); return (window.GPX&&window.GPX[c])||null; };
 const W=a=>{ const c=GPL(); if(c==="it") return a[0]; if(c==="fr") return a[1]; const d=GPD(); return (d&&d[a[2]])||a[2]; };
-(function(){ const c=GPL(); if(["es","es-ar","de","pt","pl"].indexOf(c)<0) return; window.GPXready=function(){ try{ if(typeof view!=="undefined"&&(view==="play"||view==="g_gp")) render(); }catch(e){} }; const sc=document.createElement("script"); sc.src="gp-i18n/"+c+".js?v=8"; document.head.appendChild(sc); })();
+(function(){ const c=GPL(); if(["es","es-ar","de","pt","pl"].indexOf(c)<0) return; window.GPXready=function(){ try{ if(typeof view!=="undefined"&&(view==="play"||view==="g_gp")) render(); }catch(e){} }; const sc=document.createElement("script"); sc.src="gp-i18n/"+c+".js?v=9"; document.head.appendChild(sc); })();
 const E=s=>esc(s);
 const KEY="twg-play";
 let S=(()=>{ try{ const x=JSON.parse(lsGet(KEY)||"null"); if(x&&typeof x==="object") return x; }catch(e){} return {xp:0,daily:"",n:{},ww:{}}; })();
@@ -20,6 +20,7 @@ const mode=()=>lsGet("twg-mode")||"";
 
 /* ---------- texts ---------- */
 const TX={
+  plvT:["Il tuo livello di gioco","Votre niveau de jeu","Your game level"],
  title:["Goat Play","Goat Play","Goat Play"],
  kick:["Impara il vino giocando","Apprenez le vin en jouant","Learn wine by playing"],
  intro:["Gratis. Pochi minuti al giorno, nessun esame.","Gratuit. Quelques minutes par jour, sans examen.","Free. A few minutes a day, no exam."],
@@ -117,7 +118,7 @@ async function playSync(){ const A=window.twgAccount; if(!A||!A.signedIn||!A.sig
       save(); }
     await sb.from("user_docs").upsert({user_id:uid,doc_id:"play",data:S,updated_at:new Date().toISOString()},{onConflict:"user_id,doc_id"}); }catch(e){} }
 window.addEventListener("twg-account",()=>{ setTimeout(playSync,900); });
-window.twgGP={award,ladder,save,state:()=>S,
+window.twgGP={award,ladder,save,state:()=>S,level:()=>plv(),setLevel:n=>setPlv(n),
   stamp(id){ S.pass=S.pass||{}; const fresh=!S.pass[id]; if(fresh) S.pass[id]=today(); save(); return fresh; },
   badge(k){ S.badge=S.badge||{}; if(!S.badge[k]){ S.badge[k]=today(); save(); return true; } return false; },
   mission(id,xp,secs){ S.wd=S.wd||{}; const p=S.wd[id]; S.wd[id]={d:(p&&p.d)||today(),xp:Math.max(xp,(p&&p.xp)||0),n:((p&&p.n)||0)+1,s:secs||0}; save(); }};
@@ -243,6 +244,9 @@ const pick=(a,n)=>shuffle(a).slice(0,n);
 function topBar(p,right){ return `<div class="mthead"><button type="button" class="btn ghost mtq" data-gp="quit" aria-label="✕">✕</button><div class="mtprog"><i style="width:${Math.round(p*100)}%"></i></div>${right||""}</div>`; }
 /* difficulty levels: 1 easy, 2 medium, 3 hard (hard content in gp2-data.js) */
 const LVG=["grape","lie","pair","bluff","aroma","label","blind"], LVX=[1,1,1.5,2];
+/* the player's game level (Easy, Medium, Hard): the default for every game, the daily challenge and the Wine Detective; experienced players move up */
+const plv=()=>(S.plv>=1&&S.plv<=3?S.plv:1);
+function setPlv(n){ n=Math.max(1,Math.min(3,+n||1)); S.plv=n; S.lv=S.lv||{}; LVG.forEach(g=>{ S.lv[g]=n; }); save(); try{ if(window.twgTrack) window.twgTrack("onb","plv"+n); }catch(e){} render(); }
 function lvPool(g,lv){ const H=(window.GP2&&GP2.HARD)||{}, M=(window.GP2&&GP2.MED)||{grape:[],lie:[],pair:[]};
   const base={grape:GR,lie:LIE,pair:PAIR}[g]; if(base){ if(lv===3&&H[g]&&H[g].length) return H[g];
     const med=(x,i)=>g==="grape"?M.grape.indexOf(x[0])>=0:M[g].indexOf(i)>=0; return base.filter((x,i)=>lv===2?med(x,i):!med(x,i)); }
@@ -260,7 +264,7 @@ function egEnd(G){ if(G.stars===undefined) return ""; let h=`<div class="gpstars
   if(G.maxc>=3) h+=`<p class="gpsub">🔥 ${G.maxc} ${E(tx("egCombo"))}</p>`;
   const ch=S.ch||{n:0}; h+=`<div class="gpchest${G.chest?" open":""}"><span>${G.chest?"🎁":"📦"}</span><div><b>${E(tx("egChest"))}</b><small>${G.chest?E(fill(tx("egChestOpen"),{n:G.chest})):ch.open?E(tx("egChestDone")):E(fill(tx("egChestN"),{n:Math.max(0,3-ch.n)}))}</small>${!ch.open?`<i style="--p:${Math.min(1,ch.n/3)}"></i>`:""}</div></div>`;
   return h+egRev(G); }
-function lvlHTML(g){ const k={grape:"gGrape",lie:"gLie",pair:"gPair",bluff:"gBluff",aroma:"gAroma",label:"gLabel",blind:"gBlind"}[g]; const cur=(S.lv&&S.lv[g])||1;
+function lvlHTML(g){ const k={grape:"gGrape",lie:"gLie",pair:"gPair",bluff:"gBluff",aroma:"gAroma",label:"gLabel",blind:"gBlind"}[g]; const cur=(S.lv&&S.lv[g])||plv();
   return `<section class="view gpv">${topBar(0,"")}<h2 class="gph">${E(tx(k))}</h2><p class="gpsub">${E(tx("lvT"))}</p><div class="gplvl">${[1,2,3].map(l=>`<button type="button" class="gplvb l${l}${l===cur?" cur":""}" data-gp="start" data-v="${g}:${l}"><span>${["","🌱","🍇","🏆"][l]}</span><b>${E(tx("lv"+l))} <em class="gpst">${stars((S.st||{})[g+":"+l]||0)}</em></b><small>${E(tx("lv"+l+"D"))}</small></button>`).join("")}</div>
    <div class="row"><button type="button" class="btn" data-go="play">${E(tx("back"))}</button></div></section>`; }
 function start(g,daily){ let R=[], lv=0;
@@ -270,7 +274,7 @@ function start(g,daily){ let R=[], lv=0;
   if(g==="grape") R=(lv?lvPick("grape",lv,6):pick(GR,6)).map(x=>({t:"grape",x,lv}));
   if(g==="lie") R=(lv?lvPick("lie",lv,6):pick(LIE,6)).map(x=>({t:"lie",x}));
   if(g==="pair") R=(lv?lvPick("pair",lv,6):pick(PAIR,6)).map(x=>({t:"pair",x}));
-  if(g==="daily") R=shuffle([...pick(GR,2).map(x=>({t:"grape",x})),...pick(LIE,2).map(x=>({t:"lie",x})),...pick(PAIR,1).map(x=>({t:"pair",x}))]);
+  if(g==="daily"){ const dl=window.GP2&&plv()>1?plv():0; R=shuffle([...(dl?lvPick("grape",dl,2):pick(GR,2)).map(x=>({t:"grape",x,lv:dl})),...(dl?lvPick("lie",dl,2):pick(LIE,2)).map(x=>({t:"lie",x})),...(dl?lvPick("pair",dl,1):pick(PAIR,1)).map(x=>({t:"pair",x}))]); }
   if(g==="word"){ startWord(false); return; }
   const GK={bluff:"BLUFF",aroma:"AROMA",label:"LABEL",blind:"BLIND"};
   if(GK[g]){ if(!window.GP2) return; R=lvPick(g,lv||1,6).map(x=>({t:"mc",gm:g,x})); }
@@ -396,6 +400,7 @@ function homeHTML(rest){ const lad=ladder(), done=S.daily===today();
   return `<section class="view hub area-play gphome">
    <div class="gphero"><div><small>${E(tx("kick"))}</small><h1>${E(tx("title"))}</h1><p>${E(tx("intro"))}</p></div>${gfree("n33",110)}</div>
    <div class="gplv"><div class="gplvt"><b>${E(tx("lvl"))} ${lad.i+1} · ${E(lad.name)}</b><span>⚡ ${lad.xp} XP</span></div><div class="gplvb"><i style="width:${Math.round(lad.p*100)}%"></i></div>${lad.next?`<small>${E(tx("toNext").replace("{n}",lad.next))}</small>`:""}</div>
+   <div class="gpdiff"><span class="gpdl">${E(tx("plvT"))}</span><div class="gpdseg" role="radiogroup" aria-label="${E(tx("plvT"))}">${[1,2,3].map(l=>`<button type="button" role="radio" aria-checked="${plv()===l}" class="gpdb${plv()===l?" on":""}" data-gp="plv" data-v="${l}"><span aria-hidden="true">${["","🌱","🍇","🏆"][l]}</span>${E(tx("lv"+l))}</button>`).join("")}</div><small>${E(tx("lv"+plv()+"D"))}</small></div>
    ${streakHTML()}
    ${window.twgWD?window.twgWD.card():""}
    <div class="gpdaily${done?" done":""}"><div><small>${E(tx("daily"))}</small><b>${E(done?tx("dailyDone"):tx("dailyD"))}</b></div>${done?`<span class="gpchk">✓</span>`:`<button type="button" class="obgo gpdgo" data-gp="start" data-v="daily">${E(tx("playNow"))}</button>`}</div>
@@ -425,6 +430,7 @@ try{ const mm=/[#&]mode=(play|exam)/.exec(location.hash||"");
 
 document.addEventListener("click",e=>{ const b=e.target.closest&&e.target.closest("[data-gp]"); if(!b) return; e.preventDefault(); e.stopPropagation();
   const a=b.dataset.gp, v=b.dataset.v;
+  if(a==="plv"){ setPlv(+v); return; }
   if(a==="start"){ start(v); return; }
   if(a==="quit"){ GM=null; go("play"); return; }
   if(a==="clue"){ const r=GM.R[GM.i]; if(r.clues<4){ r.clues++; render(); } return; }
@@ -686,6 +692,11 @@ body.gpmode #main{padding-bottom:24px}
 .gpbridge small{display:block;font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:.72rem;color:#8c1d40;margin-bottom:4px}
 .gpset{font:inherit;display:block;margin:6px auto 18px;background:none;border:0;color:var(--muted,#6b5a5e);font-weight:700;cursor:pointer;padding:10px}
 body.gpon .scanfab,body.gpon .dkWalk,body.gpon .appwalk{display:none!important}
+.gpdiff{display:flex;flex-direction:column;gap:6px;margin:-2px 0 2px}.gpdl{font-weight:800;font-size:.86rem;color:var(--muted,#7d6a70)}
+.gpdseg{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:4px;border-radius:16px;background:var(--sunk,#f4ece3);border:1px solid var(--line,#e8dccf)}
+.gpdb{font:inherit;font-weight:800;font-size:.92rem;border:0;border-radius:12px;padding:9px 6px;background:transparent;color:var(--fg,#3a2a2f);cursor:pointer;display:flex;align-items:center;justify-content:center;gap:6px;transition:background .15s,box-shadow .15s}
+.gpdb.on{background:linear-gradient(160deg,#8c1d40,#5f1129);color:#fff3e6;box-shadow:0 6px 14px -8px rgba(95,17,41,.7)}
+.gpdb:focus-visible{outline:3px solid #d4a23a;outline-offset:2px}.gpdiff small{color:var(--muted,#7d6a70);font-weight:600;font-size:.82rem}
 .gpstreak{margin:14px 0 0;display:flex;gap:14px;align-items:center;padding:14px 16px;border-radius:22px;background:linear-gradient(135deg,#fff3d6,#ffe1c2);color:#5a2a00}
 .gpstreak.done{background:linear-gradient(135deg,#e6f4e7,#d6efd9);color:#174a1d}
 .gpsn{display:flex;flex-direction:column;align-items:center;min-width:78px}.gpfire{font-size:1.6rem;line-height:1}.gpsn b{font-size:2.3rem;line-height:1;font-weight:900}.gpsn small{font-size:.7rem;font-weight:800;text-align:center;line-height:1.15}

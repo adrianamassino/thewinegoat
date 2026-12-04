@@ -291,6 +291,7 @@ const GN={ja:{Chardonnay:"シャルドネ",Riesling:"リースリング","Sauvig
  ko:{Chardonnay:"샤르도네",Riesling:"리슬링","Sauvignon Blanc":"소비뇽 블랑","Chenin Blanc":"슈냉 블랑",Tempranillo:"템프라니요",Merlot:"메를로","Pinot Noir":"피노 누아","Cabernet Sauvignon":"카베르네 소비뇽"},
  "zh-hant":{Chardonnay:"夏多內",Riesling:"麗絲玲","Sauvignon Blanc":"白蘇維濃","Chenin Blanc":"白梢楠",Tempranillo:"田帕尼優",Merlot:"梅洛","Pinot Noir":"黑皮諾","Cabernet Sauvignon":"卡本內蘇維濃"}};
 const WL=()=>{ try{ if(lsGet("twg-gplang")==="pl") return "pl"; }catch(e){} const l=typeof lang==="string"?lang:"en"; return TX[l]?l:"en"; };
+Object.entries({"en": "Too easy? Move up a level", "it": "Troppo facile? Passa al livello superiore", "fr": "Trop facile ? Passez au niveau supérieur", "es": "¿Demasiado fácil? Sube de nivel", "es-ar": "¿Muy fácil? Subí de nivel", "de": "Zu leicht? Eine Stufe höher", "nl": "Te makkelijk? Ga een niveau omhoog", "el": "Πολύ εύκολο; Ανέβα επίπεδο", "ja": "簡単すぎた？ レベルを上げよう", "ko": "너무 쉬웠나요? 레벨 올리기", "zh-hant": "太簡單了？提升難度", "pt": "Fácil demais? Suba de nível", "tr": "Çok mu kolaydı? Seviye atla", "th": "ง่ายไปไหม? เลื่อนระดับขึ้น", "pl": "Za łatwe? Przejdź poziom wyżej"}).forEach(([l,v])=>{ if(TX[l]) TX[l].up=v; });
 const x=k=>{ const v=TX[WL()][k]; return v!=null?v:(TX.en[k]!=null?TX.en[k]:k); };
 const gname=n=>((GN[WL()]||{})[n])||n;
 const E=s=>esc(String(s));
@@ -339,7 +340,8 @@ function start(id,direct){ const C=CASES.find(c=>c.id===+id)||CASES[0]; loadMap(
   track("onb","wd_open"+(C.id>1?C.id:""));
   if(direct){ begin(); return; }   // from the goal card: straight into the first challenge, the story told above it
   render(); window.scrollTo(0,0); }
-function begin(){ M.i=0; M.t0=Date.now(); M.r=newRound(M.C,"grape",false); M.say=prompt(M.r); M.mood="n10"; render(); window.scrollTo(0,0); track("onb","wd_start"+(M.C.id>1?M.C.id:"")); }
+const plv=()=>{ try{ return (GP()&&GP().level)?GP().level():1; }catch(e){ return 1; } };   // the player's game level: Medium and Hard play every clue in its hard form
+function begin(){ M.i=0; M.t0=Date.now(); M.r=newRound(M.C,"grape",plv()>=2); M.say=prompt(M.r); M.mood="n10"; render(); window.scrollTo(0,0); track("onb","wd_start"+(M.C.id>1?M.C.id:"")); }
 
 /* ---------- answers ---------- */
 const OKS=["ok1","ok2","ok3","ok4"], OKG=["n14","dance","g07","n04"];
@@ -366,7 +368,7 @@ function answer(v){ const r=M&&M.r; if(!r||r.done) return; const C=M.C;
     miss(v,h); return; }
   if(r.k==="pair"){ if(v===C.pair.ok) finish(true); else miss(v); return; }
   if(r.k==="label"){ if(r.okz.indexOf(v)>=0) finish(true); else miss(v); return; } }
-function next(){ if(!M) return; if(M.i<ROUNDS.length-1){ M.i++; M.r=newRound(M.C,ROUNDS[M.i],M.hard); M.say=prompt(M.r); M.mood="n10"; M.shake=null; M.pop=null; render(); window.scrollTo(0,0); return; }
+function next(){ if(!M) return; if(M.i<ROUNDS.length-1){ M.i++; M.r=newRound(M.C,ROUNDS[M.i],M.hard||plv()>=2); M.say=prompt(M.r); M.mood="n10"; M.shake=null; M.pop=null; render(); window.scrollTo(0,0); return; }
   end(); }
 function end(){ const C=M.C, G=GP(), secs=Math.round((Date.now()-M.t0)/1000); M.fin=true; M.bonus=25; M.total=M.xp+M.bonus; M.score=M.res.filter(z=>z.ok).length;
   const first=!(G&&G.state().badge&&G.state().badge.explorer);
@@ -443,6 +445,7 @@ function endHTML(){ const C=M.C, G=GP(), lad=G?G.ladder():{i:0,name:"Wine Curiou
    <div class="wdstats"><div><b class="wdcnt" data-n="${M.total}">+${M.total}</b><span>${E(x("xp"))}</span></div><div><b>🏅</b><span>${M.first?E(x("badge"))+"<br>":""}<em>${E(x("bname"))}</em></span></div></div>
    <div class="wdlv"><div class="wdlvt"><b>${E(x("lvl"))} ${lad.i+1} · ${E(lad.name)}</b><span>⚡ ${lad.xp} XP</span></div><div class="wdlvb"><i style="width:${Math.max(4,Math.round(lad.p*100))}%"></i></div>${lad.next?`<small>${E(x("toNext").replace("{n}",lad.next))}</small>`:""}</div>
    <div class="wdpp"><div><small>🛂 ${E(x("pass"))}</small><b>${E(x("stamp").replace("{r}",x(C.reg)))}</b></div>${stampHTML(C,true)}</div>
+   ${plv()<3&&GP()&&GP().setLevel?`<button type="button" class="wdup" data-wd="up">⬆️ ${E(x("up"))}</button>`:""}
    <div class="wdnx"><small>${E(x("nextM"))}</small>${nx?`<b>🔎 ${E(x("case").replace("{n}",nx.id))} · ${E(x(nx.n))}</b><button type="button" class="btn" data-wd="start" data-v="${nx.id}">${E(x("play"))}</button>`:`<b>${E(x("soon"))}</b>`}</div>
    <div class="wdcta">${need?`<button type="button" class="obgo" data-wd="save">${E(x("save"))}</button><button type="button" class="oblater" data-wd="guest">${E(x("guest"))}</button>`:`<button type="button" class="obgo" data-wd="guest">${E(x("cont"))}</button>`}</div></section>`; }
 function html(){ if(!M) return ""; if(M.fin) return endHTML(); if(M.i<0) return introHTML(); return playHTML(); }
@@ -476,6 +479,7 @@ document.addEventListener("click",e=>{ const b=e.target.closest&&e.target.closes
   if(a==="ans"){ answer(v); return; }
   if(a==="clue"){ const r=M.r; if(r&&!r.done&&r.k==="grape"&&r.clues<3){ r.clues++; render(); } return; }
   if(a==="next"){ next(); return; }
+  if(a==="up"){ const G=GP(); if(G&&G.setLevel){ const to=Math.min(3,plv()+1), C=M.C, dc=doneCases(), nx=CASES.find(c=>c.id!==C.id&&!dc[c.id]); G.setLevel(to); track("onb","wd_up"+to); start((nx||C).id,true); } return; }
   if(a==="quit"){ track("onb","wd_quit"+(M.i<0?"_intro":"_r"+(M.i+1))); M=null; go("play"); return; }
   if(a==="save"){ track("onb","wd_save"); try{ lsSet("twg-wd-after","play"); }catch(x_){} const A=window.twgAccount; if(A) A.open(); return; }
   if(a==="guest"){ if(M&&M.fin) track("onb","wd_guest"); M=null; go("play"); return; }
@@ -573,6 +577,7 @@ body.wdon #main{padding-top:8px;padding-bottom:0}
 .wdcase{flex:1;display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px}
 .wdbot svg{width:74px;height:auto;filter:drop-shadow(0 12px 14px rgba(20,40,30,.28));animation:wdbob 2.6s ease-in-out infinite}
 .wdk{margin:4px 0 0;font-weight:800;color:#a87b22}
+.wdup{font:inherit;font-weight:800;font-size:1rem;width:100%;padding:13px 16px;border-radius:16px;border:1.5px dashed #b8862b;background:rgba(212,162,58,.1);color:#8a6420;cursor:pointer}.wdup:active{transform:scale(.985)}
 .wdlead{margin:2px 2px 0;font-size:.93rem;line-height:1.4;color:var(--muted,#6b5a5e)}.wdlead b{display:block;color:#a87b22;font-weight:800}
 .wdcase h1{margin:0;font:800 clamp(1.7rem,7vw,2.3rem)/1.1 var(--f-display,"Fraunces",Georgia,serif);color:var(--fg,#2b1a1f)}
 .wdst{margin:0;max-width:400px;font-size:1.05rem;line-height:1.45;color:var(--muted,#6b5a5e)}
