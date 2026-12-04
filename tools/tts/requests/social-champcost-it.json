@@ -1,5 +1,5 @@
 {
- "note": "reel why Champagne costs so much (it)",
+ "note": "reel why Champagne costs so much (it), v5 with the methods compared",
  "clips": [
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -43,7 +43,29 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Il Prosecco, invece, prende le bollicine in grandi autoclavi, in poche settimane."
+   "text": "Questo è il metodo classico, lo stesso di Franciacorta, Trento e Cava: profumi di pane e <lang xml:lang=\"fr-FR\">brioche</lang>.",
+   "ssml": "Questo è il metodo classico, lo stesso di Franciacorta, Trento e Cava: profumi di pane e <lang xml:lang=\"fr-FR\">brioche</lang>."
+  },
+  {
+   "voice": "it-IT-IsabellaMultilingualNeural",
+   "text": "Con il metodo trasferimento si rifermenta in bottiglia, ma poi il vino si filtra in autoclave."
+  },
+  {
+   "voice": "it-IT-IsabellaMultilingualNeural",
+   "text": "Con il metodo Martinotti, o <lang xml:lang=\"fr-FR\">Charmat</lang>, si rifermenta in autoclave in poche settimane: così nasce gran parte del Prosecco.",
+   "ssml": "Con il metodo Martinotti, o <lang xml:lang=\"fr-FR\">Charmat</lang>, si rifermenta in autoclave in poche settimane: così nasce gran parte del Prosecco."
+  },
+  {
+   "voice": "it-IT-IsabellaMultilingualNeural",
+   "text": "Il metodo Asti fa una sola fermentazione in autoclave, fermata presto: il vino resta dolce e poco alcolico."
+  },
+  {
+   "voice": "it-IT-IsabellaMultilingualNeural",
+   "text": "Con il metodo ancestrale il vino finisce di fermentare in bottiglia, spesso con i lieviti dentro."
+  },
+  {
+   "voice": "it-IT-IsabellaMultilingualNeural",
+   "text": "E le bollicine più economiche? Anidride carbonica aggiunta, come in una bibita."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",

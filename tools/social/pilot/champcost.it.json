@@ -34,7 +34,31 @@
   "p2": "poche settimane",
   "dosage": "dosaggio",
   "kgN": "160 kg",
-  "lN": "102 L"
+  "lN": "102 L",
+  "mClassic": "Metodo classico",
+  "mTransfer": "Metodo trasferimento",
+  "mCharmat": "Metodo Martinotti · Charmat",
+  "mAsti": "Metodo Asti",
+  "mAnc": "Metodo ancestrale",
+  "mGas": "Gassificazione",
+  "eClassic": "Champagne · Franciacorta · Trento · Cava",
+  "eCharmat": "Prosecco",
+  "eAsti": "Asti · Moscato d’Asti",
+  "eAnc": "Pét-nat",
+  "eGas": "spumanti economici",
+  "cBottle": "in bottiglia",
+  "cLees": "mesi o anni sui lieviti",
+  "cBread": "pane e brioche",
+  "cFilter": "poi filtrato in autoclave",
+  "cTank": "in autoclave",
+  "cWeeks": "poche settimane",
+  "cFresh": "fresco e fruttato",
+  "cOne": "una sola fermentazione",
+  "cSweet": "dolce, poco alcol",
+  "cCloudy": "spesso torbido",
+  "cCO2": "CO₂ aggiunta",
+  "cBig": "bolle grosse, durano poco",
+  "cmpT": "Le bollicine, metodo per metodo"
  },
  "lines": [
   {
@@ -78,8 +102,30 @@
    "text": "Poi si ghiaccia il collo, si toglie il deposito e si aggiunge il dosaggio."
   },
   {
-   "scene": "pros",
-   "text": "Il Prosecco, invece, prende le bollicine in grandi autoclavi, in poche settimane."
+   "scene": "classic",
+   "text": "Questo è il metodo classico, lo stesso di Franciacorta, Trento e Cava: profumi di pane e brioche.",
+   "say": "Questo è il metodo classico, lo stesso di Franciacorta, Trento e Cava: profumi di pane e <lang xml:lang=\"fr-FR\">brioche</lang>."
+  },
+  {
+   "scene": "transfer",
+   "text": "Con il metodo trasferimento si rifermenta in bottiglia, ma poi il vino si filtra in autoclave."
+  },
+  {
+   "scene": "charmat",
+   "text": "Con il metodo Martinotti, o Charmat, si rifermenta in autoclave in poche settimane: così nasce gran parte del Prosecco.",
+   "say": "Con il metodo Martinotti, o <lang xml:lang=\"fr-FR\">Charmat</lang>, si rifermenta in autoclave in poche settimane: così nasce gran parte del Prosecco."
+  },
+  {
+   "scene": "asti",
+   "text": "Il metodo Asti fa una sola fermentazione in autoclave, fermata presto: il vino resta dolce e poco alcolico."
+  },
+  {
+   "scene": "ancestral",
+   "text": "Con il metodo ancestrale il vino finisce di fermentare in bottiglia, spesso con i lieviti dentro."
+  },
+  {
+   "scene": "gas",
+   "text": "E le bollicine più economiche? Anidride carbonica aggiunta, come in una bibita."
   },
   {
    "scene": "pay",
