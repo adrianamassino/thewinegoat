@@ -735,8 +735,8 @@ html body .gpdgo{width:auto!important;min-height:46px!important;padding:0 22px!i
 .gpchest.open{background:rgba(140,29,64,.1);animation:gppop .5s ease}
 .gprev{margin:10px 0;text-align:left}.gprev summary{cursor:pointer;font-weight:700}.gprev ol{margin:8px 0 0;padding-left:1.2em;display:flex;flex-direction:column;gap:8px}.gprev li span{display:block;font-size:.9rem;opacity:.85}.gprev li b{font-size:.9rem;color:#1f7a3a}
 .gplvl{display:flex;flex-direction:column;gap:10px;margin:6px 0 16px}
-.gplvb{display:grid!important;grid-template-columns:44px 1fr;grid-template-rows:auto auto;column-gap:10px;align-items:center;text-align:left;height:auto!important;min-height:84px;max-height:none!important;overflow:visible!important;white-space:normal;line-height:1.3;padding:16px 18px;border-radius:20px;border:2px solid var(--line,#eadfd4);background:var(--card,#fff);color:inherit;font:inherit;cursor:pointer}
-.gplvb span{grid-row:1/3;font-size:1.9rem;text-align:center}.gplvb b{font-size:1.1rem}.gplvb small{opacity:.75}
+button.gplvb{display:grid!important;grid-template-columns:44px 1fr;grid-template-rows:auto auto;column-gap:10px;align-items:center;text-align:left;height:auto!important;min-height:84px;max-height:none!important;overflow:visible!important;white-space:normal;line-height:1.3;padding:16px 18px;border-radius:20px;border:2px solid var(--line,#eadfd4);background:var(--card,#fff);color:inherit;font:inherit;cursor:pointer}
+button.gplvb span{grid-row:1/3;font-size:1.9rem;text-align:center}button.gplvb b{font-size:1.1rem}button.gplvb small{opacity:.75}
 .gplvb.l1{border-color:#9cc59a}.gplvb.l2{border-color:#c99aa9}.gplvb.l3{border-color:#d9b25a}.gplvb.cur{box-shadow:0 0 0 3px rgba(140,29,64,.18)}
 .gplvc{font-size:1.05rem;margin-right:6px}.gplvtag{margin:4px 0 10px;font-weight:700;text-align:center}
 .gplab{margin:6px auto 16px;max-width:320px;padding:22px 18px;border-radius:6px;background:#fbf6ec;color:#2b1a14;border:1px solid #d9c9a8;box-shadow:0 14px 30px -18px rgba(40,20,10,.55);text-align:center;font-family:Fraunces,Georgia,serif;display:flex;flex-direction:column;gap:6px}

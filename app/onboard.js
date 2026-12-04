@@ -171,7 +171,7 @@ body.onbon #main,body.onbdiag #main{padding-bottom:0}
 .onb{max-width:560px;margin:0 auto;padding:4px 2px 18px;display:flex;flex-direction:column;gap:14px}
 .ogh{text-align:center;display:flex;flex-direction:column;align-items:center;gap:4px;padding-top:2px}
 .ogh .gfree{margin-bottom:-4px}
-.ogh h1{margin:0;font:800 clamp(1.85rem,8.2vw,2.45rem)/1.08 "DM Sans",system-ui,sans-serif!important;letter-spacing:-.02em;color:#6e1a33;text-wrap:balance}
+.ogh h1{margin:0;font:800 clamp(1.85rem,8.2vw,2.45rem)/1.08 "DM Sans",system-ui,sans-serif!important;letter-spacing:-.02em;color:#6e1a33;text-wrap:balance;word-break:auto-phrase}
 .ogh p{margin:4px 0 0;font-size:1.12rem;line-height:1.4;color:#7a6650;text-wrap:balance}
 .ocard{position:relative;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:14px;width:100%;text-align:left;font:inherit;cursor:pointer;border:0;border-radius:26px;padding:20px 16px 18px 18px;transition:transform .15s,box-shadow .2s;-webkit-tap-highlight-color:transparent;animation:oin .5s both}
 .ocard:active{transform:scale(.985)}
@@ -181,7 +181,7 @@ body.onbon #main,body.onbdiag #main{padding-bottom:0}
 .oic{width:52px;height:52px;display:grid;place-items:center}.oic svg{width:48px;height:48px}
 .oplay .oic{color:#6e1a33}.oacad .oic{color:#e2c27a}
 .otx{display:flex;flex-direction:column;gap:6px;min-width:0}
-.otx b{font:800 1.42rem/1.15 var(--f-body,"DM Sans",system-ui,sans-serif);letter-spacing:-.01em}
+.otx b{font:800 1.42rem/1.15 var(--f-body,"DM Sans",system-ui,sans-serif);letter-spacing:-.01em;word-break:auto-phrase}
 .otx span{font-size:1.02rem;line-height:1.38}
 .oplay .otx span{color:#6b5636}.oacad .otx span{color:#f3dfe5}
 .otx small{margin-top:4px;font-size:.78rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase;line-height:1.35}
