@@ -44,9 +44,9 @@ function shWhere(t) { sea(false); if (!RB) return; const ib = RB.ib, ga = RB.ga,
     const [vx, vy] = mapAt(ib, 'vigo', 1.0, 500, 400); pin(vx, vy, pop(t, T.ria - .3, .45)); c.restore(); }
   if (sw > 0) { c.save(); c.globalAlpha = sw; drawMap(ga, .95, 500, 520, [['PRT', K.land2, '#b49a6c', 1.5], ['ESP', K.land, '#8a6a3a', 2], ['ESP/Pontevedra', 'rgba(140,42,79,.25)', K.wine, 2.5], ['ESP/La Coruña', null, 'rgba(138,106,58,.6)', 1.5]]); c.restore(); }
   tag(TX.where, 540, 1470, pop(t, T.ria - .2, .45), true, 46); vignette(); }
-function shDo(t) { bgPaper(t, .1); stamp(TX.do, 330, 640, pop(t, T.y88 - .3, .4), -.12, K.wine); const u = io(seg(t, T.p90 - .5, T.p90 + .3)), k = pop(t, T.p90 - .6, .45);
+function shDo(t) { bgPaper(t, .1); stamp(TX.do, 330, 640, pop(t, S.do + .15, .4), -.12, K.wine); const u = io(seg(t, T.p90 - .5, T.p90 + .3)), k = pop(t, S.do + .25, .45);   // the empty ring is there from the start, it fills at 90
   if (k > 0) { c.save(); c.translate(680, 1080); c.scale(Math.min(k, 1.05), Math.min(k, 1.05)); c.lineWidth = 40; c.lineCap = 'round'; c.strokeStyle = 'rgba(122,83,32,.15)'; c.beginPath(); c.arc(0, 0, 200, 0, 7); c.stroke();
-    c.strokeStyle = '#9aae4a'; c.beginPath(); c.arc(0, 0, 200, -Math.PI / 2, -Math.PI / 2 + 6.283 * .9 * u); c.stroke(); txt('90%+', 0, 10, 96, { serif: true, w: 800, col: K.wine }); c.restore(); }
+    c.strokeStyle = '#9aae4a'; c.beginPath(); c.arc(0, 0, 200, -Math.PI / 2, -Math.PI / 2 + 6.283 * .9 * u); c.stroke(); c.globalAlpha = seg(t, T.p90 - .5, T.p90 - .1); txt('90%+', 0, 10, 96, { serif: true, w: 800, col: K.wine }); c.restore(); }
   wbunch(300, 1140, .8, pop(t, S.do + .1, .45), t, 3); tag(TX.p90, 680, 1380, pop(t, T.p90 - .2, .45), true, 40); }
 function shClimate(t) { const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#b8c6ce'); g.addColorStop(1, '#e4e8e4'); c.fillStyle = g; c.fillRect(0, 0, W, H);
   cloud(300, 620, 1.4, t); cloud(780, 540, 1.2, t + 2); fogBands(t, 900, 1300, seg(t, T.neb - .5, T.neb + .3) * .9); rain(t, seg(t, T.pi2 - .6, T.pi2), 0, W, 700, 1700); waves(t, 1560, 1);

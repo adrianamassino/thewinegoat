@@ -38,7 +38,7 @@ function shWhere(t) { sea(false); if (!SZ) return; const M = SZ.bg, cm = camEase
     ['ITA/Bergamo', `rgba(140,42,79,${.1 + .3 * seg(t, T.ber - .4, T.ber)})`, K.wine, 2.5]]);
   const [x, y] = mapAt(M, 'scanzo', s, cx, cy); pin(x, y, pop(t, T.scz - .3, .45)); tag('Scanzorosciate', x + 40, y - 96, pop(t, T.scz - .2, .45), true, 38); const [bx, by] = mapAt(M, 'bergamo', s, cx, cy), kb = pop(t, T.ber - .3, .45);
   if (kb > 0) { disc(bx, by, 12, { fill: K.bronze }); tag('Bergamo', bx - 90, by + 50, kb, false, 34); } tag(TX.flat, 540, 1470, pop(t, T.pia - .3, .45), true, 44); vignette(); }
-function shSize(t) { bgPaper(t, .1); tiles(290, 700, 12, io(seg(t, T.poc - .4, T.doz + .3))); tag(TX.ha, 540, 1350, pop(t, T.doz - .3, .45), true, 50); }
+function shSize(t) { bgPaper(t, .1); tiles(290, 700, 12, io(seg(t, S.size + .05, S.size + 1.3))); tag(TX.ha, 540, 1350, pop(t, T.doz - .3, .45), true, 50); }
 function shGrape(t) { bgPaper(t, .12); dbunch(540, 1050, 1.5, pop(t, S.grape + .05, .45), t, 0, 4); tag(TX.grape, 540, 1420, pop(t, T.ner - .5, .45), true, 46); tag('Moscato di Scanzo', 540, 520, pop(t, T.sol - .2, .45), false, 46); }
 function shDrying(t) { bgPaper(t, .16); const d = io(seg(t, S.drying, T.g280)); crate(330, 1000, 1.05, pop(t, S.drying + .05, .45), t, d); calendarPage(820, 680, .5, pop(t, T.d21 - .4, .45), '21', TX.days);
   meterH(170, 1380, 740, .9 * io(seg(t, T.zuc - .2, T.g280 + .2)), pop(t, T.zuc - .4, .45), K.gold, TX.g280, [[.9, '280']]); }

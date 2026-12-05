@@ -44,7 +44,8 @@ function shWhere(t) { sea(false); if (!TM) return; const M = TM.tn, cm = camEase
 function shDoc(t) { bgPaper(t, .12); bottleB(540, 1120, 1.25, pop(t, S.doc + .05, .45), { glass: '#1e0a1e', label: '#f2e6c8', band: K.wine }); stamp(TX.doc, 760, 640, pop(t, T.y71 - .35, .4), .1, K.wine); }
 function shWine(t) { bgPaper(t, .1); glass(300, 1150, 1.0 * Math.min(1.05, pop(t, S.wine + .05, .45)), DEEP[0], DEEP[1], .6, t); aromaDisc('spice', 780, 820, pop(t, T.spe - .45, .45), null, { r: 120 });
   aromaDisc('peppercorns', 780, 1140, pop(t, T.mor - .45, .45), null, { r: 100 }); tag(TX.wine, 540, 470, pop(t, T.scu - .3, .45), true, 44); }
-function shName(t) { bgPaper(t, .14); wires(540, 900, pop(t, T.tir - .4, .45)); tag(TX.name, 540, 520, pop(t, T.tir - .2, .45), true, 46); const kg = pop(t, T.leg - .3, .45);
+function shName(t) { bgPaper(t, .14); const kw = pop(t, S.name + .05, .45); wires(540, 900, kw);   // the wires carry leaves and a few bunches, so the frame is never bare
+  if (kw > 0) { c.save(); c.globalAlpha = Math.min(1, kw); [[300, 792, -.3], [450, 806, .4], [640, 806, -.2], [790, 792, .3]].forEach(([x, y, r]) => vineLeaf(x, y, .55, 0, r)); c.restore(); rbunch(380, 900, .42, kw, t, 2); rbunch(700, 900, .42, kw, t, 3); } tag(TX.name, 540, 520, pop(t, T.tir - .2, .45), true, 46); const kg = pop(t, T.leg - .3, .45);
   if (kg > 0) { nugget(540, 1300, 1.1, kg, t); tag(TX.gold, 540, 1480, kg, true, 44); } }
 function shLagrein(t) { bgPaper(t, .1); tree(t, .0, 1, 0, seg(t, T.lag - .4, T.dis + .2), 'L'); tag(TX.lagrein, 540, 470, pop(t, T.dis - .3, .45), true, 44); }
 function shFamily(t) { bgPaper(t, .1); tree(t, 1, 1, 1, 1, t > T.par - .5 ? 'TSL' : 'T'); tag(TX.family, 540, 470, pop(t, S.family + .1, .45), true, 44); if (t > T.par - .4) [[330, 1200], [750, 720], [750, 1200]].forEach(([x, y], i) => sparkle(x, y, seg(t, T.par - .4 + i * .1, T.par + .6), 9, 120)); }
