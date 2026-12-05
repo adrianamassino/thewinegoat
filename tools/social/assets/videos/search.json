@@ -1,110 +1,50 @@
 {
  "per_query": 6,
  "groups": {
-  "mosel": [
-   "mosel",
-   "moselle river",
-   "steep vineyard"
+  "paris": [
+   "paris eiffel tower",
+   "paris aerial",
+   "paris street"
   ],
-  "rhine": [
-   "rhine valley",
-   "rheingau vineyard",
-   "germany vineyard"
+  "florence": [
+   "florence duomo",
+   "florence aerial",
+   "ponte vecchio"
   ],
-  "loire": [
-   "loire valley",
-   "sancerre",
-   "loire river"
+  "rooster": [
+   "rooster crowing",
+   "black rooster",
+   "rooster"
   ],
-  "marlborough": [
-   "marlborough new zealand",
-   "new zealand vineyard",
-   "new zealand hills"
+  "cellar2": [
+   "wine cellar barrels",
+   "oak barrels",
+   "barrel cellar"
   ],
-  "chablis": [
-   "chablis",
-   "burgundy village",
-   "cote d'or vineyard"
+  "bordeaux2": [
+   "saint emilion",
+   "bordeaux city",
+   "garonne"
   ],
-  "alsace": [
-   "alsace",
-   "colmar",
-   "riquewihr"
+  "spain2": [
+   "la rioja spain",
+   "spanish vineyard",
+   "spain village hills"
   ],
-  "lychee": [
-   "lychee",
-   "rose petals",
-   "ginger root"
+  "sicily": [
+   "sicily",
+   "taormina",
+   "catania"
   ],
-  "georgia": [
-   "georgia caucasus",
-   "kakheti",
-   "tbilisi"
+  "champagne2": [
+   "epernay",
+   "reims cathedral",
+   "champagne vineyard"
   ],
-  "lanzarote": [
-   "lanzarote",
-   "volcanic landscape",
-   "canary islands"
-  ],
-  "marsala": [
-   "marsala",
-   "salt pans",
-   "trapani"
-  ],
-  "beaujolais": [
-   "beaujolais",
-   "gamay",
-   "french village vineyard"
-  ],
-  "decanter": [
-   "wine decanter",
-   "decanting wine",
-   "red wine pouring"
-  ],
-  "glasses": [
-   "wine glasses",
-   "crystal glass",
-   "wine glass close up"
-  ],
-  "pairing": [
-   "wine dinner",
-   "cheese and wine",
-   "food and wine"
-  ],
-  "bottles": [
-   "wine bottles cellar",
-   "wine rack",
-   "old wine bottles"
-  ],
-  "abbey": [
-   "champagne cellar",
-   "abbey france",
-   "chalk cellar"
-  ],
-  "roses": [
-   "rose bush vineyard",
-   "rose garden",
-   "vineyard flowers"
-  ],
-  "harvest2": [
-   "grape harvest hands",
-   "picking grapes",
-   "grape crate"
-  ],
-  "ferment": [
-   "fermentation",
-   "fermenting wine",
-   "wine tank"
-  ],
-  "heat": [
-   "vineyard sunrise",
-   "drought",
-   "sun heat field"
-  ],
-  "cold": [
-   "vineyard snow",
-   "frost",
-   "winter vineyard"
+  "california": [
+   "napa valley",
+   "california vineyard",
+   "sonoma"
   ]
  }
 }
