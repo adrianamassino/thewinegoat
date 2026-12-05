@@ -1,0 +1,6 @@
+{"var": "RIESLINGMAP", "boxes": {
+ "de": {"lon": [0, 18], "lat": [44.5, 57.5], "w": 1000, "tol": 0.006,
+        "countries": ["DEU", "FRA", "LUX", "BEL", "NLD", "CHE", "AUT", "CZE", "POL", "DNK", "ITA", "LIE", "GBR", "SVN", "HRV", "SVK", "HUN", "SWE"],
+        "rivers": ["Mosel", "Rhein", "Rhine", "Rhin"],
+        "pts": {"trier": [6.641, 49.756], "koblenz": [7.589, 50.356], "bernkastel": [7.074, 49.916], "dc": [10.4, 51.1], "mz": [7.05, 50.02]}}
+}}
