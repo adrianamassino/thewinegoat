@@ -8,7 +8,8 @@ The JSON: {"var": "SANGIOVESEMAP", "boxes": {"<box>": {"lon": [w, e], "lat": [s,
   "provinces": {"ITA": ["Siena", ...]},             admin-1 units by name, keyed "ITA/Siena"
   "rivers": ["Arno", ...],                          river centre lines by name (joined from source to mouth)
   "polys": {"chianti": [[lon, lat], ...]},          hand-drawn areas (approximate zones)
-  "pts": {"firenze": [lon, lat], ...}}}}            points
+  "pts": {"firenze": [lon, lat], ...},                points
+  "land": true}}}                                   all the land as one path
 Each box is in its own drawing units: x to the right, y down, 'w' units wide (equirectangular, scaled by the cosine of the mid latitude)."""
 import json, math, os, sys
 from shapely.geometry import shape, box, LineString, Polygon
@@ -61,6 +62,8 @@ out = {}
 for bn, b in CFG['boxes'].items():
     B = Box(b['lon'][0], b['lon'][1], b['lat'][0], b['lat'][1], b.get('w', 1000)); tol = b.get('tol', .01)
     o = {'w': B.W, 'h': B.H, 'p': {}, 'riv': {}, 'pt': {}}
+    if b.get('land'):   # all the land as one path (world maps)
+        o['p']['land'] = B.path(unary_union([shape(f['geometry']).buffer(0) for f in COUNTRIES]), tol)
     for a3 in b.get('countries', []):
         p = B.path(country(a3), tol)
         if p: o['p'][a3] = p
