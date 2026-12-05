@@ -1,0 +1,102 @@
+{
+ "id": "ribolla",
+ "lang": "it",
+ "topic": "ribolla",
+ "labels": {
+  "a1": "Ribolla Gialla",
+  "a2": "un’uva di confine",
+  "greece": "Grecia? no",
+  "dna": "DNA 2007–2008",
+  "origin": "Collio · Gorizia",
+  "y1289": "1289",
+  "y1402": "1402 · Udine",
+  "rebula": "Slovenia: Rebula",
+  "style": "leggera · fresca · floreale",
+  "orange": "macerata = ambrata",
+  "aging": "frutta secca",
+  "end1": "Un’uva di confine,",
+  "end2": "con due nomi"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Si pensava che la Ribolla Gialla venisse dalla Grecia. Il DNA ha detto di no.",
+   "t": 0.35,
+   "d": 4.674
+  },
+  {
+   "i": 1,
+   "scene": "origin",
+   "text": "Oggi si pensa che sia nata tra il Collio e le colline di Gorizia.",
+   "t": 5.444,
+   "d": 3.438
+  },
+  {
+   "i": 2,
+   "scene": "y1289",
+   "text": "Il primo documento che la nomina è un contratto del 1289, in Friuli.",
+   "t": 9.302,
+   "d": 4.961
+  },
+  {
+   "i": 3,
+   "scene": "y1402",
+   "text": "E nel 1402, a Udine, una norma vietava di adulterare la Ribolla.",
+   "t": 14.683,
+   "d": 4.926
+  },
+  {
+   "i": 4,
+   "scene": "rebula",
+   "text": "Oltre il confine, in Slovenia, si chiama Rebula: e lì se ne coltiva di più.",
+   "t": 20.029,
+   "d": 4.923
+  },
+  {
+   "i": 5,
+   "scene": "style",
+   "text": "Di solito dà un bianco leggero e fresco, con profumi di fiori.",
+   "t": 25.372,
+   "d": 3.676
+  },
+  {
+   "i": 6,
+   "scene": "orange",
+   "text": "Ma lasciata a lungo sulle bucce diventa ambrata: è uno dei vini simbolo degli orange wine.",
+   "t": 29.468,
+   "d": 5.116
+  },
+  {
+   "i": 7,
+   "scene": "aging",
+   "text": "E invecchiando può prendere note di frutta secca.",
+   "t": 35.004,
+   "d": 2.653
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Un’uva di confine, con due nomi.",
+   "t": 38.076,
+   "d": 2.283
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 41.059,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 42.861,
+   "d": 5.154
+  }
+ ],
+ "dur": 51.22,
+ "voiceEnd": 48.02
+}

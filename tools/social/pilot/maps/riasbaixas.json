@@ -1,0 +1,85 @@
+{
+ "var": "RIASMAP",
+ "boxes": {
+  "ib": {
+   "lon": [
+    -10.5,
+    4.5
+   ],
+   "lat": [
+    35.5,
+    44.3
+   ],
+   "w": 1000,
+   "tol": 0.012,
+   "countries": [
+    "ESP",
+    "PRT",
+    "FRA",
+    "AND",
+    "MAR"
+   ],
+   "regions": {
+    "ESP": [
+     "Galicia"
+    ]
+   },
+   "pts": {
+    "vigo": [
+     -8.72,
+     42.24
+    ]
+   }
+  },
+  "ga": {
+   "lon": [
+    -9.45,
+    -7.75
+   ],
+   "lat": [
+    41.75,
+    43.0
+   ],
+   "w": 1000,
+   "tol": 0.002,
+   "countries": [
+    "ESP",
+    "PRT"
+   ],
+   "provinces": {
+    "ESP": [
+     "Pontevedra",
+     "La Coruña",
+     "Orense",
+     "Lugo"
+    ]
+   },
+   "pts": {
+    "vigo": [
+     -8.72,
+     42.24
+    ],
+    "cambados": [
+     -8.814,
+     42.513
+    ],
+    "salvaterra": [
+     -8.593,
+     42.084
+    ],
+    "orosal": [
+     -8.836,
+     41.937
+    ],
+    "soutomaior": [
+     -8.567,
+     42.33
+    ],
+    "ulla": [
+     -8.47,
+     42.75
+    ]
+   }
+  }
+ }
+}

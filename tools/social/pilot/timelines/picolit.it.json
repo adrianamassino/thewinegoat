@@ -1,0 +1,112 @@
+{
+ "id": "picolit",
+ "lang": "it",
+ "topic": "picolit",
+ "labels": {
+  "a1": "Picolit",
+  "a2": "pochi acini, molto valore",
+  "berries": "15–30 acini a grappolo",
+  "pollen": "polline poco fertile",
+  "helper": "serve un’altra uva vicina",
+  "y1700": "Settecento",
+  "bottles": "circa 100.000 bottiglie",
+  "courts": "alle corti d’Europa",
+  "murano": "50 cl · vetro di Murano",
+  "dry": "da 10 a 90 giorni",
+  "growers": "una ventina di produttori",
+  "ha": "circa 60 ettari",
+  "rese": "max 40 quintali per ettaro",
+  "end1": "Poco,",
+  "end2": "ma prezioso",
+  "days": "giorni"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "C’è un’uva del Friuli che fa pochissimi acini: il Picolit.",
+   "t": 0.35,
+   "d": 3.732
+  },
+  {
+   "i": 1,
+   "scene": "berries",
+   "text": "I suoi grappoli hanno spesso solo 15 o 30 acini: molti fiori cadono prima di diventare uva.",
+   "t": 4.502,
+   "d": 5.569
+  },
+  {
+   "i": 2,
+   "scene": "pollen",
+   "text": "Il motivo è il polline: è poco fertile, e la pianta ha bisogno di un’altra uva vicina.",
+   "t": 10.491,
+   "d": 5.061
+  },
+  {
+   "i": 3,
+   "scene": "history",
+   "text": "Nel Settecento, un conte del Friuli ne esportò circa 100.000 bottiglie verso le corti d’Europa.",
+   "t": 15.972,
+   "d": 5.646
+  },
+  {
+   "i": 4,
+   "scene": "murano",
+   "text": "In bottigliette da mezzo litro, soffiate a Murano.",
+   "t": 22.038,
+   "d": 3.074
+  },
+  {
+   "i": 5,
+   "scene": "dry",
+   "text": "Si fa passito: le uve appassiscono da dieci giorni fino a tre mesi.",
+   "t": 25.532,
+   "d": 4.192
+  },
+  {
+   "i": 6,
+   "scene": "decline",
+   "text": "Poi la fillossera lo colpì duramente, e per anni lo coltivavano solo una ventina di produttori.",
+   "t": 30.144,
+   "d": 5.351
+  },
+  {
+   "i": 7,
+   "scene": "today",
+   "text": "Oggi la DOCG conta appena una sessantina di ettari.",
+   "t": 35.915,
+   "d": 3.515
+  },
+  {
+   "i": 8,
+   "scene": "rese",
+   "text": "E le rese sono basse per legge: al massimo 40 quintali per ettaro.",
+   "t": 39.85,
+   "d": 4.13
+  },
+  {
+   "i": 9,
+   "scene": "pay",
+   "text": "Poco, ma prezioso.",
+   "t": 44.4,
+   "d": 1.767
+  },
+  {
+   "i": 10,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 46.866,
+   "d": 0.902
+  },
+  {
+   "i": 11,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 48.668,
+   "d": 5.154
+  }
+ ],
+ "dur": 57.02,
+ "voiceEnd": 53.82
+}

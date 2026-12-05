@@ -1,0 +1,54 @@
+{
+ "var": "RIBOLLAMAP",
+ "boxes": {
+  "go": {
+   "lon": [
+    13.15,
+    13.95
+   ],
+   "lat": [
+    45.78,
+    46.25
+   ],
+   "w": 1000,
+   "tol": 0.002,
+   "countries": [
+    "ITA",
+    "SVN"
+   ],
+   "provinces": {
+    "ITA": [
+     "Udine",
+     "Gorizia"
+    ],
+    "SVN": [
+     "Brda",
+     "Nova Goriška",
+     "Kanal"
+    ]
+   },
+   "pts": {
+    "gorizia": [
+     13.622,
+     45.941
+    ],
+    "udine": [
+     13.235,
+     46.071
+    ],
+    "brda": [
+     13.535,
+     46.005
+    ],
+    "oslavia": [
+     13.6,
+     45.963
+    ],
+    "cormons": [
+     13.468,
+     45.957
+    ]
+   }
+  }
+ }
+}

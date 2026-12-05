@@ -1,0 +1,113 @@
+{
+ "id": "scanzo",
+ "lang": "it",
+ "topic": "scanzo",
+ "labels": {
+  "a1": "Moscato di Scanzo",
+  "a2": "la DOCG più piccola d’Italia",
+  "where": "Scanzorosciate · Bergamo",
+  "flat": "solo colline",
+  "ha": "circa 12 ettari",
+  "grape": "moscato a bacca nera",
+  "d21": "almeno 21 giorni",
+  "g280": "almeno 280 g/l di zucchero",
+  "y2": "almeno 2 anni",
+  "alc": "almeno 17% vol",
+  "b75": "bottiglie fino a 75 cl",
+  "doc": "DOC 2002",
+  "docg": "DOCG 2009",
+  "end1": "Piccola DOCG,",
+  "end2": "grande passito",
+  "days": "giorni",
+  "years": "anni"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "La DOCG più piccola d’Italia sta in un solo comune: è il Moscato di Scanzo.",
+   "t": 0.35,
+   "d": 4.962
+  },
+  {
+   "i": 1,
+   "scene": "where",
+   "text": "Siamo a Scanzorosciate, sulle colline vicino a Bergamo: la pianura è esclusa.",
+   "t": 5.732,
+   "d": 5.068
+  },
+  {
+   "i": 2,
+   "scene": "size",
+   "text": "I vigneti sono pochissimi: circa una dozzina di ettari.",
+   "t": 11.221,
+   "d": 3.493
+  },
+  {
+   "i": 3,
+   "scene": "grape",
+   "text": "L’uva è una sola, il Moscato di Scanzo: un moscato a bacca nera.",
+   "t": 15.134,
+   "d": 4.561
+  },
+  {
+   "i": 4,
+   "scene": "drying",
+   "text": "I grappoli appassiscono almeno 21 giorni, finché lo zucchero arriva ad almeno 280 grammi per litro.",
+   "t": 20.114,
+   "d": 5.964
+  },
+  {
+   "i": 5,
+   "scene": "aging",
+   "text": "Poi il vino affina per almeno due anni, prima di uscire.",
+   "t": 26.498,
+   "d": 3.435
+  },
+  {
+   "i": 6,
+   "scene": "alc",
+   "text": "Ed è potente: almeno 17 gradi in tutto.",
+   "t": 30.354,
+   "d": 3.084
+  },
+  {
+   "i": 7,
+   "scene": "bottle",
+   "text": "E le bottiglie non possono superare i 75 centilitri.",
+   "t": 33.858,
+   "d": 3.326
+  },
+  {
+   "i": 8,
+   "scene": "docg",
+   "text": "È DOC dal 2002 e DOCG dal 2009.",
+   "t": 37.603,
+   "d": 3.055
+  },
+  {
+   "i": 9,
+   "scene": "pay",
+   "text": "Piccola DOCG, grande passito.",
+   "t": 41.079,
+   "d": 2.806
+  },
+  {
+   "i": 10,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 44.584,
+   "d": 0.902
+  },
+  {
+   "i": 11,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 46.386,
+   "d": 5.154
+  }
+ ],
+ "dur": 54.74,
+ "voiceEnd": 51.54
+}

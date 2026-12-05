@@ -1,0 +1,103 @@
+{
+ "id": "teroldego",
+ "lang": "it",
+ "topic": "teroldego",
+ "labels": {
+  "a1": "Teroldego",
+  "a2": "la Syrah è sua nipote",
+  "sib": "fratello della Dureza",
+  "parent": "Dureza → genitore della Syrah",
+  "where": "Campo Rotaliano · Trentino",
+  "rivers": "tra l’Adige e il Noce",
+  "doc": "DOC 1971",
+  "wine": "scuro · speziato · morbido",
+  "name": "tirelle?",
+  "gold": "«oro del Tirolo»",
+  "lagrein": "Lagrein: figlio del Teroldego",
+  "family": "Teroldego · Lagrein · Syrah",
+  "end1": "Una famiglia di rossi,",
+  "end2": "dalle Alpi al Rodano"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Il Teroldego, rosso del Trentino, ha una nipote famosa: la Syrah.",
+   "t": 0.35,
+   "d": 4.689
+  },
+  {
+   "i": 1,
+   "scene": "dna",
+   "text": "Il DNA lo dice: è fratello della Dureza, un’uva francese che è uno dei genitori della Syrah.",
+   "t": 5.459,
+   "d": 5.703
+  },
+  {
+   "i": 2,
+   "scene": "where",
+   "text": "Cresce soprattutto nel Campo Rotaliano, una piana alluvionale tra l’Adige e il Noce.",
+   "t": 11.582,
+   "d": 4.764
+  },
+  {
+   "i": 3,
+   "scene": "doc",
+   "text": "Il Teroldego Rotaliano è DOC dal 1971.",
+   "t": 16.766,
+   "d": 3.524
+  },
+  {
+   "i": 4,
+   "scene": "wine",
+   "text": "Dà rossi dal colore scuro, speziati, morbidi, con tannini rotondi.",
+   "t": 20.71,
+   "d": 5.035
+  },
+  {
+   "i": 5,
+   "scene": "name",
+   "text": "Il nome? Forse viene dalle tirelle, i sostegni su cui si allevava. Secondo una leggenda, significa oro del Tirolo.",
+   "t": 26.164,
+   "d": 7.904
+  },
+  {
+   "i": 6,
+   "scene": "lagrein",
+   "text": "E il Lagrein, il rosso dell’Alto Adige, discende proprio dal Teroldego.",
+   "t": 34.489,
+   "d": 4.524
+  },
+  {
+   "i": 7,
+   "scene": "family",
+   "text": "Così Teroldego, Lagrein e Syrah sono parenti.",
+   "t": 39.433,
+   "d": 3.191
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Una famiglia di rossi, dalle Alpi al Rodano.",
+   "t": 43.043,
+   "d": 2.886
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 46.629,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 48.431,
+   "d": 5.154
+  }
+ ],
+ "dur": 56.78,
+ "voiceEnd": 53.58
+}

@@ -1,0 +1,109 @@
+{
+ "id": "riasbaixas",
+ "lang": "it",
+ "topic": "riasbaixas",
+ "labels": {
+  "a1": "Albariño",
+  "a2": "il bianco dell’Atlantico",
+  "where": "Rías Baixas · Galizia",
+  "do": "DO 1988",
+  "p90": "più del 90%: Albariño",
+  "climate": "inverni umidi · foschie · pioggia",
+  "rain": "oltre 2.000 mm l’anno",
+  "parral": "pergole su pali di granito",
+  "sun": "più aria, più sole",
+  "zones": "5 sottozone",
+  "style": "fresco · profumato · acidità vivace",
+  "end1": "Un bianco",
+  "end2": "nato dall’Atlantico"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In Galizia, sull’Atlantico, c’è un bianco che cresce tra la pioggia e il mare: l’Albariño.",
+   "t": 0.35,
+   "d": 5.628
+  },
+  {
+   "i": 1,
+   "scene": "where",
+   "text": "Siamo nelle Rías Baixas, nel nord-ovest della Spagna, dove il mare entra nella terra.",
+   "t": 6.398,
+   "d": 5.146
+  },
+  {
+   "i": 2,
+   "scene": "do",
+   "text": "È una denominazione dal 1988, e più del 90% delle viti è Albariño.",
+   "t": 11.965,
+   "d": 5.576
+  },
+  {
+   "i": 3,
+   "scene": "climate",
+   "text": "Il clima è atlantico: inverni umidi, foschie dal mare e tanta pioggia.",
+   "t": 17.961,
+   "d": 4.862
+  },
+  {
+   "i": 4,
+   "scene": "rain",
+   "text": "Nella zona più calda cadono più di 2.000 millimetri d’acqua l’anno.",
+   "t": 23.243,
+   "d": 3.658
+  },
+  {
+   "i": 5,
+   "scene": "parral",
+   "text": "Per difendersi dall’umidità, le viti crescono alte, su pergole sostenute da pali di granito.",
+   "t": 27.322,
+   "d": 5.484
+  },
+  {
+   "i": 6,
+   "scene": "sun",
+   "text": "Così l’uva sta lontana dal terreno umido e prende più sole.",
+   "t": 33.226,
+   "d": 3.223
+  },
+  {
+   "i": 7,
+   "scene": "zones",
+   "text": "Le sottozone sono cinque, lungo la costa e le valli dei fiumi.",
+   "t": 36.868,
+   "d": 3.832
+  },
+  {
+   "i": 8,
+   "scene": "style",
+   "text": "Ne nasce un bianco fresco e profumato, con un’acidità vivace.",
+   "t": 41.121,
+   "d": 3.813
+  },
+  {
+   "i": 9,
+   "scene": "pay",
+   "text": "Un bianco nato dall’Atlantico.",
+   "t": 45.354,
+   "d": 1.95
+  },
+  {
+   "i": 10,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 48.003,
+   "d": 0.902
+  },
+  {
+   "i": 11,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 49.805,
+   "d": 5.154
+  }
+ ],
+ "dur": 58.16,
+ "voiceEnd": 54.96
+}

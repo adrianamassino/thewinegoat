@@ -1,0 +1,51 @@
+{
+ "var": "SCANZOMAP",
+ "boxes": {
+  "bg": {
+   "lon": [
+    9.15,
+    10.45
+   ],
+   "lat": [
+    45.35,
+    46.1
+   ],
+   "w": 1000,
+   "tol": 0.002,
+   "countries": [
+    "ITA",
+    "CHE"
+   ],
+   "regions": {
+    "ITA": [
+     "Lombardia"
+    ]
+   },
+   "provinces": {
+    "ITA": [
+     "Bergamo",
+     "Brescia",
+     "Lecco",
+     "Milano",
+     "Monza e Brianza",
+     "Cremona",
+     "Sondrio"
+    ]
+   },
+   "pts": {
+    "scanzo": [
+     9.735,
+     45.711
+    ],
+    "bergamo": [
+     9.67,
+     45.698
+    ],
+    "milano": [
+     9.19,
+     45.464
+    ]
+   }
+  }
+ }
+}

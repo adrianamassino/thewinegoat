@@ -46,7 +46,7 @@ function shVeneto(t) { sea(false); if (!VM) return; const M = VM.it, s = .95, cx
     ['ITA:Veneto', `rgba(201,166,70,${.2 + .4 * seg(t, T.ven - .4, T.ven)})`, K.bronze, 2.5], ['ITA:Marche', `rgba(140,42,79,${.15 + .4 * seg(t, T.mrc - .4, T.mrc)})`, K.wine, 2.5]]);
   const a = M.pt.soave, b = M.pt.jesi, R = [a, [a[0] + 150, a[1] + 120], [b[0] - 60, b[1] - 150], b], rk = io(seg(t, T.ven - .2, T.qua + .4)); c.save(); cam(cx, cy, s); goldRoute(R, rk, s, 8); c.restore();
   [['soave', 'Soave'], ['jesi', 'Jesi']].forEach(([p, n]) => { const [x, y] = mapAt(M, p, s, cx, cy); pin(x, y, 1); tag(n, x + 90, y + 10, 1, false, 32); });
-  calendarPage(300, 1420, .45, pop(t, T.qua - .4, .45), '1400', ''); calendarPage(800, 1420, .45, pop(t, T.y69 - .4, .45), '1569', TX.a1); vignette(); }
+  calendarPage(300, 1420, .45, pop(t, T.qua - .4, .45), '1400', TX.cent); calendarPage(800, 1420, .45, pop(t, T.y69 - .4, .45), '1569', TX.a1); vignette(); }
 function shZones(t) { sea(false); if (!VM) return; const M = VM.ma, s = .98, cx = 500, cy = 470;
   drawMap(M, s, cx, cy, [['ITA', K.land2, '#b49a6c', 2], ['ITA:Marche', '#efe0bd', K.wine, 3], ['ITA/Ancona', `rgba(201,166,70,${.15 + .4 * seg(t, T.jes - .4, T.jes)})`, 'rgba(138,106,58,.6)', 1.5],
     ['ITA/Macerata', `rgba(140,42,79,${.12 + .35 * seg(t, T.mat - .4, T.mat)})`, 'rgba(138,106,58,.6)', 1.5]]);

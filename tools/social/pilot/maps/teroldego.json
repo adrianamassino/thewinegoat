@@ -1,0 +1,117 @@
+{
+ "var": "TEROLDEGOMAP",
+ "boxes": {
+  "tn": {
+   "lon": [
+    10.55,
+    11.75
+   ],
+   "lat": [
+    45.95,
+    46.75
+   ],
+   "w": 1000,
+   "tol": 0.002,
+   "countries": [
+    "ITA",
+    "AUT",
+    "CHE"
+   ],
+   "regions": {
+    "ITA": [
+     "Trentino-Alto Adige",
+     "Veneto",
+     "Lombardia"
+    ]
+   },
+   "provinces": {
+    "ITA": [
+     "Trento",
+     "Bozen"
+    ]
+   },
+   "rivers": [
+    "Adige"
+   ],
+   "pts": {
+    "mezzolombardo": [
+     11.093,
+     46.211
+    ],
+    "mezzocorona": [
+     11.122,
+     46.214
+    ],
+    "trento": [
+     11.121,
+     46.067
+    ],
+    "bolzano": [
+     11.354,
+     46.498
+    ],
+    "noce0": [
+     10.98,
+     46.33
+    ],
+    "noce1": [
+     11.045,
+     46.262
+    ],
+    "noce2": [
+     11.075,
+     46.215
+    ],
+    "noce3": [
+     11.095,
+     46.165
+    ],
+    "noce4": [
+     11.105,
+     46.135
+    ]
+   }
+  },
+  "eu": {
+   "lon": [
+    2.0,
+    14.5
+   ],
+   "lat": [
+    43.2,
+    48.6
+   ],
+   "w": 1000,
+   "tol": 0.01,
+   "countries": [
+    "FRA",
+    "ITA",
+    "CHE",
+    "AUT",
+    "DEU",
+    "SVN",
+    "MCO",
+    "LIE"
+   ],
+   "regions": {
+    "ITA": [
+     "Trentino-Alto Adige"
+    ]
+   },
+   "pts": {
+    "tain": [
+     4.84,
+     45.07
+    ],
+    "mezzolombardo": [
+     11.093,
+     46.211
+    ],
+    "bolzano": [
+     11.354,
+     46.498
+    ]
+   }
+  }
+ }
+}
