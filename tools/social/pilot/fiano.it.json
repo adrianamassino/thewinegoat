@@ -1,0 +1,75 @@
+{
+ "topic": "fiano",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "fiano",
+ "labels": {
+  "a1": "Fiano",
+  "a2": "l’uva delle api",
+  "latin": "vitis apiana",
+  "apis": "apis = ape",
+  "where": "Irpinia · Avellino",
+  "docg": "DOCG 2003",
+  "p85": "almeno 85% Fiano",
+  "decline": "quasi scomparso",
+  "prod": "uve più produttive",
+  "revival": "ripiantato",
+  "aromas": "fiori · miele · spezie",
+  "aging": "frutta secca · nocciola",
+  "world": "Sicilia · Australia",
+  "end1": "Un bianco",
+  "end2": "che sa aspettare"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "C’è un’uva bianca che forse deve il suo nome alle api: il Fiano."
+  },
+  {
+   "scene": "bees",
+   "text": "Il suo nome antico sarebbe vitis apiana, da apis, ape: le api amano i suoi acini dolci."
+  },
+  {
+   "scene": "where",
+   "text": "La sua casa è l’Irpinia, in Campania, intorno ad Avellino."
+  },
+  {
+   "scene": "docg",
+   "text": "Il Fiano di Avellino è DOCG dal 2003, con almeno l’85% di Fiano.",
+   "say": "Il Fiano di Avellino è <sub alias=\"di o ci gi\">DOCG</sub> dal 2003, con almeno l’85% di Fiano."
+  },
+  {
+   "scene": "decline",
+   "text": "Nella seconda metà del Novecento stava quasi scomparendo: si preferivano uve più produttive."
+  },
+  {
+   "scene": "revival",
+   "text": "Poi è stato ripiantato intorno ad Avellino, ed è tornato."
+  },
+  {
+   "scene": "aromas",
+   "text": "Da giovane profuma di fiori, di miele e di spezie."
+  },
+  {
+   "scene": "aging",
+   "text": "E invecchia bene: col tempo arrivano note di frutta secca, come la nocciola."
+  },
+  {
+   "scene": "world",
+   "text": "Oggi si coltiva anche in Sicilia, e perfino in Australia."
+  },
+  {
+   "scene": "pay",
+   "text": "Un bianco che sa aspettare."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

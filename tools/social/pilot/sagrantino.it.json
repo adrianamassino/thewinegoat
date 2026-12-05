@@ -1,0 +1,75 @@
+{
+ "topic": "sagrantino",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "sagrantino",
+ "labels": {
+  "a1": "Sagrantino",
+  "a2": "un rosso pieno di tannino",
+  "where": "Montefalco · Umbria",
+  "passito": "passito = rosso dolce",
+  "sixties": "anni ’60: quasi scomparso",
+  "saved": "riportato in vita",
+  "doc": "DOC 1979",
+  "docg": "DOCG 1992",
+  "tannin": "astringente",
+  "m37": "almeno 37 mesi",
+  "m12": "12 in legno",
+  "rack": "almeno 2 mesi sui graticci",
+  "food": "carne · selvaggina · formaggi",
+  "end1": "Un rosso",
+  "end2": "che chiede pazienza"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Uno dei vitigni più tannici al mondo cresce in Umbria: il Sagrantino."
+  },
+  {
+   "scene": "where",
+   "text": "Viene da Montefalco, in provincia di Perugia, e da alcuni comuni vicini."
+  },
+  {
+   "scene": "passito",
+   "text": "Per molto tempo si è fatto soprattutto passito: un rosso dolce, da uve appassite."
+  },
+  {
+   "scene": "sixties",
+   "text": "Negli anni Sessanta stava quasi scomparendo, poi alcuni viticoltori lo hanno riportato in vita."
+  },
+  {
+   "scene": "docg",
+   "text": "Nel 1979 è diventato DOC, e nel 1992 DOCG.",
+   "say": "Nel 1979 è diventato DOC, e nel 1992 <sub alias=\"di o ci gi\">DOCG</sub>."
+  },
+  {
+   "scene": "tannin",
+   "text": "Da giovane è molto astringente: il tannino ti asciuga la bocca."
+  },
+  {
+   "scene": "aging",
+   "text": "Il disciplinare chiede almeno 37 mesi di affinamento, di cui almeno 12 in legno."
+  },
+  {
+   "scene": "rack",
+   "text": "E il passito c’è ancora: le uve appassiscono almeno due mesi sui graticci."
+  },
+  {
+   "scene": "food",
+   "text": "A tavola vuole piatti ricchi: carne alla brace, selvaggina, formaggi stagionati."
+  },
+  {
+   "scene": "pay",
+   "text": "Un rosso che chiede pazienza."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
