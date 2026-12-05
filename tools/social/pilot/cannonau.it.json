@@ -1,0 +1,73 @@
+{
+ "topic": "cannonau",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "cannonau",
+ "labels": {
+  "a1": "Cannonau",
+  "a2": "il gemello sardo",
+  "fr": "Grenache",
+  "es": "Garnacha",
+  "dna": "stesso DNA",
+  "y1300": "XIV secolo · Aragonesi",
+  "isol": "un carattere sardo",
+  "doc": "DOC 1972",
+  "isola": "tutta l’isola",
+  "quarter": "poco più di 1/4 dei vigneti",
+  "zones": "Nepente di Oliena · Jerzu · Capo Ferrato",
+  "style": "pieno · caldo · tannini leggeri",
+  "aromas": "frutti rossi · fiori · pepe bianco",
+  "end1": "Un’uva mediterranea,",
+  "end2": "con l’accento sardo"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Il Cannonau, il rosso simbolo della Sardegna, ha due gemelli: in Francia e in Spagna.",
+   "say": "Il Cannonàu, il rosso simbolo della Sardegna, ha due gemelli: in Francia e in Spagna."
+  },
+  {
+   "scene": "dna",
+   "text": "Il DNA lo dice: è la stessa uva del Grenache francese e della Garnacha spagnola.",
+   "say": "Il DNA lo dice: è la stessa uva del <lang xml:lang=\"fr-FR\">Grenache</lang> francese e della <lang xml:lang=\"es-ES\">Garnacha</lang> spagnola."
+  },
+  {
+   "scene": "origin",
+   "text": "Da dove venga si discute ancora: per molti arrivò nel Trecento, con gli Aragonesi."
+  },
+  {
+   "scene": "isolation",
+   "text": "Ma secoli in Sardegna gli hanno dato un carattere tutto suo."
+  },
+  {
+   "scene": "doc",
+   "text": "Il Cannonau di Sardegna è DOC dal 1972, e copre tutta l’isola.",
+   "say": "Il Cannonàu di Sardegna è DOC dal 1972, e copre tutta l’isola."
+  },
+  {
+   "scene": "share",
+   "text": "È la denominazione con più vigneti dell’isola: poco più di un quarto."
+  },
+  {
+   "scene": "style",
+   "text": "Dà rossi pieni e caldi, con un’acidità morbida e tannini leggeri."
+  },
+  {
+   "scene": "aromas",
+   "text": "Profuma di frutti rossi, a volte di fiori e di pepe bianco."
+  },
+  {
+   "scene": "pay",
+   "text": "Un’uva mediterranea, con l’accento sardo."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

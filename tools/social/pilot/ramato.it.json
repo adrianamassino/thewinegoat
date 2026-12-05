@@ -1,0 +1,68 @@
+{
+ "topic": "ramato",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "ramato",
+ "labels": {
+  "a1": "Pinot Grigio",
+  "a2": "color rame",
+  "name": "ramato = color rame",
+  "skins": "buccia grigio-rosata",
+  "contact": "mosto + bucce",
+  "hours": "contatto breve",
+  "days": "più a lungo",
+  "y1850": "metà Ottocento",
+  "friuli": "Friuli",
+  "sixties": "anni ’60: lo stile chiaro",
+  "keep": "in Friuli non hanno mai smesso",
+  "end1": "Stessa uva,",
+  "end2": "un altro colore"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Perché alcuni Pinot Grigio sono color rame?"
+  },
+  {
+   "scene": "name",
+   "text": "Si chiamano ramati: da rame, proprio come il loro colore."
+  },
+  {
+   "scene": "skins",
+   "text": "L’uva del Pinot Grigio non è verde: ha la buccia grigio-rosata. Da qui il nome."
+  },
+  {
+   "scene": "contact",
+   "text": "Se il mosto resta a contatto con le bucce, ne prende il colore."
+  },
+  {
+   "scene": "time",
+   "text": "Un contatto breve dà un riflesso pesca; più a lungo, toni sempre più intensi, fino all’arancio."
+  },
+  {
+   "scene": "arrive",
+   "text": "In Italia questa uva arrivò a metà Ottocento, e a lungo in Friuli si è fatta così."
+  },
+  {
+   "scene": "sixties",
+   "text": "Dagli anni Sessanta si è diffuso lo stile chiaro, quello che conosciamo meglio."
+  },
+  {
+   "scene": "friuli",
+   "text": "Ma alcuni produttori friulani non hanno mai smesso di farlo."
+  },
+  {
+   "scene": "pay",
+   "text": "Stessa uva, un altro colore."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

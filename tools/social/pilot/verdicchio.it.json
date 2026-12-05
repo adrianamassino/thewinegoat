@@ -1,0 +1,70 @@
+{
+ "topic": "verdicchio",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "verdicchio",
+ "labels": {
+  "a1": "Verdicchio",
+  "a2": "= Trebbiano di Soave",
+  "dna": "stesso DNA",
+  "turb": "Turbiana · Lugana",
+  "treb": "«Trebbiano»: tante uve diverse",
+  "y1569": "1569",
+  "jesi": "Castelli di Jesi",
+  "mat": "Matelica",
+  "taste": "acidità · mandorla",
+  "docg": "Riserva DOCG · 2010",
+  "bottle": "anni ’70: la bottiglia ad anfora",
+  "end1": "Tre nomi,",
+  "end2": "una sola uva"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Il Verdicchio delle Marche e il Trebbiano di Soave hanno nomi diversi, ma sono la stessa uva."
+  },
+  {
+   "scene": "dna",
+   "text": "Lo ha mostrato il DNA. E anche la Turbiana, l’uva del Lugana, è considerata una sua variante."
+  },
+  {
+   "scene": "trebbiano",
+   "text": "Attenzione: in Italia il nome Trebbiano lo portano tante uve diverse."
+  },
+  {
+   "scene": "veneto",
+   "text": "Probabilmente arrivò dal Veneto nelle Marche nel Quattrocento; il nome Verdicchio compare nel 1569."
+  },
+  {
+   "scene": "zones",
+   "text": "Le zone storiche sono due: i Castelli di Jesi, verso l’Adriatico, e Matelica, ai piedi dell’Appennino.",
+   "say": "Le zone storiche sono due: i Castelli di Jesi, verso l’Adriatico, e Matèlica, ai piedi dell’Appennino."
+  },
+  {
+   "scene": "taste",
+   "text": "Ha un’acidità decisa e un finale un po’ amarognolo, che ricorda la mandorla."
+  },
+  {
+   "scene": "aging",
+   "text": "E invecchia bene: dal 2010 le Riserve di Jesi e di Matelica sono DOCG.",
+   "say": "E invecchia bene: dal 2010 le Riserve di Jesi e di Matèlica sono <sub alias=\"di o ci gi\">DOCG</sub>."
+  },
+  {
+   "scene": "bottle",
+   "text": "Negli anni Settanta era famoso per la bottiglia a forma di anfora."
+  },
+  {
+   "scene": "pay",
+   "text": "Tre nomi, una sola uva."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

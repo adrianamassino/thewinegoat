@@ -1,0 +1,76 @@
+{
+ "topic": "cognac",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "cognac",
+ "labels": {
+  "a1": "Cognac",
+  "a2": "l’uva è italiana",
+  "ugni": "Ugni blanc",
+  "p98": "più del 98% dei vigneti",
+  "treb": "Ugni blanc = Trebbiano Toscano",
+  "avig": "Avignone · XIV secolo",
+  "vol": "circa 9% vol",
+  "acid": "neutro · molto acido",
+  "dist": "due distillazioni",
+  "mar31": "entro il 31 marzo",
+  "oak": "botti di rovere",
+  "fr1": "l’uva bianca più coltivata di Francia",
+  "end1": "Un’uva toscana,",
+  "end2": "nel cuore del Cognac"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Il Cognac è francese. Ma l’uva da cui nasce viene dall’Italia.",
+   "say": "Il <lang xml:lang=\"fr-FR\">Cognac</lang> è francese. Ma l’uva da cui nasce viene dall’Italia."
+  },
+  {
+   "scene": "ugni",
+   "text": "Quasi tutto il Cognac nasce da un’uva bianca, l’Ugni blanc: è in più del 98% dei vigneti.",
+   "say": "Quasi tutto il <lang xml:lang=\"fr-FR\">Cognac</lang> nasce da un’uva bianca, l’<lang xml:lang=\"fr-FR\">Ugni blanc</lang>: è in più del 98% dei vigneti."
+  },
+  {
+   "scene": "treb",
+   "text": "In Italia la conosciamo con un altro nome: Trebbiano Toscano."
+  },
+  {
+   "scene": "avignon",
+   "text": "In Francia arrivò probabilmente nel Trecento, quando i papi vivevano ad Avignone."
+  },
+  {
+   "scene": "wine",
+   "text": "Dà un vino leggero e molto acido, intorno ai 9 gradi."
+  },
+  {
+   "scene": "why",
+   "text": "Neutro e acido, è perfetto da distillare: l’acidità lo aiuta a invecchiare bene."
+  },
+  {
+   "scene": "distill",
+   "text": "Si distilla due volte, e bisogna finire entro il 31 marzo dopo la vendemmia."
+  },
+  {
+   "scene": "oak",
+   "text": "Poi invecchia in botti di rovere."
+  },
+  {
+   "scene": "france",
+   "text": "Oggi è anche l’uva bianca più coltivata di Francia."
+  },
+  {
+   "scene": "pay",
+   "text": "Un’uva toscana, nel cuore del Cognac.",
+   "say": "Un’uva toscana, nel cuore del <lang xml:lang=\"fr-FR\">Cognac</lang>."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
