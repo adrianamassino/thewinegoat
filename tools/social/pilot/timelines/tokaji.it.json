@@ -1,0 +1,110 @@
+{
+ "id": "tokaji",
+ "lang": "it",
+ "topic": "tokaji",
+ "labels": {
+  "a1": "Tokaji",
+  "a2": "vino dei re, re dei vini",
+  "y1730": "1730",
+  "decree": "decreto reale · zona chiusa",
+  "chianti": "Chianti: 1716",
+  "where": "Ungheria nord-orientale · Slovacchia",
+  "aszu": "Aszú: acini con muffa nobile",
+  "hand": "raccolti uno per uno",
+  "oldest": "il più antico vino botritizzato",
+  "furmint": "Furmint",
+  "unesco": "patrimonio dell’umanità · 2002",
+  "louis": "«vino dei re, re dei vini»",
+  "end1": "Un dolce",
+  "end2": "con 300 anni di regole"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Tra le prime zone del vino delimitate per legge c’è Tokaj, in Ungheria.",
+   "t": 0.35,
+   "d": 4.09
+  },
+  {
+   "i": 1,
+   "scene": "class",
+   "text": "I suoi vigneti furono classificati a partire dal 1730, e un decreto reale del Settecento ne fissò i confini.",
+   "t": 4.86,
+   "d": 7.006
+  },
+  {
+   "i": 2,
+   "scene": "chianti",
+   "text": "Per alcuni è la prima denominazione al mondo, ma il Chianti, delimitato nel 1716, non è d’accordo.",
+   "t": 12.286,
+   "d": 6.98
+  },
+  {
+   "i": 3,
+   "scene": "where",
+   "text": "La zona è nel nord-est dell’Ungheria, con una piccola parte in Slovacchia.",
+   "t": 19.686,
+   "d": 4.229
+  },
+  {
+   "i": 4,
+   "scene": "aszu",
+   "text": "Il vino più famoso è l’Aszú: gli acini colpiti dalla muffa nobile si raccolgono a mano, uno per uno.",
+   "t": 24.335,
+   "d": 5.981
+  },
+  {
+   "i": 5,
+   "scene": "oldest",
+   "text": "È considerato il più antico vino al mondo fatto con la muffa nobile.",
+   "t": 30.736,
+   "d": 3.678
+  },
+  {
+   "i": 6,
+   "scene": "furmint",
+   "text": "L’uva principale è il Furmint.",
+   "t": 34.834,
+   "d": 1.787
+  },
+  {
+   "i": 7,
+   "scene": "unesco",
+   "text": "Dal 2002 il suo paesaggio è patrimonio dell’umanità.",
+   "t": 37.04,
+   "d": 3.144
+  },
+  {
+   "i": 8,
+   "scene": "louis",
+   "text": "E secondo la tradizione, Luigi XIV lo chiamò vino dei re, re dei vini.",
+   "t": 40.604,
+   "d": 5.223
+  },
+  {
+   "i": 9,
+   "scene": "pay",
+   "text": "Un dolce con trecento anni di regole.",
+   "t": 46.248,
+   "d": 2.202
+  },
+  {
+   "i": 10,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 49.149,
+   "d": 0.902
+  },
+  {
+   "i": 11,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 50.951,
+   "d": 5.154
+  }
+ ],
+ "dur": 59.31,
+ "voiceEnd": 56.11
+}

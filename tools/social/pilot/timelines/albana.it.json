@@ -1,0 +1,96 @@
+{
+ "id": "albana",
+ "lang": "it",
+ "topic": "albana",
+ "labels": {
+  "a1": "Albana",
+  "a2": "il primo bianco DOCG",
+  "y1987": "DOCG 1987",
+  "name": "oggi: Romagna Albana",
+  "y435": "435",
+  "legend": "«da bere in oro»",
+  "bert": "Bertinoro",
+  "min95": "almeno 95% Albana",
+  "styles": "secco · amabile · dolce · passito",
+  "tann": "buccia spessa: un po’ di tannino",
+  "aromas": "pesca · albicocca · mandorla",
+  "passito": "passito: miele · albicocca secca",
+  "end1": "Il primo bianco DOCG,",
+  "end2": "da bere in oro"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Il primo bianco DOCG d’Italia viene dalla Romagna: è l’Albana.",
+   "t": 0.35,
+   "d": 4.245
+  },
+  {
+   "i": 1,
+   "scene": "y1987",
+   "text": "Diventò DOCG nel 1987, e dal 2011 il suo nome ufficiale è Romagna Albana.",
+   "t": 5.015,
+   "d": 6.58
+  },
+  {
+   "i": 2,
+   "scene": "legend",
+   "text": "Una leggenda racconta che nel 435 Galla Placidia la assaggiò in una brocca di terracotta, e disse che andava bevuta in oro.",
+   "t": 12.015,
+   "d": 7.334
+  },
+  {
+   "i": 3,
+   "scene": "bert",
+   "text": "E da quella frase il paese avrebbe preso il nome di Bertinoro.",
+   "t": 19.77,
+   "d": 3.141
+  },
+  {
+   "i": 4,
+   "scene": "rules",
+   "text": "Deve avere almeno il 95% di Albana, e si fa in quattro stili: secco, amabile, dolce e passito.",
+   "t": 23.33,
+   "d": 7.734
+  },
+  {
+   "i": 5,
+   "scene": "tann",
+   "text": "Ha una buccia spessa, che dà un po’ di tannino: raro, per un bianco.",
+   "t": 31.484,
+   "d": 4.335
+  },
+  {
+   "i": 6,
+   "scene": "aromas",
+   "text": "Profuma di pesca, albicocca e mandorla; il passito, di miele e albicocca secca.",
+   "t": 36.239,
+   "d": 5.668
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Il primo bianco DOCG, da bere in oro.",
+   "t": 42.327,
+   "d": 3.035
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 46.062,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 47.864,
+   "d": 5.154
+  }
+ ],
+ "dur": 56.22,
+ "voiceEnd": 53.02
+}

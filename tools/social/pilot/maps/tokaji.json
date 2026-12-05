@@ -1,0 +1,49 @@
+{
+ "var": "TOKAJIMAP",
+ "boxes": {
+  "hu": {
+   "lon": [
+    15.8,
+    23.4
+   ],
+   "lat": [
+    45.5,
+    49.9
+   ],
+   "w": 1000,
+   "tol": 0.004,
+   "countries": [
+    "HUN",
+    "SVK",
+    "AUT",
+    "SVN",
+    "HRV",
+    "SRB",
+    "ROU",
+    "UKR",
+    "POL",
+    "CZE",
+    "BIH"
+   ],
+   "provinces": {
+    "HUN": [
+     "Borsod-Abaúj-Zemplén",
+     "Miskolc"
+    ],
+    "SVK": [
+     "Košický"
+    ]
+   },
+   "pts": {
+    "tokaj": [
+     21.411,
+     48.124
+    ],
+    "budapest": [
+     19.04,
+     47.498
+    ]
+   }
+  }
+ }
+}

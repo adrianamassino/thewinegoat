@@ -1,0 +1,68 @@
+{
+ "var": "CESANESEMAP",
+ "boxes": {
+  "la": {
+   "lon": [
+    12.0,
+    14.0
+   ],
+   "lat": [
+    41.2,
+    42.35
+   ],
+   "w": 1000,
+   "tol": 0.002,
+   "countries": [
+    "ITA",
+    "VAT"
+   ],
+   "regions": {
+    "ITA": [
+     "Lazio",
+     "Abruzzo",
+     "Campania",
+     "Molise",
+     "Umbria"
+    ]
+   },
+   "provinces": {
+    "ITA": [
+     "Frosinone",
+     "Roma",
+     "Latina",
+     "Rieti"
+    ]
+   },
+   "pts": {
+    "piglio": [
+     13.142,
+     41.829
+    ],
+    "roma": [
+     12.496,
+     41.902
+    ],
+    "anagni": [
+     13.155,
+     41.744
+    ],
+    "paliano": [
+     13.059,
+     41.806
+    ],
+    "serrone": [
+     13.096,
+     41.842
+    ],
+    "acuto": [
+     13.175,
+     41.791
+    ],
+    "frosinone": [
+     13.35,
+     41.64
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "var": "ALBANAMAP",
+ "boxes": {
+  "ro": {
+   "lon": [
+    10.9,
+    12.9
+   ],
+   "lat": [
+    43.6,
+    44.95
+   ],
+   "w": 1000,
+   "tol": 0.002,
+   "countries": [
+    "ITA",
+    "SMR"
+   ],
+   "regions": {
+    "ITA": [
+     "Emilia-Romagna",
+     "Toscana",
+     "Marche"
+    ]
+   },
+   "provinces": {
+    "ITA": [
+     "Bologna",
+     "Ravenna",
+     "Forlì-Cesena",
+     "Rimini",
+     "Ferrara",
+     "Modena"
+    ]
+   },
+   "pts": {
+    "bertinoro": [
+     12.134,
+     44.149
+    ],
+    "bologna": [
+     11.342,
+     44.494
+    ],
+    "ravenna": [
+     12.199,
+     44.418
+    ],
+    "imola": [
+     11.714,
+     44.353
+    ]
+   }
+  }
+ }
+}

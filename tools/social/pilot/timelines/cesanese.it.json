@@ -1,0 +1,102 @@
+{
+ "id": "cesanese",
+ "lang": "it",
+ "topic": "cesanese",
+ "labels": {
+  "a1": "Cesanese del Piglio",
+  "a2": "il rosso DOCG del Lazio",
+  "doc": "DOC 1973",
+  "docg": "DOCG 2008",
+  "where": "Ciociaria · Frosinone",
+  "rome": "a est di Roma",
+  "comuni": "Piglio · Serrone · Acuto · Anagni · Paliano",
+  "min90": "almeno 90% Cesanese",
+  "romans": "forse già nell’antica Roma",
+  "taste": "viola · ciliegia nera · more · finale amarognolo",
+  "ris": "Superiore Riserva: 20 mesi, 6 in bottiglia",
+  "end1": "Il rosso DOCG",
+  "end2": "del Lazio"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Il Lazio ha un solo rosso DOCG: il Cesanese del Piglio.",
+   "t": 0.35,
+   "d": 4.072
+  },
+  {
+   "i": 1,
+   "scene": "docg",
+   "text": "Era DOC dal 1973, ed è diventato DOCG nel 2008.",
+   "t": 4.842,
+   "d": 5.045
+  },
+  {
+   "i": 2,
+   "scene": "where",
+   "text": "Si fa sulle colline a est di Roma, in provincia di Frosinone, in Ciociaria.",
+   "t": 10.307,
+   "d": 4.629
+  },
+  {
+   "i": 3,
+   "scene": "comuni",
+   "text": "La zona comprende cinque comuni: Piglio, Serrone, Acuto, Anagni e Paliano.",
+   "t": 15.356,
+   "d": 5.796
+  },
+  {
+   "i": 4,
+   "scene": "grape",
+   "text": "Deve avere almeno il 90% di Cesanese, di Affile o Comune.",
+   "t": 21.572,
+   "d": 4.306
+  },
+  {
+   "i": 5,
+   "scene": "romans",
+   "text": "Secondo alcuni studiosi, quest’uva era coltivata già nell’antica Roma.",
+   "t": 26.298,
+   "d": 4.238
+  },
+  {
+   "i": 6,
+   "scene": "taste",
+   "text": "Profuma di viola, di ciliegia nera e di more, con un’acidità viva e un finale un po’ amarognolo.",
+   "t": 30.956,
+   "d": 5.629
+  },
+  {
+   "i": 7,
+   "scene": "ris",
+   "text": "La Superiore Riserva deve affinare almeno venti mesi, di cui sei in bottiglia.",
+   "t": 37.005,
+   "d": 4.678
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Il rosso DOCG del Lazio.",
+   "t": 42.102,
+   "d": 1.871
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 44.674,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 46.475,
+   "d": 5.154
+  }
+ ],
+ "dur": 54.83,
+ "voiceEnd": 51.63
+}

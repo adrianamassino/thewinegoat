@@ -1,0 +1,102 @@
+{
+ "id": "cerasuolo",
+ "lang": "it",
+ "topic": "cerasuolo",
+ "labels": {
+  "a1": "Cerasuolo di Vittoria",
+  "a2": "l’unica DOCG della Sicilia",
+  "name": "cerasuolo = color ciliegia",
+  "doc": "DOC 1973",
+  "docg": "DOCG 2005",
+  "nero": "Nero d’Avola 50–70%",
+  "frap": "Frappato: il resto",
+  "roles": "corpo e tannini · profumi floreali",
+  "where": "Vittoria · Sicilia sud-orientale",
+  "alc": "almeno 13% vol",
+  "amph": "anche in anfora",
+  "end1": "Un’isola,",
+  "end2": "una sola DOCG"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "La Sicilia ha una sola DOCG: il Cerasuolo di Vittoria.",
+   "t": 0.35,
+   "d": 3.888
+  },
+  {
+   "i": 1,
+   "scene": "name",
+   "text": "Cerasuolo vuol dire color ciliegia, come il colore di questo rosso.",
+   "t": 4.658,
+   "d": 3.778
+  },
+  {
+   "i": 2,
+   "scene": "doc",
+   "text": "Nato come DOC nel 1973, è diventato DOCG nel 2005.",
+   "t": 8.856,
+   "d": 5.504
+  },
+  {
+   "i": 3,
+   "scene": "blend",
+   "text": "È un blend di due uve: Nero d’Avola, dal 50 al 70%, e Frappato per il resto.",
+   "t": 14.78,
+   "d": 6.16
+  },
+  {
+   "i": 4,
+   "scene": "roles",
+   "text": "Il Nero d’Avola porta corpo e tannini; il Frappato, profumi floreali.",
+   "t": 21.36,
+   "d": 4.88
+  },
+  {
+   "i": 5,
+   "scene": "where",
+   "text": "Si fa intorno a Vittoria, nel sud-est della Sicilia.",
+   "t": 26.66,
+   "d": 3.292
+  },
+  {
+   "i": 6,
+   "scene": "alc",
+   "text": "Deve avere almeno il 13% di alcol.",
+   "t": 30.372,
+   "d": 2.744
+  },
+  {
+   "i": 7,
+   "scene": "amph",
+   "text": "E qualche produttore lo fa affinare in anfore di terracotta, invece che nel legno.",
+   "t": 33.536,
+   "d": 4.485
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Un’isola, una sola DOCG.",
+   "t": 38.441,
+   "d": 2.542
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 41.683,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 43.485,
+   "d": 5.154
+  }
+ ],
+ "dur": 51.84,
+ "voiceEnd": 48.64
+}

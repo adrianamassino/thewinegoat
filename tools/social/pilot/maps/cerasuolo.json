@@ -1,0 +1,53 @@
+{
+ "var": "CERASUOLOMAP",
+ "boxes": {
+  "si": {
+   "lon": [
+    12.3,
+    15.8
+   ],
+   "lat": [
+    36.5,
+    38.45
+   ],
+   "w": 1000,
+   "tol": 0.002,
+   "countries": [
+    "ITA",
+    "MLT"
+   ],
+   "provinces": {
+    "ITA": [
+     "Trapani",
+     "Palermo",
+     "Agrigento",
+     "Caltanissetta",
+     "Enna",
+     "Catania",
+     "Messina",
+     "Ragusa",
+     "Siracusa",
+     "Reggio Calabria"
+    ]
+   },
+   "pts": {
+    "vittoria": [
+     14.533,
+     36.953
+    ],
+    "ragusa": [
+     14.73,
+     36.926
+    ],
+    "palermo": [
+     13.361,
+     38.116
+    ],
+    "catania": [
+     15.087,
+     37.502
+    ]
+   }
+  }
+ }
+}

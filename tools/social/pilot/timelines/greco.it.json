@@ -1,0 +1,111 @@
+{
+ "id": "greco",
+ "lang": "it",
+ "topic": "greco",
+ "labels": {
+  "a1": "Greco di Tufo",
+  "a2": "un bianco nato sul tufo",
+  "tuff": "tufo = cenere vulcanica compattata",
+  "sulfur": "zolfo sotto i vigneti",
+  "c800": "XIX secolo",
+  "doc": "DOC 1970",
+  "docg": "DOCG 2003",
+  "where": "8 comuni · Irpinia · Avellino",
+  "min85": "almeno 85% Greco",
+  "coda": "+ Coda di Volpe",
+  "origin": "i Pelasgi · Tessaglia",
+  "taste": "acidità vivace · minerale · mandorla amara",
+  "spum": "spumante: almeno 36 mesi sui lieviti",
+  "end1": "Un bianco",
+  "end2": "con le radici nel tufo"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "C’è un bianco campano che prende il nome da un paese costruito sul tufo: il Greco di Tufo.",
+   "t": 0.35,
+   "d": 5.014
+  },
+  {
+   "i": 1,
+   "scene": "tuff",
+   "text": "Il tufo è cenere vulcanica compattata, e il paese di Tufo prende il nome proprio da questa roccia.",
+   "t": 5.784,
+   "d": 5.546
+  },
+  {
+   "i": 2,
+   "scene": "sulfur",
+   "text": "E sotto molti vigneti ci sono giacimenti di zolfo, scoperti nell’Ottocento.",
+   "t": 11.75,
+   "d": 4.494
+  },
+  {
+   "i": 3,
+   "scene": "doc",
+   "text": "È DOC dal 1970 e DOCG dal 2003.",
+   "t": 16.664,
+   "d": 3.594
+  },
+  {
+   "i": 4,
+   "scene": "where",
+   "text": "Si fa in otto comuni della provincia di Avellino, in Irpinia.",
+   "t": 20.678,
+   "d": 3.66
+  },
+  {
+   "i": 5,
+   "scene": "grapes",
+   "text": "Almeno l’85% deve essere Greco; il resto può essere Coda di Volpe.",
+   "t": 24.758,
+   "d": 5.081
+  },
+  {
+   "i": 6,
+   "scene": "origin",
+   "text": "Secondo la tradizione, il Greco arrivò in Campania con i Pelasgi, un antico popolo della Tessaglia.",
+   "t": 30.258,
+   "d": 5.925
+  },
+  {
+   "i": 7,
+   "scene": "taste",
+   "text": "Ha un’acidità vivace, una nota minerale e un finale di mandorla amara.",
+   "t": 36.603,
+   "d": 4.423
+  },
+  {
+   "i": 8,
+   "scene": "spum",
+   "text": "Esiste anche spumante, con almeno 36 mesi sui lieviti.",
+   "t": 41.446,
+   "d": 3.838
+  },
+  {
+   "i": 9,
+   "scene": "pay",
+   "text": "Un bianco con le radici nel tufo.",
+   "t": 45.704,
+   "d": 1.953
+  },
+  {
+   "i": 10,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 48.357,
+   "d": 0.902
+  },
+  {
+   "i": 11,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 50.158,
+   "d": 5.154
+  }
+ ],
+ "dur": 58.51,
+ "voiceEnd": 55.31
+}
