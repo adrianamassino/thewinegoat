@@ -1,0 +1,41 @@
+{
+ "name": "sauvignon-it",
+ "dur": 61.85,
+ "shots": [
+  {
+   "src": "pixabay",
+   "id": 66810,
+   "fx": 0.5,
+   "fy": 0.5,
+   "in": 2.0,
+   "note": "dewy grass in the morning sun (4K)",
+   "at": 0,
+   "end": 6.31
+  },
+  {
+   "src": "pixabay",
+   "id": 47163,
+   "fx": 0.5,
+   "fy": 0.5,
+   "in": 1.0,
+   "note": "the New Zealand coast from a drone (4K)",
+   "at": 37.95,
+   "end": 43.25
+  },
+  {
+   "src": "pixabay",
+   "id": 214594,
+   "fx": 0.5,
+   "fy": 0.5,
+   "in": 2.0,
+   "note": "sunrise over the sea and small islands (4K)",
+   "at": 46.08,
+   "end": 49.5
+  }
+ ],
+ "proxies": [
+  1.5,
+  39.45,
+  47.58
+ ]
+}

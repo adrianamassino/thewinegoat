@@ -1,0 +1,139 @@
+{
+ "id": "chardonnay",
+ "lang": "it",
+ "topic": "chardonnay",
+ "labels": {
+  "a1": "Famosissima",
+  "a2": "eppure quasi neutra",
+  "cellar": "diventa ciò che ne fai",
+  "ch": "Chardonnay",
+  "bourg": "Borgogna",
+  "village": "Chardonnay, il paese",
+  "pinot": "Pinot",
+  "gouais": "Gouais",
+  "cool": "clima fresco",
+  "warm": "clima caldo",
+  "apple": "mela verde",
+  "lemon": "limone",
+  "peach": "pesca",
+  "pine": "ananas",
+  "chablis": "Chablis",
+  "fossils": "fossili di ostriche",
+  "oak": "barrique",
+  "vanilla": "vaniglia",
+  "toast": "pane tostato",
+  "malo": "malolattica",
+  "butter": "burroso",
+  "lees": "sui lieviti",
+  "biscuit": "biscotto",
+  "bdb": "Blanc de Blancs",
+  "white": "solo uve bianche",
+  "end1": "Un’uva, mille vini",
+  "end2": "lo specchio di chi lo fa",
+  "comment": "Mandalo a quell’amico",
+  "crust": "crosta di pane"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "È una delle uve bianche più famose del mondo, eppure da sola è quasi neutra.",
+   "t": 0.35,
+   "d": 4.532
+  },
+  {
+   "i": 1,
+   "scene": "hook",
+   "text": "Il suo segreto? Diventa ciò che ne fai.",
+   "t": 5.082,
+   "d": 2.794
+  },
+  {
+   "i": 2,
+   "scene": "who",
+   "text": "È lo Chardonnay, nato in Borgogna, dove c’è perfino un paese con il suo nome.",
+   "t": 8.296,
+   "d": 4.48
+  },
+  {
+   "i": 3,
+   "scene": "dna",
+   "text": "Il DNA dice che è figlio del Pinot e di un’antica uva bianca, il Gouais.",
+   "t": 13.197,
+   "d": 4.541
+  },
+  {
+   "i": 4,
+   "scene": "climate",
+   "text": "Al fresco sa di mela verde e limone; al caldo, di pesca e ananas.",
+   "t": 18.157,
+   "d": 4.59
+  },
+  {
+   "i": 5,
+   "scene": "chablis",
+   "text": "A Chablis cresce su terreni pieni di fossili di ostriche, e dà vini tesi e sapidi.",
+   "t": 23.167,
+   "d": 4.771
+  },
+  {
+   "i": 6,
+   "scene": "oak",
+   "text": "In barrique prende note di vaniglia e pane tostato.",
+   "t": 28.357,
+   "d": 2.85
+  },
+  {
+   "i": 7,
+   "scene": "malo",
+   "text": "Con la fermentazione malolattica diventa burroso.",
+   "t": 31.628,
+   "d": 2.845
+  },
+  {
+   "i": 8,
+   "scene": "lees",
+   "text": "E il riposo sui lieviti aggiunge crosta di pane e biscotto.",
+   "t": 34.893,
+   "d": 3.336
+  },
+  {
+   "i": 9,
+   "scene": "champ",
+   "text": "È anche l’uva dei Blanc de Blancs, gli Champagne fatti solo con uve bianche.",
+   "t": 38.648,
+   "d": 3.934
+  },
+  {
+   "i": 10,
+   "scene": "pay",
+   "text": "Un’uva, mille vini: lo Chardonnay è lo specchio di chi lo fa.",
+   "t": 43.002,
+   "d": 3.793
+  },
+  {
+   "i": 11,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 47.495,
+   "d": 0.902
+  },
+  {
+   "i": 12,
+   "scene": "ask",
+   "text": "Mandalo all’amico che ama i grandi bianchi.",
+   "t": 48.597,
+   "d": 2.338
+  },
+  {
+   "i": 13,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 51.835,
+   "d": 5.154
+  }
+ ],
+ "dur": 60.19,
+ "voiceEnd": 56.99
+}

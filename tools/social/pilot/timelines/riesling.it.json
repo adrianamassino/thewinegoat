@@ -1,0 +1,149 @@
+{
+ "id": "riesling",
+ "lang": "it",
+ "topic": "riesling",
+ "labels": {
+  "a1": "Un vino bianco",
+  "a2": "che profuma di benzina?",
+  "plus": "un pregio",
+  "riesling": "Riesling",
+  "n1": "n. 1 in Germania",
+  "y1435": "1435",
+  "doc": "il primo documento",
+  "old": "«riesslingen»",
+  "mosel": "Mosella",
+  "slate": "ardesia",
+  "steep": "tra i più ripidi d’Europa",
+  "acid": "acidità",
+  "decades": "per decenni",
+  "dry": "secco",
+  "sweet": "dolcissimo",
+  "trocken": "trocken = secco",
+  "citrus": "agrumi",
+  "apple": "mela verde",
+  "peach": "pesca",
+  "flowers": "fiori bianchi",
+  "young": "giovane",
+  "old2": "con gli anni",
+  "kero": "kerosene",
+  "petrol": "idrocarburo",
+  "tdn": "TDN",
+  "sun": "uve al sole",
+  "au": "Australia",
+  "fault": "difetto?",
+  "sign": "la firma del Riesling",
+  "end1": "Acidità, longevità",
+  "end2": "e un profumo che non si dimentica",
+  "comment": "Mandalo a quell’amico"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Un vino bianco che profuma di benzina?",
+   "t": 0.35,
+   "d": 2.301
+  },
+  {
+   "i": 1,
+   "scene": "hook",
+   "text": "Esiste, e per molti è un pregio.",
+   "t": 2.851,
+   "d": 2.297
+  },
+  {
+   "i": 2,
+   "scene": "who",
+   "text": "È il Riesling, l’uva più coltivata in Germania.",
+   "t": 5.568,
+   "d": 3.006
+  },
+  {
+   "i": 3,
+   "scene": "born",
+   "text": "Il primo documento che lo nomina risale al 1435.",
+   "t": 8.994,
+   "d": 3.931
+  },
+  {
+   "i": 4,
+   "scene": "mosel",
+   "text": "Nella Mosella cresce su pendii di ardesia, tra i più ripidi d’Europa.",
+   "t": 13.345,
+   "d": 4.222
+  },
+  {
+   "i": 5,
+   "scene": "acid",
+   "text": "Ha un’acidità altissima: per questo i migliori Riesling invecchiano per decenni.",
+   "t": 17.987,
+   "d": 4.557
+  },
+  {
+   "i": 6,
+   "scene": "styles",
+   "text": "Può essere secco o dolcissimo: in etichetta, «trocken» vuol dire secco.",
+   "t": 22.964,
+   "d": 4.47
+  },
+  {
+   "i": 7,
+   "scene": "young",
+   "text": "Da giovane profuma di agrumi, mela verde, pesca e fiori bianchi.",
+   "t": 27.854,
+   "d": 4.206
+  },
+  {
+   "i": 8,
+   "scene": "petrol",
+   "text": "Con gli anni compare una nota che ricorda il kerosene: i sommelier la chiamano idrocarburo.",
+   "t": 32.48,
+   "d": 5.105
+  },
+  {
+   "i": 9,
+   "scene": "tdn",
+   "text": "La dà una molecola, il TDN, più abbondante nelle uve cresciute al sole, come in Australia.",
+   "t": 38.005,
+   "d": 5.863
+  },
+  {
+   "i": 10,
+   "scene": "fault",
+   "text": "Per alcuni è un difetto; per molti appassionati è la firma del Riesling.",
+   "t": 44.288,
+   "d": 4.081
+  },
+  {
+   "i": 11,
+   "scene": "pay",
+   "text": "Acidità, longevità, e un profumo che non si dimentica.",
+   "t": 48.789,
+   "d": 3.946
+  },
+  {
+   "i": 12,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 53.435,
+   "d": 0.902
+  },
+  {
+   "i": 13,
+   "scene": "ask",
+   "text": "Mandalo all’amico che ama i vini bianchi.",
+   "t": 54.537,
+   "d": 2.317
+  },
+  {
+   "i": 14,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 57.754,
+   "d": 5.154
+  }
+ ],
+ "dur": 66.11,
+ "voiceEnd": 62.91
+}

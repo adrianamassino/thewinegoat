@@ -2,7 +2,7 @@
    comes from Tramin (Termeno), a village in South Tyrol; pink-skinned berries, deep yellow wine; lychee, rose, ginger; it shares a molecule
    with lychee, cis-rose oxide; at its best in Alsace, often soft and off-dry; low acidity, high alcohol and body, an almost oily texture;
    good with spicy food such as Thai. Facts: WSET Level 3 (Alsace, Gewurztraminer), Wine Grapes (Robinson, Harding, Vouillamoz).
-   Footage: roses (hook and the last words); the rest is drawn; the map from Natural Earth. */
+   Footage: a rose opening (hook), Colmar in Alsace, pink roses (the last words); the rest is drawn; the map from Natural Earth. */
 'use strict';
 kitScenes(['hook', 'who', 'name', 'pink', 'nose', 'rose', 'alsace', 'body', 'food', 'pay', 'ask', 'end']);
 KIT.askGoat = 'gAsk'; KIT.noCaps = ['hook'];
@@ -66,11 +66,10 @@ function shRose(t) { bgPaper(t, .1); aromaDisc('lychee', 230, 620, pop(t, S.rose
   const mk = pop(t, T.mol - .3, .5); if (mk > 0) { const lk = Math.min(1, seg(t, T.mol - .1, T.mol + .6)); c.save(); c.globalAlpha = Math.min(1, mk); c.setLineDash([12, 10]); c.strokeStyle = K.gold; c.lineWidth = 6;
     c.beginPath(); c.moveTo(300, 720); c.lineTo(lerp(300, 450, lk), lerp(720, 900, lk)); c.moveTo(780, 720); c.lineTo(lerp(780, 630, lk), lerp(720, 900, lk)); c.stroke(); c.restore(); }
   roseOxide(540, 1020, .95, t, mk); tag(TX.rox, 540, 1300, pop(t, T.oss - .3, .45), true, 50); }
-function shAlsace(t) { sea(false); if (!GM) return; const [fx, fy] = GM.eu.pt.fc, [ax, ay] = GM.eu.pt.colmar, gk = io(seg(t, T.als - .5, T.als + .2));
-  const [M, cx, cy, s] = euMap(t, [[0, fx, fy - 20, 1.2], [T.als - .5, ax + 20, ay + 30, 3.6]], { land: ['FRA'], prov: [['FRA/Bas-Rhin', gk], ['FRA/Haute-Rhin', gk]] });
-  tag(TX.alsace, 540, 430, pop(t, T.als - .2, .45), true, 56); flagFR(880, 430, 110, pop(t, S.alsace + .15, .45));
-  const ck = pop(t, T.mor - .35, .45); if (ck > 0) { c.save(); c.translate(540, 1310); const z = Math.min(ck, 1.03); c.scale(z, z); c.shadowColor = 'rgba(40,25,5,.3)'; c.shadowBlur = 22; c.fillStyle = 'rgba(251,246,232,.97)'; rr(-330, -80, 660, 160, 30); c.fill(); c.restore();
-    cubes(300, 1322, .8 * Math.min(1, ck), 1); tag(TX.offdry, 590, 1310, ck, false, 40); } vignette(); }
+function shAlsace(t) { topShade(.6); bottomShade(.6);   // footage: Colmar, Alsace — half-timbered houses on the canal (vertical)
+  flagFR(540, 330, 130, pop(t, S.alsace + .1, .45)); tag(TX.alsace, 540, 470, pop(t, T.als - .2, .45), true, 56);
+  const ck = pop(t, T.mor - .35, .45); if (ck > 0) { c.save(); c.translate(540, 1310); const z = Math.min(ck, 1.03); c.scale(z, z); c.shadowColor = 'rgba(0,0,0,.35)'; c.shadowBlur = 22; c.fillStyle = 'rgba(251,246,232,.97)'; rr(-330, -80, 660, 160, 30); c.fill(); c.restore();
+    cubes(300, 1322, .8 * Math.min(1, ck), 1); tag(TX.offdry, 590, 1310, ck, false, 40); } }
 function shBody(t) { bgPaper(t, .1); rate(560, 560, 1, pop(t, S.body + .1, .45), TX.acid); rate(560, 690, 5, pop(t, T.cor - .3, .45), TX.body);
   glass(330, 1110, .75 * Math.min(1, pop(t, S.body + .2, .45)), GOLDW[0], GOLDW[1], .8, t); oilDrop(760, 1080, 1.4, pop(t, T.ole - .5, .45)); tag(TX.oily, 760, 1290, pop(t, T.ole - .25, .45), true, 44); }
 function shFood(t) { bgPaper(t, .15); thaiBowl(540, 860, 1.25, pop(t, S.food + .1, .5), t); glass(880, 1180, .55 * Math.min(1, pop(t, T.spz - .2, .45)), GOLDW[0], GOLDW[1], .8, t);
@@ -78,4 +77,4 @@ function shFood(t) { bgPaper(t, .15); thaiBowl(540, 860, 1.25, pop(t, S.food + .
 function shPay(t) { topShade(.55); bottomShade(.55);   // footage: roses
   payTitle(TX.end1, TX.end2, t, S.pay - .1, T.p2 - .3); }
 SH = [[0, shHook, 1, 0], [S.who - .05, shWho, 0, 1], [S.name - .05, shName, 0, 1], [S.pink - .05, shPink, 0, 1], [S.nose - .05, shNose, 0, 1], [S.rose - .05, shRose, 0, 1],
-  [S.alsace - .05, shAlsace, 0, 1], [S.body - .05, shBody, 0, 1], [S.food - .05, shFood, 0, 1], [S.pay - .05, shPay, 1, 0], [S.ask, shAsk, 0, 1], [S.end, shEnd, 0, 1]].filter((s) => s[0] < BIG / 2);
+  [S.alsace - .05, shAlsace, 1, 0], [S.body - .05, shBody, 0, 1], [S.food - .05, shFood, 0, 1], [S.pay - .05, shPay, 1, 0], [S.ask, shAsk, 0, 1], [S.end, shEnd, 0, 1]].filter((s) => s[0] < BIG / 2);

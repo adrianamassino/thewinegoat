@@ -1,0 +1,144 @@
+{
+ "id": "sauvignon",
+ "lang": "it",
+ "topic": "sauvignon",
+ "labels": {
+  "a1": "Un bianco che sa",
+  "a2": "di erba tagliata?",
+  "mol": "una molecola",
+  "sb": "Sauvignon Blanc",
+  "sauvage": "sauvage = selvatico",
+  "loire": "Loira",
+  "bordeaux": "Bordeaux",
+  "cf": "Cabernet Franc",
+  "cs": "Cabernet Sauvignon",
+  "pyr": "pirazine",
+  "pepper": "peperone",
+  "grass": "erba",
+  "drop": "1 goccia",
+  "pool": "piscina olimpionica",
+  "cool": "clima fresco",
+  "warm": "più sole",
+  "passion": "frutto della passione",
+  "grapefruit": "pompelmo",
+  "sancerre": "Sancerre",
+  "pouilly": "Pouilly-Fumé",
+  "fresh": "freschi e tesi",
+  "nz": "Nuova Zelanda",
+  "y80": "anni ’80",
+  "share": "2 viti su 3",
+  "end1": "Da uva selvatica",
+  "end2": "a star dei bianchi",
+  "comment": "Mandalo a quell’amico"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Perché questo vino bianco sa di erba appena tagliata?",
+   "t": 0.35,
+   "d": 2.871
+  },
+  {
+   "i": 1,
+   "scene": "hook",
+   "text": "Merito di una molecola potentissima.",
+   "t": 3.421,
+   "d": 2.223
+  },
+  {
+   "i": 2,
+   "scene": "who",
+   "text": "È il Sauvignon Blanc: il nome viene dal francese «sauvage», selvatico.",
+   "t": 6.064,
+   "d": 4.628
+  },
+  {
+   "i": 3,
+   "scene": "home",
+   "text": "Nasce in Francia, tra la Loira e Bordeaux.",
+   "t": 11.112,
+   "d": 2.578
+  },
+  {
+   "i": 4,
+   "scene": "parent",
+   "text": "E con il Cabernet Franc ha dato vita al Cabernet Sauvignon.",
+   "t": 14.111,
+   "d": 2.863
+  },
+  {
+   "i": 5,
+   "scene": "pyr",
+   "text": "Quel profumo verde viene dalle pirazine, le stesse molecole del peperone.",
+   "t": 17.394,
+   "d": 4.183
+  },
+  {
+   "i": 6,
+   "scene": "drop",
+   "text": "Il naso le sente anche in quantità minime: basterebbe una goccia in una piscina olimpionica.",
+   "t": 21.996,
+   "d": 5.139
+  },
+  {
+   "i": 7,
+   "scene": "climate",
+   "text": "Nei climi freschi prevalgono erba e peperone; con più sole, frutto della passione e pompelmo.",
+   "t": 27.555,
+   "d": 5.706
+  },
+  {
+   "i": 8,
+   "scene": "loire",
+   "text": "Sulla Loira dà i bianchi di Sancerre e Pouilly-Fumé, freschi e tesi.",
+   "t": 33.682,
+   "d": 3.9
+  },
+  {
+   "i": 9,
+   "scene": "nz",
+   "text": "Ma è stata la Nuova Zelanda, negli anni Ottanta, a renderlo famoso nel mondo.",
+   "t": 38.001,
+   "d": 4.582
+  },
+  {
+   "i": 10,
+   "scene": "share",
+   "text": "Oggi è quasi due viti su tre di tutto il Paese.",
+   "t": 43.003,
+   "d": 2.709
+  },
+  {
+   "i": 11,
+   "scene": "pay",
+   "text": "Da uva selvatica a star dei vini bianchi.",
+   "t": 46.132,
+   "d": 2.373
+  },
+  {
+   "i": 12,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 49.205,
+   "d": 0.902
+  },
+  {
+   "i": 13,
+   "scene": "ask",
+   "text": "Mandalo all’amico che ama i bianchi freschi.",
+   "t": 50.307,
+   "d": 2.289
+  },
+  {
+   "i": 14,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 53.496,
+   "d": 5.154
+  }
+ ],
+ "dur": 61.85,
+ "voiceEnd": 58.65
+}
