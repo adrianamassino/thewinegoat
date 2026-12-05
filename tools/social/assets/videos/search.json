@@ -1,13 +1,12 @@
 {
- "per_query": 5,
+ "per_query": 6,
  "groups": {
-  "pour": ["champagne pouring", "pouring sparkling wine glass", "champagne toast"],
-  "harvest": ["grape harvest", "harvesting grapes vineyard", "cutting grapes"],
-  "press": ["grape press", "wine press", "crushing grapes"],
-  "cellar": ["wine cellar bottles", "champagne cellar", "old wine bottles"],
-  "riddling": ["champagne bottles rack", "sparkling wine bottles", "wine bottles rack"],
-  "tanks": ["winery stainless steel tanks", "wine tanks", "fermentation tanks"],
-  "bubbles": ["champagne bubbles close up", "sparkling wine bubbles macro"],
-  "vineyard": ["vineyard aerial", "vineyard golden hour"]
+  "mendoza": ["mendoza argentina vineyard", "vineyard andes mountains", "argentina vineyard aerial"],
+  "andes": ["andes mountains aerial", "snow capped mountains sunrise aerial", "mountain range clouds aerial"],
+  "redpour": ["red wine pouring glass", "pouring red wine slow motion", "red wine glass swirl"],
+  "darkgrapes": ["dark red grapes vine", "black grapes close up", "red grapes harvest basket"],
+  "southwest": ["cahors france", "lot river france", "medieval bridge river france", "french village river aerial"],
+  "ship": ["old sailing ship ocean", "tall ship sailing sea", "ocean waves ship deck"],
+  "frost": ["frost vineyard winter", "frozen grapevine", "frost on leaves macro"]
  }
 }
