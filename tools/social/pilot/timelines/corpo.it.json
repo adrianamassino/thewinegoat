@@ -1,0 +1,136 @@
+{
+ "id": "corpo",
+ "lang": "it",
+ "topic": "corpo",
+ "labels": {
+  "a1": "Un vino «corposo»:",
+  "a2": "che cosa vuol dire?",
+  "weight": "peso in bocca",
+  "skim": "scremato",
+  "whole": "intero",
+  "cream": "panna",
+  "alc": "alcol",
+  "sug": "zucchero",
+  "tan": "tannini",
+  "warm": "clima caldo",
+  "ripe": "uve più mature",
+  "more": "più alcol",
+  "light": "leggero",
+  "full": "corposo",
+  "pg": "Pinot Grigio",
+  "gam": "Gamay",
+  "chard": "Chardonnay in botte",
+  "syrah": "Syrah",
+  "l125": "< 12,5%",
+  "g135": "> 13,5%",
+  "often": "spesso",
+  "q": "acqua, latte o panna?",
+  "style": "non è qualità: è stile",
+  "end1": "Il corpo non è qualità:",
+  "end2": "è stile",
+  "comment": "Mandalo a quell’amico"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Quando un vino è «corposo», che cosa vuol dire?",
+   "t": 0.35,
+   "d": 2.92
+  },
+  {
+   "i": 1,
+   "scene": "hook",
+   "text": "Il corpo è la sensazione di peso del vino in bocca.",
+   "t": 3.47,
+   "d": 2.816
+  },
+  {
+   "i": 2,
+   "scene": "milk",
+   "text": "Pensa al latte: scremato, intero, panna. Cambia il peso in bocca.",
+   "t": 6.706,
+   "d": 5.439
+  },
+  {
+   "i": 3,
+   "scene": "alc",
+   "text": "Nel vino, il corpo dipende soprattutto dall’alcol.",
+   "t": 12.565,
+   "d": 3.359
+  },
+  {
+   "i": 4,
+   "scene": "other",
+   "text": "Ma contano anche lo zucchero e i tannini.",
+   "t": 16.344,
+   "d": 2.278
+  },
+  {
+   "i": 5,
+   "scene": "warm",
+   "text": "Per questo i climi caldi, con uve più mature e più alcol, danno spesso vini più corposi.",
+   "t": 19.042,
+   "d": 5.2
+  },
+  {
+   "i": 6,
+   "scene": "light",
+   "text": "Un vino leggero? Un Pinot Grigio, o un rosso di Gamay.",
+   "t": 24.661,
+   "d": 4.005
+  },
+  {
+   "i": 7,
+   "scene": "full",
+   "text": "Un vino corposo? Uno Chardonnay affinato in botte, o un Syrah.",
+   "t": 29.086,
+   "d": 4.397
+  },
+  {
+   "i": 8,
+   "scene": "abv",
+   "text": "Un indizio in etichetta: sotto il dodici e mezzo per cento di alcol è spesso leggero, sopra il tredici e mezzo spesso è corposo.",
+   "t": 33.903,
+   "d": 7.06
+  },
+  {
+   "i": 9,
+   "scene": "tip",
+   "text": "Al prossimo sorso chiediti: è acqua, latte o panna?",
+   "t": 41.383,
+   "d": 3.671
+  },
+  {
+   "i": 10,
+   "scene": "pay",
+   "text": "Il corpo non è qualità: è stile.",
+   "t": 45.474,
+   "d": 2.629
+  },
+  {
+   "i": 11,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 48.803,
+   "d": 0.902
+  },
+  {
+   "i": 12,
+   "scene": "ask",
+   "text": "Mandalo all’amico che ama i vini corposi.",
+   "t": 49.905,
+   "d": 2.367
+  },
+  {
+   "i": 13,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 53.172,
+   "d": 5.154
+  }
+ ],
+ "dur": 61.53,
+ "voiceEnd": 58.33
+}

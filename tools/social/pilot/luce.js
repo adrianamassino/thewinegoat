@@ -41,7 +41,7 @@ function shFast(t) { bgPaper(t, .1); sun(880, 330, 70, t); rays(880, 330, t, .8,
 function shAmber(t) { bgPaper(t, .1); lightCol(t, 0, pop(t, S.amber + .05, .45), pop(t, T.nov - .3, .5)); tag(TX.block, 540, 430, pop(t, S.amber + .2, .45), true, 46); }
 function shGreen(t) { bgPaper(t, .1); lightCol(t, 0, 1, 1); lightCol(t, 1, pop(t, S.green + .05, .45), pop(t, T.met - .4, .5)); tag(TX.block, 540, 430, 1, true, 46); }
 function shClear(t) { bgPaper(t, .1); lightCol(t, 0, 1, 1); lightCol(t, 1, 1, 1); lightCol(t, 2, pop(t, S.clear + .05, .45), pop(t, T.die - .4, .5)); tag(TX.block, 540, 430, 1, true, 46); }
-function shRisk(t) { bgPaper(t, .1); flute(330, 960, 1.15, pop(t, T.spu - .5, .45), t, '#f2e2a0'); bottleB(770, 960, 1.05, pop(t, T.ros - .5, .45), { glass: 'rgba(240,170,185,.95)', capsule: '#e0a0b0', label: '#fff6f0', band: '#e0708a' });
+function shRisk(t) { bgPaper(t, .1); flute(330, 960, 1.15, pop(t, S.risk + .1, .45), t, '#f2e2a0'); bottleB(770, 960, 1.05, pop(t, S.risk + .25, .45), { glass: 'rgba(240,170,185,.95)', capsule: '#e0a0b0', label: '#fff6f0', band: '#e0708a' });
   warn(540, 520, 80, pop(t, T.ris - .3, .45)); tag(TX.spark, 330, 1290, pop(t, T.spu - .3, .45), false, 40); tag(TX.rose, 770, 1290, pop(t, T.ros - .3, .45), false, 40); tag(TX.risk, 540, 1420, pop(t, T.ris - .1, .45), true, 46); }
 function shDark(t) { cellarDark(t, 1 - seg(t, T.bui - .4, T.bui + .4) * .6); tag(TX.dark, 540, 430, pop(t, T.bui - .3, .45), true, 56); }
 function shPay(t) { cellarDark(t, .5); const cg = c.createRadialGradient(540, 1400, 10, 540, 1400, 300); cg.addColorStop(0, 'rgba(255,200,120,.35)'); cg.addColorStop(1, 'rgba(255,200,120,0)'); c.fillStyle = cg; c.fillRect(0, 1000, W, 800);

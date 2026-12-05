@@ -1,0 +1,133 @@
+{
+ "id": "luce",
+ "lang": "it",
+ "topic": "luce",
+ "labels": {
+  "a1": "Perché le bottiglie",
+  "a2": "sono scure?",
+  "light": "luce",
+  "uv": "blu e ultravioletta",
+  "react": "reazioni chimiche",
+  "gl": "gusto di luce",
+  "cab": "cavolo cotto",
+  "card": "cartone bagnato",
+  "hour": "anche in 1 ora",
+  "amber": "ambra",
+  "green": "verde",
+  "clear": "trasparente",
+  "p90": "90%+",
+  "p50": "~50%",
+  "p10": "~10%",
+  "block": "luce bloccata",
+  "risk": "più a rischio",
+  "spark": "spumanti",
+  "rose": "rosati",
+  "dark": "al buio",
+  "end1": "Il buio è",
+  "end2": "il miglior amico del vino",
+  "comment": "Mandalo a quell’amico"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Perché quasi tutte le bottiglie di vino sono scure?",
+   "t": 0.35,
+   "d": 2.654
+  },
+  {
+   "i": 1,
+   "scene": "hook",
+   "text": "Per proteggere il vino dalla luce.",
+   "t": 3.204,
+   "d": 1.854
+  },
+  {
+   "i": 2,
+   "scene": "light",
+   "text": "La luce, soprattutto quella blu e ultravioletta, scatena reazioni chimiche nel vino.",
+   "t": 5.479,
+   "d": 5.08
+  },
+  {
+   "i": 3,
+   "scene": "taste",
+   "text": "Il risultato si chiama gusto di luce: odore di cavolo cotto e di cartone bagnato.",
+   "t": 10.979,
+   "d": 4.89
+  },
+  {
+   "i": 4,
+   "scene": "fast",
+   "text": "E succede in fretta: in una bottiglia trasparente, anche in un’ora.",
+   "t": 16.289,
+   "d": 4.12
+  },
+  {
+   "i": 5,
+   "scene": "amber",
+   "text": "Il vetro color ambra blocca il novanta per cento della luce dannosa, o anche di più.",
+   "t": 20.828,
+   "d": 4.728
+  },
+  {
+   "i": 6,
+   "scene": "green",
+   "text": "Quello verde, più o meno la metà.",
+   "t": 25.976,
+   "d": 2.219
+  },
+  {
+   "i": 7,
+   "scene": "clear",
+   "text": "Il vetro trasparente, a volte appena il dieci per cento.",
+   "t": 28.615,
+   "d": 3.642
+  },
+  {
+   "i": 8,
+   "scene": "risk",
+   "text": "I più a rischio? Gli spumanti, e i rosati in bottiglia trasparente.",
+   "t": 32.677,
+   "d": 4.54
+  },
+  {
+   "i": 9,
+   "scene": "dark",
+   "text": "Per questo il vino si conserva al buio.",
+   "t": 37.637,
+   "d": 2.192
+  },
+  {
+   "i": 10,
+   "scene": "pay",
+   "text": "Il buio è il miglior amico del vino.",
+   "t": 40.249,
+   "d": 2.116
+  },
+  {
+   "i": 11,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 43.065,
+   "d": 0.902
+  },
+  {
+   "i": 12,
+   "scene": "ask",
+   "text": "Mandalo all’amico che ama gli spumanti.",
+   "t": 44.167,
+   "d": 2.267
+  },
+  {
+   "i": 13,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 47.334,
+   "d": 5.154
+  }
+ ],
+ "dur": 55.69,
+ "voiceEnd": 52.49
+}

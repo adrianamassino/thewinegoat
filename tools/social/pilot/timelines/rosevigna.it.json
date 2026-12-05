@@ -1,0 +1,121 @@
+{
+ "id": "rosevigna",
+ "lang": "it",
+ "topic": "rosevigna",
+ "labels": {
+  "a1": "Perché ci sono rose",
+  "a2": "nei vigneti?",
+  "alarm": "allarme malattie?",
+  "oidio": "oidio",
+  "white": "muffa bianca",
+  "first": "si ammalano prima?",
+  "ucal": "Università della California",
+  "notrel": "non affidabile",
+  "two": "due funghi diversi",
+  "rosef": "oidio della rosa",
+  "vinef": "oidio della vite",
+  "same": "condizioni simili",
+  "sulfur": "zolfo",
+  "both": "funziona per entrambe",
+  "trad": "una tradizione",
+  "end1": "Più una tradizione",
+  "end2": "che un allarme",
+  "comment": "Mandalo a quell’amico"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Perché in molti vigneti, in fondo ai filari, ci sono delle rose?",
+   "t": 0.35,
+   "d": 3.876
+  },
+  {
+   "i": 1,
+   "scene": "hook",
+   "text": "La risposta classica: per dare l’allarme.",
+   "t": 4.426,
+   "d": 2.766
+  },
+  {
+   "i": 2,
+   "scene": "oidio",
+   "text": "Rose e viti possono prendere l’oidio, una muffa bianca che ricopre foglie e acini.",
+   "t": 7.612,
+   "d": 4.844
+  },
+  {
+   "i": 3,
+   "scene": "first",
+   "text": "Si diceva che le rose si ammalassero prima, e avvisassero il vignaiolo in tempo.",
+   "t": 12.876,
+   "d": 4.54
+  },
+  {
+   "i": 4,
+   "scene": "ucal",
+   "text": "Ma secondo l’Università della California non è un segnale affidabile.",
+   "t": 17.836,
+   "d": 3.635
+  },
+  {
+   "i": 5,
+   "scene": "two",
+   "text": "L’oidio della rosa e quello della vite sono due funghi diversi.",
+   "t": 21.891,
+   "d": 3.389
+  },
+  {
+   "i": 6,
+   "scene": "same",
+   "text": "Amano condizioni simili, e per questo a volte compaiono insieme.",
+   "t": 25.699,
+   "d": 3.84
+  },
+  {
+   "i": 7,
+   "scene": "sulfur",
+   "text": "E lo zolfo funziona contro tutti e due.",
+   "t": 29.96,
+   "d": 2.368
+  },
+  {
+   "i": 8,
+   "scene": "trad",
+   "text": "Oggi le rose nei vigneti sono soprattutto una bella tradizione.",
+   "t": 32.748,
+   "d": 3.532
+  },
+  {
+   "i": 9,
+   "scene": "pay",
+   "text": "Più una tradizione che un allarme.",
+   "t": 36.7,
+   "d": 2.021
+  },
+  {
+   "i": 10,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 39.421,
+   "d": 0.902
+  },
+  {
+   "i": 11,
+   "scene": "ask",
+   "text": "Mandalo all’amico che ama le rose.",
+   "t": 40.522,
+   "d": 2.035
+  },
+  {
+   "i": 12,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 43.458,
+   "d": 5.154
+  }
+ ],
+ "dur": 51.81,
+ "voiceEnd": 48.61
+}

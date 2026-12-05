@@ -66,7 +66,7 @@ function shMerits(t) { bgPaper(t, .1); const half = io(seg(t, T.bia - .6, T.bia 
     glass(540, 1180, .7 * Math.min(1, pop(t, T.vig, .45)), '#c0484a', '#7a1a24', .8, t); tag(TX.blend, 540, 1420, pop(t, T.vig - .2, .45), false, 40); c.restore(); }
   if (half > 0) { c.save(); c.globalAlpha = half; c.save(); c.translate(220, 860); c.scale(.8, .8); grapes(0, 0, 1, GR.black, 0, 4); c.restore(); basketPress(540, 900, .8, 1, t); flute(860, 920, .9, pop(t, T.ner - .2, .45), t, PALE);
     tag(TX.bdn, 540, 1330, pop(t, T.pre - .6, .45), true, 48); c.restore(); } }
-function shMyth(t) { bgPaper(t, .1); arrowLine(230, 880, 850, 880, io(seg(t, S.myth + .3, T.cen)), K.gold, 10); tag('1715', 230, 880, pop(t, S.myth + .1, .45), false, 50); tag('1820', 850, 880, pop(t, T.cen - .3, .45), true, 50);
+function shMyth(t) { bgPaper(t, .1); arrowLine(230, 880, 850, 880, io(seg(t, S.myth + .3, T.cen)), K.gold, 10); tag('1715', 230, 880, pop(t, S.myth + .1, .45), false, 50); tag('anni 1820', 820, 880, pop(t, T.cen - .3, .45), true, 46); tag('100+ anni', 540, 1010, pop(t, T.cen - .1, .45), false, 44);
   scrollTale(540, 640, .7, pop(t, T.mit - .3, .45), TX.myth); }
 function shPay(t) { hills(t, { sky: ['#2f2448', '#e0905a'] }); monk(820, 1300, .9, 1, t, { glass: PALE }); payTitle(TX.end1, TX.end2, t, S.pay - .1, T.p2 - .3); }
 SH = [[0, shHook, 1, 0], [S.who - .05, shWho, 0, 1], [S.notinv - .05, shNotinv, 0, 1], [S.boom - .05, shBoom, 0, 1], [S.avoid - .05, shAvoid, 0, 1], [S.merret - .05, shMerret, 0, 1],

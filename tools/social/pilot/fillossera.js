@@ -49,7 +49,7 @@ function shRoots(t) { bgPaper(t, .1); soilBox(880, 700); const die = seg(t, T.mu
   roots(540, 880, 1.6, 1); const lk = pop(t, T.rad - .4, .45); [[440, 1160], [640, 1220], [520, 1320]].forEach(([x, y], i) => louse(x, y, .32, t + i, lk));
   tag(TX.roots, 540, 1480, pop(t, T.rad - .2, .45), true, 44); tag(TX.dies, 840, 470, pop(t, T.muo - .3, .45), false, 44); }
 function shDamage(t) { bgPaper(t, .1); flagFR(540, 420, 140, pop(t, S.damage + .05, .45)); const dk = seg(t, T.qua - .5, T.qua + .6);
-  for (let i = 0; i < 10; i++) { const x = 180 + (i % 5) * 180, y = 860 + Math.floor(i / 5) * 300, dead = i < 4 || (i === 4 && dk > .9) ? Math.min(1, dk * 1.6 - (i % 4) * .15) : 0; const k = pop(t, S.damage + .1 + i * .05, .35); if (k <= 0) continue;
+  for (let i = 0; i < 10; i++) { const x = 180 + (i % 5) * 180, y = 860 + Math.floor(i / 5) * 300, dead = i < 4 ? Math.min(1, dk * 1.6 - i * .12) : i === 4 ? .45 * seg(dk, .6, 1) : 0; const k = pop(t, S.damage + .1 + i * .05, .35); if (k <= 0) continue;
     c.save(); c.globalAlpha = Math.min(1, k); vineIcon(x, y, 1.1, Math.max(0, dead), t, false); c.restore(); }
   tag(TX.y15, 540, 560, pop(t, T.qui - .3, .45), false, 44); tag(TX.p40, 540, 1330, pop(t, T.qua - .2, .45), true, 60); tag(TX.fr, 540, 1450, pop(t, T.fra - .3, .45), false, 40); }
 function shEurope(t) { sea(false); if (!FM) return; const M = FM.eu, [ex, ey] = M.pt.ec; const s = 1.3, cx = ex, cy = ey + 40;

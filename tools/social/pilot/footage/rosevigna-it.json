@@ -1,0 +1,30 @@
+{
+ "name": "rosevigna-it",
+ "dur": 51.81,
+ "shots": [
+  {
+   "src": "pixabay",
+   "id": 119964,
+   "fx": 0.4,
+   "fy": 0.5,
+   "in": 1.0,
+   "note": "a red rose bush in bloom (4K)",
+   "at": 0,
+   "end": 7.86
+  },
+  {
+   "src": "pixabay",
+   "id": 223714,
+   "fx": 0.45,
+   "fy": 0.5,
+   "in": 2.0,
+   "note": "roses of many colours in bloom (4K)",
+   "at": 36.65,
+   "end": 39.72
+  }
+ ],
+ "proxies": [
+  1.5,
+  38.15
+ ]
+}

@@ -39,7 +39,8 @@ function fungus(x, y, r, k, kind, lab, t) { if (k <= 0) return; c.save(); c.tran
   c.restore(); c.restore(); tag(lab, x, y + r + 44, k, false, 34); }
 function sulfurCloud(x, y, k, t) { if (k <= 0) return; for (let i = 0; i < 40; i++) { const ph = (t * .5 + rnd(i)) % 1, px = x + (rnd(i + 3) - .5) * 600 * ph, py = y + ph * 380 + Math.sin(t * 2 + i) * 10; c.fillStyle = `rgba(240,210,60,${.6 * k * (1 - ph)})`; c.beginPath(); c.arc(px, py, 6 + ph * 14, 0, 7); c.fill(); } }
 function rowsAtDusk(t) { const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#f6d8a8'); g.addColorStop(.45, '#f0b27a'); g.addColorStop(.46, '#9aac6a'); g.addColorStop(1, '#5f7a3c'); c.fillStyle = g; c.fillRect(0, 0, W, H);
-  for (let i = 0; i < 7; i++) { const x0 = 540 + (i - 3) * 60, x1 = 540 + (i - 3) * 420; c.strokeStyle = '#4f6a2c'; c.lineWidth = 18; c.beginPath(); c.moveTo(x0, 880); c.lineTo(x1, H); c.stroke(); } }
+  for (let i = 0; i < 7; i++) { const x0 = 540 + (i - 3) * 60, x1 = 540 + (i - 3) * 420; c.strokeStyle = '#4f6a2c'; c.lineWidth = 18; c.beginPath(); c.moveTo(x0, 880); c.lineTo(x1, H); c.stroke(); }
+  c.save(); c.globalAlpha = .88; c.fillStyle = '#faf4e4'; rr(70, 1525, 940, 150, 75); c.fill(); c.restore(); }
 /* ---------- shots ---------- */
 function shHook(t) { topShade(.6); bottomShade(.55); title2(TX.a1, TX.a2, 420, pop(t, .15, .5), true, 92);   // footage: red roses in bloom
   bell(540, 1220, 1, pop(t, T.all - .5, .45), t, seg(t, T.all - .3, T.all + .3)); tag(TX.alarm, 540, 1420, pop(t, T.all - .3, .45), true, 48); }

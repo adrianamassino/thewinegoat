@@ -1,0 +1,122 @@
+{
+ "id": "perignon",
+ "lang": "it",
+ "topic": "perignon",
+ "labels": {
+  "a1": "«Sto bevendo",
+  "a2": "le stelle!»",
+  "ad": "pubblicità dell’Ottocento",
+  "monk": "monaco benedettino",
+  "abbey": "abbazia di Hautvillers",
+  "y1668": "dal 1668",
+  "notinv": "non ha inventato le bollicine",
+  "boom": "bottiglie che esplodono",
+  "avoid": "le voleva evitare",
+  "y1662": "1662",
+  "london": "Londra",
+  "merret": "Christopher Merret",
+  "sugar": "+ zucchero = bollicine",
+  "blend": "uve di vigneti diversi",
+  "bdn": "bianco da uve nere",
+  "myth": "nasce il mito",
+  "end1": "Il monaco che",
+  "end2": "non voleva le bollicine",
+  "comment": "Mandalo a quell’amico"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "«Venite presto, sto bevendo le stelle!»",
+   "t": 0.35,
+   "d": 2.576
+  },
+  {
+   "i": 1,
+   "scene": "hook",
+   "text": "È la frase più famosa dello Champagne, ma non l’ha detta Dom Pérignon: viene da una pubblicità dell’Ottocento.",
+   "t": 3.126,
+   "d": 5.934
+  },
+  {
+   "i": 2,
+   "scene": "who",
+   "text": "Dom Pérignon era un monaco benedettino, e dal 1668 curava le cantine dell’abbazia di Hautvillers.",
+   "t": 9.48,
+   "d": 6.464
+  },
+  {
+   "i": 3,
+   "scene": "notinv",
+   "text": "E non ha inventato lo Champagne con le bollicine.",
+   "t": 16.364,
+   "d": 2.534
+  },
+  {
+   "i": 4,
+   "scene": "boom",
+   "text": "A quei tempi le bollicine erano un problema: potevano far esplodere le bottiglie.",
+   "t": 19.318,
+   "d": 4.363
+  },
+  {
+   "i": 5,
+   "scene": "avoid",
+   "text": "Lui, anzi, cercava di evitarle.",
+   "t": 24.101,
+   "d": 2.864
+  },
+  {
+   "i": 6,
+   "scene": "merret",
+   "text": "Già nel 1662, a Londra, Christopher Merret descriveva come rendere frizzante il vino aggiungendo zucchero.",
+   "t": 27.385,
+   "d": 7.035
+  },
+  {
+   "i": 7,
+   "scene": "merits",
+   "text": "I suoi veri meriti? Unire uve di vigneti diversi, e ottenere vino bianco da uve nere, con una pressatura delicata.",
+   "t": 34.84,
+   "d": 7.262
+  },
+  {
+   "i": 8,
+   "scene": "myth",
+   "text": "Il mito nacque più di cent’anni dopo la sua morte.",
+   "t": 42.522,
+   "d": 2.72
+  },
+  {
+   "i": 9,
+   "scene": "pay",
+   "text": "Il monaco che non voleva le bollicine.",
+   "t": 45.662,
+   "d": 2.13
+  },
+  {
+   "i": 10,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 48.493,
+   "d": 0.902
+  },
+  {
+   "i": 11,
+   "scene": "ask",
+   "text": "Mandalo all’amico che ama lo Champagne.",
+   "t": 49.594,
+   "d": 2.234
+  },
+  {
+   "i": 12,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 52.729,
+   "d": 5.154
+  }
+ ],
+ "dur": 61.08,
+ "voiceEnd": 57.88
+}
