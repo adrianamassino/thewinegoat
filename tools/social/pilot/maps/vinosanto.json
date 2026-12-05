@@ -1,0 +1,59 @@
+{
+ "var": "VINOSANTOMAP",
+ "boxes": {
+  "vs": {
+   "lon": [
+    10.55,
+    11.35
+   ],
+   "lat": [
+    45.7,
+    46.25
+   ],
+   "w": 1000,
+   "tol": 0.0008,
+   "countries": [
+    "ITA"
+   ],
+   "regions": {
+    "ITA": [
+     "Trentino-Alto Adige",
+     "Lombardia",
+     "Veneto"
+    ]
+   },
+   "provinces": {
+    "ITA": [
+     "Trento"
+    ]
+   },
+   "lakes": "all",
+   "pts": {
+    "arco": [
+     10.886,
+     45.918
+    ],
+    "riva": [
+     10.841,
+     45.886
+    ],
+    "dro": [
+     10.912,
+     45.962
+    ],
+    "vezzano": [
+     11.001,
+     46.078
+    ],
+    "cavedine": [
+     10.973,
+     45.995
+    ],
+    "trento": [
+     11.121,
+     46.067
+    ]
+   }
+  }
+ }
+}

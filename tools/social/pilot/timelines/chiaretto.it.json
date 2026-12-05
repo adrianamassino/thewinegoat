@@ -1,0 +1,107 @@
+{
+ "id": "chiaretto",
+ "lang": "it",
+ "topic": "chiaretto",
+ "labels": {
+  "a1": "Chiaretto di Bardolino",
+  "a2": "il rosato del lago di Garda",
+  "where": "sponda orientale del Garda · Verona",
+  "grapes": "Corvina · Rondinella",
+  "skins": "poche ore sulle bucce",
+  "dry": "secco: massimo 9 g/l di zucchero",
+  "y2014": "2014: la Chiaretto Revolution",
+  "y2018": "dal 2018: Chiaretto di Bardolino",
+  "roman": "rosato sul Garda dall’epoca romana",
+  "end1": "Un rosato",
+  "end2": "con un nome tutto suo"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Sul lago di Garda c’è un rosato con un nome tutto suo: il Chiaretto di Bardolino.",
+   "t": 0.35,
+   "d": 4.47
+  },
+  {
+   "i": 1,
+   "scene": "where",
+   "text": "Si fa sulla sponda orientale del lago, in provincia di Verona.",
+   "t": 5.24,
+   "d": 3.719
+  },
+  {
+   "i": 2,
+   "scene": "grapes",
+   "text": "Le uve sono quelle del Bardolino: soprattutto Corvina, con Rondinella.",
+   "t": 9.379,
+   "d": 4.431
+  },
+  {
+   "i": 3,
+   "scene": "skins",
+   "text": "Il mosto resta a contatto con le bucce solo per poche ore.",
+   "t": 14.23,
+   "d": 3.05
+  },
+  {
+   "i": 4,
+   "scene": "color",
+   "text": "Per questo il colore è un rosa chiaro.",
+   "t": 17.701,
+   "d": 2.114
+  },
+  {
+   "i": 5,
+   "scene": "dry",
+   "text": "È un vino secco: al massimo 9 grammi di zucchero per litro.",
+   "t": 20.234,
+   "d": 3.778
+  },
+  {
+   "i": 6,
+   "scene": "y2014",
+   "text": "Nel 2014 è partita la Chiaretto Revolution, per dargli un’identità separata dal Bardolino rosso.",
+   "t": 24.432,
+   "d": 5.911
+  },
+  {
+   "i": 7,
+   "scene": "y2018",
+   "text": "E dal 2018 la denominazione si chiama ufficialmente Chiaretto di Bardolino.",
+   "t": 30.764,
+   "d": 4.326
+  },
+  {
+   "i": 8,
+   "scene": "roman",
+   "text": "Si dice che sul Garda il rosato si facesse già in epoca romana.",
+   "t": 35.51,
+   "d": 3.566
+  },
+  {
+   "i": 9,
+   "scene": "pay",
+   "text": "Un rosato con un nome tutto suo.",
+   "t": 39.495,
+   "d": 1.95
+  },
+  {
+   "i": 10,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 42.145,
+   "d": 0.902
+  },
+  {
+   "i": 11,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 43.947,
+   "d": 5.154
+  }
+ ],
+ "dur": 52.3,
+ "voiceEnd": 49.1
+}

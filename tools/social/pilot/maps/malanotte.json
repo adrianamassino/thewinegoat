@@ -1,0 +1,51 @@
+{
+ "var": "MALANOTTEMAP",
+ "boxes": {
+  "ml": {
+   "lon": [
+    11.8,
+    12.9
+   ],
+   "lat": [
+    45.3,
+    46.15
+   ],
+   "w": 1000,
+   "tol": 0.001,
+   "countries": [
+    "ITA"
+   ],
+   "regions": {
+    "ITA": [
+     "Veneto",
+     "Friuli-Venezia Giulia"
+    ]
+   },
+   "provinces": {
+    "ITA": [
+     "Treviso",
+     "Venezia",
+     "Padova",
+     "Belluno"
+    ]
+   },
+   "rivers": [
+    "Piave"
+   ],
+   "pts": {
+    "treviso": [
+     12.245,
+     45.666
+    ],
+    "venezia": [
+     12.316,
+     45.44
+    ],
+    "conegliano": [
+     12.297,
+     45.887
+    ]
+   }
+  }
+ }
+}

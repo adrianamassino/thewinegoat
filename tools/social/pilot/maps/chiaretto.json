@@ -1,0 +1,56 @@
+{
+ "var": "CHIARETTOMAP",
+ "boxes": {
+  "ch": {
+   "lon": [
+    10.4,
+    11.1
+   ],
+   "lat": [
+    45.3,
+    45.85
+   ],
+   "w": 1000,
+   "tol": 0.0006,
+   "countries": [
+    "ITA"
+   ],
+   "regions": {
+    "ITA": [
+     "Veneto",
+     "Lombardia",
+     "Trentino-Alto Adige"
+    ]
+   },
+   "provinces": {
+    "ITA": [
+     "Verona",
+     "Brescia"
+    ]
+   },
+   "lakes": "all",
+   "pts": {
+    "bardolino": [
+     10.721,
+     45.548
+    ],
+    "garda": [
+     10.708,
+     45.575
+    ],
+    "lazise": [
+     10.733,
+     45.505
+    ],
+    "peschiera": [
+     10.691,
+     45.439
+    ],
+    "verona": [
+     10.992,
+     45.438
+    ]
+   }
+  }
+ }
+}

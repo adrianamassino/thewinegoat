@@ -1,0 +1,100 @@
+{
+ "id": "vinosanto",
+ "lang": "it",
+ "topic": "vinosanto",
+ "labels": {
+  "a1": "Vino Santo Trentino",
+  "a2": "il dolce delle uve appassite",
+  "grape": "Nosiola: almeno l’85%",
+  "zone": "a nord del lago di Garda",
+  "arele": "graticci: le arele",
+  "feb": "pigiatura dal 1° febbraio",
+  "yield": "massimo 30 litri ogni 100 kg d’uva",
+  "alcohol": "almeno 16 gradi in tutto",
+  "release": "in vendita dal terzo anno",
+  "end1": "Un vino dolce",
+  "end2": "che sa aspettare"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In Trentino c’è un vino dolce fatto con uve lasciate appassire per mesi: il Vino Santo.",
+   "t": 0.35,
+   "d": 4.983
+  },
+  {
+   "i": 1,
+   "scene": "grape",
+   "text": "Si fa con almeno l’85% di Nosiola, un’uva bianca.",
+   "t": 5.753,
+   "d": 4.442
+  },
+  {
+   "i": 2,
+   "scene": "zone",
+   "text": "Le vigne sono a nord del lago di Garda, tra Arco, Riva, Dro e Vezzano.",
+   "t": 10.615,
+   "d": 4.848
+  },
+  {
+   "i": 3,
+   "scene": "arele",
+   "text": "Dopo la vendemmia, le uve appassiscono su graticci chiamati arele.",
+   "t": 15.883,
+   "d": 3.969
+  },
+  {
+   "i": 4,
+   "scene": "feb",
+   "text": "E non si possono pigiare prima del primo febbraio.",
+   "t": 20.272,
+   "d": 2.614
+  },
+  {
+   "i": 5,
+   "scene": "yield",
+   "text": "Da cento chili d’uva si ottengono al massimo trenta litri di vino.",
+   "t": 23.305,
+   "d": 3.397
+  },
+  {
+   "i": 6,
+   "scene": "alcohol",
+   "text": "Deve avere almeno 16 gradi in tutto, tra alcol e zucchero.",
+   "t": 27.123,
+   "d": 3.613
+  },
+  {
+   "i": 7,
+   "scene": "release",
+   "text": "E si può vendere solo dal terzo anno dopo la vendemmia.",
+   "t": 31.156,
+   "d": 2.959
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Un vino dolce che sa aspettare.",
+   "t": 34.535,
+   "d": 1.851
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 37.086,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 38.888,
+   "d": 5.154
+  }
+ ],
+ "dur": 47.24,
+ "voiceEnd": 44.04
+}

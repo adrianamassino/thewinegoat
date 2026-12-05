@@ -1,0 +1,100 @@
+{
+ "id": "malanotte",
+ "lang": "it",
+ "topic": "malanotte",
+ "labels": {
+  "a1": "Piave Malanotte",
+  "a2": "il Raboso che appassisce",
+  "docg": "DOCG dal 2010",
+  "grape": "Raboso Piave: almeno il 70%",
+  "traits": "acidità molto alta · tannini decisi",
+  "dried": "15–30% delle uve appassite",
+  "ageing": "36 mesi: 12 in botte, 4 in bottiglia",
+  "zone": "lungo il Piave · Treviso e Venezia",
+  "name": "Borgo Malanotte · Tezze di Piave",
+  "end1": "Un rosso deciso",
+  "end2": "dalle rive del Piave"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Nel Veneto c’è un rosso fatto con un’uva dall’acidità altissima, il Raboso: è il Piave Malanotte.",
+   "t": 0.35,
+   "d": 6.034
+  },
+  {
+   "i": 1,
+   "scene": "docg",
+   "text": "È DOCG dalla fine del 2010.",
+   "t": 6.804,
+   "d": 2.609
+  },
+  {
+   "i": 2,
+   "scene": "grape",
+   "text": "Almeno il 70% è Raboso Piave; il resto può essere Raboso Veronese.",
+   "t": 9.833,
+   "d": 4.909
+  },
+  {
+   "i": 3,
+   "scene": "traits",
+   "text": "È un’uva con un’acidità molto alta e tannini decisi.",
+   "t": 15.162,
+   "d": 3.105
+  },
+  {
+   "i": 4,
+   "scene": "dried",
+   "text": "Tra il 15 e il 30% delle uve deve appassire sui graticci, prima della pigiatura.",
+   "t": 18.688,
+   "d": 5.114
+  },
+  {
+   "i": 5,
+   "scene": "ageing",
+   "text": "Il vino matura almeno 36 mesi, di cui 12 in botte e 4 in bottiglia.",
+   "t": 24.221,
+   "d": 4.683
+  },
+  {
+   "i": 6,
+   "scene": "zone",
+   "text": "Si fa lungo il fiume Piave, nelle province di Treviso e Venezia.",
+   "t": 29.324,
+   "d": 3.651
+  },
+  {
+   "i": 7,
+   "scene": "name",
+   "text": "Il nome viene da Borgo Malanotte, a Tezze di Piave, legato alla famiglia Malanotti.",
+   "t": 33.395,
+   "d": 5.118
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Un rosso deciso, dalle rive del Piave.",
+   "t": 38.933,
+   "d": 2.575
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 42.208,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 44.009,
+   "d": 5.154
+  }
+ ],
+ "dur": 52.36,
+ "voiceEnd": 49.16
+}
