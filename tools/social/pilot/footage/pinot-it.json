@@ -1,0 +1,30 @@
+{
+ "name": "pinot-it",
+ "dur": 70.61,
+ "shots": [
+  {
+   "src": "pixabay",
+   "id": 179074,
+   "fx": 0.3,
+   "fy": 0.5,
+   "in": 1.0,
+   "note": "dark compact bunches on the vine (4K)",
+   "at": 0,
+   "end": 6.63
+  },
+  {
+   "src": "pixabay",
+   "id": 126678,
+   "fx": 0.5,
+   "fy": 0.5,
+   "in": 2.0,
+   "note": "a vineyard seen from above, summer (4K, drone)",
+   "at": 53.64,
+   "end": 58.04
+  }
+ ],
+ "proxies": [
+  1.5,
+  55.14
+ ]
+}
