@@ -1,0 +1,14 @@
+{
+ "note": "Verdicchio: IPA and hyphen tests for Soave",
+ "clips": [
+  {
+   "voice": "it-IT-IsabellaMultilingualNeural",
+   "text": "Il Verdicchio delle Marche e il Trebbiano di <phoneme alphabet=\"ipa\" ph=\"soˈaːve\">Soave</phoneme> hanno nomi diversi, ma sono la stessa uva.",
+   "ssml": "Il Verdicchio delle Marche e il Trebbiano di <phoneme alphabet=\"ipa\" ph=\"soˈaːve\">Soave</phoneme> hanno nomi diversi, ma sono la stessa uva."
+  },
+  {
+   "voice": "it-IT-IsabellaMultilingualNeural",
+   "text": "Il Verdicchio delle Marche e il Trebbiano di So-àve hanno nomi diversi, ma sono la stessa uva."
+  }
+ ]
+}
