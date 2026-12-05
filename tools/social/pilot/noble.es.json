@@ -1,0 +1,142 @@
+{
+ "topic": "noble",
+ "lang": "es",
+ "voice": "es-ES-XimenaMultilingualNeural",
+ "id": "muffa-nobile",
+ "labels": {
+  "q1": "¿Uvas podridas?",
+  "q2": "Valen oro",
+  "fungus": "Botrytis cinerea",
+  "noble": "podredumbre noble",
+  "morning": "mañana",
+  "afternoon": "tarde",
+  "mist": "niebla",
+  "sunwind": "sol y viento",
+  "skin": "piel porosa",
+  "water": "agua",
+  "sugar": "azúcares",
+  "acid": "acidez",
+  "aromas": "aromas nuevos",
+  "grey": "podredumbre gris",
+  "rain": "demasiada lluvia",
+  "ruined": "cosecha arruinada",
+  "sauternes": "Sauternes",
+  "bordeaux": "Burdeos",
+  "ciron": "Ciron",
+  "garonne": "Garona",
+  "colder": "más frío",
+  "passes": "varias pasadas",
+  "oneByOne": "uva por uva",
+  "tokaj": "Tokaj",
+  "hungary": "Hungría",
+  "kg": "menos de 10 kg al día",
+  "apricot": "albaricoque",
+  "honey": "miel",
+  "citrus": "cítricos",
+  "sweetFresh": "dulce pero fresco",
+  "years": "más de 100 años",
+  "end1": "Un hongo, la niebla",
+  "end2": "y mucha paciencia",
+  "comment": "Envíaselo a ese amigo"
+ },
+ "anchors": {
+  "fungus:botrytis": "Botrytis",
+  "fungus:nobile": "noble",
+  "climate:nebbie": "nieblas",
+  "climate:sole": "sol",
+  "berry:porosa": "porosa",
+  "berry:evapora": "evapora",
+  "berry:appassisce": "arruga",
+  "berry:zuccheri": "azúcares",
+  "berry:acidità": "acidez",
+  "berry:profumi": "aromas",
+  "grey:pioggia": "lluvia",
+  "grey:grigia": "gris",
+  "grey:rovina": "arruina",
+  "map:sauternes": "Sauternes",
+  "map:bordeaux": "Burdeos",
+  "map:ciron": "Ciron",
+  "map:garonna": "Garona",
+  "harvest:passaggi": "pasadas",
+  "harvest:uno": "una",
+  "tokaj:tokaj": "Tokaj",
+  "tokaj:ungheria": "Hungría",
+  "tokaj:dieci": "diez",
+  "taste:albicocca": "albaricoque",
+  "taste:miele": "miel",
+  "taste:agrumi": "cítricos",
+  "taste:fresco": "fresco",
+  "age:centanni": "cien",
+  "pay:fungo": "hongo",
+  "pay:pazienza": "paciencia"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Estas uvas parecen podridas."
+  },
+  {
+   "scene": "hook",
+   "text": "Y sin embargo, de ellas nacen algunos de los vinos dulces más famosos del mundo."
+  },
+  {
+   "scene": "fungus",
+   "text": "Gracias a un hongo, la Botrytis cinerea: cuando trabaja bien, la llaman podredumbre noble."
+  },
+  {
+   "scene": "climate",
+   "text": "Necesita nieblas por la mañana y tardes de sol y viento."
+  },
+  {
+   "scene": "berry",
+   "text": "El hongo vuelve porosa la piel: el agua se evapora y la uva se arruga."
+  },
+  {
+   "scene": "berry",
+   "text": "Los azúcares y la acidez se concentran, y nacen aromas nuevos."
+  },
+  {
+   "scene": "grey",
+   "text": "Pero con demasiada lluvia, el mismo hongo se vuelve podredumbre gris, y arruina la cosecha."
+  },
+  {
+   "scene": "map",
+   "text": "En Sauternes, cerca de Burdeos, las nieblas nacen donde el Ciron, más frío, se une al Garona.",
+   "say": "En <lang xml:lang=\"fr-FR\">Sauternes</lang>, cerca de Burdeos, las nieblas nacen donde el <lang xml:lang=\"fr-FR\">Ciron</lang>, más frío, se une al Garona."
+  },
+  {
+   "scene": "harvest",
+   "text": "Se vendimia en varias pasadas, eligiendo las uvas una a una."
+  },
+  {
+   "scene": "tokaj",
+   "text": "En Tokaj, en Hungría, un buen vendimiador recoge menos de diez kilos al día.",
+   "say": "En <lang xml:lang=\"hu-HU\">Tokaj</lang>, en Hungría, un buen vendimiador recoge menos de diez kilos al día."
+  },
+  {
+   "scene": "taste",
+   "text": "En la copa: albaricoque, miel y cítricos. Dulce, pero fresco gracias a la acidez."
+  },
+  {
+   "scene": "age",
+   "text": "Y los mejores pueden envejecer más de cien años."
+  },
+  {
+   "scene": "pay",
+   "text": "Un hongo, la niebla y mucha paciencia: por eso son tan valiosos."
+  },
+  {
+   "scene": "ask",
+   "text": "¿Lo sabías?"
+  },
+  {
+   "scene": "ask",
+   "text": "Envíaselo al amigo que tiraría estas uvas."
+  },
+  {
+   "scene": "end",
+   "text": "En The Wine Goat entrenas para el examen WSET, o descubres el vino jugando.",
+   "say": "En The Wine Goat entrenas para el examen <sub alias=\"dábliu es i ti\">WSET</sub>, o descubres el vino jugando."
+  }
+ ]
+}

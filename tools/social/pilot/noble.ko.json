@@ -1,0 +1,141 @@
+{
+ "topic": "noble",
+ "lang": "ko",
+ "voice": "ko-KR-SunHiNeural",
+ "rate": "+12%",
+ "id": "muffa-nobile",
+ "labels": {
+  "q1": "썩은 포도?",
+  "q2": "금값입니다",
+  "fungus": "보트리티스 시네레아",
+  "noble": "귀부",
+  "morning": "아침",
+  "afternoon": "오후",
+  "mist": "안개",
+  "sunwind": "햇살과 바람",
+  "skin": "구멍 난 껍질",
+  "water": "수분",
+  "sugar": "당분",
+  "acid": "산도",
+  "aromas": "새로운 향",
+  "grey": "잿빛곰팡이병",
+  "rain": "너무 많은 비",
+  "ruined": "수확을 망침",
+  "sauternes": "소테른",
+  "bordeaux": "보르도",
+  "ciron": "시롱강",
+  "garonne": "가론강",
+  "colder": "더 차가운",
+  "passes": "여러 번 수확",
+  "oneByOne": "한 알씩",
+  "tokaj": "토카이",
+  "hungary": "헝가리",
+  "kg": "하루 10kg 미만",
+  "apricot": "살구",
+  "honey": "꿀",
+  "citrus": "시트러스",
+  "sweetFresh": "달콤하지만 상쾌",
+  "years": "100년 이상",
+  "end1": "곰팡이와 안개,",
+  "end2": "그리고 많은 인내",
+  "comment": "그 친구에게 보내기"
+ },
+ "anchors": {
+  "fungus:botrytis": "보트리티스",
+  "fungus:nobile": "'귀부'라고",
+  "climate:nebbie": "안개,",
+  "climate:sole": "햇살과",
+  "berry:porosa": "구멍을",
+  "berry:evapora": "증발하고",
+  "berry:appassisce": "쪼그라들어요.",
+  "berry:zuccheri": "당분과",
+  "berry:acidità": "산도가",
+  "berry:profumi": "향이",
+  "grey:pioggia": "비가",
+  "grey:grigia": "잿빛곰팡이병이",
+  "grey:rovina": "망쳐요.",
+  "map:bordeaux": "보르도",
+  "map:sauternes": "소테른에서는",
+  "map:ciron": "시롱강이",
+  "map:garonna": "가론강과",
+  "harvest:passaggi": "여러",
+  "harvest:uno": "하나하나",
+  "tokaj:ungheria": "헝가리",
+  "tokaj:tokaj": "토카이에서는",
+  "tokaj:dieci": "10킬로그램도",
+  "taste:albicocca": "살구,",
+  "taste:miele": "꿀,",
+  "taste:agrumi": "시트러스.",
+  "taste:fresco": "상쾌해요.",
+  "age:centanni": "100년",
+  "pay:fungo": "곰팡이와",
+  "pay:pazienza": "인내."
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "이 포도, 썩은 것처럼 보이죠."
+  },
+  {
+   "scene": "hook",
+   "text": "그런데 바로 이 포도로 세계에서 손꼽히는 스위트 와인이 만들어져요."
+  },
+  {
+   "scene": "fungus",
+   "text": "주인공은 곰팡이, 보트리티스 시네레아. 제대로 작용하면 '귀부'라고 불러요."
+  },
+  {
+   "scene": "climate",
+   "text": "아침엔 안개, 오후엔 햇살과 바람이 필요해요."
+  },
+  {
+   "scene": "berry",
+   "text": "곰팡이가 껍질에 구멍을 내면 수분이 증발하고 포도알이 쪼그라들어요."
+  },
+  {
+   "scene": "berry",
+   "text": "당분과 산도가 농축되고 새로운 향이 생겨나요."
+  },
+  {
+   "scene": "grey",
+   "text": "하지만 비가 너무 많으면 같은 곰팡이가 잿빛곰팡이병이 되어 수확을 망쳐요."
+  },
+  {
+   "scene": "map",
+   "text": "보르도 근처 소테른에서는 차가운 시롱강이 가론강과 만나는 곳에서 안개가 피어나요."
+  },
+  {
+   "scene": "harvest",
+   "text": "수확은 여러 번에 나눠, 포도알을 하나하나 골라요."
+  },
+  {
+   "scene": "tokaj",
+   "text": "헝가리 토카이에서는 숙련된 수확꾼도 하루 10킬로그램도 못 따요."
+  },
+  {
+   "scene": "taste",
+   "text": "잔 속에는 살구, 꿀, 시트러스. 달콤하지만 산미 덕분에 상쾌해요."
+  },
+  {
+   "scene": "age",
+   "text": "최고의 와인은 100년 넘게 숙성되기도 해요."
+  },
+  {
+   "scene": "pay",
+   "text": "곰팡이와 안개, 그리고 많은 인내. 그래서 이렇게 귀하답니다."
+  },
+  {
+   "scene": "ask",
+   "text": "알고 계셨나요?"
+  },
+  {
+   "scene": "ask",
+   "text": "이 포도를 버릴 것 같은 친구에게 보내 주세요."
+  },
+  {
+   "scene": "end",
+   "text": "The Wine Goat에서 WSET 시험을 준비하거나, 게임으로 와인을 알아가세요.",
+   "say": "<sub alias=\"더 와인 고트\">The Wine Goat</sub>에서 <sub alias=\"더블유 에스 이 티\">WSET</sub> 시험을 준비하거나, 게임으로 와인을 알아가세요."
+  }
+ ]
+}

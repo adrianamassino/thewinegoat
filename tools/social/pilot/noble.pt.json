@@ -1,0 +1,143 @@
+{
+ "topic": "noble",
+ "lang": "pt",
+ "voice": "pt-PT-RaquelNeural",
+ "rate": "+3%",
+ "id": "muffa-nobile",
+ "labels": {
+  "q1": "Uvas podres?",
+  "q2": "Valem ouro",
+  "fungus": "Botrytis cinerea",
+  "noble": "podridão nobre",
+  "morning": "manhã",
+  "afternoon": "tarde",
+  "mist": "nevoeiro",
+  "sunwind": "sol e vento",
+  "skin": "película porosa",
+  "water": "água",
+  "sugar": "açúcares",
+  "acid": "acidez",
+  "aromas": "aromas novos",
+  "grey": "podridão cinzenta",
+  "rain": "demasiada chuva",
+  "ruined": "vindima estragada",
+  "sauternes": "Sauternes",
+  "bordeaux": "Bordéus",
+  "ciron": "Ciron",
+  "garonne": "Garona",
+  "colder": "mais frio",
+  "passes": "várias passagens",
+  "oneByOne": "bago a bago",
+  "tokaj": "Tokaj",
+  "hungary": "Hungria",
+  "kg": "menos de 10 kg por dia",
+  "apricot": "alperce",
+  "honey": "mel",
+  "citrus": "citrinos",
+  "sweetFresh": "doce, mas fresco",
+  "years": "mais de 100 anos",
+  "end1": "Um fungo, o nevoeiro",
+  "end2": "e muita paciência",
+  "comment": "Envie a esse amigo"
+ },
+ "anchors": {
+  "fungus:botrytis": "Botrytis",
+  "fungus:nobile": "nobre",
+  "climate:nebbie": "nevoeiros",
+  "climate:sole": "sol",
+  "berry:porosa": "porosa",
+  "berry:evapora": "evapora-se",
+  "berry:appassisce": "murcha",
+  "berry:zuccheri": "açúcares",
+  "berry:acidità": "acidez",
+  "berry:profumi": "aromas",
+  "grey:pioggia": "chuva",
+  "grey:grigia": "cinzenta",
+  "grey:rovina": "estraga",
+  "map:sauternes": "Sauternes",
+  "map:bordeaux": "Bordéus",
+  "map:ciron": "Ciron",
+  "map:garonna": "Garona",
+  "harvest:passaggi": "passagens",
+  "harvest:uno": "um",
+  "tokaj:tokaj": "Tokaj",
+  "tokaj:ungheria": "Hungria",
+  "tokaj:dieci": "dez",
+  "taste:albicocca": "alperce",
+  "taste:miele": "mel",
+  "taste:agrumi": "citrinos",
+  "taste:fresco": "fresco",
+  "age:centanni": "cem",
+  "pay:fungo": "fungo",
+  "pay:pazienza": "paciência"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Estas uvas parecem podres."
+  },
+  {
+   "scene": "hook",
+   "text": "E, no entanto, delas nascem alguns dos vinhos doces mais famosos do mundo."
+  },
+  {
+   "scene": "fungus",
+   "text": "Graças a um fungo, a Botrytis cinerea: quando trabalha bem, chama-se podridão nobre."
+  },
+  {
+   "scene": "climate",
+   "text": "Precisa de nevoeiros de manhã e tardes de sol e vento."
+  },
+  {
+   "scene": "berry",
+   "text": "O fungo torna a película porosa: a água evapora-se e o bago murcha."
+  },
+  {
+   "scene": "berry",
+   "text": "Os açúcares e a acidez concentram-se, e nascem aromas novos."
+  },
+  {
+   "scene": "grey",
+   "text": "Mas com demasiada chuva, o mesmo fungo torna-se podridão cinzenta, e estraga a vindima."
+  },
+  {
+   "scene": "map",
+   "text": "Em Sauternes, perto de Bordéus, os nevoeiros nascem onde o Ciron, mais frio, encontra o Garona.",
+   "say": "Em <sub alias=\"Sotérne\">Sauternes</sub>, perto de Bordéus, os nevoeiros nascem onde o <sub alias=\"Sirrôn\">Ciron</sub>, mais frio, encontra o Garona."
+  },
+  {
+   "scene": "harvest",
+   "text": "Vindima-se em várias passagens, escolhendo os bagos um a um."
+  },
+  {
+   "scene": "tokaj",
+   "text": "Em Tokaj, na Hungria, um bom vindimador apanha menos de dez quilos por dia.",
+   "say": "Em <sub alias=\"Tócai\">Tokaj</sub>, na Hungria, um bom vindimador apanha menos de dez quilos por dia."
+  },
+  {
+   "scene": "taste",
+   "text": "No copo: alperce, mel e citrinos. Doce, mas fresco graças à acidez."
+  },
+  {
+   "scene": "age",
+   "text": "E os melhores podem envelhecer mais de cem anos."
+  },
+  {
+   "scene": "pay",
+   "text": "Um fungo, o nevoeiro e muita paciência: é por isso que são tão preciosos."
+  },
+  {
+   "scene": "ask",
+   "text": "Sabia?"
+  },
+  {
+   "scene": "ask",
+   "text": "Envie ao amigo que deitaria estas uvas fora."
+  },
+  {
+   "scene": "end",
+   "text": "No The Wine Goat treina para o exame WSET, ou descobre o vinho a jogar.",
+   "say": "No <sub alias=\"dâ uáin gout\">The Wine Goat</sub> treina para o exame <sub alias=\"dâbliu ésse i tê\">WSET</sub>, ou descobre o vinho a jogar."
+  }
+ ]
+}

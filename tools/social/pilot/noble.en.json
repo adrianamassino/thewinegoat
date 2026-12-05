@@ -1,0 +1,141 @@
+{
+ "topic": "noble",
+ "lang": "en",
+ "voice": "bf_emma",
+ "id": "muffa-nobile",
+ "labels": {
+  "q1": "Rotten grapes?",
+  "q2": "Worth gold",
+  "fungus": "Botrytis cinerea",
+  "noble": "noble rot",
+  "morning": "morning",
+  "afternoon": "afternoon",
+  "mist": "mist",
+  "sunwind": "sun and wind",
+  "skin": "porous skin",
+  "water": "water",
+  "sugar": "sugars",
+  "acid": "acidity",
+  "aromas": "new aromas",
+  "grey": "grey rot",
+  "rain": "too much rain",
+  "ruined": "harvest ruined",
+  "sauternes": "Sauternes",
+  "bordeaux": "Bordeaux",
+  "ciron": "Ciron",
+  "garonne": "Garonne",
+  "colder": "colder",
+  "passes": "several passes",
+  "oneByOne": "berry by berry",
+  "tokaj": "Tokaj",
+  "hungary": "Hungary",
+  "kg": "under 10 kg a day",
+  "apricot": "apricot",
+  "honey": "honey",
+  "citrus": "citrus",
+  "sweetFresh": "sweet but fresh",
+  "years": "100+ years",
+  "end1": "A fungus, the mist",
+  "end2": "and lots of patience",
+  "comment": "Send it to that friend"
+ },
+ "anchors": {
+  "fungus:botrytis": "Botrytis",
+  "fungus:nobile": "noble",
+  "climate:nebbie": "mists",
+  "climate:sole": "sun",
+  "berry:porosa": "porous",
+  "berry:evapora": "evaporates",
+  "berry:appassisce": "shrivels",
+  "berry:zuccheri": "Sugars",
+  "berry:acidità": "acidity",
+  "berry:profumi": "aromas",
+  "grey:pioggia": "rain",
+  "grey:grigia": "grey",
+  "grey:rovina": "ruins",
+  "map:sauternes": "Sauternes",
+  "map:bordeaux": "Bordeaux",
+  "map:ciron": "Ciron",
+  "map:garonna": "Garonne",
+  "harvest:passaggi": "passes",
+  "harvest:uno": "one",
+  "tokaj:tokaj": "Tokaj",
+  "tokaj:ungheria": "Hungary",
+  "tokaj:dieci": "ten",
+  "taste:albicocca": "apricot",
+  "taste:miele": "honey",
+  "taste:agrumi": "citrus",
+  "taste:fresco": "fresh",
+  "age:centanni": "hundred",
+  "pay:fungo": "fungus",
+  "pay:pazienza": "patience"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "These grapes look rotten."
+  },
+  {
+   "scene": "hook",
+   "text": "Yet they make some of the most famous sweet wines in the world."
+  },
+  {
+   "scene": "fungus",
+   "text": "Thanks to a fungus, Botrytis cinerea: when it works well, it’s called noble rot."
+  },
+  {
+   "scene": "climate",
+   "text": "It needs morning mists and afternoons of sun and wind."
+  },
+  {
+   "scene": "berry",
+   "text": "The fungus makes the skin porous: the water evaporates and the berry shrivels."
+  },
+  {
+   "scene": "berry",
+   "text": "Sugars and acidity concentrate, and new aromas appear."
+  },
+  {
+   "scene": "grey",
+   "text": "But with too much rain, the same fungus becomes grey rot, and ruins the harvest."
+  },
+  {
+   "scene": "map",
+   "text": "In Sauternes, near Bordeaux, the mists rise where the colder Ciron meets the Garonne.",
+   "say": "In Sohtairn, near Bordeaux, the mists rise where the colder Seeron meets the Garon."
+  },
+  {
+   "scene": "harvest",
+   "text": "It’s harvested in several passes, picking the berries one by one."
+  },
+  {
+   "scene": "tokaj",
+   "text": "In Tokaj, in Hungary, a good picker gathers less than ten kilos a day.",
+   "say": "In Tokay, in Hungary, a good picker gathers less than ten kilos a day."
+  },
+  {
+   "scene": "taste",
+   "text": "In the glass: apricot, honey and citrus. Sweet, but fresh thanks to its acidity."
+  },
+  {
+   "scene": "age",
+   "text": "And the best can age for over a hundred years."
+  },
+  {
+   "scene": "pay",
+   "text": "A fungus, the mist and lots of patience: that’s why they’re so precious."
+  },
+  {
+   "scene": "ask",
+   "text": "Did you know?"
+  },
+  {
+   "scene": "ask",
+   "text": "Send this to the friend who would throw these grapes away."
+  },
+  {
+   "scene": "end",
+   "text": "On The Wine Goat you can train for your WSET exam, or simply learn about wine by playing."
+  }
+ ]
+}

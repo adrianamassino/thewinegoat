@@ -1,0 +1,141 @@
+{
+ "topic": "noble",
+ "lang": "pl",
+ "voice": "pl-PL-ZofiaNeural",
+ "id": "muffa-nobile",
+ "labels": {
+  "q1": "Zgniłe winogrona?",
+  "q2": "Są warte złota",
+  "fungus": "Botrytis cinerea",
+  "noble": "szlachetna pleśń",
+  "morning": "rano",
+  "afternoon": "popołudnie",
+  "mist": "mgła",
+  "sunwind": "słońce i wiatr",
+  "skin": "porowata skórka",
+  "water": "woda",
+  "sugar": "cukry",
+  "acid": "kwasowość",
+  "aromas": "nowe aromaty",
+  "grey": "szara pleśń",
+  "rain": "za dużo deszczu",
+  "ruined": "zniszczone zbiory",
+  "sauternes": "Sauternes",
+  "bordeaux": "Bordeaux",
+  "ciron": "Ciron",
+  "garonne": "Garonna",
+  "colder": "chłodniejszy",
+  "passes": "kilka przejść",
+  "oneByOne": "owoc po owocu",
+  "tokaj": "Tokaj",
+  "hungary": "Węgry",
+  "kg": "poniżej 10 kg dziennie",
+  "apricot": "morela",
+  "honey": "miód",
+  "citrus": "cytrusy",
+  "sweetFresh": "słodkie, ale świeże",
+  "years": "ponad 100 lat",
+  "end1": "Grzyb, mgła",
+  "end2": "i mnóstwo cierpliwości",
+  "comment": "Wyślij to temu znajomemu"
+ },
+ "anchors": {
+  "fungus:botrytis": "Botrytis",
+  "fungus:nobile": "szlachetną",
+  "climate:nebbie": "mgieł",
+  "climate:sole": "słońca",
+  "berry:porosa": "porowata",
+  "berry:evapora": "odparowuje",
+  "berry:appassisce": "więdnie",
+  "berry:zuccheri": "Cukry",
+  "berry:acidità": "kwasowość",
+  "berry:profumi": "aromaty",
+  "grey:pioggia": "deszczu",
+  "grey:grigia": "szarą",
+  "grey:rovina": "niszczy",
+  "map:sauternes": "Sauternes",
+  "map:bordeaux": "Bordeaux",
+  "map:ciron": "Ciron",
+  "map:garonna": "Garonny",
+  "harvest:passaggi": "przejściach",
+  "harvest:uno": "jeden",
+  "tokaj:tokaj": "Tokaju",
+  "tokaj:ungheria": "Węgrzech",
+  "tokaj:dieci": "dziesięciu",
+  "taste:albicocca": "morela",
+  "taste:miele": "miód",
+  "taste:agrumi": "cytrusy",
+  "taste:fresco": "świeże",
+  "age:centanni": "sto",
+  "pay:fungo": "Grzyb",
+  "pay:pazienza": "cierpliwości"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Te winogrona wyglądają na zgniłe."
+  },
+  {
+   "scene": "hook",
+   "text": "A jednak powstają z nich jedne z najsłynniejszych słodkich win świata."
+  },
+  {
+   "scene": "fungus",
+   "text": "Dzięki grzybowi Botrytis cinerea: kiedy działa dobrze, nazywa się go szlachetną pleśnią."
+  },
+  {
+   "scene": "climate",
+   "text": "Potrzebuje porannych mgieł i popołudni pełnych słońca i wiatru."
+  },
+  {
+   "scene": "berry",
+   "text": "Grzyb sprawia, że skórka staje się porowata: woda odparowuje, a owoc więdnie."
+  },
+  {
+   "scene": "berry",
+   "text": "Cukry i kwasowość się koncentrują, pojawiają się też nowe aromaty."
+  },
+  {
+   "scene": "grey",
+   "text": "Ale przy nadmiarze deszczu ten sam grzyb staje się szarą pleśnią i niszczy zbiory."
+  },
+  {
+   "scene": "map",
+   "text": "W Sauternes, niedaleko Bordeaux, mgły powstają tam, gdzie chłodniejszy Ciron wpada do Garonny.",
+   "say": "W <sub alias=\"Sotern\">Sauternes</sub>, niedaleko <sub alias=\"Bordo\">Bordeaux</sub>, mgły powstają tam, gdzie chłodniejszy <sub alias=\"Siron\">Ciron</sub> wpada do Garonny."
+  },
+  {
+   "scene": "harvest",
+   "text": "Zbiera się w kilku przejściach, wybierając owoce jeden po drugim."
+  },
+  {
+   "scene": "tokaj",
+   "text": "W Tokaju, na Węgrzech, dobry zbieracz nie nazbiera nawet dziesięciu kilo dziennie."
+  },
+  {
+   "scene": "taste",
+   "text": "W kieliszku: morela, miód i cytrusy. Słodkie, ale świeże dzięki kwasowości."
+  },
+  {
+   "scene": "age",
+   "text": "A najlepsze mogą dojrzewać ponad sto lat."
+  },
+  {
+   "scene": "pay",
+   "text": "Grzyb, mgła i mnóstwo cierpliwości: dlatego są tak cenne."
+  },
+  {
+   "scene": "ask",
+   "text": "Wiedzieliście?"
+  },
+  {
+   "scene": "ask",
+   "text": "Wyślij to znajomemu, który wyrzuciłby te winogrona."
+  },
+  {
+   "scene": "end",
+   "text": "W The Wine Goat przygotujesz się do egzaminu WSET albo poznasz wino przez zabawę.",
+   "say": "W <sub alias=\"de łajn gołt\">The Wine Goat</sub> przygotujesz się do egzaminu <sub alias=\"dablju es i ti\">WSET</sub> albo poznasz wino przez zabawę."
+  }
+ ]
+}

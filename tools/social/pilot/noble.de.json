@@ -1,0 +1,143 @@
+{
+ "topic": "noble",
+ "lang": "de",
+ "voice": "de-DE-SeraphinaMultilingualNeural",
+ "rate": "+14%",
+ "id": "muffa-nobile",
+ "labels": {
+  "q1": "Faule Trauben?",
+  "q2": "Sie sind Gold wert",
+  "fungus": "Botrytis cinerea",
+  "noble": "Edelfäule",
+  "morning": "Morgen",
+  "afternoon": "Nachmittag",
+  "mist": "Nebel",
+  "sunwind": "Sonne und Wind",
+  "skin": "poröse Schale",
+  "water": "Wasser",
+  "sugar": "Zucker",
+  "acid": "Säure",
+  "aromas": "neue Aromen",
+  "grey": "Graufäule",
+  "rain": "zu viel Regen",
+  "ruined": "Ernte verdorben",
+  "sauternes": "Sauternes",
+  "bordeaux": "Bordeaux",
+  "ciron": "Ciron",
+  "garonne": "Garonne",
+  "colder": "kühler",
+  "passes": "mehrere Durchgänge",
+  "oneByOne": "Beere für Beere",
+  "tokaj": "Tokaj",
+  "hungary": "Ungarn",
+  "kg": "unter 10 kg am Tag",
+  "apricot": "Aprikose",
+  "honey": "Honig",
+  "citrus": "Zitrus",
+  "sweetFresh": "süß, aber frisch",
+  "years": "über 100 Jahre",
+  "end1": "Ein Pilz, der Nebel",
+  "end2": "und viel Geduld",
+  "comment": "Schick das diesem Freund"
+ },
+ "anchors": {
+  "fungus:botrytis": "Botrytis",
+  "fungus:nobile": "Edelfäule",
+  "climate:nebbie": "Nebel",
+  "climate:sole": "Sonne",
+  "berry:porosa": "porös",
+  "berry:evapora": "verdunstet",
+  "berry:appassisce": "schrumpft",
+  "berry:zuccheri": "Zucker",
+  "berry:acidità": "Säure",
+  "berry:profumi": "Aromen",
+  "grey:pioggia": "Regen",
+  "grey:grigia": "Graufäule",
+  "grey:rovina": "ruiniert",
+  "map:sauternes": "Sauternes",
+  "map:bordeaux": "Bordeaux",
+  "map:ciron": "Ciron",
+  "map:garonna": "Garonne",
+  "harvest:passaggi": "Durchgängen",
+  "harvest:uno": "Beere",
+  "tokaj:tokaj": "Tokaj",
+  "tokaj:ungheria": "Ungarn",
+  "tokaj:dieci": "zehn",
+  "taste:albicocca": "Aprikose",
+  "taste:miele": "Honig",
+  "taste:agrumi": "Zitrusfrüchte",
+  "taste:fresco": "frisch",
+  "age:centanni": "hundert",
+  "pay:fungo": "Pilz",
+  "pay:pazienza": "Geduld"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Diese Trauben sehen verfault aus."
+  },
+  {
+   "scene": "hook",
+   "text": "Und doch entstehen aus ihnen einige der berühmtesten Süßweine der Welt."
+  },
+  {
+   "scene": "fungus",
+   "text": "Dank eines Pilzes, Botrytis cinerea: Wenn er gut arbeitet, spricht man von Edelfäule."
+  },
+  {
+   "scene": "climate",
+   "text": "Er braucht morgens Nebel und nachmittags Sonne und Wind."
+  },
+  {
+   "scene": "berry",
+   "text": "Der Pilz macht die Schale porös: Das Wasser verdunstet, und die Beere schrumpft."
+  },
+  {
+   "scene": "berry",
+   "text": "Zucker und Säure konzentrieren sich, und es entstehen neue Aromen."
+  },
+  {
+   "scene": "grey",
+   "text": "Doch bei zu viel Regen wird derselbe Pilz zu Graufäule und ruiniert die Ernte."
+  },
+  {
+   "scene": "map",
+   "text": "In Sauternes, bei Bordeaux, entstehen die Nebel dort, wo der kühlere Ciron auf die Garonne trifft.",
+   "say": "In <lang xml:lang=\"fr-FR\">Sauternes</lang>, bei <lang xml:lang=\"fr-FR\">Bordeaux</lang>, entstehen die Nebel dort, wo der kühlere <lang xml:lang=\"fr-FR\">Ciron</lang> auf die <lang xml:lang=\"fr-FR\">Garonne</lang> trifft."
+  },
+  {
+   "scene": "harvest",
+   "text": "Gelesen wird in mehreren Durchgängen, Beere für Beere."
+  },
+  {
+   "scene": "tokaj",
+   "text": "In Tokaj, in Ungarn, schafft ein guter Lesehelfer weniger als zehn Kilo am Tag.",
+   "say": "In <lang xml:lang=\"hu-HU\">Tokaj</lang>, in Ungarn, schafft ein guter Lesehelfer weniger als zehn Kilo am Tag."
+  },
+  {
+   "scene": "taste",
+   "text": "Im Glas: Aprikose, Honig und Zitrusfrüchte. Süß, aber frisch dank der Säure."
+  },
+  {
+   "scene": "age",
+   "text": "Und die besten können über hundert Jahre reifen."
+  },
+  {
+   "scene": "pay",
+   "text": "Ein Pilz, der Nebel und viel Geduld: Darum sind sie so kostbar."
+  },
+  {
+   "scene": "ask",
+   "text": "Hast du das gewusst?"
+  },
+  {
+   "scene": "ask",
+   "text": "Schick das dem Freund, der diese Trauben wegwerfen würde."
+  },
+  {
+   "scene": "end",
+   "text": "Bei The Wine Goat trainierst du für die WSET-Prüfung oder entdeckst Wein ganz spielerisch.",
+   "say": "Bei The Wine Goat trainierst du für die <sub alias=\"dabbelju es i ti\">WSET</sub>-Prüfung oder entdeckst Wein ganz spielerisch."
+  }
+ ]
+}

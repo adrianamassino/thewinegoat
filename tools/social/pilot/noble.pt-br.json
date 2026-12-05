@@ -1,0 +1,142 @@
+{
+ "topic": "noble",
+ "lang": "pt-br",
+ "voice": "pt-BR-ThalitaMultilingualNeural",
+ "id": "muffa-nobile",
+ "labels": {
+  "q1": "Uvas podres?",
+  "q2": "Valem ouro",
+  "fungus": "Botrytis cinerea",
+  "noble": "podridão nobre",
+  "morning": "manhã",
+  "afternoon": "tarde",
+  "mist": "neblina",
+  "sunwind": "sol e vento",
+  "skin": "casca porosa",
+  "water": "água",
+  "sugar": "açúcares",
+  "acid": "acidez",
+  "aromas": "aromas novos",
+  "grey": "podridão cinzenta",
+  "rain": "chuva demais",
+  "ruined": "colheita arruinada",
+  "sauternes": "Sauternes",
+  "bordeaux": "Bordeaux",
+  "ciron": "Ciron",
+  "garonne": "Garona",
+  "colder": "mais frio",
+  "passes": "várias passagens",
+  "oneByOne": "uva por uva",
+  "tokaj": "Tokaj",
+  "hungary": "Hungria",
+  "kg": "menos de 10 kg por dia",
+  "apricot": "damasco",
+  "honey": "mel",
+  "citrus": "cítricos",
+  "sweetFresh": "doce, mas fresco",
+  "years": "mais de 100 anos",
+  "end1": "Um fungo, a neblina",
+  "end2": "e muita paciência",
+  "comment": "Manda para aquele amigo"
+ },
+ "anchors": {
+  "fungus:botrytis": "Botrytis",
+  "fungus:nobile": "nobre",
+  "climate:nebbie": "neblina",
+  "climate:sole": "sol",
+  "berry:porosa": "porosa",
+  "berry:evapora": "evapora",
+  "berry:appassisce": "murcha",
+  "berry:zuccheri": "açúcares",
+  "berry:acidità": "acidez",
+  "berry:profumi": "aromas",
+  "grey:pioggia": "chuva",
+  "grey:grigia": "cinzenta",
+  "grey:rovina": "arruína",
+  "map:sauternes": "Sauternes",
+  "map:bordeaux": "Bordeaux",
+  "map:ciron": "Ciron",
+  "map:garonna": "Garona",
+  "harvest:passaggi": "passagens",
+  "harvest:uno": "uma",
+  "tokaj:tokaj": "Tokaj",
+  "tokaj:ungheria": "Hungria",
+  "tokaj:dieci": "dez",
+  "taste:albicocca": "damasco",
+  "taste:miele": "mel",
+  "taste:agrumi": "cítricos",
+  "taste:fresco": "fresco",
+  "age:centanni": "cem",
+  "pay:fungo": "fungo",
+  "pay:pazienza": "paciência"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Essas uvas parecem podres."
+  },
+  {
+   "scene": "hook",
+   "text": "Mas delas nascem alguns dos vinhos doces mais famosos do mundo."
+  },
+  {
+   "scene": "fungus",
+   "text": "Graças a um fungo, a Botrytis cinerea: quando trabalha bem, é chamada de podridão nobre."
+  },
+  {
+   "scene": "climate",
+   "text": "Ela precisa de neblina pela manhã e tardes de sol e vento."
+  },
+  {
+   "scene": "berry",
+   "text": "O fungo deixa a casca porosa: a água evapora e a uva murcha."
+  },
+  {
+   "scene": "berry",
+   "text": "Os açúcares e a acidez se concentram, e surgem aromas novos."
+  },
+  {
+   "scene": "grey",
+   "text": "Mas com chuva demais, o mesmo fungo vira podridão cinzenta, e arruína a colheita."
+  },
+  {
+   "scene": "map",
+   "text": "Em Sauternes, perto de Bordeaux, a neblina nasce onde o Ciron, mais frio, encontra o Garona.",
+   "say": "Em <lang xml:lang=\"fr-FR\">Sauternes</lang>, perto de <lang xml:lang=\"fr-FR\">Bordeaux</lang>, a neblina nasce onde o <lang xml:lang=\"fr-FR\">Ciron</lang>, mais frio, encontra o Garona."
+  },
+  {
+   "scene": "harvest",
+   "text": "A colheita é feita em várias passagens, escolhendo as uvas uma a uma."
+  },
+  {
+   "scene": "tokaj",
+   "text": "Em Tokaj, na Hungria, um bom catador colhe menos de dez quilos por dia.",
+   "say": "Em <lang xml:lang=\"hu-HU\">Tokaj</lang>, na Hungria, um bom catador colhe menos de dez quilos por dia."
+  },
+  {
+   "scene": "taste",
+   "text": "Na taça: damasco, mel e cítricos. Doce, mas fresco graças à acidez."
+  },
+  {
+   "scene": "age",
+   "text": "E os melhores podem envelhecer por mais de cem anos."
+  },
+  {
+   "scene": "pay",
+   "text": "Um fungo, a neblina e muita paciência: é por isso que são tão preciosos."
+  },
+  {
+   "scene": "ask",
+   "text": "Você sabia?"
+  },
+  {
+   "scene": "ask",
+   "text": "Manda para aquele amigo que jogaria essas uvas fora."
+  },
+  {
+   "scene": "end",
+   "text": "No The Wine Goat você treina para a prova do WSET, ou descobre o vinho brincando.",
+   "say": "No The Wine Goat você treina para a prova do <sub alias=\"dâbliu és i ti\">WSET</sub>, ou descobre o vinho brincando."
+  }
+ ]
+}

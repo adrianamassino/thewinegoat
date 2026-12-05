@@ -1,0 +1,141 @@
+{
+ "topic": "noble",
+ "lang": "fr",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "id": "muffa-nobile",
+ "labels": {
+  "q1": "Raisins pourris ?",
+  "q2": "Ils valent de l’or",
+  "fungus": "Botrytis cinerea",
+  "noble": "pourriture noble",
+  "morning": "matin",
+  "afternoon": "après-midi",
+  "mist": "brume",
+  "sunwind": "soleil et vent",
+  "skin": "peau poreuse",
+  "water": "eau",
+  "sugar": "sucres",
+  "acid": "acidité",
+  "aromas": "nouveaux arômes",
+  "grey": "pourriture grise",
+  "rain": "trop de pluie",
+  "ruined": "récolte perdue",
+  "sauternes": "Sauternes",
+  "bordeaux": "Bordeaux",
+  "ciron": "Ciron",
+  "garonne": "Garonne",
+  "colder": "plus froid",
+  "passes": "plusieurs tries",
+  "oneByOne": "grain par grain",
+  "tokaj": "Tokaj",
+  "hungary": "Hongrie",
+  "kg": "moins de 10 kg par jour",
+  "apricot": "abricot",
+  "honey": "miel",
+  "citrus": "agrumes",
+  "sweetFresh": "doux mais frais",
+  "years": "100 ans et plus",
+  "end1": "Un champignon, la brume",
+  "end2": "et beaucoup de patience",
+  "comment": "Envoyez-le à cet ami"
+ },
+ "anchors": {
+  "fungus:botrytis": "Botrytis",
+  "fungus:nobile": "noble",
+  "climate:nebbie": "brumes",
+  "climate:sole": "soleil",
+  "berry:porosa": "poreuse",
+  "berry:evapora": "s’évapore",
+  "berry:appassisce": "flétrit",
+  "berry:zuccheri": "sucres",
+  "berry:acidità": "l’acidité",
+  "berry:profumi": "arômes",
+  "grey:pioggia": "pluie",
+  "grey:grigia": "grise",
+  "grey:rovina": "ruine",
+  "map:sauternes": "Sauternes",
+  "map:bordeaux": "Bordeaux",
+  "map:ciron": "Ciron",
+  "map:garonna": "Garonne",
+  "harvest:passaggi": "tries",
+  "harvest:uno": "un",
+  "tokaj:tokaj": "Tokaj",
+  "tokaj:ungheria": "Hongrie",
+  "tokaj:dieci": "dix",
+  "taste:albicocca": "abricot",
+  "taste:miele": "miel",
+  "taste:agrumi": "agrumes",
+  "taste:fresco": "frais",
+  "age:centanni": "siècle",
+  "pay:fungo": "champignon",
+  "pay:pazienza": "patience"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Ces raisins ont l’air pourris."
+  },
+  {
+   "scene": "hook",
+   "text": "Pourtant, ils donnent certains des vins liquoreux les plus célèbres au monde."
+  },
+  {
+   "scene": "fungus",
+   "text": "Grâce à un champignon, le Botrytis cinerea : quand il travaille bien, on l’appelle pourriture noble."
+  },
+  {
+   "scene": "climate",
+   "text": "Il lui faut des brumes le matin et des après-midi de soleil et de vent."
+  },
+  {
+   "scene": "berry",
+   "text": "Le champignon rend la peau poreuse : l’eau s’évapore et le grain se flétrit."
+  },
+  {
+   "scene": "berry",
+   "text": "Les sucres et l’acidité se concentrent, et de nouveaux arômes apparaissent."
+  },
+  {
+   "scene": "grey",
+   "text": "Mais avec trop de pluie, le même champignon devient pourriture grise, et ruine la récolte."
+  },
+  {
+   "scene": "map",
+   "text": "À Sauternes, près de Bordeaux, les brumes naissent là où le Ciron, plus froid, rejoint la Garonne."
+  },
+  {
+   "scene": "harvest",
+   "text": "On vendange en plusieurs tries, en choisissant les grains un par un."
+  },
+  {
+   "scene": "tokaj",
+   "text": "À Tokaj, en Hongrie, un bon vendangeur en cueille moins de dix kilos par jour.",
+   "say": "À <lang xml:lang=\"hu-HU\">Tokaj</lang>, en Hongrie, un bon vendangeur en cueille moins de dix kilos par jour."
+  },
+  {
+   "scene": "taste",
+   "text": "Dans le verre : abricot, miel et agrumes. Doux, mais frais grâce à l’acidité."
+  },
+  {
+   "scene": "age",
+   "text": "Et les meilleurs peuvent vieillir plus d’un siècle."
+  },
+  {
+   "scene": "pay",
+   "text": "Un champignon, la brume et beaucoup de patience : voilà pourquoi ils sont si précieux."
+  },
+  {
+   "scene": "ask",
+   "text": "Le saviez-vous ?"
+  },
+  {
+   "scene": "ask",
+   "text": "Envoyez-le à l’ami qui jetterait ces raisins."
+  },
+  {
+   "scene": "end",
+   "text": "Sur The Wine Goat, vous vous entraînez pour l’examen WSET, ou vous découvrez le vin en jouant.",
+   "say": "Sur The Wine Goat, vous vous entraînez pour l’examen <sub alias=\"dabeulyou esse i ti\">WSET</sub>, ou vous découvrez le vin en jouant."
+  }
+ ]
+}
