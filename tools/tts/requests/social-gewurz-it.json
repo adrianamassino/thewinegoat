@@ -1,9 +1,10 @@
 {
- "note": "gewurz reel (it): voice-over",
+ "note": "Gewürztraminer reel (it): litchi said as lìci",
  "clips": [
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Un vino che profuma di rose e di litchi?"
+   "text": "Un vino che profuma di rose e di <sub alias=\"lìci\">litchi</sub>?",
+   "ssml": "Un vino che profuma di rose e di <sub alias=\"lìci\">litchi</sub>?"
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -25,11 +26,13 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Il profumo è inconfondibile: litchi, rosa e zenzero."
+   "text": "Il profumo è inconfondibile: <sub alias=\"lìci\">litchi</sub>, rosa e zenzero.",
+   "ssml": "Il profumo è inconfondibile: <sub alias=\"lìci\">litchi</sub>, rosa e zenzero."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Con il litchi condivide perfino una molecola: l’ossido di rosa."
+   "text": "Con il <sub alias=\"lìci\">litchi</sub> condivide perfino una molecola: l’ossido di rosa.",
+   "ssml": "Con il <sub alias=\"lìci\">litchi</sub> condivide perfino una molecola: l’ossido di rosa."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -45,7 +48,8 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Rose, litchi e spezie: un vino che riconosci al primo naso."
+   "text": "Rose, <sub alias=\"lìci\">litchi</sub> e spezie: un vino che riconosci al primo naso.",
+   "ssml": "Rose, <sub alias=\"lìci\">litchi</sub> e spezie: un vino che riconosci al primo naso."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",

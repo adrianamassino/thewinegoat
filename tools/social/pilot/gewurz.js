@@ -70,8 +70,8 @@ function shAlsace(t) { sea(false); if (!GM) return; const [fx, fy] = GM.eu.pt.fc
   const [M, cx, cy, s] = euMap(t, [[0, fx, fy - 20, 1.2], [T.als - .5, ax + 20, ay + 30, 3.6]], { land: ['FRA'], prov: [['FRA/Bas-Rhin', gk], ['FRA/Haute-Rhin', gk]] });
   tag(TX.alsace, 540, 430, pop(t, T.als - .2, .45), true, 56); flagFR(880, 430, 110, pop(t, S.alsace + .15, .45));
   const ck = pop(t, T.mor - .35, .45); if (ck > 0) { c.save(); c.translate(540, 1310); const z = Math.min(ck, 1.03); c.scale(z, z); c.shadowColor = 'rgba(40,25,5,.3)'; c.shadowBlur = 22; c.fillStyle = 'rgba(251,246,232,.97)'; rr(-330, -80, 660, 160, 30); c.fill(); c.restore();
-    cubes(330, 1318, .55 * Math.min(1, ck), 1); tag(TX.offdry, 600, 1310, ck, false, 40); } vignette(); }
-function shBody(t) { bgPaper(t, .1); rate(470, 560, 1, pop(t, S.body + .1, .45), TX.acid); rate(470, 700, 5, pop(t, T.cor - .3, .45), TX.body);
+    cubes(300, 1322, .8 * Math.min(1, ck), 1); tag(TX.offdry, 590, 1310, ck, false, 40); } vignette(); }
+function shBody(t) { bgPaper(t, .1); rate(560, 560, 1, pop(t, S.body + .1, .45), TX.acid); rate(560, 690, 5, pop(t, T.cor - .3, .45), TX.body);
   glass(330, 1110, .75 * Math.min(1, pop(t, S.body + .2, .45)), GOLDW[0], GOLDW[1], .8, t); oilDrop(760, 1080, 1.4, pop(t, T.ole - .5, .45)); tag(TX.oily, 760, 1290, pop(t, T.ole - .25, .45), true, 44); }
 function shFood(t) { bgPaper(t, .15); thaiBowl(540, 860, 1.25, pop(t, S.food + .1, .5), t); glass(880, 1180, .55 * Math.min(1, pop(t, T.spz - .2, .45)), GOLDW[0], GOLDW[1], .8, t);
   tag(TX.thai, 540, 1360, pop(t, T.tha - .3, .45), true, 48); }

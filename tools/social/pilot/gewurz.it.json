@@ -30,7 +30,8 @@
  "lines": [
   {
    "scene": "hook",
-   "text": "Un vino che profuma di rose e di litchi?"
+   "text": "Un vino che profuma di rose e di litchi?",
+   "say": "Un vino che profuma di rose e di <sub alias=\"lìci\">litchi</sub>?"
   },
   {
    "scene": "hook",
@@ -52,11 +53,13 @@
   },
   {
    "scene": "nose",
-   "text": "Il profumo è inconfondibile: litchi, rosa e zenzero."
+   "text": "Il profumo è inconfondibile: litchi, rosa e zenzero.",
+   "say": "Il profumo è inconfondibile: <sub alias=\"lìci\">litchi</sub>, rosa e zenzero."
   },
   {
    "scene": "rose",
-   "text": "Con il litchi condivide perfino una molecola: l’ossido di rosa."
+   "text": "Con il litchi condivide perfino una molecola: l’ossido di rosa.",
+   "say": "Con il <sub alias=\"lìci\">litchi</sub> condivide perfino una molecola: l’ossido di rosa."
   },
   {
    "scene": "alsace",
@@ -72,7 +75,8 @@
   },
   {
    "scene": "pay",
-   "text": "Rose, litchi e spezie: un vino che riconosci al primo naso."
+   "text": "Rose, litchi e spezie: un vino che riconosci al primo naso.",
+   "say": "Rose, <sub alias=\"lìci\">litchi</sub> e spezie: un vino che riconosci al primo naso."
   },
   {
    "scene": "ask",

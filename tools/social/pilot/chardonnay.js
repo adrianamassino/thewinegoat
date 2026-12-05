@@ -12,7 +12,7 @@ let CM = null; KIT.after = () => { CM = mapP(window.CHARDONNAYMAP); };
 const T = {
   h2: LNt('hook', 1),
   ch: wordT(LI('who'), 'chardonnay', .1), bou: wordT(LI('who'), 'borgogna', .35), pae: wordT(LI('who'), 'paese', .75),
-  pin: wordT(LI('dna'), 'pinot', .55), gou: wordT(LI('dna'), 'gouais', .95),
+  fig: wordT(LI('dna'), 'figlio', .3), pin: wordT(LI('dna'), 'pinot', .55), gou: wordT(LI('dna'), 'gouais', .95),
   mel: wordT(LI('climate'), 'mela', .2), lim: wordT(LI('climate'), 'limone', .4), pes: wordT(LI('climate'), 'pesca', .75), ana: wordT(LI('climate'), 'ananas', .95), cal: wordT(LI('climate'), 'caldo', .55),
   fos: wordT(LI('chablis'), 'fossili', .45), ost: wordT(LI('chablis'), 'ostriche', .55), tes: wordT(LI('chablis'), 'tesi', .85),
   bar: wordT(LI('oak'), 'barrique', .15), van: wordT(LI('oak'), 'vaniglia', .6), tos: wordT(LI('oak'), 'tostato', .95),
@@ -54,10 +54,10 @@ function shWho(t) { sea(false); if (!CM) return; const M = CM.fr, [fx, fy] = M.p
   const [vx, vy] = mapAt(M, 'village', s, cx, cy); pin(vx, vy, pop(t, T.pae - .3, .4)); tag(TX.village, vx, vy + 70, pop(t, T.pae - .2, .4), true, 38);
   tag(TX.bourg, 540, 560, pop(t, T.bou - .2, .45), true, 50); tag(TX.ch, 540, 430, pop(t, S.who + .1, .45), true, 58); flagFR(880, 430, 110, pop(t, S.who + .2, .45)); vignette(); }
 function shDna(t) { bgPaper(t, .1); helix(540, 470, .9, t); const sq = pop(t, S.dna + .2, .45);
-  [[270, 760, T.pin - .3], [810, 760, T.gou - .3], [540, 1180, T.gou + .25]].forEach(([x, y, at]) => slotQ(x, y, 118, sq * (1 - seg(t, at, at + .25))));
+  [[270, 760, T.pin - .3], [810, 760, T.gou - .3], [540, 1180, T.fig - .3]].forEach(([x, y, at]) => slotQ(x, y, 118, sq * (1 - seg(t, at, at + .25))));
   [[270, T.pin, GR.black, TX.pinot, 0], [810, T.gou, GR.white, TX.gouais, 1]].forEach(([x, at, cols, n, i]) => { const k = pop(t, at - .3, .45); if (k <= 0) return; c.save(); c.translate(x, 760); c.scale(Math.min(k, 1.05) * 1.12, Math.min(k, 1.05) * 1.12); grapes(0, 0, 1, cols, Math.sin(t * 1.2 + i) * .04, i * 4 + 2); c.restore(); tag(n, x, 950, k, true, 38);
     const lk = seg(t, at + .1, at + .7); if (lk > 0) { c.save(); c.strokeStyle = K.gold; c.lineWidth = 8; c.lineCap = 'round'; c.beginPath(); c.moveTo(x, 995); c.quadraticCurveTo(x, 1080, lerp(x, 540, lk), lerp(995, 1080, lk)); c.stroke(); c.restore(); } });
-  const ck = pop(t, T.gou + .25, .5); if (ck > 0) { c.save(); c.translate(540, 1180); c.scale(Math.min(ck, 1.05) * 1.1, Math.min(ck, 1.05) * 1.1); grapes(0, 0, 1, GR.gold, 0, 9); c.restore(); tag(TX.ch, 540, 1370, ck, true, 44); } }
+  const ck = pop(t, T.fig - .3, .5); if (ck > 0) { c.save(); c.translate(540, 1180); c.scale(Math.min(ck, 1.05) * 1.1, Math.min(ck, 1.05) * 1.1); grapes(0, 0, 1, GR.gold, 0, 9); c.restore(); tag(TX.ch, 540, 1370, ck, true, 44); } }
 function shClimate(t) { bgPaper(t, .1); const bk = pop(t, S.climate + .1, .45), mk = io(seg(t, T.mel - .2, T.ana));
   if (bk > 0) { c.save(); c.globalAlpha = Math.min(1, bk); const g = c.createLinearGradient(140, 0, 940, 0); g.addColorStop(0, '#7fb0d8'); g.addColorStop(.5, '#f2d48a'); g.addColorStop(1, '#e8743a'); c.fillStyle = g; rr(140, 1150, 800, 34, 17); c.fill();
     c.fillStyle = K.foam; c.strokeStyle = K.ink; c.lineWidth = 6; c.beginPath(); c.arc(lerp(170, 910, mk), 1167, 30, 0, 7); c.fill(); c.stroke(); c.restore(); }
@@ -75,7 +75,7 @@ function shMalo(t) { bgPaper(t, .1); const ak = pop(t, S.malo + .1, .45), bk = p
   aromaDisc('apple', 280, 880, ak, null, { r: 130 }); const lk = seg(t, T.mal - .2, T.bur - .3); if (lk > 0) arrowLine(430, 880, 640, 880, lk, K.gold);
   aromaDisc('butter', 800, 880, bk, null, { r: 130 }); tag(TX.malo, 540, 470, pop(t, T.mal - .3, .45), true, 54); tag(TX.butter, 800, 1090, pop(t, T.bur - .2, .45), true, 44); }
 function shLees(t) { bgPaper(t, .1); tank(330, 900, .95, pop(t, S.lees + .1, .5), t); tag(TX.lees, 330, 1280, pop(t, T.lie - .2, .45), true, 44);
-  aromaDisc('toast', 790, 700, pop(t, T.cro - .3, .45), null, { r: 100 }); aromaDisc('biscuit', 790, 1060, pop(t, T.bis - .3, .45), TX.biscuit, { r: 100 }); }
+  aromaDisc('toast', 790, 680, pop(t, T.cro - .3, .45), TX.crust, { r: 100 }); aromaDisc('biscuit', 790, 1060, pop(t, T.bis - .3, .45), TX.biscuit, { r: 100 }); }
 function shChamp(t) { bgPaper(t, .1); flute(380, 880, 1.25, pop(t, S.champ + .1, .5), t);
   const bk = pop(t, T.bia - .45, .45); if (bk > 0) { c.save(); c.translate(780, 860); c.scale(Math.min(bk, 1.05) * 1.25, Math.min(bk, 1.05) * 1.25); grapes(0, 0, 1, GR.gold, Math.sin(t * 1.2) * .04, 5); c.restore(); }
   tag(TX.bdb, 540, 430, pop(t, T.bdb - .25, .45), true, 58); tag(TX.white, 780, 1100, pop(t, T.bia - .25, .45), false, 40); }

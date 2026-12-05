@@ -94,7 +94,7 @@ function shAcid(t) { bgPaper(t, .1);
   bottleB(790, 700, .95, pop(t, T.inv - .7, .45)); const hk = pop(t, T.inv - .4, .45); if (hk > 0) { c.save(); c.translate(790, 1010); c.scale(Math.min(hk, 1.05) * .8, Math.min(hk, 1.05) * .8); hourglass(0, 0, 1, seg(t, T.inv - .2, T.inv + 2.4)); c.restore(); }
   tag(TX.decades, 790, 1160, pop(t, T.dec - .25, .45), true, 44); }
 function shStyles(t) { bgPaper(t, .1);
-  [[PALE, 0], [['#f0d978', '#d4ae40'], 1], [AGED, 3]].forEach(([col, n], i) => { const x = 240 + i * 300, k = pop(t, S.styles + .1 + i * .25, .45); if (k <= 0) return; glass(x, 900, .7 * Math.min(k, 1.05), col[0], col[1], .8, t); if (n) cubes(x + 80, 1090, .5 * Math.min(1, k), n); });
+  [[PALE, 0], [['#f0d978', '#d4ae40'], 1], [AGED, 3]].forEach(([col, n], i) => { const x = 240 + i * 300, k = pop(t, S.styles + .1 + i * .25, .45); if (k <= 0) return; glass(x, 900, .7 * Math.min(k, 1.05), col[0], col[1], .8, t); if (n) cubes(x + 92, 1075, .72 * Math.min(1, k), n); });
   const bk = pop(t, T.sec - .3, .45); if (bk > 0) { c.save(); c.globalAlpha = Math.min(1, bk); const g = c.createLinearGradient(170, 0, 910, 0); g.addColorStop(0, PALE[0]); g.addColorStop(1, AGED[1]); c.fillStyle = g; rr(170, 1190, 740, 26, 13); c.fill(); c.restore(); }
   tag(TX.dry, 240, 1270, pop(t, T.sec - .2, .45), false, 38); tag(TX.sweet, 840, 1270, pop(t, T.dol - .2, .45), false, 38);
   labelDE(540, 490, pop(t, T.tro - .5, .45), io(seg(t, T.tro - .1, T.tro + .4))); tag(TX.trocken, 540, 655, pop(t, T.tro + .1, .45), true, 40); }
@@ -102,7 +102,7 @@ function shYoung(t) { bgPaper(t, .15); glass(540, 900, Math.min(1, pop(t, S.youn
   [['lemon', TX.citrus, T.agr, 190, 650], ['apple', TX.apple, T.mel, 890, 650], ['peach', TX.peach, T.pes, 190, 1150], ['blossom', TX.flowers, T.fio, 890, 1150]].forEach(([f, n, a, x, y]) => aromaDisc(f, x, y, pop(t, a - .3, .45), n, { r: 96 })); }
 function shPetrol(t) { bgPaper(t, .1); const ag = io(seg(t, S.petrol + .3, T.ker - .2));
   glass(330, 930, .95 * Math.min(1, pop(t, S.petrol + .1, .45)), mixC(PALE[0], AGED[0], ag), mixC(PALE[1], AGED[1], ag), .8, t);
-  const hk = pop(t, S.petrol + .2, .45); if (hk > 0) { c.save(); c.translate(160, 640); c.scale(Math.min(hk, 1.05) * .6, Math.min(hk, 1.05) * .6); hourglass(0, 0, 1, ag); c.restore(); }
+  const hk = pop(t, S.petrol + .2, .45); if (hk > 0) { c.save(); c.translate(330, 575); c.scale(Math.min(hk, 1.05) * .55, Math.min(hk, 1.05) * .55); hourglass(0, 0, 1, ag); c.restore(); }
   tag(TX.old2, 330, 1240, pop(t, S.petrol + .3, .45), false, 40);
   fuelPump(780, 900, .95, pop(t, T.ker - .45, .45), t); tag(TX.kero, 780, 1240, pop(t, T.ker - .2, .45), false, 40);
   tag(TX.petrol, 540, 440, pop(t, T.idro - .35, .45), true, 58); }
