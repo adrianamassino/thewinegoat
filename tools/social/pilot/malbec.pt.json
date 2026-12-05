@@ -199,8 +199,8 @@
   },
   {
    "scene": "ask",
-   "text": "Envie ao amigo que jura que o Malbec é argentino.",
-   "say": "Envie ao amigo que jura que o <sub alias=\"Malbéque\">Malbec</sub> é argentino."
+   "text": "Envie ao amigo com quem vai abrir o próximo Malbec.",
+   "say": "Envie ao amigo com quem vai abrir o próximo <sub alias=\"Malbéque\">Malbec</sub>."
   },
   {
    "scene": "end",

@@ -68,7 +68,8 @@
  "lines": [
   {
    "scene": "hook",
-   "text": "Il Malbec è il vino simbolo dell’Argentina."
+   "text": "Il Malbec è il vino simbolo dell’Argentina.",
+   "say": "Il <phoneme alphabet=\"ipa\" ph=\"malˈbɛk\">Malbec</phoneme> è il vino simbolo dell’Argentina."
   },
   {
    "scene": "hook",
@@ -101,7 +102,7 @@
   {
    "scene": "name",
    "text": "Ma è una leggenda: la teoria più accreditata è il cognome di un vignaiolo, Malbeck, che l’avrebbe diffuso vicino a Bordeaux.",
-   "say": "Ma è una leggenda: la teoria più accreditata è il cognome di un vignaiolo, Malbeck, che l’avrebbe diffuso vicino a <lang xml:lang=\"fr-FR\">Bordeaux</lang>."
+   "say": "Ma è una leggenda: la teoria più accreditata è il cognome di un vignaiolo, <phoneme alphabet=\"ipa\" ph=\"malˈbɛk\">Malbeck</phoneme>, che l’avrebbe diffuso vicino a <lang xml:lang=\"fr-FR\">Bordeaux</lang>."
   },
   {
    "scene": "dna",
@@ -111,7 +112,7 @@
   {
    "scene": "dna",
    "text": "Malbec e Merlot sono fratellastri!",
-   "say": "Malbec e <lang xml:lang=\"fr-FR\">Merlot</lang> sono fratellastri!"
+   "say": "<phoneme alphabet=\"ipa\" ph=\"malˈbɛk\">Malbec</phoneme> e <lang xml:lang=\"fr-FR\">Merlot</lang> sono fratellastri!"
   },
   {
    "scene": "trip",
@@ -151,7 +152,8 @@
   },
   {
    "scene": "ask",
-   "text": "Mandalo all’amico che giura che il Malbec è argentino."
+   "text": "Mandalo all’amico con cui aprirai il prossimo Malbec.",
+   "say": "Mandalo all’amico con cui aprirai il prossimo <phoneme alphabet=\"ipa\" ph=\"malˈbɛk\">Malbec</phoneme>."
   },
   {
    "scene": "end",

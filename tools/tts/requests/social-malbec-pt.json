@@ -1,5 +1,5 @@
 {
- "note": "Malbec reel (pt)",
+ "note": "Malbec reel (pt): new closing line",
  "clips": [
   {
    "voice": "pt-PT-RaquelNeural",
@@ -104,8 +104,8 @@
   },
   {
    "voice": "pt-PT-RaquelNeural",
-   "text": "Envie ao amigo que jura que o <sub alias=\"Malbéque\">Malbec</sub> é argentino.",
-   "ssml": "Envie ao amigo que jura que o <sub alias=\"Malbéque\">Malbec</sub> é argentino.",
+   "text": "Envie ao amigo com quem vai abrir o próximo <sub alias=\"Malbéque\">Malbec</sub>.",
+   "ssml": "Envie ao amigo com quem vai abrir o próximo <sub alias=\"Malbéque\">Malbec</sub>.",
    "rate": "+3%"
   },
   {

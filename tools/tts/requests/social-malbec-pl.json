@@ -1,5 +1,5 @@
 {
- "note": "Malbec reel (pl)",
+ "note": "Malbec reel (pl): new closing line",
  "clips": [
   {
    "voice": "pl-PL-ZofiaNeural",
@@ -87,8 +87,8 @@
   },
   {
    "voice": "pl-PL-ZofiaNeural",
-   "text": "Wyślij to znajomemu, który przysięga, że <sub alias=\"Malbek\">Malbec</sub> jest z Argentyny.",
-   "ssml": "Wyślij to znajomemu, który przysięga, że <sub alias=\"Malbek\">Malbec</sub> jest z Argentyny."
+   "text": "Wyślij to znajomemu, z którym otworzysz kolejną butelkę <sub alias=\"Malbek\">Malbec</sub>.",
+   "ssml": "Wyślij to znajomemu, z którym otworzysz kolejną butelkę <sub alias=\"Malbek\">Malbec</sub>."
   },
   {
    "voice": "pl-PL-ZofiaNeural",

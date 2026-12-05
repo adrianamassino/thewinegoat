@@ -199,8 +199,8 @@
   },
   {
    "scene": "ask",
-   "text": "Wyślij to znajomemu, który przysięga, że Malbec jest z Argentyny.",
-   "say": "Wyślij to znajomemu, który przysięga, że <sub alias=\"Malbek\">Malbec</sub> jest z Argentyny."
+   "text": "Wyślij to znajomemu, z którym otworzysz kolejną butelkę Malbec.",
+   "say": "Wyślij to znajomemu, z którym otworzysz kolejną butelkę <sub alias=\"Malbek\">Malbec</sub>."
   },
   {
    "scene": "end",

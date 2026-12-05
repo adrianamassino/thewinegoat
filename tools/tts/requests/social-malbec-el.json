@@ -1,5 +1,5 @@
 {
- "note": "Malbec reel (el)",
+ "note": "Malbec reel (el): new closing line",
  "clips": [
   {
    "voice": "el-GR-AthinaNeural",
@@ -87,8 +87,8 @@
   },
   {
    "voice": "el-GR-AthinaNeural",
-   "text": "Στείλ’ το στον φίλο που ορκίζεται ότι το <sub alias=\"Μαλμπέκ\">Malbec</sub> είναι αργεντίνικο.",
-   "ssml": "Στείλ’ το στον φίλο που ορκίζεται ότι το <sub alias=\"Μαλμπέκ\">Malbec</sub> είναι αργεντίνικο."
+   "text": "Στείλ’ το στον φίλο με τον οποίο θα ανοίξεις το επόμενο <sub alias=\"Μαλμπέκ\">Malbec</sub>.",
+   "ssml": "Στείλ’ το στον φίλο με τον οποίο θα ανοίξεις το επόμενο <sub alias=\"Μαλμπέκ\">Malbec</sub>."
   },
   {
    "voice": "el-GR-AthinaNeural",

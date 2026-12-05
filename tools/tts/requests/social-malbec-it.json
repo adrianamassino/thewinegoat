@@ -1,9 +1,10 @@
 {
- "note": "Malbec reel (it): from Cahors to Mendoza (Lot said in Italian, a pause before Auxerrois)",
+ "note": "Malbec reel (it): stress on the last syllable, new closing line",
  "clips": [
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Il Malbec è il vino simbolo dell’Argentina."
+   "text": "Il <phoneme alphabet=\"ipa\" ph=\"malˈbɛk\">Malbec</phoneme> è il vino simbolo dell’Argentina.",
+   "ssml": "Il <phoneme alphabet=\"ipa\" ph=\"malˈbɛk\">Malbec</phoneme> è il vino simbolo dell’Argentina."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -35,8 +36,8 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Ma è una leggenda: la teoria più accreditata è il cognome di un vignaiolo, Malbeck, che l’avrebbe diffuso vicino a <lang xml:lang=\"fr-FR\">Bordeaux</lang>.",
-   "ssml": "Ma è una leggenda: la teoria più accreditata è il cognome di un vignaiolo, Malbeck, che l’avrebbe diffuso vicino a <lang xml:lang=\"fr-FR\">Bordeaux</lang>."
+   "text": "Ma è una leggenda: la teoria più accreditata è il cognome di un vignaiolo, <phoneme alphabet=\"ipa\" ph=\"malˈbɛk\">Malbeck</phoneme>, che l’avrebbe diffuso vicino a <lang xml:lang=\"fr-FR\">Bordeaux</lang>.",
+   "ssml": "Ma è una leggenda: la teoria più accreditata è il cognome di un vignaiolo, <phoneme alphabet=\"ipa\" ph=\"malˈbɛk\">Malbeck</phoneme>, che l’avrebbe diffuso vicino a <lang xml:lang=\"fr-FR\">Bordeaux</lang>."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -45,8 +46,8 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Malbec e <lang xml:lang=\"fr-FR\">Merlot</lang> sono fratellastri!",
-   "ssml": "Malbec e <lang xml:lang=\"fr-FR\">Merlot</lang> sono fratellastri!"
+   "text": "<phoneme alphabet=\"ipa\" ph=\"malˈbɛk\">Malbec</phoneme> e <lang xml:lang=\"fr-FR\">Merlot</lang> sono fratellastri!",
+   "ssml": "<phoneme alphabet=\"ipa\" ph=\"malˈbɛk\">Malbec</phoneme> e <lang xml:lang=\"fr-FR\">Merlot</lang> sono fratellastri!"
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -86,7 +87,8 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Mandalo all’amico che giura che il Malbec è argentino."
+   "text": "Mandalo all’amico con cui aprirai il prossimo <phoneme alphabet=\"ipa\" ph=\"malˈbɛk\">Malbec</phoneme>.",
+   "ssml": "Mandalo all’amico con cui aprirai il prossimo <phoneme alphabet=\"ipa\" ph=\"malˈbɛk\">Malbec</phoneme>."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",

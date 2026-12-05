@@ -1,0 +1,19 @@
+{
+ "note": "Malbec: where the Italian voice puts the stress",
+ "clips": [
+  {
+   "voice": "it-IT-IsabellaMultilingualNeural",
+   "text": "Il Malbec è il vino simbolo dell’Argentina."
+  },
+  {
+   "voice": "it-IT-IsabellaMultilingualNeural",
+   "text": "Il <phoneme alphabet=\"ipa\" ph=\"malˈbɛk\">Malbec</phoneme> è il vino simbolo dell’Argentina.",
+   "ssml": "Il <phoneme alphabet=\"ipa\" ph=\"malˈbɛk\">Malbec</phoneme> è il vino simbolo dell’Argentina."
+  },
+  {
+   "voice": "it-IT-IsabellaMultilingualNeural",
+   "text": "Il <sub alias=\"Malbèc\">Malbec</sub> è il vino simbolo dell’Argentina.",
+   "ssml": "Il <sub alias=\"Malbèc\">Malbec</sub> è il vino simbolo dell’Argentina."
+  }
+ ]
+}
