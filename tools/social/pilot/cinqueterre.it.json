@@ -1,0 +1,67 @@
+{
+ "topic": "cinqueterre",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "cinqueterre",
+ "labels": {
+  "a1": "Cinque Terre",
+  "a2": "vigne a picco sul mare",
+  "y1973": "DOC dal 1973",
+  "walls": "muretti a secco · pendenze 35–50%",
+  "hand": "lavoro quasi tutto a mano",
+  "rail": "monorotaie con carrelli",
+  "grapes": "Bosco · Albarola · Vermentino",
+  "sciac": "Sciacchetrà: uve appassite",
+  "rules": "almeno 19 gradi · in vendita dal 1° ottobre dell’anno dopo",
+  "end1": "Un vino dolce",
+  "end2": "da vigne a picco sul mare"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Nelle Cinque Terre le vigne stanno su terrazze a picco sul mare."
+  },
+  {
+   "scene": "y1973",
+   "text": "La DOC Cinque Terre è nata nel 1973."
+  },
+  {
+   "scene": "walls",
+   "text": "Le terrazze sono sostenute da muretti a secco, su pendenze tra il 35 e il 50%."
+  },
+  {
+   "scene": "hand",
+   "text": "Il lavoro in vigna si fa quasi tutto a mano."
+  },
+  {
+   "scene": "rail",
+   "text": "E per salire e scendere si usano piccole monorotaie con dei carrelli."
+  },
+  {
+   "scene": "grapes",
+   "text": "Le uve principali sono Bosco, Albarola e Vermentino.",
+   "say": "Le uve principali sono Bosco, Albaròla e Vermentino."
+  },
+  {
+   "scene": "sciac",
+   "text": "Con le uve lasciate appassire si fa lo Sciacchetrà, un vino dolce."
+  },
+  {
+   "scene": "rules",
+   "text": "Deve avere almeno 19 gradi in tutto, e si vende solo dal primo ottobre dell’anno dopo la vendemmia."
+  },
+  {
+   "scene": "pay",
+   "text": "Un vino dolce, da vigne a picco sul mare."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

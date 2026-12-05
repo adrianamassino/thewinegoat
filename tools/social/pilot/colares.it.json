@@ -1,0 +1,69 @@
+{
+ "topic": "colares",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "colares",
+ "labels": {
+  "a1": "Colares",
+  "a2": "il vino nato nella sabbia",
+  "where": "costa atlantica · tra l’oceano e Sintra",
+  "y1908": "zona delimitata nel 1908",
+  "sand": "radici fino all’argilla",
+  "phyllo": "nella sabbia la fillossera non sopravvive",
+  "franco": "viti a piede franco",
+  "grapes": "rosso: Ramisco 80%+ · bianco: Malvasia de Colares 80%+",
+  "wind": "barriere di canne contro il vento salato",
+  "end1": "Un vino",
+  "end2": "nato nella sabbia"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In Portogallo c’è un vino che nasce nella sabbia, in riva all’oceano: il Colares.",
+   "say": "In Portogallo c’è un vino che nasce nella sabbia, in riva all’oceano: il <lang xml:lang=\"pt-PT\">Colares</lang>."
+  },
+  {
+   "scene": "where",
+   "text": "Si fa sulla costa atlantica, a nord-ovest di Lisbona, tra l’oceano e i monti di Sintra.",
+   "say": "Si fa sulla costa atlantica, a nord-ovest di Lisbona, tra l’oceano e i monti di <lang xml:lang=\"pt-PT\">Sintra</lang>."
+  },
+  {
+   "scene": "y1908",
+   "text": "La zona fu delimitata nel 1908: una delle prime del Portogallo."
+  },
+  {
+   "scene": "sand",
+   "text": "Le viti si piantano nella sabbia, e le radici scendono fino allo strato di argilla."
+  },
+  {
+   "scene": "phyllo",
+   "text": "E nella sabbia la fillossera non riesce a sopravvivere."
+  },
+  {
+   "scene": "franco",
+   "text": "Per questo le viti non sono innestate: lo impone il disciplinare."
+  },
+  {
+   "scene": "grapes",
+   "text": "Il rosso è almeno all’80% Ramisco, il bianco almeno all’80% Malvasia de Colares.",
+   "say": "Il rosso è almeno all’80% <lang xml:lang=\"pt-PT\">Ramisco</lang>, il bianco almeno all’80% Malvasìa <lang xml:lang=\"pt-PT\">de Colares</lang>."
+  },
+  {
+   "scene": "wind",
+   "text": "E barriere di canne proteggono le viti basse dal vento salato dell’oceano."
+  },
+  {
+   "scene": "pay",
+   "text": "Un vino nato nella sabbia."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

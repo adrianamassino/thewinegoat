@@ -1,0 +1,67 @@
+{
+ "topic": "tavel",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "tavel",
+ "labels": {
+  "a1": "Tavel",
+  "a2": "la denominazione del solo rosato",
+  "where": "valle del Rodano · vicino ad Avignone",
+  "y1936": "AOC dal 1936",
+  "grapes": "una decina di varietà",
+  "y1969": "Syrah e Mourvèdre: dal 1969",
+  "soils": "calcare · sabbia · ciottoli arrotondati",
+  "fans": "Luigi XIV · i papi di Avignone · Hemingway",
+  "end1": "Un rosato",
+  "end2": "con una denominazione tutta sua"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In Francia c’è una denominazione dove si fa solo rosato: Tavel.",
+   "say": "In Francia c’è una denominazione dove si fa solo rosato: <lang xml:lang=\"fr-FR\">Tavel</lang>."
+  },
+  {
+   "scene": "where",
+   "text": "È nella valle del Rodano, di fronte a Châteauneuf-du-Pape, poco a nord di Avignone.",
+   "say": "È nella valle del Ròdano, di fronte a <lang xml:lang=\"fr-FR\">Châteauneuf-du-Pape</lang>, poco a nord di Avignone."
+  },
+  {
+   "scene": "y1936",
+   "text": "È AOC dal 1936.",
+   "say": "È <sub alias=\"a o ci\">AOC</sub> dal 1936."
+  },
+  {
+   "scene": "grapes",
+   "text": "Si può fare con una decina di varietà, tra cui Grenache e Cinsault.",
+   "say": "Si può fare con una decina di varietà, tra cui <lang xml:lang=\"fr-FR\">Grenache</lang> e <lang xml:lang=\"fr-FR\">Cinsault</lang>."
+  },
+  {
+   "scene": "y1969",
+   "text": "Syrah e Mourvèdre sono ammessi solo dal 1969.",
+   "say": "<lang xml:lang=\"fr-FR\">Syrah</lang> e <lang xml:lang=\"fr-FR\">Mourvèdre</lang> sono ammessi solo dal 1969."
+  },
+  {
+   "scene": "soils",
+   "text": "I suoli cambiano molto: calcare, sabbia e grandi ciottoli arrotondati."
+  },
+  {
+   "scene": "fans",
+   "text": "E si racconta che lo apprezzassero Luigi XIV, i papi di Avignone e perfino Hemingway.",
+   "say": "E si racconta che lo apprezzassero Luigi quattordicesimo, i papi di Avignone e perfino <lang xml:lang=\"en-US\">Hemingway</lang>."
+  },
+  {
+   "scene": "pay",
+   "text": "Un rosato con una denominazione tutta sua."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

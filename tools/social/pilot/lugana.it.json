@@ -1,0 +1,68 @@
+{
+ "topic": "lugana",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "lugana",
+ "labels": {
+  "a1": "Lugana",
+  "a2": "il bianco tra due regioni",
+  "where": "sud del lago di Garda · Lombardia e Veneto",
+  "y1967": "DOC dal 1967",
+  "grape": "Turbiana: almeno il 90%",
+  "soil": "argille di origine morenica",
+  "types": "Superiore · Riserva · Vendemmia Tardiva · Spumante",
+  "riserva": "Riserva: 24 mesi, 6 in bottiglia",
+  "history": "citato già nel Cinquecento",
+  "end1": "Un bianco",
+  "end2": "tra due regioni"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Sul lago di Garda c’è un bianco a cavallo tra due regioni: il Lugana."
+  },
+  {
+   "scene": "where",
+   "text": "La zona è a sud del lago, tra Lombardia e Veneto: Sirmione, Desenzano, Lonato, Pozzolengo e Peschiera.",
+   "say": "La zona è a sud del lago, tra Lombardia e Veneto: Sirmione, Desenzano, Lonàto, Pozzolèngo e Peschiera."
+  },
+  {
+   "scene": "y1967",
+   "text": "È DOC dal 1967."
+  },
+  {
+   "scene": "grape",
+   "text": "Almeno il 90% è Turbiana, chiamata anche Trebbiano di Lugana.",
+   "say": "Almeno il 90% è Turbiàna, chiamata anche Trebbiano di Lugana."
+  },
+  {
+   "scene": "soil",
+   "text": "I suoli sono argille di origine morenica: dure con la siccità, fangose con la pioggia."
+  },
+  {
+   "scene": "types",
+   "text": "Oltre al Lugana ci sono il Superiore, la Riserva, la Vendemmia Tardiva e lo Spumante."
+  },
+  {
+   "scene": "riserva",
+   "text": "La Riserva deve invecchiare almeno ventiquattro mesi, di cui sei in bottiglia."
+  },
+  {
+   "scene": "history",
+   "text": "E il vino di queste parti compare già in documenti del Cinquecento."
+  },
+  {
+   "scene": "pay",
+   "text": "Un bianco tra due regioni."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
