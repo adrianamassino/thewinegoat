@@ -1,0 +1,196 @@
+{
+ "topic": "champcost",
+ "lang": "es-ar",
+ "voice": "es-AR-ElenaNeural",
+ "rate": "+5%",
+ "id": "champagne-perche",
+ "labels": {
+  "q1": "¿Por qué el Champagne",
+  "q2": "es tan caro?",
+  "years": "años",
+  "prosecco": "Prosecco",
+  "comment": "Mandáselo a ese amigo",
+  "kgN": "160 kg",
+  "lN": "102 L",
+  "mClassic": "Método tradicional",
+  "mTransfer": "Método transfer",
+  "mCharmat": "Método Charmat · Martinotti",
+  "mAsti": "Método Asti",
+  "mAnc": "Método ancestral",
+  "mGas": "Gasificación",
+  "eClassic": "Champagne · Franciacorta · Trento · Cava",
+  "eCharmat": "Prosecco",
+  "eAsti": "Asti · Moscato d’Asti",
+  "eAnc": "Pét-nat",
+  "eGas": "espumantes económicos",
+  "cBottle": "en botella",
+  "cLees": "meses o años con la levadura",
+  "cBread": "aromas de pan y brioche",
+  "cFilter": "después filtrado a presión",
+  "cTank": "en autoclave",
+  "cWeeks": "pocas semanas",
+  "cFresh": "fresco y frutado",
+  "cOne": "una sola fermentación",
+  "cSweet": "dulce, poco alcohol",
+  "cCloudy": "a menudo turbio",
+  "cCO2": "CO₂ agregado",
+  "cBig": "burbujas grandes, duran poco",
+  "tUnique": "un territorio único",
+  "tChalk": "creta",
+  "tChamp": "Champagne",
+  "tEng": "Sur de Inglaterra",
+  "tSame": "la misma creta",
+  "howT": "¿Cómo nacen las burbujas?",
+  "hYeast": "levadura",
+  "hSugar": "azúcar",
+  "hAlc": "alcohol",
+  "hCO2": "dióxido de carbono",
+  "listT": "Los 6 métodos principales",
+  "cBottle2": "2.ª fermentación en botella",
+  "tMarl": "margas",
+  "tLime": "caliza",
+  "tFoss": "fósiles marinos",
+  "tSea": "fondos de mares antiguos",
+  "hStill": "vino tranquilo, sin burbujas",
+  "hGone": "el gas se escapa",
+  "hFirst": "1.ª fermentación: en tanque o barrica",
+  "hTrap": "el gas queda encerrado: burbujas",
+  "cDose": "licor de expedición: vino y azúcar"
+ },
+ "anchors": {
+  "mosaico": "mosaico",
+  "gesso": "creta",
+  "marne": "margas",
+  "calcare": "caliza",
+  "mari": "mares",
+  "fossili": "fósiles",
+  "passa": "pasa",
+  "manica": "Mancha",
+  "riaffiora": "aflorar",
+  "sud": "sur",
+  "spremere": "prensar",
+  "how:lievito": "levadura",
+  "mangia": "come",
+  "how:zucchero": "azúcar",
+  "trasforma": "transforma",
+  "alcol": "alcohol",
+  "how:anidride": "dióxido",
+  "vasca": "tanque",
+  "gas": "gas",
+  "fermo": "tranquilo",
+  "bottle:zucchero": "azúcar",
+  "bottle:lievito": "levadura",
+  "seconda": "segunda",
+  "chiuso": "encerrado",
+  "ogni": "cada",
+  "quindici": "quince",
+  "wait:anni": "años",
+  "cellar:in": "en",
+  "finché": "hasta",
+  "toglie": "saca",
+  "aggiunge": "agrega",
+  "classico": "tradicional",
+  "trasferimento": "transfer",
+  "martinotti": "Charmat",
+  "asti": "Asti",
+  "ancestrale": "ancestral",
+  "gassificazione": "gasificación",
+  "pane": "pan",
+  "mesi": "meses",
+  "filtra": "filtra",
+  "autoclave": "autoclave",
+  "poche": "pocas",
+  "prosecco": "Prosecco",
+  "fermata": "frenada",
+  "dolce": "dulce",
+  "imbottiglia": "embotella",
+  "ancestral:lievito": "levadura",
+  "gas:anidride": "dióxido",
+  "bibita": "gaseosa",
+  "pay:anni": "años"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "¿Por qué el Champagne es tan caro?"
+  },
+  {
+   "scene": "hook",
+   "text": "No pagás solo el vino: pagás el tiempo."
+  },
+  {
+   "scene": "terroir",
+   "text": "Y un territorio único: bajo los viñedos hay un mosaico de suelos, sobre todo creta, margas y caliza, nacidos en el fondo de mares antiguos y ricos en fósiles."
+  },
+  {
+   "scene": "eng",
+   "text": "La misma creta pasa por debajo del Canal de la Mancha y vuelve a aflorar en el sur de Inglaterra."
+  },
+  {
+   "scene": "hand",
+   "text": "En Champagne la vendimia se hace solo a mano, racimo por racimo."
+  },
+  {
+   "scene": "juice",
+   "text": "Y de 160 kilos de uva se pueden prensar como máximo 102 litros de mosto."
+  },
+  {
+   "scene": "how",
+   "text": "Pero, ¿cómo nacen las burbujas? La levadura se come el azúcar y lo transforma en alcohol y dióxido de carbono."
+  },
+  {
+   "scene": "how",
+   "text": "En la primera fermentación, en tanque o en barrica, el gas se escapa: nace un vino tranquilo, sin burbujas."
+  },
+  {
+   "scene": "bottle",
+   "text": "Después se agregan azúcar y levadura, y la segunda fermentación ocurre dentro de cada botella: el gas queda encerrado y se convierte en burbujas."
+  },
+  {
+   "scene": "wait",
+   "text": "En la bodega, el vino descansa al menos quince meses."
+  },
+  {
+   "scene": "wait",
+   "text": "Uno de añada, hecho con uva de una sola cosecha, al menos tres años."
+  },
+  {
+   "scene": "cellar",
+   "text": "Millones de botellas esperan en kilómetros de galerías excavadas en la creta."
+  },
+  {
+   "scene": "riddle",
+   "text": "Cada botella se gira y se inclina, hasta que el depósito de levaduras baja al cuello."
+  },
+  {
+   "scene": "disg",
+   "text": "Después se congela el cuello, se saca el depósito y se agrega el licor de expedición: un poco de vino con azúcar."
+  },
+  {
+   "scene": "list",
+   "text": "Pero esta es solo una de las formas de hacer burbujas. Los métodos principales son seis: tradicional, transfer, Charmat, Asti, ancestral y gasificación.",
+   "say": "Pero esta es solo una de las formas de hacer burbujas. Los métodos principales son seis: tradicional, transfer, <sub alias=\"charmá\">Charmat</sub>, Asti, ancestral y gasificación."
+  },
+  {
+   "scene": "list",
+   "text": "Te los cuento uno por uno en el próximo video."
+  },
+  {
+   "scene": "pay",
+   "text": "Eso es lo que pagás en una copa de Champagne: un territorio único y años de espera."
+  },
+  {
+   "scene": "ask",
+   "text": "¿Lo sabías?"
+  },
+  {
+   "scene": "ask",
+   "text": "Mandáselo al amigo que dice que el Champagne es puro marketing."
+  },
+  {
+   "scene": "end",
+   "text": "En The Wine Goat entrenás para el examen WSET, o descubrís el vino jugando.",
+   "say": "En <sub alias=\"de uáin góut\">The Wine Goat</sub> entrenás para el examen <sub alias=\"dábliu es i ti\">WSET</sub>, o descubrís el vino jugando."
+  }
+ ]
+}

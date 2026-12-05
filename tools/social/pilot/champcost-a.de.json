@@ -1,0 +1,195 @@
+{
+ "topic": "champcost",
+ "lang": "de",
+ "voice": "de-DE-SeraphinaMultilingualNeural",
+ "rate": "+14%",
+ "id": "champagne-perche",
+ "labels": {
+  "q1": "Warum ist Champagner",
+  "q2": "so teuer?",
+  "years": "Jahre",
+  "prosecco": "Prosecco",
+  "comment": "Schick das diesem Freund",
+  "kgN": "160 kg",
+  "lN": "102 l",
+  "mClassic": "Traditionelle Flaschengärung",
+  "mTransfer": "Transvasierverfahren",
+  "mCharmat": "Tankgärung · Charmat · Martinotti",
+  "mAsti": "Asti-Methode",
+  "mAnc": "Méthode ancestrale",
+  "mGas": "Karbonisierung",
+  "eClassic": "Champagner · Franciacorta · Trento · Cava",
+  "eCharmat": "Prosecco",
+  "eAsti": "Asti · Moscato d’Asti",
+  "eAnc": "Pét-nat",
+  "eGas": "günstige Schaumweine",
+  "cBottle": "in der Flasche",
+  "cLees": "Monate oder Jahre auf der Hefe",
+  "cBread": "Aromen von Brot und Brioche",
+  "cFilter": "dann im Drucktank gefiltert",
+  "cTank": "im Drucktank",
+  "cWeeks": "wenige Wochen",
+  "cFresh": "frisch und fruchtig",
+  "cOne": "eine einzige Gärung",
+  "cSweet": "süß, wenig Alkohol",
+  "cCloudy": "oft trüb",
+  "cCO2": "CO₂ zugesetzt",
+  "cBig": "große Bläschen, schnell weg",
+  "tUnique": "ein einzigartiges Terroir",
+  "tChalk": "Kreide",
+  "tChamp": "Champagne",
+  "tEng": "Südengland",
+  "tSame": "dieselbe Kreide",
+  "howT": "Wie entstehen die Bläschen?",
+  "hYeast": "Hefe",
+  "hSugar": "Zucker",
+  "hAlc": "Alkohol",
+  "hCO2": "Kohlendioxid",
+  "listT": "Die 6 Hauptmethoden",
+  "cBottle2": "2. Gärung in der Flasche",
+  "tMarl": "Mergel",
+  "tLime": "Kalkstein",
+  "tFoss": "Meeresfossilien",
+  "tSea": "Grund uralter Meere",
+  "hStill": "stiller Wein, ohne Bläschen",
+  "hGone": "das Gas entweicht",
+  "hFirst": "1. Gärung: im Tank oder Fass",
+  "hTrap": "Gas eingeschlossen: Bläschen",
+  "cDose": "Dosage: Wein und Zucker"
+ },
+ "anchors": {
+  "mosaico": "Mosaik",
+  "gesso": "Kreide",
+  "marne": "Mergel",
+  "calcare": "Kalkstein",
+  "mari": "Meere",
+  "fossili": "Fossilien",
+  "passa": "verläuft",
+  "manica": "Ärmelkanal",
+  "riaffiora": "zutage",
+  "sud": "Süden",
+  "spremere": "gepresst",
+  "how:lievito": "Hefe",
+  "mangia": "frisst",
+  "how:zucchero": "Zucker",
+  "trasforma": "verwandelt",
+  "alcol": "Alkohol",
+  "how:anidride": "Kohlendioxid",
+  "vasca": "Tank",
+  "gas": "Gas",
+  "fermo": "stiller",
+  "bottle:zucchero": "Zucker",
+  "bottle:lievito": "Hefe",
+  "seconda": "zweite",
+  "chiuso": "eingeschlossen",
+  "ogni": "jeder",
+  "quindici": "fünfzehn",
+  "wait:anni": "Jahre",
+  "cellar:in": "in",
+  "finché": "bis",
+  "toglie": "entfernt",
+  "aggiunge": "zugegeben",
+  "classico": "Flaschengärung",
+  "trasferimento": "Transvasierverfahren",
+  "martinotti": "Tankgärung",
+  "asti": "Asti-Methode",
+  "ancestrale": "ancestrale",
+  "gassificazione": "Karbonisierung",
+  "pane": "Brot",
+  "mesi": "monate-",
+  "filtra": "gefiltert",
+  "autoclave": "Drucktank",
+  "poche": "wenigen",
+  "prosecco": "Proseccos",
+  "fermata": "gestoppt",
+  "dolce": "süß",
+  "imbottiglia": "abgefüllt",
+  "ancestral:lievito": "Hefe",
+  "gas:anidride": "Kohlendioxid",
+  "bibita": "Limonade",
+  "pay:anni": "Jahre"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Warum ist Champagner so teuer?"
+  },
+  {
+   "scene": "hook",
+   "text": "Du bezahlst nicht nur den Wein, sondern die Zeit."
+  },
+  {
+   "scene": "terroir",
+   "text": "Und für ein einzigartiges Terroir: Unter den Reben liegt ein Mosaik aus Böden, vor allem Kreide, Mergel und Kalkstein, entstanden auf dem Grund uralter Meere und reich an Fossilien."
+  },
+  {
+   "scene": "eng",
+   "text": "Dieselbe Kreide verläuft unter dem Ärmelkanal und tritt im Süden Englands wieder zutage."
+  },
+  {
+   "scene": "hand",
+   "text": "In der Champagne wird nur von Hand gelesen, Traube für Traube."
+  },
+  {
+   "scene": "juice",
+   "text": "Und aus 160 Kilo Trauben dürfen höchstens 102 Liter Most gepresst werden."
+  },
+  {
+   "scene": "how",
+   "text": "Aber wie entstehen die Bläschen? Die Hefe frisst den Zucker und verwandelt ihn in Alkohol und Kohlendioxid."
+  },
+  {
+   "scene": "how",
+   "text": "Bei der ersten Gärung, im Tank oder im Fass, entweicht das Gas: Es entsteht ein stiller Wein, ohne Bläschen."
+  },
+  {
+   "scene": "bottle",
+   "text": "Dann kommen Zucker und Hefe dazu, und die zweite Gärung findet in jeder einzelnen Flasche statt: Das Gas bleibt eingeschlossen und wird zu Bläschen."
+  },
+  {
+   "scene": "wait",
+   "text": "Im Keller ruht der Wein mindestens fünfzehn Monate."
+  },
+  {
+   "scene": "wait",
+   "text": "Ein Jahrgangschampagner, aus den Trauben eines einzigen Jahres, mindestens drei Jahre."
+  },
+  {
+   "scene": "cellar",
+   "text": "Millionen Flaschen warten in kilometerlangen Stollen, die in die Kreide gegraben sind."
+  },
+  {
+   "scene": "riddle",
+   "text": "Jede Flasche wird gedreht und geneigt, bis sich das Hefedepot im Flaschenhals sammelt."
+  },
+  {
+   "scene": "disg",
+   "text": "Dann wird der Hals eingefroren, das Depot entfernt und die Dosage zugegeben: ein Schuss Wein mit Zucker."
+  },
+  {
+   "scene": "list",
+   "text": "Aber das ist nur ein Weg zu Bläschen. Es gibt sechs Hauptmethoden: Flaschengärung, Transvasierverfahren, Tankgärung, Asti-Methode, Méthode ancestrale und Karbonisierung."
+  },
+  {
+   "scene": "list",
+   "text": "Ich erkläre sie dir einzeln im nächsten Video."
+  },
+  {
+   "scene": "pay",
+   "text": "Das bezahlst du in einem Glas Champagner: ein einzigartiges Terroir und Jahre des Wartens."
+  },
+  {
+   "scene": "ask",
+   "text": "Hast du das gewusst?"
+  },
+  {
+   "scene": "ask",
+   "text": "Schick das dem Freund, der sagt, Champagner sei nur Marketing."
+  },
+  {
+   "scene": "end",
+   "text": "Bei The Wine Goat trainierst du für die WSET-Prüfung oder entdeckst Wein ganz spielerisch.",
+   "say": "Bei The Wine Goat trainierst du für die <sub alias=\"dabbelju es i ti\">WSET</sub>-Prüfung oder entdeckst Wein ganz spielerisch."
+  }
+ ]
+}

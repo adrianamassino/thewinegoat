@@ -1,0 +1,198 @@
+{
+ "topic": "champcost",
+ "lang": "pt",
+ "voice": "pt-PT-RaquelNeural",
+ "rate": "+3%",
+ "id": "champagne-perche",
+ "labels": {
+  "q1": "Porque é que o Champanhe",
+  "q2": "é tão caro?",
+  "years": "anos",
+  "prosecco": "Prosecco",
+  "comment": "Envie a esse amigo",
+  "kgN": "160 kg",
+  "lN": "102 L",
+  "mClassic": "Método clássico",
+  "mTransfer": "Método transfer",
+  "mCharmat": "Método Charmat · Martinotti",
+  "mAsti": "Método Asti",
+  "mAnc": "Método ancestral",
+  "mGas": "Gaseificação",
+  "eClassic": "Champanhe · Franciacorta · Trento · Cava",
+  "eCharmat": "Prosecco",
+  "eAsti": "Asti · Moscato d’Asti",
+  "eAnc": "Pét-nat",
+  "eGas": "espumantes baratos",
+  "cBottle": "na garrafa",
+  "cLees": "meses ou anos com a levedura",
+  "cBread": "aromas de pão e brioche",
+  "cFilter": "depois filtrado em cuba",
+  "cTank": "em cuba fechada",
+  "cWeeks": "poucas semanas",
+  "cFresh": "fresco e frutado",
+  "cOne": "uma só fermentação",
+  "cSweet": "doce, pouco álcool",
+  "cCloudy": "muitas vezes turvo",
+  "cCO2": "CO₂ adicionado",
+  "cBig": "bolhas grandes, duram pouco",
+  "tUnique": "um terroir único",
+  "tChalk": "cré",
+  "tChamp": "Champanhe",
+  "tEng": "Sul de Inglaterra",
+  "tSame": "o mesmo cré",
+  "howT": "Como nascem as bolhas?",
+  "hYeast": "levedura",
+  "hSugar": "açúcar",
+  "hAlc": "álcool",
+  "hCO2": "dióxido de carbono",
+  "listT": "Os 6 métodos principais",
+  "cBottle2": "2.ª fermentação na garrafa",
+  "tMarl": "margas",
+  "tLime": "calcário",
+  "tFoss": "fósseis marinhos",
+  "tSea": "fundo de mares antigos",
+  "hStill": "vinho tranquilo, sem bolhas",
+  "hGone": "o gás escapa-se",
+  "hFirst": "1.ª fermentação: em cuba ou barrica",
+  "hTrap": "o gás fica preso: bolhas",
+  "cDose": "licor de expedição: vinho e açúcar"
+ },
+ "anchors": {
+  "mosaico": "mosaico",
+  "gesso": "cré",
+  "marne": "margas",
+  "calcare": "calcário",
+  "mari": "mares",
+  "fossili": "fósseis",
+  "passa": "passa",
+  "manica": "Mancha",
+  "riaffiora": "aflorar",
+  "sud": "sul",
+  "spremere": "prensar",
+  "how:lievito": "levedura",
+  "mangia": "come",
+  "how:zucchero": "açúcar",
+  "trasforma": "transforma-o",
+  "alcol": "álcool",
+  "how:anidride": "dióxido",
+  "vasca": "cuba",
+  "gas": "gás",
+  "fermo": "tranquilo",
+  "bottle:zucchero": "açúcar",
+  "bottle:lievito": "leveduras",
+  "seconda": "segunda",
+  "chiuso": "preso",
+  "ogni": "cada",
+  "quindici": "quinze",
+  "wait:anni": "anos",
+  "cellar:in": "em",
+  "finché": "até",
+  "toglie": "retira-se",
+  "aggiunge": "junta-se",
+  "classico": "clássico",
+  "trasferimento": "transfer",
+  "martinotti": "Charmat",
+  "asti": "Asti",
+  "ancestrale": "ancestral",
+  "gassificazione": "gaseificação",
+  "pane": "pão",
+  "mesi": "meses",
+  "filtra": "filtrado",
+  "autoclave": "fechada",
+  "poche": "poucas",
+  "prosecco": "Prosecco",
+  "fermata": "parada",
+  "dolce": "doce",
+  "imbottiglia": "Engarrafa-se",
+  "ancestral:lievito": "levedura",
+  "gas:anidride": "dióxido",
+  "bibita": "refrigerante",
+  "pay:anni": "anos"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Porque é que o Champanhe é tão caro?"
+  },
+  {
+   "scene": "hook",
+   "text": "Não paga apenas o vinho: paga o tempo."
+  },
+  {
+   "scene": "terroir",
+   "text": "E um terroir único: debaixo das vinhas há um mosaico de solos, sobretudo cré, margas e calcário, nascidos no fundo de mares antigos e ricos em fósseis.",
+   "say": "E um terruár único: debaixo das vinhas há um mosaico de solos, sobretudo cré, margas e calcário, nascidos no fundo de mares antigos e ricos em fósseis."
+  },
+  {
+   "scene": "eng",
+   "text": "O mesmo cré passa por baixo do Canal da Mancha e volta a aflorar no sul de Inglaterra."
+  },
+  {
+   "scene": "hand",
+   "text": "Em Champanhe, a vindima faz-se só à mão, cacho a cacho."
+  },
+  {
+   "scene": "juice",
+   "text": "E de 160 quilos de uvas só se podem prensar, no máximo, 102 litros de mosto."
+  },
+  {
+   "scene": "how",
+   "text": "Mas como nascem as bolhas? A levedura come o açúcar e transforma-o em álcool e dióxido de carbono."
+  },
+  {
+   "scene": "how",
+   "text": "Na primeira fermentação, em cuba ou em barrica, o gás escapa-se: nasce um vinho tranquilo, sem bolhas."
+  },
+  {
+   "scene": "bottle",
+   "text": "Depois juntam-se açúcar e leveduras, e a segunda fermentação acontece dentro de cada garrafa: o gás fica preso e transforma-se em bolhas."
+  },
+  {
+   "scene": "wait",
+   "text": "Na cave, o vinho repousa pelo menos quinze meses."
+  },
+  {
+   "scene": "wait",
+   "text": "Um de colheita, feito com uvas de um só ano, pelo menos três anos."
+  },
+  {
+   "scene": "cellar",
+   "text": "Milhões de garrafas esperam em quilómetros de galerias escavadas no cré."
+  },
+  {
+   "scene": "riddle",
+   "text": "Cada garrafa é rodada e inclinada, até o depósito de leveduras descer para o gargalo."
+  },
+  {
+   "scene": "disg",
+   "text": "Depois congela-se o gargalo, retira-se o depósito e junta-se o licor de expedição: um pouco de vinho com açúcar."
+  },
+  {
+   "scene": "list",
+   "text": "Mas esta é só uma das formas de fazer bolhas. Os métodos principais são seis: clássico, transfer, Charmat, Asti, ancestral e gaseificação.",
+   "say": "Mas esta é só uma das formas de fazer bolhas. Os métodos principais são seis: clássico, transfer, <sub alias=\"charmá\">Charmat</sub>, Asti, ancestral e gaseificação."
+  },
+  {
+   "scene": "list",
+   "text": "Vou explicá-los um a um no próximo vídeo."
+  },
+  {
+   "scene": "pay",
+   "text": "É isto que paga num copo de Champanhe: um terroir único e anos de espera.",
+   "say": "É isto que paga num copo de Champanhe: um terruár único e anos de espera."
+  },
+  {
+   "scene": "ask",
+   "text": "Sabia?"
+  },
+  {
+   "scene": "ask",
+   "text": "Envie a esse amigo que diz que o Champanhe é só marketing."
+  },
+  {
+   "scene": "end",
+   "text": "No The Wine Goat treina para o exame WSET, ou descobre o vinho a jogar.",
+   "say": "No <sub alias=\"dâ uáin gout\">The Wine Goat</sub> treina para o exame <sub alias=\"dâbliu ésse i tê\">WSET</sub>, ou descobre o vinho a jogar."
+  }
+ ]
+}

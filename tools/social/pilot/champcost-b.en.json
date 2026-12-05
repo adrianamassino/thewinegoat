@@ -1,0 +1,174 @@
+{
+ "topic": "champcost",
+ "lang": "en",
+ "voice": "bf_emma",
+ "id": "bollicine-metodi",
+ "labels": {
+  "q1": "Champagne or Prosecco:",
+  "q2": "what's the difference?",
+  "years": "years",
+  "prosecco": "Prosecco",
+  "comment": "Send it to that friend",
+  "kgN": "160 kg",
+  "lN": "102 L",
+  "mClassic": "Traditional method",
+  "mTransfer": "Transfer method",
+  "mCharmat": "Tank method · Charmat",
+  "mAsti": "Asti method",
+  "mAnc": "Ancestral method",
+  "mGas": "Carbonation",
+  "eClassic": "Champagne · Franciacorta · Trento · Cava",
+  "eCharmat": "Prosecco",
+  "eAsti": "Asti · Moscato d’Asti",
+  "eAnc": "Pét-nat",
+  "eGas": "cheap sparkling wines",
+  "cBottle": "in the bottle",
+  "cLees": "months or years on the yeast",
+  "cBread": "bread and brioche aromas",
+  "cFilter": "then filtered in a tank",
+  "cTank": "in a pressurised tank",
+  "cWeeks": "a few weeks",
+  "cFresh": "fresh and fruity",
+  "cOne": "one fermentation only",
+  "cSweet": "sweet, low alcohol",
+  "cCloudy": "often cloudy",
+  "cCO2": "CO₂ added",
+  "cBig": "big bubbles, fade fast",
+  "tUnique": "a unique terroir",
+  "tChalk": "chalk",
+  "tChamp": "Champagne",
+  "tEng": "Southern England",
+  "tSame": "the same chalk",
+  "howT": "How are bubbles born?",
+  "hYeast": "yeast",
+  "hSugar": "sugar",
+  "hAlc": "alcohol",
+  "hCO2": "carbon dioxide",
+  "listT": "The 6 main methods",
+  "cBottle2": "2nd fermentation in the bottle",
+  "tMarl": "marl",
+  "tLime": "limestone",
+  "tFoss": "marine fossils",
+  "tSea": "ancient sea floors",
+  "hStill": "still wine, no bubbles",
+  "hGone": "the gas escapes",
+  "hFirst": "1st fermentation: tank or barrel",
+  "hTrap": "gas trapped: bubbles",
+  "cDose": "dosage: wine and sugar"
+ },
+ "anchors": {
+  "mosaico": "mosaic",
+  "gesso": "chalk",
+  "marne": "marl",
+  "calcare": "limestone",
+  "mari": "seas",
+  "fossili": "fossils",
+  "passa": "runs",
+  "manica": "Channel",
+  "riaffiora": "surface",
+  "sud": "southern",
+  "spremere": "pressed",
+  "how:lievito": "Yeast",
+  "mangia": "eats",
+  "how:zucchero": "sugar",
+  "trasforma": "turns",
+  "alcol": "alcohol",
+  "how:anidride": "carbon",
+  "vasca": "tank",
+  "gas": "gas",
+  "fermo": "still",
+  "bottle:zucchero": "sugar",
+  "bottle:lievito": "yeast",
+  "seconda": "second",
+  "chiuso": "trapped",
+  "ogni": "every",
+  "quindici": "fifteen",
+  "wait:anni": "years",
+  "cellar:in": "in",
+  "finché": "until",
+  "toglie": "removed",
+  "aggiunge": "added",
+  "classico": "traditional",
+  "trasferimento": "transfer",
+  "martinotti": "tank",
+  "asti": "Asti",
+  "ancestrale": "ancestral",
+  "gassificazione": "carbonation",
+  "pane": "bread",
+  "mesi": "months",
+  "filtra": "filtered",
+  "autoclave": "pressurised",
+  "poche": "few",
+  "prosecco": "Prosecco",
+  "fermata": "stopped",
+  "dolce": "sweet",
+  "imbottiglia": "bottled",
+  "ancestral:lievito": "yeast",
+  "gas:anidride": "carbon",
+  "bibita": "soft",
+  "pay:anni": "years"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Champagne or Prosecco: what's the difference?"
+  },
+  {
+   "scene": "hook",
+   "text": "The difference is all in the bubbles."
+  },
+  {
+   "scene": "how",
+   "text": "But how are bubbles born? Yeast eats sugar and turns it into alcohol and carbon dioxide."
+  },
+  {
+   "scene": "how",
+   "text": "In the first fermentation, in a tank or a barrel, the gas escapes: you get a still wine, with no bubbles."
+  },
+  {
+   "scene": "list",
+   "text": "To trap it in the wine, there are six main methods: traditional, transfer, tank, Asti, ancestral and carbonation."
+  },
+  {
+   "scene": "classic",
+   "text": "One: the traditional method. Sugar and yeast are added, and the second fermentation happens in every bottle. The yeast stays in the wine for months or years, breaks down and gives it aromas of bread and brioche. At the end, the sediment is removed by disgorging. That's how Champagne, Franciacorta, Trento and Cava are made."
+  },
+  {
+   "scene": "transfer",
+   "text": "Two: the transfer method. The second fermentation happens in the bottle, then the wine is moved to a pressurised tank and filtered all at once."
+  },
+  {
+   "scene": "charmat",
+   "text": "Three: the tank method, also called Charmat or Martinotti. The second fermentation happens in a pressurised tank, in just a few weeks: the wine stays fresh and fruity, like most Prosecco.",
+   "say": "Three: the tank method, also called Sharmah or Marteenotti. The second fermentation happens in a pressurised tank, in just a few weeks: the wine stays fresh and fruity, like most Prosecco."
+  },
+  {
+   "scene": "asti",
+   "text": "Four: the Asti method. A single fermentation in a tank, stopped early by chilling: sugar is left, so the wine is sweet and low in alcohol."
+  },
+  {
+   "scene": "ancestral",
+   "text": "Five: the ancestral method. The wine is bottled before fermentation finishes: it's often cloudy, because the yeast stays inside."
+  },
+  {
+   "scene": "gas",
+   "text": "Six: carbonation. No second fermentation: carbon dioxide is added, like in a soft drink. It's cheap, but the bubbles are big and fade fast."
+  },
+  {
+   "scene": "pay",
+   "text": "Same gas, six different paths: that's why every sparkling wine has its own style, and its own price."
+  },
+  {
+   "scene": "ask",
+   "text": "Did you know?"
+  },
+  {
+   "scene": "ask",
+   "text": "Send this to the friend who calls every sparkling wine Champagne."
+  },
+  {
+   "scene": "end",
+   "text": "On The Wine Goat you can train for your WSET exam, or simply learn about wine by playing."
+  }
+ ]
+}

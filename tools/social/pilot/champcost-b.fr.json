@@ -1,0 +1,175 @@
+{
+ "topic": "champcost",
+ "lang": "fr",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "id": "bollicine-metodi",
+ "labels": {
+  "q1": "Champagne ou prosecco :",
+  "q2": "quelle différence ?",
+  "years": "ans",
+  "prosecco": "Prosecco",
+  "comment": "Envoyez-le à cet ami",
+  "kgN": "160 kg",
+  "lN": "102 L",
+  "mClassic": "Méthode traditionnelle",
+  "mTransfer": "Méthode de transfert",
+  "mCharmat": "Méthode Charmat · cuve close",
+  "mAsti": "Méthode Asti",
+  "mAnc": "Méthode ancestrale",
+  "mGas": "Gazéification",
+  "eClassic": "Champagne · Franciacorta · Trento · Cava",
+  "eCharmat": "Prosecco",
+  "eAsti": "Asti · Moscato d’Asti",
+  "eAnc": "Pét-nat",
+  "eGas": "mousseux bon marché",
+  "cBottle": "en bouteille",
+  "cLees": "des mois ou des années sur lies",
+  "cBread": "arômes de pain et de brioche",
+  "cFilter": "puis filtré en cuve",
+  "cTank": "en cuve close",
+  "cWeeks": "quelques semaines",
+  "cFresh": "frais et fruité",
+  "cOne": "une seule fermentation",
+  "cSweet": "doux, peu d’alcool",
+  "cCloudy": "souvent trouble",
+  "cCO2": "CO₂ ajouté",
+  "cBig": "grosses bulles, vite parties",
+  "tUnique": "un terroir unique",
+  "tChalk": "craie",
+  "tChamp": "Champagne",
+  "tEng": "Sud de l’Angleterre",
+  "tSame": "la même craie",
+  "howT": "Comment naissent les bulles ?",
+  "hYeast": "levure",
+  "hSugar": "sucre",
+  "hAlc": "alcool",
+  "hCO2": "gaz carbonique",
+  "listT": "Les 6 méthodes principales",
+  "cBottle2": "2ᵉ fermentation en bouteille",
+  "tMarl": "marnes",
+  "tLime": "calcaire",
+  "tFoss": "fossiles marins",
+  "tSea": "fonds d’anciennes mers",
+  "hStill": "vin tranquille, sans bulles",
+  "hGone": "le gaz s’échappe",
+  "hFirst": "1ʳᵉ fermentation : en cuve ou en fût",
+  "hTrap": "le gaz reste prisonnier : des bulles",
+  "cDose": "dosage : vin et sucre"
+ },
+ "anchors": {
+  "mosaico": "mosaïque",
+  "gesso": "craie",
+  "marne": "marnes",
+  "calcare": "calcaire",
+  "mari": "mers",
+  "fossili": "fossiles",
+  "passa": "passe",
+  "manica": "Manche",
+  "riaffiora": "réapparaît",
+  "sud": "sud",
+  "spremere": "presser",
+  "how:lievito": "levure",
+  "mangia": "mange",
+  "how:zucchero": "sucre",
+  "trasforma": "transforme",
+  "alcol": "alcool",
+  "how:anidride": "gaz",
+  "vasca": "cuve",
+  "gas": "gaz",
+  "fermo": "tranquille",
+  "bottle:zucchero": "sucre",
+  "bottle:lievito": "levures",
+  "seconda": "seconde",
+  "chiuso": "prisonnier",
+  "ogni": "chaque",
+  "quindici": "quinze",
+  "wait:anni": "ans",
+  "cellar:in": "dans",
+  "finché": "jusqu’à",
+  "toglie": "retire",
+  "aggiunge": "ajoute",
+  "classico": "traditionnelle",
+  "trasferimento": "transfert",
+  "martinotti": "Charmat",
+  "asti": "Asti",
+  "ancestrale": "ancestrale",
+  "gassificazione": "gazéification",
+  "pane": "pain",
+  "mesi": "mois",
+  "filtra": "filtré",
+  "autoclave": "pression",
+  "poche": "quelques",
+  "prosecco": "proseccos",
+  "fermata": "arrêtée",
+  "dolce": "doux",
+  "imbottiglia": "bouteille",
+  "ancestral:lievito": "levure",
+  "gas:anidride": "gaz",
+  "bibita": "soda",
+  "pay:anni": "années"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Champagne ou prosecco : quelle est la différence ?"
+  },
+  {
+   "scene": "hook",
+   "text": "Toute la différence est dans les bulles."
+  },
+  {
+   "scene": "how",
+   "text": "Mais comment naissent les bulles ? La levure mange le sucre et le transforme en alcool et en gaz carbonique."
+  },
+  {
+   "scene": "how",
+   "text": "Lors de la première fermentation, en cuve ou en fût, le gaz s’échappe : on obtient un vin tranquille, sans bulles."
+  },
+  {
+   "scene": "list",
+   "text": "Pour le piéger dans le vin, il existe six méthodes principales : traditionnelle, transfert, Charmat, Asti, ancestrale et gazéification."
+  },
+  {
+   "scene": "classic",
+   "text": "Un : la méthode traditionnelle. On ajoute du sucre et des levures, et la seconde fermentation a lieu dans chaque bouteille. La levure reste dans le vin pendant des mois ou des années, se décompose et lui donne des arômes de pain et de brioche. À la fin, on retire le dépôt : c’est le dégorgement. C’est ainsi que naissent le champagne, le franciacorta, le trento et le cava."
+  },
+  {
+   "scene": "transfer",
+   "text": "Deux : la méthode de transfert. La seconde fermentation se fait en bouteille, puis le vin passe dans une cuve sous pression, où il est filtré d’un seul coup."
+  },
+  {
+   "scene": "charmat",
+   "text": "Trois : la méthode Charmat, ou cuve close. La seconde fermentation a lieu en cuve sous pression, en quelques semaines : le vin reste frais et fruité, comme la plupart des proseccos."
+  },
+  {
+   "scene": "asti",
+   "text": "Quatre : la méthode Asti. Une seule fermentation en cuve, arrêtée tôt par le froid : il reste du sucre, donc le vin est doux et peu alcoolisé."
+  },
+  {
+   "scene": "ancestral",
+   "text": "Cinq : la méthode ancestrale. On met en bouteille avant la fin de la fermentation : le vin reste souvent trouble, car la levure reste à l’intérieur."
+  },
+  {
+   "scene": "gas",
+   "text": "Six : la gazéification. Pas de seconde fermentation : on ajoute du gaz carbonique, comme dans un soda. C’est bon marché, mais les bulles sont grosses et disparaissent vite.",
+   "say": "Six. La gazéification. Pas de seconde fermentation : on ajoute du gaz carbonique, comme dans un soda. C’est bon marché, mais les bulles sont grosses et disparaissent vite."
+  },
+  {
+   "scene": "pay",
+   "text": "Même gaz, six chemins différents : voilà pourquoi chaque vin effervescent a son style, et son prix."
+  },
+  {
+   "scene": "ask",
+   "text": "Le saviez-vous ?"
+  },
+  {
+   "scene": "ask",
+   "text": "Envoyez-le à l’ami qui appelle champagne toutes les bulles."
+  },
+  {
+   "scene": "end",
+   "text": "Sur The Wine Goat, vous vous entraînez pour l’examen WSET, ou vous découvrez le vin en jouant.",
+   "say": "Sur The Wine Goat, vous vous entraînez pour l’examen <sub alias=\"dabeulyou esse i ti\">WSET</sub>, ou vous découvrez le vin en jouant."
+  }
+ ]
+}

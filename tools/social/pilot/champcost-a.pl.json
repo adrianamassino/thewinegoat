@@ -1,0 +1,197 @@
+{
+ "topic": "champcost",
+ "lang": "pl",
+ "voice": "pl-PL-ZofiaNeural",
+ "id": "champagne-perche",
+ "labels": {
+  "q1": "Dlaczego szampan",
+  "q2": "jest taki drogi?",
+  "years": "lata",
+  "prosecco": "Prosecco",
+  "comment": "Wyślij to temu znajomemu",
+  "kgN": "160 kg",
+  "lN": "102 l",
+  "mClassic": "Metoda tradycyjna",
+  "mTransfer": "Metoda transferowa",
+  "mCharmat": "Metoda Charmata · Martinottiego",
+  "mAsti": "Metoda Asti",
+  "mAnc": "Metoda ancestralna",
+  "mGas": "Gazowanie",
+  "eClassic": "Szampan · Franciacorta · Trento · Cava",
+  "eCharmat": "Prosecco",
+  "eAsti": "Asti · Moscato d’Asti",
+  "eAnc": "Pét-nat",
+  "eGas": "tanie wina musujące",
+  "cBottle": "w butelce",
+  "cLees": "miesiące lub lata na drożdżach",
+  "cBread": "aromaty chleba i brioszki",
+  "cFilter": "potem filtrowane w zbiorniku",
+  "cTank": "w zbiorniku ciśnieniowym",
+  "cWeeks": "kilka tygodni",
+  "cFresh": "świeże i owocowe",
+  "cOne": "jedna fermentacja",
+  "cSweet": "słodkie, mało alkoholu",
+  "cCloudy": "często mętne",
+  "cCO2": "dodany CO₂",
+  "cBig": "duże bąbelki, szybko znikają",
+  "tUnique": "wyjątkowy teren",
+  "tChalk": "kreda",
+  "tChamp": "Szampania",
+  "tEng": "Południe Anglii",
+  "tSame": "ta sama kreda",
+  "howT": "Skąd biorą się bąbelki?",
+  "hYeast": "drożdże",
+  "hSugar": "cukier",
+  "hAlc": "alkohol",
+  "hCO2": "dwutlenek węgla",
+  "listT": "6 głównych metod",
+  "cBottle2": "2. fermentacja w butelce",
+  "tMarl": "margle",
+  "tLime": "wapień",
+  "tFoss": "skamieniałości morskie",
+  "tSea": "dno dawnych mórz",
+  "hStill": "wino spokojne, bez bąbelków",
+  "hGone": "gaz ucieka",
+  "hFirst": "1. fermentacja: w kadzi lub beczce",
+  "hTrap": "gaz zamknięty: bąbelki",
+  "cDose": "dosage: wino i cukier"
+ },
+ "anchors": {
+  "mosaico": "mozaika",
+  "gesso": "kreda",
+  "marne": "margle",
+  "calcare": "wapień",
+  "mari": "mórz",
+  "fossili": "skamieniałości",
+  "passa": "biegnie",
+  "manica": "Manche",
+  "riaffiora": "wychodzi",
+  "sud": "południu",
+  "spremere": "wycisnąć",
+  "how:lievito": "Drożdże",
+  "mangia": "zjadają",
+  "how:zucchero": "cukier",
+  "trasforma": "zamieniają",
+  "alcol": "alkohol",
+  "how:anidride": "dwutlenek",
+  "vasca": "kadzi",
+  "gas": "gaz",
+  "fermo": "spokojne",
+  "bottle:zucchero": "cukier",
+  "bottle:lievito": "drożdże",
+  "seconda": "druga",
+  "chiuso": "zamknięty",
+  "ogni": "każdej",
+  "quindici": "piętnaście",
+  "wait:anni": "lata",
+  "cellar:in": "w",
+  "finché": "aż",
+  "toglie": "usuwa",
+  "aggiunge": "dodaje",
+  "classico": "tradycyjna",
+  "trasferimento": "transferowa",
+  "martinotti": "Charmata",
+  "asti": "Asti",
+  "ancestrale": "ancestralna",
+  "gassificazione": "gazowanie",
+  "pane": "chleba",
+  "mesi": "miesiące",
+  "filtra": "filtruje",
+  "autoclave": "zbiorniku",
+  "poche": "kilka",
+  "prosecco": "prosecco",
+  "fermata": "zatrzymana",
+  "dolce": "słodkie",
+  "imbottiglia": "butelkuje",
+  "ancestral:lievito": "drożdże",
+  "gas:anidride": "dwutlenek",
+  "bibita": "napoju",
+  "pay:anni": "lata"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Dlaczego szampan jest taki drogi?"
+  },
+  {
+   "scene": "hook",
+   "text": "Nie płacisz tylko za wino: płacisz za czas."
+  },
+  {
+   "scene": "terroir",
+   "text": "I za wyjątkowy teren: pod winnicami kryje się mozaika gleb, przede wszystkim kreda, margle i wapień, powstałe na dnie dawnych mórz i bogate w skamieniałości."
+  },
+  {
+   "scene": "eng",
+   "text": "Ta sama kreda biegnie pod kanałem La Manche i wychodzi na powierzchnię na południu Anglii.",
+   "say": "Ta sama kreda biegnie pod kanałem <sub alias=\"la mansz\">La Manche</sub> i wychodzi na powierzchnię na południu Anglii."
+  },
+  {
+   "scene": "hand",
+   "text": "W Szampanii winogrona zbiera się wyłącznie ręcznie, grono po gronie."
+  },
+  {
+   "scene": "juice",
+   "text": "A ze 160 kilogramów winogron można wycisnąć najwyżej 102 litry moszczu."
+  },
+  {
+   "scene": "how",
+   "text": "Ale skąd biorą się bąbelki? Drożdże zjadają cukier i zamieniają go w alkohol i dwutlenek węgla."
+  },
+  {
+   "scene": "how",
+   "text": "Podczas pierwszej fermentacji, w kadzi albo w beczce, gaz ucieka: powstaje wino spokojne, bez bąbelków."
+  },
+  {
+   "scene": "bottle",
+   "text": "Potem dodaje się cukier i drożdże, a druga fermentacja zachodzi w każdej butelce: gaz zostaje zamknięty i zamienia się w bąbelki."
+  },
+  {
+   "scene": "wait",
+   "text": "W piwnicy wino leżakuje co najmniej piętnaście miesięcy."
+  },
+  {
+   "scene": "wait",
+   "text": "Rocznikowe, z winogron jednego rocznika, co najmniej trzy lata."
+  },
+  {
+   "scene": "cellar",
+   "text": "Miliony butelek czekają w kilometrach korytarzy wykutych w kredzie."
+  },
+  {
+   "scene": "riddle",
+   "text": "Każdą butelkę obraca się i przechyla, aż osad z drożdży zsunie się do szyjki."
+  },
+  {
+   "scene": "disg",
+   "text": "Potem zamraża się szyjkę, usuwa osad i dodaje dosage: odrobinę wina z cukrem.",
+   "say": "Potem zamraża się szyjkę, usuwa osad i dodaje <sub alias=\"dozaż\">dosage</sub>: odrobinę wina z cukrem."
+  },
+  {
+   "scene": "list",
+   "text": "Ale to tylko jeden ze sposobów na bąbelki. Głównych metod jest sześć: tradycyjna, transferowa, Charmata, Asti, ancestralna i gazowanie.",
+   "say": "Ale to tylko jeden ze sposobów na bąbelki. Głównych metod jest sześć: tradycyjna, transferowa, <sub alias=\"Szarmata\">Charmata</sub>, Asti, ancestralna i gazowanie."
+  },
+  {
+   "scene": "list",
+   "text": "Opowiem o nich po kolei w następnym filmie."
+  },
+  {
+   "scene": "pay",
+   "text": "Oto za co płacisz w kieliszku szampana: wyjątkowy teren i lata czekania."
+  },
+  {
+   "scene": "ask",
+   "text": "Wiedzieliście?"
+  },
+  {
+   "scene": "ask",
+   "text": "Wyślij to znajomemu, który mówi, że szampan to tylko marketing."
+  },
+  {
+   "scene": "end",
+   "text": "W The Wine Goat przygotujesz się do egzaminu WSET albo poznasz wino przez zabawę.",
+   "say": "W <sub alias=\"de łajn gołt\">The Wine Goat</sub> przygotujesz się do egzaminu <sub alias=\"dablju es i ti\">WSET</sub> albo poznasz wino przez zabawę."
+  }
+ ]
+}
