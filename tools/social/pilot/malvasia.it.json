@@ -1,0 +1,71 @@
+{
+ "topic": "malvasia",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "malvasia",
+ "labels": {
+  "a1": "Malvasia",
+  "a2": "un nome, tante uve",
+  "mon": "Monemvasia · Peloponneso",
+  "ven": "Venezia: le «malvasie»",
+  "dna": "non tutte parenti",
+  "where": "Italia · Spagna · Croazia · Grecia",
+  "nera": "anche Malvasia nera",
+  "styles": "secco · dolce · fortificato",
+  "madeira": "Madeira: Malmsey",
+  "end1": "Un nome,",
+  "end2": "tante uve"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Malvasia non è un’uva sola: è un nome che portano tante uve diverse.",
+   "say": "Malvasìa non è un’uva sola: è un nome che portano tante uve diverse."
+  },
+  {
+   "scene": "name",
+   "text": "Il nome viene da Monemvasia, una fortezza bizantina sulla costa del Peloponneso.",
+   "say": "Il nome viene da <sub alias=\"Monemvasìa\">Monemvasia</sub>, una fortezza bizantina sulla costa del Peloponneso."
+  },
+  {
+   "scene": "venice",
+   "text": "Nel Medioevo la commerciavano i mercanti veneziani: a Venezia le botteghe del vino si chiamavano malvasie."
+  },
+  {
+   "scene": "dna",
+   "text": "Ma molte uve si chiamano Malvasia senza essere davvero parenti.",
+   "say": "Ma molte uve si chiamano Malvasìa senza essere davvero parenti."
+  },
+  {
+   "scene": "where",
+   "text": "Oggi si trovano in Italia, dal Friuli alla Sicilia e alla Sardegna, ma anche in Spagna, in Croazia e in Grecia."
+  },
+  {
+   "scene": "nera",
+   "text": "Quasi tutte sono bianche, ma esiste anche una Malvasia nera.",
+   "say": "Quasi tutte sono bianche, ma esiste anche una Malvasìa nera."
+  },
+  {
+   "scene": "styles",
+   "text": "Se ne fanno vini secchi, dolci e fortificati."
+  },
+  {
+   "scene": "madeira",
+   "text": "A Madeira, per esempio, il Malmsey è un vino fortificato e dolce.",
+   "say": "A Madeira, per esempio, il <lang xml:lang=\"en-GB\">Malmsey</lang> è un vino fortificato e dolce."
+  },
+  {
+   "scene": "pay",
+   "text": "Un nome, tante uve."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

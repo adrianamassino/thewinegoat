@@ -1,0 +1,71 @@
+{
+ "topic": "vernaccia",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "vernaccia",
+ "labels": {
+  "a1": "Vernaccia di San Gimignano",
+  "a2": "la prima DOC d’Italia",
+  "doc": "DOC 1966",
+  "docg": "DOCG 1993",
+  "town": "San Gimignano · Toscana",
+  "y1276": "1276",
+  "dante": "Dante · Purgatorio XXIV",
+  "quote": "«e purga per digiuno l’anguille di Bolsena e la vernaccia»",
+  "taste": "secco · acidità vivace · finale amarognolo",
+  "min90": "almeno 90% Vernaccia",
+  "ris": "Riserva: 12 mesi, 4 in bottiglia",
+  "end1": "Prima DOC d’Italia,",
+  "end2": "e 750 anni di storia"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Il primo vino DOC d’Italia è un bianco toscano: la Vernaccia di San Gimignano."
+  },
+  {
+   "scene": "doc",
+   "text": "Ottenne la DOC nel 1966, e la DOCG nel 1993.",
+   "say": "Ottenne la DOC nel 1966, e la <sub alias=\"di o ci gi\">DOCG</sub> nel 1993."
+  },
+  {
+   "scene": "town",
+   "text": "Nasce intorno a San Gimignano, il borgo delle torri."
+  },
+  {
+   "scene": "y1276",
+   "text": "Il primo documento che la nomina è del 1276, negli archivi del paese."
+  },
+  {
+   "scene": "dante",
+   "text": "Anche Dante la cita, nel Purgatorio: papa Martino IV amava le anguille di Bolsena marinate nella Vernaccia.",
+   "say": "Anche Dante la cita, nel Purgatorio: papa Martino quarto amava le anguille di Bolsena marinate nella Vernaccia."
+  },
+  {
+   "scene": "quote",
+   "text": "«E purga per digiuno l’anguille di Bolsena e la vernaccia.»"
+  },
+  {
+   "scene": "taste",
+   "text": "È un bianco secco, con un’acidità vivace e un finale leggermente amarognolo."
+  },
+  {
+   "scene": "rules",
+   "text": "Deve avere almeno il 90% di Vernaccia, e la Riserva affina almeno dodici mesi, quattro in bottiglia."
+  },
+  {
+   "scene": "pay",
+   "text": "Prima DOC d’Italia, e 750 anni di storia.",
+   "say": "Prima DOC d’Italia, e settecentocinquanta anni di storia."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "topic": "grillo",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "grillo",
+ "labels": {
+  "a1": "Grillo",
+  "a2": "dal Marsala al bianco",
+  "heat": "resiste al caldo · matura tardi",
+  "dna": "Catarratto × Zibibbo?",
+  "y1873": "1873",
+  "trapani": "Trapani, 1897",
+  "marsala": "Marsala",
+  "phyl": "fillossera, ~1880",
+  "repl": "Catarratto · Inzolia",
+  "ha": "ettari in Italia",
+  "taste": "ricco · agrumi · erbe",
+  "end1": "Un Grillo",
+  "end2": "che ha fatto un bel salto"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In Sicilia c’è un’uva che sopporta il caldo e un tempo serviva per il Marsala: il Grillo."
+  },
+  {
+   "scene": "heat",
+   "text": "Resiste alle alte temperature, e matura tardi."
+  },
+  {
+   "scene": "dna",
+   "text": "Secondo un’analisi del DNA del 2007, è probabilmente un incrocio naturale tra Catarratto e Zibibbo.",
+   "say": "Secondo un’analisi del DNA del 2007, è probabilmente un incrocio naturale tra Catarràtto e Zibìbbo."
+  },
+  {
+   "scene": "y1873",
+   "text": "Le prime notizie risalgono al 1873, e nel 1897 era già molto diffuso in provincia di Trapani."
+  },
+  {
+   "scene": "marsala",
+   "text": "Era un’uva importante per il Marsala, fino all’arrivo della fillossera, verso il 1880."
+  },
+  {
+   "scene": "repl",
+   "text": "Poi fu sostituito da uve più produttive, come il Catarratto e l’Inzolia.",
+   "say": "Poi fu sostituito da uve più produttive, come il Catarràtto e l’Inzòlia."
+  },
+  {
+   "scene": "back",
+   "text": "Ma è tornato: in Italia è passato da circa 1.800 ettari nel 2000 a quasi 6.300 nel 2010."
+  },
+  {
+   "scene": "taste",
+   "text": "Dà bianchi ricchi, con profumi di agrumi e di erbe."
+  },
+  {
+   "scene": "pay",
+   "text": "Un Grillo che ha fatto un bel salto."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

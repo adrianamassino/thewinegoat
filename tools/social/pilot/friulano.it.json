@@ -1,0 +1,69 @@
+{
+ "topic": "friulano",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "friulano",
+ "labels": {
+  "a1": "Friulano",
+  "a2": "l’uva che ha cambiato nome",
+  "tocai": "Tocai",
+  "tokaji": "Tokaji · Ungheria",
+  "court": "Corte di giustizia europea",
+  "y2007": "dal 2007: Friulano",
+  "none": "nel Tokaji non c’è",
+  "grape": "Sauvignonasse · dalla Francia",
+  "c800": "XIX secolo",
+  "where": "Friuli Venezia Giulia · Veneto",
+  "taste": "floreale · fruttato · mandorla",
+  "end1": "Cambia il nome,",
+  "end2": "non il vino"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Fino al 2007 si chiamava Tocai. Poi ha dovuto cambiare nome: oggi è il Friulano.",
+   "say": "Fino al 2007 si chiamava Tocài. Poi ha dovuto cambiare nome: oggi è il Friulano."
+  },
+  {
+   "scene": "why",
+   "text": "Il nome si confondeva con il Tokaji, il celebre vino dolce dell’Ungheria.",
+   "say": "Il nome si confondeva con il <sub alias=\"Tòkai\">Tokaji</sub>, il celebre vino dolce dell’Ungheria."
+  },
+  {
+   "scene": "court",
+   "text": "Dopo una sentenza della Corte di giustizia europea, dal 2007 in etichetta non si può più scrivere Tocai.",
+   "say": "Dopo una sentenza della Corte di giustizia europea, dal 2007 in etichetta non si può più scrivere Tocài."
+  },
+  {
+   "scene": "none",
+   "text": "Eppure nel Tokaji ungherese quest’uva non c’è proprio.",
+   "say": "Eppure nel <sub alias=\"Tòkai\">Tokaji</sub> ungherese quest’uva non c’è proprio."
+  },
+  {
+   "scene": "grape",
+   "text": "L’uva è il Sauvignonasse, una varietà francese arrivata in Italia nell’Ottocento.",
+   "say": "L’uva è il <lang xml:lang=\"fr-FR\">Sauvignonasse</lang>, una varietà francese arrivata in Italia nell’Ottocento."
+  },
+  {
+   "scene": "where",
+   "text": "Oggi cresce soprattutto in Friuli Venezia Giulia, dal Collio ai Colli Orientali, e in parte del Veneto."
+  },
+  {
+   "scene": "taste",
+   "text": "Dà un bianco di buon corpo, con profumi floreali e fruttati e un finale di mandorla."
+  },
+  {
+   "scene": "pay",
+   "text": "Cambia il nome, non il vino."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

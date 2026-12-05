@@ -1,0 +1,80 @@
+{
+ "topic": "muller",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "muller",
+ "labels": {
+  "a1": "Müller-Thurgau",
+  "a2": "un’uva con nome e cognome",
+  "y1882": "1882",
+  "who": "Hermann Müller · Turgovia",
+  "gei": "Geisenheim · Germania",
+  "name": "Müller + Thurgau",
+  "thought": "Riesling × Silvaner?",
+  "dna": "Riesling × Madeleine Royale",
+  "traits": "matura presto · tanta uva · climi freschi",
+  "de": "la bianca più coltivata in Germania",
+  "riesling": "poi il Riesling, intorno al 2000",
+  "rivaner": "anche «Rivaner»",
+  "italy": "Italia: soprattutto al Nord",
+  "end1": "Un’uva",
+  "end2": "con nome e cognome"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "C’è un’uva che ha un inventore e una data di nascita: il Müller-Thurgau.",
+   "say": "C’è un’uva che ha un inventore e una data di nascita: il <lang xml:lang=\"de-DE\">Müller-Thurgau</lang>."
+  },
+  {
+   "scene": "who",
+   "text": "L’ha creata nel 1882 Hermann Müller, un botanico svizzero del cantone di Turgovia.",
+   "say": "L’ha creata nel 1882 <lang xml:lang=\"de-DE\">Hermann Müller</lang>, un botanico svizzero del cantone di Turgovia."
+  },
+  {
+   "scene": "gei",
+   "text": "Lavorava a Geisenheim, in Germania, in un istituto dedicato alla vite.",
+   "say": "Lavorava a <lang xml:lang=\"de-DE\">Geisenheim</lang>, in Germania, in un istituto dedicato alla vite."
+  },
+  {
+   "scene": "name",
+   "text": "Per questo l’uva porta il suo nome e quello della sua terra."
+  },
+  {
+   "scene": "dna",
+   "text": "Lui pensava di aver incrociato Riesling e Silvaner, ma il DNA ha mostrato un altro genitore: la Madeleine Royale.",
+   "say": "Lui pensava di aver incrociato <lang xml:lang=\"de-DE\">Riesling</lang> e <lang xml:lang=\"de-DE\">Silvaner</lang>, ma il DNA ha mostrato un altro genitore: la <lang xml:lang=\"fr-FR\">Madeleine Royale</lang>."
+  },
+  {
+   "scene": "traits",
+   "text": "Matura presto e dà tanta uva: per questo piaceva nei climi freschi."
+  },
+  {
+   "scene": "de",
+   "text": "Per anni è stata la bianca più coltivata della Germania, finché il Riesling l’ha superata, intorno al 2000.",
+   "say": "Per anni è stata la bianca più coltivata della Germania, finché il <lang xml:lang=\"de-DE\">Riesling</lang> l’ha superata, intorno al 2000."
+  },
+  {
+   "scene": "rivaner",
+   "text": "Nei vini secchi a volte si chiama Rivaner.",
+   "say": "Nei vini secchi a volte si chiama <lang xml:lang=\"de-DE\">Rivaner</lang>."
+  },
+  {
+   "scene": "italy",
+   "text": "E in Italia si coltiva soprattutto al Nord."
+  },
+  {
+   "scene": "pay",
+   "text": "Un’uva con nome e cognome."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
