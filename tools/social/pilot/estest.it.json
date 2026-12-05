@@ -19,7 +19,8 @@
  "lines": [
   {
    "scene": "hook",
-   "text": "Un vino con tre punti esclamativi nel nome: Est! Est!! Est!!!"
+   "text": "Un vino con tre punti esclamativi nel nome: Est! Est!! Est!!!",
+   "say": "Un vino con tre punti esclamativi nel nome: Est, Est, Est."
   },
   {
    "scene": "legend",
@@ -36,7 +37,8 @@
   },
   {
    "scene": "mtf",
-   "text": "A Montefiascone il vino era così buono che scrisse: Est! Est!! Est!!!"
+   "text": "A Montefiascone il vino era così buono che scrisse: Est! Est!! Est!!!",
+   "say": "A Montefiascone il vino era così buono che scrisse: Est, Est, Est."
   },
   {
    "scene": "stayed",
@@ -48,7 +50,8 @@
   },
   {
    "scene": "doc",
-   "text": "Oggi Est! Est!! Est!!! di Montefiascone è una DOC del Lazio, vicino al lago di Bolsena."
+   "text": "Oggi Est! Est!! Est!!! di Montefiascone è una DOC del Lazio, vicino al lago di Bolsena.",
+   "say": "Oggi Est, Est, Est, di Montefiascone è una DOC del Lazio, vicino al lago di Bolsena."
   },
   {
    "scene": "pay",

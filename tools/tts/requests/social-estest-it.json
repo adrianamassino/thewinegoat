@@ -1,9 +1,9 @@
 {
- "note": "reel estest (it)",
+ "note": "estest: say the three Est with commas so all three are heard",
  "clips": [
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Un vino con tre punti esclamativi nel nome: Est! Est!! Est!!!"
+   "text": "Un vino con tre punti esclamativi nel nome: Est, Est, Est."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -20,7 +20,7 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "A Montefiascone il vino era così buono che scrisse: Est! Est!! Est!!!"
+   "text": "A Montefiascone il vino era così buono che scrisse: Est, Est, Est."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -32,7 +32,7 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Oggi Est! Est!! Est!!! di Montefiascone è una DOC del Lazio, vicino al lago di Bolsena."
+   "text": "Oggi Est, Est, Est, di Montefiascone è una DOC del Lazio, vicino al lago di Bolsena."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
