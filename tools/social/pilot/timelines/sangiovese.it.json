@@ -1,0 +1,179 @@
+{
+ "id": "sangiovese",
+ "lang": "it",
+ "topic": "sangiovese",
+ "labels": {
+  "q1": "Che cos’hanno",
+  "q2": "in comune?",
+  "chianti": "Chianti Classico",
+  "brunello": "Brunello",
+  "nobile": "Vino Nobile",
+  "morellino": "Morellino",
+  "sangiovese": "Sangiovese",
+  "most": "l’uva più coltivata d’Italia",
+  "ha": "67.634 ettari",
+  "glera": "Glera",
+  "pgrigio": "Pinot Grigio",
+  "source": "dati ISMEA 2021",
+  "latin": "SANGVIS IOVIS",
+  "blood": "il sangue di Giove",
+  "legend": "tradizione",
+  "dna": "DNA",
+  "p1": "Ciliegiolo",
+  "p2": "Calabrese di Montenuovo",
+  "south": "antica uva del Sud",
+  "toscana": "Toscana",
+  "firenze": "Firenze",
+  "siena": "Siena",
+  "min80": "almeno 80%",
+  "only": "100% Sangiovese",
+  "prugnolo": "Prugnolo Gentile",
+  "min70": "almeno 70%",
+  "grapeM": "uva Montepulciano",
+  "abruzzo": "Abruzzo",
+  "townM": "Montepulciano (Toscana)",
+  "maremma": "Maremma",
+  "min85": "almeno 85%",
+  "cherry": "ciliegia",
+  "plum": "prugna",
+  "herbs": "erbe aromatiche",
+  "acid": "acidità",
+  "tannin": "tannini",
+  "years": "con gli anni",
+  "leather": "cuoio",
+  "earth": "terra",
+  "tobacco": "tabacco",
+  "end1": "Un’uva sola,",
+  "end2": "tanti nomi",
+  "comment": "Mandalo a quell’amico",
+  "a1": "La stessa uva:",
+  "a2": "il Sangiovese",
+  "v1": "67.634",
+  "v2": "38.892",
+  "v3": "32.335"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Brunello, Chianti, Vino Nobile e Morellino: che cos’hanno in comune?",
+   "t": 0.35,
+   "d": 4.914
+  },
+  {
+   "i": 1,
+   "scene": "hook",
+   "text": "La stessa uva: il Sangiovese.",
+   "t": 5.464,
+   "d": 2.383
+  },
+  {
+   "i": 2,
+   "scene": "most",
+   "text": "È l’uva più coltivata d’Italia: oltre sessantacinquemila ettari.",
+   "t": 8.267,
+   "d": 4.034
+  },
+  {
+   "i": 3,
+   "scene": "name",
+   "text": "Il nome, secondo la tradizione, viene dal latino sanguis Jovis: il sangue di Giove.",
+   "t": 12.721,
+   "d": 5.533
+  },
+  {
+   "i": 4,
+   "scene": "dna",
+   "text": "Ma il DNA racconta un’altra storia: è figlio del Ciliegiolo e di un’antica uva del Sud, il Calabrese di Montenuovo.",
+   "t": 18.674,
+   "d": 7.091
+  },
+  {
+   "i": 5,
+   "scene": "tuscany",
+   "text": "E in Toscana cambia nome da un paese all’altro.",
+   "t": 26.185,
+   "d": 2.589
+  },
+  {
+   "i": 6,
+   "scene": "chianti",
+   "text": "Nel Chianti Classico è almeno l’ottanta per cento del vino.",
+   "t": 29.193,
+   "d": 3.207
+  },
+  {
+   "i": 7,
+   "scene": "brunello",
+   "text": "A Montalcino lo chiamano Brunello, e lì il vino è solo Sangiovese.",
+   "t": 32.82,
+   "d": 4.044
+  },
+  {
+   "i": 8,
+   "scene": "nobile",
+   "text": "A Montepulciano diventa Prugnolo Gentile, l’anima del Vino Nobile.",
+   "t": 37.284,
+   "d": 4.161
+  },
+  {
+   "i": 9,
+   "scene": "trap",
+   "text": "Attenzione: l’uva Montepulciano è un’altra, e cresce soprattutto in Abruzzo.",
+   "t": 41.865,
+   "d": 5.126
+  },
+  {
+   "i": 10,
+   "scene": "morellino",
+   "text": "E in Maremma, a Scansano, si chiama Morellino.",
+   "t": 47.411,
+   "d": 3.414
+  },
+  {
+   "i": 11,
+   "scene": "taste",
+   "text": "Nel bicchiere: ciliegia, prugna ed erbe aromatiche, con acidità alta e tannini decisi.",
+   "t": 51.245,
+   "d": 5.926
+  },
+  {
+   "i": 12,
+   "scene": "age",
+   "text": "Con gli anni arrivano note di cuoio, terra e tabacco.",
+   "t": 57.591,
+   "d": 3.173
+  },
+  {
+   "i": 13,
+   "scene": "pay",
+   "text": "Un’uva sola, tanti nomi: in ogni paese, un Sangiovese diverso.",
+   "t": 61.184,
+   "d": 4.708
+  },
+  {
+   "i": 14,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 66.592,
+   "d": 0.902
+  },
+  {
+   "i": 15,
+   "scene": "ask",
+   "text": "Mandalo all’amico che ama i rossi toscani.",
+   "t": 67.694,
+   "d": 2.407
+  },
+  {
+   "i": 16,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 71.001,
+   "d": 5.154
+  }
+ ],
+ "dur": 79.36,
+ "voiceEnd": 76.16
+}

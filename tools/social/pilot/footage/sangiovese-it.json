@@ -1,0 +1,30 @@
+{
+ "name": "sangiovese-it",
+ "dur": 79.36,
+ "shots": [
+  {
+   "src": "pixabay",
+   "id": 229464,
+   "fx": 0.5,
+   "fy": 0.5,
+   "in": 0.5,
+   "note": "vineyard rows in Tuscany from a drone (4K)",
+   "at": 0,
+   "end": 8.52
+  },
+  {
+   "src": "pixabay",
+   "id": 229463,
+   "fx": 0.45,
+   "fy": 0.5,
+   "in": 2.0,
+   "note": "walking through a Tuscan vineyard at sunset (4K)",
+   "at": 61.13,
+   "end": 66.89
+  }
+ ],
+ "proxies": [
+  1.5,
+  62.63
+ ]
+}

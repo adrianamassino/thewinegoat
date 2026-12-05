@@ -40,14 +40,13 @@ function bolt(x0, y0, x1, y1, k, t) { if (k <= 0 || k >= 1) return; c.save(); c.
 function zone(M, key, s, cx, cy, k, on) { if (k <= 0) return; c.save(); c.globalAlpha = Math.min(1, k); drawMap(M, s, cx, cy, [[key, on ? 'rgba(140,42,79,.42)' : 'rgba(140,42,79,.2)', on ? K.wine : 'rgba(94,18,48,.5)', on ? 5 : 3, on ? 16 : 0]]); c.restore(); }
 /* ---------- shots ---------- */
 function shHook(t) { topShade(.65); bottomShade(.55);   // footage: a Tuscan vineyard from a drone
-  const f = io(seg(t, T.h2 - .2, T.sang - .1)), q = 1 - f;
-  if (q > 0) title2(TX.q1, TX.q2, 440, pop(t, .15, .5) * q, true, 96);
-  if (f > 0) title2(TX.a1, TX.a2, 440, pop(t, T.h2 - .1, .5), true, 96);
-  const B = [[TX.brunello, T.w1, 300, 790, '#1a1a1a', '#b8862b'], [TX.chianti, T.w2, 780, 790, '#7a1428', '#7a1428'], [TX.nobile, T.w3, 300, 1180, '#b8862b', '#5e1230'], [TX.morellino, T.w4, 780, 1180, '#2b4a9b', '#2b4a9b']];
-  B.forEach(([n, at, x, y, cap, band], i) => { const k = pop(t, at - .25, .45); if (k <= 0) return; const xx = lerp(x, lerp(x, 540, .35), f), yy = lerp(y, lerp(y, 980, .3), f), s = lerp(.78, .5, f);
-    c.save(); c.globalAlpha = 1 - .8 * f; bottleB(xx, yy, s, k, { capsule: cap, band }); c.restore();
-    c.save(); c.globalAlpha = 1 - .85 * f; tag(n, xx, yy + 210 * s + 30, k, true, 34); c.restore();
-    if (f > 0) { c.save(); c.globalAlpha = f * .85; c.strokeStyle = K.goldL; c.lineWidth = 5; c.setLineDash([16, 10]); c.beginPath(); c.moveTo(xx, yy); c.lineTo(540, 1000); c.stroke(); c.restore(); } });
+  const f = io(seg(t, T.h2 - .2, T.sang - .1)), q = 1 - seg(t, T.h2 - .55, T.h2 - .2);
+  if (q > 0) title2(TX.q1, TX.q2, 400, pop(t, .15, .5) * q, true, 96);
+  if (q <= 0) title2(TX.a1, TX.a2, 400, pop(t, T.h2 - .15, .5), true, 96);
+  const B = [[TX.brunello, T.w1, 300, 740, '#1a1a1a', '#b8862b'], [TX.chianti, T.w2, 780, 740, '#7a1428', '#7a1428'], [TX.nobile, T.w3, 300, 1280, '#b8862b', '#5e1230'], [TX.morellino, T.w4, 780, 1280, '#2b4a9b', '#2b4a9b']];
+  B.forEach(([n, at, x, y, cap, band], i) => { const k = pop(t, at - .25, .45); if (k <= 0) return; const xx = lerp(x, 540, f), yy = lerp(y, 1000, f), s = lerp(.86, .25, f);   // the four bottles fly into the bunch
+    if (f < 1) { c.save(); c.globalAlpha = 1 - f; bottleB(xx, yy, s, k, { capsule: cap, band }); c.restore(); }
+    if (f < .66) { c.save(); c.globalAlpha = 1 - f * 1.5; tag(n, xx, yy + 210 * s + 30, k, true, 34); c.restore(); } });
   const gk = pop(t, T.sang - .35, .5); if (gk > 0) { c.save(); c.translate(540, 1000); const z = Math.min(gk, 1.05); c.scale(z, z); grapes(0, 0, 2.1, GR.black, Math.sin(t * 1.4) * .03); c.restore(); tag(TX.sangiovese, 540, 1330, gk, false, 52, '#fff3c9'); sparkle(540, 1000, seg(t, T.sang - .2, T.sang + .6), 12, 120); } }
 function shMost(t) { bgPaper(t, .1); const a = S.most;
   tag(TX.most, 540, 450, pop(t, T.most - .3, .45), true, 44);
@@ -72,14 +71,14 @@ function shDna(t) { bgPaper(t, .1);
   const ck = pop(t, T.son - .2, .5); if (ck > 0) { c.save(); c.translate(540, 1250); c.scale(Math.min(ck, 1.05) * 1.1, Math.min(ck, 1.05) * 1.1); grapes(0, 0, 1, GR.black, 0, 7); c.restore(); tag(TX.sangiovese, 540, 1440, ck, false, 42, '#fff3c9'); } }
 function shTos(t) { sea(false); if (!SM) return; const M = SM.tos;
   const [cx, cy, s] = camEase([[S.tuscany, 520, 560, 1.0], [S.chianti, 575, 470, 1.9], [S.brunello, 630, 665, 2.1], [S.nobile, 705, 650, 2.1], [S.morellino, 560, 800, 1.8]], t);
-  drawMap(M, s, cx, cy, [['FRA', K.land2, '#b49a6c', 2], ['ITA', K.land2, '#b49a6c', 2], ['ITA:Liguria', null, 'rgba(138,106,58,.45)', 2], ['ITA:Emilia-Romagna', null, 'rgba(138,106,58,.45)', 2], ['ITA:Umbria', null, 'rgba(138,106,58,.45)', 2],
-    ['ITA:Lazio', null, 'rgba(138,106,58,.45)', 2], ['ITA:Marche', null, 'rgba(138,106,58,.45)', 2], ['ITA:Toscana', K.land, '#8a6a3a', 4]]);
+  drawMap(M, s, cx, cy, [['FRA', '#dfcfaa', '#b49a6c', 2], ['ITA', '#dfcfaa', '#b49a6c', 2], ['ITA:Liguria', null, 'rgba(138,106,58,.45)', 2], ['ITA:Emilia-Romagna', null, 'rgba(138,106,58,.45)', 2], ['ITA:Umbria', null, 'rgba(138,106,58,.45)', 2],
+    ['ITA:Lazio', null, 'rgba(138,106,58,.45)', 2], ['ITA:Marche', null, 'rgba(138,106,58,.45)', 2], ['ITA:Toscana', '#f8edd2', '#8a6a3a', 5]]);
   c.save(); cam(cx, cy, s); riverLine(M.riv.Arno, 1, s, 5); c.restore();
   const now = (a) => t >= a;
   zone(M, 'chianti', s, cx, cy, pop(t, T.ch - .2, .45), now(S.chianti) && !now(S.brunello)); zone(M, 'montalcino', s, cx, cy, pop(t, T.mtl - .2, .45), now(S.brunello) && !now(S.nobile));
   zone(M, 'montepulciano', s, cx, cy, pop(t, T.mtp - .2, .45), now(S.nobile) && !now(S.trap)); zone(M, 'scansano', s, cx, cy, pop(t, T.sca - .2, .45), now(S.morellino));
   const at = (n) => mapAt(M, n, s, cx, cy);
-  [['firenze', TX.firenze], ['siena', TX.siena]].forEach(([n, lab]) => { const [x, y] = at(n); c.fillStyle = K.ink; c.beginPath(); c.arc(x, y, 9, 0, 7); c.fill(); txt(lab, x + 18, y - 4, 30, { al: 'left', w: 700, col: K.ink }); });
+  [['firenze', TX.firenze], ['siena', TX.siena]].forEach(([n, lab]) => { const [x, y] = at(n); c.fillStyle = K.ink; c.beginPath(); c.arc(x, y, 9, 0, 7); c.fill(); txt(lab, x + 18, y - 4, 34, { al: 'left', w: 800, col: K.ink }); });
   [['montalcino', T.mtl], ['montepulciano', T.mtp], ['scansano', T.sca]].forEach(([n, a]) => { const [x, y] = at(n); pin(x, y, pop(t, a - .15, .4)); });
   tag(TX.toscana, 540, 450, pop(t, T.tos - .2, .45) * (1 - seg(t, S.chianti - .2, S.chianti + .2)), true, 50);
   if (now(S.chianti) && !now(S.brunello)) { tag(TX.chianti, 540, 450, pop(t, T.ch - .2, .45), true, 50); tag(TX.min80, 540, 1340, pop(t, T.c80 - .2, .45), false, 46); }
