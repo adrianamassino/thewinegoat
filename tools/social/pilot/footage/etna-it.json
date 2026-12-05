@@ -1,0 +1,41 @@
+{
+ "name": "etna-it",
+ "dur": 62.87,
+ "shots": [
+  {
+   "src": "pixabay",
+   "id": 89357,
+   "fx": 0.5,
+   "fy": 0.5,
+   "in": 2.0,
+   "note": "Etna seen from Taormina (4K)",
+   "at": 0,
+   "end": 5.94
+  },
+  {
+   "src": "pixabay",
+   "id": 237116,
+   "fx": 0.5,
+   "fy": 0.5,
+   "in": 2.0,
+   "note": "the crater of Etna from above (4K, drone)",
+   "at": 5.64,
+   "end": 10.85
+  },
+  {
+   "src": "pixabay",
+   "id": 143028,
+   "fx": 0.5,
+   "fy": 0.5,
+   "in": 0.5,
+   "note": "the snowy crater of Etna, prickly pears below (4K)",
+   "at": 47.86,
+   "end": 50.62
+  }
+ ],
+ "proxies": [
+  1.5,
+  7.14,
+  49.24
+ ]
+}

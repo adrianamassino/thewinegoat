@@ -1,0 +1,135 @@
+{
+ "id": "etna",
+ "lang": "it",
+ "topic": "etna",
+ "labels": {
+  "a1": "Vigne su un vulcano",
+  "a2": "attivo?",
+  "etna": "Etna",
+  "highest": "il vulcano attivo più alto d’Europa",
+  "m1000": "1000+ m",
+  "sand": "sabbia vulcanica",
+  "lava": "colate di lava",
+  "contrade": "contrade",
+  "cru": "come i cru di Borgogna",
+  "nm": "Nerello Mascalese",
+  "car": "Carricante",
+  "red": "rossa",
+  "white": "bianca",
+  "light": "chiaro ed elegante",
+  "acid": "acidità vivace",
+  "pinot": "come il Pinot Nero?",
+  "alb": "alberello",
+  "y100": "100+ anni",
+  "phyl": "niente fillossera",
+  "roots": "radici proprie",
+  "doc": "prima DOC della Sicilia",
+  "y1968": "1968",
+  "end1": "Un vino",
+  "end2": "che nasce dal fuoco",
+  "comment": "Mandalo a quell’amico"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Si può coltivare la vite su un vulcano attivo?",
+   "t": 0.35,
+   "d": 2.531
+  },
+  {
+   "i": 1,
+   "scene": "hook",
+   "text": "Sull’Etna sì, da secoli.",
+   "t": 3.081,
+   "d": 2.187
+  },
+  {
+   "i": 2,
+   "scene": "volcano",
+   "text": "È il vulcano attivo più alto d’Europa, e le vigne salgono oltre i mille metri.",
+   "t": 5.688,
+   "d": 4.488
+  },
+  {
+   "i": 3,
+   "scene": "soil",
+   "text": "Il suolo è sabbia vulcanica: colate di lava di epoche diverse, ognuna con il suo carattere.",
+   "t": 10.596,
+   "d": 5.687
+  },
+  {
+   "i": 4,
+   "scene": "contrade",
+   "text": "Per questo il vino si distingue per contrade, un po’ come i cru di Borgogna.",
+   "t": 16.703,
+   "d": 4.21
+  },
+  {
+   "i": 5,
+   "scene": "grapes",
+   "text": "L’uva rossa principale è il Nerello Mascalese; la bianca, il Carricante.",
+   "t": 21.332,
+   "d": 4.792
+  },
+  {
+   "i": 6,
+   "scene": "style",
+   "text": "Il Nerello dà rossi chiari ed eleganti, con un’acidità vivace: c’è chi lo paragona al Pinot Nero.",
+   "t": 26.545,
+   "d": 5.755
+  },
+  {
+   "i": 7,
+   "scene": "bush",
+   "text": "Molte viti sono allevate ad alberello, e alcune hanno più di cent’anni.",
+   "t": 32.72,
+   "d": 4.129
+  },
+  {
+   "i": 8,
+   "scene": "phyl",
+   "text": "Nella sabbia vulcanica la fillossera sopravvive a fatica, e tante viti crescono sulle loro radici.",
+   "t": 37.269,
+   "d": 5.428
+  },
+  {
+   "i": 9,
+   "scene": "doc",
+   "text": "L’Etna è stata la prima DOC della Sicilia, nel 1968.",
+   "t": 43.117,
+   "d": 4.372
+  },
+  {
+   "i": 10,
+   "scene": "pay",
+   "text": "Un vino che nasce dal fuoco.",
+   "t": 47.909,
+   "d": 1.708
+  },
+  {
+   "i": 11,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 50.317,
+   "d": 0.902
+  },
+  {
+   "i": 12,
+   "scene": "ask",
+   "text": "Mandalo all’amico che ama la Sicilia.",
+   "t": 51.418,
+   "d": 2.194
+  },
+  {
+   "i": 13,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 54.512,
+   "d": 5.154
+  }
+ ],
+ "dur": 62.87,
+ "voiceEnd": 59.67
+}
