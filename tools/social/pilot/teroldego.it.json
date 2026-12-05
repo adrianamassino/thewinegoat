@@ -5,7 +5,7 @@
  "id": "teroldego",
  "labels": {
   "a1": "Teroldego",
-  "a2": "lo zio della Syrah",
+  "a2": "la Syrah è sua nipote",
   "sib": "fratello della Dureza",
   "parent": "Dureza → genitore della Syrah",
   "where": "Campo Rotaliano · Trentino",
@@ -22,8 +22,8 @@
  "lines": [
   {
    "scene": "hook",
-   "text": "Il Teroldego, rosso del Trentino, è lo zio della Syrah.",
-   "say": "Il Teròldego, rosso del Trentino, è lo zio della <lang xml:lang=\"fr-FR\">Syrah</lang>."
+   "text": "Il Teroldego, rosso del Trentino, ha una nipote famosa: la Syrah.",
+   "say": "Il Teròldego, rosso del Trentino, ha una nipote famosa: la <lang xml:lang=\"fr-FR\">Syrah</lang>."
   },
   {
    "scene": "dna",
@@ -45,7 +45,7 @@
   },
   {
    "scene": "name",
-   "text": "Il nome? Forse viene dalle tirelle, i sostegni su cui si allevava. Una leggenda lo lega all’oro del Tirolo."
+   "text": "Il nome? Forse viene dalle tirelle, i sostegni su cui si allevava. Secondo una leggenda, significa oro del Tirolo."
   },
   {
    "scene": "lagrein",

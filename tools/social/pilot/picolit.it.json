@@ -18,13 +18,14 @@
   "ha": "circa 60 ettari",
   "rese": "max 40 quintali per ettaro",
   "end1": "Poco,",
-  "end2": "ma prezioso"
+  "end2": "ma prezioso",
+  "days": "giorni"
  },
  "lines": [
   {
    "scene": "hook",
-   "text": "C’è un’uva friulana che fa pochissimi acini: il Picolit.",
-   "say": "C’è un’uva friulana che fa pochissimi acini: il Picolìt."
+   "text": "C’è un’uva del Friuli che fa pochissimi acini: il Picolit.",
+   "say": "C’è un’uva del Friuli che fa pochissimi acini: il Picolìt."
   },
   {
    "scene": "berries",
@@ -32,11 +33,11 @@
   },
   {
    "scene": "pollen",
-   "text": "Il motivo è il polline: è poco fertile, e la vite ha bisogno di un’altra uva vicina."
+   "text": "Il motivo è il polline: è poco fertile, e la pianta ha bisogno di un’altra uva vicina."
   },
   {
    "scene": "history",
-   "text": "Nel Settecento, il conte Fabio Asquini ne esportò circa 100.000 bottiglie verso le corti d’Europa."
+   "text": "Nel Settecento, un conte del Friuli ne esportò circa 100.000 bottiglie verso le corti d’Europa."
   },
   {
    "scene": "murano",

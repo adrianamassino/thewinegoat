@@ -18,7 +18,9 @@
   "doc": "DOC 2002",
   "docg": "DOCG 2009",
   "end1": "Piccola DOCG,",
-  "end2": "grande passito"
+  "end2": "grande passito",
+  "days": "giorni",
+  "years": "anni"
  },
  "lines": [
   {
@@ -44,7 +46,7 @@
   },
   {
    "scene": "aging",
-   "text": "Poi il vino affina almeno due anni prima di uscire."
+   "text": "Poi il vino affina per almeno due anni, prima di uscire."
   },
   {
    "scene": "alc",
