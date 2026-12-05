@@ -1,0 +1,150 @@
+{
+ "id": "cabernet",
+ "lang": "it",
+ "topic": "cabernet",
+ "labels": {
+  "t1": "L’uva da vino",
+  "t2": "più piantata al mondo",
+  "ha": "≈ 340.000 ettari",
+  "source": "dati OIV",
+  "a1": "Un genitore",
+  "a2": "è un’uva bianca",
+  "dna": "DNA",
+  "y1997": "1997",
+  "uc": "Università della California",
+  "cf": "Cabernet Franc",
+  "sb": "Sauvignon Blanc",
+  "cs": "Cabernet Sauvignon",
+  "c17": "XVII secolo",
+  "france": "Francia",
+  "bordeaux": "Bordeaux",
+  "chance": "incrocio spontaneo",
+  "small": "acini piccoli",
+  "thick": "buccia spessa",
+  "dark": "colore scuro",
+  "tannin": "tannini",
+  "late": "matura tardi",
+  "left": "riva sinistra",
+  "right": "riva destra",
+  "gravel": "ghiaia",
+  "heat": "trattiene il calore",
+  "medoc": "Médoc",
+  "napa": "California",
+  "chile": "Cile",
+  "australia": "Australia",
+  "bolgheri": "Bolgheri",
+  "cassis": "ribes nero",
+  "bcherry": "ciliegia nera",
+  "pepper": "peperone verde",
+  "cedar": "cedro",
+  "vanilla": "vaniglia",
+  "tobacco": "tabacco",
+  "years": "botte e anni",
+  "end1": "Nato per caso,",
+  "end2": "un classico nel mondo",
+  "comment": "Mandalo a quell’amico"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Il Cabernet Sauvignon è l’uva da vino più piantata al mondo.",
+   "t": 0.35,
+   "d": 3.173
+  },
+  {
+   "i": 1,
+   "scene": "hook",
+   "text": "Eppure uno dei suoi genitori è un’uva bianca.",
+   "t": 3.723,
+   "d": 2.729
+  },
+  {
+   "i": 2,
+   "scene": "dna",
+   "text": "Nel 1997 un’analisi del DNA, all’Università della California, ha trovato i suoi genitori: il Cabernet Franc e il Sauvignon Blanc.",
+   "t": 6.872,
+   "d": 8.831
+  },
+  {
+   "i": 3,
+   "scene": "name",
+   "text": "Ecco perché porta il nome di tutti e due.",
+   "t": 16.123,
+   "d": 2.263
+  },
+  {
+   "i": 4,
+   "scene": "born",
+   "text": "Probabilmente è nato nel Seicento, nel sud-ovest della Francia, da un incrocio spontaneo in vigna.",
+   "t": 18.807,
+   "d": 5.761
+  },
+  {
+   "i": 5,
+   "scene": "skin",
+   "text": "Ha acini piccoli e buccia spessa: per questo dà vini scuri, ricchi di tannini.",
+   "t": 24.987,
+   "d": 4.854
+  },
+  {
+   "i": 6,
+   "scene": "late",
+   "text": "Matura tardi e ama il caldo: a Bordeaux cresce sulla riva sinistra, su suoli di ghiaia che trattengono il calore.",
+   "t": 30.261,
+   "d": 6.439
+  },
+  {
+   "i": 7,
+   "scene": "world",
+   "text": "Oggi è ovunque: in California, in Cile, in Australia, e in Toscana a Bolgheri.",
+   "t": 37.121,
+   "d": 5.712
+  },
+  {
+   "i": 8,
+   "scene": "taste",
+   "text": "Nel bicchiere: ribes nero, ciliegia nera e, a volte, peperone verde.",
+   "t": 43.253,
+   "d": 5.225
+  },
+  {
+   "i": 9,
+   "scene": "oak",
+   "text": "Con la botte e gli anni: cedro, vaniglia e tabacco.",
+   "t": 48.898,
+   "d": 3.47
+  },
+  {
+   "i": 10,
+   "scene": "pay",
+   "text": "Un incrocio nato per caso, diventato un classico in tutto il mondo.",
+   "t": 52.789,
+   "d": 3.963
+  },
+  {
+   "i": 11,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 57.451,
+   "d": 0.902
+  },
+  {
+   "i": 12,
+   "scene": "ask",
+   "text": "Mandalo all’amico che ordina sempre un Cabernet.",
+   "t": 58.553,
+   "d": 2.741
+  },
+  {
+   "i": 13,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 62.194,
+   "d": 5.154
+  }
+ ],
+ "dur": 70.55,
+ "voiceEnd": 67.35
+}

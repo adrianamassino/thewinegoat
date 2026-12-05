@@ -1,0 +1,30 @@
+{
+ "name": "cabernet-it",
+ "dur": 70.55,
+ "shots": [
+  {
+   "src": "pixabay",
+   "id": 170268,
+   "fx": 0.5,
+   "fy": 0.5,
+   "in": 1.0,
+   "note": "a patchwork of vineyards by a lake, from a drone (4K)",
+   "at": 0,
+   "end": 7.12
+  },
+  {
+   "src": "pixabay",
+   "id": 84226,
+   "fx": 0.5,
+   "fy": 0.5,
+   "in": 0.5,
+   "note": "walking between vine rows, summer (4K)",
+   "at": 52.74,
+   "end": 57.75
+  }
+ ],
+ "proxies": [
+  1.5,
+  54.24
+ ]
+}
