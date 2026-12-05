@@ -1,0 +1,64 @@
+{
+ "name": "malbec-es-ar",
+ "dur": 102.74,
+ "shots": [
+  {
+   "src": "pixabay",
+   "id": 129709,
+   "fx": 0.55,
+   "fy": 0.5,
+   "in": 2.0,
+   "note": "dark grapes on the vine in the sun (4K, vertical crop)",
+   "at": 0,
+   "end": 3.16
+  },
+  {
+   "src": "pixabay",
+   "id": 130690,
+   "fx": 0.24,
+   "fy": 0.5,
+   "in": 4.0,
+   "fade": 0.2,
+   "note": "a ripe dark bunch, close (4K, vertical crop)",
+   "at": 2.86,
+   "end": 4.91
+  },
+  {
+   "src": "pixabay",
+   "id": 326916,
+   "fx": 0.48,
+   "fy": 0.5,
+   "in": 1.5,
+   "note": "red wine poured into a glass, dark warm light (4K, vertical crop)",
+   "at": 12.5,
+   "end": 15.57
+  },
+  {
+   "src": "pixabay",
+   "id": 255499,
+   "fx": 0.6,
+   "fy": 0.5,
+   "in": 3.0,
+   "note": "frost crystals on a twig over water (4K, vertical crop)",
+   "at": 48.95,
+   "end": 55.73
+  },
+  {
+   "src": "pixabay",
+   "id": 191181,
+   "fx": 0.62,
+   "fy": 0.5,
+   "in": 1.0,
+   "note": "the Andes in mist (4K, vertical crop)",
+   "at": 84.56,
+   "end": 89.45
+  }
+ ],
+ "proxies": [
+  1.5,
+  3.88,
+  14.0,
+  50.45,
+  86.06
+ ]
+}

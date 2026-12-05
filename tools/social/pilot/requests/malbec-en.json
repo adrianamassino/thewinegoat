@@ -1,0 +1,7 @@
+{
+ "rev": 1,
+ "edit": "tools/social/pilot/footage/malbec-en.json",
+ "timeline": "tools/social/pilot/timelines/malbec.en.json",
+ "out": "malbec-en",
+ "render": true
+}
