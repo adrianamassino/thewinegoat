@@ -1,0 +1,100 @@
+{
+ "id": "malvasia",
+ "lang": "it",
+ "topic": "malvasia",
+ "labels": {
+  "a1": "Malvasia",
+  "a2": "un nome, tante uve",
+  "mon": "Monemvasia · Peloponneso",
+  "ven": "Venezia: le «malvasie»",
+  "dna": "non tutte parenti",
+  "where": "Italia · Spagna · Croazia · Grecia",
+  "nera": "anche Malvasia nera",
+  "styles": "secco · dolce · fortificato",
+  "madeira": "Madeira: Malmsey",
+  "end1": "Un nome,",
+  "end2": "tante uve"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Malvasia non è un’uva sola: è un nome che portano tante uve diverse.",
+   "t": 0.35,
+   "d": 4.32
+  },
+  {
+   "i": 1,
+   "scene": "name",
+   "text": "Il nome viene da Monemvasia, una fortezza bizantina sulla costa del Peloponneso.",
+   "t": 5.09,
+   "d": 4.88
+  },
+  {
+   "i": 2,
+   "scene": "venice",
+   "text": "Nel Medioevo la commerciavano i mercanti veneziani: a Venezia le botteghe del vino si chiamavano malvasie.",
+   "t": 10.39,
+   "d": 5.81
+  },
+  {
+   "i": 3,
+   "scene": "dna",
+   "text": "Ma molte uve si chiamano Malvasia senza essere davvero parenti.",
+   "t": 16.62,
+   "d": 3.542
+  },
+  {
+   "i": 4,
+   "scene": "where",
+   "text": "Oggi si trovano in Italia, dal Friuli alla Sicilia e alla Sardegna, ma anche in Spagna, in Croazia e in Grecia.",
+   "t": 20.582,
+   "d": 6.592
+  },
+  {
+   "i": 5,
+   "scene": "nera",
+   "text": "Quasi tutte sono bianche, ma esiste anche una Malvasia nera.",
+   "t": 27.594,
+   "d": 3.643
+  },
+  {
+   "i": 6,
+   "scene": "styles",
+   "text": "Se ne fanno vini secchi, dolci e fortificati.",
+   "t": 31.657,
+   "d": 3.053
+  },
+  {
+   "i": 7,
+   "scene": "madeira",
+   "text": "A Madeira, per esempio, il Malmsey è un vino fortificato e dolce.",
+   "t": 35.13,
+   "d": 4.442
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Un nome, tante uve.",
+   "t": 39.991,
+   "d": 1.781
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 42.472,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 44.274,
+   "d": 5.154
+  }
+ ],
+ "dur": 52.63,
+ "voiceEnd": 49.43
+}

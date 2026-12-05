@@ -1,0 +1,95 @@
+{
+ "id": "friulano",
+ "lang": "it",
+ "topic": "friulano",
+ "labels": {
+  "a1": "Friulano",
+  "a2": "l’uva che ha cambiato nome",
+  "tocai": "Tocai",
+  "tokaji": "Tokaji · Ungheria",
+  "court": "Corte di giustizia europea",
+  "y2007": "dal 2007: Friulano",
+  "none": "nel Tokaji non c’è",
+  "grape": "Sauvignonasse · dalla Francia",
+  "c800": "XIX secolo",
+  "where": "Friuli Venezia Giulia · Veneto",
+  "taste": "floreale · fruttato · mandorla",
+  "end1": "Cambia il nome,",
+  "end2": "non il vino"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Fino al 2007 si chiamava Tocai. Poi ha dovuto cambiare nome: oggi è il Friulano.",
+   "t": 0.35,
+   "d": 5.773
+  },
+  {
+   "i": 1,
+   "scene": "why",
+   "text": "Il nome si confondeva con il Tokaji, il celebre vino dolce dell’Ungheria.",
+   "t": 6.543,
+   "d": 4.339
+  },
+  {
+   "i": 2,
+   "scene": "court",
+   "text": "Dopo una sentenza della Corte di giustizia europea, dal 2007 in etichetta non si può più scrivere Tocai.",
+   "t": 11.302,
+   "d": 5.954
+  },
+  {
+   "i": 3,
+   "scene": "none",
+   "text": "Eppure nel Tokaji ungherese quest’uva non c’è proprio.",
+   "t": 17.676,
+   "d": 2.95
+  },
+  {
+   "i": 4,
+   "scene": "grape",
+   "text": "L’uva è il Sauvignonasse, una varietà francese arrivata in Italia nell’Ottocento.",
+   "t": 21.045,
+   "d": 4.906
+  },
+  {
+   "i": 5,
+   "scene": "where",
+   "text": "Oggi cresce soprattutto in Friuli Venezia Giulia, dal Collio ai Colli Orientali, e in parte del Veneto.",
+   "t": 26.371,
+   "d": 6.074
+  },
+  {
+   "i": 6,
+   "scene": "taste",
+   "text": "Dà un bianco di buon corpo, con profumi floreali e fruttati e un finale di mandorla.",
+   "t": 32.866,
+   "d": 4.854
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Cambia il nome, non il vino.",
+   "t": 38.14,
+   "d": 2.008
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 40.848,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 42.65,
+   "d": 5.154
+  }
+ ],
+ "dur": 51.0,
+ "voiceEnd": 47.8
+}

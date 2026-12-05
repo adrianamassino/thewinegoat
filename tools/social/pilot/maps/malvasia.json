@@ -1,0 +1,59 @@
+{
+ "var": "MALVASIAMAP",
+ "boxes": {
+  "me": {
+   "lon": [
+    -18.5,
+    30.0
+   ],
+   "lat": [
+    30.5,
+    47.5
+   ],
+   "w": 1000,
+   "tol": 0.02,
+   "countries": [
+    "ITA",
+    "ESP",
+    "PRT",
+    "FRA",
+    "HRV",
+    "SVN",
+    "GRC",
+    "ALB",
+    "MNE",
+    "BIH",
+    "SRB",
+    "MKD",
+    "BGR",
+    "TUR",
+    "MAR",
+    "DZA",
+    "TUN",
+    "LBY",
+    "EGY",
+    "CHE",
+    "AUT",
+    "DEU",
+    "HUN",
+    "ROU",
+    "CYP",
+    "MLT"
+   ],
+   "pts": {
+    "monemvasia": [
+     23.04,
+     36.687
+    ],
+    "venezia": [
+     12.335,
+     45.438
+    ],
+    "madeira": [
+     -16.92,
+     32.65
+    ]
+   }
+  }
+ }
+}

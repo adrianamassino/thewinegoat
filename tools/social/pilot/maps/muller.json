@@ -1,0 +1,49 @@
+{
+ "var": "MULLERMAP",
+ "boxes": {
+  "ch": {
+   "lon": [
+    5.5,
+    11.0
+   ],
+   "lat": [
+    45.0,
+    51.0
+   ],
+   "w": 1000,
+   "tol": 0.004,
+   "countries": [
+    "CHE",
+    "DEU",
+    "FRA",
+    "AUT",
+    "ITA",
+    "LIE",
+    "LUX",
+    "BEL",
+    "NLD"
+   ],
+   "provinces": {
+    "CHE": [
+     "Thurgau"
+    ],
+    "DEU": [
+     "Hessen"
+    ]
+   },
+   "rivers": [
+    "Rhine"
+   ],
+   "pts": {
+    "geisenheim": [
+     7.967,
+     49.985
+    ],
+    "frauenfeld": [
+     8.898,
+     47.558
+    ]
+   }
+  }
+ }
+}

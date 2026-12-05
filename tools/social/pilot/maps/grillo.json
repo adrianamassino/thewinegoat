@@ -1,0 +1,47 @@
+{
+ "var": "GRILLOMAP",
+ "boxes": {
+  "si": {
+   "lon": [
+    12.2,
+    15.8
+   ],
+   "lat": [
+    36.5,
+    38.45
+   ],
+   "w": 1000,
+   "tol": 0.002,
+   "countries": [
+    "ITA"
+   ],
+   "provinces": {
+    "ITA": [
+     "Trapani",
+     "Palermo",
+     "Agrigento",
+     "Caltanissetta",
+     "Enna",
+     "Catania",
+     "Messina",
+     "Ragusa",
+     "Siracusa"
+    ]
+   },
+   "pts": {
+    "marsala": [
+     12.437,
+     37.799
+    ],
+    "trapani": [
+     12.513,
+     38.017
+    ],
+    "palermo": [
+     13.361,
+     38.116
+    ]
+   }
+  }
+ }
+}

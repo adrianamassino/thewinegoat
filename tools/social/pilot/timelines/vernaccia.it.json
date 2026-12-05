@@ -1,0 +1,102 @@
+{
+ "id": "vernaccia",
+ "lang": "it",
+ "topic": "vernaccia",
+ "labels": {
+  "a1": "Vernaccia di San Gimignano",
+  "a2": "la prima DOC d’Italia",
+  "doc": "DOC 1966",
+  "docg": "DOCG 1993",
+  "town": "San Gimignano · Toscana",
+  "y1276": "1276",
+  "dante": "Dante · Purgatorio XXIV",
+  "quote": "«e purga per digiuno l’anguille di Bolsena e la vernaccia»",
+  "taste": "secco · acidità vivace · finale amarognolo",
+  "min90": "almeno 90% Vernaccia",
+  "ris": "Riserva: 12 mesi, 4 in bottiglia",
+  "end1": "Prima DOC d’Italia,",
+  "end2": "e 750 anni di storia"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Il primo vino DOC d’Italia è un bianco toscano: la Vernaccia di San Gimignano.",
+   "t": 0.35,
+   "d": 4.706
+  },
+  {
+   "i": 1,
+   "scene": "doc",
+   "text": "Ottenne la DOC nel 1966, e la DOCG nel 1993.",
+   "t": 5.476,
+   "d": 5.816
+  },
+  {
+   "i": 2,
+   "scene": "town",
+   "text": "Nasce intorno a San Gimignano, il borgo delle torri.",
+   "t": 11.712,
+   "d": 3.383
+  },
+  {
+   "i": 3,
+   "scene": "y1276",
+   "text": "Il primo documento che la nomina è del 1276, negli archivi del paese.",
+   "t": 15.514,
+   "d": 5.143
+  },
+  {
+   "i": 4,
+   "scene": "dante",
+   "text": "Anche Dante la cita, nel Purgatorio: papa Martino IV amava le anguille di Bolsena marinate nella Vernaccia.",
+   "t": 21.077,
+   "d": 6.188
+  },
+  {
+   "i": 5,
+   "scene": "quote",
+   "text": "«E purga per digiuno l’anguille di Bolsena e la vernaccia»",
+   "t": 27.685,
+   "d": 2.986
+  },
+  {
+   "i": 6,
+   "scene": "taste",
+   "text": "È un bianco secco, con un’acidità vivace e un finale leggermente amarognolo.",
+   "t": 31.09,
+   "d": 4.561
+  },
+  {
+   "i": 7,
+   "scene": "rules",
+   "text": "Deve avere almeno il 90% di Vernaccia, e la Riserva deve affinare almeno dodici mesi, quattro in bottiglia.",
+   "t": 36.071,
+   "d": 6.843
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Prima DOC d’Italia, e 750 anni di storia.",
+   "t": 43.334,
+   "d": 3.478
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 47.512,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 49.313,
+   "d": 5.154
+  }
+ ],
+ "dur": 57.67,
+ "voiceEnd": 54.47
+}

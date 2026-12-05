@@ -1,0 +1,59 @@
+{
+ "var": "VERNACCIAMAP",
+ "boxes": {
+  "to": {
+   "lon": [
+    10.2,
+    12.6
+   ],
+   "lat": [
+    42.3,
+    44.3
+   ],
+   "w": 1000,
+   "tol": 0.002,
+   "countries": [
+    "ITA",
+    "FRA"
+   ],
+   "regions": {
+    "ITA": [
+     "Toscana",
+     "Umbria",
+     "Lazio",
+     "Emilia-Romagna",
+     "Liguria",
+     "Marche"
+    ]
+   },
+   "provinces": {
+    "ITA": [
+     "Siena",
+     "Firenze",
+     "Viterbo",
+     "Pisa",
+     "Grosseto",
+     "Arezzo"
+    ]
+   },
+   "pts": {
+    "sangimignano": [
+     11.043,
+     43.467
+    ],
+    "siena": [
+     11.331,
+     43.318
+    ],
+    "firenze": [
+     11.256,
+     43.769
+    ],
+    "bolsena": [
+     11.985,
+     42.645
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "var": "FRIULANOMAP",
+ "boxes": {
+  "eu": {
+   "lon": [
+    9.5,
+    24.5
+   ],
+   "lat": [
+    42.8,
+    50.2
+   ],
+   "w": 1000,
+   "tol": 0.006,
+   "countries": [
+    "ITA",
+    "AUT",
+    "SVN",
+    "HRV",
+    "HUN",
+    "SVK",
+    "CZE",
+    "DEU",
+    "CHE",
+    "POL",
+    "UKR",
+    "ROU",
+    "SRB",
+    "BIH",
+    "MNE",
+    "LIE"
+   ],
+   "pts": {
+    "tokaj": [
+     21.411,
+     48.124
+    ],
+    "udine": [
+     13.235,
+     46.063
+    ]
+   }
+  },
+  "fv": {
+   "lon": [
+    11.6,
+    14.2
+   ],
+   "lat": [
+    45.2,
+    46.7
+   ],
+   "w": 1000,
+   "tol": 0.002,
+   "countries": [
+    "ITA",
+    "SVN",
+    "AUT",
+    "HRV"
+   ],
+   "regions": {
+    "ITA": [
+     "Friuli-Venezia Giulia",
+     "Veneto",
+     "Trentino-Alto Adige"
+    ]
+   },
+   "provinces": {
+    "ITA": [
+     "Udine",
+     "Gorizia",
+     "Trieste",
+     "Pordenone"
+    ]
+   },
+   "pts": {
+    "udine": [
+     13.235,
+     46.063
+    ],
+    "cormons": [
+     13.47,
+     45.957
+    ],
+    "cividale": [
+     13.432,
+     46.093
+    ],
+    "gorizia": [
+     13.622,
+     45.941
+    ],
+    "venezia": [
+     12.335,
+     45.438
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "id": "muller",
+ "lang": "it",
+ "topic": "muller",
+ "labels": {
+  "a1": "Müller-Thurgau",
+  "a2": "un’uva con nome e cognome",
+  "y1882": "1882",
+  "who": "Hermann Müller · Turgovia",
+  "gei": "Geisenheim · Germania",
+  "name": "Müller + Thurgau",
+  "thought": "Riesling × Silvaner?",
+  "dna": "Riesling × Madeleine Royale",
+  "traits": "matura presto · tanta uva · climi freschi",
+  "de": "la bianca più coltivata in Germania",
+  "riesling": "poi il Riesling, intorno al 2000",
+  "rivaner": "anche «Rivaner»",
+  "italy": "Italia: soprattutto al Nord",
+  "end1": "Un’uva",
+  "end2": "con nome e cognome"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "C’è un’uva che ha un inventore e una data di nascita: il Müller-Thurgau.",
+   "t": 0.35,
+   "d": 4.156
+  },
+  {
+   "i": 1,
+   "scene": "who",
+   "text": "L’ha creata nel 1882 Hermann Müller, un botanico svizzero del cantone di Turgovia.",
+   "t": 4.926,
+   "d": 5.554
+  },
+  {
+   "i": 2,
+   "scene": "gei",
+   "text": "Lavorava a Geisenheim, in Germania, in un istituto dedicato alla vite.",
+   "t": 10.899,
+   "d": 4.484
+  },
+  {
+   "i": 3,
+   "scene": "name",
+   "text": "Per questo l’uva porta il suo nome e quello della sua terra.",
+   "t": 15.804,
+   "d": 2.953
+  },
+  {
+   "i": 4,
+   "scene": "dna",
+   "text": "Lui pensava di aver incrociato Riesling e Silvaner, ma il DNA ha mostrato un altro genitore: la Madeleine Royale.",
+   "t": 19.177,
+   "d": 6.756
+  },
+  {
+   "i": 5,
+   "scene": "traits",
+   "text": "Matura presto e dà tanta uva: per questo piaceva nei climi freschi.",
+   "t": 26.353,
+   "d": 3.964
+  },
+  {
+   "i": 6,
+   "scene": "de",
+   "text": "Per anni è stata la bianca più coltivata della Germania, finché il Riesling l’ha superata, intorno al 2000.",
+   "t": 30.737,
+   "d": 5.968
+  },
+  {
+   "i": 7,
+   "scene": "rivaner",
+   "text": "Nei vini secchi a volte si chiama Rivaner.",
+   "t": 37.125,
+   "d": 2.269
+  },
+  {
+   "i": 8,
+   "scene": "italy",
+   "text": "E in Italia si coltiva soprattutto al Nord.",
+   "t": 39.814,
+   "d": 2.509
+  },
+  {
+   "i": 9,
+   "scene": "pay",
+   "text": "Un’uva con nome e cognome.",
+   "t": 42.743,
+   "d": 1.719
+  },
+  {
+   "i": 10,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 45.162,
+   "d": 0.902
+  },
+  {
+   "i": 11,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 46.964,
+   "d": 5.154
+  }
+ ],
+ "dur": 55.32,
+ "voiceEnd": 52.12
+}
