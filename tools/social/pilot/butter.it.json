@@ -1,0 +1,104 @@
+{
+ "topic": "butter",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "vini-burro",
+ "labels": {
+  "q1": "Sa di burro?",
+  "q2": "Merito dei batteri",
+  "malic": "acido malico",
+  "apple": "mela verde",
+  "lactic": "acido lattico",
+  "milk": "latte",
+  "bact": "batteri lattici",
+  "mlf": "fermentazione malolattica",
+  "diac": "diacetile",
+  "butter": "burro",
+  "reds": "rossi",
+  "almost": "quasi sempre",
+  "whites": "bianchi",
+  "choice": "a scelta",
+  "chard": "Chardonnay",
+  "burg": "Borgogna",
+  "cal": "California",
+  "ries": "Riesling",
+  "sauv": "Sauvignon Blanc",
+  "fresh": "freschi e fruttati",
+  "lees": "fecce",
+  "dead": "lieviti morti",
+  "baton": "bâtonnage",
+  "creamy": "cremoso",
+  "oak": "botti nuove",
+  "vanilla": "vaniglia",
+  "toast": "tostato",
+  "choices": "scelte di cantina",
+  "comment": "Mandalo a quell’amico"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Perché alcuni vini bianchi sanno di burro?"
+  },
+  {
+   "scene": "hook",
+   "text": "Il burro non c’entra: è merito di alcuni batteri."
+  },
+  {
+   "scene": "malo",
+   "text": "Dopo la fermentazione, trasformano l’acido malico, aspro come una mela verde, in acido lattico, più morbido, come quello del latte."
+  },
+  {
+   "scene": "name",
+   "text": "Si chiama fermentazione malolattica."
+  },
+  {
+   "scene": "diac",
+   "text": "E produce il diacetile: la molecola che dà al burro il suo profumo."
+  },
+  {
+   "scene": "redwhite",
+   "text": "Nei vini rossi si fa quasi sempre: li rende più morbidi."
+  },
+  {
+   "scene": "redwhite",
+   "text": "Nei bianchi, invece, è una scelta del produttore."
+  },
+  {
+   "scene": "chard",
+   "text": "Il classico è lo Chardonnay, dalla Borgogna alla California.",
+   "say": "Il classico è lo <lang xml:lang=\"fr-FR\">Chardonnay</lang>, dalla Borgogna alla California."
+  },
+  {
+   "scene": "fresh",
+   "text": "Riesling e Sauvignon Blanc, di solito, la evitano: devono restare freschi e fruttati.",
+   "say": "<lang xml:lang=\"de-DE\">Riesling</lang> e <lang xml:lang=\"fr-FR\">Sauvignon Blanc</lang>, di solito, la evitano: devono restare freschi e fruttati."
+  },
+  {
+   "scene": "lees",
+   "text": "E la sensazione cremosa? Arriva anche dalle fecce, i lieviti morti, che si rimescolano nel vino: è il bâtonnage.",
+   "say": "E la sensazione cremosa? Arriva anche dalle fecce, i lieviti morti, che si rimescolano nel vino: è il <lang xml:lang=\"fr-FR\">bâtonnage</lang>."
+  },
+  {
+   "scene": "oak",
+   "text": "E le botti nuove aggiungono vaniglia e tostato."
+  },
+  {
+   "scene": "pay",
+   "text": "Burro, vaniglia, tostato: non sono ingredienti, sono scelte di cantina."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "ask",
+   "text": "Mandalo all’amico che ordina sempre lo Chardonnay.",
+   "say": "Mandalo all’amico che ordina sempre lo <lang xml:lang=\"fr-FR\">Chardonnay</lang>."
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
