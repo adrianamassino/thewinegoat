@@ -1,0 +1,67 @@
+{
+ "topic": "formati",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "formati",
+ "labels": {},
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Esiste una bottiglia di Champagne da quindici litri.",
+   "say": "Esiste una bottiglia di <lang xml:lang=\"fr-FR\">Champagne</lang> da quindici litri."
+  },
+  {
+   "scene": "hook",
+   "text": "E porta il nome di un re di Babilonia: Nabuchodonosor.",
+   "say": "E porta il nome di un re di Babilonia: <lang xml:lang=\"fr-FR\">Nabuchodonosor</lang>."
+  },
+  {
+   "scene": "std",
+   "text": "La bottiglia classica contiene settantacinque centilitri."
+  },
+  {
+   "scene": "magnum",
+   "text": "La Magnum, il doppio: un litro e mezzo."
+  },
+  {
+   "scene": "mid",
+   "text": "Poi ci sono la Jéroboam, tre litri, la Réhoboam, quattro e mezzo, e la Mathusalem, sei.",
+   "say": "Poi ci sono la <lang xml:lang=\"fr-FR\">Jéroboam</lang>, tre litri, la <lang xml:lang=\"fr-FR\">Réhoboam</lang>, quattro e mezzo, e la <lang xml:lang=\"fr-FR\">Mathusalem</lang>, sei."
+  },
+  {
+   "scene": "big",
+   "text": "Salmanazar, nove litri. Balthazar, dodici. Nabuchodonosor, quindici.",
+   "say": "<lang xml:lang=\"fr-FR\">Salmanazar</lang>, nove litri. <lang xml:lang=\"fr-FR\">Balthazar</lang>, dodici. <lang xml:lang=\"fr-FR\">Nabuchodonosor</lang>, quindici."
+  },
+  {
+   "scene": "bible",
+   "text": "Sono quasi tutti nomi di re e personaggi della Bibbia. Perché? Nessuno lo sa con certezza."
+  },
+  {
+   "scene": "bdx",
+   "text": "E attenzione: a Bordeaux la Jéroboam contiene cinque litri.",
+   "say": "E attenzione: a <lang xml:lang=\"fr-FR\">Bordeaux</lang> la <lang xml:lang=\"fr-FR\">Jéroboam</lang> contiene cinque litri."
+  },
+  {
+   "scene": "age",
+   "text": "Nelle bottiglie grandi il vino evolve più lentamente."
+  },
+  {
+   "scene": "why",
+   "text": "Perché c’è meno ossigeno, in proporzione al vino."
+  },
+  {
+   "scene": "pay",
+   "text": "Più è grande la bottiglia, più lento scorre il tempo."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

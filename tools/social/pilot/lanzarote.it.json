@@ -1,0 +1,65 @@
+{
+ "topic": "lanzarote",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "lanzarote",
+ "labels": {},
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Queste viti crescono dentro buche scavate nella cenere di un vulcano."
+  },
+  {
+   "scene": "hook",
+   "text": "Siamo a La Geria, sull’isola di Lanzarote, nelle Canarie.",
+   "say": "Siamo a <lang xml:lang=\"es-ES\">La Geria</lang>, sull’isola di <lang xml:lang=\"es-ES\">Lanzarote</lang>, nelle Canarie."
+  },
+  {
+   "scene": "erupt",
+   "text": "Tra il 1730 e il 1736 eruttarono più di trenta vulcani, e un quarto dell’isola finì sotto lava e cenere."
+  },
+  {
+   "scene": "dry",
+   "text": "E qui piove pochissimo: meno di centocinquanta millimetri all’anno."
+  },
+  {
+   "scene": "holes",
+   "text": "Così i contadini scavarono buche profonde, per far arrivare le radici alla terra sotto la cenere."
+  },
+  {
+   "scene": "zoco",
+   "text": "Ogni vite ha il suo muretto di pietra a mezzaluna, contro il vento: si chiama zoco.",
+   "say": "Ogni vite ha il suo muretto di pietra a mezzaluna, contro il vento: si chiama <lang xml:lang=\"es-ES\">zoco</lang>."
+  },
+  {
+   "scene": "ash",
+   "text": "E la cenere fa da coperta: trattiene l’umidità e riduce l’evaporazione."
+  },
+  {
+   "scene": "grape",
+   "text": "L’uva simbolo dell’isola è la Malvasía Volcánica.",
+   "say": "L’uva simbolo dell’isola è la <lang xml:lang=\"es-ES\">Malvasía Volcánica</lang>."
+  },
+  {
+   "scene": "ungraft",
+   "text": "E qui le viti non sono mai state innestate su radici americane."
+  },
+  {
+   "scene": "fao",
+   "text": "Dal 2025 la FAO lo inserisce tra i patrimoni agricoli di importanza mondiale."
+  },
+  {
+   "scene": "pay",
+   "text": "Un vigneto nato da un’eruzione."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

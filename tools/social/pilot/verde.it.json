@@ -1,0 +1,74 @@
+{
+ "topic": "verde",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "verde",
+ "labels": {},
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Il Vinho Verde non è verde.",
+   "say": "Il <lang xml:lang=\"pt-PT\">Vinho Verde</lang> non è verde."
+  },
+  {
+   "scene": "hook",
+   "text": "«Verde», qui, vuol dire giovane."
+  },
+  {
+   "scene": "where",
+   "text": "Nasce nell’estremo nord del Portogallo, nel Minho, dove piove molto.",
+   "say": "Nasce nell’estremo nord del Portogallo, nel <lang xml:lang=\"pt-PT\">Minho</lang>, dove piove molto."
+  },
+  {
+   "scene": "young",
+   "text": "Tradizionalmente esce da tre a sei mesi dopo la vendemmia."
+  },
+  {
+   "scene": "white",
+   "text": "Può essere bianco, rosato o rosso, ma quasi sempre è bianco."
+  },
+  {
+   "scene": "light",
+   "text": "I bianchi sono spesso leggeri: tra otto gradi e mezzo e undici."
+  },
+  {
+   "scene": "spritz",
+   "text": "E molti hanno un leggero frizzante."
+  },
+  {
+   "scene": "co2",
+   "text": "Un tempo nasceva da una fermentazione in bottiglia; oggi, di solito, si aggiunge anidride carbonica."
+  },
+  {
+   "scene": "trees",
+   "text": "E le viti? Un tempo le facevano salire in alto: sugli alberi, sui recinti, perfino sui pali del telefono."
+  },
+  {
+   "scene": "crops",
+   "text": "Così sotto restava la terra per coltivare ortaggi e mais."
+  },
+  {
+   "scene": "grapes",
+   "text": "Le uve più note sono Alvarinho, Loureiro e Arinto.",
+   "say": "Le uve più note sono <lang xml:lang=\"pt-PT\">Alvarinho</lang>, <lang xml:lang=\"pt-PT\">Loureiro</lang> e <lang xml:lang=\"pt-PT\">Arinto</lang>."
+  },
+  {
+   "scene": "alv",
+   "text": "L’Alvarinho, nella zona di Monção e Melgaço, è la stessa uva che in Spagna si chiama Albariño.",
+   "say": "L’<lang xml:lang=\"pt-PT\">Alvarinho</lang>, nella zona di <lang xml:lang=\"pt-PT\">Monção e Melgaço</lang>, è la stessa uva che in Spagna si chiama <lang xml:lang=\"es-ES\">Albariño</lang>."
+  },
+  {
+   "scene": "pay",
+   "text": "Giovane, fresco, leggero: verde è un’età, non un colore."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

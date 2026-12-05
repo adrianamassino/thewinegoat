@@ -1,0 +1,63 @@
+{
+ "topic": "grappoli",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "grappoli",
+ "labels": {},
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Quanta uva c’è in una bottiglia di vino?"
+  },
+  {
+   "scene": "hook",
+   "text": "Circa un chilo e duecento grammi."
+  },
+  {
+   "scene": "calc",
+   "text": "Lo calcola la Cornell University: da circa novecento chili d’uva escono più o meno settecentocinquanta bottiglie.",
+   "say": "Lo calcola la <lang xml:lang=\"en-US\">Cornell University</lang>: da circa novecento chili d’uva escono più o meno settecentocinquanta bottiglie."
+  },
+  {
+   "scene": "berries",
+   "text": "Cioè, in ogni bottiglia, tra seicento e ottocento acini."
+  },
+  {
+   "scene": "glass",
+   "text": "E in un solo bicchiere ce ne sono più di cento."
+  },
+  {
+   "scene": "rest",
+   "text": "Non tutto diventa vino: restano bucce, semi e raspi, le vinacce."
+  },
+  {
+   "scene": "free",
+   "text": "Il primo succo, che esce quasi senza pressare, si chiama mosto fiore."
+  },
+  {
+   "scene": "dried",
+   "text": "Per i vini da uve appassite ne serve molta di più: l’uva perde acqua, e quindi peso."
+  },
+  {
+   "scene": "rules",
+   "text": "E in Italia i disciplinari fissano quanta uva si può raccogliere, al massimo, per ettaro."
+  },
+  {
+   "scene": "less",
+   "text": "Meno uva per pianta, di solito, vuol dire uva più concentrata."
+  },
+  {
+   "scene": "pay",
+   "text": "In ogni bottiglia, più di un chilo d’uva."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
