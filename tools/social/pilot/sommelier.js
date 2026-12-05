@@ -47,13 +47,15 @@ function shHook(t) { bgPaper(t, .1); title2(TX.a1, TX.a2, 360, pop(t, .15, .5), 
 function shMules(t) { hills(t, {}); mule(lerp(380, 560, seg(t, S.mules, CE.mules)), 1300, 1.1, 1, t, 1); tag(TX.middle, 540, 470, pop(t, T.med - .2, .45), true, 46); tag(TX.mule, 540, 580, pop(t, T.mul - .4, .45), false, 40); plateBand(); }
 function plateBand() { c.save(); c.globalAlpha = .88; c.fillStyle = '#faf4e4'; rr(70, 1525, 940, 150, 75); c.fill(); c.restore(); }   // keeps captions readable over the hills
 function shWord(t) { bgPaper(t, .1); const k = pop(t, T.sme - .3, .45); if (k > 0) { c.save(); c.translate(540, 650); const z = Math.min(k, 1.05); c.scale(z, z); txt('somme', 0, 0, 140, { serif: true, w: 800, col: K.wine }); c.restore(); }
-  tag(TX.soma, 540, 820, pop(t, T.sma - .3, .45), true, 46); mule(500, 1240, 1, pop(t, T.car - .5, .45), t, 1); }
+  tag(TX.soma, 540, 820, pop(t, T.sma - .3, .45), true, 46); mule(500, 1240, 1, pop(t, S.word + .05, .45), t, 1); }
 function shCourt(t) { bgPaper(t, .1); castle(300, 1080, .9, pop(t, S.court + .05, .45)); pantry(760, 1150, .75, pop(t, T.pr2 - .5, .45), t); tag(TX.court, 300, 560, pop(t, T.cor - .3, .45), true, 44); tag(TX.pantry, 760, 860, pop(t, T.pr2 - .3, .45), false, 40); }
 function shWine(t) { bgPaper(t, .1); rack(540, 950, 1.15, pop(t, S.wine + .05, .45)); tag(TX.wine, 540, 1330, pop(t, T.vi2 - .5, .45), true, 50); }
 function shToday(t) { bgPaper(t, .1); const L = TX.tasks.split(' · '); [[300, 700, T.sce, () => bottleB(0, 20, .5, 1, { glass: '#2c4a32', capsule: '#7a1428' })], [780, 700, T.con, () => barrelS(0, 0, .5, 1)],
     [300, 1150, T.ser, () => { thermoM(-40, 10, .4, 1, .5, '#d0302a'); glass(50, 60, .45, RED[0], RED[1], .6, t); }], [780, 1150, T.abb, () => { glass(-40, 60, .42, RED[0], RED[1], .6, t); c.fillStyle = '#a0522d'; c.beginPath(); c.ellipse(60, 70, 60, 26, 0, 0, 7); c.fill(); }]]
     .forEach(([x, y, a, d], i) => { const k = pop(t, a - .35, .45); iconDisc(x, y, 160, k, d); tag(L[i], x, y + 195, k, false, 38); }); }
-function shTastevin(t) { bgPaper(t, .12); tastevin(540, 1150, 1.4, pop(t, T.tas - .4, .45), t); tag(TX.tastevin, 540, 520, pop(t, T.tas - .2, .45), true, 56); sparkle(560, 1120, seg(t, T.arg - .3, T.arg + .6), 10, 120); }
+function shTastevin(t) { bgPaper(t, .12); const tk = pop(t, T.tas - .4, .45), ck = pop(t, S.tastevin + .05, .45) * (1 - Math.min(1, tk));
+  if (ck > 0) { c.save(); c.globalAlpha = Math.min(1, ck); c.translate(540, 1150); c.scale(1.4, 1.4); c.strokeStyle = '#b8bcc4'; c.lineWidth = 8; c.setLineDash([14, 8]); c.beginPath(); c.moveTo(-260, -420); c.quadraticCurveTo(0, -60, 260, -420); c.stroke(); c.restore(); }   // the chain alone, until the cup arrives
+  tastevin(540, 1150, 1.4, tk, t); tag(TX.tastevin, 540, 520, pop(t, T.tas - .2, .45), true, 56); sparkle(560, 1120, seg(t, T.arg - .3, T.arg + .6), 10, 120); }
 function shPay(t) { const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#1c1420'); g.addColorStop(1, '#3a1a2a'); c.fillStyle = g; c.fillRect(0, 0, W, H);
   for (let i = 0; i < 22; i++) sparkle(80 + rnd(i) * 920, 760 + rnd(i + 3) * 860, .4 + .4 * Math.sin(t * 2 + i), 6, 16); mule(330, 1260, .7, 1, t, 1); tastevin(780, 1280, .75, 1, t); payTitle(TX.end1, TX.end2, t, S.pay - .1, T.p2 - .5); }
 SH = [[0, shHook, 0, 1], [S.mules - .05, shMules, 0, 0], [S.word - .05, shWord, 0, 1], [S.court - .05, shCourt, 0, 1], [S.wine - .05, shWine, 0, 1], [S.today - .05, shToday, 0, 1],
