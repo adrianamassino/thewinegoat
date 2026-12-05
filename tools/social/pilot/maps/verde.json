@@ -1,0 +1,54 @@
+{
+ "var": "VERDEMAP",
+ "boxes": {
+  "pt": {
+   "lon": [
+    -14,
+    -2
+   ],
+   "lat": [
+    33,
+    49.5
+   ],
+   "w": 1000,
+   "tol": 0.004,
+   "countries": [
+    "PRT",
+    "ESP",
+    "FRA",
+    "AND",
+    "MAR",
+    "GIB",
+    "DZA"
+   ],
+   "provinces": {
+    "PRT": [
+     "Viana do Castelo",
+     "Braga"
+    ]
+   },
+   "pts": {
+    "minho": [
+     -8.4,
+     41.75
+    ],
+    "moncao": [
+     -8.48,
+     42.08
+    ],
+    "porto": [
+     -8.61,
+     41.15
+    ],
+    "lisboa": [
+     -9.14,
+     38.72
+    ],
+    "rio": [
+     -8.75,
+     41.95
+    ]
+   }
+  }
+ }
+}

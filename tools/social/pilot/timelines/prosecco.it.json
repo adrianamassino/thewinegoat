@@ -78,65 +78,58 @@
    "scene": "hills",
    "text": "Il Prosecco Superiore nasce sulle colline tra Conegliano e Valdobbiadene, patrimonio UNESCO dal 2019.",
    "t": 23.659,
-   "d": 6.42
+   "d": 6.36
   },
   {
    "i": 6,
    "scene": "cig",
    "text": "Le viti crescono su pendii ripidissimi, su strette terrazze erbose: i ciglioni.",
-   "t": 30.5,
+   "t": 30.44,
    "d": 5.182
   },
   {
    "i": 7,
    "scene": "hand",
    "text": "Le macchine qui non arrivano: quasi tutto il lavoro si fa a mano.",
-   "t": 36.101,
+   "t": 36.042,
    "d": 3.564
   },
   {
    "i": 8,
    "scene": "cart",
    "text": "E il vigneto più celebre, Cartizze, misura appena centosette ettari.",
-   "t": 40.085,
+   "t": 40.025,
    "d": 4.495
   },
   {
    "i": 9,
    "scene": "tank",
    "text": "Le bollicine nascono in grandi vasche chiuse, le autoclavi: così il vino resta fresco e profuma di mela e pera.",
-   "t": 45.0,
+   "t": 44.941,
    "d": 6.556
   },
   {
    "i": 10,
    "scene": "pay",
    "text": "Colline eroiche, bollicine leggere: questo è il Prosecco.",
-   "t": 51.976,
+   "t": 51.916,
    "d": 4.082
   },
   {
    "i": 11,
    "scene": "ask",
    "text": "Lo sapevi?",
-   "t": 56.758,
+   "t": 56.699,
    "d": 0.902
   },
   {
    "i": 12,
-   "scene": "ask",
-   "text": "Mandalo all’amico che brinda sempre con il Prosecco.",
-   "t": 57.86,
-   "d": 2.88
-  },
-  {
-   "i": 13,
    "scene": "end",
    "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
-   "t": 61.64,
+   "t": 58.5,
    "d": 5.154
   }
  ],
- "dur": 69.99,
- "voiceEnd": 66.79
+ "dur": 66.85,
+ "voiceEnd": 63.65
 }

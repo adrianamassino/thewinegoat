@@ -115,65 +115,58 @@
    "scene": "nobile",
    "text": "A Montepulciano diventa Prugnolo Gentile, l’anima del Vino Nobile.",
    "t": 37.284,
-   "d": 4.161
+   "d": 4.214
   },
   {
    "i": 9,
    "scene": "trap",
    "text": "Attenzione: l’uva Montepulciano è un’altra, e cresce soprattutto in Abruzzo.",
-   "t": 41.865,
+   "t": 41.918,
    "d": 5.126
   },
   {
    "i": 10,
    "scene": "morellino",
    "text": "E in Maremma, a Scansano, si chiama Morellino.",
-   "t": 47.411,
+   "t": 47.464,
    "d": 3.414
   },
   {
    "i": 11,
    "scene": "taste",
    "text": "Nel bicchiere: ciliegia, prugna ed erbe aromatiche, con acidità alta e tannini decisi.",
-   "t": 51.245,
+   "t": 51.298,
    "d": 5.926
   },
   {
    "i": 12,
    "scene": "age",
    "text": "Con gli anni arrivano note di cuoio, terra e tabacco.",
-   "t": 57.591,
+   "t": 57.643,
    "d": 3.173
   },
   {
    "i": 13,
    "scene": "pay",
    "text": "Un’uva sola, tanti nomi: in ogni paese, un Sangiovese diverso.",
-   "t": 61.184,
+   "t": 61.237,
    "d": 4.708
   },
   {
    "i": 14,
    "scene": "ask",
    "text": "Lo sapevi?",
-   "t": 66.592,
+   "t": 66.645,
    "d": 0.902
   },
   {
    "i": 15,
-   "scene": "ask",
-   "text": "Mandalo all’amico che ama i rossi toscani.",
-   "t": 67.694,
-   "d": 2.407
-  },
-  {
-   "i": 16,
    "scene": "end",
    "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
-   "t": 71.001,
+   "t": 68.447,
    "d": 5.154
   }
  ],
- "dur": 79.36,
- "voiceEnd": 76.16
+ "dur": 76.8,
+ "voiceEnd": 73.6
 }

@@ -88,51 +88,44 @@
    "scene": "grapes",
    "text": "Dal più secco al più dolce: Sercial, Verdelho, Boal e Malvasia.",
    "t": 30.857,
-   "d": 4.711
+   "d": 4.685
   },
   {
    "i": 8,
    "scene": "old",
    "text": "È già ossidato, quindi è quasi indistruttibile: alcune bottiglie superano i cent’anni.",
-   "t": 35.988,
+   "t": 35.961,
    "d": 5.323
   },
   {
    "i": 9,
    "scene": "usa",
    "text": "Si racconta perfino che nel 1776 i padri fondatori degli Stati Uniti brindarono con il Madeira.",
-   "t": 41.731,
+   "t": 41.704,
    "d": 6.082
   },
   {
    "i": 10,
    "scene": "pay",
    "text": "Il calore, che rovina gli altri vini, lo rende immortale.",
-   "t": 48.233,
+   "t": 48.207,
    "d": 3.694
   },
   {
    "i": 11,
    "scene": "ask",
    "text": "Lo sapevi?",
-   "t": 52.627,
+   "t": 52.601,
    "d": 0.902
   },
   {
    "i": 12,
-   "scene": "ask",
-   "text": "Mandalo all’amico che ama i vini fortificati.",
-   "t": 53.729,
-   "d": 2.635
-  },
-  {
-   "i": 13,
    "scene": "end",
    "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
-   "t": 57.264,
+   "t": 54.402,
    "d": 5.154
   }
  ],
- "dur": 65.62,
- "voiceEnd": 62.42
+ "dur": 62.76,
+ "voiceEnd": 59.56
 }

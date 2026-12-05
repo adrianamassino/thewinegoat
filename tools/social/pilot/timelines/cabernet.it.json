@@ -100,51 +100,44 @@
    "scene": "world",
    "text": "Oggi è ovunque: in California, in Cile, in Australia, e in Toscana a Bolgheri.",
    "t": 37.121,
-   "d": 5.712
+   "d": 5.609
   },
   {
    "i": 8,
    "scene": "taste",
    "text": "Nel bicchiere: ribes nero, ciliegia nera e, a volte, peperone verde.",
-   "t": 43.253,
+   "t": 43.15,
    "d": 5.225
   },
   {
    "i": 9,
    "scene": "oak",
    "text": "Con la botte e gli anni: cedro, vaniglia e tabacco.",
-   "t": 48.898,
+   "t": 48.795,
    "d": 3.47
   },
   {
    "i": 10,
    "scene": "pay",
    "text": "Un incrocio nato per caso, diventato un classico in tutto il mondo.",
-   "t": 52.789,
+   "t": 52.685,
    "d": 3.963
   },
   {
    "i": 11,
    "scene": "ask",
    "text": "Lo sapevi?",
-   "t": 57.451,
+   "t": 57.348,
    "d": 0.902
   },
   {
    "i": 12,
-   "scene": "ask",
-   "text": "Mandalo all’amico che ordina sempre un Cabernet.",
-   "t": 58.553,
-   "d": 2.741
-  },
-  {
-   "i": 13,
    "scene": "end",
    "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
-   "t": 62.194,
+   "t": 59.15,
    "d": 5.154
   }
  ],
- "dur": 70.55,
- "voiceEnd": 67.35
+ "dur": 67.5,
+ "voiceEnd": 64.3
 }

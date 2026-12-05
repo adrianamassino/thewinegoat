@@ -84,51 +84,44 @@
    "scene": "medici",
    "text": "Nel 1716 Cosimo III de’ Medici ne fissò i confini per legge: una delle prime zone del vino delimitate al mondo.",
    "t": 30.433,
-   "d": 7.157
+   "d": 7.07
   },
   {
    "i": 8,
    "scene": "rules",
    "text": "Oggi il Chianti Classico deve essere almeno all’ottanta per cento Sangiovese.",
-   "t": 38.01,
+   "t": 37.923,
    "d": 3.915
   },
   {
    "i": 9,
    "scene": "two",
    "text": "E attenzione: Chianti e Chianti Classico sono due denominazioni diverse.",
-   "t": 42.345,
+   "t": 42.258,
    "d": 4.459
   },
   {
    "i": 10,
    "scene": "pay",
    "text": "Un gallo nero che vale una regione intera.",
-   "t": 47.225,
+   "t": 47.137,
    "d": 2.331
   },
   {
    "i": 11,
    "scene": "ask",
    "text": "Lo sapevi?",
-   "t": 50.256,
+   "t": 50.168,
    "d": 0.902
   },
   {
    "i": 12,
-   "scene": "ask",
-   "text": "Mandalo all’amico che ama la Toscana.",
-   "t": 51.357,
-   "d": 2.209
-  },
-  {
-   "i": 13,
    "scene": "end",
    "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
-   "t": 54.466,
+   "t": 51.97,
    "d": 5.154
   }
  ],
- "dur": 62.82,
- "voiceEnd": 59.62
+ "dur": 60.32,
+ "voiceEnd": 57.12
 }

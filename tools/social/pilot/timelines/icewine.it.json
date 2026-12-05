@@ -104,58 +104,51 @@
    "scene": "where",
    "text": "Si fa in Germania e in Austria, e soprattutto in Canada, il primo produttore al mondo, dove si chiama Icewine.",
    "t": 40.393,
-   "d": 6.652
+   "d": 6.595
   },
   {
    "i": 9,
    "scene": "grapes",
    "text": "Con il Riesling, il Vidal, e perfino il Cabernet Franc, per un Icewine rosso.",
-   "t": 47.465,
+   "t": 47.408,
    "d": 4.946
   },
   {
    "i": 10,
    "scene": "rule",
    "text": "E niente trucchi: il freezer non vale, il gelo deve arrivare in vigna.",
-   "t": 52.831,
+   "t": 52.774,
    "d": 4.395
   },
   {
    "i": 11,
    "scene": "climate",
    "text": "Con inverni sempre più miti, in Germania è sempre più raro.",
-   "t": 57.646,
+   "t": 57.589,
    "d": 3.776
   },
   {
    "i": 12,
    "scene": "pay",
    "text": "Freddo, pazienza e un po’ di coraggio: ecco il vino di ghiaccio.",
-   "t": 61.842,
+   "t": 61.785,
    "d": 4.129
   },
   {
    "i": 13,
    "scene": "ask",
    "text": "Lo sapevi?",
-   "t": 66.672,
+   "t": 66.615,
    "d": 0.902
   },
   {
    "i": 14,
-   "scene": "ask",
-   "text": "Mandalo all’amico che ha sempre freddo.",
-   "t": 67.773,
-   "d": 2.248
-  },
-  {
-   "i": 15,
    "scene": "end",
    "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
-   "t": 70.921,
+   "t": 68.416,
    "d": 5.154
   }
  ],
- "dur": 79.28,
- "voiceEnd": 76.08
+ "dur": 76.77,
+ "voiceEnd": 73.57
 }
