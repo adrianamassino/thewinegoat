@@ -1,0 +1,67 @@
+{
+ "topic": "invaiatura",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "invaiatura",
+ "labels": {
+  "a1": "L’uva",
+  "a2": "cambia colore",
+  "inv": "invaiatura",
+  "before": "verde · piccola · dura · acida",
+  "red": "uve rosse",
+  "white": "uve bianche",
+  "sugar": "zucchero",
+  "acid": "acidità",
+  "when": "da fine luglio",
+  "harvest": "vendemmia: 1–2 mesi dopo",
+  "end1": "Un cambio di colore",
+  "end2": "che annuncia la vendemmia"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "D’estate, in pochi giorni, i grappoli cambiano colore."
+  },
+  {
+   "scene": "name",
+   "text": "Si chiama invaiatura, ed è l’inizio della maturazione."
+  },
+  {
+   "scene": "before",
+   "text": "Prima, l’uva è verde, piccola, dura e molto acida."
+  },
+  {
+   "scene": "red",
+   "text": "Poi gli acini delle uve rosse diventano rossi, e poi viola."
+  },
+  {
+   "scene": "white",
+   "text": "Quelli delle uve bianche diventano più chiari e trasparenti."
+  },
+  {
+   "scene": "sugar",
+   "text": "Da qui lo zucchero sale, l’acidità scende e gli acini si ingrossano."
+  },
+  {
+   "scene": "when",
+   "text": "Nel nostro emisfero comincia di solito a fine luglio."
+  },
+  {
+   "scene": "harvest",
+   "text": "La vendemmia arriva circa uno o due mesi dopo."
+  },
+  {
+   "scene": "pay",
+   "text": "Un cambio di colore che annuncia la vendemmia."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

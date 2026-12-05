@@ -1,0 +1,67 @@
+{
+ "topic": "mattoni",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "mattoni",
+ "labels": {
+  "a1": "Vino",
+  "a2": "in mattoni",
+  "years": "1920–1933",
+  "banned": "alcolici vietati",
+  "juice": "succo d’uva: permesso",
+  "brick": "succo d’uva concentrato",
+  "gallon": "1 gallone ≈ 3,8 litri",
+  "warning": "non lasciare 21 giorni al fresco",
+  "wink": "in realtà, una ricetta",
+  "cal": "California",
+  "end1": "Proibito produrlo,",
+  "end2": "ma non spiegare come"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Durante il Proibizionismo, in America, il vino si vendeva in mattoni."
+  },
+  {
+   "scene": "years",
+   "text": "Dal 1920 al 1933, negli Stati Uniti era vietato produrre e vendere alcolici."
+  },
+  {
+   "scene": "juice",
+   "text": "Ma il succo d’uva no."
+  },
+  {
+   "scene": "bricks",
+   "text": "Così i produttori della California vendevano mattoni di succo d’uva concentrato."
+  },
+  {
+   "scene": "water",
+   "text": "Si scioglievano in un gallone d’acqua, quasi quattro litri."
+  },
+  {
+   "scene": "warning",
+   "text": "E sulla confezione c’era un avviso: non lasciare la brocca in un armadio fresco per ventun giorni, perché diventerebbe vino."
+  },
+  {
+   "scene": "wink",
+   "text": "Un avvertimento che, in realtà, era una ricetta."
+  },
+  {
+   "scene": "survive",
+   "text": "Anche così, molti vigneti della California riuscirono a sopravvivere."
+  },
+  {
+   "scene": "pay",
+   "text": "Proibito produrlo, ma non spiegare come."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

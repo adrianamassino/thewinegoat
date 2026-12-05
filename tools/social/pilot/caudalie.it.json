@@ -1,0 +1,68 @@
+{
+ "topic": "caudalie",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "caudalie",
+ "labels": {
+  "a1": "Quanto dura",
+  "a2": "un sorso di vino?",
+  "persist": "persistenza",
+  "unit": "1 caudalia = 1 secondo",
+  "cauda": "cauda = coda",
+  "count": "conta i secondi",
+  "short": "corta: fino a 5 secondi",
+  "long": "lunga: 10 secondi e più",
+  "blic": "equilibrio · lunghezza · intensità · complessità",
+  "end1": "Un buon vino",
+  "end2": "non finisce con l’ultimo sorso"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Quanto dura un vino, dopo che l’hai bevuto?"
+  },
+  {
+   "scene": "finish",
+   "text": "Dopo il sorso, i profumi restano in bocca ancora per qualche secondo: è la persistenza."
+  },
+  {
+   "scene": "unit",
+   "text": "In Francia la misurano in caudalie: una caudalia è un secondo.",
+   "say": "In Francia la misurano in caudalìe: una caudalìa è un secondo."
+  },
+  {
+   "scene": "latin",
+   "text": "La parola viene dal latino cauda, la coda: la coda del vino."
+  },
+  {
+   "scene": "count",
+   "text": "Per misurarla, dopo aver deglutito conta i secondi, finché i profumi spariscono."
+  },
+  {
+   "scene": "short",
+   "text": "Fino a circa cinque secondi, la persistenza è corta."
+  },
+  {
+   "scene": "long",
+   "text": "I vini più complessi arrivano a dieci secondi, e anche di più."
+  },
+  {
+   "scene": "wset",
+   "text": "Per il WSET la lunghezza è uno dei segni della qualità, insieme a equilibrio, intensità e complessità.",
+   "say": "Per il <sub alias=\"dabliu ess i ti\">WSET</sub> la lunghezza è uno dei segni della qualità, insieme a equilibrio, intensità e complessità."
+  },
+  {
+   "scene": "pay",
+   "text": "Un buon vino non finisce con l’ultimo sorso."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
