@@ -1,0 +1,93 @@
+{
+ "topic": "tappovite",
+ "lang": "en",
+ "voice": "af_heart",
+ "id": "tappovite",
+ "labels": {
+  "a1": "Screw cap:",
+  "a2": "cheap wine?",
+  "y70": "1960s–70s",
+  "y72": "1972 · Switzerland",
+  "clare": "Clare Valley · 2000",
+  "taint": "no cork taint",
+  "fresh": "freshness",
+  "nz": "New Zealand: from 1% to 70%",
+  "debate": "long aging: still debated",
+  "end1": "It’s not the cap",
+  "end2": "that makes the wine"
+ },
+ "anchors": {
+  "hook:vite": "screw",
+  "hook:scadente": "cheap",
+  "born:sessanta": "1960s",
+  "born:australiana": "Australian",
+  "born:francese": "French",
+  "first:commerciale": "commercially",
+  "first:1972": "1972",
+  "first:svizzera": "Switzerland",
+  "clare:2000": "2000",
+  "clare:riesling": "Riesling",
+  "clare:clare": "Clare",
+  "taint:tappo": "cork",
+  "taint:rovinare": "ruin",
+  "taint:sughero": "natural",
+  "fresh:freschezza": "fresh",
+  "fresh:aromatici": "aromatic",
+  "nz:zelanda": "Zealand",
+  "nz:2001": "2001",
+  "nz:70": "70%",
+  "nz:2004": "2004",
+  "debate:invecchiamento": "age",
+  "debate:dibattito": "debate",
+  "pay:fare": "makes"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "A screw cap doesn’t mean the wine is cheap."
+  },
+  {
+   "scene": "born",
+   "text": "For wine, it appeared between the 1960s and the 1970s, from an Australian idea and a French company."
+  },
+  {
+   "scene": "first",
+   "text": "It was first used commercially in 1972, in Switzerland."
+  },
+  {
+   "scene": "clare",
+   "text": "In 2000, Riesling producers in Australia’s Clare Valley chose it for their wines.",
+   "say": "In 2000, Reez-ling producers in Australia’s Clare Valley chose it for their wines."
+  },
+  {
+   "scene": "taint",
+   "text": "Why? To avoid cork taint, which can ruin bottles sealed with natural cork."
+  },
+  {
+   "scene": "fresh",
+   "text": "It seals tightly and keeps the wine fresh: perfect for aromatic whites."
+  },
+  {
+   "scene": "nz",
+   "text": "In New Zealand, it went from 1% of bottles in 2001 to 70% in 2004.",
+   "say": "In New Zealand, it went from one percent of bottles in 2001 to seventy percent in 2004."
+  },
+  {
+   "scene": "debate",
+   "text": "For wines meant to age for decades, though, the debate is still open."
+  },
+  {
+   "scene": "pay",
+   "text": "It’s not the cap that makes the wine."
+  },
+  {
+   "scene": "ask",
+   "text": "Did you know?"
+  },
+  {
+   "scene": "end",
+   "text": "On The Wine Goat you can train for your WSET exam, or simply learn about wine by playing.",
+   "say": "On The Wine Goat you can train for your W S E T exam, or simply learn about wine by playing."
+  }
+ ]
+}

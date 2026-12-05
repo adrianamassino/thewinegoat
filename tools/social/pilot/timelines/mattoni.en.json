@@ -1,0 +1,124 @@
+{
+ "id": "mattoni",
+ "lang": "en",
+ "topic": "mattoni",
+ "labels": {
+  "a1": "Wine",
+  "a2": "in bricks",
+  "years": "1920–1933",
+  "banned": "alcohol banned",
+  "juice": "grape juice: allowed",
+  "brick": "concentrated grape juice",
+  "gallon": "1 gallon ≈ 3.8 litres",
+  "warning": "do not leave 21 days in a cool place",
+  "wink": "in fact, a recipe",
+  "cal": "California",
+  "end1": "You couldn’t make it,",
+  "end2": "but you could explain how"
+ },
+ "anchors": {
+  "hook:proibizionismo": "Prohibition",
+  "hook:mattoni": "bricks",
+  "years:1920": "1920",
+  "years:1933": "1933",
+  "years:vietato": "banned",
+  "years:alcolici": "alcohol",
+  "juice:succo": "juice",
+  "juice:no": "wasn’t",
+  "bricks:california": "California",
+  "bricks:mattoni": "bricks",
+  "bricks:concentrato": "concentrated",
+  "water:gallone": "gallon",
+  "water:quattro": "four",
+  "warning:confezione": "package",
+  "warning:brocca": "jug",
+  "warning:armadio": "cupboard",
+  "warning:ventun": "twenty-one",
+  "warning:vino": "wine",
+  "wink:ricetta": "recipe",
+  "survive:vigneti": "vineyards",
+  "survive:sopravvivere": "survive",
+  "pay:spiegare": "explain"
+ },
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "During Prohibition in America, wine was sold in bricks.",
+   "t": 0.35,
+   "d": 3.177
+  },
+  {
+   "i": 1,
+   "scene": "years",
+   "text": "From 1920 to 1933, making and selling alcohol was banned in the United States.",
+   "t": 3.947,
+   "d": 6.907
+  },
+  {
+   "i": 2,
+   "scene": "juice",
+   "text": "But grape juice wasn’t.",
+   "t": 11.275,
+   "d": 1.444
+  },
+  {
+   "i": 3,
+   "scene": "bricks",
+   "text": "So California grape growers sold bricks of concentrated grape juice.",
+   "t": 13.139,
+   "d": 3.866
+  },
+  {
+   "i": 4,
+   "scene": "water",
+   "text": "You dissolved them in a gallon of water, almost four litres.",
+   "t": 17.425,
+   "d": 3.158
+  },
+  {
+   "i": 5,
+   "scene": "warning",
+   "text": "And the package carried a warning: do not leave the jug in a cool cupboard for twenty-one days, because it would turn into wine.",
+   "t": 21.003,
+   "d": 6.323
+  },
+  {
+   "i": 6,
+   "scene": "wink",
+   "text": "A warning that was really a recipe.",
+   "t": 27.746,
+   "d": 2.001
+  },
+  {
+   "i": 7,
+   "scene": "survive",
+   "text": "It helped many California vineyards survive.",
+   "t": 30.167,
+   "d": 2.404
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "You couldn’t make it, but you could explain how.",
+   "t": 32.991,
+   "d": 2.264
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Did you know?",
+   "t": 35.955,
+   "d": 0.924
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "On The Wine Goat you can train for your WSET exam, or simply learn about wine by playing.",
+   "t": 37.779,
+   "d": 5.515
+  }
+ ],
+ "dur": 46.49,
+ "voiceEnd": 43.29
+}

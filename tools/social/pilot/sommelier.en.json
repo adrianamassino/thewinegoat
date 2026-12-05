@@ -1,0 +1,84 @@
+{
+ "topic": "sommelier",
+ "lang": "en",
+ "voice": "bf_emma",
+ "id": "sommelier",
+ "labels": {
+  "a1": "Sommelier:",
+  "a2": "before wine",
+  "middle": "Middle Ages",
+  "soma": "somme = a pack load",
+  "court": "the court",
+  "pantry": "provisions",
+  "wine": "only wine",
+  "tasks": "choose · store · serve · pair",
+  "tastevin": "tastevin",
+  "end1": "From keeper of the supplies",
+  "end2": "to keeper of the wine",
+  "mule": "by pack mule"
+ },
+ "anchors": {
+  "hook:sommelier": "sommelier",
+  "hook:vino": "wine",
+  "mules:medioevo": "Middle",
+  "mules:provviste": "supplies",
+  "mules:mulo": "mules",
+  "word:somme": "somme",
+  "word:soma": "load",
+  "word:carico": "animals",
+  "court:corti": "courts",
+  "court:provviste": "provisions",
+  "wine:tempo": "time",
+  "wine:vino": "wine",
+  "today:sceglie": "chooses",
+  "today:conserva": "stores",
+  "today:serve": "serves",
+  "today:abbinamenti": "pairings",
+  "tastevin:tastevin": "tastevin",
+  "tastevin:dargento": "silver"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "At first, the sommelier had nothing to do with wine."
+  },
+  {
+   "scene": "mules",
+   "text": "In the Middle Ages, in France, he was in charge of the supplies carried by pack mules."
+  },
+  {
+   "scene": "word",
+   "text": "The name comes from the old French somme: the load carried by pack animals."
+  },
+  {
+   "scene": "court",
+   "text": "Later, at noble courts, he became the keeper of the lord’s provisions."
+  },
+  {
+   "scene": "wine",
+   "text": "Over time, his job narrowed down to wine."
+  },
+  {
+   "scene": "today",
+   "text": "Today, a sommelier chooses the wines, stores them, serves them at the right temperature and suggests food pairings."
+  },
+  {
+   "scene": "tastevin",
+   "text": "Some still wear a tastevin around their neck: the small silver cup used for tasting.",
+   "say": "Some still wear a tast-van around their neck: the small silver cup used for tasting."
+  },
+  {
+   "scene": "pay",
+   "text": "From keeper of the supplies to keeper of the wine."
+  },
+  {
+   "scene": "ask",
+   "text": "Did you know?"
+  },
+  {
+   "scene": "end",
+   "text": "On The Wine Goat you can train for your WSET exam, or simply learn about wine by playing.",
+   "say": "On The Wine Goat you can train for your W S E T exam, or simply learn about wine by playing."
+  }
+ ]
+}

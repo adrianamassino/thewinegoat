@@ -1,0 +1,91 @@
+{
+ "topic": "mattoni",
+ "lang": "en",
+ "voice": "bf_emma",
+ "id": "mattoni",
+ "labels": {
+  "a1": "Wine",
+  "a2": "in bricks",
+  "years": "1920–1933",
+  "banned": "alcohol banned",
+  "juice": "grape juice: allowed",
+  "brick": "concentrated grape juice",
+  "gallon": "1 gallon ≈ 3.8 litres",
+  "warning": "do not leave 21 days in a cool place",
+  "wink": "in fact, a recipe",
+  "cal": "California",
+  "end1": "You couldn’t make it,",
+  "end2": "but you could explain how"
+ },
+ "anchors": {
+  "hook:proibizionismo": "Prohibition",
+  "hook:mattoni": "bricks",
+  "years:1920": "1920",
+  "years:1933": "1933",
+  "years:vietato": "banned",
+  "years:alcolici": "alcohol",
+  "juice:succo": "juice",
+  "juice:no": "wasn’t",
+  "bricks:california": "California",
+  "bricks:mattoni": "bricks",
+  "bricks:concentrato": "concentrated",
+  "water:gallone": "gallon",
+  "water:quattro": "four",
+  "warning:confezione": "package",
+  "warning:brocca": "jug",
+  "warning:armadio": "cupboard",
+  "warning:ventun": "twenty-one",
+  "warning:vino": "wine",
+  "wink:ricetta": "recipe",
+  "survive:vigneti": "vineyards",
+  "survive:sopravvivere": "survive",
+  "pay:spiegare": "explain"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "During Prohibition in America, wine was sold in bricks."
+  },
+  {
+   "scene": "years",
+   "text": "From 1920 to 1933, making and selling alcohol was banned in the United States."
+  },
+  {
+   "scene": "juice",
+   "text": "But grape juice wasn’t."
+  },
+  {
+   "scene": "bricks",
+   "text": "So California grape growers sold bricks of concentrated grape juice."
+  },
+  {
+   "scene": "water",
+   "text": "You dissolved them in a gallon of water, almost four litres."
+  },
+  {
+   "scene": "warning",
+   "text": "And the package carried a warning: do not leave the jug in a cool cupboard for twenty-one days, because it would turn into wine."
+  },
+  {
+   "scene": "wink",
+   "text": "A warning that was really a recipe."
+  },
+  {
+   "scene": "survive",
+   "text": "It helped many California vineyards survive."
+  },
+  {
+   "scene": "pay",
+   "text": "You couldn’t make it, but you could explain how."
+  },
+  {
+   "scene": "ask",
+   "text": "Did you know?"
+  },
+  {
+   "scene": "end",
+   "text": "On The Wine Goat you can train for your WSET exam, or simply learn about wine by playing.",
+   "say": "On The Wine Goat you can train for your W S E T exam, or simply learn about wine by playing."
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "id": "brindisi",
+ "lang": "en",
+ "topic": "brindisi",
+ "labels": {
+  "a1": "Cin cin:",
+  "a2": "where does it come from?",
+  "brindis": "brindis",
+  "german": "bring dir’s",
+  "meaning": "“I offer it to you”",
+  "qing": "qǐng qǐng",
+  "polite": "“please, please”",
+  "sailors": "sailors and merchants",
+  "sound": "the sound of glasses",
+  "etiquette": "etiquette: raise, don’t clink",
+  "end1": "German, Spanish and Chinese,",
+  "end2": "all in one toast",
+  "lanz": "Landsknechts"
+ },
+ "anchors": {
+  "hook:brindare": "glass",
+  "hook:cin": "cin",
+  "word:brindisi": "brindisi",
+  "word:spagnolo": "Spanish",
+  "word:brindis": "brindis",
+  "german:tedesco": "German",
+  "german:bring": "bring",
+  "german:porgo": "offer",
+  "german:salute": "health",
+  "soldiers:rinascimento": "Renaissance",
+  "soldiers:lanzichenecchi": "mercenary",
+  "cincin:cinese": "Chinese",
+  "cincin:qǐng": "qǐng",
+  "cincin:cortesia": "polite",
+  "cincin:prego": "please",
+  "sailors:marinai": "Sailors",
+  "sailors:cina": "China",
+  "sound:suono": "sounds",
+  "sound:bicchieri": "glasses",
+  "etiquette:galateo": "etiquette",
+  "etiquette:toccano": "touch",
+  "etiquette:alzano": "raise",
+  "etiquette:occhi": "eye",
+  "pay:brindisi": "toast"
+ },
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Why do Italians say “cin cin” when they raise a glass?",
+   "t": 0.35,
+   "d": 3.128
+  },
+  {
+   "i": 1,
+   "scene": "word",
+   "text": "Let’s start with the Italian word for a toast, brindisi: it comes from the Spanish brindis.",
+   "t": 3.898,
+   "d": 5.698
+  },
+  {
+   "i": 2,
+   "scene": "german",
+   "text": "And before that, from the German “bring dir’s”: “I offer it to you”, meaning I drink to your health.",
+   "t": 10.016,
+   "d": 5.131
+  },
+  {
+   "i": 3,
+   "scene": "soldiers",
+   "text": "In the Renaissance, it was supposedly spread by German mercenary soldiers.",
+   "t": 15.568,
+   "d": 4.354
+  },
+  {
+   "i": 4,
+   "scene": "cincin",
+   "text": "And cin cin? It probably comes from the Chinese qǐng qǐng, a polite formula, like saying “please, please”.",
+   "t": 20.341,
+   "d": 6.397
+  },
+  {
+   "i": 5,
+   "scene": "sailors",
+   "text": "Sailors and merchants trading with China would have brought it to Europe.",
+   "t": 27.158,
+   "d": 3.572
+  },
+  {
+   "i": 6,
+   "scene": "sound",
+   "text": "And we like it because it sounds like glasses clinking.",
+   "t": 31.15,
+   "d": 2.73
+  },
+  {
+   "i": 7,
+   "scene": "etiquette",
+   "text": "In formal etiquette, though, glasses don’t touch: you raise them and look each other in the eye.",
+   "t": 34.3,
+   "d": 5.052
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "German, Spanish and Chinese, all in one toast.",
+   "t": 39.772,
+   "d": 2.923
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Did you know?",
+   "t": 43.395,
+   "d": 0.745
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "On The Wine Goat you can train for your WSET exam, or simply learn about wine by playing.",
+   "t": 45.04,
+   "d": 5.946
+  }
+ ],
+ "dur": 54.19,
+ "voiceEnd": 50.99
+}

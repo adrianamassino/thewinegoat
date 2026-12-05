@@ -1,0 +1,97 @@
+{
+ "topic": "pasteur",
+ "lang": "en",
+ "voice": "bm_george",
+ "id": "pasteur",
+ "labels": {
+  "a1": "Pasteurised?",
+  "a2": "Wine came before milk",
+  "y1863": "1863",
+  "nap": "at the request of Napoleon III",
+  "sick": "wines that spoil",
+  "micro": "microbes",
+  "yeast": "yeasts: living organisms",
+  "vinegar": "vinegar",
+  "heat": "50–60 °C",
+  "past": "pasteurisation",
+  "beer": "beer",
+  "milk": "milk",
+  "aging": "not for wines made to age",
+  "end1": "Before milk,",
+  "end2": "wine was pasteurised"
+ },
+ "anchors": {
+  "hook:latte": "milk",
+  "hook:vino": "wine",
+  "y1863:1863": "1863",
+  "y1863:napoleone": "Napoleon",
+  "y1863:pasteur": "Pasteur",
+  "y1863:rovinavano": "spoiling",
+  "micro:microscopio": "microscope",
+  "micro:colpevoli": "culprits",
+  "micro:microbi": "microbes",
+  "yeast:fermentazione": "fermentation",
+  "yeast:lieviti": "yeasts",
+  "yeast:viventi": "living",
+  "vinegar:microbi": "microbes",
+  "vinegar:aceto": "vinegar",
+  "heat:scaldare": "heat",
+  "heat:5060": "50–60",
+  "heat:eliminare": "kill",
+  "name:pastorizzazione": "Pasteurisation",
+  "name:birra": "beer",
+  "name:latte": "milk",
+  "today:invecchiamento": "age",
+  "today:evolvere": "evolve",
+  "pay:pastorizzato": "pasteurised"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Pasteurisation wasn’t invented for milk. It was invented for wine."
+  },
+  {
+   "scene": "y1863",
+   "text": "In 1863, Napoleon III asked Louis Pasteur to find out why so many French wines were spoiling.",
+   "say": "In 1863, Napoleon the Third asked Louis Pasteur to find out why so many French wines were spoiling."
+  },
+  {
+   "scene": "micro",
+   "text": "Pasteur looked at the wine under a microscope and found the culprits: microbes."
+  },
+  {
+   "scene": "yeast",
+   "text": "He had already shown that fermentation is the work of yeasts: living organisms."
+  },
+  {
+   "scene": "vinegar",
+   "text": "And other microbes, for example, turn wine into vinegar."
+  },
+  {
+   "scene": "heat",
+   "text": "His solution: heat the wine to 50–60 °C, to kill the microbes.",
+   "say": "His solution: heat the wine to fifty or sixty degrees Celsius, to kill the microbes."
+  },
+  {
+   "scene": "name",
+   "text": "Pasteurisation is named after him, and it was later used for beer and milk too."
+  },
+  {
+   "scene": "today",
+   "text": "But today it isn’t used for wines made to age: it would also kill what makes them evolve."
+  },
+  {
+   "scene": "pay",
+   "text": "Before milk, wine was pasteurised."
+  },
+  {
+   "scene": "ask",
+   "text": "Did you know?"
+  },
+  {
+   "scene": "end",
+   "text": "On The Wine Goat you can train for your WSET exam, or simply learn about wine by playing.",
+   "say": "On The Wine Goat you can train for your W S E T exam, or simply learn about wine by playing."
+  }
+ ]
+}

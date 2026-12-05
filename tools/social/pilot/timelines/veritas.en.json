@@ -1,0 +1,112 @@
+{
+ "id": "veritas",
+ "lang": "en",
+ "topic": "veritas",
+ "labels": {
+  "a1": "In vino",
+  "a2": "veritas",
+  "greek": "Alcaeus · Greece",
+  "latin": "Pliny the Elder · 1st century",
+  "persians": "Persians: drunk, then sober",
+  "germans": "Germanic peoples: at feasts",
+  "erasmus": "Erasmus · Adagia",
+  "end1": "A proverb",
+  "end2": "over two thousand years old",
+  "today": "today"
+ },
+ "anchors": {
+  "hook:veritas": "veritas",
+  "hook:verità": "truth",
+  "greek:alceo": "Alcaeus",
+  "greek:verità": "truth",
+  "latin:plinio": "Pliny",
+  "latin:secolo": "century",
+  "latin:vino": "wine",
+  "persians:persiani": "Persians",
+  "persians:ubriachi": "drunk",
+  "persians:sobri": "sober",
+  "germans:tacito": "Tacitus",
+  "germans:germani": "Germanic",
+  "germans:banchetto": "feasts",
+  "germans:pensieri": "thoughts",
+  "erasmus:erasmo": "Erasmus",
+  "erasmus:proverbi": "proverbs",
+  "today:bicchiere": "glass",
+  "today:pensa": "think",
+  "pay:duemila": "thousand"
+ },
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In vino veritas: in wine, there is truth.",
+   "t": 0.35,
+   "d": 3.271
+  },
+  {
+   "i": 1,
+   "scene": "greek",
+   "text": "The idea is ancient: the Greek poet Alcaeus was already writing “wine, dear boy, and truth”.",
+   "t": 4.041,
+   "d": 6.203
+  },
+  {
+   "i": 2,
+   "scene": "latin",
+   "text": "In the first century, Pliny the Elder wrote that truth had come to be attributed to wine.",
+   "t": 10.664,
+   "d": 5.491
+  },
+  {
+   "i": 3,
+   "scene": "persians",
+   "text": "Herodotus tells us the Persians debated important matters while drunk, then reconsidered them sober.",
+   "t": 16.575,
+   "d": 6.775
+  },
+  {
+   "i": 4,
+   "scene": "germans",
+   "text": "And Tacitus says the Germanic peoples discussed them at feasts, because wine doesn’t let you hide your thoughts.",
+   "t": 23.77,
+   "d": 6.886
+  },
+  {
+   "i": 5,
+   "scene": "erasmus",
+   "text": "In the sixteenth century, Erasmus of Rotterdam put it in his collection of proverbs.",
+   "t": 31.076,
+   "d": 5.376
+  },
+  {
+   "i": 6,
+   "scene": "today",
+   "text": "Today we use it to say that after a glass, people say what they really think.",
+   "t": 36.872,
+   "d": 4.877
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "A proverb more than two thousand years old.",
+   "t": 42.169,
+   "d": 2.997
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Did you know?",
+   "t": 45.866,
+   "d": 0.979
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "On The Wine Goat you can train for your WSET exam, or simply learn about wine by playing.",
+   "t": 47.745,
+   "d": 6.71
+  }
+ ],
+ "dur": 57.65,
+ "voiceEnd": 54.45
+}

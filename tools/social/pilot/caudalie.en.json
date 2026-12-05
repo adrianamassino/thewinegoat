@@ -1,0 +1,92 @@
+{
+ "topic": "caudalie",
+ "lang": "en",
+ "voice": "bf_emma",
+ "id": "caudalie",
+ "labels": {
+  "a1": "How long does",
+  "a2": "a sip of wine last?",
+  "persist": "finish",
+  "unit": "1 caudalie = 1 second",
+  "cauda": "cauda = tail",
+  "count": "count the seconds",
+  "short": "short: up to 5 seconds",
+  "long": "long: 10 seconds or more",
+  "blic": "balance · length · intensity · complexity",
+  "end1": "A good wine",
+  "end2": "doesn’t end with the last sip"
+ },
+ "anchors": {
+  "hook:dura": "last",
+  "hook:bevuto": "swallowed",
+  "finish:sorso": "sip",
+  "finish:secondo": "seconds",
+  "finish:persistenza": "finish",
+  "unit:caudalie": "caudalies",
+  "unit:caudalia": "caudalie",
+  "unit:secondo": "second",
+  "latin:cauda": "cauda",
+  "latin:coda": "tail",
+  "count:deglutito": "swallow",
+  "count:conta": "count",
+  "count:spariscono": "fade",
+  "short:cinque": "five",
+  "short:corta": "short",
+  "long:dieci": "ten",
+  "wset:lunghezza": "length",
+  "wset:equilibrio": "balance",
+  "wset:intensità": "intensity",
+  "wset:complessità": "complexity",
+  "pay:finisce": "end"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "How long does a wine last after you’ve swallowed it?"
+  },
+  {
+   "scene": "finish",
+   "text": "After each sip, the flavours stay in your mouth for a few more seconds: that’s the finish."
+  },
+  {
+   "scene": "unit",
+   "text": "In France, it’s measured in caudalies: one caudalie is one second.",
+   "say": "In France, it’s measured in co-da-lees: one co-da-lee is one second."
+  },
+  {
+   "scene": "latin",
+   "text": "The word comes from the Latin cauda, the tail: the wine’s tail.",
+   "say": "The word comes from the Latin cow-da, the tail: the wine’s tail."
+  },
+  {
+   "scene": "count",
+   "text": "To measure it, swallow, then count the seconds until the flavours fade."
+  },
+  {
+   "scene": "short",
+   "text": "Up to about five seconds, the finish is short."
+  },
+  {
+   "scene": "long",
+   "text": "The most complex wines reach ten seconds, or even more."
+  },
+  {
+   "scene": "wset",
+   "text": "For WSET, length is one of the signs of quality, along with balance, intensity and complexity.",
+   "say": "For W S E T, length is one of the signs of quality, along with balance, intensity and complexity."
+  },
+  {
+   "scene": "pay",
+   "text": "A good wine doesn’t end with the last sip."
+  },
+  {
+   "scene": "ask",
+   "text": "Did you know?"
+  },
+  {
+   "scene": "end",
+   "text": "On The Wine Goat you can train for your WSET exam, or simply learn about wine by playing.",
+   "say": "On The Wine Goat you can train for your W S E T exam, or simply learn about wine by playing."
+  }
+ ]
+}

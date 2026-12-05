@@ -1,0 +1,124 @@
+{
+ "id": "tappovite",
+ "lang": "en",
+ "topic": "tappovite",
+ "labels": {
+  "a1": "Screw cap:",
+  "a2": "cheap wine?",
+  "y70": "1960s–70s",
+  "y72": "1972 · Switzerland",
+  "clare": "Clare Valley · 2000",
+  "taint": "no cork taint",
+  "fresh": "freshness",
+  "nz": "New Zealand: from 1% to 70%",
+  "debate": "long aging: still debated",
+  "end1": "It’s not the cap",
+  "end2": "that makes the wine"
+ },
+ "anchors": {
+  "hook:vite": "screw",
+  "hook:scadente": "cheap",
+  "born:sessanta": "1960s",
+  "born:australiana": "Australian",
+  "born:francese": "French",
+  "first:commerciale": "commercially",
+  "first:1972": "1972",
+  "first:svizzera": "Switzerland",
+  "clare:2000": "2000",
+  "clare:riesling": "Riesling",
+  "clare:clare": "Clare",
+  "taint:tappo": "cork",
+  "taint:rovinare": "ruin",
+  "taint:sughero": "natural",
+  "fresh:freschezza": "fresh",
+  "fresh:aromatici": "aromatic",
+  "nz:zelanda": "Zealand",
+  "nz:2001": "2001",
+  "nz:70": "70%",
+  "nz:2004": "2004",
+  "debate:invecchiamento": "age",
+  "debate:dibattito": "debate",
+  "pay:fare": "makes"
+ },
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "A screw cap doesn’t mean the wine is cheap.",
+   "t": 0.35,
+   "d": 2.073
+  },
+  {
+   "i": 1,
+   "scene": "born",
+   "text": "For wine, it appeared between the 1960s and the 1970s, from an Australian idea and a French company.",
+   "t": 2.843,
+   "d": 7.965
+  },
+  {
+   "i": 2,
+   "scene": "first",
+   "text": "It was first used commercially in 1972, in Switzerland.",
+   "t": 11.228,
+   "d": 4.136
+  },
+  {
+   "i": 3,
+   "scene": "clare",
+   "text": "In 2000, Riesling producers in Australia’s Clare Valley chose it for their wines.",
+   "t": 15.784,
+   "d": 5.414
+  },
+  {
+   "i": 4,
+   "scene": "taint",
+   "text": "Why? To avoid cork taint, which can ruin bottles sealed with natural cork.",
+   "t": 21.618,
+   "d": 4.508
+  },
+  {
+   "i": 5,
+   "scene": "fresh",
+   "text": "It seals tightly and keeps the wine fresh: perfect for aromatic whites.",
+   "t": 26.546,
+   "d": 4.243
+  },
+  {
+   "i": 6,
+   "scene": "nz",
+   "text": "In New Zealand, it went from 1% of bottles in 2001 to 70% in 2004.",
+   "t": 31.209,
+   "d": 6.442
+  },
+  {
+   "i": 7,
+   "scene": "debate",
+   "text": "For wines meant to age for decades, though, the debate is still open.",
+   "t": 38.071,
+   "d": 4.215
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "It’s not the cap that makes the wine.",
+   "t": 42.705,
+   "d": 1.738
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Did you know?",
+   "t": 45.143,
+   "d": 0.745
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "On The Wine Goat you can train for your WSET exam, or simply learn about wine by playing.",
+   "t": 46.788,
+   "d": 5.946
+  }
+ ],
+ "dur": 55.93,
+ "voiceEnd": 52.73
+}

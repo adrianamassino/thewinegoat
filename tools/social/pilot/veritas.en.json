@@ -1,0 +1,82 @@
+{
+ "topic": "veritas",
+ "lang": "en",
+ "voice": "bm_george",
+ "id": "veritas",
+ "labels": {
+  "a1": "In vino",
+  "a2": "veritas",
+  "greek": "Alcaeus · Greece",
+  "latin": "Pliny the Elder · 1st century",
+  "persians": "Persians: drunk, then sober",
+  "germans": "Germanic peoples: at feasts",
+  "erasmus": "Erasmus · Adagia",
+  "end1": "A proverb",
+  "end2": "over two thousand years old",
+  "today": "today"
+ },
+ "anchors": {
+  "hook:veritas": "veritas",
+  "hook:verità": "truth",
+  "greek:alceo": "Alcaeus",
+  "greek:verità": "truth",
+  "latin:plinio": "Pliny",
+  "latin:secolo": "century",
+  "latin:vino": "wine",
+  "persians:persiani": "Persians",
+  "persians:ubriachi": "drunk",
+  "persians:sobri": "sober",
+  "germans:tacito": "Tacitus",
+  "germans:germani": "Germanic",
+  "germans:banchetto": "feasts",
+  "germans:pensieri": "thoughts",
+  "erasmus:erasmo": "Erasmus",
+  "erasmus:proverbi": "proverbs",
+  "today:bicchiere": "glass",
+  "today:pensa": "think",
+  "pay:duemila": "thousand"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In vino veritas: in wine, there is truth."
+  },
+  {
+   "scene": "greek",
+   "text": "The idea is ancient: the Greek poet Alcaeus was already writing “wine, dear boy, and truth”."
+  },
+  {
+   "scene": "latin",
+   "text": "In the first century, Pliny the Elder wrote that truth had come to be attributed to wine."
+  },
+  {
+   "scene": "persians",
+   "text": "Herodotus tells us the Persians debated important matters while drunk, then reconsidered them sober."
+  },
+  {
+   "scene": "germans",
+   "text": "And Tacitus says the Germanic peoples discussed them at feasts, because wine doesn’t let you hide your thoughts."
+  },
+  {
+   "scene": "erasmus",
+   "text": "In the sixteenth century, Erasmus of Rotterdam put it in his collection of proverbs."
+  },
+  {
+   "scene": "today",
+   "text": "Today we use it to say that after a glass, people say what they really think."
+  },
+  {
+   "scene": "pay",
+   "text": "A proverb more than two thousand years old."
+  },
+  {
+   "scene": "ask",
+   "text": "Did you know?"
+  },
+  {
+   "scene": "end",
+   "text": "On The Wine Goat you can train for your WSET exam, or simply learn about wine by playing.",
+   "say": "On The Wine Goat you can train for your W S E T exam, or simply learn about wine by playing."
+  }
+ ]
+}

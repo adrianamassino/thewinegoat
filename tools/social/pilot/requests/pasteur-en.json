@@ -1,0 +1,7 @@
+{
+ "rev": 1,
+ "edit": "tools/social/pilot/footage/pasteur-en.json",
+ "timeline": "tools/social/pilot/timelines/pasteur.en.json",
+ "out": "pasteur-en",
+ "render": true
+}
