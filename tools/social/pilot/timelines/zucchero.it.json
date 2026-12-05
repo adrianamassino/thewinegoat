@@ -1,0 +1,113 @@
+{
+ "id": "zucchero",
+ "lang": "it",
+ "topic": "zucchero",
+ "labels": {
+  "a1": "Zucchero nel vino?",
+  "a2": "In Italia no",
+  "chaptal": "Jean-Antoine Chaptal",
+  "purpose": "zucchero → alcol",
+  "notsweet": "il vino non diventa dolce",
+  "why": "anni freddi",
+  "zA": "zone fredde: fino a +3%",
+  "zC": "zone calde: fino a +1,5%",
+  "italy": "Italia · Spagna · Portogallo · Grecia",
+  "must": "mosto d’uva concentrato",
+  "germany": "Prädikatswein",
+  "world": "Australia · California · Argentina · Sudafrica",
+  "end1": "Lo zucchero entra nel mosto,",
+  "end2": "ma nel bicchiere diventa alcol",
+  "w1": "zuccheraggio",
+  "w2": "chaptalisation",
+  "zones": "conta il clima"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Si può aggiungere zucchero al vino? In alcune zone d’Europa sì. In Italia no.",
+   "t": 0.35,
+   "d": 5.21
+  },
+  {
+   "i": 1,
+   "scene": "name",
+   "text": "Si chiama zuccheraggio: in francese chaptalisation, dal chimico Jean-Antoine Chaptal.",
+   "t": 5.98,
+   "d": 5.326
+  },
+  {
+   "i": 2,
+   "scene": "when",
+   "text": "La promosse dal 1801, quando era al servizio di Napoleone.",
+   "t": 11.726,
+   "d": 4.142
+  },
+  {
+   "i": 3,
+   "scene": "purpose",
+   "text": "Lo zucchero si aggiunge al mosto, e durante la fermentazione si trasforma in alcol: il vino non diventa dolce.",
+   "t": 16.288,
+   "d": 6.324
+  },
+  {
+   "i": 4,
+   "scene": "why",
+   "text": "Serve negli anni freddi, quando l’uva non matura abbastanza e il vino verrebbe troppo leggero.",
+   "t": 23.032,
+   "d": 5.021
+  },
+  {
+   "i": 5,
+   "scene": "zones",
+   "text": "Per l’Unione europea conta il clima: nelle zone più fredde l’alcol può salire al massimo di 3 gradi, nelle più calde di 1,5.",
+   "t": 28.473,
+   "d": 7.47
+  },
+  {
+   "i": 6,
+   "scene": "italy",
+   "text": "Ma in Italia, Spagna, Portogallo e Grecia lo zucchero non si può usare: al suo posto si usa mosto d’uva concentrato.",
+   "t": 36.363,
+   "d": 7.198
+  },
+  {
+   "i": 7,
+   "scene": "germany",
+   "text": "E in Germania i vini più pregiati, i Prädikatswein, non si possono arricchire.",
+   "t": 43.981,
+   "d": 4.609
+  },
+  {
+   "i": 8,
+   "scene": "world",
+   "text": "Fuori dall’Europa è vietato, per esempio, in Australia, California, Argentina e Sudafrica.",
+   "t": 49.009,
+   "d": 6.338
+  },
+  {
+   "i": 9,
+   "scene": "pay",
+   "text": "Lo zucchero entra nel mosto, ma nel bicchiere diventa alcol.",
+   "t": 55.767,
+   "d": 3.568
+  },
+  {
+   "i": 10,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 60.036,
+   "d": 0.902
+  },
+  {
+   "i": 11,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 61.838,
+   "d": 5.154
+  }
+ ],
+ "dur": 70.19,
+ "voiceEnd": 66.99
+}

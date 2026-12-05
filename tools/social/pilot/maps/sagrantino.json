@@ -1,0 +1,71 @@
+{
+ "var": "SAGRANTINOMAP",
+ "boxes": {
+  "um": {
+   "lon": [
+    10.6,
+    14.2
+   ],
+   "lat": [
+    41.75,
+    44.15
+   ],
+   "w": 1000,
+   "tol": 0.004,
+   "countries": [
+    "ITA",
+    "SMR",
+    "VAT"
+   ],
+   "regions": {
+    "ITA": [
+     "Umbria",
+     "Toscana",
+     "Marche",
+     "Lazio",
+     "Abruzzo",
+     "Emilia-Romagna"
+    ]
+   },
+   "provinces": {
+    "ITA": [
+     "Perugia",
+     "Terni"
+    ]
+   },
+   "rivers": [
+    "Tevere"
+   ],
+   "pts": {
+    "montefalco": [
+     12.651,
+     42.894
+    ],
+    "perugia": [
+     12.389,
+     43.112
+    ],
+    "bevagna": [
+     12.608,
+     42.933
+    ],
+    "gualdo": [
+     12.557,
+     42.879
+    ],
+    "castelritaldi": [
+     12.672,
+     42.823
+    ],
+    "giano": [
+     12.578,
+     42.832
+    ],
+    "roma": [
+     12.496,
+     41.903
+    ]
+   }
+  }
+ }
+}

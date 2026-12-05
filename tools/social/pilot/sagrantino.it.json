@@ -18,12 +18,15 @@
   "rack": "almeno 2 mesi sui graticci",
   "food": "carne · selvaggina · formaggi",
   "end1": "Un rosso",
-  "end2": "che chiede pazienza"
+  "end2": "che chiede pazienza",
+  "tan": "tannino",
+  "anni": "anni",
+  "mesi": "mesi"
  },
  "lines": [
   {
    "scene": "hook",
-   "text": "Uno dei vitigni più tannici al mondo cresce in Umbria: il Sagrantino."
+   "text": "Una delle uve più tanniche al mondo cresce in Umbria: il Sagrantino."
   },
   {
    "scene": "where",
@@ -48,7 +51,7 @@
   },
   {
    "scene": "aging",
-   "text": "Il disciplinare chiede almeno 37 mesi di affinamento, di cui almeno 12 in legno."
+   "text": "Il disciplinare chiede almeno 37 mesi di affinamento, di cui almeno 12 in botti di legno."
   },
   {
    "scene": "rack",

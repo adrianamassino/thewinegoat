@@ -1,0 +1,114 @@
+{
+ "id": "sagrantino",
+ "lang": "it",
+ "topic": "sagrantino",
+ "labels": {
+  "a1": "Sagrantino",
+  "a2": "un rosso pieno di tannino",
+  "where": "Montefalco · Umbria",
+  "passito": "passito = rosso dolce",
+  "sixties": "anni ’60: quasi scomparso",
+  "saved": "riportato in vita",
+  "doc": "DOC 1979",
+  "docg": "DOCG 1992",
+  "tannin": "astringente",
+  "m37": "almeno 37 mesi",
+  "m12": "12 in legno",
+  "rack": "almeno 2 mesi sui graticci",
+  "food": "carne · selvaggina · formaggi",
+  "end1": "Un rosso",
+  "end2": "che chiede pazienza",
+  "tan": "tannino",
+  "anni": "anni",
+  "mesi": "mesi"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Una delle uve più tanniche al mondo cresce in Umbria: il Sagrantino.",
+   "t": 0.35,
+   "d": 4.2
+  },
+  {
+   "i": 1,
+   "scene": "where",
+   "text": "Viene da Montefalco, in provincia di Perugia, e da alcuni comuni vicini.",
+   "t": 4.97,
+   "d": 4.55
+  },
+  {
+   "i": 2,
+   "scene": "passito",
+   "text": "Per molto tempo si è fatto soprattutto passito: un rosso dolce, da uve appassite.",
+   "t": 9.94,
+   "d": 4.96
+  },
+  {
+   "i": 3,
+   "scene": "sixties",
+   "text": "Negli anni Sessanta stava quasi scomparendo, poi alcuni viticoltori lo hanno riportato in vita.",
+   "t": 15.32,
+   "d": 5.351
+  },
+  {
+   "i": 4,
+   "scene": "docg",
+   "text": "Nel 1979 è diventato DOC, e nel 1992 DOCG.",
+   "t": 21.091,
+   "d": 5.601
+  },
+  {
+   "i": 5,
+   "scene": "tannin",
+   "text": "Da giovane è molto astringente: il tannino ti asciuga la bocca.",
+   "t": 27.112,
+   "d": 4.0
+  },
+  {
+   "i": 6,
+   "scene": "aging",
+   "text": "Il disciplinare chiede almeno 37 mesi di affinamento, di cui almeno 12 in botti di legno.",
+   "t": 31.532,
+   "d": 5.552
+  },
+  {
+   "i": 7,
+   "scene": "rack",
+   "text": "E il passito c’è ancora: le uve appassiscono almeno due mesi sui graticci.",
+   "t": 37.503,
+   "d": 4.436
+  },
+  {
+   "i": 8,
+   "scene": "food",
+   "text": "A tavola vuole piatti ricchi: carne alla brace, selvaggina, formaggi stagionati.",
+   "t": 42.36,
+   "d": 5.36
+  },
+  {
+   "i": 9,
+   "scene": "pay",
+   "text": "Un rosso che chiede pazienza.",
+   "t": 48.14,
+   "d": 1.785
+  },
+  {
+   "i": 10,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 50.625,
+   "d": 0.902
+  },
+  {
+   "i": 11,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 52.426,
+   "d": 5.154
+  }
+ ],
+ "dur": 60.78,
+ "voiceEnd": 57.58
+}

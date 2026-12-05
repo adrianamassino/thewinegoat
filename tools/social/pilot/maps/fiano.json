@@ -1,0 +1,88 @@
+{
+ "var": "FIANOMAP",
+ "boxes": {
+  "ca": {
+   "lon": [
+    13.55,
+    16.15
+   ],
+   "lat": [
+    39.95,
+    41.55
+   ],
+   "w": 1000,
+   "tol": 0.004,
+   "countries": [
+    "ITA"
+   ],
+   "regions": {
+    "ITA": [
+     "Campania",
+     "Lazio",
+     "Molise",
+     "Apulia",
+     "Basilicata",
+     "Abruzzo"
+    ]
+   },
+   "provinces": {
+    "ITA": [
+     "Avellino",
+     "Napoli",
+     "Benevento",
+     "Caserta",
+     "Salerno"
+    ]
+   },
+   "pts": {
+    "avellino": [
+     14.79,
+     40.914
+    ],
+    "napoli": [
+     14.268,
+     40.852
+    ],
+    "vesuvio": [
+     14.426,
+     40.821
+    ]
+   }
+  },
+  "wd": {
+   "lon": [
+    -15.0,
+    160.0
+   ],
+   "lat": [
+    -48.0,
+    58.0
+   ],
+   "w": 1000,
+   "tol": 0.1,
+   "land": true,
+   "countries": [
+    "ITA",
+    "AUS"
+   ],
+   "pts": {
+    "avellino": [
+     14.79,
+     40.914
+    ],
+    "sicilia": [
+     14.15,
+     37.55
+    ],
+    "mclaren": [
+     138.55,
+     -35.22
+    ],
+    "clare": [
+     138.6,
+     -33.83
+    ]
+   }
+  }
+ }
+}

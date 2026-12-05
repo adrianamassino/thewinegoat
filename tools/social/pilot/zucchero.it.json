@@ -6,9 +6,7 @@
  "labels": {
   "a1": "Zucchero nel vino?",
   "a2": "In Italia no",
-  "name": "zuccheraggio = chaptalisation",
   "chaptal": "Jean-Antoine Chaptal",
-  "y1801": "1801",
   "purpose": "zucchero → alcol",
   "notsweet": "il vino non diventa dolce",
   "why": "anni freddi",
@@ -19,7 +17,10 @@
   "germany": "Prädikatswein",
   "world": "Australia · California · Argentina · Sudafrica",
   "end1": "Lo zucchero entra nel mosto,",
-  "end2": "ma nel bicchiere diventa alcol"
+  "end2": "ma nel bicchiere diventa alcol",
+  "w1": "zuccheraggio",
+  "w2": "chaptalisation",
+  "zones": "conta il clima"
  },
  "lines": [
   {
@@ -37,7 +38,7 @@
   },
   {
    "scene": "purpose",
-   "text": "Lo zucchero si aggiunge al mosto, e i lieviti lo trasformano in alcol: il vino non diventa dolce."
+   "text": "Lo zucchero si aggiunge al mosto, e durante la fermentazione si trasforma in alcol: il vino non diventa dolce."
   },
   {
    "scene": "why",
@@ -45,7 +46,7 @@
   },
   {
    "scene": "zones",
-   "text": "L’Unione europea divide i vigneti in zone: nelle più fredde l’alcol può salire al massimo di 3 gradi, nelle più calde di 1,5."
+   "text": "Per l’Unione europea conta il clima: nelle zone più fredde l’alcol può salire al massimo di 3 gradi, nelle più calde di 1,5."
   },
   {
    "scene": "italy",

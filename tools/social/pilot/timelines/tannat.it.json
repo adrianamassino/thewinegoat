@@ -1,0 +1,104 @@
+{
+ "id": "tannat",
+ "lang": "it",
+ "topic": "tannat",
+ "labels": {
+  "a1": "Tannat",
+  "a2": "dalla Francia all’Uruguay",
+  "madiran": "Madiran · Pirenei",
+  "skins": "bucce spesse · tannino alto",
+  "harriague": "Tannat = Harriague",
+  "today": "più di 1/4 dei vigneti",
+  "first": "1° produttore al mondo",
+  "micro": "1990 · micro-ossigenazione",
+  "food": "asado",
+  "end1": "Nato in Francia,",
+  "end2": "di casa in Uruguay",
+  "pyr": "Pirenei",
+  "tan": "tannino",
+  "imm": "un immigrato basco-francese",
+  "soft": "tannini più morbidi"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Il vitigno simbolo dell’Uruguay è nato in Francia: è il Tannat.",
+   "t": 0.35,
+   "d": 3.992
+  },
+  {
+   "i": 1,
+   "scene": "madiran",
+   "text": "La sua casa storica è Madiran, nel sud-ovest della Francia, ai piedi dei Pirenei.",
+   "t": 4.762,
+   "d": 5.094
+  },
+  {
+   "i": 2,
+   "scene": "skins",
+   "text": "Ha bucce spesse e tannini molto alti: da giovane è potente e astringente.",
+   "t": 10.276,
+   "d": 4.644
+  },
+  {
+   "i": 3,
+   "scene": "uruguay",
+   "text": "Intorno al 1870, un immigrato basco-francese, Pascual Harriague, lo porta in Uruguay, a Salto.",
+   "t": 15.34,
+   "d": 7.358
+  },
+  {
+   "i": 4,
+   "scene": "harriague",
+   "text": "Per questo lì il Tannat si chiama anche Harriague.",
+   "t": 23.119,
+   "d": 2.655
+  },
+  {
+   "i": 5,
+   "scene": "today",
+   "text": "Oggi l’Uruguay è il primo produttore di Tannat al mondo: è più di un quarto dei suoi vigneti.",
+   "t": 26.194,
+   "d": 5.253
+  },
+  {
+   "i": 6,
+   "scene": "micro",
+   "text": "E nel 1990, proprio a Madiran, nasce la micro-ossigenazione: piccole dosi di ossigeno per ammorbidire i tannini.",
+   "t": 31.867,
+   "d": 7.598
+  },
+  {
+   "i": 7,
+   "scene": "food",
+   "text": "In Uruguay accompagna l’asado, la carne alla brace.",
+   "t": 39.884,
+   "d": 3.298
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Nato in Francia, di casa in Uruguay.",
+   "t": 43.602,
+   "d": 2.72
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 47.022,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 48.824,
+   "d": 5.154
+  }
+ ],
+ "dur": 57.18,
+ "voiceEnd": 53.98
+}

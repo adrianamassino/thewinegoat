@@ -1,0 +1,127 @@
+{
+ "var": "TANNATMAP",
+ "boxes": {
+  "sw": {
+   "lon": [
+    -2.4,
+    2.4
+   ],
+   "lat": [
+    42.25,
+    45.35
+   ],
+   "w": 1000,
+   "tol": 0.004,
+   "countries": [
+    "FRA",
+    "ESP",
+    "AND"
+   ],
+   "provinces": {
+    "FRA": [
+     "Hautes-Pyrénées",
+     "Gers",
+     "Pyrénées-Atlantiques"
+    ]
+   },
+   "rivers": [
+    "Adour",
+    "Garonne"
+   ],
+   "pts": {
+    "madiran": [
+     -0.057,
+     43.551
+    ],
+    "bordeaux": [
+     -0.579,
+     44.838
+    ],
+    "toulouse": [
+     1.444,
+     43.605
+    ],
+    "pau": [
+     -0.37,
+     43.295
+    ],
+    "pyr1": [
+     -0.95,
+     42.98
+    ],
+    "pyr2": [
+     0.15,
+     42.8
+    ],
+    "pyr3": [
+     1.25,
+     42.7
+    ]
+   }
+  },
+  "at": {
+   "lon": [
+    -80.0,
+    15.0
+   ],
+   "lat": [
+    -42.0,
+    52.0
+   ],
+   "w": 1000,
+   "tol": 0.07,
+   "land": true,
+   "countries": [
+    "FRA",
+    "URY"
+   ],
+   "pts": {
+    "madiran": [
+     -0.057,
+     43.551
+    ],
+    "salto": [
+     -57.96,
+     -31.38
+    ],
+    "montevideo": [
+     -56.16,
+     -34.9
+    ]
+   }
+  },
+  "uy": {
+   "lon": [
+    -59.2,
+    -52.6
+   ],
+   "lat": [
+    -35.3,
+    -29.6
+   ],
+   "w": 1000,
+   "tol": 0.005,
+   "countries": [
+    "URY",
+    "ARG",
+    "BRA"
+   ],
+   "provinces": {
+    "URY": [
+     "Salto",
+     "Canelones"
+    ]
+   },
+   "pts": {
+    "salto": [
+     -57.96,
+     -31.38
+    ],
+    "montevideo": [
+     -56.16,
+     -34.9
+    ]
+   }
+  }
+ }
+}

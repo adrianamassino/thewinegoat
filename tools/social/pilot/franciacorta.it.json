@@ -12,9 +12,6 @@
   "erbamat": "Erbamat · fino al 10%",
   "late": "matura tardi · più acidità",
   "method": "seconda fermentazione in bottiglia",
-  "m18": "18 mesi",
-  "m30": "30 · millesimato",
-  "m60": "60 · riserva",
   "saten": "Satèn: solo uve bianche",
   "bar": "al massimo 5 bar",
   "label": "FRANCIACORTA",
@@ -23,7 +20,14 @@
   "doc": "DOC 1967",
   "docg": "DOCG 1995",
   "end1": "Una parola sola,",
-  "end2": "e tanti mesi in cantina"
+  "end2": "e tanti mesi in cantina",
+  "mesi": "mesi",
+  "base": "Franciacorta",
+  "mill": "millesimato",
+  "ris": "riserva",
+  "lees": "sui lieviti",
+  "lake": "Lago d’Iseo",
+  "lom": "Lombardia"
  },
  "lines": [
   {
@@ -50,7 +54,7 @@
   },
   {
    "scene": "lees",
-   "text": "Poi il vino riposa sui lieviti: almeno 18 mesi, 30 per il millesimato, 60 per la riserva."
+   "text": "Poi il vino riposa a contatto con i suoi lieviti: almeno 18 mesi, 30 per il millesimato, 60 per la riserva."
   },
   {
    "scene": "saten",

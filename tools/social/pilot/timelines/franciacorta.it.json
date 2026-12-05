@@ -1,0 +1,120 @@
+{
+ "id": "franciacorta",
+ "lang": "it",
+ "topic": "franciacorta",
+ "labels": {
+  "a1": "Franciacorta",
+  "a2": "la bollicina senza «spumante»",
+  "where": "Brescia · Lago d’Iseo",
+  "grapes": "Chardonnay · Pinot nero · Pinot bianco",
+  "half": "Pinot bianco: fino al 50%",
+  "erbamat": "Erbamat · fino al 10%",
+  "late": "matura tardi · più acidità",
+  "method": "seconda fermentazione in bottiglia",
+  "saten": "Satèn: solo uve bianche",
+  "bar": "al massimo 5 bar",
+  "label": "FRANCIACORTA",
+  "no1": "spumante",
+  "no2": "metodo classico",
+  "doc": "DOC 1967",
+  "docg": "DOCG 1995",
+  "end1": "Una parola sola,",
+  "end2": "e tanti mesi in cantina",
+  "mesi": "mesi",
+  "base": "Franciacorta",
+  "mill": "millesimato",
+  "ris": "riserva",
+  "lees": "sui lieviti",
+  "lake": "Lago d’Iseo",
+  "lom": "Lombardia"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Questa bollicina italiana non può scrivere «spumante» in etichetta: è il Franciacorta.",
+   "t": 0.35,
+   "d": 4.99
+  },
+  {
+   "i": 1,
+   "scene": "where",
+   "text": "Nasce in Lombardia, in provincia di Brescia, sulle colline a sud del Lago d’Iseo.",
+   "t": 5.76,
+   "d": 4.941
+  },
+  {
+   "i": 2,
+   "scene": "grapes",
+   "text": "Le uve sono Chardonnay e Pinot nero, e fino a metà Pinot bianco.",
+   "t": 11.121,
+   "d": 4.016
+  },
+  {
+   "i": 3,
+   "scene": "erbamat",
+   "text": "Dal 2017 si può aggiungere anche un’uva antica del bresciano, fino al 10%: matura tardi e porta acidità.",
+   "t": 15.557,
+   "d": 7.245
+  },
+  {
+   "i": 4,
+   "scene": "method",
+   "text": "La seconda fermentazione avviene in bottiglia, come nello Champagne.",
+   "t": 23.222,
+   "d": 3.876
+  },
+  {
+   "i": 5,
+   "scene": "lees",
+   "text": "Poi il vino riposa a contatto con i suoi lieviti: almeno 18 mesi, 30 per il millesimato, 60 per la riserva.",
+   "t": 27.517,
+   "d": 7.146
+  },
+  {
+   "i": 6,
+   "scene": "saten",
+   "text": "Il Satèn si fa solo con uve bianche e ha meno pressione, al massimo 5 bar: le bollicine sono più morbide.",
+   "t": 35.083,
+   "d": 6.42
+  },
+  {
+   "i": 7,
+   "scene": "label",
+   "text": "In etichetta non si scrive né «spumante» né «metodo classico»: basta il nome, Franciacorta.",
+   "t": 41.924,
+   "d": 5.39
+  },
+  {
+   "i": 8,
+   "scene": "docg",
+   "text": "È DOC dal 1967 e DOCG dal 1995.",
+   "t": 47.733,
+   "d": 5.035
+  },
+  {
+   "i": 9,
+   "scene": "pay",
+   "text": "Una parola sola, e tanti mesi in cantina.",
+   "t": 53.188,
+   "d": 2.822
+  },
+  {
+   "i": 10,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 56.71,
+   "d": 0.902
+  },
+  {
+   "i": 11,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 58.512,
+   "d": 5.154
+  }
+ ],
+ "dur": 66.87,
+ "voiceEnd": 63.67
+}

@@ -5,7 +5,7 @@
  "id": "fiano",
  "labels": {
   "a1": "Fiano",
-  "a2": "l’uva delle api",
+  "a2": "l’uva delle api?",
   "latin": "vitis apiana",
   "apis": "apis = ape",
   "where": "Irpinia · Avellino",
@@ -18,7 +18,9 @@
   "aging": "frutta secca · nocciola",
   "world": "Sicilia · Australia",
   "end1": "Un bianco",
-  "end2": "che sa aspettare"
+  "end2": "che vale l’attesa",
+  "cbig": "’900",
+  "csmall": "seconda metà"
  },
  "lines": [
   {
@@ -31,7 +33,7 @@
   },
   {
    "scene": "where",
-   "text": "La sua casa è l’Irpinia, in Campania, intorno ad Avellino."
+   "text": "È un’uva campana, di casa intorno ad Avellino."
   },
   {
    "scene": "docg",
@@ -60,7 +62,7 @@
   },
   {
    "scene": "pay",
-   "text": "Un bianco che sa aspettare."
+   "text": "Un bianco che vale l’attesa."
   },
   {
    "scene": "ask",

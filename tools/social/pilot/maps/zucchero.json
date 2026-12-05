@@ -1,0 +1,86 @@
+{
+ "var": "ZUCCHEROMAP",
+ "boxes": {
+  "eu": {
+   "lon": [
+    -11.0,
+    30.0
+   ],
+   "lat": [
+    34.0,
+    58.5
+   ],
+   "w": 1000,
+   "tol": 0.035,
+   "land": true,
+   "countries": [
+    "ITA",
+    "ESP",
+    "PRT",
+    "GRC",
+    "CYP",
+    "FRA",
+    "DEU",
+    "AUT",
+    "CHE",
+    "BEL",
+    "NLD",
+    "LUX",
+    "GBR",
+    "IRL",
+    "DNK",
+    "POL",
+    "CZE",
+    "SVK",
+    "HUN",
+    "SVN",
+    "HRV",
+    "ROU",
+    "BGR"
+   ],
+   "pts": {
+    "paris": [
+     2.35,
+     48.86
+    ]
+   }
+  },
+  "wd": {
+   "lon": [
+    -130.0,
+    160.0
+   ],
+   "lat": [
+    -50.0,
+    62.0
+   ],
+   "w": 1000,
+   "tol": 0.12,
+   "land": true,
+   "countries": [
+    "AUS",
+    "USA",
+    "ARG",
+    "ZAF"
+   ],
+   "pts": {
+    "australia": [
+     134.0,
+     -25.0
+    ],
+    "california": [
+     -119.4,
+     36.8
+    ],
+    "argentina": [
+     -64.0,
+     -34.0
+    ],
+    "sudafrica": [
+     24.0,
+     -29.0
+    ]
+   }
+  }
+ }
+}
