@@ -1,0 +1,96 @@
+{
+ "topic": "beaujolais",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "beaujolais",
+ "labels": {
+  "a1": "Un vino con",
+  "a2": "la data di uscita",
+  "bn": "Beaujolais Nouveau",
+  "thu": "3° giovedì di novembre",
+  "m2": "< 2 mesi",
+  "grape": "uva",
+  "bottle": "bottiglia",
+  "gamay": "Gamay",
+  "lyon": "Lione",
+  "carbo": "macerazione carbonica",
+  "co2": "CO₂",
+  "whole": "grappoli interi",
+  "inside": "dentro l’acino",
+  "light": "leggero",
+  "tan": "pochi tannini",
+  "straw": "fragola",
+  "rasp": "lampone",
+  "banana": "banana",
+  "y1951": "1951",
+  "nov15": "15 novembre",
+  "y1985": "1985",
+  "paris": "Parigi",
+  "arrive": "Le Beaujolais Nouveau est arrivé!",
+  "end1": "Un vino da festa,",
+  "end2": "da bere giovane",
+  "comment": "Mandalo a quell’amico"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "C’è un vino che ha una data di uscita, come un film."
+  },
+  {
+   "scene": "hook",
+   "text": "È il Beaujolais Nouveau, e arriva il terzo giovedì di novembre.",
+   "say": "È il <lang xml:lang=\"fr-FR\">Beaujolais Nouveau</lang>, e arriva il terzo giovedì di novembre."
+  },
+  {
+   "scene": "fast",
+   "text": "Passa dall’uva alla bottiglia in meno di due mesi."
+  },
+  {
+   "scene": "gamay",
+   "text": "L’uva è il Gamay, coltivata poco a nord di Lione.",
+   "say": "L’uva è il <lang xml:lang=\"fr-FR\">Gamay</lang>, coltivata poco a nord di Lione."
+  },
+  {
+   "scene": "carbo",
+   "text": "Il segreto è la macerazione carbonica: grappoli interi in vasche piene di anidride carbonica."
+  },
+  {
+   "scene": "inside",
+   "text": "Così la fermentazione comincia dentro gli acini, ancora interi."
+  },
+  {
+   "scene": "taste",
+   "text": "Ne esce un rosso leggero, con pochi tannini, che profuma di fragola, lampone e banana."
+  },
+  {
+   "scene": "dates",
+   "text": "La data d’uscita esiste dal 1951; dal 1985 è il terzo giovedì di novembre."
+  },
+  {
+   "scene": "race",
+   "text": "Negli anni Cinquanta nacque perfino una corsa per portarlo per primi a Parigi."
+  },
+  {
+   "scene": "slogan",
+   "text": "E lo slogan diceva: «Le Beaujolais Nouveau est arrivé!»",
+   "say": "E lo slogan diceva: «<lang xml:lang=\"fr-FR\">Le Beaujolais Nouveau est arrivé!</lang>»"
+  },
+  {
+   "scene": "pay",
+   "text": "Un vino da festa, da bere giovane."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "ask",
+   "text": "Mandalo all’amico che non perde mai una festa."
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

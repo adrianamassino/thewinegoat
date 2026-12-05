@@ -1,0 +1,100 @@
+{
+ "topic": "qvevri",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "qvevri",
+ "labels": {
+  "a1": "Il vino più antico",
+  "a2": "del mondo?",
+  "fr": "Francia",
+  "itl": "Italia",
+  "geo": "Georgia",
+  "y8000": "8000 anni",
+  "jars": "vasi di terracotta",
+  "tbilisi": "Tbilisi",
+  "qv": "qvevri",
+  "under": "sotto terra",
+  "cool": "al fresco",
+  "juice": "succo",
+  "skins": "bucce",
+  "stems": "raspi",
+  "pips": "vinaccioli",
+  "months": "mesi",
+  "sealed": "sigillato",
+  "amber": "color ambra",
+  "orange": "orange wine",
+  "unesco": "patrimonio UNESCO",
+  "y2013": "2013",
+  "sap": "Saperavi",
+  "redflesh": "polpa rossa",
+  "end1": "8000 anni dopo,",
+  "end2": "ancora sotto terra",
+  "comment": "Mandalo a quell’amico"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Le tracce di vino più antiche del mondo non vengono dalla Francia, né dall’Italia."
+  },
+  {
+   "scene": "hook",
+   "text": "Vengono dalla Georgia, e hanno circa ottomila anni."
+  },
+  {
+   "scene": "jars",
+   "text": "Gli archeologi le hanno trovate in antichi vasi di terracotta, vicino a Tbilisi.",
+   "say": "Gli archeologi le hanno trovate in antichi vasi di terracotta, vicino a <sub alias=\"Tbilìsi\">Tbilisi</sub>."
+  },
+  {
+   "scene": "qvevri",
+   "text": "E ancora oggi, in Georgia, il vino può nascere in grandi vasi di terracotta: i qvevri.",
+   "say": "E ancora oggi, in Georgia, il vino può nascere in grandi vasi di terracotta: i <sub alias=\"kvèvri\">qvevri</sub>."
+  },
+  {
+   "scene": "egg",
+   "text": "Hanno la forma di un uovo e vengono interrati: sotto terra il vino resta al fresco."
+  },
+  {
+   "scene": "skins",
+   "text": "Dentro va il succo d’uva, insieme a bucce, raspi e vinaccioli."
+  },
+  {
+   "scene": "months",
+   "text": "E lì il vino fermenta e riposa per mesi, sigillato."
+  },
+  {
+   "scene": "amber",
+   "text": "Così anche dalle uve bianche nasce un vino color ambra: oggi molti lo chiamano orange wine.",
+   "say": "Così anche dalle uve bianche nasce un vino color ambra: oggi molti lo chiamano <lang xml:lang=\"en-US\">orange wine</lang>."
+  },
+  {
+   "scene": "unesco",
+   "text": "Nel 2013 questo metodo è diventato patrimonio immateriale dell’UNESCO.",
+   "say": "Nel 2013 questo metodo è diventato patrimonio immateriale dell’<sub alias=\"unèsco\">UNESCO</sub>."
+  },
+  {
+   "scene": "sap",
+   "text": "E tra le uve rosse c’è il Saperavi, che ha perfino la polpa rossa.",
+   "say": "E tra le uve rosse c’è il <sub alias=\"Saperàvi\">Saperavi</sub>, che ha perfino la polpa rossa."
+  },
+  {
+   "scene": "pay",
+   "text": "Ottomila anni di vino, e i qvevri sono ancora sotto terra.",
+   "say": "Ottomila anni di vino, e i <sub alias=\"kvèvri\">qvevri</sub> sono ancora sotto terra."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "ask",
+   "text": "Mandalo all’amico che ama gli orange wine.",
+   "say": "Mandalo all’amico che ama gli <lang xml:lang=\"en-US\">orange wine</lang>."
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
