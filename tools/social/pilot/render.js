@@ -12,7 +12,9 @@ const [wd, mode, arg] = process.argv.slice(2);
 const TL = JSON.parse(fs.readFileSync(path.join(wd, 'timeline.json'), 'utf8'));
 const TX = Object.assign(JSON.parse(fs.readFileSync(path.join(__dirname, `labels.${TL.lang}.json`), 'utf8')), TL.labels || {});   // shared labels (ending, stores), then the topic's own
 const BG = path.join(wd, 'bg.mp4'), OVER = mode === 'pngs' || (mode === 'video' && fs.existsSync(BG));
-const TOPIC = TL.topic && TL.topic !== 'champagne' ? `<script src="tools/social/pilot/goat.js"></script><script src="tools/social/pilot/${TL.topic}.js"></script>` : '';
+const TOPICJS = TL.topic && TL.topic !== 'champagne' ? path.join(__dirname, `${TL.topic}.js`) : null;
+const KIT = TOPICJS && /\buses kit\.js\b/.test(fs.readFileSync(TOPICJS, 'utf8')) ? '<script src="tools/social/pilot/kit.js"></script>' : '';   // the shared drawing kit, for the topics that ask for it
+const TOPIC = TOPICJS ? `<script src="tools/social/pilot/goat.js"></script>${KIT}<script src="tools/social/pilot/${TL.topic}.js"></script>` : '';
 const html = `<!doctype html><html><head><meta charset="utf-8"><base href="file://${ROOT}/"><style>
 @font-face{font-family:"Fraunces";font-weight:600;src:url(fonts/fraunces-600.woff2) format("woff2")}
 @font-face{font-family:"Fraunces";font-weight:800;src:url(fonts/fraunces-800.woff2) format("woff2")}
