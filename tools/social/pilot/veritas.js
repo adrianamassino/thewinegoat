@@ -42,7 +42,7 @@ function shGreek(t) { bgPaper(t, .1); amphora(300, 1050, 1.1, pop(t, S.greek + .
 function shLatin(t) { bgPaper(t, .1); scroll(540, 980, 1.3, pop(t, S.latin + .05, .45)); tag(TX.latin, 540, 470, pop(t, T.pli - .1, .45), true, 42); }
 function shPersians(t) { bgPaper(t, .1); cup(300, 1000, 1.2, pop(t, S.persians + .05, .45), RED[0], false); cup(780, 1000, 1.2, pop(t, T.sob - .5, .45), RED[0], true); arrowLine(440, 960, 640, 960, seg(t, T.ubr, T.sob - .2)); tag(TX.persians, 540, 470, pop(t, Math.min(T.per - .3, S.persians + .2), .45), true, 42); }
 function shGermans(t) { bgPaper(t, .1); table(540, 1200, 1.1, pop(t, S.germans + .05, .45), t); horn(540, 900, 1.2, pop(t, T.ger - .3, .45), t); tag(TX.germans, 540, 470, pop(t, T.ger - .2, .45), true, 46); }
-function shErasmus(t) { bgPaper(t, .1); book(540, 1000, 1.3, pop(t, T.era - .4, .45)); tag(TX.erasmus, 540, 470, pop(t, T.era - .2, .45), true, 46); }
+function shErasmus(t) { bgPaper(t, .1); book(540, 1000, 1.3, pop(t, Math.min(T.era - .4, S.erasmus + .1), .45)); tag(TX.erasmus, 540, 470, pop(t, T.era - .2, .45), true, 46); }
 function shToday(t) { bgPaper(t, .1); glass(380, 1200, 1.1, RED[0], RED[1], .45, t); bubbleT(720, 760, 320, pop(t, T.pns - .6, .45), '...', K.wine); tag(TX.today, 540, 470, pop(t, T.bic - .3, .45), true, 46); }
 function shPay(t) { const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#1c1420'); g.addColorStop(1, '#3a1a2a'); c.fillStyle = g; c.fillRect(0, 0, W, H);
   for (let i = 0; i < 22; i++) sparkle(80 + rnd(i) * 920, 760 + rnd(i + 3) * 860, .4 + .4 * Math.sin(t * 2 + i), 6, 16); amphora(260, 1260, .6, 1); scroll(540, 1240, .6, 1); glass(820, 1280, .7, RED[0], RED[1], .6, t); payTitle(TX.end1, TX.end2, t, S.pay - .1, T.p2 - .5); }

@@ -50,7 +50,7 @@ function shWord(t) { bgPaper(t, .1); const k = pop(t, T.sme - .3, .45); if (k > 
   tag(TX.soma, 540, 820, pop(t, T.sma - .3, .45), true, 46); mule(500, 1240, 1, pop(t, S.word + .05, .45), t, 1); }
 function shCourt(t) { bgPaper(t, .1); castle(300, 1080, .9, pop(t, S.court + .05, .45)); pantry(760, 1150, .75, pop(t, T.pr2 - .5, .45), t); tag(TX.court, 300, 560, pop(t, T.cor - .3, .45), true, 44); tag(TX.pantry, 760, 860, pop(t, T.pr2 - .3, .45), false, 40); }
 function shWine(t) { bgPaper(t, .1); rack(540, 950, 1.15, pop(t, S.wine + .05, .45)); tag(TX.wine, 540, 1330, pop(t, T.vi2 - .5, .45), true, 50); }
-function shToday(t) { bgPaper(t, .1); const L = TX.tasks.split(' · '); [[300, 700, T.sce, () => bottleB(0, 20, .5, 1, { glass: '#2c4a32', capsule: '#7a1428' })], [780, 700, T.con, () => barrelS(0, 0, .5, 1)],
+function shToday(t) { bgPaper(t, .1); const L = TX.tasks.split(' · '); [[300, 700, Math.min(T.sce, S.today + .45), () => bottleB(0, 20, .5, 1, { glass: '#2c4a32', capsule: '#7a1428' })], [780, 700, T.con, () => barrelS(0, 0, .5, 1)],
     [300, 1150, T.ser, () => { thermoM(-40, 10, .4, 1, .5, '#d0302a'); glass(50, 60, .45, RED[0], RED[1], .6, t); }], [780, 1150, T.abb, () => { glass(-40, 60, .42, RED[0], RED[1], .6, t); c.fillStyle = '#a0522d'; c.beginPath(); c.ellipse(60, 70, 60, 26, 0, 0, 7); c.fill(); }]]
     .forEach(([x, y, a, d], i) => { const k = pop(t, a - .35, .45); iconDisc(x, y, 160, k, d); tag(L[i], x, y + 195, k, false, 38); }); }
 function shTastevin(t) { bgPaper(t, .12); tastevin(540, 1150, 1.4, pop(t, S.tastevin + .05, .5), t); tag(TX.tastevin, 540, 520, pop(t, T.tas - .2, .45), true, 56); sparkle(560, 1120, seg(t, T.arg - .3, T.arg + .6), 10, 120); }
