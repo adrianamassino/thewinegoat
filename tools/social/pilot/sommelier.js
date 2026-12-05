@@ -53,9 +53,7 @@ function shWine(t) { bgPaper(t, .1); rack(540, 950, 1.15, pop(t, S.wine + .05, .
 function shToday(t) { bgPaper(t, .1); const L = TX.tasks.split(' · '); [[300, 700, T.sce, () => bottleB(0, 20, .5, 1, { glass: '#2c4a32', capsule: '#7a1428' })], [780, 700, T.con, () => barrelS(0, 0, .5, 1)],
     [300, 1150, T.ser, () => { thermoM(-40, 10, .4, 1, .5, '#d0302a'); glass(50, 60, .45, RED[0], RED[1], .6, t); }], [780, 1150, T.abb, () => { glass(-40, 60, .42, RED[0], RED[1], .6, t); c.fillStyle = '#a0522d'; c.beginPath(); c.ellipse(60, 70, 60, 26, 0, 0, 7); c.fill(); }]]
     .forEach(([x, y, a, d], i) => { const k = pop(t, a - .35, .45); iconDisc(x, y, 160, k, d); tag(L[i], x, y + 195, k, false, 38); }); }
-function shTastevin(t) { bgPaper(t, .12); const tk = pop(t, T.tas - .4, .45), ck = pop(t, S.tastevin + .05, .45) * (1 - Math.min(1, tk));
-  if (ck > 0) { c.save(); c.globalAlpha = Math.min(1, ck); c.translate(540, 1150); c.scale(1.4, 1.4); c.strokeStyle = '#b8bcc4'; c.lineWidth = 8; c.setLineDash([14, 8]); c.beginPath(); c.moveTo(-260, -420); c.quadraticCurveTo(0, -60, 260, -420); c.stroke(); c.restore(); }   // the chain alone, until the cup arrives
-  tastevin(540, 1150, 1.4, tk, t); tag(TX.tastevin, 540, 520, pop(t, T.tas - .2, .45), true, 56); sparkle(560, 1120, seg(t, T.arg - .3, T.arg + .6), 10, 120); }
+function shTastevin(t) { bgPaper(t, .12); tastevin(540, 1150, 1.4, pop(t, S.tastevin + .05, .5), t); tag(TX.tastevin, 540, 520, pop(t, T.tas - .2, .45), true, 56); sparkle(560, 1120, seg(t, T.arg - .3, T.arg + .6), 10, 120); }
 function shPay(t) { const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#1c1420'); g.addColorStop(1, '#3a1a2a'); c.fillStyle = g; c.fillRect(0, 0, W, H);
   for (let i = 0; i < 22; i++) sparkle(80 + rnd(i) * 920, 760 + rnd(i + 3) * 860, .4 + .4 * Math.sin(t * 2 + i), 6, 16); mule(330, 1260, .7, 1, t, 1); tastevin(780, 1280, .75, 1, t); payTitle(TX.end1, TX.end2, t, S.pay - .1, T.p2 - .5); }
 SH = [[0, shHook, 0, 1], [S.mules - .05, shMules, 0, 0], [S.word - .05, shWord, 0, 1], [S.court - .05, shCourt, 0, 1], [S.wine - .05, shWine, 0, 1], [S.today - .05, shToday, 0, 1],
