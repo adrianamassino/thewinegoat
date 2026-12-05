@@ -1,0 +1,18 @@
+{
+ "note": "App reels: re-record 'sfida' (heard as 'spida') and the Diploma line ('il Level 4' heard as 'in Level 4')",
+ "clips": [
+  {
+   "voice": "it-IT-IsabellaMultilingualNeural",
+   "text": "Ogni giorno c’è una nuova sfida: cinque domande, due minuti."
+  },
+  {
+   "voice": "it-IT-IsabellaMultilingualNeural",
+   "text": "Ogni giorno, una sfida nuova: cinque domande, due minuti."
+  },
+  {
+   "voice": "it-IT-IsabellaMultilingualNeural",
+   "text": "Ti prepari al Diploma? Nel <lang xml:lang=\"en-GB\">Level 4</lang> ci sono le risposte scritte di ogni unità.",
+   "ssml": "Ti prepari al Diploma? Nel <lang xml:lang=\"en-GB\">Level 4</lang> ci sono le risposte scritte di ogni unità."
+  }
+ ]
+}
