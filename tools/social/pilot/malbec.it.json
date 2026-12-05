@@ -66,25 +66,97 @@
   "comment": "Mandalo a quell’amico"
  },
  "lines": [
-  {"scene": "hook", "text": "Il Malbec è il vino simbolo dell’Argentina."},
-  {"scene": "hook", "text": "Ma è nato in Francia."},
-  {"scene": "origin", "text": "Nel Sud-Ovest, intorno a Cahors, lungo il fiume Lot.", "say": "Nel Sud-Ovest, intorno a <lang xml:lang=\"fr-FR\">Cahors</lang>, lungo il fiume <lang xml:lang=\"fr-FR\">Lot</lang>."},
-  {"scene": "origin", "text": "In Francia si chiama anche Côt, e a Cahors Auxerrois.", "say": "In Francia si chiama anche <lang xml:lang=\"fr-FR\">Côt</lang>, e a <lang xml:lang=\"fr-FR\">Cahors</lang> <lang xml:lang=\"fr-FR\">Auxerrois</lang>."},
-  {"scene": "black", "text": "Era così scuro che lo chiamavano vino nero."},
-  {"scene": "route", "text": "Già nel Medioevo scendeva il fiume fino a Bordeaux, e da lì partiva per l’Inghilterra.", "say": "Già nel Medioevo scendeva il fiume fino a <lang xml:lang=\"fr-FR\">Bordeaux</lang>, e da lì partiva per l’Inghilterra."},
-  {"scene": "name", "text": "E il nome? Si dice che venga da «mal bec»: bocca cattiva, per il gusto aspro.", "say": "E il nome? Si dice che venga da <lang xml:lang=\"fr-FR\">mal bec</lang>: bocca cattiva, per il gusto aspro."},
-  {"scene": "name", "text": "Ma è una leggenda: la teoria più accreditata è il cognome di un vignaiolo, Malbeck, che l’avrebbe diffuso vicino a Bordeaux.", "say": "Ma è una leggenda: la teoria più accreditata è il cognome di un vignaiolo, Malbeck, che l’avrebbe diffuso vicino a <lang xml:lang=\"fr-FR\">Bordeaux</lang>."},
-  {"scene": "dna", "text": "Il DNA ha svelato i suoi genitori: il Prunelard e la Magdeleine Noire des Charentes, la stessa mamma del Merlot.", "say": "Il DNA ha svelato i suoi genitori: il <lang xml:lang=\"fr-FR\">Prunelard</lang> e la <lang xml:lang=\"fr-FR\">Magdeleine Noire des Charentes</lang>, la stessa mamma del <lang xml:lang=\"fr-FR\">Merlot</lang>."},
-  {"scene": "dna", "text": "Malbec e Merlot sono fratellastri!", "say": "Malbec e <lang xml:lang=\"fr-FR\">Merlot</lang> sono fratellastri!"},
-  {"scene": "trip", "text": "A metà Ottocento, l’agronomo francese Michel Aimé Pouget lo porta a Mendoza, in Argentina.", "say": "A metà Ottocento, l’agronomo francese <lang xml:lang=\"fr-FR\">Michel Aimé Pouget</lang> lo porta a Mendoza, in Argentina."},
-  {"scene": "frost", "text": "In Francia, invece, la gelata del 1956 distrugge quasi tutte le vigne di Cahors.", "say": "In Francia, invece, la gelata del 1956 distrugge quasi tutte le vigne di <lang xml:lang=\"fr-FR\">Cahors</lang>."},
-  {"scene": "ha", "text": "Oggi l’Argentina ne coltiva più di 47.000 ettari: oltre dieci volte tutto il vigneto di Cahors.", "say": "Oggi l’Argentina ne coltiva più di 47.000 ettari: oltre dieci volte tutto il vigneto di <lang xml:lang=\"fr-FR\">Cahors</lang>."},
-  {"scene": "diff", "text": "Stessa uva, due vini diversi."},
-  {"scene": "fr", "text": "A Cahors: terrazze sul fiume e altipiani di calcare, con più pioggia. Il vino è scuro, tannico e fresco, e migliora con gli anni.", "say": "A <lang xml:lang=\"fr-FR\">Cahors</lang>: terrazze sul fiume e altipiani di calcare, con più pioggia. Il vino è scuro, tannico e fresco, e migliora con gli anni."},
-  {"scene": "ar", "text": "A Mendoza: deserto ai piedi delle Ande, fino a 1.600 metri, tanto sole e notti fresche. Il vino è viola, fruttato, con tannini morbidi."},
-  {"scene": "pay", "text": "Insomma: francese di nascita, argentino d’adozione."},
-  {"scene": "ask", "text": "Lo sapevi?"},
-  {"scene": "ask", "text": "Mandalo all’amico che giura che il Malbec è argentino."},
-  {"scene": "end", "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.", "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."}
+  {
+   "scene": "hook",
+   "text": "Il Malbec è il vino simbolo dell’Argentina."
+  },
+  {
+   "scene": "hook",
+   "text": "Ma è nato in Francia."
+  },
+  {
+   "scene": "origin",
+   "text": "Nel Sud-Ovest, intorno a Cahors, lungo il fiume Lot.",
+   "say": "Nel Sud-Ovest, intorno a <lang xml:lang=\"fr-FR\">Cahors</lang>, lungo il fiume Lot."
+  },
+  {
+   "scene": "origin",
+   "text": "In Francia si chiama anche Côt, e a Cahors Auxerrois.",
+   "say": "In Francia si chiama anche <lang xml:lang=\"fr-FR\">Côt</lang>, e a <lang xml:lang=\"fr-FR\">Cahors</lang>,<break time=\"150ms\"/> <lang xml:lang=\"fr-FR\">Auxerrois</lang>."
+  },
+  {
+   "scene": "black",
+   "text": "Era così scuro che lo chiamavano vino nero."
+  },
+  {
+   "scene": "route",
+   "text": "Già nel Medioevo scendeva il fiume fino a Bordeaux, e da lì partiva per l’Inghilterra.",
+   "say": "Già nel Medioevo scendeva il fiume fino a <lang xml:lang=\"fr-FR\">Bordeaux</lang>, e da lì partiva per l’Inghilterra."
+  },
+  {
+   "scene": "name",
+   "text": "E il nome? Si dice che venga da «mal bec»: bocca cattiva, per il gusto aspro.",
+   "say": "E il nome? Si dice che venga da <lang xml:lang=\"fr-FR\">mal bec</lang>: bocca cattiva, per il gusto aspro."
+  },
+  {
+   "scene": "name",
+   "text": "Ma è una leggenda: la teoria più accreditata è il cognome di un vignaiolo, Malbeck, che l’avrebbe diffuso vicino a Bordeaux.",
+   "say": "Ma è una leggenda: la teoria più accreditata è il cognome di un vignaiolo, Malbeck, che l’avrebbe diffuso vicino a <lang xml:lang=\"fr-FR\">Bordeaux</lang>."
+  },
+  {
+   "scene": "dna",
+   "text": "Il DNA ha svelato i suoi genitori: il Prunelard e la Magdeleine Noire des Charentes, la stessa mamma del Merlot.",
+   "say": "Il DNA ha svelato i suoi genitori: il <lang xml:lang=\"fr-FR\">Prunelard</lang> e la <lang xml:lang=\"fr-FR\">Magdeleine Noire des Charentes</lang>, la stessa mamma del <lang xml:lang=\"fr-FR\">Merlot</lang>."
+  },
+  {
+   "scene": "dna",
+   "text": "Malbec e Merlot sono fratellastri!",
+   "say": "Malbec e <lang xml:lang=\"fr-FR\">Merlot</lang> sono fratellastri!"
+  },
+  {
+   "scene": "trip",
+   "text": "A metà Ottocento, l’agronomo francese Michel Aimé Pouget lo porta a Mendoza, in Argentina.",
+   "say": "A metà Ottocento, l’agronomo francese <lang xml:lang=\"fr-FR\">Michel Aimé Pouget</lang> lo porta a Mendoza, in Argentina."
+  },
+  {
+   "scene": "frost",
+   "text": "In Francia, invece, la gelata del 1956 distrugge quasi tutte le vigne di Cahors.",
+   "say": "In Francia, invece, la gelata del 1956 distrugge quasi tutte le vigne di <lang xml:lang=\"fr-FR\">Cahors</lang>."
+  },
+  {
+   "scene": "ha",
+   "text": "Oggi l’Argentina ne coltiva più di 47.000 ettari: oltre dieci volte tutto il vigneto di Cahors.",
+   "say": "Oggi l’Argentina ne coltiva più di 47.000 ettari: oltre dieci volte tutto il vigneto di <lang xml:lang=\"fr-FR\">Cahors</lang>."
+  },
+  {
+   "scene": "diff",
+   "text": "Stessa uva, due vini diversi."
+  },
+  {
+   "scene": "fr",
+   "text": "A Cahors: terrazze sul fiume e altipiani di calcare, con più pioggia. Il vino è scuro, tannico e fresco, e migliora con gli anni.",
+   "say": "A <lang xml:lang=\"fr-FR\">Cahors</lang>: terrazze sul fiume e altipiani di calcare, con più pioggia. Il vino è scuro, tannico e fresco, e migliora con gli anni."
+  },
+  {
+   "scene": "ar",
+   "text": "A Mendoza: deserto ai piedi delle Ande, fino a 1.600 metri, tanto sole e notti fresche. Il vino è viola, fruttato, con tannini morbidi."
+  },
+  {
+   "scene": "pay",
+   "text": "Insomma: francese di nascita, argentino d’adozione."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "ask",
+   "text": "Mandalo all’amico che giura che il Malbec è argentino."
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
  ]
 }

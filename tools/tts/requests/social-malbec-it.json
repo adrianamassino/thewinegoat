@@ -1,5 +1,5 @@
 {
- "note": "Malbec reel (it): from Cahors to Mendoza",
+ "note": "Malbec reel (it): from Cahors to Mendoza (Lot said in Italian, a pause before Auxerrois)",
  "clips": [
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -11,13 +11,13 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Nel Sud-Ovest, intorno a <lang xml:lang=\"fr-FR\">Cahors</lang>, lungo il fiume <lang xml:lang=\"fr-FR\">Lot</lang>.",
-   "ssml": "Nel Sud-Ovest, intorno a <lang xml:lang=\"fr-FR\">Cahors</lang>, lungo il fiume <lang xml:lang=\"fr-FR\">Lot</lang>."
+   "text": "Nel Sud-Ovest, intorno a <lang xml:lang=\"fr-FR\">Cahors</lang>, lungo il fiume Lot.",
+   "ssml": "Nel Sud-Ovest, intorno a <lang xml:lang=\"fr-FR\">Cahors</lang>, lungo il fiume Lot."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "In Francia si chiama anche <lang xml:lang=\"fr-FR\">Côt</lang>, e a <lang xml:lang=\"fr-FR\">Cahors</lang> <lang xml:lang=\"fr-FR\">Auxerrois</lang>.",
-   "ssml": "In Francia si chiama anche <lang xml:lang=\"fr-FR\">Côt</lang>, e a <lang xml:lang=\"fr-FR\">Cahors</lang> <lang xml:lang=\"fr-FR\">Auxerrois</lang>."
+   "text": "In Francia si chiama anche <lang xml:lang=\"fr-FR\">Côt</lang>, e a <lang xml:lang=\"fr-FR\">Cahors</lang>,<break time=\"150ms\"/> <lang xml:lang=\"fr-FR\">Auxerrois</lang>.",
+   "ssml": "In Francia si chiama anche <lang xml:lang=\"fr-FR\">Côt</lang>, e a <lang xml:lang=\"fr-FR\">Cahors</lang>,<break time=\"150ms\"/> <lang xml:lang=\"fr-FR\">Auxerrois</lang>."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
