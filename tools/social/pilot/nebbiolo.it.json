@@ -1,0 +1,109 @@
+{
+ "topic": "nebbiolo",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "nebbiolo",
+ "labels": {
+  "t1": "Il re",
+  "t2": "dei vini",
+  "n1": "Nebbiolo",
+  "n2": "da «nebbia»",
+  "barolo": "Barolo",
+  "barbaresco": "Barbaresco",
+  "autumn": "nebbie d’autunno",
+  "langhe": "Langhe",
+  "harvest": "vendemmia",
+  "bloom": "pruina",
+  "veil": "velo bianco",
+  "early": "germoglia presto",
+  "late": "matura tardi",
+  "october": "ottobre",
+  "piemonte": "Piemonte",
+  "alba": "Alba",
+  "unesco": "Patrimonio UNESCO",
+  "spanna": "Spanna",
+  "chiav": "Chiavennasca",
+  "north": "Nord del Piemonte",
+  "valtellina": "Valtellina",
+  "nebbiolo": "Nebbiolo",
+  "pale": "chiaro, quasi trasparente",
+  "tannin": "tannini",
+  "acid": "acidità",
+  "high": "altissimi",
+  "rose": "rosa",
+  "cherry": "ciliegia",
+  "tar": "catrame",
+  "min3": "almeno 3 anni",
+  "decades": "decenni",
+  "end1": "Leggero agli occhi,",
+  "end2": "potente in bocca",
+  "comment": "Mandalo a quell’amico"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Il Barolo è chiamato il re dei vini."
+  },
+  {
+   "scene": "hook",
+   "text": "Eppure la sua uva prende il nome dalla nebbia."
+  },
+  {
+   "scene": "name",
+   "text": "Nebbiolo viene da nebbia: forse per le nebbie d’autunno sulle Langhe, quando si vendemmia."
+  },
+  {
+   "scene": "bloom",
+   "text": "O forse per la pruina, il velo bianco che copre gli acini come una nebbiolina."
+  },
+  {
+   "scene": "late",
+   "text": "Germoglia presto e matura tardi: si vendemmia spesso a ottobre, tra le ultime uve."
+  },
+  {
+   "scene": "where",
+   "text": "La sua casa è il Piemonte: nelle Langhe, vicino ad Alba, nascono Barolo e Barbaresco."
+  },
+  {
+   "scene": "unesco",
+   "text": "Colline così belle da essere patrimonio dell’UNESCO."
+  },
+  {
+   "scene": "names",
+   "text": "Nel nord del Piemonte lo chiamano Spanna, e in Valtellina Chiavennasca."
+  },
+  {
+   "scene": "color",
+   "text": "Nel bicchiere inganna: il colore è chiaro, quasi trasparente."
+  },
+  {
+   "scene": "power",
+   "text": "Ma tannini e acidità sono altissimi."
+  },
+  {
+   "scene": "aroma",
+   "text": "Profuma di rosa, di ciliegia e di catrame."
+  },
+  {
+   "scene": "age",
+   "text": "Per questo il Barolo riposa almeno tre anni prima di uscire, e può vivere per decenni."
+  },
+  {
+   "scene": "pay",
+   "text": "Leggero agli occhi, potente in bocca: è il Nebbiolo."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "ask",
+   "text": "Mandalo all’amico che sogna un viaggio nelle Langhe."
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
