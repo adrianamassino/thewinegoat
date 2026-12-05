@@ -1,0 +1,158 @@
+{
+ "id": "muffa-nobile",
+ "lang": "it",
+ "topic": "noble",
+ "labels": {
+  "q1": "Acini marci?",
+  "q2": "Valgono oro",
+  "fungus": "Botrytis cinerea",
+  "noble": "muffa nobile",
+  "morning": "mattino",
+  "afternoon": "pomeriggio",
+  "mist": "nebbia",
+  "sunwind": "sole e vento",
+  "skin": "buccia porosa",
+  "water": "acqua",
+  "sugar": "zuccheri",
+  "acid": "acidità",
+  "aromas": "profumi nuovi",
+  "grey": "muffa grigia",
+  "rain": "troppa pioggia",
+  "ruined": "raccolto rovinato",
+  "sauternes": "Sauternes",
+  "bordeaux": "Bordeaux",
+  "ciron": "Ciron",
+  "garonne": "Garonna",
+  "colder": "più freddo",
+  "passes": "più passaggi",
+  "oneByOne": "acino per acino",
+  "tokaj": "Tokaj",
+  "hungary": "Ungheria",
+  "kg": "meno di 10 kg al giorno",
+  "apricot": "albicocca",
+  "honey": "miele",
+  "citrus": "agrumi",
+  "sweetFresh": "dolce ma fresco",
+  "years": "100+ anni",
+  "end1": "Un fungo, la nebbia",
+  "end2": "e tanta pazienza",
+  "comment": "Mandalo a quell’amico"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Questi acini sembrano marci.",
+   "t": 0.35,
+   "d": 1.772
+  },
+  {
+   "i": 1,
+   "scene": "hook",
+   "text": "Eppure ne nascono alcuni dei vini dolci più famosi al mondo.",
+   "t": 2.322,
+   "d": 3.421
+  },
+  {
+   "i": 2,
+   "scene": "fungus",
+   "text": "Merito di un fungo, la Botrytis cinerea: quando lavora bene, la chiamano muffa nobile.",
+   "t": 6.163,
+   "d": 5.803
+  },
+  {
+   "i": 3,
+   "scene": "climate",
+   "text": "Le servono nebbie al mattino e pomeriggi di sole e vento.",
+   "t": 12.387,
+   "d": 3.098
+  },
+  {
+   "i": 4,
+   "scene": "berry",
+   "text": "Il fungo rende porosa la buccia: l’acqua evapora e l’acino appassisce.",
+   "t": 15.904,
+   "d": 4.257
+  },
+  {
+   "i": 5,
+   "scene": "berry",
+   "text": "Zuccheri e acidità si concentrano, e nascono profumi nuovi.",
+   "t": 20.361,
+   "d": 3.816
+  },
+  {
+   "i": 6,
+   "scene": "grey",
+   "text": "Ma con troppa pioggia lo stesso fungo diventa muffa grigia, e rovina il raccolto.",
+   "t": 24.597,
+   "d": 4.634
+  },
+  {
+   "i": 7,
+   "scene": "map",
+   "text": "A Sauternes, vicino a Bordeaux, le nebbie nascono dove il Ciron, più freddo, incontra la Garonna.",
+   "t": 29.651,
+   "d": 6.199
+  },
+  {
+   "i": 8,
+   "scene": "harvest",
+   "text": "Si vendemmia in più passaggi, scegliendo gli acini uno per uno.",
+   "t": 36.27,
+   "d": 3.734
+  },
+  {
+   "i": 9,
+   "scene": "tokaj",
+   "text": "A Tokaj, in Ungheria, un buon vendemmiatore ne raccoglie meno di dieci chili al giorno.",
+   "t": 40.424,
+   "d": 5.266
+  },
+  {
+   "i": 10,
+   "scene": "taste",
+   "text": "Nel bicchiere: albicocca, miele e agrumi. Dolce, ma fresco grazie all’acidità.",
+   "t": 46.11,
+   "d": 6.177
+  },
+  {
+   "i": 11,
+   "scene": "age",
+   "text": "E i migliori possono invecchiare oltre cent’anni.",
+   "t": 52.707,
+   "d": 2.72
+  },
+  {
+   "i": 12,
+   "scene": "pay",
+   "text": "Un fungo, la nebbia e tanta pazienza: ecco perché sono così preziosi.",
+   "t": 55.847,
+   "d": 4.785
+  },
+  {
+   "i": 13,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 61.333,
+   "d": 0.902
+  },
+  {
+   "i": 14,
+   "scene": "ask",
+   "text": "Mandalo all’amico che butterebbe via questi acini.",
+   "t": 62.434,
+   "d": 2.805
+  },
+  {
+   "i": 15,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 66.139,
+   "d": 5.154
+  }
+ ],
+ "dur": 74.49,
+ "voiceEnd": 71.29
+}
