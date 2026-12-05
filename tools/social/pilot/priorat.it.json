@@ -1,0 +1,78 @@
+{
+ "topic": "priorat",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "priorat",
+ "labels": {
+  "a1": "Priorat",
+  "a2": "il vino dei monaci",
+  "prior": "Priorat = priorato",
+  "y1194": "1194: i certosini di Scala Dei",
+  "legend": "Scala Dei = scala di Dio",
+  "soil": "llicorella: ardesia scura",
+  "heat": "riflette e trattiene il calore",
+  "slope": "pendenze fino al 60%",
+  "yield": "circa 1 kg d’uva per pianta",
+  "grapes": "Garnacha · Cariñena",
+  "doca": "DOCa: solo Priorat e Rioja",
+  "revival": "fine anni ’80: la rinascita",
+  "end1": "Un vino nato",
+  "end2": "su una scala verso il cielo"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In Catalogna c’è un vino nato intorno a un monastero: il Priorat.",
+   "say": "In Catalogna c’è un vino nato intorno a un monastero: il <lang xml:lang=\"es-ES\">Priorat</lang>."
+  },
+  {
+   "scene": "name",
+   "text": "Priorat in catalano vuol dire priorato: qui nel 1194 si stabilirono i monaci certosini di Scala Dei.",
+   "say": "<lang xml:lang=\"es-ES\">Priorat</lang>, in catalano, vuol dire priorato: qui nel 1194 si stabilirono i monaci certosini di Scala Dei."
+  },
+  {
+   "scene": "legend",
+   "text": "Secondo la leggenda, un pastore vide una scala di angeli salire al cielo da un pino: da qui il nome Scala Dei, scala di Dio."
+  },
+  {
+   "scene": "soil",
+   "text": "Il suolo è un’ardesia scura, la llicorella, che riflette e trattiene il calore.",
+   "say": "Il suolo è un’ardesia scura, la <lang xml:lang=\"es-ES\">llicorella</lang>, che riflette e trattiene il calore."
+  },
+  {
+   "scene": "slope",
+   "text": "I vigneti sono su pendii ripidissimi, con pendenze che in certi casi arrivano al 60%."
+  },
+  {
+   "scene": "yield",
+   "text": "E le rese sono bassissime: circa un chilo d’uva per pianta."
+  },
+  {
+   "scene": "grapes",
+   "text": "Le uve principali sono Garnacha e Cariñena.",
+   "say": "Le uve principali sono <lang xml:lang=\"es-ES\">Garnacha</lang> e <lang xml:lang=\"es-ES\">Cariñena</lang>."
+  },
+  {
+   "scene": "doca",
+   "text": "È una delle due sole DOCa della Spagna, insieme alla Rioja.",
+   "say": "È una delle due sole <sub alias=\"di o ci a\">DOCa</sub> della Spagna, insieme alla <lang xml:lang=\"es-ES\">Rioja</lang>."
+  },
+  {
+   "scene": "revival",
+   "text": "Alla fine degli anni Ottanta, un piccolo gruppo di produttori lo riportò alla fama."
+  },
+  {
+   "scene": "pay",
+   "text": "Un vino nato su una scala verso il cielo."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "topic": "gavi",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "gavi",
+ "labels": {
+  "a1": "Gavi",
+  "a2": "un bianco, una sola uva",
+  "cortese": "100% Cortese",
+  "doc": "DOC 1974",
+  "docg": "DOCG 1998",
+  "where": "11 comuni · Alessandria",
+  "liguria": "vicino alla Liguria",
+  "y972": "972: un vescovo di Genova affitta una vigna",
+  "y1659": "1659: «vigne tutte di Cortese»",
+  "comune": "«del comune di Gavi»",
+  "styles": "fermo · frizzante · spumante",
+  "ris": "Riserva: 1 anno, 6 mesi in bottiglia",
+  "end1": "Un’uva sola,",
+  "end2": "più di mille anni di storia"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Il Gavi è un bianco piemontese fatto con una sola uva: il Cortese."
+  },
+  {
+   "scene": "doc",
+   "text": "È DOC dal 1974 e DOCG dal 1998.",
+   "say": "È DOC dal 1974 e <sub alias=\"di o ci gi\">DOCG</sub> dal 1998."
+  },
+  {
+   "scene": "where",
+   "text": "Si fa in undici comuni della provincia di Alessandria, vicino al confine con la Liguria."
+  },
+  {
+   "scene": "y972",
+   "text": "Il primo documento sulle sue vigne è del 972: un vescovo di Genova affittò una vigna a due abitanti di Gavi."
+  },
+  {
+   "scene": "y1659",
+   "text": "E in una lettera del 1659 si parla di vigne tutte di Cortese."
+  },
+  {
+   "scene": "comune",
+   "text": "Se le uve vengono tutte dal comune di Gavi, l’etichetta può dire «del comune di Gavi».",
+   "say": "Se le uve vengono tutte dal comune di Gavi, l’etichetta può dire: del comune di Gavi."
+  },
+  {
+   "scene": "styles",
+   "text": "Può essere fermo, frizzante o spumante."
+  },
+  {
+   "scene": "ris",
+   "text": "E la Riserva deve affinare almeno un anno, di cui sei mesi in bottiglia."
+  },
+  {
+   "scene": "pay",
+   "text": "Un’uva sola, più di mille anni di storia."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

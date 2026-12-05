@@ -1,0 +1,69 @@
+{
+ "topic": "ruche",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "ruche",
+ "labels": {
+  "a1": "Ruchè",
+  "a2": "il rosso salvato da un parroco",
+  "where": "Castagnole Monferrato · Asti",
+  "table": "uva da tavola · vino dolce di casa",
+  "priest": "anni ’60: in purezza, secco",
+  "doc": "DOC 1987",
+  "docg": "DOCG 2010",
+  "comuni": "7 comuni · Monferrato",
+  "min90": "almeno 90% Ruchè",
+  "rest": "+ Barbera o Brachetto",
+  "nose": "intenso · un po’ aromatico · poi speziato",
+  "end1": "Un rosso",
+  "end2": "salvato da un parroco"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In Piemonte c’è un rosso raro e profumato: il Ruchè."
+  },
+  {
+   "scene": "where",
+   "text": "La sua uva cresce quasi solo intorno a Castagnole Monferrato, in provincia di Asti."
+  },
+  {
+   "scene": "table",
+   "text": "Un tempo si mangiava come uva da tavola, o diventava un vino dolce per la famiglia."
+  },
+  {
+   "scene": "priest",
+   "text": "Negli anni Sessanta il parroco del paese la vinificò in purezza, e ne fece un rosso secco."
+  },
+  {
+   "scene": "doc",
+   "text": "È DOC dal 1987 e DOCG dal 2010.",
+   "say": "È DOC dal 1987 e <sub alias=\"di o ci gi\">DOCG</sub> dal 2010."
+  },
+  {
+   "scene": "comuni",
+   "text": "Si fa in sette comuni, sulle colline del Monferrato."
+  },
+  {
+   "scene": "grape",
+   "text": "Deve avere almeno il 90% di Ruchè; il resto può essere Barbera o Brachetto."
+  },
+  {
+   "scene": "nose",
+   "text": "Il profumo è intenso e un po’ aromatico, e con l’affinamento può diventare speziato."
+  },
+  {
+   "scene": "pay",
+   "text": "Un rosso salvato da un parroco."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

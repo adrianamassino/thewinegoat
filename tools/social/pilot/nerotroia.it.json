@@ -1,0 +1,69 @@
+{
+ "topic": "nerotroia",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "nerotroia",
+ "labels": {
+  "a1": "Nero di Troia",
+  "a2": "un nome da leggenda",
+  "town": "Troia · provincia di Foggia",
+  "legend": "fondata da Diomede, secondo la leggenda",
+  "where": "Puglia del nord · Andria · Barletta",
+  "castle": "Castel del Monte · UNESCO 1996",
+  "docg": "DOCG 2011",
+  "min90": "almeno 90% Nero di Troia",
+  "age": "2 anni, 1 in legno",
+  "grape": "tardiva · buccia spessa · tannini",
+  "end1": "Un rosso",
+  "end2": "con un nome da leggenda"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In Puglia c’è un rosso con un nome da poema epico: il Nero di Troia."
+  },
+  {
+   "scene": "town",
+   "text": "Il nome viene probabilmente da Troia, un paese in provincia di Foggia."
+  },
+  {
+   "scene": "legend",
+   "text": "E secondo la leggenda, quel paese lo fondò Diomede, l’eroe greco della guerra di Troia."
+  },
+  {
+   "scene": "where",
+   "text": "Oggi si coltiva soprattutto nel nord della Puglia, intorno ad Andria e Barletta."
+  },
+  {
+   "scene": "castle",
+   "text": "Qui c’è Castel del Monte, il castello ottagonale di Federico II, patrimonio dell’UNESCO dal 1996.",
+   "say": "Qui c’è Castel del Monte, il castello ottagonale di Federico secondo, patrimonio dell’UNESCO dal 1996."
+  },
+  {
+   "scene": "docg",
+   "text": "E dal 2011 il Castel del Monte Nero di Troia Riserva è DOCG.",
+   "say": "E dal 2011 il Castel del Monte Nero di Troia Riserva è <sub alias=\"di o ci gi\">DOCG</sub>."
+  },
+  {
+   "scene": "rules",
+   "text": "Deve avere almeno il 90% di Nero di Troia, e invecchiare due anni, di cui uno in legno."
+  },
+  {
+   "scene": "grape",
+   "text": "È un’uva tardiva, con la buccia spessa e tanti tannini."
+  },
+  {
+   "scene": "pay",
+   "text": "Un rosso con un nome da leggenda."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "topic": "falanghina",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "falanghina",
+ "labels": {
+  "a1": "Falanghina",
+  "a2": "un’uva, due anime",
+  "name": "falanga = palo (ipotesi)",
+  "two": "Flegrea · Beneventana",
+  "sannio": "Sannio · Benevento · DOC 2011",
+  "flegrei": "Campi Flegrei: suoli vulcanici e sabbiosi",
+  "franco": "viti a piede franco",
+  "styles": "ferma · spumante · passita",
+  "falerno": "il Falerno? non dimostrato",
+  "end1": "Un’uva,",
+  "end2": "due anime"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "La Falanghina è un’uva bianca campana dalle origini antichissime."
+  },
+  {
+   "scene": "name",
+   "text": "Il nome verrebbe dal latino falanga, il palo che sosteneva la vite: un’ipotesi diffusa, ma non provata."
+  },
+  {
+   "scene": "two",
+   "text": "E in realtà le Falanghine sono due: la Flegrea, vicino a Napoli, e la Beneventana, nel Sannio."
+  },
+  {
+   "scene": "sannio",
+   "text": "La zona più grande è il Sannio, in provincia di Benevento, dove è DOC dal 2011."
+  },
+  {
+   "scene": "flegrei",
+   "text": "Nei Campi Flegrei, invece, cresce su suoli vulcanici e sabbiosi."
+  },
+  {
+   "scene": "franco",
+   "text": "E lì si trovano ancora viti a piede franco, senza innesto, perché la fillossera non sopporta la sabbia."
+  },
+  {
+   "scene": "styles",
+   "text": "Si fa ferma, spumante e anche passita."
+  },
+  {
+   "scene": "falerno",
+   "text": "Qualcuno pensa che fosse alla base del Falerno, il vino più famoso dell’antica Roma, ma non è dimostrato."
+  },
+  {
+   "scene": "pay",
+   "text": "Un’uva, due anime."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
