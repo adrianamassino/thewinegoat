@@ -1,0 +1,155 @@
+{
+ "id": "sherry-flor-solera",
+ "lang": "it",
+ "topic": "sherry",
+ "labels": {
+  "q1": "Lo Sherry",
+  "q2": "sotto un velo di lieviti?",
+  "spain": "Spagna",
+  "andalusia": "Andalusia",
+  "jerez": "Jerez",
+  "sanlucar": "Sanlúcar",
+  "puerto": "El Puerto",
+  "triangle": "il triangolo dello Sherry",
+  "atlantic": "Oceano Atlantico",
+  "english": "come lo dicevano gli inglesi",
+  "albariza": "albariza",
+  "white": "terra bianchissima",
+  "water": "trattiene l’acqua",
+  "palomino": "Palomino",
+  "neutral": "neutro",
+  "lowacid": "poco acido",
+  "flor": "flor",
+  "yeast": "velo di lieviti",
+  "space": "botte non piena",
+  "air": "aria",
+  "bread": "pane",
+  "almond": "mandorla",
+  "salt": "salsedine",
+  "fino": "Fino",
+  "manzanilla": "Manzanilla",
+  "fortify": "più alcol",
+  "dies": "la flor muore",
+  "nuts": "noci",
+  "oloroso": "Oloroso",
+  "old": "più vecchio",
+  "young": "più giovane",
+  "solera": "solera",
+  "draw": "si preleva",
+  "refill": "si rabbocca",
+  "years": "tante annate",
+  "pay1": "Lieviti, aria",
+  "pay2": "e tanta pazienza",
+  "comment": "Mandalo a quell’amico"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Perché questo vino invecchia sotto un velo di lieviti vivi?",
+   "t": 0.35,
+   "d": 3.061
+  },
+  {
+   "i": 1,
+   "scene": "hook",
+   "text": "È lo Sherry, uno dei vini più originali al mondo.",
+   "t": 3.611,
+   "d": 3.331
+  },
+  {
+   "i": 2,
+   "scene": "where",
+   "text": "Nasce nel sud della Spagna, in Andalusia, tra Jerez, Sanlúcar de Barrameda ed El Puerto de Santa María.",
+   "t": 7.362,
+   "d": 6.537
+  },
+  {
+   "i": 3,
+   "scene": "name",
+   "text": "E il nome? Sherry è il modo in cui gli inglesi dicevano Jerez.",
+   "t": 14.319,
+   "d": 3.978
+  },
+  {
+   "i": 4,
+   "scene": "soil",
+   "text": "Le vigne crescono sull’albariza, una terra bianchissima che sotto il sole trattiene l’acqua.",
+   "t": 18.717,
+   "d": 5.03
+  },
+  {
+   "i": 5,
+   "scene": "grape",
+   "text": "L’uva principale è il Palomino: dà un vino neutro e poco acido.",
+   "t": 24.167,
+   "d": 4.102
+  },
+  {
+   "i": 6,
+   "scene": "flor",
+   "text": "Il vino va in botti riempite non del tutto, e in superficie cresce un velo di lieviti: la flor.",
+   "t": 28.689,
+   "d": 5.663
+  },
+  {
+   "i": 7,
+   "scene": "fino",
+   "text": "La flor lo protegge dall’aria e gli dà note di pane, mandorla e salsedine: è il Fino, o la Manzanilla di Sanlúcar.",
+   "t": 34.772,
+   "d": 6.989
+  },
+  {
+   "i": 8,
+   "scene": "oloroso",
+   "text": "Se invece si fortifica di più, la flor muore: il vino respira, si scurisce e sa di noci. È l’Oloroso.",
+   "t": 42.181,
+   "d": 7.398
+  },
+  {
+   "i": 9,
+   "scene": "solera",
+   "text": "E le botti stanno in file sovrapposte: si preleva da quelle più vecchie e si rabbocca con il vino più giovane. È la solera.",
+   "t": 49.999,
+   "d": 6.596
+  },
+  {
+   "i": 10,
+   "scene": "mix",
+   "text": "Così ogni bottiglia mescola vini di tante annate diverse.",
+   "t": 57.015,
+   "d": 3.24
+  },
+  {
+   "i": 11,
+   "scene": "pay",
+   "text": "Un velo di lieviti, un po’ d’aria e tanta pazienza: ecco lo Sherry.",
+   "t": 60.675,
+   "d": 4.461
+  },
+  {
+   "i": 12,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 65.836,
+   "d": 0.902
+  },
+  {
+   "i": 13,
+   "scene": "ask",
+   "text": "Mandalo all’amico che pensa che lo Sherry sia sempre dolce.",
+   "t": 66.938,
+   "d": 3.187
+  },
+  {
+   "i": 14,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 71.025,
+   "d": 5.154
+  }
+ ],
+ "dur": 79.38,
+ "voiceEnd": 76.18
+}
