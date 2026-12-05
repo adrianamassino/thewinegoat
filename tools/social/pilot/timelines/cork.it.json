@@ -1,0 +1,144 @@
+{
+ "id": "tappo-sughero-vite",
+ "lang": "it",
+ "topic": "cork",
+ "labels": {
+  "q1": "Sughero o vite?",
+  "q2": "Quale è meglio?",
+  "spoiler": "Spoiler",
+  "cheap": "≠ vino economico",
+  "oak": "sughera",
+  "bark": "corteccia",
+  "portugal": "Portogallo",
+  "years9": "ogni 9 anni",
+  "hand": "a mano",
+  "standing": "l’albero resta in piedi",
+  "elastic": "elastico",
+  "air": "pochissima aria",
+  "classic": "il tappo dei grandi vini",
+  "tca": "TCA",
+  "cardboard": "cartone bagnato",
+  "mould": "muffa",
+  "corked": "«sa di tappo»",
+  "norisk": "niente TCA",
+  "fresh": "profumi freschi",
+  "nz": "Nuova Zelanda",
+  "au": "Australia",
+  "majority": "la grande maggioranza",
+  "premium": "anche vini di pregio",
+  "ages": "invecchia",
+  "slower": "più lentamente",
+  "cork": "sughero",
+  "screw": "vite",
+  "years": "anni",
+  "technical": "tecnico",
+  "synthetic": "sintetico",
+  "glass": "vetro",
+  "pay1": "Conta il vino,",
+  "pay2": "non il tappo",
+  "comment": "Mandalo a quell’amico"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Tappo di sughero o tappo a vite: quale è meglio?",
+   "t": 0.35,
+   "d": 2.881
+  },
+  {
+   "i": 1,
+   "scene": "hook",
+   "text": "Spoiler: il tappo a vite non vuol dire vino economico.",
+   "t": 3.431,
+   "d": 3.453
+  },
+  {
+   "i": 2,
+   "scene": "cork",
+   "text": "Il sughero è la corteccia di una quercia, la sughera, che cresce soprattutto in Portogallo.",
+   "t": 7.304,
+   "d": 5.208
+  },
+  {
+   "i": 3,
+   "scene": "harvest",
+   "text": "Si toglie a mano ogni nove anni, e l’albero non viene abbattuto.",
+   "t": 12.931,
+   "d": 3.728
+  },
+  {
+   "i": 4,
+   "scene": "pro",
+   "text": "È elastico e lascia passare pochissima aria: per secoli è stato il tappo dei grandi vini.",
+   "t": 17.08,
+   "d": 4.886
+  },
+  {
+   "i": 5,
+   "scene": "tca",
+   "text": "Ma a volte contiene una molecola, il TCA, che dà al vino odore di cartone bagnato e di muffa: è il famoso «sa di tappo».",
+   "t": 22.386,
+   "d": 7.334
+  },
+  {
+   "i": 6,
+   "scene": "screw",
+   "text": "Il tappo a vite elimina questo rischio e conserva freschi i profumi.",
+   "t": 30.14,
+   "d": 3.531
+  },
+  {
+   "i": 7,
+   "scene": "nz",
+   "text": "In Nuova Zelanda e in Australia lo usa la grande maggioranza dei vini, anche quelli di pregio.",
+   "t": 34.091,
+   "d": 4.922
+  },
+  {
+   "i": 8,
+   "scene": "aging",
+   "text": "E invecchiano? Sì, anche sotto vite: di solito evolvono più lentamente.",
+   "t": 39.432,
+   "d": 5.163
+  },
+  {
+   "i": 9,
+   "scene": "other",
+   "text": "E poi ci sono i tappi tecnici, quelli sintetici, e perfino quelli di vetro.",
+   "t": 45.015,
+   "d": 4.657
+  },
+  {
+   "i": 10,
+   "scene": "pay",
+   "text": "Quindi: conta il vino, non il tappo.",
+   "t": 50.093,
+   "d": 2.693
+  },
+  {
+   "i": 11,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 53.485,
+   "d": 0.902
+  },
+  {
+   "i": 12,
+   "scene": "ask",
+   "text": "Mandalo all’amico che storce il naso davanti al tappo a vite.",
+   "t": 54.587,
+   "d": 3.235
+  },
+  {
+   "i": 13,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 58.722,
+   "d": 5.154
+  }
+ ],
+ "dur": 67.08,
+ "voiceEnd": 63.88
+}
