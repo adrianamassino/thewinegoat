@@ -1,0 +1,70 @@
+{
+ "topic": "ribera",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "ribera",
+ "labels": {
+  "a1": "Ribera del Duero",
+  "a2": "il rosso d’alta quota",
+  "alt": "750–900 metri",
+  "climate": "estate 40° · inverno vicino a 0°",
+  "grape": "Tempranillo = Tinto Fino",
+  "do": "DO 1982",
+  "monks": "XII secolo: i monaci di Cluny",
+  "prov": "Burgos · Valladolid · Segovia · Soria",
+  "wineries": "più di 300 cantine",
+  "end1": "Un rosso",
+  "end2": "che cresce in alto"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In Spagna, lungo il fiume Duero, c’è un rosso d’alta quota: il Ribera del Duero.",
+   "say": "In Spagna, lungo il fiume <lang xml:lang=\"es-ES\">Duero</lang>, c’è un rosso d’alta quota: il <lang xml:lang=\"es-ES\">Ribera del Duero</lang>."
+  },
+  {
+   "scene": "alt",
+   "text": "Le vigne stanno tra i 750 e i 900 metri d’altezza."
+  },
+  {
+   "scene": "climate",
+   "text": "D’estate si arriva a 40 gradi, e d’inverno spesso si sfiora lo zero."
+  },
+  {
+   "scene": "grape",
+   "text": "L’uva principale è il Tempranillo, che qui si chiama Tinto Fino.",
+   "say": "L’uva principale è il <lang xml:lang=\"es-ES\">Tempranillo</lang>, che qui si chiama <lang xml:lang=\"es-ES\">Tinto Fino</lang>."
+  },
+  {
+   "scene": "do",
+   "text": "La denominazione è nata nel 1982."
+  },
+  {
+   "scene": "monks",
+   "text": "Il vino forse arrivò qui nel XII secolo, con i monaci benedettini di Cluny.",
+   "say": "Il vino forse arrivò qui nel dodicesimo secolo, con i monaci benedettini di <lang xml:lang=\"fr-FR\">Cluny</lang>."
+  },
+  {
+   "scene": "prov",
+   "text": "La zona si estende su quattro province: Burgos, Valladolid, Segovia e Soria.",
+   "say": "La zona si estende su quattro province: <lang xml:lang=\"es-ES\">Burgos</lang>, <lang xml:lang=\"es-ES\">Valladolid</lang>, <lang xml:lang=\"es-ES\">Segovia</lang> e <lang xml:lang=\"es-ES\">Soria</lang>."
+  },
+  {
+   "scene": "wineries",
+   "text": "E oggi le cantine della denominazione sono più di trecento."
+  },
+  {
+   "scene": "pay",
+   "text": "Un rosso che cresce in alto."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "topic": "brachetto",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "brachetto",
+ "labels": {
+  "a1": "Brachetto d’Acqui",
+  "a2": "il rosso aromatico",
+  "name": "Acqui Terme · città termale",
+  "min97": "almeno 97% Brachetto",
+  "zone": "26 comuni · Asti e Alessandria",
+  "doc": "DOC 1969",
+  "docg": "DOCG 1996",
+  "types": "fermo · spumante · passito",
+  "charmat": "anni ’50: lo spumante Charmat",
+  "passito": "passito: 50 g/l di zucchero",
+  "roman": "vinum acquense",
+  "end1": "Un rosso aromatico,",
+  "end2": "anche con le bollicine"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In Piemonte c’è un rosso aromatico, spesso dolce e frizzante: il Brachetto d’Acqui."
+  },
+  {
+   "scene": "name",
+   "text": "Prende il nome da Acqui Terme, una città termale in provincia di Alessandria."
+  },
+  {
+   "scene": "grape",
+   "text": "Deve avere almeno il 97% di Brachetto."
+  },
+  {
+   "scene": "zone",
+   "text": "Si fa in ventisei comuni, tra le province di Asti e di Alessandria."
+  },
+  {
+   "scene": "doc",
+   "text": "È DOC dal 1969 e DOCG dal 1996.",
+   "say": "È DOC dal 1969 e <sub alias=\"di o ci gi\">DOCG</sub> dal 1996."
+  },
+  {
+   "scene": "types",
+   "text": "Può essere fermo, spumante o passito."
+  },
+  {
+   "scene": "charmat",
+   "text": "La versione spumante con il metodo Charmat nacque intorno agli anni Cinquanta.",
+   "say": "La versione spumante con il metodo <lang xml:lang=\"fr-FR\">Charmat</lang> nacque intorno agli anni Cinquanta."
+  },
+  {
+   "scene": "passito",
+   "text": "E il passito deve avere almeno 50 grammi di zucchero per litro."
+  },
+  {
+   "scene": "roman",
+   "text": "Già in epoca romana si parlava di un vino di queste parti: il vinum acquense."
+  },
+  {
+   "scene": "pay",
+   "text": "Un rosso aromatico, anche con le bollicine."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

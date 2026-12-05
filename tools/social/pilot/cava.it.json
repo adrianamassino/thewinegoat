@@ -1,0 +1,75 @@
+{
+ "topic": "cava",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "cava",
+ "labels": {
+  "a1": "Cava",
+  "a2": "lo spumante della cantina",
+  "name": "cava = grotta, cantina",
+  "y1970": "1970: il nome ufficiale",
+  "method": "solo metodo classico",
+  "grapes": "Macabeo · Xarel·lo · Parellada",
+  "penedes": "95% nel Penedès",
+  "sadurni": "Sant Sadurní d’Anoia",
+  "y1851": "già a metà Ottocento",
+  "spain": "anche fuori dalla Catalogna",
+  "end1": "Uno spumante",
+  "end2": "nato in cantina"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In Spagna c’è uno spumante che porta la cantina nel nome: il Cava."
+  },
+  {
+   "scene": "name",
+   "text": "Cava, in spagnolo, vuol dire grotta o cantina: è dove riposava il vino."
+  },
+  {
+   "scene": "y1970",
+   "text": "Il nome fu adottato ufficialmente nel 1970, per distinguerlo dallo Champagne.",
+   "say": "Il nome fu adottato ufficialmente nel 1970, per distinguerlo dallo <lang xml:lang=\"fr-FR\">Champagne</lang>."
+  },
+  {
+   "scene": "method",
+   "text": "Si fa solo con il metodo classico, con la seconda fermentazione in bottiglia."
+  },
+  {
+   "scene": "grapes",
+   "text": "Le uve tradizionali sono tre: Macabeo, Xarel·lo e Parellada.",
+   "say": "Le uve tradizionali sono tre: <lang xml:lang=\"es-ES\">Macabeo</lang>, <lang xml:lang=\"ca-ES\">Xarel·lo</lang> e <lang xml:lang=\"ca-ES\">Parellada</lang>."
+  },
+  {
+   "scene": "penedes",
+   "text": "Circa il 95% nasce nel Penedès, in Catalogna.",
+   "say": "Circa il 95% nasce nel <lang xml:lang=\"ca-ES\">Penedès</lang>, in Catalogna."
+  },
+  {
+   "scene": "sadurni",
+   "text": "E il cuore della produzione è il paese di Sant Sadurní d’Anoia.",
+   "say": "E il cuore della produzione è il paese di <lang xml:lang=\"ca-ES\">Sant Sadurní d’Anoia</lang>."
+  },
+  {
+   "scene": "y1851",
+   "text": "Spumanti catalani si facevano già a metà dell’Ottocento."
+  },
+  {
+   "scene": "spain",
+   "text": "E non è solo catalano: si può fare anche in altre zone della Spagna."
+  },
+  {
+   "scene": "pay",
+   "text": "Uno spumante nato in cantina."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

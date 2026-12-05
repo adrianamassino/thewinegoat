@@ -1,0 +1,73 @@
+{
+ "topic": "erbaluce",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "erbaluce",
+ "labels": {
+  "a1": "Erbaluce di Caluso",
+  "a2": "la luce nel nome",
+  "legend": "Albaluce, una figura mitica",
+  "doc": "DOC 1967",
+  "docg": "DOCG 2010",
+  "zone": "33 comuni · provincia di Torino",
+  "moraine": "anfiteatro morenico",
+  "grape": "100% Erbaluce",
+  "acid": "acidità alta",
+  "styles": "secco · spumante · passito",
+  "spum": "spumante: almeno 15 mesi sui lieviti",
+  "end1": "Un bianco",
+  "end2": "con la luce nel nome"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Vicino a Torino c’è un bianco con la luce nel nome: l’Erbaluce di Caluso."
+  },
+  {
+   "scene": "legend",
+   "text": "Una leggenda locale lo lega ad Albaluce, una figura mitica."
+  },
+  {
+   "scene": "doc",
+   "text": "È DOC dal 1967 e DOCG dal 2010.",
+   "say": "È DOC dal 1967 e <sub alias=\"di o ci gi\">DOCG</sub> dal 2010."
+  },
+  {
+   "scene": "zone",
+   "text": "Si fa in trentatré comuni della provincia di Torino, intorno a Caluso."
+  },
+  {
+   "scene": "moraine",
+   "text": "Le vigne crescono su un anfiteatro morenico, lasciato dai ghiacciai."
+  },
+  {
+   "scene": "grape",
+   "text": "Si usa solo uva Erbaluce."
+  },
+  {
+   "scene": "acid",
+   "text": "E la sua caratteristica principale è un’acidità alta."
+  },
+  {
+   "scene": "styles",
+   "text": "Si fa secco, spumante metodo classico e passito."
+  },
+  {
+   "scene": "spum",
+   "text": "Lo spumante resta almeno quindici mesi sui lieviti."
+  },
+  {
+   "scene": "pay",
+   "text": "Un bianco con la luce nel nome."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

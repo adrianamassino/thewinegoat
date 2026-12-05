@@ -1,0 +1,71 @@
+{
+ "topic": "lacrima",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "lacrima",
+ "labels": {
+  "a1": "Lacrima di Morro d’Alba",
+  "a2": "l’uva che piange",
+  "name": "gocce di succo come lacrime",
+  "doc": "DOC 1985",
+  "zone": "6 comuni · provincia di Ancona",
+  "min85": "almeno 85% Lacrima",
+  "aroma": "rosa · viola",
+  "fruit": "fragolina · lampone",
+  "y1167": "1167, secondo la tradizione",
+  "types": "Superiore · passito",
+  "end1": "Un rosso",
+  "end2": "che piange profumo"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Nelle Marche c’è un’uva che sembra piangere: la Lacrima di Morro d’Alba."
+  },
+  {
+   "scene": "name",
+   "text": "Quando è matura, la buccia tende a rompersi e lascia uscire gocce di succo, come lacrime."
+  },
+  {
+   "scene": "doc",
+   "text": "È DOC dal 1985."
+  },
+  {
+   "scene": "zone",
+   "text": "Si fa in sei comuni della provincia di Ancona, intorno a Morro d’Alba."
+  },
+  {
+   "scene": "grape",
+   "text": "Deve avere almeno l’85% di Lacrima."
+  },
+  {
+   "scene": "aroma",
+   "text": "È molto aromatica: profuma soprattutto di rosa e di viola."
+  },
+  {
+   "scene": "fruit",
+   "text": "E poi di frutti di bosco, come fragolina e lampone."
+  },
+  {
+   "scene": "y1167",
+   "text": "Secondo la tradizione, la sua storia risale almeno al 1167."
+  },
+  {
+   "scene": "types",
+   "text": "C’è anche la versione Superiore, e il passito."
+  },
+  {
+   "scene": "pay",
+   "text": "Un rosso che piange profumo."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
