@@ -81,8 +81,8 @@ function shMadre(t) { bgPaper(t, .1); cask(540, 1080, 1.4, 1, t, { level: .7, ma
 function shYears(t) { bgPaper(t, .1); tag(TX.years, 540, 470, pop(t, T.y3 - .3, .45), true, 44); ['1', '2', '3'].forEach((n, i) => calendarPage(200 + i * 220, 720, .42, pop(t, T.ann - .3 + i * .22, .4), n, ''));
   calendarPage(880, 720, .42, pop(t, T.mol - .4, .4), '+', ''); cask(540, 1200, 1.1, pop(t, S.years + .05, .45), t, { level: .7, madre: 1 }); }
 function shMass(t) { bgPaper(t, .1); qmark(540, 690, 70, pop(t, T.nom - .3, .45) * (1 - seg(t, T.pro - .2, T.pro + .3))); c.save(); c.fillStyle = '#f4ecd8'; c.shadowColor = 'rgba(40,25,5,.25)'; c.shadowBlur = 20; rr(130, 1240, 820, 200, 16); c.fill(); c.restore();
-  c.fillStyle = K.goldL; c.fillRect(130, 1240, 820, 14); chalice(540, 1030, 1, pop(t, T.pro - .3, .45), t); candle(250, 1240, .9, pop(t, T.pro - .1, .45), t, 0); candle(830, 1240, .9, pop(t, T.pro, .45), t, 1); tag(TX.mass, 540, 470, pop(t, T.mes2 - .3, .45), true, 46); }
-function shLegend(t) { bgPaper(t, .1); tag(TX.y1439, 540, 470, pop(t, T.fir - .3, .45), true, 46); calendarPage(270, 780, .5, pop(t, T.y39 - .4, .45), '1439', ''); dome(780, 860, .85, pop(t, T.fir - .4, .45));
+  c.fillStyle = K.goldL; c.fillRect(130, 1240, 820, 14); chalice(540, 1030, 1, pop(t, S.mass + .05, .45), t); candle(250, 1240, .9, pop(t, T.pro - .1, .45), t, 0); candle(830, 1240, .9, pop(t, T.pro, .45), t, 1); tag(TX.mass, 540, 470, pop(t, T.mes2 - .3, .45), true, 46); }
+function shLegend(t) { bgPaper(t, .1); tag(TX.y1439, 540, 470, pop(t, T.fir - .3, .45), true, 46); calendarPage(270, 780, .5, pop(t, S.legend + .1, .45), '1439', ''); dome(780, 860, .85, pop(t, T.fir - .4, .45));
   glass(300, 1180, .75, AMB[0], AMB[1], .55, t); sayBubble(680, 1180, 520, pop(t, T.xan - .5, .45), TX.xantos); }
 function shCantucci(t) { bgPaper(t, .1); tag(TX.cantucci, 540, 470, pop(t, T.can - .3, .45), true, 50); plate(380, 1200, 1, pop(t, S.cantucci + .05, .45));
   [[260, 1170, -.1], [380, 1150, .1], [500, 1175, -.05], [330, 1215, .05], [450, 1220, -.1]].forEach(([x, y, r], i) => cantuccio(x, y, .85, r, pop(t, S.cantucci + .15 + i * .08, .4)));
