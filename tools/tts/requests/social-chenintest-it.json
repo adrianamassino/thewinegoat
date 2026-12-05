@@ -1,0 +1,15 @@
+{
+ "note": "Test: French place names for the Chenin reel",
+ "clips": [
+  {
+   "voice": "it-IT-IsabellaMultilingualNeural",
+   "text": "<lang xml:lang=\"fr-FR\">Le chenin blanc vient de la vallée de la Loire.</lang>",
+   "ssml": "<lang xml:lang=\"fr-FR\">Le chenin blanc vient de la vallée de la Loire.</lang>"
+  },
+  {
+   "voice": "it-IT-IsabellaMultilingualNeural",
+   "text": "<lang xml:lang=\"fr-FR\">À Vouvray, à Saumur et dans les Coteaux du Layon, près du Mont Chenin.</lang>",
+   "ssml": "<lang xml:lang=\"fr-FR\">À Vouvray, à Saumur et dans les Coteaux du Layon, près du Mont Chenin.</lang>"
+  }
+ ]
+}
