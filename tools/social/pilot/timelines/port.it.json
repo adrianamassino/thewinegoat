@@ -1,0 +1,155 @@
+{
+ "id": "porto-dolce-forte",
+ "lang": "it",
+ "topic": "port",
+ "labels": {
+  "q1": "Il Porto",
+  "q2": "dolce e forte?",
+  "stop": "fermentazione fermata",
+  "sugar": "zucchero",
+  "alcohol": "alcol",
+  "dry": "vino secco",
+  "spirit": "acquavite di vino",
+  "deg77": "77°",
+  "deg20": "circa 20°",
+  "sweet": "resta dolce",
+  "portugal": "Portogallo",
+  "douro": "Douro",
+  "porto": "Porto",
+  "terraces": "terrazze strette",
+  "hand": "vendemmia a mano",
+  "unesco": "Patrimonio UNESCO",
+  "y1756": "1756",
+  "lagares": "lagares di granito",
+  "feet": "pigiatura con i piedi",
+  "london": "Londra",
+  "merchants": "mercanti inglesi",
+  "ruby": "Ruby",
+  "rubyD": "frutta rossa",
+  "tawny": "Tawny",
+  "tawnyD": "frutta secca, caramello",
+  "vintage": "Vintage",
+  "vintageD": "una grande annata",
+  "decades": "decenni in bottiglia",
+  "end1": "Dolce, forte, longevo",
+  "end2": "un’aggiunta al momento giusto",
+  "comment": "Mandalo a quell’amico"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Perché il Porto è dolce e forte insieme?",
+   "t": 0.35,
+   "d": 2.303
+  },
+  {
+   "i": 1,
+   "scene": "hook",
+   "text": "Perché la sua fermentazione viene fermata a metà.",
+   "t": 2.853,
+   "d": 2.667
+  },
+  {
+   "i": 2,
+   "scene": "ferm",
+   "text": "Di solito il lievito trasforma tutto lo zucchero in alcol, e il vino diventa secco.",
+   "t": 5.941,
+   "d": 4.87
+  },
+  {
+   "i": 3,
+   "scene": "spirit",
+   "text": "Nel Porto, a metà strada, si aggiunge acquavite di vino a 77 gradi.",
+   "t": 11.231,
+   "d": 4.867
+  },
+  {
+   "i": 4,
+   "scene": "spirit",
+   "text": "Il lievito si ferma: lo zucchero resta, e l’alcol sale intorno ai 20 gradi.",
+   "t": 16.298,
+   "d": 4.74
+  },
+  {
+   "i": 5,
+   "scene": "douro",
+   "text": "Nasce nella valle del Douro, nel nord del Portogallo, su terrazze così strette che si vendemmia ancora a mano.",
+   "t": 21.458,
+   "d": 6.038
+  },
+  {
+   "i": 6,
+   "scene": "y1756",
+   "text": "Ed è una delle prime zone del vino delimitate al mondo: dal 1756.",
+   "t": 27.917,
+   "d": 5.137
+  },
+  {
+   "i": 7,
+   "scene": "tread",
+   "text": "Nelle cantine migliori l’uva si pigia ancora con i piedi, in vasche di granito chiamate lagares.",
+   "t": 33.474,
+   "d": 5.225
+  },
+  {
+   "i": 8,
+   "scene": "london",
+   "text": "Si racconta che i mercanti inglesi aggiungessero acquavite per far arrivare il vino intatto fino a Londra.",
+   "t": 39.12,
+   "d": 5.146
+  },
+  {
+   "i": 9,
+   "scene": "ruby",
+   "text": "Il Ruby invecchia poco, in grandi botti: resta rosso rubino e sa di frutta.",
+   "t": 44.685,
+   "d": 4.812
+  },
+  {
+   "i": 10,
+   "scene": "tawny",
+   "text": "Il Tawny invecchia anni in piccole botti: diventa ambrato e sa di frutta secca e caramello.",
+   "t": 49.918,
+   "d": 5.058
+  },
+  {
+   "i": 11,
+   "scene": "vintage",
+   "text": "E il Vintage nasce da una sola grande annata: si imbottiglia giovane e matura in bottiglia per decenni.",
+   "t": 55.396,
+   "d": 5.554
+  },
+  {
+   "i": 12,
+   "scene": "pay",
+   "text": "Dolce, forte e longevo: tutto merito di un’aggiunta al momento giusto.",
+   "t": 61.369,
+   "d": 4.472
+  },
+  {
+   "i": 13,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 66.541,
+   "d": 0.902
+  },
+  {
+   "i": 14,
+   "scene": "ask",
+   "text": "Mandalo all’amico che lo beve solo a Natale.",
+   "t": 67.643,
+   "d": 2.586
+  },
+  {
+   "i": 15,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 71.129,
+   "d": 5.154
+  }
+ ],
+ "dur": 79.48,
+ "voiceEnd": 76.28
+}

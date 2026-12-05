@@ -1,0 +1,30 @@
+{
+ "name": "port-it",
+ "dur": 79.48,
+ "shots": [
+  {
+   "at": 21.41,
+   "end": 28.17,
+   "src": "pixabay",
+   "id": 312860,
+   "in": 0.5,
+   "fx": 0.5,
+   "fy": 0.5,
+   "note": "the Douro valley, Portugal: terraces above the river (vertical)"
+  },
+  {
+   "at": 61.32,
+   "end": 66.84,
+   "src": "pixabay",
+   "id": 108064,
+   "in": 1.0,
+   "fx": 0.55,
+   "fy": 0.5,
+   "note": "the Douro valley, Portugal, clouds passing (4K, vertical crop)"
+  }
+ ],
+ "proxies": [
+  22.96,
+  62.87
+ ]
+}
