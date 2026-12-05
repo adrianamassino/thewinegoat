@@ -1,0 +1,30 @@
+{
+ "name": "xinomavro-it",
+ "dur": 55.78,
+ "shots": [
+  {
+   "src": "pixabay",
+   "id": 321178,
+   "fx": 0.5,
+   "fy": 0.5,
+   "in": 5.0,
+   "note": "the castle of Platamon below Mount Olympus (4K)",
+   "at": 0,
+   "end": 5.31
+  },
+  {
+   "src": "pixabay",
+   "id": 314773,
+   "fx": 0.5,
+   "fy": 0.5,
+   "in": 2.0,
+   "note": "a mountain road through autumn woods, Macedonia (vertical 4K)",
+   "at": 38.74,
+   "end": 43.5
+  }
+ ],
+ "proxies": [
+  1.5,
+  40.24
+ ]
+}

@@ -1,0 +1,129 @@
+{
+ "id": "xinomavro",
+ "lang": "it",
+ "topic": "xinomavro",
+ "labels": {
+  "a1": "«Acido e nero»",
+  "a2": "un grande rosso greco",
+  "xino": "xino = acido",
+  "mavro": "mavro = nero",
+  "xin": "Xinomavro",
+  "greece": "Grecia",
+  "mac": "Macedonia",
+  "naoussa": "Naoussa",
+  "nebb": "il Nebbiolo greco",
+  "color": "colore",
+  "tannin": "tannini",
+  "acid": "acidità",
+  "cherry": "ciliegia",
+  "tomato": "pomodoro secco",
+  "olive": "olive",
+  "spice": "spezie",
+  "young": "giovane: austero",
+  "old": "con gli anni: elegante",
+  "y1971": "1971",
+  "pdo": "denominazione d’origine",
+  "amyndeo": "Amyndeo",
+  "rose": "rosato",
+  "sparkling": "spumante",
+  "end1": "Acido, nero, sorprendente",
+  "end2": "il Nebbiolo di Grecia",
+  "comment": "Mandalo a quell’amico"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Il suo nome vuol dire «acido e nero».",
+   "t": 0.35,
+   "d": 1.989
+  },
+  {
+   "i": 1,
+   "scene": "hook",
+   "text": "Ed è uno dei grandi rossi della Grecia.",
+   "t": 2.539,
+   "d": 2.104
+  },
+  {
+   "i": 2,
+   "scene": "who",
+   "text": "È lo Xinomavro: «xino» significa acido, «mavro» nero.",
+   "t": 5.063,
+   "d": 3.563
+  },
+  {
+   "i": 3,
+   "scene": "where",
+   "text": "Cresce nel nord della Grecia, in Macedonia, soprattutto a Naoussa.",
+   "t": 9.045,
+   "d": 4.103
+  },
+  {
+   "i": 4,
+   "scene": "nebb",
+   "text": "Lo chiamano il Nebbiolo greco: colore non troppo carico, ma tannini e acidità altissimi.",
+   "t": 13.568,
+   "d": 5.478
+  },
+  {
+   "i": 5,
+   "scene": "aromas",
+   "text": "Profuma di ciliegia, pomodoro secco, olive e spezie.",
+   "t": 19.467,
+   "d": 3.828
+  },
+  {
+   "i": 6,
+   "scene": "age",
+   "text": "Da giovane è austero, ma con gli anni diventa morbido ed elegante.",
+   "t": 23.715,
+   "d": 4.054
+  },
+  {
+   "i": 7,
+   "scene": "pdo",
+   "text": "Naoussa è una denominazione d’origine dal 1971, solo per lo Xinomavro.",
+   "t": 28.189,
+   "d": 5.275
+  },
+  {
+   "i": 8,
+   "scene": "cool",
+   "text": "Nelle zone più fresche, come Amyndeo, diventa anche rosato e spumante.",
+   "t": 33.883,
+   "d": 4.487
+  },
+  {
+   "i": 9,
+   "scene": "pay",
+   "text": "Acido, nero e sorprendente: il Nebbiolo di Grecia.",
+   "t": 38.79,
+   "d": 3.709
+  },
+  {
+   "i": 10,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 43.199,
+   "d": 0.902
+  },
+  {
+   "i": 11,
+   "scene": "ask",
+   "text": "Mandalo all’amico che ama il Nebbiolo.",
+   "t": 44.301,
+   "d": 2.228
+  },
+  {
+   "i": 12,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 47.429,
+   "d": 5.154
+  }
+ ],
+ "dur": 55.78,
+ "voiceEnd": 52.58
+}
