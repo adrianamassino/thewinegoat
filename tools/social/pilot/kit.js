@@ -41,8 +41,8 @@ function topShade(a) { const g = c.createLinearGradient(0, 0, 0, 760); g.addColo
 function bottomShade(a) { const g = c.createLinearGradient(0, 1250, 0, H); g.addColorStop(0, 'rgba(15,6,8,0)'); g.addColorStop(1, `rgba(15,6,8,${a})`); c.fillStyle = g; c.fillRect(0, 1250, W, H - 1250); }
 function brandX(dark, a = 1) { if (a <= 0) return; const im = IMG.logo; c.save(); c.globalAlpha = Math.min(1, a); if (dark) { c.shadowColor = 'rgba(0,0,0,.55)'; c.shadowBlur = 18; }
   c.drawImage(im, 64, 150, 96, 96 * im.height / im.width); const wm = dark ? IMG.wm : IMG.wmd, wh = 92; c.drawImage(wm, 170, 204 - wh / 2, wh * wm.width / wm.height, wh); c.restore(); }
-function disc(x, y, r, o = {}) { c.save(); c.shadowColor = 'rgba(40,25,5,.38)'; c.shadowBlur = 34; c.shadowOffsetY = 10; c.fillStyle = o.bg || 'rgba(251,246,232,.97)';
-  c.beginPath(); c.arc(x, y, r, 0, 7); c.fill(); c.shadowColor = 'transparent'; c.strokeStyle = o.ring || K.goldL; c.lineWidth = 8; c.beginPath(); c.arc(x, y, r - 14, 0, 7); c.stroke(); c.restore(); }
+function disc(x, y, r, o = {}) { if (!(r > 0)) return; c.save(); c.shadowColor = 'rgba(40,25,5,.38)'; c.shadowBlur = 34; c.shadowOffsetY = 10; c.fillStyle = o.bg || 'rgba(251,246,232,.97)';
+  c.beginPath(); c.arc(x, y, r, 0, 7); c.fill(); c.shadowColor = 'transparent'; c.strokeStyle = o.ring || K.goldL; c.lineWidth = 8; c.beginPath(); c.arc(x, y, Math.max(0, r - 14), 0, 7); c.stroke(); c.restore(); }
 function sparkle(x, y, k, n = 9, r0 = 40, col = '#d9a93a') { if (k <= 0 || k >= 1) return; c.save(); c.fillStyle = col; c.globalAlpha = 1 - k;
   for (let i = 0; i < n; i++) { const an = i / n * 7 + .3, r = r0 + out(k) * 70; c.beginPath(); c.arc(x + Math.cos(an) * r, y + Math.sin(an) * r, 7 * (1 - k) + 2, 0, 7); c.fill(); } c.restore(); }
 function img(im, x, y, w, k, rot = 0) { if (k <= 0 || !im) return; c.save(); c.translate(x, y); c.scale(k, k); c.rotate(rot); c.drawImage(im, -w / 2, -w / 2 * im.height / im.width, w, w * im.height / im.width); c.restore(); }
