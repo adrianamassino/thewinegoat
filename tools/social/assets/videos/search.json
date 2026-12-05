@@ -1,14 +1,55 @@
 {
  "per_query": 6,
  "groups": {
-  "whitewine": ["white wine glass", "chardonnay", "white wine pouring"],
-  "butter2": ["butter", "popcorn", "melted butter"],
-  "barrels": ["wine barrels", "oak barrels cellar", "winery cellar"],
-  "valpo": ["valpolicella", "verona italy", "lake garda vineyard"],
-  "raisins": ["raisins", "dried grapes", "grapes drying sun"],
-  "icewine2": ["frozen grapes vine", "snow vineyard winter", "icicles"],
-  "jerez": ["andalusia", "cadiz", "seville"],
-  "cork2": ["cork", "wine bottle cork", "uncorking wine"],
-  "pinot": ["pinot noir", "burgundy france", "red grapes vineyard autumn"]
+  "sangiovese": [
+   "sangiovese grapes",
+   "tuscany vineyard",
+   "chianti hills"
+  ],
+  "nebbiolo": [
+   "langhe fog vineyard",
+   "piedmont hills vineyard",
+   "fog over vineyard"
+  ],
+  "cabernet": [
+   "cabernet sauvignon grapes",
+   "bordeaux vineyard",
+   "red wine glass dark"
+  ],
+  "syrah": [
+   "rhone valley vineyard",
+   "australia vineyard",
+   "black pepper"
+  ],
+  "zinfandel": [
+   "croatia coast",
+   "puglia olive trees",
+   "california vineyard"
+  ],
+  "carmenere": [
+   "chile vineyard andes",
+   "chile vineyard",
+   "red wine pour"
+  ],
+  "riesling": [
+   "mosel river vineyard",
+   "riesling grapes",
+   "steep vineyard"
+  ],
+  "sauvignon": [
+   "cut grass",
+   "passion fruit",
+   "new zealand vineyard"
+  ],
+  "chardonnay": [
+   "chardonnay grapes",
+   "white wine glass",
+   "oak barrel winery"
+  ],
+  "gewurz": [
+   "lychee",
+   "rose petals",
+   "alsace village"
+  ]
  }
 }
