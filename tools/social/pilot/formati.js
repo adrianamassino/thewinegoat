@@ -21,7 +21,7 @@ const T = {
 const GL = '#24402c';
 /* ---------- drawings ---------- */
 function champB(x, base, h, k, o = {}) {   // a Champagne bottle standing on base, h tall (px)
-  if (k <= 0) return; const s = h / 1040 * Math.min(k, 1.05); c.save(); c.translate(x, base); c.scale(s, s); c.shadowColor = 'rgba(20,10,5,.35)'; c.shadowBlur = 30; c.shadowOffsetY = 10;
+  if (k <= 0) return; const s = h / 1040 * (o.ghost ? 1 : Math.min(k, 1.05)); c.save(); c.translate(x, base); c.scale(s, s); if (o.ghost) c.globalAlpha *= .16 * Math.min(1, k); else { c.shadowColor = 'rgba(20,10,5,.35)'; c.shadowBlur = 30; c.shadowOffsetY = 10; }
   c.fillStyle = o.glass || GL; c.beginPath(); c.moveTo(-150, 0); c.lineTo(-150, -500); c.bezierCurveTo(-150, -640, -52, -665, -52, -790); c.lineTo(-50, -985); c.lineTo(50, -985); c.lineTo(52, -790); c.bezierCurveTo(52, -665, 150, -640, 150, -500); c.lineTo(150, 0); c.closePath(); c.fill(); c.shadowColor = 'transparent';
   c.fillStyle = o.foil || '#d8b860'; c.beginPath(); c.moveTo(-54, -990); c.lineTo(54, -990); c.lineTo(56, -760); c.lineTo(-56, -760); c.closePath(); c.fill();
   c.fillStyle = '#f4ead0'; rr(-120, -420, 240, 220, 14); c.fill(); c.fillStyle = 'rgba(255,255,255,.12)'; rr(-120, -520, 36, 480, 18); c.fill();
@@ -36,9 +36,9 @@ function shHook(t) { bgPaper(t, .1); title2(TX.a1, TX.a2, 380, pop(t, .15, .5), 
 function shStd(t) { bgPaper(t, .1); champB(540, 1300, 760, pop(t, S.std + .05, .5), { label: '75 cl' }); tag(TX.std, 540, 420, pop(t, T.set - .3, .45), true, 50); }
 function shMagnum(t) { bgPaper(t, .1); const m = io(seg(t, T.dop - .2, T.dop + .7)); champB(lerp(220, 400, m), 1300, 520, 1 - m * .999, { label: '75 cl' }); champB(lerp(500, 400, m), 1300, 520, 1 - m * .999, { label: '75 cl' });
   champB(560, 1300, 760, pop(t, T.dop + .3, .5), { label: TX.magnum, sub: '1,5 L', foil: '#e8c060' }); if (m < .9) txt('+', 360, 1000, 90, { w: 800, col: K.ink }); }
-function row(t, items, base, hs) { items.forEach(([x, name, vol, a], i) => champB(x, base, hs[i], pop(t, a - .35, .45), { label: vol })); items.forEach(([x, name, vol, a]) => tag(name, x, base + 70, pop(t, a - .2, .45), true, 34)); }
-function shMid(t) { bgPaper(t, .1); row(t, [[200, TX.jer, '3 L', T.jer], [520, TX.reh, '4,5 L', T.reh], [860, TX.mat, '6 L', T.mat]], 1300, [560, 680, 800]); }
-function shBig(t) { bgPaper(t, .1); row(t, [[200, TX.sal, '9 L', T.sal], [520, TX.bal, '12 L', T.bal], [860, TX.nab, '15 L', T.nb2]], 1300, [700, 820, 940]); }
+function row(t, items, base, hs, s0) { items.forEach(([x], i) => champB(x, base, hs[i], seg(t, s0, s0 + .5), { ghost: 1 })); items.forEach(([x, name, vol, a], i) => champB(x, base, hs[i], pop(t, a - .35, .45), { label: vol })); items.forEach(([x, name, vol, a]) => tag(name, x, base + 70, pop(t, a - .2, .45), true, 34)); }
+function shMid(t) { bgPaper(t, .1); row(t, [[200, TX.jer, '3 L', T.jer], [520, TX.reh, '4,5 L', T.reh], [860, TX.mat, '6 L', T.mat]], 1300, [560, 680, 800], S.mid); }
+function shBig(t) { bgPaper(t, .1); row(t, [[200, TX.sal, '9 L', T.sal], [520, TX.bal, '12 L', T.bal], [860, TX.nab, '15 L', T.nb2]], 1300, [700, 820, 940], S.big); }
 function shBible(t) { bgPaper(t, .15); scrollTale(540, 860, 1.1, pop(t, S.bible + .05, .5), TX.bible); [[260, 560], [540, 520], [820, 560]].forEach(([x, y], i) => crownI(x, y, .8, pop(t, T.re - .3 + i * .12, .45))); qmark(540, 1240, 80, pop(t, T.per - .3, .4)); }
 function shBdx(t) { bgPaper(t, .1); flagFR(540, 470, 170, pop(t, S.bdx + .05, .45)); tag(TX.bdx, 540, 620, pop(t, T.bor - .3, .45), true, 50); bottleB(540, 1020, 1.05, pop(t, T.cin - .7, .45), { glass: '#2a1a1a', capsule: '#7a1428' }); tag(TX.jer5, 540, 1360, pop(t, T.cin - .3, .45), true, 46); }
 function shAge(t) { bgPaper(t, .1); champB(300, 1250, 460, pop(t, S.age + .05, .45), { label: '75 cl' }); champB(760, 1250, 760, pop(t, S.age + .2, .45), { label: TX.magnum });

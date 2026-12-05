@@ -54,7 +54,7 @@ function vineB(x, y, s, k, n, t, big) { if (k <= 0) return; c.save(); c.translat
 function shHook(t) { bgPaper(t, .1); title2(TX.a1, TX.a2, 380, pop(t, .15, .5), false, 104); const tl = .06 * Math.sin(Math.min(1, seg(t, .6, 2)) * Math.PI * 3) * (1 - seg(t, .6, 2));
   scaleB(540, 1000, 1, pop(t, .3, .5), tl, t, (a, b) => bottleB(a, b - 190, .5, 1, {}), (a, b) => { c.save(); c.translate(a, b - 110); c.scale(.62, .62); grapes(0, 0, 1, GR.black, 0, 3); c.restore(); });
   tag(TX.kg, 540, 1420, pop(t, T.kg - .3, .45), true, 64); }
-function shCalc(t) { bgPaper(t, .1); tag(TX.cornell, 540, 400, pop(t, T.cor - .3, .45), false, 40); crates(250, 950, .95, pop(t, T.nov - .5, .45)); tag(TX.kg900, 250, 1180, pop(t, T.nov - .2, .45), true, 42);
+function shCalc(t) { bgPaper(t, .1); tag(TX.cornell, 540, 400, pop(t, T.cor - .3, .45), false, 40); crates(250, 950, .95, pop(t, S.calc + .15, .45)); tag(TX.kg900, 250, 1180, pop(t, T.nov - .2, .45), true, 42);
   arrowLine(440, 900, 560, 900, seg(t, T.nov, T.set - .3), K.gold, 9); const bk = seg(t, T.set - .6, T.set + .6); for (let i = 0; i < Math.round(48 * bk); i++) miniBottle(640 + (i % 6) * 56, 740 + Math.floor(i / 6) * 70, .62);
   tag(TX.b750, 780, 1380, pop(t, T.set - .2, .45), true, 42); }
 function shBerries(t) { bgPaper(t, .1); berryDots(540, 950, 300, 900, 200, seg(t, S.berries, T.ott), [GR.black[0], GR.black[1]]); tag(TX.berries, 540, 300 + 60, pop(t, T.sei - .3, .45), true, 50); }

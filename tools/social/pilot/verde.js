@@ -75,14 +75,14 @@ function shCo2(t) { bgPaper(t, .1); const lk = pop(t, S.co2 + .05, .45); bottleB
   const ok = pop(t, T.ogg - .3, .45); bottleB(760, 900, .9, ok, { glass: '#9fb87a', capsule: '#5f8a3a', label: '#fffaf0', band: '#7aa04a' }); cylinder(930, 980, .7, pop(t, T.ani - .5, .45));
   if (ok > 0) arrowLine(880, 870, 820, 830, seg(t, T.ani - .3, T.ani + .2), K.wine, 7); tag(TX.now, 780, 1240, pop(t, T.ani - .3, .45), true, 38); }
 function shTrees(t) { const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#d6e6ee'); g.addColorStop(1, '#f4ecd2'); c.fillStyle = g; c.fillRect(0, 0, W, H); c.fillStyle = '#a9c47e'; c.fillRect(0, 1320, W, H - 1320);
-  tree(230, 1330, 1.05, pop(t, T.alb - .5, .45), t); garland([[250, 1320], [262, 1220], [250, 1120], [262, 1020], [240, 930], [200, 850], [150, 800], [110, 760], [300, 820], [350, 760]], t, seg(t, T.alb - .3, T.alb + .9));
+  tree(230, 1330, 1.05, pop(t, Math.min(T.alb - .5, S.trees + .1), .45), t); garland([[250, 1320], [262, 1220], [250, 1120], [262, 1020], [240, 930], [200, 850], [150, 800], [110, 760], [300, 820], [350, 760]], t, seg(t, T.alb - .3, T.alb + .9));
   fence(470, 1330, 250, pop(t, T.rec - .5, .45)); garland([[470, 1250], [540, 1240], [610, 1250], [680, 1240], [720, 1250]], t, seg(t, T.rec - .3, T.rec + .6));
   pole(900, 1330, pop(t, T.pal - .5, .45)); garland([[900, 1320], [912, 1200], [896, 1080], [912, 960], [896, 860], [870, 810], [930, 800]], t, seg(t, T.pal - .3, T.pal + .8));
   tag(TX.high, 540, 420, pop(t, T.alt - .3, .45), true, 54); c.save(); c.globalAlpha = .88; c.fillStyle = '#faf4e4'; rr(70, 1525, 940, 150, 75); c.fill(); c.restore(); }
 function shCrops(t) { shTrees(t + 0 * t); const k = seg(t, S.crops, S.crops + .8); if (k <= 0) return;
   const bk = (i, a) => pop(t, a + i * .12, .4); [[120, 1400], [330, 1430], [560, 1400], [760, 1430]].forEach(([x, y], i) => { const z = bk(i, T.ort - .5); if (z > 0) { c.save(); c.translate(x, y); c.scale(Math.min(z, 1.05), Math.min(z, 1.05)); ARO.cabbage(0, 0, 70); c.restore(); } });
   [[440, 1380], [660, 1380], [980, 1400]].forEach(([x, y], i) => maize(x, y, .9, bk(i, T.mai - .6), t)); tag(TX.crops, 540, 560, pop(t, T.ort - .3, .45), false, 46); }
-function shGrapes(t) { bgPaper(t, .1); [[TX.alvarinho, T.alv, 230, GR.white], [TX.loureiro, T.lou, 540, GR.gold], [TX.arinto, T.ari, 850, GR.white]].forEach(([n, a, x, col], i) => { const k = pop(t, a - .45, .45);
+function shGrapes(t) { bgPaper(t, .1); [[TX.alvarinho, T.alv, 230, GR.white], [TX.loureiro, T.lou, 540, GR.gold], [TX.arinto, T.ari, 850, GR.white]].forEach(([n, a, x, col], i) => { const k = pop(t, S.grapes + .05 + i * .18, .45);
   if (k > 0) { c.save(); c.translate(x, 860); c.scale(.7 * Math.min(k, 1.05), .7 * Math.min(k, 1.05)); grapes(0, 0, 1, col, Math.sin(t + i) * .04, 3); c.restore(); } tag(n, x, 1130, pop(t, a - .3, .45), true, 40); }); }
 function shAlv(t) { sea(false); if (!VM) return; const M = VM.pt, [mx, my] = M.pt.moncao; const s = 4.2;
   drawMap(M, s, mx, my + 20, [...['ESP', 'FRA', 'MAR'].map((k) => [k, '#ead7b0', '#b49a6c', 2]), ['PRT', K.land, '#8a6a3a', 3], ...['PRT/Viana do Castelo', 'PRT/Braga'].map((k) => [k, '#9cc46a', '#5f8a3a', 2.5])]);
