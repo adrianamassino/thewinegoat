@@ -1,0 +1,30 @@
+{
+ "name": "syrah-it",
+ "dur": 71.86,
+ "shots": [
+  {
+   "src": "pixabay",
+   "id": 137211,
+   "fx": 0.45,
+   "fy": 0.5,
+   "in": 2.0,
+   "note": "green hills in Australia from a drone (4K)",
+   "at": 39.08,
+   "end": 43.76
+  },
+  {
+   "src": "pixabay",
+   "id": 232562,
+   "fx": 0.5,
+   "fy": 0.5,
+   "in": 4.0,
+   "note": "French hills and valleys from a drone (4K)",
+   "at": 54.89,
+   "end": 59.29
+  }
+ ],
+ "proxies": [
+  40.58,
+  56.39
+ ]
+}

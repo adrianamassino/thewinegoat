@@ -1,0 +1,152 @@
+{
+ "id": "syrah",
+ "lang": "it",
+ "topic": "syrah",
+ "labels": {
+  "q1": "Due uve",
+  "q2": "diverse?",
+  "a1": "La stessa uva,",
+  "a2": "due stili",
+  "syrah": "Syrah",
+  "shiraz": "Shiraz",
+  "rhone": "valle del Rodano",
+  "slopes": "pendii di granito e scisto",
+  "persia": "Shiraz, Persia",
+  "legend": "leggenda",
+  "dna": "DNA",
+  "p1": "Dureza",
+  "p2": "Mondeuse Blanche",
+  "french": "due antiche uve francesi",
+  "cote": "Côte-Rôtie",
+  "hermitage": "Hermitage",
+  "cornas": "Cornas",
+  "blackberry": "mora",
+  "violet": "violetta",
+  "pepper": "pepe nero",
+  "rotundone": "rotundone",
+  "same": "la stessa molecola",
+  "y1832": "1832",
+  "australia": "Australia",
+  "barossa": "Barossa Valley",
+  "old": "viti di oltre 170 anni",
+  "warm": "più caldo e maturo",
+  "blackfruit": "frutta nera",
+  "chocolate": "cioccolato",
+  "spice": "spezie dolci",
+  "fresh": "più fresco",
+  "rich": "più ricco",
+  "end1": "Un’uva, due nomi,",
+  "end2": "due modi di raccontarla",
+  "comment": "Mandalo a quell’amico"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Syrah o Shiraz: sono due uve diverse?",
+   "t": 0.35,
+   "d": 2.754
+  },
+  {
+   "i": 1,
+   "scene": "hook",
+   "text": "No: è la stessa uva, con due nomi e due stili.",
+   "t": 3.304,
+   "d": 3.544
+  },
+  {
+   "i": 2,
+   "scene": "origin",
+   "text": "Nasce in Francia, nel nord della valle del Rodano, su ripidi pendii di granito e scisto.",
+   "t": 7.268,
+   "d": 5.203
+  },
+  {
+   "i": 3,
+   "scene": "myth",
+   "text": "Si racconta che venga dalla città persiana di Shiraz, ma il DNA dice altro: i suoi genitori sono due antiche uve francesi.",
+   "t": 12.891,
+   "d": 7.298
+  },
+  {
+   "i": 4,
+   "scene": "rhone",
+   "text": "Qui nascono vini come Côte-Rôtie, Hermitage e Cornas.",
+   "t": 20.608,
+   "d": 3.357
+  },
+  {
+   "i": 5,
+   "scene": "pepper",
+   "text": "Il Syrah del Rodano profuma di mora, violetta e pepe nero.",
+   "t": 24.385,
+   "d": 3.656
+  },
+  {
+   "i": 6,
+   "scene": "rotund",
+   "text": "E quel pepe è reale: è il rotundone, la stessa molecola del pepe in grani.",
+   "t": 28.461,
+   "d": 4.906
+  },
+  {
+   "i": 7,
+   "scene": "australia",
+   "text": "Nel 1832 arrivò in Australia, dove oggi tutti lo chiamano Shiraz.",
+   "t": 33.787,
+   "d": 4.927
+  },
+  {
+   "i": 8,
+   "scene": "barossa",
+   "text": "Nella Barossa Valley alcune viti di Shiraz hanno più di centosettant’anni.",
+   "t": 39.134,
+   "d": 3.957
+  },
+  {
+   "i": 9,
+   "scene": "style",
+   "text": "Lo Shiraz australiano è più caldo e maturo: frutta nera, cioccolato e spezie dolci.",
+   "t": 43.511,
+   "d": 5.32
+  },
+  {
+   "i": 10,
+   "scene": "label",
+   "text": "Spesso è il nome in etichetta a suggerire lo stile: Syrah più fresco, Shiraz più ricco.",
+   "t": 49.251,
+   "d": 5.274
+  },
+  {
+   "i": 11,
+   "scene": "pay",
+   "text": "Un’uva sola, due nomi, due modi di raccontarla.",
+   "t": 54.944,
+   "d": 3.35
+  },
+  {
+   "i": 12,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 58.994,
+   "d": 0.902
+  },
+  {
+   "i": 13,
+   "scene": "ask",
+   "text": "Mandalo all’amico che ama i rossi speziati.",
+   "t": 60.096,
+   "d": 2.505
+  },
+  {
+   "i": 14,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 63.501,
+   "d": 5.154
+  }
+ ],
+ "dur": 71.86,
+ "voiceEnd": 68.66
+}
