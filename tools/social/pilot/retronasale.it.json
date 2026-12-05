@@ -18,12 +18,12 @@
   "slurp": "un po’ d’aria",
   "candy": "caramella alla frutta",
   "end1": "Si beve con la bocca,",
-  "end2": "si gusta con il naso"
+  "end2": "il gusto arriva dal naso"
  },
  "lines": [
   {
    "scene": "hook",
-   "text": "Il vino lo senti con il naso anche quando è già in bocca."
+   "text": "Il vino arriva al naso anche quando è già in bocca."
   },
   {
    "scene": "tongue",
@@ -55,7 +55,7 @@
   },
   {
    "scene": "pay",
-   "text": "Il vino si beve con la bocca, ma si gusta con il naso."
+   "text": "Il vino si beve con la bocca, ma il gusto arriva dal naso."
   },
   {
    "scene": "ask",
