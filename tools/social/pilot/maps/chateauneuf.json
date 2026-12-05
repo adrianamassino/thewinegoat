@@ -1,0 +1,68 @@
+{
+ "var": "CHATEAUNEUFMAP",
+ "boxes": {
+  "rh": {
+   "lon": [
+    -0.5,
+    10.5
+   ],
+   "lat": [
+    37.0,
+    50.5
+   ],
+   "w": 1000,
+   "tol": 0.004,
+   "countries": [
+    "FRA",
+    "ITA",
+    "CHE",
+    "MCO",
+    "ESP",
+    "AND",
+    "DEU",
+    "BEL",
+    "LUX",
+    "AUT",
+    "LIE",
+    "DZA",
+    "TUN",
+    "SMR",
+    "VAT"
+   ],
+   "provinces": {
+    "FRA": [
+     "Vaucluse"
+    ]
+   },
+   "rivers": [
+    "Rhône"
+   ],
+   "pts": {
+    "avignon": [
+     4.806,
+     43.949
+    ],
+    "cdp": [
+     4.832,
+     44.056
+    ],
+    "lyon": [
+     4.836,
+     45.764
+    ],
+    "marseille": [
+     5.37,
+     43.296
+    ],
+    "rc": [
+     4.85,
+     44.0
+    ],
+    "mc": [
+     5.0,
+     44.3
+    ]
+   }
+  }
+ }
+}

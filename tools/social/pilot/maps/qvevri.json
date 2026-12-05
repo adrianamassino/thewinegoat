@@ -1,0 +1,43 @@
+{
+ "var": "QVEVRIMAP",
+ "boxes": {
+  "ge": {
+   "lon": [
+    35.5,
+    51.5
+   ],
+   "lat": [
+    31.5,
+    52.5
+   ],
+   "w": 1000,
+   "tol": 0.01,
+   "countries": [
+    "GEO",
+    "RUS",
+    "TUR",
+    "ARM",
+    "AZE",
+    "IRN",
+    "SYR",
+    "IRQ",
+    "UKR",
+    "KAZ",
+    "TKM",
+    "LBN",
+    "JOR",
+    "ISR"
+   ],
+   "pts": {
+    "tbilisi": [
+     44.793,
+     41.715
+    ],
+    "gc": [
+     43.6,
+     42.1
+    ]
+   }
+  }
+ }
+}

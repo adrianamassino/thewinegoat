@@ -1,0 +1,65 @@
+{
+ "var": "PROSECCOMAP",
+ "boxes": {
+  "ve": {
+   "lon": [
+    10.6,
+    14.6
+   ],
+   "lat": [
+    44.9,
+    46.8
+   ],
+   "w": 1000,
+   "tol": 0.003,
+   "countries": [
+    "ITA",
+    "SVN",
+    "HRV",
+    "AUT",
+    "CHE"
+   ],
+   "regions": {
+    "ITA": [
+     "Veneto",
+     "Friuli-Venezia Giulia"
+    ]
+   },
+   "provinces": {
+    "ITA": [
+     "Treviso"
+    ]
+   },
+   "pts": {
+    "trieste": [
+     13.776,
+     45.65
+    ],
+    "prosecco": [
+     13.734,
+     45.706
+    ],
+    "conegliano": [
+     12.297,
+     45.887
+    ],
+    "valdo": [
+     11.996,
+     45.9
+    ],
+    "venezia": [
+     12.336,
+     45.44
+    ],
+    "vc": [
+     12.6,
+     45.75
+    ],
+    "hc": [
+     12.15,
+     45.89
+    ]
+   }
+  }
+ }
+}

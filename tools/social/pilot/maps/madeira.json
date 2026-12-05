@@ -1,0 +1,54 @@
+{
+ "var": "MADEIRAMAP",
+ "boxes": {
+  "at": {
+   "lon": [
+    -22,
+    2
+   ],
+   "lat": [
+    18.5,
+    52.5
+   ],
+   "w": 1000,
+   "tol": 0.004,
+   "countries": [
+    "PRT",
+    "ESP",
+    "MAR",
+    "FRA",
+    "AND",
+    "GIB",
+    "DZA",
+    "SAH",
+    "MRT",
+    "MLI",
+    "GBR",
+    "IRL"
+   ],
+   "provinces": {
+    "PRT": [
+     "Madeira"
+    ]
+   },
+   "pts": {
+    "madeira": [
+     -16.95,
+     32.75
+    ],
+    "funchal": [
+     -16.91,
+     32.65
+    ],
+    "lisbon": [
+     -9.14,
+     38.72
+    ],
+    "mc": [
+     -10.0,
+     36.0
+    ]
+   }
+  }
+ }
+}
