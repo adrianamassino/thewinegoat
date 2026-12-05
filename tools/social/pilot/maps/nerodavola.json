@@ -1,0 +1,6 @@
+{"var": "NERODAVOLAMAP", "boxes": {
+ "si": {"lon": [11.9, 15.9], "lat": [36.3, 38.6], "w": 1000, "tol": 0.004,
+        "countries": ["ITA", "MLT"],
+        "regions": {"ITA": ["Sicily"]},
+        "pts": {"avola": [15.137, 36.909], "siracusa": [15.287, 37.075], "vittoria": [14.533, 36.953], "sc": [14.1, 37.55]}}
+}}

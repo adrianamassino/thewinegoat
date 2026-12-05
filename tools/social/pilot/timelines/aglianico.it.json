@@ -1,0 +1,102 @@
+{
+ "id": "aglianico",
+ "lang": "it",
+ "topic": "aglianico",
+ "labels": {
+  "a1": "Aglianico:",
+  "a2": "il Barolo del Sud",
+  "campania": "Campania · Taurasi",
+  "docg": "DOCG dal 1993",
+  "vulture": "Basilicata · Vulture",
+  "volcano": "vulcano spento",
+  "late": "vendemmia fino a novembre",
+  "tannin": "tannini potenti",
+  "acid": "tanta acidità",
+  "aging": "almeno 3 anni, 1 in legno",
+  "greek": "«ellenico»?",
+  "end1": "Un rosso del Sud",
+  "end2": "che sa aspettare"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Il Taurasi lo chiamano il Barolo del Sud. Il segreto è la sua uva: l’Aglianico.",
+   "t": 0.35,
+   "d": 5.308
+  },
+  {
+   "i": 1,
+   "scene": "where",
+   "text": "In Campania, vicino ad Avellino, nasce il Taurasi: DOCG dal 1993.",
+   "t": 6.078,
+   "d": 6.175
+  },
+  {
+   "i": 2,
+   "scene": "vulture",
+   "text": "In Basilicata cresce sul Vulture, un vulcano spento.",
+   "t": 12.673,
+   "d": 3.559
+  },
+  {
+   "i": 3,
+   "scene": "late",
+   "text": "È tra le ultime uve a essere vendemmiate in Italia: a volte si arriva a novembre.",
+   "t": 16.652,
+   "d": 4.666
+  },
+  {
+   "i": 4,
+   "scene": "struct",
+   "text": "Dà vini con tannini potenti e tanta acidità.",
+   "t": 21.738,
+   "d": 2.77
+  },
+  {
+   "i": 5,
+   "scene": "aroma",
+   "text": "Profuma di ciliegia nera e prugna, e con gli anni di cuoio e tabacco.",
+   "t": 24.928,
+   "d": 4.037
+  },
+  {
+   "i": 6,
+   "scene": "aging",
+   "text": "Il Taurasi deve invecchiare almeno tre anni, di cui uno in legno.",
+   "t": 29.384,
+   "d": 4.118
+  },
+  {
+   "i": 7,
+   "scene": "name",
+   "text": "Il nome, secondo alcuni, verrebbe da «ellenico», greco: ma è solo un’ipotesi.",
+   "t": 33.923,
+   "d": 5.8
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Un rosso del Sud, che sa aspettare.",
+   "t": 40.143,
+   "d": 2.492
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 43.335,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 45.136,
+   "d": 5.154
+  }
+ ],
+ "dur": 53.49,
+ "voiceEnd": 50.29
+}

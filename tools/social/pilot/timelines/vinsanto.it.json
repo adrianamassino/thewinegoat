@@ -1,0 +1,111 @@
+{
+ "id": "vinsanto",
+ "lang": "it",
+ "topic": "vinsanto",
+ "labels": {
+  "a1": "Vin Santo:",
+  "a2": "un vino che si aspetta",
+  "dry": "uva appassita per mesi",
+  "grapes": "Trebbiano · Malvasia",
+  "mats": "graticci",
+  "barrels": "piccole botti, mai colmate",
+  "madre": "la madre",
+  "years": "almeno 3 anni",
+  "mass": "il vino della Messa",
+  "y1439": "1439 · Firenze",
+  "xantos": "Xantos?",
+  "cantucci": "cantucci",
+  "occhio": "Occhio di Pernice · Sangiovese",
+  "end1": "Un vino",
+  "end2": "che si aspetta per anni"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Il Vin Santo si fa con l’uva lasciata ad appassire per mesi.",
+   "t": 0.35,
+   "d": 3.206
+  },
+  {
+   "i": 1,
+   "scene": "grapes",
+   "text": "In Toscana si usano soprattutto Trebbiano e Malvasia.",
+   "t": 3.976,
+   "d": 3.176
+  },
+  {
+   "i": 2,
+   "scene": "dry",
+   "text": "I grappoli si stendono su graticci o si appendono, in stanze ben ventilate.",
+   "t": 7.572,
+   "d": 4.503
+  },
+  {
+   "i": 3,
+   "scene": "barrels",
+   "text": "Il mosto, dolcissimo, fermenta in piccole botti di legno, che non vengono colmate.",
+   "t": 12.495,
+   "d": 5.34
+  },
+  {
+   "i": 4,
+   "scene": "madre",
+   "text": "Spesso con la madre: un fondo di Vin Santo delle annate precedenti.",
+   "t": 18.256,
+   "d": 4.021
+  },
+  {
+   "i": 5,
+   "scene": "years",
+   "text": "E ci resta per anni: almeno tre, spesso molti di più.",
+   "t": 22.696,
+   "d": 3.563
+  },
+  {
+   "i": 6,
+   "scene": "mass",
+   "text": "E il nome? La spiegazione più probabile è che si usasse per la Messa.",
+   "t": 26.679,
+   "d": 4.146
+  },
+  {
+   "i": 7,
+   "scene": "legend",
+   "text": "Ma c’è anche una leggenda: nel 1439, a Firenze, un prelato greco l’avrebbe paragonato al vino di Xantos.",
+   "t": 31.246,
+   "d": 7.926
+  },
+  {
+   "i": 8,
+   "scene": "cantucci",
+   "text": "E in Toscana si accompagna con i cantucci.",
+   "t": 39.592,
+   "d": 2.415
+  },
+  {
+   "i": 9,
+   "scene": "pay",
+   "text": "Un vino che si aspetta per anni.",
+   "t": 42.427,
+   "d": 1.798
+  },
+  {
+   "i": 10,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 44.926,
+   "d": 0.902
+  },
+  {
+   "i": 11,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 46.727,
+   "d": 5.154
+  }
+ ],
+ "dur": 55.08,
+ "voiceEnd": 51.88
+}

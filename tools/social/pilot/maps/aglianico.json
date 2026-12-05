@@ -1,0 +1,6 @@
+{"var": "AGLIANICOMAP", "boxes": {
+ "it": {"lon": [12.6, 17.4], "lat": [39.2, 42.3], "w": 1000, "tol": 0.004,
+        "countries": ["ITA"],
+        "regions": {"ITA": ["Campania", "Basilicata", "Apulia", "Calabria", "Lazio", "Molise"]},
+        "pts": {"taurasi": [14.959, 41.010], "avellino": [14.79, 40.915], "vulture": [15.633, 40.948], "napoli": [14.25, 40.85], "c": [15.1, 40.8]}}
+}}

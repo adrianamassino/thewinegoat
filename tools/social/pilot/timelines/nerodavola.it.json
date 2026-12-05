@@ -1,0 +1,100 @@
+{
+ "id": "nerodavola",
+ "lang": "it",
+ "topic": "nerodavola",
+ "labels": {
+  "a1": "Nero d’Avola:",
+  "a2": "il nero di Avola",
+  "avola": "Avola · Siracusa",
+  "y1696": "1696",
+  "calavrisi": "Calavrisi",
+  "calabrese": "Calabrese",
+  "notcal": "la Calabria non c’entra",
+  "island": "quasi tutta la Sicilia",
+  "full": "pieno e morbido",
+  "cherry": "ciliegia nera",
+  "plum": "prugna",
+  "spice": "spezie",
+  "sun": "sole e caldo",
+  "cerasuolo": "Cerasuolo di Vittoria",
+  "only": "l’unica DOCG della Sicilia",
+  "frappato": "Frappato",
+  "end1": "Il nero di Avola",
+  "end2": "ormai è di tutta la Sicilia"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Il nome dice da dove viene: Nero d’Avola, il nero di Avola.",
+   "t": 0.35,
+   "d": 3.99
+  },
+  {
+   "i": 1,
+   "scene": "where",
+   "text": "Avola è una cittadina vicino a Siracusa, nel sud-est della Sicilia.",
+   "t": 4.76,
+   "d": 4.118
+  },
+  {
+   "i": 2,
+   "scene": "y1696",
+   "text": "Se ne parla già nel 1696, con il nome di Calavrisi.",
+   "t": 9.298,
+   "d": 4.401
+  },
+  {
+   "i": 3,
+   "scene": "calabrese",
+   "text": "Per questo lo chiamano anche Calabrese, ma la Calabria non c’entra: in dialetto voleva dire uva di Avola.",
+   "t": 14.119,
+   "d": 5.783
+  },
+  {
+   "i": 4,
+   "scene": "island",
+   "text": "Oggi si coltiva in quasi tutta la Sicilia, e ama il sole e il caldo.",
+   "t": 20.322,
+   "d": 4.126
+  },
+  {
+   "i": 5,
+   "scene": "style",
+   "text": "Dà rossi pieni e morbidi, di ciliegia nera, prugna e un tocco di spezie.",
+   "t": 24.868,
+   "d": 4.757
+  },
+  {
+   "i": 6,
+   "scene": "cerasuolo",
+   "text": "E insieme al Frappato fa il Cerasuolo di Vittoria, l’unica DOCG della Sicilia.",
+   "t": 30.045,
+   "d": 4.922
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Il nero di Avola, ormai, è di tutta la Sicilia.",
+   "t": 35.387,
+   "d": 3.529
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 39.616,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 41.417,
+   "d": 5.154
+  }
+ ],
+ "dur": 49.77,
+ "voiceEnd": 46.57
+}
