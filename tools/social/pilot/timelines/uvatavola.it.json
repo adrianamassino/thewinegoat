@@ -1,0 +1,102 @@
+{
+ "id": "uvatavola",
+ "lang": "it",
+ "topic": "uvatavola",
+ "labels": {
+  "a1": "Uva da tavola",
+  "a2": "o uva da vino?",
+  "same": "stessa specie, varietà diverse",
+  "table": "uva da tavola",
+  "wine": "uva da vino",
+  "big": "acini grandi · buccia sottile · niente semi",
+  "small": "acini piccoli · buccia spessa · semi",
+  "skin": "colore · aromi · tannini",
+  "sweet": "più dolce",
+  "acid": "più acida",
+  "poor": "vino povero",
+  "end1": "Piccola, spessa e piena di semi:",
+  "end2": "l’uva perfetta per il vino"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Perché il vino non si fa con l’uva da tavola?",
+   "t": 0.35,
+   "d": 2.359
+  },
+  {
+   "i": 1,
+   "scene": "same",
+   "text": "Sono quasi sempre della stessa specie, la Vitis vinifera, ma sono varietà diverse.",
+   "t": 3.129,
+   "d": 4.895
+  },
+  {
+   "i": 2,
+   "scene": "table",
+   "text": "L’uva da tavola ha acini grandi, buccia sottile e spesso niente semi.",
+   "t": 8.444,
+   "d": 4.218
+  },
+  {
+   "i": 3,
+   "scene": "wine",
+   "text": "L’uva da vino ha acini piccoli, buccia spessa e semi.",
+   "t": 13.081,
+   "d": 3.423
+  },
+  {
+   "i": 4,
+   "scene": "skin",
+   "text": "Ed è nella buccia che ci sono colore, aromi e tannini.",
+   "t": 16.924,
+   "d": 3.486
+  },
+  {
+   "i": 5,
+   "scene": "sugar",
+   "text": "In più, alla vendemmia, l’uva da vino è più dolce e più acida.",
+   "t": 20.831,
+   "d": 4.067
+  },
+  {
+   "i": 6,
+   "scene": "result",
+   "text": "Con l’uva da tavola si otterrebbe un vino povero di colore, di profumi e di alcol.",
+   "t": 25.318,
+   "d": 4.688
+  },
+  {
+   "i": 7,
+   "scene": "eat",
+   "text": "E l’uva da vino si può mangiare? Sì: è buonissima, ma piena di semi.",
+   "t": 30.426,
+   "d": 5.003
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Piccola, spessa e piena di semi: l’uva perfetta per il vino.",
+   "t": 35.85,
+   "d": 3.846
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 40.396,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 42.197,
+   "d": 5.154
+  }
+ ],
+ "dur": 50.55,
+ "voiceEnd": 47.35
+}
