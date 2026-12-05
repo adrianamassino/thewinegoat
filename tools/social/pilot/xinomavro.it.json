@@ -1,0 +1,93 @@
+{
+ "topic": "xinomavro",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "xinomavro",
+ "labels": {
+  "a1": "«Acido e nero»",
+  "a2": "un grande rosso greco",
+  "xino": "xino = acido",
+  "mavro": "mavro = nero",
+  "xin": "Xinomavro",
+  "greece": "Grecia",
+  "mac": "Macedonia",
+  "naoussa": "Naoussa",
+  "nebb": "il Nebbiolo greco",
+  "color": "colore",
+  "tannin": "tannini",
+  "acid": "acidità",
+  "cherry": "ciliegia",
+  "tomato": "pomodoro secco",
+  "olive": "olive",
+  "spice": "spezie",
+  "young": "giovane: austero",
+  "old": "con gli anni: elegante",
+  "y1971": "1971",
+  "pdo": "denominazione d’origine",
+  "amyndeo": "Amyndeo",
+  "rose": "rosato",
+  "sparkling": "spumante",
+  "end1": "Acido, nero, sorprendente",
+  "end2": "il Nebbiolo di Grecia",
+  "comment": "Mandalo a quell’amico"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Il suo nome vuol dire «acido e nero»."
+  },
+  {
+   "scene": "hook",
+   "text": "Ed è uno dei grandi rossi della Grecia."
+  },
+  {
+   "scene": "who",
+   "text": "È lo Xinomavro: «xino» significa acido, «mavro» nero.",
+   "say": "È lo <lang xml:lang=\"el-GR\">Ξινόμαυρο</lang>: <lang xml:lang=\"el-GR\">ξινό</lang> significa acido, <lang xml:lang=\"el-GR\">μαύρο</lang> nero."
+  },
+  {
+   "scene": "where",
+   "text": "Cresce nel nord della Grecia, in Macedonia, soprattutto a Naoussa.",
+   "say": "Cresce nel nord della Grecia, in Macedonia, soprattutto a <lang xml:lang=\"el-GR\">Νάουσα</lang>."
+  },
+  {
+   "scene": "nebb",
+   "text": "Lo chiamano il Nebbiolo greco: colore non troppo carico, ma tannini e acidità altissimi."
+  },
+  {
+   "scene": "aromas",
+   "text": "Profuma di ciliegia, pomodoro secco, olive e spezie."
+  },
+  {
+   "scene": "age",
+   "text": "Da giovane è austero, ma con gli anni diventa morbido ed elegante."
+  },
+  {
+   "scene": "pdo",
+   "text": "Naoussa è una denominazione d’origine dal 1971, solo per lo Xinomavro.",
+   "say": "<lang xml:lang=\"el-GR\">Νάουσα</lang> è una denominazione d’origine dal 1971, solo per lo <lang xml:lang=\"el-GR\">Ξινόμαυρο</lang>."
+  },
+  {
+   "scene": "cool",
+   "text": "Nelle zone più fresche, come Amyndeo, diventa anche rosato e spumante.",
+   "say": "Nelle zone più fresche, come <lang xml:lang=\"el-GR\">Αμύνταιο</lang>, diventa anche rosato e spumante."
+  },
+  {
+   "scene": "pay",
+   "text": "Acido, nero e sorprendente: il Nebbiolo di Grecia."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "ask",
+   "text": "Mandalo all’amico che ama il Nebbiolo."
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "topic": "assyrtiko",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "assyrtiko",
+ "labels": {
+  "a1": "Viti a forma",
+  "a2": "di cesto?",
+  "wind": "vento",
+  "santorini": "Santorini",
+  "greece": "Grecia",
+  "assyrtiko": "Assyrtiko",
+  "basket": "il cesto: kouloura",
+  "grapes": "grappoli al riparo",
+  "meltemi": "vento forte",
+  "sun": "sole",
+  "ash": "cenere e pomice",
+  "volcano": "vulcano",
+  "phyl": "niente fillossera",
+  "roots": "radici proprie",
+  "rain": "pochissima pioggia",
+  "dew": "umidità dal mare",
+  "acid": "acidità",
+  "salty": "sapido",
+  "vinsanto": "Vinsanto",
+  "sweet": "dolce e ambrato",
+  "end1": "Nato dal vulcano",
+  "end2": "cresciuto nel vento",
+  "comment": "Mandalo a quell’amico"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Ci sono viti che crescono a forma di cesto."
+  },
+  {
+   "scene": "hook",
+   "text": "Non è arte: è il modo per sopravvivere al vento."
+  },
+  {
+   "scene": "who",
+   "text": "Siamo a Santorini, in Grecia, e l’uva è l’Assyrtiko.",
+   "say": "Siamo a Santorini, in Grecia, e l’uva è l’<lang xml:lang=\"el-GR\">Ασύρτικο</lang>."
+  },
+  {
+   "scene": "basket",
+   "text": "I tralci vengono intrecciati in cerchio, a terra, e i grappoli crescono dentro, al riparo."
+  },
+  {
+   "scene": "wind",
+   "text": "Così si difendono dal vento forte e dal sole dell’Egeo."
+  },
+  {
+   "scene": "volcano",
+   "text": "Il suolo è di cenere e pietra pomice, lasciate da un’antica eruzione."
+  },
+  {
+   "scene": "phyl",
+   "text": "E qui la fillossera non è mai arrivata: le viti crescono ancora sulle loro radici."
+  },
+  {
+   "scene": "water",
+   "text": "Piove pochissimo: di notte le viti bevono l’umidità che arriva dal mare."
+  },
+  {
+   "scene": "taste",
+   "text": "E nonostante il caldo, il vino resta fresco, acido e sapido, quasi salato."
+  },
+  {
+   "scene": "vinsanto",
+   "text": "Con le uve appassite al sole nasce anche il Vinsanto, dolce e ambrato."
+  },
+  {
+   "scene": "pay",
+   "text": "Un vino nato dal vulcano e cresciuto nel vento."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "ask",
+   "text": "Mandalo all’amico che sogna la Grecia."
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

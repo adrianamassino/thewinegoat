@@ -1,0 +1,88 @@
+{
+ "topic": "torrontes",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "torrontes",
+ "labels": {
+  "a1": "Profuma di dolce",
+  "a2": "ma è secco",
+  "tor": "Torrontés",
+  "arg": "Argentina",
+  "mosc": "Moscato d’Alessandria",
+  "criolla": "uva rossa dalla Spagna",
+  "rose": "rosa",
+  "jasmine": "gelsomino",
+  "peach": "pesca",
+  "dry": "secco",
+  "salta": "Salta",
+  "cafayate": "Cafayate",
+  "m3000": "3000 m",
+  "high": "tra i più alti del mondo",
+  "sun": "sole forte",
+  "cold": "notti fredde",
+  "spicy": "cucina speziata",
+  "emp": "empanadas",
+  "end1": "Profuma di dolce, ma è secco",
+  "end2": "inganna il naso",
+  "comment": "Mandalo a quell’amico"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Profuma come un vino dolce, ma in bocca è secco."
+  },
+  {
+   "scene": "hook",
+   "text": "È il Torrontés, l’uva bianca dell’Argentina.",
+   "say": "È il <lang xml:lang=\"es-ES\">Torrontés</lang>, l’uva bianca dell’Argentina."
+  },
+  {
+   "scene": "born",
+   "text": "È nato in Sud America, da un incrocio naturale tra il Moscato d’Alessandria e un’uva rossa portata dagli spagnoli."
+  },
+  {
+   "scene": "aroma",
+   "text": "Dal Moscato ha preso il profumo: rosa, gelsomino e pesca."
+  },
+  {
+   "scene": "dry",
+   "text": "Ma di solito è vinificato secco, e al primo sorso sorprende."
+  },
+  {
+   "scene": "salta",
+   "text": "Il più famoso nasce a Salta, nel nord, tra le valli di Cafayate.",
+   "say": "Il più famoso nasce a Salta, nel nord, tra le valli di <lang xml:lang=\"es-ES\">Cafayate</lang>."
+  },
+  {
+   "scene": "alt",
+   "text": "Qui i vigneti arrivano fino a tremila metri: tra i più alti del mondo."
+  },
+  {
+   "scene": "sun",
+   "text": "Sole fortissimo e notti fredde danno vini profumati e freschi."
+  },
+  {
+   "scene": "food",
+   "text": "Provalo con la cucina speziata, o con le empanadas.",
+   "say": "Provalo con la cucina speziata, o con le <lang xml:lang=\"es-ES\">empanadas</lang>."
+  },
+  {
+   "scene": "pay",
+   "text": "Profuma di dolce, ma è secco: il Torrontés inganna il naso.",
+   "say": "Profuma di dolce, ma è secco: il <lang xml:lang=\"es-ES\">Torrontés</lang> inganna il naso."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "ask",
+   "text": "Mandalo all’amico che ama l’Argentina."
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

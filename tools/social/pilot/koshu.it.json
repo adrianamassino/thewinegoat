@@ -1,0 +1,95 @@
+{
+ "topic": "koshu",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "koshu",
+ "labels": {
+  "a1": "Un’uva",
+  "a2": "con il cappello?",
+  "umb": "un ombrellino per grappolo",
+  "koshu": "Koshu",
+  "japan": "Giappone",
+  "fuji": "monte Fuji",
+  "rain": "tanta pioggia",
+  "mould": "niente muffe",
+  "pergola": "pergolato",
+  "air": "aria",
+  "silk": "Via della Seta",
+  "y1000": "1000+ anni",
+  "eu": "vite europea",
+  "wild": "vite selvatica asiatica",
+  "pink": "acini rosa-violacei",
+  "white": "vino bianco",
+  "yuzu": "yuzu",
+  "peach": "pesca bianca",
+  "sushi": "sushi",
+  "y2010": "2010",
+  "first": "prima uva giapponese",
+  "end1": "Un’uva antica",
+  "end2": "protetta come un tesoro",
+  "comment": "Mandalo a quell’amico"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In Giappone c’è un’uva che porta il cappello."
+  },
+  {
+   "scene": "hook",
+   "text": "Ogni grappolo ha il suo ombrellino di carta."
+  },
+  {
+   "scene": "who",
+   "text": "È il Koshu, l’uva simbolo del Giappone, coltivata ai piedi del monte Fuji."
+  },
+  {
+   "scene": "rain",
+   "text": "Lì piove molto: i cappellini proteggono gli acini dall’acqua e dalle muffe."
+  },
+  {
+   "scene": "pergola",
+   "text": "E le viti crescono alte, su pergolati, perché l’aria circoli sotto i grappoli."
+  },
+  {
+   "scene": "silk",
+   "text": "Si pensa che sia arrivato più di mille anni fa, lungo la Via della Seta."
+  },
+  {
+   "scene": "dna",
+   "text": "Il DNA dice che è per circa il settanta per cento vite europea, e per il resto vite selvatica asiatica."
+  },
+  {
+   "scene": "skin",
+   "text": "Gli acini sono rosa-violacei, ma il vino è bianco, leggero e delicato."
+  },
+  {
+   "scene": "taste",
+   "text": "Profuma di agrumi come lo yuzu e di pesca bianca."
+  },
+  {
+   "scene": "food",
+   "text": "Ed è perfetto con il sushi."
+  },
+  {
+   "scene": "oiv",
+   "text": "Nel 2010 è stata la prima uva giapponese iscritta nel registro internazionale delle varietà."
+  },
+  {
+   "scene": "pay",
+   "text": "Un’uva antica, protetta come un tesoro."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "ask",
+   "text": "Mandalo all’amico che ama il Giappone."
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

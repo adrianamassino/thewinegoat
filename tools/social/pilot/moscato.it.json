@@ -1,0 +1,96 @@
+{
+ "topic": "moscato",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "moscato",
+ "labels": {
+  "a1": "Perché il vino",
+  "a2": "non sa d’uva?",
+  "but": "tranne il Moscato",
+  "hidden": "profumi nascosti",
+  "ferm": "fermentazione",
+  "terp": "terpeni liberi",
+  "lin": "linalolo",
+  "ger": "geraniolo",
+  "grape": "uva fresca",
+  "orange": "fiori d’arancio",
+  "peach": "pesca",
+  "sage": "salvia",
+  "n200": "200+ varietà",
+  "family": "famiglia Moscato",
+  "asti": "Moscato d’Asti",
+  "sweet": "dolce",
+  "fizz": "appena frizzante",
+  "abv": "5% vol.",
+  "cold": "freddo",
+  "stop": "fermentazione fermata",
+  "sugar": "zucchero",
+  "bubbles": "bollicine",
+  "pant": "Pantelleria",
+  "passito": "passito",
+  "alsace": "Alsazia",
+  "dry": "secco",
+  "end1": "Il vino che sa d’uva",
+  "end2": "un’eccezione da provare",
+  "comment": "Mandalo a quell’amico"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Perché quasi nessun vino profuma d’uva?"
+  },
+  {
+   "scene": "hook",
+   "text": "Tranne uno: il Moscato."
+  },
+  {
+   "scene": "why",
+   "text": "Di solito i profumi dell’uva sono nascosti, e si liberano solo durante la fermentazione."
+  },
+  {
+   "scene": "terp",
+   "text": "Il Moscato invece è pieno di terpeni liberi, come linalolo e geraniolo: profuma già nell’acino."
+  },
+  {
+   "scene": "aromas",
+   "text": "Per questo sa di uva fresca, fiori d’arancio, pesca e salvia."
+  },
+  {
+   "scene": "family",
+   "text": "Ed è una famiglia antichissima: esistono più di duecento varietà di Moscato."
+  },
+  {
+   "scene": "asti",
+   "text": "In Piemonte dà il Moscato d’Asti: dolce, appena frizzante, con circa cinque gradi."
+  },
+  {
+   "scene": "how",
+   "text": "Il segreto? La fermentazione viene fermata a metà con il freddo: restano zucchero e bollicine."
+  },
+  {
+   "scene": "pant",
+   "text": "A Pantelleria, con le uve appassite al sole, diventa un passito ambrato."
+  },
+  {
+   "scene": "dry",
+   "text": "E in Alsazia lo fanno perfino secco."
+  },
+  {
+   "scene": "pay",
+   "text": "Il vino che sa d’uva: un’eccezione tutta da provare."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "ask",
+   "text": "Mandalo all’amico che ama i vini dolci."
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
