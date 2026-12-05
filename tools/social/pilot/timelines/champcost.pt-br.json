@@ -1,0 +1,289 @@
+{
+ "id": "champagne-costa",
+ "lang": "pt-br",
+ "topic": "champcost",
+ "labels": {
+  "q1": "Por que o Champagne",
+  "q2": "é tão caro?",
+  "years": "anos",
+  "prosecco": "Prosecco",
+  "comment": "Manda para aquele amigo",
+  "kgN": "160 kg",
+  "lN": "102 L",
+  "mClassic": "Método tradicional",
+  "mTransfer": "Método transfer",
+  "mCharmat": "Método Charmat · Martinotti",
+  "mAsti": "Método Asti",
+  "mAnc": "Método ancestral",
+  "mGas": "Gaseificação",
+  "eClassic": "Champagne · Franciacorta · Trento · Cava",
+  "eCharmat": "Prosecco",
+  "eAsti": "Asti · Moscato d’Asti",
+  "eAnc": "Pét-nat",
+  "eGas": "espumantes baratos",
+  "cBottle": "na garrafa",
+  "cLees": "meses ou anos com a levedura",
+  "cBread": "aromas de pão e brioche",
+  "cFilter": "depois filtrado no tanque",
+  "cTank": "em tanque pressurizado",
+  "cWeeks": "poucas semanas",
+  "cFresh": "fresco e frutado",
+  "cOne": "uma única fermentação",
+  "cSweet": "doce, pouco álcool",
+  "cCloudy": "muitas vezes turvo",
+  "cCO2": "CO₂ adicionado",
+  "cBig": "bolhas grandes, somem rápido",
+  "tUnique": "um terroir único",
+  "tChalk": "giz",
+  "tChamp": "Champagne",
+  "tEng": "Sul da Inglaterra",
+  "tSame": "o mesmo giz",
+  "howT": "Como nascem as bolhas?",
+  "hYeast": "levedura",
+  "hSugar": "açúcar",
+  "hAlc": "álcool",
+  "hCO2": "gás carbônico",
+  "listT": "Os 6 métodos principais",
+  "cBottle2": "2ª fermentação na garrafa",
+  "tMarl": "margas",
+  "tLime": "calcário",
+  "tFoss": "fósseis marinhos",
+  "tSea": "fundo de mares antigos",
+  "hStill": "vinho tranquilo, sem bolhas",
+  "hGone": "o gás escapa",
+  "hFirst": "1ª fermentação: em tanque ou barrica",
+  "hTrap": "o gás fica preso: bolhas",
+  "cDose": "licor de expedição: vinho e açúcar"
+ },
+ "anchors": {
+  "mosaico": "mosaico",
+  "gesso": "giz",
+  "marne": "margas",
+  "calcare": "calcário",
+  "mari": "mares",
+  "fossili": "fósseis",
+  "passa": "passa",
+  "manica": "Mancha",
+  "riaffiora": "reaparece",
+  "sud": "sul",
+  "spremere": "prensados",
+  "how:lievito": "levedura",
+  "mangia": "come",
+  "how:zucchero": "açúcar",
+  "trasforma": "transforma",
+  "alcol": "álcool",
+  "how:anidride": "gás",
+  "vasca": "tanque",
+  "gas": "gás",
+  "fermo": "tranquilo",
+  "bottle:zucchero": "açúcar",
+  "bottle:lievito": "levedura",
+  "seconda": "segunda",
+  "chiuso": "preso",
+  "ogni": "cada",
+  "quindici": "quinze",
+  "wait:anni": "anos",
+  "cellar:in": "em",
+  "finché": "até",
+  "toglie": "retirado",
+  "aggiunge": "adiciona",
+  "classico": "tradicional",
+  "trasferimento": "transfer",
+  "martinotti": "Charmat",
+  "asti": "Asti",
+  "ancestrale": "ancestral",
+  "gassificazione": "gaseificação",
+  "pane": "pão",
+  "mesi": "meses",
+  "filtra": "filtrado",
+  "autoclave": "pressurizado",
+  "poche": "poucas",
+  "prosecco": "Prosecco",
+  "fermata": "interrompida",
+  "dolce": "doce",
+  "imbottiglia": "engarrafado",
+  "ancestral:lievito": "levedura",
+  "gas:anidride": "gás",
+  "bibita": "refrigerante",
+  "pay:anni": "anos"
+ },
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Por que o Champagne é tão caro?",
+   "t": 0.35,
+   "d": 1.665
+  },
+  {
+   "i": 1,
+   "scene": "hook",
+   "text": "Você não paga só pelo vinho: você paga pelo tempo.",
+   "t": 2.215,
+   "d": 3.082
+  },
+  {
+   "i": 2,
+   "scene": "terroir",
+   "text": "E por um terroir único: sob os vinhedos há um mosaico de solos, principalmente giz, margas e calcário, nascidos no fundo de mares antigos e ricos em fósseis.",
+   "t": 5.717,
+   "d": 9.585
+  },
+  {
+   "i": 3,
+   "scene": "eng",
+   "text": "O mesmo giz passa por baixo do Canal da Mancha e reaparece no sul da Inglaterra.",
+   "t": 15.722,
+   "d": 4.787
+  },
+  {
+   "i": 4,
+   "scene": "hand",
+   "text": "Em Champagne, a colheita é feita só à mão, cacho por cacho.",
+   "t": 20.929,
+   "d": 3.671
+  },
+  {
+   "i": 5,
+   "scene": "juice",
+   "text": "E de 160 quilos de uva podem ser prensados no máximo 102 litros de mosto.",
+   "t": 25.02,
+   "d": 5.111
+  },
+  {
+   "i": 6,
+   "scene": "how",
+   "text": "Mas como nascem as bolhas? A levedura come o açúcar e o transforma em álcool e gás carbônico.",
+   "t": 30.551,
+   "d": 6.005
+  },
+  {
+   "i": 7,
+   "scene": "how",
+   "text": "Na primeira fermentação, em tanque ou barrica, o gás escapa: nasce um vinho tranquilo, sem bolhas.",
+   "t": 36.756,
+   "d": 6.609
+  },
+  {
+   "i": 8,
+   "scene": "bottle",
+   "text": "Depois se adicionam açúcar e levedura, e a segunda fermentação acontece dentro de cada garrafa: o gás fica preso e vira bolhas.",
+   "t": 43.785,
+   "d": 8.048
+  },
+  {
+   "i": 9,
+   "scene": "wait",
+   "text": "Na adega, o vinho descansa pelo menos quinze meses.",
+   "t": 52.253,
+   "d": 3.511
+  },
+  {
+   "i": 10,
+   "scene": "wait",
+   "text": "Um safrado, feito com uvas de uma única safra, pelo menos três anos.",
+   "t": 55.963,
+   "d": 4.698
+  },
+  {
+   "i": 11,
+   "scene": "cellar",
+   "text": "Milhões de garrafas esperam em quilômetros de galerias escavadas no giz.",
+   "t": 61.081,
+   "d": 4.501
+  },
+  {
+   "i": 12,
+   "scene": "riddle",
+   "text": "Cada garrafa é girada e inclinada, até que o depósito de leveduras desça para o gargalo.",
+   "t": 66.002,
+   "d": 5.416
+  },
+  {
+   "i": 13,
+   "scene": "disg",
+   "text": "Depois o gargalo é congelado, o depósito é retirado e se adiciona o licor de expedição: um pouco de vinho com açúcar.",
+   "t": 71.838,
+   "d": 7.054
+  },
+  {
+   "i": 14,
+   "scene": "list",
+   "text": "Mas esse é só um dos jeitos de fazer bolhas. Os métodos principais são seis: tradicional, transfer, Charmat, Asti, ancestral e gaseificação.",
+   "t": 79.313,
+   "d": 10.049
+  },
+  {
+   "i": 15,
+   "scene": "classic",
+   "text": "Um: o método tradicional, o que você acabou de ver. A levedura fica no vinho por meses ou anos, se decompõe e dá aromas de pão e brioche. Assim nascem o Champagne, o Franciacorta, o Trento e o Cava.",
+   "t": 89.782,
+   "d": 13.311
+  },
+  {
+   "i": 16,
+   "scene": "transfer",
+   "text": "Dois: o método transfer. A segunda fermentação é na garrafa, depois o vinho passa para um tanque pressurizado e é filtrado todo de uma vez.",
+   "t": 103.513,
+   "d": 8.742
+  },
+  {
+   "i": 17,
+   "scene": "charmat",
+   "text": "Três: o método Charmat, ou Martinotti. A segunda fermentação acontece em tanque pressurizado, em poucas semanas: o vinho fica fresco e frutado, como a maior parte do Prosecco.",
+   "t": 112.674,
+   "d": 11.472
+  },
+  {
+   "i": 18,
+   "scene": "asti",
+   "text": "Quatro: o método Asti. Uma única fermentação em tanque, interrompida cedo com o frio: sobra açúcar, então o vinho é doce e com pouco álcool.",
+   "t": 124.566,
+   "d": 9.345
+  },
+  {
+   "i": 19,
+   "scene": "ancestral",
+   "text": "Cinco: o método ancestral. O vinho é engarrafado antes de a fermentação terminar: muitas vezes fica turvo, porque a levedura continua dentro.",
+   "t": 134.332,
+   "d": 9.665
+  },
+  {
+   "i": 20,
+   "scene": "gas",
+   "text": "Seis: a gaseificação. Nenhuma segunda fermentação: adiciona-se gás carbônico, como num refrigerante. É barato, mas as bolhas são grandes e somem rápido.",
+   "t": 144.417,
+   "d": 11.265
+  },
+  {
+   "i": 21,
+   "scene": "pay",
+   "text": "É isso que você paga numa taça de Champagne: um terroir único e anos de espera.",
+   "t": 156.102,
+   "d": 4.614
+  },
+  {
+   "i": 22,
+   "scene": "ask",
+   "text": "Você sabia?",
+   "t": 161.416,
+   "d": 0.999
+  },
+  {
+   "i": 23,
+   "scene": "ask",
+   "text": "Manda para aquele amigo que diz que Champagne é só marketing.",
+   "t": 162.615,
+   "d": 3.134
+  },
+  {
+   "i": 24,
+   "scene": "end",
+   "text": "No The Wine Goat você treina para a prova do WSET, ou descobre o vinho brincando.",
+   "t": 166.649,
+   "d": 5.384
+  }
+ ],
+ "dur": 175.23,
+ "voiceEnd": 172.03
+}

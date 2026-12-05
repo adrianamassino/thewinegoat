@@ -1,0 +1,77 @@
+{
+ "name": "champcost-el",
+ "dur": 161.91,
+ "proxies": [
+  0.44,
+  1.77,
+  3.23,
+  4.87,
+  6.57,
+  8.12,
+  24.71,
+  26.21,
+  27.4,
+  28.77,
+  143.92,
+  145.77,
+  147.88
+ ],
+ "shots": [
+  {
+   "at": 0.0,
+   "end": 2.61,
+   "src": "mixkit",
+   "id": 51571,
+   "q": "1080",
+   "in": 3.0,
+   "note": "pour into a crystal glass (vertical)"
+  },
+  {
+   "at": 2.41,
+   "end": 5.8,
+   "src": "pixabay",
+   "id": 360174,
+   "in": 1.0,
+   "fade": 0.3,
+   "note": "champagne tower (vertical)"
+  },
+  {
+   "at": 5.36,
+   "end": 8.54,
+   "src": "pixabay",
+   "id": 276356,
+   "in": 0.3,
+   "fade": 0.3,
+   "note": "vineyard hills at sunset (vertical)"
+  },
+  {
+   "at": 24.25,
+   "end": 27.0,
+   "src": "pixabay",
+   "id": 179344,
+   "in": 2.0,
+   "fx": 0.32,
+   "fy": 0.5,
+   "note": "white grapes on the vine (4K, vertical crop)"
+  },
+  {
+   "at": 26.7,
+   "end": 29.2,
+   "src": "mixkit",
+   "id": 52415,
+   "q": "1080",
+   "in": 4.5,
+   "fade": 0.3,
+   "note": "sparkling wine poured into a glass, dark (vertical)"
+  },
+  {
+   "at": 143.29,
+   "end": 148.44,
+   "src": "pixabay",
+   "id": 337476,
+   "in": 0.0,
+   "note": "flute on beige (4K vertical), slowed a little to cover the longer ending",
+   "speed": 0.951
+  }
+ ]
+}

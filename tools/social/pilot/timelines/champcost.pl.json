@@ -1,0 +1,289 @@
+{
+ "id": "champagne-costa",
+ "lang": "pl",
+ "topic": "champcost",
+ "labels": {
+  "q1": "Dlaczego szampan",
+  "q2": "jest taki drogi?",
+  "years": "lata",
+  "prosecco": "Prosecco",
+  "comment": "Wyślij to temu znajomemu",
+  "kgN": "160 kg",
+  "lN": "102 l",
+  "mClassic": "Metoda tradycyjna",
+  "mTransfer": "Metoda transferowa",
+  "mCharmat": "Metoda Charmata · Martinottiego",
+  "mAsti": "Metoda Asti",
+  "mAnc": "Metoda ancestralna",
+  "mGas": "Gazowanie",
+  "eClassic": "Szampan · Franciacorta · Trento · Cava",
+  "eCharmat": "Prosecco",
+  "eAsti": "Asti · Moscato d’Asti",
+  "eAnc": "Pét-nat",
+  "eGas": "tanie wina musujące",
+  "cBottle": "w butelce",
+  "cLees": "miesiące lub lata na drożdżach",
+  "cBread": "aromaty chleba i brioszki",
+  "cFilter": "potem filtrowane w zbiorniku",
+  "cTank": "w zbiorniku ciśnieniowym",
+  "cWeeks": "kilka tygodni",
+  "cFresh": "świeże i owocowe",
+  "cOne": "jedna fermentacja",
+  "cSweet": "słodkie, mało alkoholu",
+  "cCloudy": "często mętne",
+  "cCO2": "dodany CO₂",
+  "cBig": "duże bąbelki, szybko znikają",
+  "tUnique": "wyjątkowy teren",
+  "tChalk": "kreda",
+  "tChamp": "Szampania",
+  "tEng": "Południe Anglii",
+  "tSame": "ta sama kreda",
+  "howT": "Skąd biorą się bąbelki?",
+  "hYeast": "drożdże",
+  "hSugar": "cukier",
+  "hAlc": "alkohol",
+  "hCO2": "dwutlenek węgla",
+  "listT": "6 głównych metod",
+  "cBottle2": "2. fermentacja w butelce",
+  "tMarl": "margle",
+  "tLime": "wapień",
+  "tFoss": "skamieniałości morskie",
+  "tSea": "dno dawnych mórz",
+  "hStill": "wino spokojne, bez bąbelków",
+  "hGone": "gaz ucieka",
+  "hFirst": "1. fermentacja: w kadzi lub beczce",
+  "hTrap": "gaz zamknięty: bąbelki",
+  "cDose": "dosage: wino i cukier"
+ },
+ "anchors": {
+  "mosaico": "mozaika",
+  "gesso": "kreda",
+  "marne": "margle",
+  "calcare": "wapień",
+  "mari": "mórz",
+  "fossili": "skamieniałości",
+  "passa": "biegnie",
+  "manica": "Manche",
+  "riaffiora": "wychodzi",
+  "sud": "południu",
+  "spremere": "wycisnąć",
+  "how:lievito": "Drożdże",
+  "mangia": "zjadają",
+  "how:zucchero": "cukier",
+  "trasforma": "zamieniają",
+  "alcol": "alkohol",
+  "how:anidride": "dwutlenek",
+  "vasca": "kadzi",
+  "gas": "gaz",
+  "fermo": "spokojne",
+  "bottle:zucchero": "cukier",
+  "bottle:lievito": "drożdże",
+  "seconda": "druga",
+  "chiuso": "zamknięty",
+  "ogni": "każdej",
+  "quindici": "piętnaście",
+  "wait:anni": "lata",
+  "cellar:in": "w",
+  "finché": "aż",
+  "toglie": "usuwa",
+  "aggiunge": "dodaje",
+  "classico": "tradycyjna",
+  "trasferimento": "transferowa",
+  "martinotti": "Charmata",
+  "asti": "Asti",
+  "ancestrale": "ancestralna",
+  "gassificazione": "gazowanie",
+  "pane": "chleba",
+  "mesi": "miesiące",
+  "filtra": "filtruje",
+  "autoclave": "zbiorniku",
+  "poche": "kilka",
+  "prosecco": "prosecco",
+  "fermata": "zatrzymana",
+  "dolce": "słodkie",
+  "imbottiglia": "butelkuje",
+  "ancestral:lievito": "drożdże",
+  "gas:anidride": "dwutlenek",
+  "bibita": "napoju",
+  "pay:anni": "lata"
+ },
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Dlaczego szampan jest taki drogi?",
+   "t": 0.35,
+   "d": 2.058
+  },
+  {
+   "i": 1,
+   "scene": "hook",
+   "text": "Nie płacisz tylko za wino: płacisz za czas.",
+   "t": 2.608,
+   "d": 2.812
+  },
+  {
+   "i": 2,
+   "scene": "terroir",
+   "text": "I za wyjątkowy teren: pod winnicami kryje się mozaika gleb, przede wszystkim kreda, margle i wapień, powstałe na dnie dawnych mórz i bogate w skamieniałości.",
+   "t": 5.84,
+   "d": 9.663
+  },
+  {
+   "i": 3,
+   "scene": "eng",
+   "text": "Ta sama kreda biegnie pod kanałem La Manche i wychodzi na powierzchnię na południu Anglii.",
+   "t": 15.923,
+   "d": 4.728
+  },
+  {
+   "i": 4,
+   "scene": "hand",
+   "text": "W Szampanii winobranie odbywa się wyłącznie ręcznie, grono po gronie.",
+   "t": 21.072,
+   "d": 3.452
+  },
+  {
+   "i": 5,
+   "scene": "juice",
+   "text": "A ze 160 kilogramów winogron można wycisnąć najwyżej 102 litry moszczu.",
+   "t": 24.944,
+   "d": 5.149
+  },
+  {
+   "i": 6,
+   "scene": "how",
+   "text": "Ale skąd biorą się bąbelki? Drożdże zjadają cukier i zamieniają go w alkohol i dwutlenek węgla.",
+   "t": 30.512,
+   "d": 6.628
+  },
+  {
+   "i": 7,
+   "scene": "how",
+   "text": "Podczas pierwszej fermentacji, w kadzi albo w beczce, gaz ucieka: powstaje wino spokojne, bez bąbelków.",
+   "t": 37.341,
+   "d": 6.432
+  },
+  {
+   "i": 8,
+   "scene": "bottle",
+   "text": "Potem dodaje się cukier i drożdże, a druga fermentacja zachodzi w każdej butelce: gaz zostaje zamknięty i zamienia się w bąbelki.",
+   "t": 44.193,
+   "d": 7.797
+  },
+  {
+   "i": 9,
+   "scene": "wait",
+   "text": "W piwnicy wino leżakuje co najmniej piętnaście miesięcy.",
+   "t": 52.41,
+   "d": 3.433
+  },
+  {
+   "i": 10,
+   "scene": "wait",
+   "text": "Rocznikowe, z winogron jednego rocznika, co najmniej trzy lata.",
+   "t": 56.043,
+   "d": 3.891
+  },
+  {
+   "i": 11,
+   "scene": "cellar",
+   "text": "Miliony butelek czekają w kilometrach korytarzy wykutych w kredzie.",
+   "t": 60.354,
+   "d": 3.693
+  },
+  {
+   "i": 12,
+   "scene": "riddle",
+   "text": "Każdą butelkę obraca się i przechyla, aż osad z drożdży zsunie się do szyjki.",
+   "t": 64.467,
+   "d": 4.38
+  },
+  {
+   "i": 13,
+   "scene": "disg",
+   "text": "Potem zamraża się szyjkę, usuwa osad i dodaje dosage: odrobinę wina z cukrem.",
+   "t": 69.266,
+   "d": 4.921
+  },
+  {
+   "i": 14,
+   "scene": "list",
+   "text": "Ale to tylko jeden ze sposobów na bąbelki. Głównych metod jest sześć: tradycyjna, transferowa, Charmata, Asti, ancestralna i gazowanie.",
+   "t": 74.607,
+   "d": 9.623
+  },
+  {
+   "i": 15,
+   "scene": "classic",
+   "text": "Jeden: metoda tradycyjna, ta, którą przed chwilą pokazaliśmy. Drożdże zostają w winie przez miesiące albo lata, rozkładają się i nadają mu aromaty chleba i brioszki. Tak powstają szampan, Franciacorta, Trento i Cava.",
+   "t": 84.65,
+   "d": 14.817
+  },
+  {
+   "i": 16,
+   "scene": "transfer",
+   "text": "Dwa: metoda transferowa. Druga fermentacja zachodzi w butelce, potem wino przelewa się do zbiornika pod ciśnieniem i filtruje wszystko naraz.",
+   "t": 99.888,
+   "d": 9.262
+  },
+  {
+   "i": 17,
+   "scene": "charmat",
+   "text": "Trzy: metoda Charmata, czyli Martinottiego. Druga fermentacja zachodzi w zbiorniku ciśnieniowym w kilka tygodni: wino pozostaje świeże i owocowe, jak większość prosecco.",
+   "t": 109.57,
+   "d": 10.922
+  },
+  {
+   "i": 18,
+   "scene": "asti",
+   "text": "Cztery: metoda Asti. Jedna fermentacja w zbiorniku, wcześnie zatrzymana chłodem: zostaje cukier, więc wino jest słodkie i ma mało alkoholu.",
+   "t": 120.912,
+   "d": 9.44
+  },
+  {
+   "i": 19,
+   "scene": "ancestral",
+   "text": "Pięć: metoda ancestralna. Wino butelkuje się przed końcem fermentacji: często pozostaje mętne, bo drożdże zostają w środku.",
+   "t": 130.772,
+   "d": 8.39
+  },
+  {
+   "i": 20,
+   "scene": "gas",
+   "text": "Sześć: gazowanie. Bez drugiej fermentacji: dodaje się dwutlenek węgla, jak do napoju gazowanego. To tanie, ale bąbelki są duże i szybko znikają.",
+   "t": 139.582,
+   "d": 10.726
+  },
+  {
+   "i": 21,
+   "scene": "pay",
+   "text": "Oto za co płacisz w kieliszku szampana: wyjątkowy teren i lata czekania.",
+   "t": 150.728,
+   "d": 4.652
+  },
+  {
+   "i": 22,
+   "scene": "ask",
+   "text": "Wiedzieliście?",
+   "t": 156.08,
+   "d": 0.974
+  },
+  {
+   "i": 23,
+   "scene": "ask",
+   "text": "Wyślij to znajomemu, który mówi, że szampan to tylko marketing.",
+   "t": 157.255,
+   "d": 3.823
+  },
+  {
+   "i": 24,
+   "scene": "end",
+   "text": "W The Wine Goat przygotujesz się do egzaminu WSET albo poznasz wino przez zabawę.",
+   "t": 161.978,
+   "d": 5.443
+  }
+ ],
+ "dur": 170.62,
+ "voiceEnd": 167.42
+}
