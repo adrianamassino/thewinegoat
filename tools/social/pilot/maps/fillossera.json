@@ -1,0 +1,109 @@
+{
+ "var": "FILLOSSERAMAP",
+ "boxes": {
+  "w": {
+   "lon": [
+    -180,
+    180
+   ],
+   "lat": [
+    -57,
+    84
+   ],
+   "w": 1000,
+   "tol": 0.2,
+   "land": true,
+   "pts": {
+    "ny": [
+     -74.0,
+     40.7
+    ],
+    "fr": [
+     4.775,
+     44.005
+    ],
+    "mid": [
+     -35,
+     42
+    ]
+   }
+  },
+  "eu": {
+   "lon": [
+    -12,
+    32
+   ],
+   "lat": [
+    24,
+    72
+   ],
+   "w": 1000,
+   "tol": 0.02,
+   "countries": [
+    "FRA",
+    "ESP",
+    "PRT",
+    "ITA",
+    "CHE",
+    "BEL",
+    "LUX",
+    "DEU",
+    "AUT",
+    "NLD",
+    "GBR",
+    "IRL",
+    "DNK",
+    "CZE",
+    "POL",
+    "HUN",
+    "SVK",
+    "SVN",
+    "HRV",
+    "BIH",
+    "SRB",
+    "MNE",
+    "ALB",
+    "MKD",
+    "GRC",
+    "BGR",
+    "ROU",
+    "MDA",
+    "UKR",
+    "BLR",
+    "LTU",
+    "LVA",
+    "EST",
+    "SWE",
+    "NOR",
+    "FIN",
+    "TUR",
+    "MAR",
+    "DZA",
+    "TUN",
+    "LBY",
+    "EGY",
+    "LIE",
+    "MCO",
+    "SMR",
+    "AND",
+    "KOS",
+    "RUS",
+    "CYP"
+   ],
+   "pts": {
+    "pujaut": [
+     4.775,
+     44.005
+    ],
+    "fc": [
+     2.4,
+     46.7
+    ],
+    "ec": [
+     10.0,
+     49.0
+    ]
+   }
+  }
+ }
+}

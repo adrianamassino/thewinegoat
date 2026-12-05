@@ -415,3 +415,12 @@ function thermoM(x, y, s, k, level, col = '#d0302a') { if (k <= 0) return; c.sav
   c.shadowColor = 'rgba(40,25,5,.3)'; c.shadowBlur = 16; c.fillStyle = '#fffaf0'; rr(-36, -236, 72, 310, 36); c.fill(); c.beginPath(); c.arc(0, 92, 64, 0, 7); c.fill(); c.shadowColor = 'transparent';
   c.fillStyle = col; c.beginPath(); c.arc(0, 92, 46, 0, 7); c.fill(); const top = 56 - 262 * Math.max(0, Math.min(1, level)); rr(-15, top, 30, 100 - top, 15); c.fill();
   c.strokeStyle = 'rgba(60,40,20,.5)'; c.lineWidth = 4; for (let i = 0; i < 8; i++) { const yy = 36 - i * 32; c.beginPath(); c.moveTo(20, yy); c.lineTo(32, yy); c.stroke(); } c.restore(); }
+/* ---------- Dom Pérignon, phylloxera, dark bottles, roses in vineyards, body (Dec 2026) ---------- */
+Object.assign(ARO, {
+  cabbage(x, y, r) { c.save(); c.translate(x, y + r * .05); const s = r / 90; c.scale(s, s);
+    [[-46, 18, '#9cc06a'], [46, 18, '#9cc06a'], [0, 34, '#86ae56'], [-30, -20, '#b6d488'], [30, -20, '#b6d488'], [0, -6, '#cfe4a6']].forEach(([a, b, col]) => { c.fillStyle = col; c.beginPath(); c.ellipse(a, b, 52, 46, a / 90, 0, 7); c.fill(); });
+    c.strokeStyle = 'rgba(70,110,40,.55)'; c.lineWidth = 4; for (let i = -2; i <= 2; i++) { c.beginPath(); c.moveTo(0, 30); c.quadraticCurveTo(i * 18, -10, i * 34, -40); c.stroke(); } c.restore(); },
+  cardboard(x, y, r) { c.save(); c.translate(x, y + r * .1); const s = r / 90; c.scale(s, s); c.fillStyle = '#c89a5a'; c.beginPath(); c.moveTo(-70, -20); c.lineTo(0, -50); c.lineTo(70, -20); c.lineTo(70, 50); c.lineTo(0, 80); c.lineTo(-70, 50); c.closePath(); c.fill();
+    c.fillStyle = '#b0844a'; c.beginPath(); c.moveTo(0, -50); c.lineTo(70, -20); c.lineTo(70, 50); c.lineTo(0, 80); c.closePath(); c.fill(); c.strokeStyle = '#8a6234'; c.lineWidth = 3; c.beginPath(); c.moveTo(-70, -20); c.lineTo(0, 10); c.lineTo(70, -20); c.moveTo(0, 10); c.lineTo(0, 80); c.stroke();
+    c.fillStyle = 'rgba(90,120,160,.35)'; c.beginPath(); c.ellipse(-30, 30, 22, 14, .4, 0, 7); c.fill(); c.beginPath(); c.ellipse(34, 44, 16, 10, -.3, 0, 7); c.fill(); c.restore(); },
+});
