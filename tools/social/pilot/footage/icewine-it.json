@@ -1,0 +1,30 @@
+{
+ "name": "icewine-it",
+ "dur": 79.28,
+ "shots": [
+  {
+   "src": "pixabay",
+   "id": 150344,
+   "fx": 0.42,
+   "fy": 0.5,
+   "in": 9.0,
+   "note": "a soap bubble freezing into ice crystals at sunset (4K)",
+   "at": 0,
+   "end": 7.33
+  },
+  {
+   "src": "pixabay",
+   "id": 336603,
+   "fx": 0.5,
+   "fy": 0.5,
+   "in": 2.0,
+   "note": "a snowy forest path, boardwalk (4K, vertical)",
+   "at": 61.79,
+   "end": 66.97
+  }
+ ],
+ "proxies": [
+  1.5,
+  63.29
+ ]
+}

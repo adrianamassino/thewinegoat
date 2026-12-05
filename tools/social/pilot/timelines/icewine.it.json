@@ -1,0 +1,161 @@
+{
+ "id": "vino-di-ghiaccio",
+ "lang": "it",
+ "topic": "icewine",
+ "labels": {
+  "q1": "Vendemmia a −8 °C?",
+  "q2": "È il vino di ghiaccio",
+  "eiswein": "Eiswein",
+  "vine": "sulla vite",
+  "frost": "primo gelo forte",
+  "winter": "pieno inverno",
+  "ice": "ghiaccio",
+  "juice": "succo denso",
+  "sugar": "zuccheri",
+  "acid": "acidità",
+  "night": "di notte",
+  "hand": "a mano",
+  "temp": "−7 / −8 °C",
+  "press": "pressa",
+  "drops": "succo dolcissimo",
+  "glass": "1 vite ≈ 1 bicchiere",
+  "sweet": "dolce",
+  "fresh": "fresco",
+  "peach": "pesca",
+  "apricot": "albicocca",
+  "honey": "miele",
+  "germany": "Germania",
+  "austria": "Austria",
+  "canada": "Canada",
+  "first": "1° produttore",
+  "icewine": "Icewine",
+  "ries": "Riesling",
+  "vidal": "Vidal",
+  "cabfranc": "Cabernet Franc",
+  "red": "rosso",
+  "freezer": "freezer",
+  "vineyard": "gelo in vigna",
+  "warm": "inverni più miti",
+  "rare": "sempre più raro",
+  "pay1": "Freddo, pazienza",
+  "pay2": "e un po’ di coraggio",
+  "comment": "Mandalo a quell’amico"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Vendemmiare a meno otto gradi, di notte. Perché?",
+   "t": 0.35,
+   "d": 3.519
+  },
+  {
+   "i": 1,
+   "scene": "hook",
+   "text": "Per fare il vino di ghiaccio: l’Eiswein.",
+   "t": 4.069,
+   "d": 2.593
+  },
+  {
+   "i": 2,
+   "scene": "wait",
+   "text": "L’uva resta sulla vite ben oltre la vendemmia, fino al primo gelo forte, in pieno inverno.",
+   "t": 7.082,
+   "d": 5.264
+  },
+  {
+   "i": 3,
+   "scene": "frozen",
+   "text": "Negli acini l’acqua diventa ghiaccio, mentre zuccheri e acidità restano in poche gocce di succo denso.",
+   "t": 12.765,
+   "d": 5.474
+  },
+  {
+   "i": 4,
+   "scene": "harvest",
+   "text": "Si raccoglie a mano, di notte o all’alba, a meno sette, meno otto gradi.",
+   "t": 18.659,
+   "d": 4.966
+  },
+  {
+   "i": 5,
+   "scene": "press",
+   "text": "E si pigia subito, ancora gelata: il ghiaccio resta nella pressa ed esce solo un succo dolcissimo.",
+   "t": 24.045,
+   "d": 5.828
+  },
+  {
+   "i": 6,
+   "scene": "yield",
+   "text": "Così poco che a volte da un’intera vite si ottiene appena un bicchiere.",
+   "t": 30.293,
+   "d": 3.598
+  },
+  {
+   "i": 7,
+   "scene": "taste",
+   "text": "Il vino è molto dolce, ma fresco grazie all’acidità: pesca, albicocca, miele.",
+   "t": 34.311,
+   "d": 5.662
+  },
+  {
+   "i": 8,
+   "scene": "where",
+   "text": "Si fa in Germania e in Austria, e soprattutto in Canada, il primo produttore al mondo, dove si chiama Icewine.",
+   "t": 40.393,
+   "d": 6.652
+  },
+  {
+   "i": 9,
+   "scene": "grapes",
+   "text": "Con il Riesling, il Vidal, e perfino il Cabernet Franc, per un Icewine rosso.",
+   "t": 47.465,
+   "d": 4.946
+  },
+  {
+   "i": 10,
+   "scene": "rule",
+   "text": "E niente trucchi: il freezer non vale, il gelo deve arrivare in vigna.",
+   "t": 52.831,
+   "d": 4.395
+  },
+  {
+   "i": 11,
+   "scene": "climate",
+   "text": "Con inverni sempre più miti, in Germania è sempre più raro.",
+   "t": 57.646,
+   "d": 3.776
+  },
+  {
+   "i": 12,
+   "scene": "pay",
+   "text": "Freddo, pazienza e un po’ di coraggio: ecco il vino di ghiaccio.",
+   "t": 61.842,
+   "d": 4.129
+  },
+  {
+   "i": 13,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 66.672,
+   "d": 0.902
+  },
+  {
+   "i": 14,
+   "scene": "ask",
+   "text": "Mandalo all’amico che ha sempre freddo.",
+   "t": 67.773,
+   "d": 2.248
+  },
+  {
+   "i": 15,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 70.921,
+   "d": 5.154
+  }
+ ],
+ "dur": 79.28,
+ "voiceEnd": 76.08
+}
