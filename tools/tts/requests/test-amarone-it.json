@@ -1,0 +1,17 @@
+{
+ "note": "Pronunciation test: three stress variants of Amarone (reference clips)",
+ "clips": [
+  {
+   "voice": "it-IT-IsabellaMultilingualNeural",
+   "text": "Perché l’amaróne è così potente?"
+  },
+  {
+   "voice": "it-IT-IsabellaMultilingualNeural",
+   "text": "Perché l’amàrone è così potente?"
+  },
+  {
+   "voice": "it-IT-IsabellaMultilingualNeural",
+   "text": "Perché l’àmarone è così potente?"
+  }
+ ]
+}
