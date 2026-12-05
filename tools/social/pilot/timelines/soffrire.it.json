@@ -1,0 +1,106 @@
+{
+ "id": "soffrire",
+ "lang": "it",
+ "topic": "soffrire",
+ "labels": {
+  "a1": "La vite",
+  "a2": "deve soffrire?",
+  "rich": "terreno fertile",
+  "poor": "terreno povero",
+  "leaves": "tante foglie",
+  "shade": "grappoli all’ombra",
+  "big": "tanta uva, meno concentrata",
+  "roots": "radici profonde",
+  "hill": "colline sassose",
+  "drain": "l’acqua scorre via",
+  "thirst": "un po’ di sete",
+  "slowleaf": "meno foglie",
+  "stop": "troppo stress",
+  "unripe": "l’uva non matura",
+  "balance": "equilibrio",
+  "end1": "Né troppo comoda,",
+  "end2": "né troppo sofferente"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Si dice che la vite debba soffrire per dare un buon vino. È vero?",
+   "t": 0.35,
+   "d": 3.8
+  },
+  {
+   "i": 1,
+   "scene": "rich",
+   "text": "In parte sì: su un terreno troppo fertile, la vite cresce troppo.",
+   "t": 4.57,
+   "d": 4.064
+  },
+  {
+   "i": 2,
+   "scene": "leaves",
+   "text": "Fa tante foglie, che fanno ombra ai grappoli, e tanta uva, meno concentrata.",
+   "t": 9.054,
+   "d": 4.87
+  },
+  {
+   "i": 3,
+   "scene": "poor",
+   "text": "Su un terreno più povero, invece, cresce meno e spinge le radici in profondità.",
+   "t": 14.344,
+   "d": 4.79
+  },
+  {
+   "i": 4,
+   "scene": "hill",
+   "text": "Per questo molti grandi vigneti stanno su colline sassose, dove l’acqua scorre via.",
+   "t": 19.555,
+   "d": 4.694
+  },
+  {
+   "i": 5,
+   "scene": "thirst",
+   "text": "Anche un po’ di sete, al momento giusto, rallenta la crescita delle foglie.",
+   "t": 24.668,
+   "d": 4.267
+  },
+  {
+   "i": 6,
+   "scene": "stop",
+   "text": "Ma senza esagerare: con troppo stress la pianta si blocca, e l’uva non matura.",
+   "t": 29.355,
+   "d": 4.802
+  },
+  {
+   "i": 7,
+   "scene": "balance",
+   "text": "Il segreto è l’equilibrio tra foglie e grappoli.",
+   "t": 34.577,
+   "d": 2.639
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Né troppo comoda, né troppo sofferente.",
+   "t": 37.636,
+   "d": 2.623
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 40.959,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 42.76,
+   "d": 5.154
+  }
+ ],
+ "dur": 51.11,
+ "voiceEnd": 47.91
+}

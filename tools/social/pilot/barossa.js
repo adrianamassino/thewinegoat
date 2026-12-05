@@ -47,6 +47,7 @@ function soilSection(y0) { const g = c.createLinearGradient(0, 0, 0, y0); g.addC
 function deepRoots(x, y, s, k) { if (k <= 0) return; c.save(); c.strokeStyle = '#d8c09a'; c.lineCap = 'round'; const L = Math.min(1, k);
   [[-160, 520, 12], [-60, 640, 14], [40, 700, 16], [140, 560, 12], [220, 460, 9], [-240, 420, 9]].forEach(([dx, d, w], i) => { c.lineWidth = w * s; c.beginPath(); c.moveTo(x, y); c.bezierCurveTo(x + dx * .3 * s, y + d * .3 * s * L, x + dx * s, y + d * .6 * s * L, x + dx * 1.2 * s, y + d * s * L); c.stroke(); });
   c.restore(); }
+function plateCap() { c.save(); c.globalAlpha = .88; c.fillStyle = '#faf4e4'; rr(70, 1525, 940, 150, 75); c.fill(); c.restore(); }   // keeps dark captions readable over dark soil
 /* ---------- shots ---------- */
 function shHook(t) { bgPaper(t, .1); title2(TX.a1, TX.a2, 360, pop(t, .15, .5), false, 100); oldVine(540, 1420, 1.55, pop(t, .35, .55), t);
   const b = pop(t, T.cen - .4, .45); if (b > 0) { c.save(); c.translate(860, 760); c.scale(Math.min(b, 1.05), Math.min(b, 1.05)); disc(0, 0, 110, { bg: K.wine }); txt('150+', 0, -6, 64, { w: 800, col: '#fff' }); txt('anni', 0, 48, 32, { w: 700, col: K.goldL }); c.restore(); } }
@@ -59,7 +60,7 @@ function shWhere(t) { sea(false); if (!BM) return; const M = BM.au, [ax, ay] = M
   tag(TX.au, 540, 400, pop(t, S.where + .1, .45), true, 56); vignette(); }
 function shOld(t) { const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#f3e6c6'); g.addColorStop(1, '#e9d6a8'); c.fillStyle = g; c.fillRect(0, 0, W, H); sun(850, 420, 90, t);
   const p = seg(t, S.old, CE.old + .3); ship(lerp(260, 760, p), 1220, 1.15, pop(t, S.old + .05, .5), t); waves(1290, t, '#7fb0c8'); waves(1340, t + 1, '#5f93b0');
-  tag(TX.y1800, 540, 440, pop(t, T.ott - .5, .45), true, 56); }
+  tag(TX.y1800, 540, 440, pop(t, T.ott - .5, .45), true, 56); plateCap(); }
 function shPhyl(t) { bgPaper(t, .1); const half = seg(t, T.mer - .5, T.mer + .3);
   sickVine(290, 1180, 1.25, pop(t, S.phyl + .05, .45), t); for (let i = 0; i < 4; i++) louse(200 + i * 60, 1210 + (i % 2) * 40, .5, t + i, pop(t, T.fil - .3 + i * .08, .4));
   tag(TX.phyl, 290, 1330, pop(t, T.fil - .2, .45), true, 42); tag(TX.eu, 290, 560, pop(t, T.eur - .3, .45), false, 46);
@@ -68,7 +69,7 @@ function shPhyl(t) { bgPaper(t, .1); const half = seg(t, T.mer - .5, T.mer + .3)
 function shRoots(t) { soilSection(900); deepRoots(540, 900, 1, seg(t, S.roots + .1, T.rad + .4)); oldVine(540, 905, 1.2, pop(t, S.roots + .05, .45), t, { girth: .8, bunches: 4 });
   tag(TX.own, 540, 1180, pop(t, T.rad - .3, .45), true, 48); const nk = pop(t, T.inn - .4, .45);
   if (nk > 0) { c.save(); c.translate(540, 1320); c.scale(Math.min(nk, 1.05), Math.min(nk, 1.05)); disc(0, 0, 80, { bg: '#fff8ea' }); c.strokeStyle = BARK; c.lineWidth = 16; c.lineCap = 'round'; c.beginPath(); c.moveTo(-26, 40); c.lineTo(0, 0); c.lineTo(26, -40); c.stroke(); c.strokeStyle = '#c9a45a'; c.lineWidth = 10; c.beginPath(); c.moveTo(-22, 6); c.lineTo(22, -6); c.stroke(); c.restore(); }
-  crossX(540, 1320, 70, pop(t, T.inn - .2, .4)); tag(TX.nograft, 540, 1440, pop(t, T.inn - .1, .45), false, 40); }
+  crossX(540, 1320, 70, pop(t, T.inn - .2, .4)); tag(TX.nograft, 540, 1440, pop(t, T.inn - .1, .45), false, 40); plateCap(); }
 function shCharter(t) { bgPaper(t, .12); scrollTale(540, 880, 1.15, pop(t, S.charter + .05, .5), TX.charter); laurel(540, 1260, 1, pop(t, T.vec - .6, .45));
   stamp('2009', 820, 600, pop(t, T.y09 - .1, .4)); oldVine(540, 1520, .55, pop(t, T.vec - .4, .45), t, { girth: .7, bunches: 2 }); }
 function shLevels(t) { bgPaper(t, .1); const L = [[TX.ov, '35+', T.ov, .15], [TX.sv, '70+', T.sv, .4], [TX.cv, '100+', T.cv, .7], [TX.av, '125+', T.av, 1]];
@@ -78,10 +79,10 @@ function shLess(t) { soilSection(1000); deepRoots(300, 1000, .9, seg(t, T.pro - 
   c.save(); c.globalAlpha = Math.min(1, pop(t, S.less + .2, .45)); c.strokeStyle = BARK; c.lineWidth = 16; c.lineCap = 'round'; c.beginPath(); c.moveTo(790, 1000); c.lineTo(790, 800); c.quadraticCurveTo(700, 760, 660, 700); c.moveTo(790, 800); c.quadraticCurveTo(880, 760, 920, 700); c.stroke(); c.restore();
   if (pop(t, S.less + .2, .45) > 0) { [[680, 690, -.5], [910, 690, .5], [790, 640, 0]].forEach(([a, b, r]) => vineLeaf(a, b, .5, 0, r)); [[660, 760], [740, 780], [830, 780], [910, 760], [700, 830], [880, 830]].forEach(([a, b], i) => { c.save(); c.translate(a, b + 40); c.scale(.36, .36); grapes(0, 0, 1, GR.black, Math.sin(t + i) * .05, 2); c.restore(); }); }
   c.save(); c.strokeStyle = '#d8c09a'; c.lineWidth = 7; c.lineCap = 'round'; const rk = Math.min(1, pop(t, S.less + .3, .45)); [[-60, 120], [0, 160], [60, 120]].forEach(([dx, d]) => { c.beginPath(); c.moveTo(790, 1000); c.lineTo(790 + dx, 1000 + d * rk); c.stroke(); }); c.restore();
-  tag(TX.less, 300, 520, pop(t, T.men - .3, .45), true, 50); tag(TX.deep, 300, 1450, pop(t, T.pro - .4, .45), false, 44); }
+  tag(TX.less, 300, 520, pop(t, T.men - .3, .45), true, 50); tag(TX.deep, 300, 1450, pop(t, T.pro - .4, .45), false, 44); plateCap(); }
 function shGrapes(t) { bgPaper(t, .1); [[TX.shz, T.shz, 230, GR.black], [TX.gre, T.gre, 540, GR.red], [TX.mou, T.mou, 850, GR.black]].forEach(([n, a, x, col], i) => {
     const k = pop(t, S.grapes + .05 + i * .18, .45); if (k > 0) { c.save(); c.translate(x, 900); c.scale(.75 * Math.min(k, 1.05), .75 * Math.min(k, 1.05)); grapes(0, 0, 1, col, Math.sin(t + i) * .04, 3); c.restore(); } tag(n, x, 1180, pop(t, a - .3, .45), true, 42); }); }
 function shPay(t) { const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#2a1a10'); g.addColorStop(1, '#5a3418'); c.fillStyle = g; c.fillRect(0, 0, W, H);
   for (let i = 0; i < 24; i++) sparkle(80 + rnd(i) * 920, 760 + rnd(i + 3) * 860, .4 + .4 * Math.sin(t * 2 + i), 6, 16); oldVine(540, 1640, 1.35, 1, t, { girth: 1, bunches: 6 }); payTitle(TX.end1, TX.end2, t, S.pay - .1, T.p2 - .5); }
-SH = [[0, shHook, 0, 1], [S.where - .05, shWhere, 0, 1], [S.old - .05, shOld, 1, 1], [S.phyl - .05, shPhyl, 0, 1], [S.roots - .05, shRoots, 1, 1], [S.charter - .05, shCharter, 0, 1],
-  [S.levels - .05, shLevels, 0, 1], [S.less - .05, shLess, 1, 1], [S.grapes - .05, shGrapes, 0, 1], [S.pay - .05, shPay, 1, 0], [S.ask, shAsk, 0, 1], [S.end, shEnd, 0, 1]].filter((s) => s[0] < BIG / 2);
+SH = [[0, shHook, 0, 1], [S.where - .05, shWhere, 0, 1], [S.old - .05, shOld, 0, 1], [S.phyl - .05, shPhyl, 0, 1], [S.roots - .05, shRoots, 0, 1], [S.charter - .05, shCharter, 0, 1],
+  [S.levels - .05, shLevels, 0, 1], [S.less - .05, shLess, 0, 1], [S.grapes - .05, shGrapes, 0, 1], [S.pay - .05, shPay, 1, 0], [S.ask, shAsk, 0, 1], [S.end, shEnd, 0, 1]].filter((s) => s[0] < BIG / 2);

@@ -1,0 +1,120 @@
+{
+ "id": "clima",
+ "lang": "it",
+ "topic": "clima",
+ "labels": {
+  "a1": "Stessa uva,",
+  "a2": "due climi",
+  "belt": "tra 30° e 50° di latitudine",
+  "eq": "equatore",
+  "hot": "troppo caldo",
+  "cold": "troppo freddo",
+  "cool": "clima fresco",
+  "warm": "clima caldo",
+  "acid": "tanta acidità",
+  "slow": "matura piano",
+  "fast": "matura in fretta",
+  "sugar": "più zucchero",
+  "light": "più leggero",
+  "lessalc": "meno alcol",
+  "fresh": "frutta fresca",
+  "alc": "più alcol",
+  "body": "più corpo",
+  "ripe": "frutta matura",
+  "chab": "Chablis",
+  "cal": "California",
+  "alt": "altitudine",
+  "sea": "mare",
+  "end1": "Stessa uva, clima diverso:",
+  "end2": "un altro vino"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "La stessa uva può dare vini molto diversi: dipende anche dal clima.",
+   "t": 0.35,
+   "d": 3.968
+  },
+  {
+   "i": 1,
+   "scene": "belt",
+   "text": "Quasi tutti i vigneti del mondo stanno tra i 30 e i 50 gradi di latitudine, a nord e a sud dell’equatore.",
+   "t": 4.738,
+   "d": 5.847
+  },
+  {
+   "i": 2,
+   "scene": "why",
+   "text": "Più vicino all’equatore fa troppo caldo; più lontano, troppo freddo.",
+   "t": 11.005,
+   "d": 4.298
+  },
+  {
+   "i": 3,
+   "scene": "cool",
+   "text": "Nei climi freschi l’uva matura piano e conserva tanta acidità.",
+   "t": 15.722,
+   "d": 3.576
+  },
+  {
+   "i": 4,
+   "scene": "coolwine",
+   "text": "I vini sono più leggeri, con meno alcol e profumi di frutta fresca: mela verde, limone, ribes.",
+   "t": 19.719,
+   "d": 6.416
+  },
+  {
+   "i": 5,
+   "scene": "warm",
+   "text": "Nei climi caldi l’uva matura in fretta e accumula più zucchero.",
+   "t": 26.555,
+   "d": 3.428
+  },
+  {
+   "i": 6,
+   "scene": "warmwine",
+   "text": "I vini hanno più alcol e più corpo, con profumi di frutta matura.",
+   "t": 30.403,
+   "d": 3.741
+  },
+  {
+   "i": 7,
+   "scene": "same",
+   "text": "Uno Chardonnay di Chablis e uno della California, per esempio, sono molto diversi.",
+   "t": 34.564,
+   "d": 4.971
+  },
+  {
+   "i": 8,
+   "scene": "more",
+   "text": "E non conta solo la latitudine: anche l’altitudine e il mare cambiano il clima.",
+   "t": 39.955,
+   "d": 4.436
+  },
+  {
+   "i": 9,
+   "scene": "pay",
+   "text": "Stessa uva, clima diverso: un altro vino.",
+   "t": 44.811,
+   "d": 3.308
+  },
+  {
+   "i": 10,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 48.819,
+   "d": 0.902
+  },
+  {
+   "i": 11,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 50.62,
+   "d": 5.154
+  }
+ ],
+ "dur": 58.97,
+ "voiceEnd": 55.77
+}

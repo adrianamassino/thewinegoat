@@ -1,0 +1,106 @@
+{
+ "id": "secco",
+ "lang": "it",
+ "topic": "secco",
+ "labels": {
+  "a1": "Fruttato",
+  "a2": "non vuol dire dolce",
+  "sugar": "zucchero",
+  "alcohol": "alcol",
+  "dry": "secco",
+  "g4": "fino a 4 g/l",
+  "g9": "fino a 9 g/l con acidità alta",
+  "nose": "il naso: profumi",
+  "tongue": "la lingua: dolcezza",
+  "brain": "il cervello si confonde",
+  "fruit": "tanta frutta",
+  "lowacid": "poca acidità",
+  "alcsweet": "alcol alto: sembra più dolce",
+  "pinch": "naso tappato",
+  "test": "se non senti dolce, è secco",
+  "end1": "Il naso sente la frutta,",
+  "end2": "la lingua lo zucchero"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Un vino che profuma di frutta non è per forza dolce.",
+   "t": 0.35,
+   "d": 2.835
+  },
+  {
+   "i": 1,
+   "scene": "dry",
+   "text": "Secco vuol dire che non ha quasi più zucchero: i lieviti l’hanno trasformato in alcol.",
+   "t": 3.605,
+   "d": 4.79
+  },
+  {
+   "i": 2,
+   "scene": "law",
+   "text": "Per la legge europea un vino secco ha al massimo 4 grammi di zucchero per litro, o 9 se l’acidità è alta.",
+   "t": 8.815,
+   "d": 6.315
+  },
+  {
+   "i": 3,
+   "scene": "nose",
+   "text": "I profumi di frutta li sente il naso: fragola, pesca, frutto della passione.",
+   "t": 15.55,
+   "d": 5.008
+  },
+  {
+   "i": 4,
+   "scene": "tongue",
+   "text": "La dolcezza, invece, la sente solo la lingua.",
+   "t": 20.977,
+   "d": 3.518
+  },
+  {
+   "i": 5,
+   "scene": "trick",
+   "text": "Ma il cervello si confonde: tanta frutta e poca acidità possono sembrare dolcezza.",
+   "t": 24.916,
+   "d": 4.744
+  },
+  {
+   "i": 6,
+   "scene": "alc",
+   "text": "Anche tanto alcol dà una sensazione un po’ dolce.",
+   "t": 30.08,
+   "d": 2.851
+  },
+  {
+   "i": 7,
+   "scene": "test",
+   "text": "Il trucco? Tappati il naso e assaggia: se non senti dolce, è secco.",
+   "t": 33.35,
+   "d": 4.933
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Il naso sente la frutta, la lingua lo zucchero.",
+   "t": 38.703,
+   "d": 2.989
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 42.392,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 44.194,
+   "d": 5.154
+  }
+ ],
+ "dur": 52.55,
+ "voiceEnd": 49.35
+}
