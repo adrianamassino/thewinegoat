@@ -96,6 +96,9 @@ const T={
 };
 /* other app languages: bottle-i18n/<lang>.js fills TWG_BTX[lang] = {t, st, lv, aroma, food, rg, ct}; anything missing stays in English */
 const BX=()=>{ try{ return (window.TWG_BTX||{})[cur()]||null; }catch(e){ return null; } };
+(function(){ const c=cur(); if(["de","nl","el","ja","ko","zh-hant","pt","tr","th","pl"].indexOf(c)<0) return;
+  window.TWG_BTXready=function(){ try{ if(typeof view!=="undefined"&&(view==="g_gp"||view==="play")&&typeof render==="function") render(); }catch(e){} };
+  try{ const sc=document.createElement("script"); sc.src="bottle-i18n/"+c+".js?v=1"; document.head.appendChild(sc); }catch(e){} })();
 const t=(k,o)=>{ const e=T[k]; if(!e) return k; const x=BX(); const s=e[LG()]||(x&&x.t&&x.t[k])||e.en; return o?fill(s,o):s; };
 /* the style of a wine, the levels of a structural component */
 const ST={r:{it:"Rosso",fr:"Rouge",en:"Red",es:"Tinto"},w:{it:"Bianco",fr:"Blanc",en:"White",es:"Blanco"},p:{it:"Rosato",fr:"Rosé",en:"Rosé",es:"Rosado"},
