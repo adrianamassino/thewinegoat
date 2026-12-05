@@ -1,0 +1,201 @@
+{
+ "topic": "malbec",
+ "lang": "fr",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "id": "malbec-origini",
+ "labels": {
+  "q1": "Le Malbec",
+  "q2": "argentin ?",
+  "born1": "Né",
+  "born2": "en France",
+  "france": "France",
+  "southwest": "Sud-Ouest",
+  "cahors": "Cahors",
+  "lot": "le Lot",
+  "bordeaux": "Bordeaux",
+  "paris": "Paris",
+  "england": "Angleterre",
+  "cot": "Côt",
+  "aux": "Auxerrois",
+  "black": "vin noir",
+  "middle": "Moyen Âge",
+  "name": "le nom",
+  "malbec": "mal bec",
+  "badmouth": "mauvaise bouche",
+  "sour": "goût âpre",
+  "legend": "Légende",
+  "grower": "vigneron",
+  "theory": "la théorie la plus sérieuse",
+  "dna": "ADN",
+  "p1": "Prunelard",
+  "p2": "Magdeleine Noire des Charentes",
+  "kid": "Malbec",
+  "sib": "Merlot",
+  "half": "demi-frères",
+  "mid1800": "milieu du XIXe",
+  "pouget": "Michel Aimé Pouget",
+  "agronomist": "agronome français",
+  "mendoza": "Mendoza",
+  "argentina": "Argentine",
+  "andes": "Andes",
+  "frost": "le gel",
+  "frostYear": "1956",
+  "haAr": "47 000 ha",
+  "haFr": "4 200 ha",
+  "haArL": "Malbec en Argentine",
+  "haFrL": "vignoble de Cahors",
+  "times": "plus de 10×",
+  "same": "Même raisin,",
+  "two": "deux vins",
+  "frA": "terrasses sur la rivière",
+  "frB": "calcaire",
+  "frC": "plus de pluie",
+  "frD": "sombre",
+  "frE": "tannique",
+  "frF": "frais",
+  "frG": "gagne à vieillir",
+  "arA": "désert",
+  "arB": "jusqu’à 1 600 m",
+  "arC": "beaucoup de soleil",
+  "arD": "nuits fraîches",
+  "arE": "violet",
+  "arF": "fruité",
+  "arG": "tanins souples",
+  "end1": "Français de naissance,",
+  "end2": "argentin d’adoption",
+  "comment": "Envoyez-le à cet ami"
+ },
+ "anchors": {
+  "origin:sudovest": "Sud-Ouest",
+  "origin:cahors": "Cahors",
+  "origin:lot": "Lot",
+  "origin:côt": "Côt",
+  "origin:auxerrois": "Auxerrois",
+  "black:nero": "noir",
+  "route:medioevo": "Moyen",
+  "route:bordeaux": "Bordeaux",
+  "route:linghilterra": "l’Angleterre",
+  "name:mal": "mal",
+  "name:bocca": "mauvaise",
+  "name:aspro": "âpre",
+  "name:leggenda": "légende",
+  "name:teoria": "théorie",
+  "name:malbeck": "Malbeck",
+  "name:bordeaux": "Bordeaux",
+  "dna:prunelard": "Prunelard",
+  "dna:magdeleine": "Magdeleine",
+  "dna:merlot": "Merlot",
+  "trip:ottocento": "XIXe",
+  "trip:pouget": "Pouget",
+  "trip:mendoza": "Mendoza",
+  "trip:argentina": "Argentine",
+  "frost:1956": "1956",
+  "frost:vigne": "vignes",
+  "ha:47000": "47 000",
+  "ha:dieci": "dix",
+  "ha:cahors": "Cahors",
+  "fr:terrazze": "terrasses",
+  "fr:calcare": "calcaires",
+  "fr:pioggia": "pluie",
+  "fr:scuro": "sombre",
+  "fr:tannico": "tannique",
+  "fr:fresco": "frais",
+  "fr:migliora": "gagne",
+  "ar:deserto": "désert",
+  "ar:ande": "Andes",
+  "ar:1600": "1 600",
+  "ar:sole": "soleil",
+  "ar:notti": "nuits",
+  "ar:viola": "violet",
+  "ar:fruttato": "fruité",
+  "ar:tannini": "tanins",
+  "pay:nascita": "naissance",
+  "pay:dadozione": "d’adoption"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Le Malbec est le vin emblème de l’Argentine."
+  },
+  {
+   "scene": "hook",
+   "text": "Pourtant, il est né en France."
+  },
+  {
+   "scene": "origin",
+   "text": "Dans le Sud-Ouest, autour de Cahors, le long du Lot.",
+   "say": "Dans le Sud-Ouest, autour de Cahors, le long du <sub alias=\"Lotte\">Lot</sub>."
+  },
+  {
+   "scene": "origin",
+   "text": "En France, on l’appelle aussi Côt, et à Cahors, Auxerrois."
+  },
+  {
+   "scene": "black",
+   "text": "Il était si sombre qu’on l’appelait le vin noir."
+  },
+  {
+   "scene": "route",
+   "text": "Dès le Moyen Âge, il descendait la rivière jusqu’à Bordeaux, puis partait pour l’Angleterre."
+  },
+  {
+   "scene": "name",
+   "text": "Et le nom ? On dit qu’il vient de « mal bec » : mauvaise bouche, pour son goût âpre."
+  },
+  {
+   "scene": "name",
+   "text": "Mais c’est une légende : la théorie la plus sérieuse, c’est le nom d’un vigneron, Malbeck, qui l’aurait répandu près de Bordeaux."
+  },
+  {
+   "scene": "dna",
+   "text": "L’ADN a révélé ses parents : le Prunelard et la Magdeleine Noire des Charentes, la même mère que le Merlot."
+  },
+  {
+   "scene": "dna",
+   "text": "Malbec et Merlot sont demi-frères !"
+  },
+  {
+   "scene": "trip",
+   "text": "Au milieu du XIXe siècle, l’agronome français Michel Aimé Pouget l’emporte à Mendoza, en Argentine.",
+   "say": "Au milieu du XIXe siècle, l’agronome français Michel Aimé Pouget l’emporte à <lang xml:lang=\"es-AR\">Mendoza</lang>, en Argentine."
+  },
+  {
+   "scene": "frost",
+   "text": "En France, au contraire, le gel de 1956 détruit presque toutes les vignes de Cahors."
+  },
+  {
+   "scene": "ha",
+   "text": "Aujourd’hui, l’Argentine en cultive plus de 47 000 hectares : plus de dix fois tout le vignoble de Cahors."
+  },
+  {
+   "scene": "diff",
+   "text": "Même raisin, deux vins différents."
+  },
+  {
+   "scene": "fr",
+   "text": "À Cahors : des terrasses au bord de la rivière et des causses calcaires, avec plus de pluie. Le vin est sombre, tannique et frais, et il gagne à vieillir."
+  },
+  {
+   "scene": "ar",
+   "text": "À Mendoza : le désert au pied des Andes, jusqu’à 1 600 mètres, beaucoup de soleil et des nuits fraîches. Le vin est violet, fruité, aux tanins souples.",
+   "say": "À <lang xml:lang=\"es-AR\">Mendoza</lang> : le désert au pied des Andes, jusqu’à 1 600 mètres, beaucoup de soleil et des nuits fraîches. Le vin est violet, fruité, aux tanins souples."
+  },
+  {
+   "scene": "pay",
+   "text": "Bref : français de naissance, argentin d’adoption."
+  },
+  {
+   "scene": "ask",
+   "text": "Le saviez-vous ?"
+  },
+  {
+   "scene": "ask",
+   "text": "Envoyez-le à l’ami qui jure que le Malbec est argentin."
+  },
+  {
+   "scene": "end",
+   "text": "Sur The Wine Goat, vous vous entraînez pour l’examen WSET, ou vous découvrez le vin en jouant.",
+   "say": "Sur The Wine Goat, vous vous entraînez pour l’examen <sub alias=\"dabeulyou esse i ti\">WSET</sub>, ou vous découvrez le vin en jouant."
+  }
+ ]
+}

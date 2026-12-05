@@ -1,0 +1,199 @@
+{
+ "topic": "malbec",
+ "lang": "ko",
+ "voice": "ko-KR-SunHiNeural",
+ "rate": "+12%",
+ "id": "malbec-origini",
+ "labels": {
+  "q1": "말벡은",
+  "q2": "아르헨티나 와인?",
+  "born1": "태어난 곳",
+  "born2": "프랑스",
+  "france": "프랑스",
+  "southwest": "남서부",
+  "cahors": "카오르",
+  "lot": "로트강",
+  "bordeaux": "보르도",
+  "paris": "파리",
+  "england": "영국",
+  "cot": "코",
+  "aux": "오세루아",
+  "black": "검은 와인",
+  "middle": "중세",
+  "name": "이름",
+  "malbec": "말 벡",
+  "badmouth": "나쁜 입",
+  "sour": "떫은 맛",
+  "legend": "전설",
+  "grower": "재배자",
+  "theory": "가장 유력한 설",
+  "dna": "DNA",
+  "p1": "프뤼늘라르",
+  "p2": "마들렌 누아르 데 샤랑트",
+  "kid": "말벡",
+  "sib": "메를로",
+  "half": "엄마가 같은 형제",
+  "mid1800": "19세기 중반",
+  "pouget": "미셸 에메 푸제",
+  "agronomist": "프랑스 농학자",
+  "mendoza": "멘도사",
+  "argentina": "아르헨티나",
+  "andes": "안데스",
+  "frost": "서리 피해",
+  "frostYear": "1956년",
+  "haAr": "4만7천 ha",
+  "haFr": "4,200 ha",
+  "haArL": "아르헨티나 말벡",
+  "haFrL": "카오르 포도밭",
+  "times": "10배 이상",
+  "same": "같은 포도,",
+  "two": "다른 두 와인",
+  "frA": "강가의 계단식 밭",
+  "frB": "석회암",
+  "frC": "비가 더 많음",
+  "frD": "짙은 색",
+  "frE": "강한 타닌",
+  "frF": "신선함",
+  "frG": "숙성될수록 좋아짐",
+  "arA": "사막",
+  "arB": "해발 1600m까지",
+  "arC": "강한 햇살",
+  "arD": "서늘한 밤",
+  "arE": "보랏빛",
+  "arF": "풍부한 과일향",
+  "arG": "부드러운 타닌",
+  "end1": "태어난 곳은 프랑스,",
+  "end2": "자란 곳은 아르헨티나",
+  "comment": "그 친구에게 보내기"
+ },
+ "anchors": {
+  "origin:sudovest": "남서부,",
+  "origin:cahors": "카오르",
+  "origin:lot": "로트강을",
+  "origin:côt": "'코'라고도",
+  "origin:auxerrois": "'오세루아'라고",
+  "black:nero": "'검은",
+  "route:medioevo": "중세에는",
+  "route:bordeaux": "보르도까지",
+  "route:linghilterra": "영국으로",
+  "name:mal": "'말",
+  "name:bocca": "'나쁜",
+  "name:aspro": "떫은",
+  "name:leggenda": "전설이에요.",
+  "name:teoria": "설은",
+  "name:bordeaux": "보르도",
+  "name:malbeck": "'말베크'라는",
+  "dna:prunelard": "프뤼늘라르와",
+  "dna:magdeleine": "마들렌",
+  "dna:merlot": "메를로와",
+  "trip:ottocento": "19세기",
+  "trip:pouget": "푸제가",
+  "trip:argentina": "아르헨티나",
+  "trip:mendoza": "멘도사로",
+  "frost:1956": "1956년",
+  "frost:vigne": "포도밭이",
+  "ha:47000": "4만7천",
+  "ha:cahors": "카오르",
+  "ha:dieci": "10배가",
+  "fr:terrazze": "계단식",
+  "fr:calcare": "석회암",
+  "fr:pioggia": "비가",
+  "fr:scuro": "짙고,",
+  "fr:tannico": "타닌이",
+  "fr:fresco": "신선하고,",
+  "fr:migliora": "숙성될수록",
+  "ar:ande": "안데스",
+  "ar:deserto": "사막,",
+  "ar:1600": "1600미터까지.",
+  "ar:sole": "햇살은",
+  "ar:notti": "밤은",
+  "ar:viola": "보랏빛에",
+  "ar:fruttato": "과일향이",
+  "ar:tannini": "타닌은",
+  "pay:nascita": "태어난",
+  "pay:dadozione": "자란"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "말벡은 아르헨티나를 대표하는 와인입니다."
+  },
+  {
+   "scene": "hook",
+   "text": "하지만 태어난 곳은 프랑스예요."
+  },
+  {
+   "scene": "origin",
+   "text": "프랑스 남서부, 카오르 주변, 로트강을 따라서요."
+  },
+  {
+   "scene": "origin",
+   "text": "프랑스에서는 '코'라고도 부르고, 카오르에서는 '오세루아'라고 해요."
+  },
+  {
+   "scene": "black",
+   "text": "색이 너무 짙어서 '검은 와인'이라 불렸죠."
+  },
+  {
+   "scene": "route",
+   "text": "이미 중세에는 강을 따라 보르도까지 내려가, 거기서 영국으로 떠났습니다."
+  },
+  {
+   "scene": "name",
+   "text": "그럼 이름은요? '말 벡', 즉 '나쁜 입'에서 왔다는 말이 있어요. 떫은 맛 때문이라고요."
+  },
+  {
+   "scene": "name",
+   "text": "하지만 그건 전설이에요. 가장 유력한 설은 보르도 근처에 퍼뜨린 재배자의 성, '말베크'라는 거예요."
+  },
+  {
+   "scene": "dna",
+   "text": "DNA로 부모가 밝혀졌어요. 프뤼늘라르와 마들렌 누아르 데 샤랑트, 메를로와 같은 엄마죠."
+  },
+  {
+   "scene": "dna",
+   "text": "말벡과 메를로는 엄마가 같은 형제예요!"
+  },
+  {
+   "scene": "trip",
+   "text": "19세기 중반, 프랑스 농학자 미셸 에메 푸제가 이 포도를 아르헨티나 멘도사로 가져갔어요."
+  },
+  {
+   "scene": "frost",
+   "text": "반면 프랑스에서는 1956년 서리로 카오르의 포도밭이 거의 다 망가졌죠."
+  },
+  {
+   "scene": "ha",
+   "text": "오늘날 아르헨티나에는 말벡 밭이 4만7천 헥타르가 넘어요. 카오르 포도밭 전체의 10배가 넘죠."
+  },
+  {
+   "scene": "diff",
+   "text": "같은 포도, 전혀 다른 두 와인."
+  },
+  {
+   "scene": "fr",
+   "text": "카오르는 강가의 계단식 밭과 석회암 고원, 비가 더 많아요. 와인은 짙고, 타닌이 강하며 신선하고, 숙성될수록 좋아져요."
+  },
+  {
+   "scene": "ar",
+   "text": "멘도사는 안데스 기슭의 사막, 해발 1600미터까지. 햇살은 강하고 밤은 서늘해요. 와인은 보랏빛에 과일향이 풍부하고 타닌은 부드러워요."
+  },
+  {
+   "scene": "pay",
+   "text": "한마디로, 태어난 곳은 프랑스, 자란 곳은 아르헨티나."
+  },
+  {
+   "scene": "ask",
+   "text": "알고 계셨나요?"
+  },
+  {
+   "scene": "ask",
+   "text": "말벡이 아르헨티나 포도라고 우기는 친구에게 보내 주세요."
+  },
+  {
+   "scene": "end",
+   "text": "The Wine Goat에서 WSET 시험을 준비하거나, 게임으로 와인을 알아가세요.",
+   "say": "<sub alias=\"더 와인 고트\">The Wine Goat</sub>에서 <sub alias=\"더블유 에스 이 티\">WSET</sub> 시험을 준비하거나, 게임으로 와인을 알아가세요."
+  }
+ ]
+}

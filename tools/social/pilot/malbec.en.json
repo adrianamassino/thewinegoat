@@ -1,0 +1,205 @@
+{
+ "topic": "malbec",
+ "lang": "en",
+ "voice": "bf_emma",
+ "id": "malbec-origini",
+ "labels": {
+  "q1": "Is Malbec",
+  "q2": "Argentine?",
+  "born1": "Born",
+  "born2": "in France",
+  "france": "France",
+  "southwest": "South-West",
+  "cahors": "Cahors",
+  "lot": "Lot river",
+  "bordeaux": "Bordeaux",
+  "paris": "Paris",
+  "england": "England",
+  "cot": "Côt",
+  "aux": "Auxerrois",
+  "black": "black wine",
+  "middle": "Middle Ages",
+  "name": "the name",
+  "malbec": "mal bec",
+  "badmouth": "bad mouth",
+  "sour": "harsh taste",
+  "legend": "Legend",
+  "grower": "grower",
+  "theory": "the most accepted theory",
+  "dna": "DNA",
+  "p1": "Prunelard",
+  "p2": "Magdeleine Noire des Charentes",
+  "kid": "Malbec",
+  "sib": "Merlot",
+  "half": "half-brothers",
+  "mid1800": "mid-1800s",
+  "pouget": "Michel Aimé Pouget",
+  "agronomist": "French agronomist",
+  "mendoza": "Mendoza",
+  "argentina": "Argentina",
+  "andes": "Andes",
+  "frost": "the frost",
+  "frostYear": "1956",
+  "haAr": "47,000 ha",
+  "haFr": "4,200 ha",
+  "haArL": "Malbec in Argentina",
+  "haFrL": "Cahors vineyard",
+  "times": "over 10×",
+  "same": "Same grape,",
+  "two": "two wines",
+  "frA": "river terraces",
+  "frB": "limestone",
+  "frC": "more rain",
+  "frD": "dark",
+  "frE": "tannic",
+  "frF": "fresh",
+  "frG": "improves with age",
+  "arA": "desert",
+  "arB": "up to 1,600 m",
+  "arC": "lots of sun",
+  "arD": "cool nights",
+  "arE": "purple",
+  "arF": "fruity",
+  "arG": "soft tannins",
+  "end1": "French by birth,",
+  "end2": "Argentine by adoption",
+  "comment": "Send it to that friend"
+ },
+ "anchors": {
+  "origin:sudovest": "south-west",
+  "origin:cahors": "Cahors",
+  "origin:lot": "Lot",
+  "origin:côt": "Côt",
+  "origin:auxerrois": "Auxerrois",
+  "black:nero": "black",
+  "route:medioevo": "Middle",
+  "route:bordeaux": "Bordeaux",
+  "route:linghilterra": "England",
+  "name:mal": "mal",
+  "name:bocca": "bad",
+  "name:aspro": "harsh",
+  "name:leggenda": "legend",
+  "name:teoria": "theory",
+  "name:malbeck": "Malbeck",
+  "name:bordeaux": "Bordeaux",
+  "dna:prunelard": "Prunelard",
+  "dna:magdeleine": "Magdeleine",
+  "dna:merlot": "Merlot",
+  "trip:ottocento": "mid-1800s",
+  "trip:pouget": "Pouget",
+  "trip:mendoza": "Mendoza",
+  "trip:argentina": "Argentina",
+  "frost:1956": "1956",
+  "frost:vigne": "vineyards",
+  "ha:47000": "47,000",
+  "ha:dieci": "ten",
+  "ha:cahors": "Cahors",
+  "fr:terrazze": "terraces",
+  "fr:calcare": "limestone",
+  "fr:pioggia": "rain",
+  "fr:scuro": "dark",
+  "fr:tannico": "tannic",
+  "fr:fresco": "fresh",
+  "fr:migliora": "improves",
+  "ar:deserto": "desert",
+  "ar:ande": "Andes",
+  "ar:1600": "1,600",
+  "ar:sole": "sun",
+  "ar:notti": "nights",
+  "ar:viola": "purple",
+  "ar:fruttato": "fruity",
+  "ar:tannini": "tannins",
+  "pay:nascita": "birth",
+  "pay:dadozione": "adoption"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Malbec is Argentina’s signature wine."
+  },
+  {
+   "scene": "hook",
+   "text": "But it was born in France."
+  },
+  {
+   "scene": "origin",
+   "text": "In the south-west, around Cahors, along the Lot river.",
+   "say": "In the south-west, around Kahor, along the Lot river."
+  },
+  {
+   "scene": "origin",
+   "text": "In France it’s also called Côt, and in Cahors, Auxerrois.",
+   "say": "In France it’s also called Coh, and in Kahor, Ohsehrwah."
+  },
+  {
+   "scene": "black",
+   "text": "It was so dark they called it black wine."
+  },
+  {
+   "scene": "route",
+   "text": "Back in the Middle Ages it sailed down the river to Bordeaux, and from there to England."
+  },
+  {
+   "scene": "name",
+   "text": "And the name? Some say it comes from «mal bec»: bad mouth, for its harsh taste.",
+   "say": "And the name? Some say it comes from «mal beck»: bad mouth, for its harsh taste."
+  },
+  {
+   "scene": "name",
+   "text": "But that’s a legend: the most accepted theory is the surname of a grower, Malbeck, who spread it near Bordeaux."
+  },
+  {
+   "scene": "dna",
+   "text": "DNA revealed its parents: Prunelard and Magdeleine Noire des Charentes, the same mother as Merlot.",
+   "say": "DNA revealed its parents: Proonelar and Madlenn Nwar day Sharont, the same mother as Merlot."
+  },
+  {
+   "scene": "dna",
+   "text": "Malbec and Merlot are half-brothers!"
+  },
+  {
+   "scene": "trip",
+   "text": "In the mid-1800s, the French agronomist Michel Aimé Pouget took it to Mendoza, in Argentina.",
+   "say": "In the mid-1800s, the French agronomist Meeshell Emmay Poozhay took it to Mendoza, in Argentina."
+  },
+  {
+   "scene": "frost",
+   "text": "Meanwhile in France, the frost of 1956 wiped out almost all the vineyards of Cahors.",
+   "say": "Meanwhile in France, the frost of 1956 wiped out almost all the vineyards of Kahor."
+  },
+  {
+   "scene": "ha",
+   "text": "Today Argentina grows over 47,000 hectares of it: more than ten times the whole vineyard of Cahors.",
+   "say": "Today Argentina grows over 47,000 hectares of it: more than ten times the whole vineyard of Kahor."
+  },
+  {
+   "scene": "diff",
+   "text": "Same grape, two different wines."
+  },
+  {
+   "scene": "fr",
+   "text": "In Cahors: terraces along the river and limestone plateaus, with more rain. The wine is dark, tannic and fresh, and improves with age.",
+   "say": "In Kahor: terraces along the river and limestone plateaus, with more rain. The wine is dark, tannic and fresh, and improves with age."
+  },
+  {
+   "scene": "ar",
+   "text": "In Mendoza: desert at the foot of the Andes, up to 1,600 metres, lots of sun and cool nights. The wine is purple, fruity, with soft tannins."
+  },
+  {
+   "scene": "pay",
+   "text": "In short: French by birth, Argentine by adoption."
+  },
+  {
+   "scene": "ask",
+   "text": "Did you know?"
+  },
+  {
+   "scene": "ask",
+   "text": "Send this to the friend who swears Malbec is Argentine."
+  },
+  {
+   "scene": "end",
+   "text": "On The Wine Goat you can train for your WSET exam, or simply learn about wine by playing."
+  }
+ ]
+}

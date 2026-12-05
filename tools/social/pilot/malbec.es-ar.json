@@ -1,0 +1,208 @@
+{
+ "topic": "malbec",
+ "lang": "es-ar",
+ "voice": "es-AR-ElenaNeural",
+ "rate": "+5%",
+ "id": "malbec-origini",
+ "labels": {
+  "q1": "El Malbec",
+  "q2": "¿es argentino?",
+  "born1": "Nació",
+  "born2": "en Francia",
+  "france": "Francia",
+  "southwest": "Suroeste",
+  "cahors": "Cahors",
+  "lot": "río Lot",
+  "bordeaux": "Burdeos",
+  "paris": "París",
+  "england": "Inglaterra",
+  "cot": "Côt",
+  "aux": "Auxerrois",
+  "black": "vino negro",
+  "middle": "Edad Media",
+  "name": "el nombre",
+  "malbec": "mal bec",
+  "badmouth": "mala boca",
+  "sour": "sabor áspero",
+  "legend": "Leyenda",
+  "grower": "viñatero",
+  "theory": "la teoría más aceptada",
+  "dna": "ADN",
+  "p1": "Prunelard",
+  "p2": "Magdeleine Noire des Charentes",
+  "kid": "Malbec",
+  "sib": "Merlot",
+  "half": "medio hermanos",
+  "mid1800": "mediados del siglo XIX",
+  "pouget": "Michel Aimé Pouget",
+  "agronomist": "agrónomo francés",
+  "mendoza": "Mendoza",
+  "argentina": "Argentina",
+  "andes": "Andes",
+  "frost": "la helada",
+  "frostYear": "1956",
+  "haAr": "47.000 ha",
+  "haFr": "4.200 ha",
+  "haArL": "Malbec en Argentina",
+  "haFrL": "viñedo de Cahors",
+  "times": "más de 10×",
+  "same": "Misma uva,",
+  "two": "dos vinos",
+  "frA": "terrazas junto al río",
+  "frB": "caliza",
+  "frC": "más lluvia",
+  "frD": "oscuro",
+  "frE": "tánico",
+  "frF": "fresco",
+  "frG": "mejora con los años",
+  "arA": "desierto",
+  "arB": "hasta 1.600 m",
+  "arC": "mucho sol",
+  "arD": "noches frescas",
+  "arE": "violáceo",
+  "arF": "frutado",
+  "arG": "taninos suaves",
+  "end1": "Francés de nacimiento,",
+  "end2": "argentino por adopción",
+  "comment": "Mandáselo a ese amigo"
+ },
+ "anchors": {
+  "origin:sudovest": "suroeste",
+  "origin:cahors": "Cahors",
+  "origin:lot": "Lot",
+  "origin:côt": "Côt",
+  "origin:auxerrois": "Auxerrois",
+  "black:nero": "negro",
+  "route:medioevo": "Media",
+  "route:bordeaux": "Burdeos",
+  "route:linghilterra": "Inglaterra",
+  "name:mal": "mal",
+  "name:bocca": "mala",
+  "name:aspro": "áspero",
+  "name:leggenda": "leyenda",
+  "name:teoria": "teoría",
+  "name:malbeck": "Malbeck",
+  "name:bordeaux": "Burdeos",
+  "dna:prunelard": "Prunelard",
+  "dna:magdeleine": "Magdeleine",
+  "dna:merlot": "Merlot",
+  "trip:ottocento": "siglo",
+  "trip:pouget": "Pouget",
+  "trip:mendoza": "Mendoza",
+  "trip:argentina": "Argentina",
+  "frost:1956": "1956",
+  "frost:vigne": "viñedos",
+  "ha:47000": "47.000",
+  "ha:dieci": "diez",
+  "ha:cahors": "Cahors",
+  "fr:terrazze": "terrazas",
+  "fr:calcare": "caliza",
+  "fr:pioggia": "lluvia",
+  "fr:scuro": "oscuro",
+  "fr:tannico": "tánico",
+  "fr:fresco": "fresco",
+  "fr:migliora": "mejora",
+  "ar:deserto": "desierto",
+  "ar:ande": "Andes",
+  "ar:1600": "1.600",
+  "ar:sole": "sol",
+  "ar:notti": "noches",
+  "ar:viola": "violáceo",
+  "ar:fruttato": "frutado",
+  "ar:tannini": "taninos",
+  "pay:nascita": "nacimiento",
+  "pay:dadozione": "adopción"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "El Malbec es el vino emblema de la Argentina."
+  },
+  {
+   "scene": "hook",
+   "text": "Pero nació en Francia."
+  },
+  {
+   "scene": "origin",
+   "text": "En el suroeste, alrededor de Cahors, a lo largo del río Lot.",
+   "say": "En el suroeste, alrededor de <sub alias=\"Caór\">Cahors</sub>, a lo largo del río Lot."
+  },
+  {
+   "scene": "origin",
+   "text": "En Francia también se llama Côt, y en Cahors, Auxerrois.",
+   "say": "En Francia también se llama <sub alias=\"Có\">Côt</sub>, y en <sub alias=\"Caór\">Cahors</sub>, <sub alias=\"Oserruá\">Auxerrois</sub>."
+  },
+  {
+   "scene": "black",
+   "text": "Era tan oscuro que lo llamaban vino negro."
+  },
+  {
+   "scene": "route",
+   "text": "Ya en la Edad Media bajaba por el río hasta Burdeos, y de ahí salía para Inglaterra."
+  },
+  {
+   "scene": "name",
+   "text": "¿Y el nombre? Dicen que viene de «mal bec»: mala boca, por su sabor áspero."
+  },
+  {
+   "scene": "name",
+   "text": "Pero es una leyenda: la teoría más aceptada es el apellido de un viñatero, Malbeck, que lo habría difundido cerca de Burdeos.",
+   "say": "Pero es una leyenda: la teoría más aceptada es el apellido de un viñatero, <sub alias=\"Málbec\">Malbeck</sub>, que lo habría difundido cerca de Burdeos."
+  },
+  {
+   "scene": "dna",
+   "text": "El ADN reveló a sus padres: el Prunelard y la Magdeleine Noire des Charentes, la misma madre del Merlot.",
+   "say": "El ADN reveló a sus padres: el <sub alias=\"Prunelár\">Prunelard</sub> y la <sub alias=\"Magdelén Nuar de Sharánt\">Magdeleine Noire des Charentes</sub>, la misma madre del <sub alias=\"Merló\">Merlot</sub>."
+  },
+  {
+   "scene": "dna",
+   "text": "¡Malbec y Merlot son medio hermanos!",
+   "say": "¡Malbec y <sub alias=\"Merló\">Merlot</sub> son medio hermanos!"
+  },
+  {
+   "scene": "trip",
+   "text": "A mediados del siglo XIX, el agrónomo francés Michel Aimé Pouget lo trae a Mendoza, a la Argentina.",
+   "say": "A mediados del siglo XIX, el agrónomo francés <sub alias=\"Mishél Emé Pushé\">Michel Aimé Pouget</sub> lo trae a Mendoza, a la Argentina."
+  },
+  {
+   "scene": "frost",
+   "text": "En Francia, en cambio, la helada de 1956 destruye casi todos los viñedos de Cahors.",
+   "say": "En Francia, en cambio, la helada de 1956 destruye casi todos los viñedos de <sub alias=\"Caór\">Cahors</sub>."
+  },
+  {
+   "scene": "ha",
+   "text": "Hoy la Argentina tiene más de 47.000 hectáreas: más de diez veces todo el viñedo de Cahors.",
+   "say": "Hoy la Argentina tiene más de 47.000 hectáreas: más de diez veces todo el viñedo de <sub alias=\"Caór\">Cahors</sub>."
+  },
+  {
+   "scene": "diff",
+   "text": "Misma uva, dos vinos distintos."
+  },
+  {
+   "scene": "fr",
+   "text": "En Cahors: terrazas junto al río y mesetas de caliza, con más lluvia. El vino es oscuro, tánico y fresco, y mejora con los años.",
+   "say": "En <sub alias=\"Caór\">Cahors</sub>: terrazas junto al río y mesetas de caliza, con más lluvia. El vino es oscuro, tánico y fresco, y mejora con los años."
+  },
+  {
+   "scene": "ar",
+   "text": "En Mendoza: desierto al pie de los Andes, hasta 1.600 metros, mucho sol y noches frescas. El vino es violáceo, frutado, con taninos suaves."
+  },
+  {
+   "scene": "pay",
+   "text": "En resumen: francés de nacimiento, argentino por adopción."
+  },
+  {
+   "scene": "ask",
+   "text": "¿Lo sabías?"
+  },
+  {
+   "scene": "ask",
+   "text": "Mandáselo al amigo que jura que el Malbec es argentino."
+  },
+  {
+   "scene": "end",
+   "text": "En The Wine Goat entrenás para el examen WSET, o descubrís el vino jugando.",
+   "say": "En <sub alias=\"de uáin góut\">The Wine Goat</sub> entrenás para el examen <sub alias=\"dábliu es i ti\">WSET</sub>, o descubrís el vino jugando."
+  }
+ ]
+}

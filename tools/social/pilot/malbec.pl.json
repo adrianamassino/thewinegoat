@@ -1,0 +1,211 @@
+{
+ "topic": "malbec",
+ "lang": "pl",
+ "voice": "pl-PL-ZofiaNeural",
+ "id": "malbec-origini",
+ "labels": {
+  "q1": "Malbec",
+  "q2": "z Argentyny?",
+  "born1": "Urodzony",
+  "born2": "we Francji",
+  "france": "Francja",
+  "southwest": "Południowy zachód",
+  "cahors": "Cahors",
+  "lot": "rzeka Lot",
+  "bordeaux": "Bordeaux",
+  "paris": "Paryż",
+  "england": "Anglia",
+  "cot": "Côt",
+  "aux": "Auxerrois",
+  "black": "czarne wino",
+  "middle": "Średniowiecze",
+  "name": "nazwa",
+  "malbec": "mal bec",
+  "badmouth": "złe usta",
+  "sour": "cierpki smak",
+  "legend": "Legenda",
+  "grower": "winiarz",
+  "theory": "najbardziej uznana teoria",
+  "dna": "DNA",
+  "p1": "Prunelard",
+  "p2": "Magdeleine Noire des Charentes",
+  "kid": "Malbec",
+  "sib": "Merlot",
+  "half": "przyrodnie rodzeństwo",
+  "mid1800": "połowa XIX w.",
+  "pouget": "Michel Aimé Pouget",
+  "agronomist": "francuski agronom",
+  "mendoza": "Mendoza",
+  "argentina": "Argentyna",
+  "andes": "Andy",
+  "frost": "mróz",
+  "frostYear": "1956",
+  "haAr": "47 000 ha",
+  "haFr": "4200 ha",
+  "haArL": "Malbec w Argentynie",
+  "haFrL": "winnica Cahors",
+  "times": "ponad 10×",
+  "same": "Ten sam szczep,",
+  "two": "dwa wina",
+  "frA": "tarasy nad rzeką",
+  "frB": "wapień",
+  "frC": "więcej deszczu",
+  "frD": "ciemne",
+  "frE": "taniczne",
+  "frF": "świeże",
+  "frG": "zyskuje z wiekiem",
+  "arA": "pustynia",
+  "arB": "do 1600 m",
+  "arC": "dużo słońca",
+  "arD": "chłodne noce",
+  "arE": "fioletowe",
+  "arF": "owocowe",
+  "arG": "miękkie taniny",
+  "end1": "Francuz z urodzenia,",
+  "end2": "Argentyńczyk z wyboru",
+  "comment": "Wyślij to temu znajomemu"
+ },
+ "anchors": {
+  "origin:sudovest": "południowym",
+  "origin:cahors": "Cahors",
+  "origin:lot": "Lot",
+  "origin:côt": "Côt",
+  "origin:auxerrois": "Auxerrois",
+  "black:nero": "czarnym",
+  "route:medioevo": "średniowieczu",
+  "route:bordeaux": "Bordeaux",
+  "route:linghilterra": "Anglii",
+  "name:mal": "mal",
+  "name:bocca": "złe",
+  "name:aspro": "cierpkiego",
+  "name:leggenda": "legenda",
+  "name:teoria": "teoria",
+  "name:malbeck": "Malbeck",
+  "name:bordeaux": "Bordeaux",
+  "dna:prunelard": "Prunelard",
+  "dna:magdeleine": "Magdeleine",
+  "dna:merlot": "Merlota",
+  "trip:ottocento": "wieku",
+  "trip:pouget": "Pouget",
+  "trip:mendoza": "Mendozy",
+  "trip:argentina": "Argentynie",
+  "frost:1956": "1956",
+  "frost:vigne": "winnice",
+  "ha:47000": "47 000",
+  "ha:dieci": "dziesięć",
+  "ha:cahors": "Cahors",
+  "fr:terrazze": "tarasy",
+  "fr:calcare": "wapienne",
+  "fr:pioggia": "deszczu",
+  "fr:scuro": "ciemne",
+  "fr:tannico": "taniczne",
+  "fr:fresco": "świeże",
+  "fr:migliora": "zyskuje",
+  "ar:deserto": "pustynia",
+  "ar:ande": "Andów",
+  "ar:1600": "1600",
+  "ar:sole": "słońca",
+  "ar:notti": "noce",
+  "ar:viola": "fioletowe",
+  "ar:fruttato": "owocowe",
+  "ar:tannini": "taninami",
+  "pay:nascita": "urodzenia",
+  "pay:dadozione": "wyboru"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Malbec to wizytówka Argentyny.",
+   "say": "<sub alias=\"Malbek\">Malbec</sub> to wizytówka Argentyny."
+  },
+  {
+   "scene": "hook",
+   "text": "Ale urodził się we Francji."
+  },
+  {
+   "scene": "origin",
+   "text": "Na południowym zachodzie, wokół Cahors, wzdłuż rzeki Lot.",
+   "say": "Na południowym zachodzie, wokół <sub alias=\"Kaor\">Cahors</sub>, wzdłuż rzeki Lot."
+  },
+  {
+   "scene": "origin",
+   "text": "We Francji nazywa się też Côt, a w Cahors: Auxerrois.",
+   "say": "We Francji nazywa się też <sub alias=\"Ko\">Côt</sub>, a w <sub alias=\"Kaor\">Cahors</sub>: <sub alias=\"Oserua\">Auxerrois</sub>."
+  },
+  {
+   "scene": "black",
+   "text": "Był tak ciemny, że nazywano go czarnym winem."
+  },
+  {
+   "scene": "route",
+   "text": "Już w średniowieczu spływał rzeką do Bordeaux, a stamtąd płynął do Anglii.",
+   "say": "Już w średniowieczu spływał rzeką do <sub alias=\"Bordo\">Bordeaux</sub>, a stamtąd płynął do Anglii."
+  },
+  {
+   "scene": "name",
+   "text": "A nazwa? Podobno pochodzi od «mal bec»: złe usta, z powodu cierpkiego smaku.",
+   "say": "A nazwa? Podobno pochodzi od «<sub alias=\"mal bek\">mal bec</sub>»: złe usta, z powodu cierpkiego smaku."
+  },
+  {
+   "scene": "name",
+   "text": "Ale to legenda: najbardziej uznana teoria mówi o nazwisku winiarza, Malbeck, który miał go rozpowszechnić koło Bordeaux.",
+   "say": "Ale to legenda: najbardziej uznana teoria mówi o nazwisku winiarza, <sub alias=\"Malbek\">Malbeck</sub>, który miał go rozpowszechnić koło <sub alias=\"Bordo\">Bordeaux</sub>."
+  },
+  {
+   "scene": "dna",
+   "text": "DNA ujawniło jego rodziców: Prunelard i Magdeleine Noire des Charentes, która jest też matką Merlota.",
+   "say": "DNA ujawniło jego rodziców: <sub alias=\"Prünelar\">Prunelard</sub> i <sub alias=\"Magdelen Nuar de Szarant\">Magdeleine Noire des Charentes</sub>, która jest też matką Merlota."
+  },
+  {
+   "scene": "dna",
+   "text": "Malbec i Merlot to przyrodnie rodzeństwo!",
+   "say": "<sub alias=\"Malbek\">Malbec</sub> i <sub alias=\"Merlo\">Merlot</sub> to przyrodnie rodzeństwo!"
+  },
+  {
+   "scene": "trip",
+   "text": "W połowie XIX wieku francuski agronom Michel Aimé Pouget zabrał go do Mendozy, w Argentynie.",
+   "say": "W połowie XIX wieku francuski agronom <sub alias=\"Miszel Eme Puże\">Michel Aimé Pouget</sub> zabrał go do Mendozy, w Argentynie."
+  },
+  {
+   "scene": "frost",
+   "text": "We Francji natomiast mróz z 1956 roku zniszczył prawie wszystkie winnice w Cahors.",
+   "say": "We Francji natomiast mróz z 1956 roku zniszczył prawie wszystkie winnice w <sub alias=\"Kaor\">Cahors</sub>."
+  },
+  {
+   "scene": "ha",
+   "text": "Dziś Argentyna uprawia go na ponad 47 000 hektarach: ponad dziesięć razy więcej niż cała winnica Cahors.",
+   "say": "Dziś Argentyna uprawia go na ponad 47 000 hektarach: ponad dziesięć razy więcej niż cała winnica <sub alias=\"Kaor\">Cahors</sub>."
+  },
+  {
+   "scene": "diff",
+   "text": "Ten sam szczep, dwa różne wina."
+  },
+  {
+   "scene": "fr",
+   "text": "W Cahors: tarasy nad rzeką i wapienne płaskowyże, więcej deszczu. Wino jest ciemne, taniczne i świeże, i zyskuje z wiekiem.",
+   "say": "W <sub alias=\"Kaor\">Cahors</sub>: tarasy nad rzeką i wapienne płaskowyże, więcej deszczu. Wino jest ciemne, taniczne i świeże, i zyskuje z wiekiem."
+  },
+  {
+   "scene": "ar",
+   "text": "W Mendozie: pustynia u stóp Andów, do 1600 metrów, dużo słońca i chłodne noce. Wino jest fioletowe, owocowe, z miękkimi taninami."
+  },
+  {
+   "scene": "pay",
+   "text": "Krótko mówiąc: Francuz z urodzenia, Argentyńczyk z wyboru."
+  },
+  {
+   "scene": "ask",
+   "text": "Wiedzieliście?"
+  },
+  {
+   "scene": "ask",
+   "text": "Wyślij to znajomemu, który przysięga, że Malbec jest z Argentyny.",
+   "say": "Wyślij to znajomemu, który przysięga, że <sub alias=\"Malbek\">Malbec</sub> jest z Argentyny."
+  },
+  {
+   "scene": "end",
+   "text": "W The Wine Goat przygotujesz się do egzaminu WSET albo poznasz wino przez zabawę.",
+   "say": "W <sub alias=\"de łajn gołt\">The Wine Goat</sub> przygotujesz się do egzaminu <sub alias=\"dablju es i ti\">WSET</sub> albo poznasz wino przez zabawę."
+  }
+ ]
+}

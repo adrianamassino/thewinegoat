@@ -1,0 +1,211 @@
+{
+ "topic": "malbec",
+ "lang": "de",
+ "voice": "de-DE-SeraphinaMultilingualNeural",
+ "rate": "+14%",
+ "id": "malbec-origini",
+ "labels": {
+  "q1": "Ist Malbec",
+  "q2": "argentinisch?",
+  "born1": "Geboren",
+  "born2": "in Frankreich",
+  "france": "Frankreich",
+  "southwest": "Südwesten",
+  "cahors": "Cahors",
+  "lot": "Fluss Lot",
+  "bordeaux": "Bordeaux",
+  "paris": "Paris",
+  "england": "England",
+  "cot": "Côt",
+  "aux": "Auxerrois",
+  "black": "schwarzer Wein",
+  "middle": "Mittelalter",
+  "name": "der Name",
+  "malbec": "mal bec",
+  "badmouth": "schlechter Mund",
+  "sour": "herber Geschmack",
+  "legend": "Legende",
+  "grower": "Winzer",
+  "theory": "die anerkannteste Theorie",
+  "dna": "DNA",
+  "p1": "Prunelard",
+  "p2": "Magdeleine Noire des Charentes",
+  "kid": "Malbec",
+  "sib": "Merlot",
+  "half": "Halbgeschwister",
+  "mid1800": "Mitte 19. Jh.",
+  "pouget": "Michel Aimé Pouget",
+  "agronomist": "französischer Agronom",
+  "mendoza": "Mendoza",
+  "argentina": "Argentinien",
+  "andes": "Anden",
+  "frost": "der Frost",
+  "frostYear": "1956",
+  "haAr": "47.000 ha",
+  "haFr": "4.200 ha",
+  "haArL": "Malbec in Argentinien",
+  "haFrL": "Rebfläche Cahors",
+  "times": "über 10×",
+  "same": "Gleiche Traube,",
+  "two": "zwei Weine",
+  "frA": "Flussterrassen",
+  "frB": "Kalk",
+  "frC": "mehr Regen",
+  "frD": "dunkel",
+  "frE": "tanninreich",
+  "frF": "frisch",
+  "frG": "gewinnt mit den Jahren",
+  "arA": "Wüste",
+  "arB": "bis 1.600 m",
+  "arC": "viel Sonne",
+  "arD": "kühle Nächte",
+  "arE": "violett",
+  "arF": "fruchtig",
+  "arG": "weiche Tannine",
+  "end1": "Gebürtiger Franzose,",
+  "end2": "Wahlargentinier",
+  "comment": "Schick das diesem Freund"
+ },
+ "anchors": {
+  "origin:sudovest": "Südwesten",
+  "origin:cahors": "Cahors",
+  "origin:lot": "Lot",
+  "origin:côt": "Côt",
+  "origin:auxerrois": "Auxerrois",
+  "black:nero": "schwarzen",
+  "route:medioevo": "Mittelalter",
+  "route:bordeaux": "Bordeaux",
+  "route:linghilterra": "England",
+  "name:mal": "mal",
+  "name:bocca": "schlechter",
+  "name:aspro": "herben",
+  "name:leggenda": "Legende",
+  "name:teoria": "Theorie",
+  "name:malbeck": "Malbeck",
+  "name:bordeaux": "Bordeaux",
+  "dna:prunelard": "Prunelard",
+  "dna:magdeleine": "Magdeleine",
+  "dna:merlot": "Merlot",
+  "trip:ottocento": "Jahrhunderts",
+  "trip:pouget": "Pouget",
+  "trip:mendoza": "Mendoza",
+  "trip:argentina": "Argentinien",
+  "frost:1956": "1956",
+  "frost:vigne": "Reben",
+  "ha:47000": "47.000",
+  "ha:dieci": "zehnmal",
+  "ha:cahors": "Cahors",
+  "fr:terrazze": "Terrassen",
+  "fr:calcare": "Kalkplateaus",
+  "fr:pioggia": "Regen",
+  "fr:scuro": "dunkel",
+  "fr:tannico": "tanninreich",
+  "fr:fresco": "frisch",
+  "fr:migliora": "gewinnt",
+  "ar:deserto": "Wüste",
+  "ar:ande": "Anden",
+  "ar:1600": "1.600",
+  "ar:sole": "Sonne",
+  "ar:notti": "Nächte",
+  "ar:viola": "violett",
+  "ar:fruttato": "fruchtig",
+  "ar:tannini": "Tanninen",
+  "pay:nascita": "gebürtiger",
+  "pay:dadozione": "Wahlargentinier"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Malbec ist der Vorzeigewein Argentiniens."
+  },
+  {
+   "scene": "hook",
+   "text": "Doch geboren wurde er in Frankreich."
+  },
+  {
+   "scene": "origin",
+   "text": "Im Südwesten, rund um Cahors, entlang des Flusses Lot.",
+   "say": "Im Südwesten, rund um <lang xml:lang=\"fr-FR\">Cahors</lang>, entlang des Flusses Lot."
+  },
+  {
+   "scene": "origin",
+   "text": "In Frankreich heißt er auch Côt, und in Cahors nennt man ihn Auxerrois.",
+   "say": "In Frankreich heißt er auch <lang xml:lang=\"fr-FR\">Côt</lang>, und in <lang xml:lang=\"fr-FR\">Cahors</lang> nennt man ihn <lang xml:lang=\"fr-FR\">Auxerrois</lang>."
+  },
+  {
+   "scene": "black",
+   "text": "Er war so dunkel, dass man ihn schwarzen Wein nannte."
+  },
+  {
+   "scene": "route",
+   "text": "Schon im Mittelalter fuhr er den Fluss hinab bis Bordeaux, und von dort nach England.",
+   "say": "Schon im Mittelalter fuhr er den Fluss hinab bis <lang xml:lang=\"fr-FR\">Bordeaux</lang>, und von dort nach England."
+  },
+  {
+   "scene": "name",
+   "text": "Und der Name? Angeblich von «mal bec»: schlechter Mund, wegen des herben Geschmacks.",
+   "say": "Und der Name? Angeblich von «<lang xml:lang=\"fr-FR\">mal bec</lang>»: schlechter Mund, wegen des herben Geschmacks."
+  },
+  {
+   "scene": "name",
+   "text": "Aber das ist eine Legende: Die anerkannteste Theorie ist der Nachname eines Winzers, Malbeck, der ihn bei Bordeaux verbreitet haben soll.",
+   "say": "Aber das ist eine Legende: Die anerkannteste Theorie ist der Nachname eines Winzers, <lang xml:lang=\"fr-FR\">Malbeck</lang>, der ihn bei <lang xml:lang=\"fr-FR\">Bordeaux</lang> verbreitet haben soll."
+  },
+  {
+   "scene": "dna",
+   "text": "Die DNA verriet seine Eltern: Prunelard und Magdeleine Noire des Charentes, dieselbe Mutter wie beim Merlot.",
+   "say": "Die DNA verriet seine Eltern: <lang xml:lang=\"fr-FR\">Prunelard</lang> und <lang xml:lang=\"fr-FR\">Magdeleine Noire des Charentes</lang>, dieselbe Mutter wie beim <lang xml:lang=\"fr-FR\">Merlot</lang>."
+  },
+  {
+   "scene": "dna",
+   "text": "Malbec und Merlot sind Halbgeschwister!",
+   "say": "Malbec und <lang xml:lang=\"fr-FR\">Merlot</lang> sind Halbgeschwister!"
+  },
+  {
+   "scene": "trip",
+   "text": "Mitte des 19. Jahrhunderts brachte der französische Agronom Michel Aimé Pouget ihn nach Mendoza, in Argentinien.",
+   "say": "Mitte des 19. Jahrhunderts brachte der französische Agronom <lang xml:lang=\"fr-FR\">Michel Aimé Pouget</lang> ihn nach <lang xml:lang=\"es-AR\">Mendoza</lang>, in Argentinien."
+  },
+  {
+   "scene": "frost",
+   "text": "In Frankreich dagegen zerstörte der Frost von 1956 fast alle Reben in Cahors.",
+   "say": "In Frankreich dagegen zerstörte der Frost von 1956 fast alle Reben in <lang xml:lang=\"fr-FR\">Cahors</lang>."
+  },
+  {
+   "scene": "ha",
+   "text": "Heute wachsen in Argentinien über 47.000 Hektar: mehr als zehnmal so viel wie die ganze Rebfläche von Cahors.",
+   "say": "Heute wachsen in Argentinien über 47.000 Hektar: mehr als zehnmal so viel wie die ganze Rebfläche von <lang xml:lang=\"fr-FR\">Cahors</lang>."
+  },
+  {
+   "scene": "diff",
+   "text": "Gleiche Traube, zwei verschiedene Weine."
+  },
+  {
+   "scene": "fr",
+   "text": "In Cahors: Terrassen am Fluss und Kalkplateaus, mit mehr Regen. Der Wein ist dunkel, tanninreich und frisch, und er gewinnt mit den Jahren.",
+   "say": "In <lang xml:lang=\"fr-FR\">Cahors</lang>: Terrassen am Fluss und Kalkplateaus, mit mehr Regen. Der Wein ist dunkel, tanninreich und frisch, und er gewinnt mit den Jahren."
+  },
+  {
+   "scene": "ar",
+   "text": "In Mendoza: Wüste am Fuß der Anden, bis 1.600 Meter hoch, viel Sonne und kühle Nächte. Der Wein ist violett, fruchtig, mit weichen Tanninen.",
+   "say": "In <lang xml:lang=\"es-AR\">Mendoza</lang>: Wüste am Fuß der Anden, bis 1.600 Meter hoch, viel Sonne und kühle Nächte. Der Wein ist violett, fruchtig, mit weichen Tanninen."
+  },
+  {
+   "scene": "pay",
+   "text": "Kurz gesagt: gebürtiger Franzose, Wahlargentinier."
+  },
+  {
+   "scene": "ask",
+   "text": "Hast du das gewusst?"
+  },
+  {
+   "scene": "ask",
+   "text": "Schick das dem Freund, der schwört, Malbec sei argentinisch."
+  },
+  {
+   "scene": "end",
+   "text": "Bei The Wine Goat trainierst du für die WSET-Prüfung oder entdeckst Wein ganz spielerisch.",
+   "say": "Bei The Wine Goat trainierst du für die <sub alias=\"dabbelju es i ti\">WSET</sub>-Prüfung oder entdeckst Wein ganz spielerisch."
+  }
+ ]
+}
