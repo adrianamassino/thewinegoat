@@ -1,0 +1,119 @@
+{
+ "id": "barossa",
+ "lang": "it",
+ "topic": "barossa",
+ "labels": {
+  "a1": "Viti che danno uva",
+  "a2": "da più di 150 anni",
+  "au": "Australia",
+  "bv": "Barossa Valley",
+  "adl": "Adelaide",
+  "y1800": "metà Ottocento",
+  "phyl": "fillossera",
+  "eu": "Europa",
+  "quar": "quarantena",
+  "own": "radici proprie",
+  "nograft": "nessun innesto",
+  "charter": "Barossa Old Vine Charter",
+  "ov": "Old Vine",
+  "sv": "Survivor",
+  "cv": "Centenarian",
+  "av": "Ancestor",
+  "less": "meno uva",
+  "deep": "radici profonde",
+  "shz": "Shiraz",
+  "gre": "Grenache",
+  "mou": "Mourvèdre",
+  "end1": "Una vite può vivere",
+  "end2": "più di chi l’ha piantata"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In Australia ci sono viti che danno uva da più di centocinquant’anni.",
+   "t": 0.35,
+   "d": 3.608
+  },
+  {
+   "i": 1,
+   "scene": "where",
+   "text": "Siamo nella Barossa Valley, vicino ad Adelaide.",
+   "t": 4.378,
+   "d": 2.898
+  },
+  {
+   "i": 2,
+   "scene": "old",
+   "text": "Le prime viti arrivarono con i coloni europei, a metà dell’Ottocento.",
+   "t": 7.695,
+   "d": 4.242
+  },
+  {
+   "i": 3,
+   "scene": "phyl",
+   "text": "Quando la fillossera devastò i vigneti d’Europa, l’Australia Meridionale si difese con una quarantena severa.",
+   "t": 12.357,
+   "d": 5.712
+  },
+  {
+   "i": 4,
+   "scene": "roots",
+   "text": "Così molte viti vivono ancora sulle loro radici, senza innesto.",
+   "t": 18.489,
+   "d": 3.915
+  },
+  {
+   "i": 5,
+   "scene": "charter",
+   "text": "Nel 2009 la Barossa ha creato una carta per proteggere le viti vecchie.",
+   "t": 22.824,
+   "d": 3.947
+  },
+  {
+   "i": 6,
+   "scene": "levels",
+   "text": "Old Vine: almeno trentacinque anni. Survivor: settanta. Centenarian: cento. Ancestor: centoventicinque.",
+   "t": 27.191,
+   "d": 9.329
+  },
+  {
+   "i": 7,
+   "scene": "less",
+   "text": "Le viti vecchie danno meno uva, e hanno radici profonde.",
+   "t": 36.94,
+   "d": 3.489
+  },
+  {
+   "i": 8,
+   "scene": "grapes",
+   "text": "Molte sono di Shiraz, ma ci sono anche Grenache e Mourvèdre.",
+   "t": 40.849,
+   "d": 3.625
+  },
+  {
+   "i": 9,
+   "scene": "pay",
+   "text": "Una vite può vivere più a lungo di chi l’ha piantata.",
+   "t": 44.894,
+   "d": 2.835
+  },
+  {
+   "i": 10,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 48.428,
+   "d": 0.902
+  },
+  {
+   "i": 11,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 50.23,
+   "d": 5.154
+  }
+ ],
+ "dur": 58.58,
+ "voiceEnd": 55.38
+}

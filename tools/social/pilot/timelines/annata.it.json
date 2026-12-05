@@ -1,0 +1,109 @@
+{
+ "id": "annata",
+ "lang": "it",
+ "topic": "annata",
+ "labels": {
+  "a1": "Che cosa vuol dire",
+  "a2": "questo numero?",
+  "harvest": "l’anno della vendemmia",
+  "notbottle": "non dell’imbottigliamento",
+  "eu": "in Europa",
+  "p85": "almeno 85%",
+  "sun": "sole",
+  "rain": "pioggia",
+  "cold": "freddo",
+  "hail": "grandine",
+  "same": "stesso vino, annate diverse",
+  "nv": "senza annata",
+  "blend": "vini di anni diversi",
+  "style": "sempre lo stesso stile",
+  "mill": "millesimato",
+  "jan": "vendemmia a gennaio",
+  "prev": "in etichetta: l’anno prima",
+  "end1": "Un numero piccolo,",
+  "end2": "un anno intero in vigna",
+  "janShort": "GENNAIO"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Il numero sull’etichetta non è l’anno in cui il vino è stato imbottigliato.",
+   "t": 0.35,
+   "d": 3.731
+  },
+  {
+   "i": 1,
+   "scene": "hook",
+   "text": "È l’annata: l’anno in cui è stata raccolta l’uva.",
+   "t": 4.281,
+   "d": 2.964
+  },
+  {
+   "i": 2,
+   "scene": "rule",
+   "text": "In Europa, se l’annata è scritta in etichetta, almeno l’85% dell’uva deve venire da quell’anno.",
+   "t": 7.664,
+   "d": 6.248
+  },
+  {
+   "i": 3,
+   "scene": "weather",
+   "text": "E ogni anno il tempo è diverso: sole, pioggia, freddo, grandine.",
+   "t": 14.332,
+   "d": 5.065
+  },
+  {
+   "i": 4,
+   "scene": "change",
+   "text": "Per questo lo stesso vino può cambiare da un’annata all’altra.",
+   "t": 19.817,
+   "d": 3.046
+  },
+  {
+   "i": 5,
+   "scene": "nv",
+   "text": "Molti Champagne invece non hanno annata: mescolano vini di anni diversi, per avere sempre lo stesso stile.",
+   "t": 23.283,
+   "d": 5.992
+  },
+  {
+   "i": 6,
+   "scene": "mill",
+   "text": "Quando un’annata è speciale, nasce lo Champagne millesimato.",
+   "t": 29.695,
+   "d": 3.464
+  },
+  {
+   "i": 7,
+   "scene": "jan",
+   "text": "E un vino fatto con uva raccolta a gennaio? In etichetta porta l’anno prima.",
+   "t": 33.579,
+   "d": 4.537
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Un numero piccolo, che racconta un anno intero in vigna.",
+   "t": 38.536,
+   "d": 3.33
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 42.566,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 44.367,
+   "d": 5.154
+  }
+ ],
+ "dur": 52.72,
+ "voiceEnd": 49.52
+}

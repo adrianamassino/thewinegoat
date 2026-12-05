@@ -1,0 +1,108 @@
+{
+ "id": "acidita",
+ "lang": "it",
+ "topic": "acidita",
+ "labels": {
+  "a1": "L’acquolina in bocca?",
+  "a2": "È l’acidità",
+  "ph": "pH 3–4",
+  "lemon": "limone",
+  "water": "acqua",
+  "tart": "tartarico",
+  "mal": "malico",
+  "apple": "mela verde",
+  "acid": "acidità",
+  "sugar": "zucchero",
+  "cool": "clima fresco",
+  "warm": "clima caldo",
+  "malo": "fermentazione malolattica",
+  "lac": "lattico",
+  "soft": "più morbido",
+  "fresh": "freschezza",
+  "fat": "cibi grassi",
+  "end1": "L’acidità è",
+  "end2": "la freschezza del vino"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Se un vino ti fa venire l’acquolina in bocca, è merito della sua acidità.",
+   "t": 0.35,
+   "d": 4.011
+  },
+  {
+   "i": 1,
+   "scene": "ph",
+   "text": "Il vino è acido: quasi tutti i vini hanno un pH tra 3 e 4.",
+   "t": 4.781,
+   "d": 3.97
+  },
+  {
+   "i": 2,
+   "scene": "acids",
+   "text": "Gli acidi principali dell’uva sono due: il tartarico e il malico.",
+   "t": 9.172,
+   "d": 3.97
+  },
+  {
+   "i": 3,
+   "scene": "malic",
+   "text": "Il malico è lo stesso acido delle mele verdi.",
+   "t": 13.562,
+   "d": 2.541
+  },
+  {
+   "i": 4,
+   "scene": "ripe",
+   "text": "Mentre l’uva matura, l’acidità scende e lo zucchero sale.",
+   "t": 16.523,
+   "d": 3.568
+  },
+  {
+   "i": 5,
+   "scene": "climate",
+   "text": "Nei climi freschi l’uva conserva più acidità: per questo i vini del nord sono spesso più freschi.",
+   "t": 20.51,
+   "d": 5.411
+  },
+  {
+   "i": 6,
+   "scene": "malo",
+   "text": "E con la fermentazione malolattica il malico diventa lattico: più morbido.",
+   "t": 26.342,
+   "d": 4.461
+  },
+  {
+   "i": 7,
+   "scene": "food",
+   "text": "L’acidità rende il vino fresco, e lo fa andare d’accordo con i cibi grassi.",
+   "t": 31.222,
+   "d": 4.078
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "L’acidità è la freschezza del vino.",
+   "t": 35.72,
+   "d": 2.092
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 38.512,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 40.314,
+   "d": 5.154
+  }
+ ],
+ "dur": 48.67,
+ "voiceEnd": 45.47
+}

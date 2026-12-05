@@ -51,100 +51,100 @@
    "scene": "hook",
    "text": "Perché l’Amarone è così potente?",
    "t": 0.35,
-   "d": 1.966
+   "d": 1.974
   },
   {
    "i": 1,
    "scene": "hook",
    "text": "Perché le sue uve riposano per mesi, prima di diventare vino.",
-   "t": 2.516,
+   "t": 2.524,
    "d": 3.552
   },
   {
    "i": 2,
    "scene": "where",
    "text": "Nasce in Valpolicella, sulle colline a nord di Verona.",
-   "t": 6.488,
+   "t": 6.496,
    "d": 3.467
   },
   {
    "i": 3,
    "scene": "grapes",
    "text": "Con uve del posto: soprattutto Corvina, Corvinone e Rondinella.",
-   "t": 10.375,
+   "t": 10.383,
    "d": 4.283
   },
   {
    "i": 4,
    "scene": "dry",
    "text": "Dopo la vendemmia, i grappoli migliori si stendono su graticci o in cassette, in locali pieni d’aria chiamati fruttai.",
-   "t": 15.078,
-   "d": 6.616
+   "t": 15.086,
+   "d": 6.592
   },
   {
    "i": 5,
    "scene": "months",
    "text": "Lì appassiscono per tre o quattro mesi e perdono circa un terzo del loro peso: zuccheri, aromi e colore si concentrano.",
-   "t": 22.114,
+   "t": 22.099,
    "d": 7.172
   },
   {
    "i": 6,
    "scene": "ferm",
    "text": "Poi fermentano fino a diventare secchi, con tanto alcol: spesso 15 gradi o più.",
-   "t": 29.706,
+   "t": 29.69,
    "d": 5.259
   },
   {
    "i": 7,
    "scene": "name",
    "text": "E il nome? Amarone viene da «amaro»: cioè secco, per distinguerlo dal Recioto, il fratello dolce.",
-   "t": 35.385,
-   "d": 6.784
+   "t": 35.369,
+   "d": 6.885
   },
   {
    "i": 8,
    "scene": "legend",
    "text": "Si racconta che sia nato per caso, da un Recioto dimenticato che aveva fermentato troppo.",
-   "t": 42.589,
-   "d": 4.729
+   "t": 42.674,
+   "d": 4.751
   },
   {
    "i": 9,
    "scene": "ripasso",
    "text": "E le sue vinacce non si buttano: ci si ripassa il Valpolicella, e nasce il Ripasso.",
-   "t": 47.738,
+   "t": 47.845,
    "d": 5.23
   },
   {
    "i": 10,
    "scene": "taste",
    "text": "Nel bicchiere: ciliegia sotto spirito, uvetta, cioccolato e spezie.",
-   "t": 53.387,
+   "t": 53.494,
    "d": 4.901
   },
   {
    "i": 11,
    "scene": "pay",
    "text": "Poca acqua, tanto sapore: è la magia dell’appassimento.",
-   "t": 58.708,
+   "t": 58.815,
    "d": 3.758
   },
   {
    "i": 12,
    "scene": "ask",
    "text": "Lo sapevi?",
-   "t": 63.167,
+   "t": 63.274,
    "d": 0.902
   },
   {
    "i": 13,
    "scene": "end",
    "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
-   "t": 64.968,
+   "t": 65.076,
    "d": 5.154
   }
  ],
- "dur": 73.32,
- "voiceEnd": 70.12
+ "dur": 73.43,
+ "voiceEnd": 70.23
 }

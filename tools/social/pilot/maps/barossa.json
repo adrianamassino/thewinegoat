@@ -1,0 +1,14 @@
+{
+ "var": "BAROSSAMAP",
+ "boxes": {
+  "au": {
+   "lon": [100, 168],
+   "lat": [-62, 10],
+   "w": 1000,
+   "tol": 0.01,
+   "countries": ["AUS", "IDN", "PNG", "TLS", "MYS", "PHL", "BRN", "SLB"],
+   "provinces": {"AUS": ["South Australia"]},
+   "pts": {"adelaide": [138.6, -34.93], "barossa": [138.95, -34.55], "center": [134, -27]}
+  }
+ }
+}

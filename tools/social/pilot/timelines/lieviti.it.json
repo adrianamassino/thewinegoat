@@ -1,0 +1,116 @@
+{
+ "id": "lieviti",
+ "lang": "it",
+ "topic": "lieviti",
+ "labels": {
+  "a1": "Chi trasforma",
+  "a2": "l’uva in vino?",
+  "tiny": "invisibili a occhio nudo",
+  "sugar": "zucchero",
+  "alc": "alcol",
+  "co2": "anidride carbonica",
+  "heat": "calore",
+  "aromas": "profumi",
+  "sc": "Saccharomyces cerevisiae",
+  "bread": "pane",
+  "beer": "birra",
+  "wild": "lieviti indigeni",
+  "vine": "vigna",
+  "cellar": "cantina",
+  "sel": "lieviti selezionati",
+  "pred": "più prevedibili",
+  "lees": "fecce",
+  "brioche": "crosta di pane e brioche",
+  "end1": "Il vino nasce dall’uva,",
+  "end2": "ma a trasformarlo sono loro"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Senza di loro il vino non esisterebbe: sono i lieviti.",
+   "t": 0.35,
+   "d": 3.3
+  },
+  {
+   "i": 1,
+   "scene": "hook",
+   "text": "Funghi minuscoli, così piccoli che a occhio nudo non si vedono.",
+   "t": 3.85,
+   "d": 3.547
+  },
+  {
+   "i": 2,
+   "scene": "eat",
+   "text": "Mangiano lo zucchero del mosto e lo trasformano in alcol e anidride carbonica.",
+   "t": 7.817,
+   "d": 4.226
+  },
+  {
+   "i": 3,
+   "scene": "heat",
+   "text": "E intanto producono calore e tanti profumi.",
+   "t": 12.462,
+   "d": 2.656
+  },
+  {
+   "i": 4,
+   "scene": "sacch",
+   "text": "Il più importante si chiama Saccharomyces cerevisiae: è lo stesso lievito del pane e della birra.",
+   "t": 15.538,
+   "d": 5.476
+  },
+  {
+   "i": 5,
+   "scene": "wild",
+   "text": "Alcuni arrivano da soli, dalla vigna e dalla cantina: sono i lieviti indigeni.",
+   "t": 21.434,
+   "d": 4.92
+  },
+  {
+   "i": 6,
+   "scene": "sel",
+   "text": "Molti produttori usano invece lieviti selezionati, più prevedibili.",
+   "t": 26.774,
+   "d": 4.214
+  },
+  {
+   "i": 7,
+   "scene": "lees",
+   "text": "Finita la fermentazione, i lieviti muoiono e si depositano sul fondo: sono le fecce.",
+   "t": 31.407,
+   "d": 5.431
+  },
+  {
+   "i": 8,
+   "scene": "brioche",
+   "text": "Se il vino ci resta a contatto, prende note di crosta di pane e brioche, come nello Champagne.",
+   "t": 37.258,
+   "d": 5.395
+  },
+  {
+   "i": 9,
+   "scene": "pay",
+   "text": "Il vino nasce dall’uva, ma a trasformarlo sono loro.",
+   "t": 43.073,
+   "d": 3.36
+  },
+  {
+   "i": 10,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 47.133,
+   "d": 0.902
+  },
+  {
+   "i": 11,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 48.935,
+   "d": 5.154
+  }
+ ],
+ "dur": 57.29,
+ "voiceEnd": 54.09
+}

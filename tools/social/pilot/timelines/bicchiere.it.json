@@ -1,0 +1,105 @@
+{
+ "id": "bicchiere",
+ "lang": "it",
+ "topic": "bicchiere",
+ "labels": {
+  "a1": "Il bicchiere",
+  "a2": "a norma ISO",
+  "iso": "ISO 3591 · 1977",
+  "h": "15,5 cm",
+  "ml": "215 ml",
+  "wide": "larga in basso",
+  "narrow": "stretta in alto",
+  "nose": "i profumi salgono al naso",
+  "clear": "vetro trasparente",
+  "stem": "stelo",
+  "warm": "la mano non scalda il vino",
+  "little": "poco vino",
+  "swirl": "spazio per roteare",
+  "dot": "punto ruvido",
+  "end1": "Un bicchiere semplice,",
+  "end2": "pensato per sentire tutto"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Esiste un bicchiere da degustazione con le misure fissate da una norma internazionale.",
+   "t": 0.35,
+   "d": 4.534
+  },
+  {
+   "i": 1,
+   "scene": "hook",
+   "text": "È il bicchiere ISO, del 1977.",
+   "t": 5.084,
+   "d": 3.368
+  },
+  {
+   "i": 2,
+   "scene": "size",
+   "text": "È alto quindici centimetri e mezzo e contiene duecentoquindici millilitri.",
+   "t": 8.872,
+   "d": 4.093
+  },
+  {
+   "i": 3,
+   "scene": "shape",
+   "text": "La coppa è larga in basso e più stretta in alto: così i profumi si raccolgono verso il naso.",
+   "t": 13.385,
+   "d": 5.133
+  },
+  {
+   "i": 4,
+   "scene": "clear",
+   "text": "Il vetro è trasparente e senza colore, per vedere bene il vino.",
+   "t": 18.938,
+   "d": 3.803
+  },
+  {
+   "i": 5,
+   "scene": "stem",
+   "text": "E c’è lo stelo: tenendolo lì, la mano non scalda il vino.",
+   "t": 23.161,
+   "d": 3.692
+  },
+  {
+   "i": 6,
+   "scene": "pour",
+   "text": "Se ne versa poco, così si può far roteare il vino senza rovesciarlo.",
+   "t": 27.273,
+   "d": 3.882
+  },
+  {
+   "i": 7,
+   "scene": "bubbles",
+   "text": "Per gli spumanti può avere un piccolo punto ruvido sul fondo, da cui partono le bollicine.",
+   "t": 31.575,
+   "d": 4.941
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Un bicchiere semplice, pensato per sentire tutto.",
+   "t": 36.936,
+   "d": 3.058
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 40.695,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 42.496,
+   "d": 5.154
+  }
+ ],
+ "dur": 50.85,
+ "voiceEnd": 47.65
+}
