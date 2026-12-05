@@ -43,7 +43,8 @@
   },
   {
    "scene": "quote",
-   "text": "«E purga per digiuno l’anguille di Bolsena e la vernaccia.»"
+   "text": "«E purga per digiuno l’anguille di Bolsena e la vernaccia»",
+   "say": "E purga per digiuno l’anguille di Bolsena e la vernaccia."
   },
   {
    "scene": "taste",
@@ -51,7 +52,7 @@
   },
   {
    "scene": "rules",
-   "text": "Deve avere almeno il 90% di Vernaccia, e la Riserva affina almeno dodici mesi, quattro in bottiglia."
+   "text": "Deve avere almeno il 90% di Vernaccia, e la Riserva deve affinare almeno dodici mesi, quattro in bottiglia."
   },
   {
    "scene": "pay",
