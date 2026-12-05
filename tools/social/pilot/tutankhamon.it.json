@@ -1,0 +1,76 @@
+{
+ "topic": "tutankhamon",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "tutankhamon",
+ "labels": {
+  "a1": "Etichette del vino",
+  "a2": "più di 3.000 anni fa",
+  "where": "Egitto · Valle dei Re",
+  "amph": "decine di anfore",
+  "lab": "anno · tenuta · capo vignaiolo",
+  "ex1": "anno 5",
+  "ex2": "vino della tenuta di Tutankhamon",
+  "ex3": "dal Fiume Occidentale",
+  "vint": "anno di regno = annata",
+  "red": "2004: vino rosso",
+  "white": "anche vino bianco",
+  "walls": "rosso a ovest · bianco di fronte",
+  "sym": "rinascita?",
+  "end1": "Annata, tenuta e produttore:",
+  "end2": "tremila anni fa, come oggi"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Le etichette del vino esistevano già più di tremila anni fa."
+  },
+  {
+   "scene": "tomb",
+   "text": "Nella tomba di Tutankhamon, in Egitto, c’erano decine di anfore di vino.",
+   "say": "Nella tomba di Tutankàmon, in Egitto, c’erano decine di anfore di vino."
+  },
+  {
+   "scene": "labels",
+   "text": "Su molte c’era scritto l’anno, la tenuta e il nome del capo vignaiolo."
+  },
+  {
+   "scene": "example",
+   "text": "Una dice: anno 5, vino della tenuta di Tutankhamon, dal Fiume Occidentale.",
+   "say": "Una dice: anno 5, vino della tenuta di Tutankàmon, dal Fiume Occidentale."
+  },
+  {
+   "scene": "vintage",
+   "text": "L’anno era quello del regno del faraone: insomma, un’annata."
+  },
+  {
+   "scene": "red",
+   "text": "Nel 2004 le analisi dei residui hanno confermato che in alcune anfore c’era vino rosso."
+  },
+  {
+   "scene": "white",
+   "text": "E poco dopo, in altre, anche vino bianco: la prima prova del bianco nell’antico Egitto."
+  },
+  {
+   "scene": "walls",
+   "text": "Un’anfora di rosso era vicino alla parete ovest della camera funeraria, una di bianco a quella opposta."
+  },
+  {
+   "scene": "meaning",
+   "text": "Forse con un significato simbolico, legato alla rinascita."
+  },
+  {
+   "scene": "pay",
+   "text": "Annata, tenuta e produttore: tremila anni fa, come oggi."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

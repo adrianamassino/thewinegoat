@@ -1,0 +1,70 @@
+{
+ "topic": "vermentino",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "vermentino",
+ "labels": {
+  "a1": "Vermentino:",
+  "a2": "il bianco del mare",
+  "where": "Sardegna · Liguria · Toscana · Corsica · Francia",
+  "names": "Pigato · Favorita · Rolle",
+  "gallura": "Vermentino di Gallura · DOCG 1996",
+  "only": "l’unica DOCG della Sardegna",
+  "granite": "granito e vento",
+  "aroma": "fiori · agrumi · sapidità",
+  "rule": "Francia, dal 2022: «Rolle»",
+  "food": "pesce e frutti di mare",
+  "end1": "Un bianco",
+  "end2": "che sa di mare"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "C’è un bianco che cresce quasi sempre vicino al mare: il Vermentino."
+  },
+  {
+   "scene": "where",
+   "text": "Lo trovi in Sardegna, in Liguria, sulla costa toscana, in Corsica e nel sud della Francia.",
+   "say": "Lo trovi in Sardegna, in Liguria, sulla costa toscana, in Còrsica e nel sud della Francia."
+  },
+  {
+   "scene": "names",
+   "text": "E cambia nome: in Liguria c’è il Pigato, in Piemonte la Favorita, in Francia il Rolle.",
+   "say": "E cambia nome: in Liguria c’è il Pigato, in Piemonte la Favorita, in Francia il <lang xml:lang=\"fr-FR\">Rolle</lang>."
+  },
+  {
+   "scene": "gallura",
+   "text": "In Sardegna, nel nord-est, c’è il Vermentino di Gallura: l’unica DOCG dell’isola, dal 1996."
+  },
+  {
+   "scene": "granite",
+   "text": "Le vigne crescono su colline di granito, battute dal vento."
+  },
+  {
+   "scene": "aroma",
+   "text": "Profuma di fiori e di agrumi, e in bocca è sapido."
+  },
+  {
+   "scene": "rule",
+   "text": "Dalla vendemmia 2022, in Francia, in etichetta non si può più scrivere Vermentino: si usa l’altro nome, Rolle.",
+   "say": "Dalla vendemmia 2022, in Francia, in etichetta non si può più scrivere Vermentino: si usa l’altro nome, <lang xml:lang=\"fr-FR\">Rolle</lang>."
+  },
+  {
+   "scene": "food",
+   "text": "Con il pesce e i frutti di mare è perfetto."
+  },
+  {
+   "scene": "pay",
+   "text": "Un bianco che sa di mare."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

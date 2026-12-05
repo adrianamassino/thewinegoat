@@ -1,0 +1,72 @@
+{
+ "topic": "lambrusco",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "lambrusco",
+ "labels": {
+  "a1": "Lambrusco:",
+  "a2": "il rosso con le bollicine",
+  "where": "Modena · Reggio Emilia · Parma · Mantova",
+  "latin": "labrusca = vite selvatica",
+  "many": "tante varietà, un solo nome",
+  "sorbara": "Sorbara: chiaro e fresco",
+  "grasp": "Grasparossa: più scuro, più tannico",
+  "salamino": "Salamino: frutti rossi e rosa",
+  "styles": "secco · amabile · dolce",
+  "food": "salumi e piatti ricchi",
+  "end1": "Un rosso con le bollicine,",
+  "end2": "da bere fresco"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Un vino rosso con le bollicine? Esiste: è il Lambrusco."
+  },
+  {
+   "scene": "where",
+   "text": "Viene soprattutto dall’Emilia, tra Modena, Reggio Emilia e Parma, e in parte dalla provincia di Mantova.",
+   "say": "Viene soprattutto dall’Emilia, tra Mòdena, Reggio Emilia e Parma, e in parte dalla provincia di Màntova."
+  },
+  {
+   "scene": "name",
+   "text": "Il nome viene dal latino labrusca: la vite selvatica che cresceva ai margini dei campi."
+  },
+  {
+   "scene": "many",
+   "text": "E non è una sola uva: con questo nome si chiamano diverse varietà."
+  },
+  {
+   "scene": "sorbara",
+   "text": "Il Lambrusco di Sorbara è il più chiaro, quasi rosato, e molto fresco."
+  },
+  {
+   "scene": "grasp",
+   "text": "Il Grasparossa di Castelvetro è più scuro e ha più tannino."
+  },
+  {
+   "scene": "salamino",
+   "text": "E il Salamino di Santa Croce profuma di frutti rossi e di rosa."
+  },
+  {
+   "scene": "styles",
+   "text": "Può essere secco, amabile o dolce."
+  },
+  {
+   "scene": "food",
+   "text": "In Emilia accompagna salumi e piatti ricchi: le bollicine e l’acidità puliscono la bocca."
+  },
+  {
+   "scene": "pay",
+   "text": "Un rosso con le bollicine, da bere fresco."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

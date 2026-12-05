@@ -1,0 +1,73 @@
+{
+ "topic": "areni",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "areni",
+ "labels": {
+  "a1": "La cantina",
+  "a2": "più antica del mondo",
+  "age": "più di 6.000 anni",
+  "where": "Areni · Armenia",
+  "press": "pigiatura con i piedi",
+  "vat": "fermentazione · 60 cm",
+  "finds": "semi · bucce · coppe · vasi",
+  "date": "4100–4000 a.C.",
+  "chem": "malvidina",
+  "ritual": "riti per i defunti",
+  "shoe": "scarpa di cuoio · 5.500 anni",
+  "end1": "Seimila anni fa",
+  "end2": "l’uva si pigiava già con i piedi"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "La cantina più antica del mondo ha più di seimila anni."
+  },
+  {
+   "scene": "where",
+   "text": "È in una grotta dell’Armenia, vicino al villaggio di Areni.",
+   "say": "È in una grotta dell’Armenìa, vicino al villaggio di Arenì."
+  },
+  {
+   "scene": "press",
+   "text": "Gli archeologi ci hanno trovato una vasca per pigiare l’uva con i piedi."
+  },
+  {
+   "scene": "vat",
+   "text": "E accanto un grande recipiente, profondo circa sessanta centimetri, dove il succo fermentava."
+  },
+  {
+   "scene": "finds",
+   "text": "Poi semi e bucce d’uva, tralci, coppe per bere e vasi per conservare il vino."
+  },
+  {
+   "scene": "date",
+   "text": "Il radiocarbonio li data tra il 4100 e il 4000 avanti Cristo."
+  },
+  {
+   "scene": "chem",
+   "text": "Nei cocci ci sono tracce di malvidina, il pigmento che dà il colore al vino rosso."
+  },
+  {
+   "scene": "ritual",
+   "text": "Intorno c’erano delle sepolture: forse il vino serviva per i riti dedicati ai defunti."
+  },
+  {
+   "scene": "shoe",
+   "text": "E nella stessa grotta è stata trovata la scarpa di cuoio più antica del mondo: ha 5.500 anni."
+  },
+  {
+   "scene": "pay",
+   "text": "Seimila anni fa, l’uva si pigiava già con i piedi."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
