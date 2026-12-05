@@ -16,8 +16,10 @@
   "comune": "«del comune di Gavi»",
   "styles": "fermo · frizzante · spumante",
   "ris": "Riserva: 1 anno, 6 mesi in bottiglia",
-  "end1": "Un’uva sola,",
-  "end2": "più di mille anni di storia"
+  "end1": "Una sola uva,",
+  "end2": "più di mille anni di storia",
+  "m12": "12 mesi",
+  "m6": "6 in bottiglia"
  },
  "lines": [
   {
@@ -35,7 +37,7 @@
   },
   {
    "scene": "y972",
-   "text": "Il primo documento sulle sue vigne è del 972: un vescovo di Genova affittò una vigna a due abitanti di Gavi."
+   "text": "Il primo documento sulle sue vigne è del 972: un vescovo di Genova diede in affitto una vigna a due abitanti di Gavi."
   },
   {
    "scene": "y1659",
@@ -56,7 +58,7 @@
   },
   {
    "scene": "pay",
-   "text": "Un’uva sola, più di mille anni di storia."
+   "text": "Una sola uva, più di mille anni di storia."
   },
   {
    "scene": "ask",

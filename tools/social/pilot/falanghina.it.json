@@ -5,7 +5,7 @@
  "id": "falanghina",
  "labels": {
   "a1": "Falanghina",
-  "a2": "un’uva, due anime",
+  "a2": "un nome, due uve",
   "name": "falanga = palo (ipotesi)",
   "two": "Flegrea · Beneventana",
   "sannio": "Sannio · Benevento · DOC 2011",
@@ -13,8 +13,8 @@
   "franco": "viti a piede franco",
   "styles": "ferma · spumante · passita",
   "falerno": "il Falerno? non dimostrato",
-  "end1": "Un’uva,",
-  "end2": "due anime"
+  "end1": "Un nome,",
+  "end2": "due uve"
  },
  "lines": [
   {
@@ -27,11 +27,13 @@
   },
   {
    "scene": "two",
-   "text": "E in realtà le Falanghine sono due: la Flegrea, vicino a Napoli, e la Beneventana, nel Sannio."
+   "text": "E in realtà le Falanghine sono due: la Flegrea, vicino a Napoli, e la Beneventana, nel Sannio.",
+   "say": "E in realtà le Falanghine sono due: la Flegrea, vicino a Napoli, e la Beneventana, nel Sànnio."
   },
   {
    "scene": "sannio",
-   "text": "La zona più grande è il Sannio, in provincia di Benevento, dove è DOC dal 2011."
+   "text": "La zona più grande è il Sannio, in provincia di Benevento, dove è DOC dal 2011.",
+   "say": "La zona più grande è il Sànnio, in provincia di Benevento, dove è DOC dal 2011."
   },
   {
    "scene": "flegrei",
@@ -51,7 +53,7 @@
   },
   {
    "scene": "pay",
-   "text": "Un’uva, due anime."
+   "text": "Un nome, due uve."
   },
   {
    "scene": "ask",
