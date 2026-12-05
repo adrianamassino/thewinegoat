@@ -106,6 +106,9 @@ const ARO = {
   spice(x, y, r) { c.save(); c.translate(x, y); [[-.25, -.5], [-.05, -.25]].forEach(([dx, rot]) => { c.save(); c.translate(dx * r, -r * .1); c.rotate(rot); c.fillStyle = '#9a5a2a'; rr(-r * .7, -r * .1, r * 1.4, r * .2, r * .1); c.fill(); c.strokeStyle = '#6a3a18'; c.lineWidth = r * .03; c.beginPath(); c.moveTo(-r * .7, 0); c.lineTo(r * .7, 0); c.stroke(); c.restore(); });
     c.save(); c.translate(r * .35, r * .4); c.fillStyle = '#7a3a1a'; c.beginPath(); for (let i = 0; i < 16; i++) { const an = i / 16 * 6.283, rad = i % 2 ? r * .1 : r * .32; c.lineTo(Math.cos(an) * rad, Math.sin(an) * rad); } c.closePath(); c.fill();
     c.fillStyle = '#c8803a'; for (let i = 0; i < 8; i++) { const an = i / 8 * 6.283; c.beginPath(); c.arc(Math.cos(an) * r * .17, Math.sin(an) * r * .17, r * .04, 0, 7); c.fill(); } c.restore(); c.restore(); },
+  prune(x, y, r) { c.save(); c.translate(x, y); [[-.28, .1, -.4], [.3, .05, .5]].forEach(([a, b, rot]) => { c.save(); c.translate(a * r, b * r); c.rotate(rot); const g = c.createRadialGradient(-r * .1, -r * .12, 1, 0, 0, r * .42); g.addColorStop(0, '#5a3040'); g.addColorStop(1, '#1a0812'); c.fillStyle = g;
+      c.beginPath(); c.ellipse(0, 0, r * .3, r * .4, 0, 0, 7); c.fill(); c.strokeStyle = 'rgba(0,0,0,.45)'; c.lineWidth = r * .025; for (let i = 0; i < 4; i++) { c.beginPath(); c.moveTo(-r * .2, -r * .25 + i * r * .15); c.quadraticCurveTo(0, -r * .3 + i * r * .15, r * .2, -r * .22 + i * r * .15); c.stroke(); }
+      c.fillStyle = 'rgba(255,255,255,.22)'; c.beginPath(); c.ellipse(-r * .1, -r * .15, r * .05, r * .12, .3, 0, 7); c.fill(); c.restore(); }); c.restore(); },
 };
 function aromaDisc(fn, x, y, k, label, o = {}) {   // fn: a name in ARO, or a drawing function (x, y, r)
   if (k <= 0) return; const r = o.r || 100, z = Math.min(k, 1.05); c.save(); if (o.alpha != null) c.globalAlpha = o.alpha; c.translate(x, y); c.scale(z, z); disc(0, 0, r);
@@ -171,3 +174,24 @@ function molecule(x, y, s, t, k = 1) {   // a stylised sesquiterpene skeleton (f
   txt('O', top[0] - 48, top[1] - 108, 54, { w: 800, col: '#c8303f' });
   const e = hept[2]; c.beginPath(); c.moveTo(e[0], e[1]); c.lineTo(e[0] + 30, e[1] + 100); c.lineTo(e[0] - 40, e[1] + 170); c.moveTo(e[0] + 30, e[1] + 100); c.lineTo(e[0] + 120, e[1] + 120); c.stroke();
   [hept[5], pent[1]].forEach(([a, b]) => { c.beginPath(); c.moveTo(a, b); c.lineTo(a + (a > 0 ? 60 : -60), b - 50); c.stroke(); }); c.restore(); }
+/* ---------- flags ---------- */
+function flagVert(x, y, w, k, cols) { if (k <= 0) return; c.save(); c.translate(x, y); c.scale(Math.min(k, 1.05), Math.min(k, 1.05)); const h = w * .66; c.shadowColor = 'rgba(0,0,0,.3)'; c.shadowBlur = 10; c.shadowOffsetY = 3;
+  rr(-w / 2, -h / 2, w, h, 8); c.fillStyle = '#fff'; c.fill(); c.shadowColor = 'transparent'; c.save(); rr(-w / 2, -h / 2, w, h, 8); c.clip(); cols.forEach((col, i) => { c.fillStyle = col; c.fillRect(-w / 2 + i * w / cols.length, -h / 2, w / cols.length + 1, h); }); c.restore(); c.restore(); }
+function flagHorz(x, y, w, k, cols, extra) { if (k <= 0) return; c.save(); c.translate(x, y); c.scale(Math.min(k, 1.05), Math.min(k, 1.05)); const h = w * .6; c.shadowColor = 'rgba(0,0,0,.3)'; c.shadowBlur = 10; c.shadowOffsetY = 3;
+  rr(-w / 2, -h / 2, w, h, 8); c.fillStyle = '#fff'; c.fill(); c.shadowColor = 'transparent'; c.save(); rr(-w / 2, -h / 2, w, h, 8); c.clip(); cols.forEach((col, i) => { c.fillStyle = col; c.fillRect(-w / 2, -h / 2 + i * h / cols.length, w, h / cols.length + 1); }); c.restore(); if (extra) extra(w, h); c.restore(); }
+const flagIT = (x, y, w, k) => flagVert(x, y, w, k, ['#009246', '#f4f5f0', '#ce2b37']);
+function flagUS(x, y, w, k) { if (k <= 0) return; c.save(); c.translate(x, y); c.scale(Math.min(k, 1.05), Math.min(k, 1.05)); const h = w * .6; c.shadowColor = 'rgba(0,0,0,.3)'; c.shadowBlur = 10; c.shadowOffsetY = 3;
+  rr(-w / 2, -h / 2, w, h, 8); c.fillStyle = '#fff'; c.fill(); c.shadowColor = 'transparent'; c.save(); rr(-w / 2, -h / 2, w, h, 8); c.clip();
+  c.fillStyle = '#b22234'; for (let i = 0; i < 7; i++) c.fillRect(-w / 2, -h / 2 + i * 2 * h / 13, w, h / 13); c.fillStyle = '#3c3b6e'; c.fillRect(-w / 2, -h / 2, w * .42, h * 7 / 13);
+  c.fillStyle = '#fff'; for (let i = 0; i < 5; i++) for (let j = 0; j < 4; j++) { c.beginPath(); c.arc(-w / 2 + w * .05 + i * w * .08, -h / 2 + h * .07 + j * h * .12, w * .012, 0, 7); c.fill(); } c.restore(); c.restore(); }
+const flagHR = (x, y, w, k) => flagHorz(x, y, w, k, ['#ff0000', '#f4f5f0', '#171796'], (fw, fh) => { const s = fh * .42; c.save(); c.translate(0, -fh * .02);
+  for (let i = 0; i < 5; i++) for (let j = 0; j < 5; j++) { c.fillStyle = (i + j) % 2 ? '#fff' : '#ff0000'; c.fillRect(-s / 2 + i * s / 5, -s / 2 + j * s / 5, s / 5 + .5, s / 5 + .5); }
+  c.strokeStyle = '#171796'; c.lineWidth = 2; c.strokeRect(-s / 2, -s / 2, s, s); c.restore(); });
+const flagES = (x, y, w, k) => flagHorz(x, y, w, k, ['#c60b1e', '#ffc400', '#ffc400', '#c60b1e']);
+const flagDE = (x, y, w, k) => flagHorz(x, y, w, k, ['#1a1a1a', '#dd0000', '#ffce00']);
+const flagGR = (x, y, w, k) => flagHorz(x, y, w, k, ['#0d5eaf', '#fff', '#0d5eaf', '#fff', '#0d5eaf', '#fff', '#0d5eaf', '#fff', '#0d5eaf'], (fw, fh) => { c.fillStyle = '#0d5eaf'; c.fillRect(-fw / 2, -fh / 2, fw * .37, fh * 5 / 9); c.fillStyle = '#fff'; c.fillRect(-fw / 2 + fw * .15, -fh / 2, fw * .07, fh * 5 / 9); c.fillRect(-fw / 2, -fh / 2 + fh * 2 / 9, fw * .37, fh / 9); });
+const flagPT = (x, y, w, k) => flagVert(x, y, w, k, ['#046a38', '#046a38', '#da291c', '#da291c', '#da291c']);
+function nugget(x, y, s, k, t = 0) { if (k <= 0) return; c.save(); c.translate(x, y); const z = s * Math.min(k, 1.05); c.scale(z, z); c.rotate(Math.sin(t) * .05); c.shadowColor = 'rgba(60,35,5,.4)'; c.shadowBlur = 20; c.shadowOffsetY = 6;
+  const g = c.createRadialGradient(-30, -30, 6, 0, 0, 110); g.addColorStop(0, '#fff2a8'); g.addColorStop(.45, '#e8b632'); g.addColorStop(1, '#9a6a12'); c.fillStyle = g;
+  c.beginPath(); [[-90, -10], [-60, -60], [-10, -70], [40, -50], [85, -20], [95, 30], [50, 65], [-20, 70], [-75, 45]].forEach(([a, b], i) => (i ? c.lineTo(a, b) : c.moveTo(a, b))); c.closePath(); c.fill(); c.shadowColor = 'transparent';
+  c.fillStyle = 'rgba(255,255,255,.55)'; c.beginPath(); c.ellipse(-30, -30, 18, 8, -.5, 0, 7); c.fill(); c.beginPath(); c.arc(30, 10, 6, 0, 7); c.fill(); c.restore(); }
