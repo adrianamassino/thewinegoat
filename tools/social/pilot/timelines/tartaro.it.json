@@ -1,0 +1,105 @@
+{
+ "id": "tartaro",
+ "lang": "it",
+ "topic": "tartaro",
+ "labels": {
+  "a1": "Cristalli",
+  "a2": "nel vino?",
+  "glass": "non è vetro",
+  "sugar": "non è zucchero",
+  "tart": "acido tartarico",
+  "cold": "freddo",
+  "crystals": "cristalli di tartaro",
+  "harmless": "innocui",
+  "cream": "cremor tartaro",
+  "near0": "vicino a 0 °C",
+  "before": "prima dell’imbottigliamento",
+  "white": "nei bianchi",
+  "red": "nei rossi",
+  "pour": "versa piano",
+  "end1": "Non è un difetto:",
+  "end2": "sono i diamanti del vino"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Hai trovato dei cristalli sul fondo della bottiglia o sul tappo? Niente paura.",
+   "t": 0.35,
+   "d": 4.747
+  },
+  {
+   "i": 1,
+   "scene": "not",
+   "text": "Non sono vetro e non sono zucchero.",
+   "t": 5.517,
+   "d": 2.08
+  },
+  {
+   "i": 2,
+   "scene": "what",
+   "text": "Sono cristalli di tartaro: vengono dall’acido tartarico, l’acido tipico dell’uva.",
+   "t": 8.017,
+   "d": 4.946
+  },
+  {
+   "i": 3,
+   "scene": "cold",
+   "text": "Quando il vino diventa molto freddo, per esempio in frigorifero, il tartaro si separa e forma piccoli cristalli.",
+   "t": 13.383,
+   "d": 6.416
+  },
+  {
+   "i": 4,
+   "scene": "harmless",
+   "text": "Sono del tutto innocui: è lo stesso cremor tartaro che si usa in cucina.",
+   "t": 20.218,
+   "d": 4.277
+  },
+  {
+   "i": 5,
+   "scene": "stab",
+   "text": "Per evitarli, molte cantine raffreddano il vino vicino a zero gradi prima di imbottigliarlo.",
+   "t": 24.916,
+   "d": 5.113
+  },
+  {
+   "i": 6,
+   "scene": "colour",
+   "text": "Nei vini bianchi sembrano zucchero, nei vini rossi prendono il colore del vino.",
+   "t": 30.449,
+   "d": 4.423
+  },
+  {
+   "i": 7,
+   "scene": "pour",
+   "text": "Se ti danno fastidio, basta versare piano o usare un decanter.",
+   "t": 35.292,
+   "d": 4.014
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Non è un difetto: li chiamano i diamanti del vino.",
+   "t": 39.725,
+   "d": 3.035
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 43.461,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 45.262,
+   "d": 5.154
+  }
+ ],
+ "dur": 53.62,
+ "voiceEnd": 50.42
+}

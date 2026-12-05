@@ -1,0 +1,114 @@
+{
+ "id": "merlot",
+ "lang": "it",
+ "topic": "merlot",
+ "labels": {
+  "a1": "Merlot:",
+  "a2": "l’uva del merlo?",
+  "merle": "merle = merlo",
+  "bdx": "Bordeaux, riva destra",
+  "pom": "Pomerol · Saint-Émilion",
+  "early": "matura prima",
+  "cab": "Cabernet Sauvignon",
+  "clay": "argilla",
+  "soft": "tannini morbidi",
+  "plum": "prugna",
+  "cherry": "ciliegia nera",
+  "choc": "cioccolato",
+  "cf": "Cabernet Franc",
+  "mn": "Magdeleine Noire des Charentes",
+  "sib": "fratellastri",
+  "world": "tra le uve rosse più piantate",
+  "end1": "Morbido, generoso,",
+  "end2": "e con un nome da uccello"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Il nome Merlot viene forse dal merlo, l’uccello.",
+   "t": 0.35,
+   "d": 3.083
+  },
+  {
+   "i": 1,
+   "scene": "merle",
+   "text": "In francese si dice merle, e si pensa che il nome venga dal colore scuro dei suoi acini.",
+   "t": 3.853,
+   "d": 4.92
+  },
+  {
+   "i": 2,
+   "scene": "bdx",
+   "text": "È l’uva più importante della riva destra di Bordeaux, a Pomerol e Saint-Émilion.",
+   "t": 9.192,
+   "d": 4.372
+  },
+  {
+   "i": 3,
+   "scene": "early",
+   "text": "Matura prima del Cabernet Sauvignon, e ama i terreni più freschi, di argilla.",
+   "t": 13.984,
+   "d": 4.623
+  },
+  {
+   "i": 4,
+   "scene": "soft",
+   "text": "Dà vini morbidi, con tannini meno duri.",
+   "t": 19.027,
+   "d": 2.852
+  },
+  {
+   "i": 5,
+   "scene": "aromas",
+   "text": "Profuma di prugna, ciliegia nera e, con il legno, di cioccolato.",
+   "t": 22.299,
+   "d": 4.421
+  },
+  {
+   "i": 6,
+   "scene": "parents",
+   "text": "Il DNA ha rivelato i suoi genitori: il Cabernet Franc e un’uva quasi sconosciuta, la Magdeleine Noire des Charentes.",
+   "t": 27.14,
+   "d": 6.84
+  },
+  {
+   "i": 7,
+   "scene": "sib",
+   "text": "Così è fratellastro del Cabernet Sauvignon: hanno un genitore in comune.",
+   "t": 34.4,
+   "d": 4.35
+  },
+  {
+   "i": 8,
+   "scene": "world",
+   "text": "Oggi è una delle uve rosse più piantate al mondo.",
+   "t": 39.17,
+   "d": 2.712
+  },
+  {
+   "i": 9,
+   "scene": "pay",
+   "text": "Morbido, generoso, e con un nome da uccello.",
+   "t": 42.302,
+   "d": 3.329
+  },
+  {
+   "i": 10,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 46.331,
+   "d": 0.902
+  },
+  {
+   "i": 11,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 48.133,
+   "d": 5.154
+  }
+ ],
+ "dur": 56.49,
+ "voiceEnd": 53.29
+}

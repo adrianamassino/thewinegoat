@@ -1,0 +1,114 @@
+{
+ "id": "vinjaune",
+ "lang": "it",
+ "topic": "vinjaune",
+ "labels": {
+  "a1": "Il vino",
+  "a2": "da 62 centilitri",
+  "jura": "Jura, Francia",
+  "vj": "vin jaune",
+  "sav": "Savagnin",
+  "barrel": "mai rabboccato",
+  "veil": "velo di lieviti",
+  "evap": "evaporazione",
+  "y6": "6 anni e 3 mesi",
+  "liter": "1 litro",
+  "cl62": "62 cl",
+  "clav": "clavelin",
+  "nut": "noce",
+  "curry": "curry",
+  "cc": "Château-Chalon",
+  "only": "solo vin jaune",
+  "end1": "Quello che resta di un litro,",
+  "end2": "dopo sei anni"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Nel Jura, in Francia, c’è un vino che si vende in bottiglie da 62 centilitri.",
+   "t": 0.35,
+   "d": 4.988
+  },
+  {
+   "i": 1,
+   "scene": "grape",
+   "text": "È il vin jaune, il vino giallo, fatto solo con l’uva Savagnin.",
+   "t": 5.758,
+   "d": 3.972
+  },
+  {
+   "i": 2,
+   "scene": "barrel",
+   "text": "Invecchia in botte per anni, senza mai essere rabboccato.",
+   "t": 10.15,
+   "d": 3.419
+  },
+  {
+   "i": 3,
+   "scene": "veil",
+   "text": "Mentre una parte evapora, sulla superficie si forma un velo di lieviti che lo protegge dall’aria.",
+   "t": 13.989,
+   "d": 5.138
+  },
+  {
+   "i": 4,
+   "scene": "time",
+   "text": "Può uscire solo dopo sei anni e tre mesi dalla vendemmia.",
+   "t": 19.547,
+   "d": 2.997
+  },
+  {
+   "i": 5,
+   "scene": "why62",
+   "text": "E la bottiglia? Si racconta che 62 centilitri siano quello che resta di un litro dopo tutti quegli anni.",
+   "t": 22.964,
+   "d": 5.975
+  },
+  {
+   "i": 6,
+   "scene": "clav",
+   "text": "Si chiama clavelin.",
+   "t": 29.359,
+   "d": 1.188
+  },
+  {
+   "i": 7,
+   "scene": "aroma",
+   "text": "Profuma di noce, e a volte di curry.",
+   "t": 30.967,
+   "d": 2.575
+  },
+  {
+   "i": 8,
+   "scene": "cc",
+   "text": "E a Château-Chalon si fa solo vin jaune.",
+   "t": 33.962,
+   "d": 2.221
+  },
+  {
+   "i": 9,
+   "scene": "pay",
+   "text": "Quello che resta di un litro, dopo sei anni.",
+   "t": 36.603,
+   "d": 2.547
+  },
+  {
+   "i": 10,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 39.851,
+   "d": 0.902
+  },
+  {
+   "i": 11,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 41.652,
+   "d": 5.154
+  }
+ ],
+ "dur": 50.01,
+ "voiceEnd": 46.81
+}

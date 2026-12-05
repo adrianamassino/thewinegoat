@@ -1,0 +1,104 @@
+{
+ "id": "pasteur",
+ "lang": "it",
+ "topic": "pasteur",
+ "labels": {
+  "a1": "Pastorizzato?",
+  "a2": "Prima il vino del latte",
+  "y1863": "1863",
+  "nap": "su richiesta di Napoleone III",
+  "sick": "vini che si rovinano",
+  "micro": "microbi",
+  "yeast": "lieviti: esseri viventi",
+  "vinegar": "aceto",
+  "heat": "50–60 °C",
+  "past": "pastorizzazione",
+  "beer": "birra",
+  "milk": "latte",
+  "aging": "non per i vini da invecchiamento",
+  "end1": "Prima del latte,",
+  "end2": "fu pastorizzato il vino"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "La pastorizzazione non è nata per il latte, ma per il vino.",
+   "t": 0.35,
+   "d": 3.478
+  },
+  {
+   "i": 1,
+   "scene": "y1863",
+   "text": "Nel 1863 Napoleone III chiese a Louis Pasteur di capire perché tanti vini francesi si rovinavano.",
+   "t": 4.248,
+   "d": 6.202
+  },
+  {
+   "i": 2,
+   "scene": "micro",
+   "text": "Pasteur guardò il vino al microscopio e scoprì i colpevoli: microbi.",
+   "t": 10.87,
+   "d": 4.118
+  },
+  {
+   "i": 3,
+   "scene": "yeast",
+   "text": "Aveva già dimostrato che a fare la fermentazione sono i lieviti, esseri viventi.",
+   "t": 15.407,
+   "d": 4.606
+  },
+  {
+   "i": 4,
+   "scene": "vinegar",
+   "text": "E altri microbi, per esempio, trasformano il vino in aceto.",
+   "t": 20.433,
+   "d": 3.927
+  },
+  {
+   "i": 5,
+   "scene": "heat",
+   "text": "La sua soluzione: scaldare il vino a 50–60 gradi, per eliminare i microbi.",
+   "t": 24.78,
+   "d": 5.73
+  },
+  {
+   "i": 6,
+   "scene": "name",
+   "text": "Da lui prende il nome la pastorizzazione, usata poi anche per la birra e per il latte.",
+   "t": 30.93,
+   "d": 4.777
+  },
+  {
+   "i": 7,
+   "scene": "today",
+   "text": "Oggi però non si usa per i vini da invecchiamento: eliminerebbe anche ciò che li fa evolvere.",
+   "t": 36.127,
+   "d": 5.062
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Prima del latte, fu pastorizzato il vino.",
+   "t": 41.609,
+   "d": 2.686
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 44.995,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 46.797,
+   "d": 5.154
+  }
+ ],
+ "dur": 55.15,
+ "voiceEnd": 51.95
+}

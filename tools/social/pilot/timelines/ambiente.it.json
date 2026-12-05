@@ -1,0 +1,96 @@
+{
+ "id": "ambiente",
+ "lang": "it",
+ "topic": "ambiente",
+ "labels": {
+  "a1": "Rosso a temperatura",
+  "a2": "ambiente?",
+  "old": "case di una volta",
+  "modern": "case di oggi",
+  "t1518": "15–18 °C",
+  "t22": "22 °C",
+  "alcohol": "si sente di più l’alcol",
+  "light": "rossi leggeri",
+  "t13": "circa 13 °C",
+  "whites": "bianchi",
+  "icy": "troppo freddo: meno profumi",
+  "fridge": "15 minuti in frigorifero",
+  "end1": "Temperatura ambiente sì,",
+  "end2": "ma di una cantina"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "«Il rosso si serve a temperatura ambiente». Ma quale ambiente?",
+   "t": 0.35,
+   "d": 4.208
+  },
+  {
+   "i": 1,
+   "scene": "old",
+   "text": "La regola nasce quando le case erano più fresche, senza il riscaldamento di oggi.",
+   "t": 4.978,
+   "d": 4.442
+  },
+  {
+   "i": 2,
+   "scene": "temp",
+   "text": "Per i rossi strutturati l’ideale è tra 15 e 18 gradi.",
+   "t": 9.839,
+   "d": 3.369
+  },
+  {
+   "i": 3,
+   "scene": "warm",
+   "text": "A 22 gradi, la temperatura di molte case, il vino sembra più alcolico e meno fresco.",
+   "t": 13.628,
+   "d": 5.602
+  },
+  {
+   "i": 4,
+   "scene": "light",
+   "text": "I rossi leggeri, come un Beaujolais, sono buoni anche più freschi, intorno ai 13 gradi.",
+   "t": 19.65,
+   "d": 5.702
+  },
+  {
+   "i": 5,
+   "scene": "whites",
+   "text": "E i bianchi non vanno serviti gelati: troppo freddo spegne i profumi.",
+   "t": 25.772,
+   "d": 3.945
+  },
+  {
+   "i": 6,
+   "scene": "trick",
+   "text": "Il trucco? Se il rosso è troppo caldo, mettilo un quarto d’ora in frigorifero.",
+   "t": 30.137,
+   "d": 4.88
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Temperatura ambiente sì, ma di una cantina.",
+   "t": 35.438,
+   "d": 2.931
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 39.069,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 40.871,
+   "d": 5.154
+  }
+ ],
+ "dur": 49.22,
+ "voiceEnd": 46.02
+}
