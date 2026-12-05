@@ -4,7 +4,7 @@
    A topic that uses it says so in a comment ("uses kit.js"): render.js then loads this file before the topic, which sets
    KIT.CO (its scenes in order), SH (its shots) and, if it wants, KIT.askGoat (an image key) and KIT.overlay(t, dark). */
 'use strict';
-const KIT = { CO: [], askGoat: 'gRed', overlay: null };
+const KIT = { CO: [], askGoat: 'gRed', overlay: null, noCaps: [] };   // noCaps: scenes without the spoken captions
 const BIG = 1e5; let CE = {};
 function kitScenes(CO) { KIT.CO = CO; CO.forEach((s) => { if (!(s in S)) S[s] = BIG; });
   CE = {}; CO.forEach((s, i) => { if (S[s] >= BIG) { CE[s] = BIG; return; } const nx = CO.slice(i + 1).map((x) => S[x]).filter((v) => v < BIG); CE[s] = nx.length ? Math.min(...nx) : TL.dur; }); }
@@ -54,7 +54,7 @@ function title2(a, b, y, k, dark, size = 104) { if (k <= 0) return; c.save(); c.
   if (dark) { c.shadowColor = 'rgba(10,4,6,.85)'; c.shadowBlur = 30; c.shadowOffsetY = 4; } else { c.shadowColor = 'rgba(255,250,235,.95)'; c.shadowBlur = 22; }
   fitTxt(a, 0, -size * .55, size, 960, { serif: true, w: 800, col: dark ? K.foam : K.ink }); if (b) fitTxt(b, 0, size * .62, size, 960, { serif: true, w: 800, col: dark ? '#f3d488' : K.wine }); c.restore(); }
 function capsLight(t, dark) {   // the spoken words, a few at a time; the current word in gold
-  const l = TL.lines.find((x) => t >= x.t - .05 && t < x.t + x.d + .18); if (!l || l.scene === 'end' || l.scene === 'ask' || l.i === 0) return;
+  const l = TL.lines.find((x) => t >= x.t - .05 && t < x.t + x.d + .18); if (!l || l.scene === 'end' || l.scene === 'ask' || l.i === 0 || (KIT.noCaps || []).includes(l.scene)) return;
   const words = l.text.split(' '), wt = words.map((w) => w.length + (/[,:.?]$/.test(w) ? 3 : 0) + 1.5), tot = wt.reduce((a, b) => a + b, 0);
   let acc = 0; const st = wt.map((x) => { const s = acc; acc += x; return l.t + (s / tot) * l.d; });
   const chunks = []; let cur = [];
