@@ -1,5 +1,5 @@
 {
- "note": "Champagne reel v6 (pt), faster voice to stay under 3 minutes",
+ "note": "Champagne reel v6 (pt): fixes from the listen-back",
  "clips": [
   {
    "voice": "pt-PT-RaquelNeural",
@@ -13,7 +13,7 @@
   },
   {
    "voice": "pt-PT-RaquelNeural",
-   "text": "E um terroir único: debaixo das vinhas há um mosaico de solos, sobretudo cré, margas e calcário, nascidos no fundo de mares antigos e ricos em fósseis.",
+   "text": "E um terruár único: debaixo das vinhas há um mosaico de solos, sobretudo cré, margas e calcário, nascidos no fundo de mares antigos e ricos em fósseis.",
    "rate": "+3%"
   },
   {
@@ -110,7 +110,7 @@
   },
   {
    "voice": "pt-PT-RaquelNeural",
-   "text": "É isto que paga num copo de Champanhe: um terroir único e anos de espera.",
+   "text": "É isto que paga num copo de Champanhe: um terruár único e anos de espera.",
    "rate": "+3%"
   },
   {

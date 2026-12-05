@@ -23,7 +23,7 @@ def rec(lang):
                                                              tokens=f'{M}/small-tokens.txt', language=l, task='transcribe', num_threads=4)
     return _rec[l]
 def hear(lang, path):
-    w = '/tmp/_listen.wav'; subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', path, '-ac', '1', '-ar', '16000', w], check=True)
+    w = f'/tmp/_listen-{os.getpid()}.wav'; subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', path, '-ac', '1', '-ar', '16000', w], check=True)
     a, sr = sf.read(w, dtype='float32'); r = rec(lang); s = r.create_stream(); s.accept_waveform(sr, a); r.decode_stream(s); return s.result.text.strip()
 def norm(t):
     t = unicodedata.normalize('NFKD', t.lower()); t = ''.join(c for c in t if not unicodedata.combining(c))
