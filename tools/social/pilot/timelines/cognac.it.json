@@ -1,0 +1,110 @@
+{
+ "id": "cognac",
+ "lang": "it",
+ "topic": "cognac",
+ "labels": {
+  "a1": "Cognac",
+  "a2": "l’uva è italiana",
+  "ugni": "Ugni blanc",
+  "p98": "più del 98% dei vigneti",
+  "treb": "Ugni blanc = Trebbiano Toscano",
+  "vol": "circa 9% vol",
+  "acid": "neutro · molto acido",
+  "dist": "due distillazioni",
+  "oak": "botti di rovere",
+  "fr1": "l’uva bianca più coltivata di Francia",
+  "end1": "Un’uva toscana,",
+  "end2": "nel cuore del Cognac",
+  "cent": "XIV secolo",
+  "month": "marzo"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Il Cognac è francese. Ma l’uva da cui nasce viene dall’Italia.",
+   "t": 0.35,
+   "d": 3.859
+  },
+  {
+   "i": 1,
+   "scene": "ugni",
+   "text": "Quasi tutto il Cognac nasce da un’uva bianca, l’Ugni blanc: è in più del 98% dei vigneti.",
+   "t": 4.629,
+   "d": 6.128
+  },
+  {
+   "i": 2,
+   "scene": "treb",
+   "text": "In Italia la conosciamo con un altro nome: Trebbiano Toscano.",
+   "t": 11.177,
+   "d": 3.672
+  },
+  {
+   "i": 3,
+   "scene": "avignon",
+   "text": "In Francia arrivò probabilmente nel Trecento, quando i papi vivevano ad Avignone.",
+   "t": 15.269,
+   "d": 4.562
+  },
+  {
+   "i": 4,
+   "scene": "wine",
+   "text": "Dà un vino leggero e molto acido, intorno ai 9 gradi.",
+   "t": 20.251,
+   "d": 3.685
+  },
+  {
+   "i": 5,
+   "scene": "why",
+   "text": "Neutro e acido, è perfetto da distillare: l’acidità lo aiuta a invecchiare bene.",
+   "t": 24.357,
+   "d": 5.102
+  },
+  {
+   "i": 6,
+   "scene": "distill",
+   "text": "Si distilla due volte, e bisogna finire entro il 31 marzo dopo la vendemmia.",
+   "t": 29.879,
+   "d": 4.584
+  },
+  {
+   "i": 7,
+   "scene": "oak",
+   "text": "Poi invecchia in botti di rovere.",
+   "t": 34.883,
+   "d": 1.885
+  },
+  {
+   "i": 8,
+   "scene": "france",
+   "text": "Oggi è anche l’uva bianca più coltivata di Francia.",
+   "t": 37.188,
+   "d": 2.927
+  },
+  {
+   "i": 9,
+   "scene": "pay",
+   "text": "Un’uva toscana, nel cuore del Cognac.",
+   "t": 40.535,
+   "d": 2.744
+  },
+  {
+   "i": 10,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 43.979,
+   "d": 0.902
+  },
+  {
+   "i": 11,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 45.781,
+   "d": 5.154
+  }
+ ],
+ "dur": 54.13,
+ "voiceEnd": 50.93
+}

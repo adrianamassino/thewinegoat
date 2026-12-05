@@ -16,7 +16,9 @@
   "sixties": "anni ’60: lo stile chiaro",
   "keep": "in Friuli non hanno mai smesso",
   "end1": "Stessa uva,",
-  "end2": "un altro colore"
+  "end2": "un altro colore",
+  "anni": "anni",
+  "orange": "fino all’arancio"
  },
  "lines": [
   {
@@ -41,7 +43,7 @@
   },
   {
    "scene": "arrive",
-   "text": "In Italia questa uva arrivò a metà Ottocento, e a lungo in Friuli si è fatta così."
+   "text": "In Italia questa uva arrivò a metà Ottocento, e per molto tempo in Friuli si faceva così."
   },
   {
    "scene": "sixties",
@@ -49,7 +51,7 @@
   },
   {
    "scene": "friuli",
-   "text": "Ma alcuni produttori friulani non hanno mai smesso di farlo."
+   "text": "Ma in Friuli alcuni produttori non hanno mai smesso di farlo."
   },
   {
    "scene": "pay",

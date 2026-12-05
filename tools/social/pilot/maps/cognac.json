@@ -1,0 +1,59 @@
+{
+ "var": "COGNACMAP",
+ "boxes": {
+  "fi": {
+   "lon": [
+    -5.5,
+    13.8
+   ],
+   "lat": [
+    41.3,
+    51.3
+   ],
+   "w": 1000,
+   "tol": 0.012,
+   "countries": [
+    "FRA",
+    "ITA",
+    "ESP",
+    "CHE",
+    "BEL",
+    "LUX",
+    "DEU",
+    "AND",
+    "MCO",
+    "AUT",
+    "SVN",
+    "GBR",
+    "NLD",
+    "SMR"
+   ],
+   "regions": {
+    "ITA": [
+     "Toscana"
+    ]
+   },
+   "provinces": {
+    "FRA": [
+     "Charente",
+     "Charente-Maritime",
+     "Vaucluse"
+    ]
+   },
+   "pts": {
+    "cognac": [
+     -0.329,
+     45.695
+    ],
+    "avignon": [
+     4.805,
+     43.949
+    ],
+    "firenze": [
+     11.255,
+     43.77
+    ]
+   }
+  }
+ }
+}

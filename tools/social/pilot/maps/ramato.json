@@ -1,0 +1,55 @@
+{
+ "var": "RAMATOMAP",
+ "boxes": {
+  "fv": {
+   "lon": [
+    11.9,
+    14.2
+   ],
+   "lat": [
+    45.45,
+    46.75
+   ],
+   "w": 1000,
+   "tol": 0.003,
+   "countries": [
+    "ITA",
+    "SVN",
+    "AUT",
+    "HRV"
+   ],
+   "regions": {
+    "ITA": [
+     "Friuli-Venezia Giulia",
+     "Veneto"
+    ]
+   },
+   "provinces": {
+    "ITA": [
+     "Udine",
+     "Gorizia",
+     "Pordenone",
+     "Trieste"
+    ]
+   },
+   "pts": {
+    "udine": [
+     13.235,
+     46.071
+    ],
+    "gorizia": [
+     13.622,
+     45.941
+    ],
+    "trieste": [
+     13.776,
+     45.65
+    ],
+    "pordenone": [
+     12.66,
+     45.956
+    ]
+   }
+  }
+ }
+}

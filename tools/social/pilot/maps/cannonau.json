@@ -1,0 +1,104 @@
+{
+ "var": "CANNONAUMAP",
+ "boxes": {
+  "md": {
+   "lon": [
+    -7.0,
+    16.5
+   ],
+   "lat": [
+    36.0,
+    47.0
+   ],
+   "w": 1000,
+   "tol": 0.012,
+   "countries": [
+    "ESP",
+    "FRA",
+    "ITA",
+    "PRT",
+    "AND",
+    "CHE",
+    "MCO",
+    "DZA",
+    "TUN",
+    "MAR",
+    "SMR"
+   ],
+   "regions": {
+    "ITA": [
+     "Sardegna"
+    ]
+   },
+   "pts": {
+    "zaragoza": [
+     -0.889,
+     41.649
+    ],
+    "barcelona": [
+     2.17,
+     41.39
+    ],
+    "sard": [
+     9.05,
+     40.05
+    ],
+    "chateauneuf": [
+     4.83,
+     44.06
+    ]
+   }
+  },
+  "sa": {
+   "lon": [
+    7.9,
+    10.1
+   ],
+   "lat": [
+    38.75,
+    41.35
+   ],
+   "w": 1000,
+   "tol": 0.003,
+   "countries": [
+    "ITA",
+    "FRA"
+   ],
+   "regions": {
+    "ITA": [
+     "Sardegna"
+    ]
+   },
+   "provinces": {
+    "ITA": [
+     "Nuoro",
+     "Ogliastra",
+     "Cagliari",
+     "Sassari",
+     "Oristrano",
+     "Olbia-Tempio",
+     "Medio Campidano",
+     "Carbonia-Iglesias"
+    ]
+   },
+   "pts": {
+    "oliena": [
+     9.403,
+     40.272
+    ],
+    "jerzu": [
+     9.517,
+     39.792
+    ],
+    "muravera": [
+     9.576,
+     39.42
+    ],
+    "cagliari": [
+     9.11,
+     39.215
+    ]
+   }
+  }
+ }
+}

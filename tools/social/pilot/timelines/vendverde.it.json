@@ -1,0 +1,100 @@
+{
+ "id": "vendverde",
+ "lang": "it",
+ "topic": "vendverde",
+ "labels": {
+  "a1": "Vendemmia verde",
+  "a2": "tagliare uva acerba?",
+  "hand": "a mano",
+  "when": "all’invaiatura",
+  "which": "via i grappoli più indietro",
+  "conc": "sapori più concentrati",
+  "leaves": "troppi grappoli, poche foglie",
+  "use": "rossi strutturati · annate tardive",
+  "cost": "costa lavoro e uva",
+  "end1": "Per un vino migliore,",
+  "end2": "a volte si toglie uva"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In piena estate, in alcune vigne, si tagliano grappoli ancora acerbi.",
+   "t": 0.35,
+   "d": 4.405
+  },
+  {
+   "i": 1,
+   "scene": "name",
+   "text": "Si chiama vendemmia verde.",
+   "t": 5.175,
+   "d": 1.703
+  },
+  {
+   "i": 2,
+   "scene": "when",
+   "text": "Si fa a mano, più o meno quando l’uva cambia colore: all’invaiatura.",
+   "t": 7.298,
+   "d": 4.384
+  },
+  {
+   "i": 3,
+   "scene": "which",
+   "text": "Si tolgono i grappoli più indietro, quelli che maturano più lentamente.",
+   "t": 12.101,
+   "d": 4.138
+  },
+  {
+   "i": 4,
+   "scene": "why",
+   "text": "Con meno uva, i sapori si concentrano nei grappoli che restano.",
+   "t": 16.659,
+   "d": 3.768
+  },
+  {
+   "i": 5,
+   "scene": "leaves",
+   "text": "Se i grappoli sono troppi e le foglie poche, la pianta fatica a farli maturare.",
+   "t": 20.847,
+   "d": 4.263
+  },
+  {
+   "i": 6,
+   "scene": "use",
+   "text": "Serve soprattutto per i rossi più strutturati, e nelle annate in cui l’uva matura tardi.",
+   "t": 25.53,
+   "d": 4.893
+  },
+  {
+   "i": 7,
+   "scene": "cost",
+   "text": "Costa lavoro e uva: per questo si vede soprattutto nei vini di fascia alta.",
+   "t": 30.843,
+   "d": 4.316
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "A volte, per fare un vino migliore, si toglie uva.",
+   "t": 35.579,
+   "d": 3.339
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 39.618,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 41.42,
+   "d": 5.154
+  }
+ ],
+ "dur": 49.77,
+ "voiceEnd": 46.57
+}

@@ -1,0 +1,110 @@
+{
+ "id": "cannonau",
+ "lang": "it",
+ "topic": "cannonau",
+ "labels": {
+  "a1": "Cannonau",
+  "a2": "il gemello sardo",
+  "fr": "Grenache",
+  "es": "Garnacha",
+  "dna": "stesso DNA",
+  "y1300": "XIV secolo · Aragonesi",
+  "isol": "un carattere sardo",
+  "doc": "DOC 1972",
+  "isola": "tutta l’isola",
+  "quarter": "poco più di 1/4 dei vigneti",
+  "zones": "Nepente di Oliena · Jerzu · Capo Ferrato",
+  "style": "pieno · caldo · tannini leggeri",
+  "aromas": "frutti rossi · fiori · pepe bianco",
+  "end1": "Un’uva mediterranea,",
+  "end2": "con l’accento sardo",
+  "cent": "XIV secolo",
+  "years": "anni",
+  "b1": "corpo",
+  "b2": "alcol",
+  "b3": "acidità",
+  "b4": "tannini"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Il Cannonau, il rosso simbolo della Sardegna, ha due gemelli: in Francia e in Spagna.",
+   "t": 0.35,
+   "d": 5.756
+  },
+  {
+   "i": 1,
+   "scene": "dna",
+   "text": "Il DNA lo dice: è la stessa uva del Grenache francese e della Garnacha spagnola.",
+   "t": 6.526,
+   "d": 4.998
+  },
+  {
+   "i": 2,
+   "scene": "origin",
+   "text": "Da dove venga si discute ancora: per molti arrivò nel Trecento, con gli Aragonesi.",
+   "t": 11.944,
+   "d": 4.885
+  },
+  {
+   "i": 3,
+   "scene": "isolation",
+   "text": "Ma secoli in Sardegna gli hanno dato un carattere tutto suo.",
+   "t": 17.248,
+   "d": 3.114
+  },
+  {
+   "i": 4,
+   "scene": "doc",
+   "text": "Il Cannonau di Sardegna è DOC dal 1972, e copre tutta l’isola.",
+   "t": 20.782,
+   "d": 5.135
+  },
+  {
+   "i": 5,
+   "scene": "share",
+   "text": "È la denominazione con più vigneti dell’isola: poco più di un quarto.",
+   "t": 26.337,
+   "d": 3.927
+  },
+  {
+   "i": 6,
+   "scene": "style",
+   "text": "Dà rossi pieni e caldi, con un’acidità morbida e tannini leggeri.",
+   "t": 30.684,
+   "d": 4.336
+  },
+  {
+   "i": 7,
+   "scene": "aromas",
+   "text": "Profuma di frutti rossi, a volte di fiori e di pepe bianco.",
+   "t": 35.44,
+   "d": 3.699
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Un’uva mediterranea, con l’accento sardo.",
+   "t": 39.56,
+   "d": 2.872
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 43.132,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 44.934,
+   "d": 5.154
+  }
+ ],
+ "dur": 53.29,
+ "voiceEnd": 50.09
+}

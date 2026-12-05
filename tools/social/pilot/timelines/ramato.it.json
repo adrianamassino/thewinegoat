@@ -1,0 +1,104 @@
+{
+ "id": "ramato",
+ "lang": "it",
+ "topic": "ramato",
+ "labels": {
+  "a1": "Pinot Grigio",
+  "a2": "color rame",
+  "name": "ramato = color rame",
+  "skins": "buccia grigio-rosata",
+  "contact": "mosto + bucce",
+  "hours": "contatto breve",
+  "days": "più a lungo",
+  "y1850": "metà Ottocento",
+  "friuli": "Friuli",
+  "sixties": "anni ’60: lo stile chiaro",
+  "keep": "in Friuli non hanno mai smesso",
+  "end1": "Stessa uva,",
+  "end2": "un altro colore",
+  "anni": "anni",
+  "orange": "fino all’arancio"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Perché alcuni Pinot Grigio sono color rame?",
+   "t": 0.35,
+   "d": 2.415
+  },
+  {
+   "i": 1,
+   "scene": "name",
+   "text": "Si chiamano ramati: da rame, proprio come il loro colore.",
+   "t": 3.185,
+   "d": 3.691
+  },
+  {
+   "i": 2,
+   "scene": "skins",
+   "text": "L’uva del Pinot Grigio non è verde: ha la buccia grigio-rosata. Da qui il nome.",
+   "t": 7.296,
+   "d": 5.081
+  },
+  {
+   "i": 3,
+   "scene": "contact",
+   "text": "Se il mosto resta a contatto con le bucce, ne prende il colore.",
+   "t": 12.797,
+   "d": 3.467
+  },
+  {
+   "i": 4,
+   "scene": "time",
+   "text": "Un contatto breve dà un riflesso pesca; più a lungo, toni sempre più intensi, fino all’arancio.",
+   "t": 16.685,
+   "d": 5.877
+  },
+  {
+   "i": 5,
+   "scene": "arrive",
+   "text": "In Italia questa uva arrivò a metà Ottocento, e per molto tempo in Friuli si faceva così.",
+   "t": 22.982,
+   "d": 4.981
+  },
+  {
+   "i": 6,
+   "scene": "sixties",
+   "text": "Dagli anni Sessanta si è diffuso lo stile chiaro, quello che conosciamo meglio.",
+   "t": 28.383,
+   "d": 4.035
+  },
+  {
+   "i": 7,
+   "scene": "friuli",
+   "text": "Ma in Friuli alcuni produttori non hanno mai smesso di farlo.",
+   "t": 32.838,
+   "d": 3.458
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Stessa uva, un altro colore.",
+   "t": 36.716,
+   "d": 2.408
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 39.824,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 41.626,
+   "d": 5.154
+  }
+ ],
+ "dur": 49.98,
+ "voiceEnd": 46.78
+}
