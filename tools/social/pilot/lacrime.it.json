@@ -1,0 +1,81 @@
+{
+ "topic": "lacrime",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "lacrime",
+ "labels": {
+  "a1": "Più lacrime",
+  "a2": "= vino migliore?",
+  "no": "niente a che fare con la qualità",
+  "drops": "lacrime",
+  "alc": "l’alcol evapora prima",
+  "tension": "tensione superficiale",
+  "mar": "effetto Marangoni",
+  "it": "fisico italiano",
+  "more": "più alcol, più zucchero",
+  "glass": "bicchiere",
+  "temp": "temperatura",
+  "hum": "umidità",
+  "legs": "«gambe»",
+  "church": "«finestre di chiesa»",
+  "nose": "naso e bocca",
+  "end1": "Belle da guardare,",
+  "end2": "ma conta naso e bocca",
+  "comment": "Mandalo a quell’amico"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Più «lacrime» nel bicchiere vuol dire vino migliore?"
+  },
+  {
+   "scene": "hook",
+   "text": "No: le lacrime non dicono nulla sulla qualità."
+  },
+  {
+   "scene": "what",
+   "text": "Sono le gocce che scendono lungo il vetro dopo aver fatto roteare il vino."
+  },
+  {
+   "scene": "why",
+   "text": "Si formano perché l’alcol evapora più in fretta dell’acqua."
+  },
+  {
+   "scene": "tension",
+   "text": "Così cambia la tensione superficiale: il liquido risale sul vetro, e poi ricade a gocce."
+  },
+  {
+   "scene": "mar",
+   "text": "È l’effetto Marangoni, dal nome di un fisico italiano."
+  },
+  {
+   "scene": "more",
+   "text": "Più alcol, o più zucchero, di solito vogliono dire più lacrime."
+  },
+  {
+   "scene": "other",
+   "text": "E contano anche il bicchiere, la temperatura e l’umidità."
+  },
+  {
+   "scene": "names",
+   "text": "In inglese le chiamano «gambe»; in tedesco, «finestre di chiesa»."
+  },
+  {
+   "scene": "pay",
+   "text": "Belle da guardare, ma la qualità si giudica con naso e bocca."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "ask",
+   "text": "Mandalo all’amico che fa sempre roteare il bicchiere."
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

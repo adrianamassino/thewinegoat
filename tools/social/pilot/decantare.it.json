@@ -1,0 +1,75 @@
+{
+ "topic": "decantare",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "decantare",
+ "labels": {
+  "a1": "Perché la caraffa?",
+  "a2": "",
+  "two": "due motivi",
+  "one": "1. il deposito",
+  "twoa": "2. l’ossigeno",
+  "old": "rossi invecchiati",
+  "up": "in piedi per un giorno",
+  "light": "una luce sotto il collo",
+  "stop": "stop al deposito",
+  "young": "vini giovani e chiusi",
+  "h1": "1 ora o più",
+  "fragile": "vini molto vecchi",
+  "fade": "si spengono in fretta",
+  "end1": "Un gesto elegante,",
+  "end2": "con uno scopo preciso",
+  "comment": "Mandalo a quell’amico"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Perché si versa il vino in una caraffa?"
+  },
+  {
+   "scene": "hook",
+   "text": "I motivi sono due."
+  },
+  {
+   "scene": "sed",
+   "text": "Primo: i rossi invecchiati formano un deposito, che è meglio lasciare in bottiglia."
+  },
+  {
+   "scene": "up",
+   "text": "Si tiene la bottiglia in piedi per un giorno, così il deposito scende sul fondo."
+  },
+  {
+   "scene": "pour",
+   "text": "Poi si versa piano, con una luce sotto il collo, e ci si ferma quando arriva il deposito."
+  },
+  {
+   "scene": "air",
+   "text": "Secondo: l’ossigeno aiuta i vini giovani e chiusi ad aprirsi."
+  },
+  {
+   "scene": "time",
+   "text": "Per un rosso giovane e strutturato, anche un’ora o più prima di servirlo."
+  },
+  {
+   "scene": "old",
+   "text": "Ma attenzione ai vini molto vecchi: all’aria possono spegnersi in fretta."
+  },
+  {
+   "scene": "pay",
+   "text": "Un gesto elegante, con uno scopo preciso."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "ask",
+   "text": "Mandalo all’amico che ama i grandi rossi."
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

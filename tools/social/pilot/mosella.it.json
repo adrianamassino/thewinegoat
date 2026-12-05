@@ -1,0 +1,87 @@
+{
+ "topic": "mosella",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "mosella",
+ "labels": {
+  "a1": "Il vigneto più ripido",
+  "a2": "d’Europa",
+  "cal": "Calmont",
+  "mos": "Mosella",
+  "de": "Germania",
+  "slate": "ardesia",
+  "my400": "400 milioni di anni",
+  "heat": "trattiene il calore",
+  "sun": "più luce",
+  "walls": "muretti di ardesia",
+  "hand": "a mano",
+  "h1800": "fino a 1800 ore per ettaro",
+  "rail": "monorotaia",
+  "y90": "dagli anni ’90",
+  "ries": "Riesling",
+  "light": "leggero",
+  "acid": "acido",
+  "arom": "profumato",
+  "end1": "Un vino che si conquista",
+  "end2": "in salita",
+  "comment": "Mandalo a quell’amico"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Sulla Mosella c’è il vigneto più ripido d’Europa."
+  },
+  {
+   "scene": "hook",
+   "text": "Si chiama Calmont, ed è in Germania.",
+   "say": "Si chiama <lang xml:lang=\"de-DE\">Calmont</lang>, ed è in Germania."
+  },
+  {
+   "scene": "slate",
+   "text": "Il suolo è di ardesia, una roccia nata circa quattrocento milioni di anni fa."
+  },
+  {
+   "scene": "heat",
+   "text": "L’ardesia trattiene il calore del sole, e aiuta l’uva a maturare così a nord."
+  },
+  {
+   "scene": "sun",
+   "text": "E i pendii ripidi, rivolti al sole, ricevono più luce."
+  },
+  {
+   "scene": "walls",
+   "text": "Muretti di ardesia tengono la terra al suo posto."
+  },
+  {
+   "scene": "hand",
+   "text": "Qui si lavora quasi solo a mano: fino a milleottocento ore per ettaro."
+  },
+  {
+   "scene": "rail",
+   "text": "Dagli anni Novanta, un trenino su monorotaia aiuta a portare su e giù il carico."
+  },
+  {
+   "scene": "ries",
+   "text": "L’uva regina è il Riesling, che qui dà vini leggeri, acidi e profumati.",
+   "say": "L’uva regina è il <lang xml:lang=\"de-DE\">Riesling</lang>, che qui dà vini leggeri, acidi e profumati."
+  },
+  {
+   "scene": "pay",
+   "text": "Un vino che si conquista in salita."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "ask",
+   "text": "Mandalo all’amico che ama il Riesling.",
+   "say": "Mandalo all’amico che ama il <lang xml:lang=\"de-DE\">Riesling</lang>."
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

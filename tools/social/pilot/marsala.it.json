@@ -1,0 +1,88 @@
+{
+ "topic": "marsala",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "marsala",
+ "labels": {
+  "a1": "Un vino siciliano",
+  "a2": "nato da un inglese",
+  "y1773": "1773",
+  "wh": "John Woodhouse",
+  "eng": "Inghilterra",
+  "brandy": "+ acquavite",
+  "fort": "vino fortificato",
+  "nelson": "l’ammiraglio Nelson",
+  "y1860": "1860",
+  "gar": "Garibaldi",
+  "mille": "lo sbarco dei Mille",
+  "gd": "Garibaldi Dolce",
+  "gri": "Grillo",
+  "cat": "Catarratto",
+  "inz": "Inzolia",
+  "fine": "Fine: 1 anno",
+  "verg": "Vergine Stravecchio: 10 anni",
+  "secco": "secco",
+  "semi": "semisecco",
+  "dolce": "dolce",
+  "end1": "Un vino siciliano",
+  "end2": "con il passaporto inglese",
+  "comment": "Mandalo a quell’amico"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Il Marsala è nato grazie a un mercante inglese."
+  },
+  {
+   "scene": "hook",
+   "text": "Nel 1773, John Woodhouse ne spedì il primo carico in Inghilterra.",
+   "say": "Nel 1773, <lang xml:lang=\"en-GB\">John Woodhouse</lang> ne spedì il primo carico in Inghilterra."
+  },
+  {
+   "scene": "spirit",
+   "text": "Per farlo arrivare intatto aggiunse acquavite: così nacque un vino fortificato."
+  },
+  {
+   "scene": "nelson",
+   "text": "Anche l’ammiraglio Nelson ne ordinò grandi quantità per i suoi marinai.",
+   "say": "Anche l’ammiraglio <lang xml:lang=\"en-GB\">Nelson</lang> ne ordinò grandi quantità per i suoi marinai."
+  },
+  {
+   "scene": "gar",
+   "text": "E nel 1860 Garibaldi sbarcò proprio a Marsala, con i Mille."
+  },
+  {
+   "scene": "gd",
+   "text": "Un tipo di Marsala dolce porta ancora il suo nome: Garibaldi Dolce."
+  },
+  {
+   "scene": "grapes",
+   "text": "Le uve bianche sono soprattutto Grillo, Catarratto e Inzolia."
+  },
+  {
+   "scene": "ages",
+   "text": "Si va dal Fine, con un anno di invecchiamento, al Vergine Stravecchio, con almeno dieci."
+  },
+  {
+   "scene": "styles",
+   "text": "E può essere secco, semisecco o dolce."
+  },
+  {
+   "scene": "pay",
+   "text": "Un vino siciliano con il passaporto inglese."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "ask",
+   "text": "Mandalo all’amico appassionato di storia."
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
