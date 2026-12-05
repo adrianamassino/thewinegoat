@@ -1,5 +1,5 @@
 {
- "note": "Pronunciation fix (it): gallonero",
+ "note": "Italian voice: names spelled with their stress accent instead of IPA tags (the tags moved the stress)",
  "clips": [
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -31,8 +31,7 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Nel 1716 <phoneme alphabet=\"ipa\" ph=\"ˈkɔːzimo\">Cosimo</phoneme> III de’ <phoneme alphabet=\"ipa\" ph=\"ˈmɛːditʃi\">Medici</phoneme> ne fissò i confini per legge: una delle prime zone del vino delimitate al mondo.",
-   "ssml": "Nel 1716 <phoneme alphabet=\"ipa\" ph=\"ˈkɔːzimo\">Cosimo</phoneme> III de’ <phoneme alphabet=\"ipa\" ph=\"ˈmɛːditʃi\">Medici</phoneme> ne fissò i confini per legge: una delle prime zone del vino delimitate al mondo."
+   "text": "Nel 1716 Còsimo III de’ Mèdici ne fissò i confini per legge: una delle prime zone del vino delimitate al mondo."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",

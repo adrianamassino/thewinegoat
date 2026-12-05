@@ -1,5 +1,5 @@
 {
- "note": "Pronunciation fix (it): prosecco",
+ "note": "Italian voice: names spelled with their stress accent instead of IPA tags (the tags moved the stress)",
  "clips": [
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -26,8 +26,8 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Il Prosecco Superiore nasce sulle colline tra Conegliano e <phoneme alphabet=\"ipa\" ph=\"valdobˈbjaːdene\">Valdobbiadene</phoneme>, patrimonio <sub alias=\"unèsco\">UNESCO</sub> dal 2019.",
-   "ssml": "Il Prosecco Superiore nasce sulle colline tra Conegliano e <phoneme alphabet=\"ipa\" ph=\"valdobˈbjaːdene\">Valdobbiadene</phoneme>, patrimonio <sub alias=\"unèsco\">UNESCO</sub> dal 2019."
+   "text": "Il Prosecco Superiore nasce sulle colline tra Conegliano e Valdobbiàdene, patrimonio <sub alias=\"unèsco\">UNESCO</sub> dal 2019.",
+   "ssml": "Il Prosecco Superiore nasce sulle colline tra Conegliano e Valdobbiàdene, patrimonio <sub alias=\"unèsco\">UNESCO</sub> dal 2019."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",

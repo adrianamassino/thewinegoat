@@ -1,5 +1,5 @@
 {
- "note": "Pronunciation fix (it): icewine",
+ "note": "Italian voice: names spelled with their stress accent instead of IPA tags (the tags moved the stress)",
  "clips": [
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -36,8 +36,8 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Si fa in Germania e in Austria, e soprattutto in <phoneme alphabet=\"ipa\" ph=\"ˈkaːnada\">Canada</phoneme>, il primo produttore al mondo, dove si chiama <lang xml:lang=\"en-US\">Icewine</lang>.",
-   "ssml": "Si fa in Germania e in Austria, e soprattutto in <phoneme alphabet=\"ipa\" ph=\"ˈkaːnada\">Canada</phoneme>, il primo produttore al mondo, dove si chiama <lang xml:lang=\"en-US\">Icewine</lang>."
+   "text": "Si fa in Germania e in Austria, e soprattutto in Cànada, il primo produttore al mondo, dove si chiama <lang xml:lang=\"en-US\">Icewine</lang>.",
+   "ssml": "Si fa in Germania e in Austria, e soprattutto in Cànada, il primo produttore al mondo, dove si chiama <lang xml:lang=\"en-US\">Icewine</lang>."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",

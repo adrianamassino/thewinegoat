@@ -49,7 +49,7 @@
   {
    "scene": "hook",
    "text": "Perché l’Amarone è così potente?",
-   "say": "Perché l’<phoneme alphabet=\"ipa\" ph=\"amaˈroːne\">Amarone</phoneme> è così potente?"
+   "say": "Perché l’Amaróne è così potente?"
   },
   {
    "scene": "hook",
@@ -66,7 +66,7 @@
   {
    "scene": "dry",
    "text": "Dopo la vendemmia, i grappoli migliori si stendono su graticci o in cassette, in locali pieni d’aria chiamati fruttai.",
-   "say": "Dopo la vendemmia, i grappoli migliori si stendono su graticci o in cassette, in locali pieni d’aria chiamati <phoneme alphabet=\"ipa\" ph=\"frutˈtaːi\">fruttai</phoneme>."
+   "say": "Dopo la vendemmia, i grappoli migliori si stendono su graticci o in cassette, in locali pieni d’aria chiamati fruttài."
   },
   {
    "scene": "months",
@@ -79,11 +79,12 @@
   {
    "scene": "name",
    "text": "E il nome? Amarone viene da «amaro»: cioè secco, per distinguerlo dal Recioto, il fratello dolce.",
-   "say": "E il nome? <phoneme alphabet=\"ipa\" ph=\"amaˈroːne\">Amarone</phoneme> viene da «amaro»: cioè secco, per distinguerlo dal Recioto, il fratello dolce."
+   "say": "E il nome? Amaróne viene da «amaro»: cioè secco, per distinguerlo dal Reciòto, il fratello dolce."
   },
   {
    "scene": "legend",
-   "text": "Si racconta che sia nato per caso, da un Recioto dimenticato che aveva fermentato troppo."
+   "text": "Si racconta che sia nato per caso, da un Recioto dimenticato che aveva fermentato troppo.",
+   "say": "Si racconta che sia nato per caso, da un Reciòto dimenticato che aveva fermentato troppo."
   },
   {
    "scene": "ripasso",

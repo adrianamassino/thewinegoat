@@ -1,5 +1,5 @@
 {
- "note": "Pronunciation fix (it): syrah",
+ "note": "Italian voice: names spelled with their stress accent instead of IPA tags (the tags moved the stress)",
  "clips": [
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -12,8 +12,7 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Nasce in Francia, nel nord della valle del <phoneme alphabet=\"ipa\" ph=\"ˈrɔːdano\">Rodano</phoneme>, su ripidi pendii di granito e scisto.",
-   "ssml": "Nasce in Francia, nel nord della valle del <phoneme alphabet=\"ipa\" ph=\"ˈrɔːdano\">Rodano</phoneme>, su ripidi pendii di granito e scisto."
+   "text": "Nasce in Francia, nel nord della valle del Ròdano, su ripidi pendii di granito e scisto."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -27,8 +26,8 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Il <lang xml:lang=\"fr-FR\">Syrah</lang> del <phoneme alphabet=\"ipa\" ph=\"ˈrɔːdano\">Rodano</phoneme> profuma di mora, violetta e pepe nero.",
-   "ssml": "Il <lang xml:lang=\"fr-FR\">Syrah</lang> del <phoneme alphabet=\"ipa\" ph=\"ˈrɔːdano\">Rodano</phoneme> profuma di mora, violetta e pepe nero."
+   "text": "Il <lang xml:lang=\"fr-FR\">Syrah</lang> del Ròdano profuma di mora, violetta e pepe nero.",
+   "ssml": "Il <lang xml:lang=\"fr-FR\">Syrah</lang> del Ròdano profuma di mora, violetta e pepe nero."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",

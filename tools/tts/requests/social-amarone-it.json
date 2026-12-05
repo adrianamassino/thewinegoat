@@ -1,10 +1,9 @@
 {
- "note": "Pronunciation fix (it): amarone",
+ "note": "Italian voice: names spelled with their stress accent instead of IPA tags (the tags moved the stress)",
  "clips": [
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Perché l’<phoneme alphabet=\"ipa\" ph=\"amaˈroːne\">Amarone</phoneme> è così potente?",
-   "ssml": "Perché l’<phoneme alphabet=\"ipa\" ph=\"amaˈroːne\">Amarone</phoneme> è così potente?"
+   "text": "Perché l’Amaróne è così potente?"
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -20,8 +19,7 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Dopo la vendemmia, i grappoli migliori si stendono su graticci o in cassette, in locali pieni d’aria chiamati <phoneme alphabet=\"ipa\" ph=\"frutˈtaːi\">fruttai</phoneme>.",
-   "ssml": "Dopo la vendemmia, i grappoli migliori si stendono su graticci o in cassette, in locali pieni d’aria chiamati <phoneme alphabet=\"ipa\" ph=\"frutˈtaːi\">fruttai</phoneme>."
+   "text": "Dopo la vendemmia, i grappoli migliori si stendono su graticci o in cassette, in locali pieni d’aria chiamati fruttài."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -33,12 +31,11 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "E il nome? <phoneme alphabet=\"ipa\" ph=\"amaˈroːne\">Amarone</phoneme> viene da «amaro»: cioè secco, per distinguerlo dal Recioto, il fratello dolce.",
-   "ssml": "E il nome? <phoneme alphabet=\"ipa\" ph=\"amaˈroːne\">Amarone</phoneme> viene da «amaro»: cioè secco, per distinguerlo dal Recioto, il fratello dolce."
+   "text": "E il nome? Amaróne viene da «amaro»: cioè secco, per distinguerlo dal Reciòto, il fratello dolce."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Si racconta che sia nato per caso, da un Recioto dimenticato che aveva fermentato troppo."
+   "text": "Si racconta che sia nato per caso, da un Reciòto dimenticato che aveva fermentato troppo."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",

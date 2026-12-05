@@ -1,5 +1,5 @@
 {
- "note": "Pronunciation fix (it): gewurz",
+ "note": "Italian voice: names spelled with their stress accent instead of IPA tags (the tags moved the stress)",
  "clips": [
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -17,8 +17,8 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "E <lang xml:lang=\"de-DE\">Traminer</lang> viene da <phoneme alphabet=\"ipa\" ph=\"ˈtɛrmeno\">Termeno</phoneme>, un paese dell’Alto Adige.",
-   "ssml": "E <lang xml:lang=\"de-DE\">Traminer</lang> viene da <phoneme alphabet=\"ipa\" ph=\"ˈtɛrmeno\">Termeno</phoneme>, un paese dell’Alto Adige."
+   "text": "E <lang xml:lang=\"de-DE\">Traminer</lang> viene da Tèrmeno, un paese dell’Alto Adige.",
+   "ssml": "E <lang xml:lang=\"de-DE\">Traminer</lang> viene da Tèrmeno, un paese dell’Alto Adige."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",

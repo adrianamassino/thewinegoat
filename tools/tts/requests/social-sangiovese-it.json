@@ -1,5 +1,5 @@
 {
- "note": "Pronunciation fix (it): sangiovese",
+ "note": "Italian voice: names spelled with their stress accent instead of IPA tags (the tags moved the stress)",
  "clips": [
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -35,8 +35,7 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "A Montepulciano diventa <phoneme alphabet=\"ipa\" ph=\"ˈpruɲɲolo\">Prugnolo</phoneme> Gentile, l’anima del Vino Nobile.",
-   "ssml": "A Montepulciano diventa <phoneme alphabet=\"ipa\" ph=\"ˈpruɲɲolo\">Prugnolo</phoneme> Gentile, l’anima del Vino Nobile."
+   "text": "A Montepulciano diventa Prùgnolo Gentile, l’anima del Vino Nobile."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",

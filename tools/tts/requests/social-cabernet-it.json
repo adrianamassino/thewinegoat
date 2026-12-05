@@ -1,5 +1,5 @@
 {
- "note": "Pronunciation fix (it): cabernet",
+ "note": "Italian voice: names spelled with their stress accent instead of IPA tags (the tags moved the stress)",
  "clips": [
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -33,8 +33,7 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Oggi è ovunque: in California, in Cile, in Australia, e in Toscana a <phoneme alphabet=\"ipa\" ph=\"ˈbɔlɡeri\">Bolgheri</phoneme>.",
-   "ssml": "Oggi è ovunque: in California, in Cile, in Australia, e in Toscana a <phoneme alphabet=\"ipa\" ph=\"ˈbɔlɡeri\">Bolgheri</phoneme>."
+   "text": "Oggi è ovunque: in California, in Cile, in Australia, e in Toscana a Bòlgheri."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",

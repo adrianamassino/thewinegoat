@@ -1,5 +1,5 @@
 {
- "note": "Pronunciation fix (it): madeira",
+ "note": "Italian voice: names spelled with their stress accent instead of IPA tags (the tags moved the stress)",
  "clips": [
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -32,8 +32,8 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Dal più secco al più dolce: <lang xml:lang=\"pt-PT\">Sercial</lang>, <lang xml:lang=\"pt-PT\">Verdelho</lang>, <lang xml:lang=\"pt-PT\">Boal</lang> e <phoneme alphabet=\"ipa\" ph=\"malvaˈziːa\">Malvasia</phoneme>.",
-   "ssml": "Dal più secco al più dolce: <lang xml:lang=\"pt-PT\">Sercial</lang>, <lang xml:lang=\"pt-PT\">Verdelho</lang>, <lang xml:lang=\"pt-PT\">Boal</lang> e <phoneme alphabet=\"ipa\" ph=\"malvaˈziːa\">Malvasia</phoneme>."
+   "text": "Dal più secco al più dolce: <lang xml:lang=\"pt-PT\">Sercial</lang>, <lang xml:lang=\"pt-PT\">Verdelho</lang>, <lang xml:lang=\"pt-PT\">Boal</lang> e Malvasìa.",
+   "ssml": "Dal più secco al più dolce: <lang xml:lang=\"pt-PT\">Sercial</lang>, <lang xml:lang=\"pt-PT\">Verdelho</lang>, <lang xml:lang=\"pt-PT\">Boal</lang> e Malvasìa."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
