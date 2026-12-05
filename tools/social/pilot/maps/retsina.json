@@ -1,0 +1,35 @@
+{
+ "var": "RETSINAMAP",
+ "boxes": {
+  "gr": {
+   "lon": [
+    19.3,
+    28.4
+   ],
+   "lat": [
+    34.6,
+    41.9
+   ],
+   "w": 1000,
+   "tol": 0.004,
+   "countries": [
+    "GRC",
+    "ALB",
+    "MKD",
+    "BGR",
+    "TUR"
+   ],
+   "provinces": {
+    "GRC": [
+     "Attiki"
+    ]
+   },
+   "pts": {
+    "atene": [
+     23.728,
+     37.984
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "var": "MONTEPULCIANOMAP",
+ "boxes": {
+  "ci": {
+   "lon": [
+    10.3,
+    15.3
+   ],
+   "lat": [
+    41.2,
+    44.2
+   ],
+   "w": 1000,
+   "tol": 0.003,
+   "countries": [
+    "ITA",
+    "SMR",
+    "HRV"
+   ],
+   "regions": {
+    "ITA": [
+     "Toscana",
+     "Umbria",
+     "Lazio",
+     "Marche",
+     "Abruzzo",
+     "Molise",
+     "Emilia-Romagna",
+     "Campania",
+     "Apulia"
+    ]
+   },
+   "provinces": {
+    "ITA": [
+     "L'Aquila",
+     "Teramo",
+     "Pescara",
+     "Chieti",
+     "Siena"
+    ]
+   },
+   "pts": {
+    "montepulciano": [
+     11.781,
+     43.093
+    ],
+    "siena": [
+     11.331,
+     43.318
+    ],
+    "pescara": [
+     14.216,
+     42.462
+    ],
+    "firenze": [
+     11.256,
+     43.769
+    ],
+    "roma": [
+     12.496,
+     41.902
+    ]
+   }
+  }
+ }
+}

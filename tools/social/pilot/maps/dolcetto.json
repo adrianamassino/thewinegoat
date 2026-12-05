@@ -1,0 +1,67 @@
+{
+ "var": "DOLCETTOMAP",
+ "boxes": {
+  "pm": {
+   "lon": [
+    7.0,
+    9.3
+   ],
+   "lat": [
+    43.75,
+    45.2
+   ],
+   "w": 1000,
+   "tol": 0.002,
+   "countries": [
+    "ITA",
+    "FRA"
+   ],
+   "regions": {
+    "ITA": [
+     "Piemonte",
+     "Liguria",
+     "Lombardia",
+     "Valle d'Aosta",
+     "Emilia-Romagna"
+    ]
+   },
+   "provinces": {
+    "ITA": [
+     "Cuneo",
+     "Asti",
+     "Alessandria",
+     "Turin",
+     "Imperia",
+     "Savona",
+     "Genova"
+    ]
+   },
+   "pts": {
+    "dogliani": [
+     7.945,
+     44.531
+    ],
+    "alba": [
+     8.035,
+     44.7
+    ],
+    "ovada": [
+     8.642,
+     44.637
+    ],
+    "torino": [
+     7.687,
+     45.07
+    ],
+    "genova": [
+     8.934,
+     44.407
+    ],
+    "imperia": [
+     8.039,
+     43.889
+    ]
+   }
+  }
+ }
+}

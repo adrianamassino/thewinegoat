@@ -1,0 +1,110 @@
+{
+ "id": "marzemino",
+ "lang": "it",
+ "topic": "marzemino",
+ "labels": {
+  "a1": "Marzemino",
+  "a2": "il vino del Don Giovanni",
+  "quote": "«Versa il vino! Eccellente Marzimino!»",
+  "inferno": "poco prima dell’inferno",
+  "y1787": "1787 · Mozart e Da Ponte",
+  "where": "Vallagarina · Trentino",
+  "isera": "Isera",
+  "also": "Lombardia · Veneto · Friuli",
+  "dna": "genitore o figlio",
+  "style": "colore intenso · prugna · violetta",
+  "passito": "anche passito",
+  "end1": "Un rosso",
+  "end2": "entrato nell’opera",
+  "acid": "acidità vivace"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "C’è un vino rosso che compare nel Don Giovanni di Mozart: il Marzemino.",
+   "t": 0.35,
+   "d": 4.154
+  },
+  {
+   "i": 1,
+   "scene": "opera",
+   "text": "Nel finale, Don Giovanni chiede: «Versa il vino! Eccellente Marzimino!»",
+   "t": 4.924,
+   "d": 5.172
+  },
+  {
+   "i": 2,
+   "scene": "inferno",
+   "text": "Poco dopo, sprofonda all’inferno.",
+   "t": 10.515,
+   "d": 2.3
+  },
+  {
+   "i": 3,
+   "scene": "y1787",
+   "text": "L’opera è del 1787, con il libretto di Lorenzo Da Ponte.",
+   "t": 13.236,
+   "d": 4.497
+  },
+  {
+   "i": 4,
+   "scene": "where",
+   "text": "Il Marzemino cresce soprattutto in Vallagarina, nel sud del Trentino.",
+   "t": 18.152,
+   "d": 4.261
+  },
+  {
+   "i": 5,
+   "scene": "also",
+   "text": "Si trova anche in Lombardia, in Veneto e in Friuli.",
+   "t": 22.833,
+   "d": 3.145
+  },
+  {
+   "i": 6,
+   "scene": "dna",
+   "text": "Il DNA dice che è genitore, o figlio, del Teroldego e del Refosco dal peduncolo rosso.",
+   "t": 26.399,
+   "d": 5.695
+  },
+  {
+   "i": 7,
+   "scene": "style",
+   "text": "Dà un rosso dal colore intenso, che sa di prugna e di violetta, con un’acidità vivace.",
+   "t": 32.514,
+   "d": 5.029
+  },
+  {
+   "i": 8,
+   "scene": "passito",
+   "text": "In alcune zone del Nord se ne fa anche un passito dolce.",
+   "t": 37.963,
+   "d": 3.103
+  },
+  {
+   "i": 9,
+   "scene": "pay",
+   "text": "Un rosso entrato nell’opera.",
+   "t": 41.485,
+   "d": 1.752
+  },
+  {
+   "i": 10,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 43.938,
+   "d": 0.902
+  },
+  {
+   "i": 11,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 45.74,
+   "d": 5.154
+  }
+ ],
+ "dur": 54.09,
+ "voiceEnd": 50.89
+}

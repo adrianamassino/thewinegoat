@@ -1,0 +1,111 @@
+{
+ "id": "retsina",
+ "lang": "it",
+ "topic": "retsina",
+ "labels": {
+  "a1": "Retsina",
+  "a2": "il vino che sa di pino",
+  "resin": "resina di pino d’Aleppo",
+  "must": "nel mosto, in fermentazione",
+  "remove": "al travaso la resina si toglie",
+  "amph": "anfore sigillate con la resina",
+  "air": "l’aria rovinava il vino",
+  "rome": "Columella · Plinio il Vecchio",
+  "sav": "Savatiano · Attica",
+  "blend": "+ Assyrtiko · Rhoditis",
+  "eu": "nome protetto nell’UE",
+  "less": "oggi meno resina",
+  "end1": "Un bianco greco,",
+  "end2": "con il profumo dei pini",
+  "lowacid": "poca acidità"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In Grecia c’è un vino che profuma di pino: la Retsina.",
+   "t": 0.35,
+   "d": 3.208
+  },
+  {
+   "i": 1,
+   "scene": "resin",
+   "text": "Durante la fermentazione, nel mosto si mettono pezzetti di resina di pino d’Aleppo.",
+   "t": 3.978,
+   "d": 4.745
+  },
+  {
+   "i": 2,
+   "scene": "remove",
+   "text": "Al travaso il vino si pulisce e la resina si toglie: resta il profumo.",
+   "t": 9.143,
+   "d": 4.106
+  },
+  {
+   "i": 3,
+   "scene": "amph",
+   "text": "L’idea è antichissima: le anfore si sigillavano con la resina di pino.",
+   "t": 13.669,
+   "d": 4.345
+  },
+  {
+   "i": 4,
+   "scene": "air",
+   "text": "L’aria rovinava molti vini entro un anno: la resina la teneva fuori, e lasciava il suo sapore.",
+   "t": 18.434,
+   "d": 5.638
+  },
+  {
+   "i": 5,
+   "scene": "rome",
+   "text": "Ne scrivevano anche i Romani, come Columella e Plinio il Vecchio.",
+   "t": 24.493,
+   "d": 3.758
+  },
+  {
+   "i": 6,
+   "scene": "grape",
+   "text": "L’uva tradizionale è il Savatiano, coltivato soprattutto in Attica, vicino ad Atene.",
+   "t": 28.671,
+   "d": 5.341
+  },
+  {
+   "i": 7,
+   "scene": "blend",
+   "text": "Ha poca acidità: per questo spesso si aggiungono Assyrtiko e Rhoditis.",
+   "t": 34.432,
+   "d": 4.329
+  },
+  {
+   "i": 8,
+   "scene": "eu",
+   "text": "Il nome è protetto nell’Unione Europea, e oggi si usa molta meno resina di un tempo.",
+   "t": 39.18,
+   "d": 5.019
+  },
+  {
+   "i": 9,
+   "scene": "pay",
+   "text": "Un bianco greco, con il profumo dei pini.",
+   "t": 44.619,
+   "d": 2.643
+  },
+  {
+   "i": 10,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 47.963,
+   "d": 0.902
+  },
+  {
+   "i": 11,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 49.764,
+   "d": 5.154
+  }
+ ],
+ "dur": 58.12,
+ "voiceEnd": 54.92
+}

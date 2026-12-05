@@ -1,0 +1,63 @@
+{
+ "var": "PECORINOMAP",
+ "boxes": {
+  "ma": {
+   "lon": [
+    12.3,
+    15.0
+   ],
+   "lat": [
+    41.8,
+    43.95
+   ],
+   "w": 1000,
+   "tol": 0.002,
+   "countries": [
+    "ITA",
+    "SMR"
+   ],
+   "regions": {
+    "ITA": [
+     "Marche",
+     "Abruzzo",
+     "Umbria",
+     "Lazio",
+     "Molise",
+     "Toscana",
+     "Emilia-Romagna"
+    ]
+   },
+   "provinces": {
+    "ITA": [
+     "Pesaro e Urbino",
+     "Ancona",
+     "Macerata",
+     "Fermo",
+     "Ascoli Piceno",
+     "Teramo",
+     "Pescara",
+     "Chieti",
+     "L'Aquila"
+    ]
+   },
+   "pts": {
+    "arquata": [
+     13.297,
+     42.772
+    ],
+    "offida": [
+     13.692,
+     42.935
+    ],
+    "ancona": [
+     13.519,
+     43.617
+    ],
+    "pescara": [
+     14.216,
+     42.462
+    ]
+   }
+  }
+ }
+}

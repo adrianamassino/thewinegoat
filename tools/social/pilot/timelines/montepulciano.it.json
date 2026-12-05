@@ -1,0 +1,117 @@
+{
+ "id": "montepulciano",
+ "lang": "it",
+ "topic": "montepulciano",
+ "labels": {
+  "a1": "Montepulciano",
+  "a2": "il paese e l’uva",
+  "grape": "un’uva del centro Italia",
+  "abr": "Abruzzo",
+  "nobile": "Vino Nobile = Sangiovese",
+  "town": "Montepulciano (Siena)",
+  "origin": "nata in Abruzzo?",
+  "dna": "DNA: non è Sangiovese",
+  "rank": "la più diffusa dopo il Sangiovese",
+  "style": "colore intenso · tannini morbidi",
+  "late": "matura tardi",
+  "north": "al Nord è rara",
+  "rose": "Cerasuolo",
+  "end1": "Stesso nome,",
+  "end2": "due vini diversi",
+  "uva": "uva",
+  "paese": "paese",
+  "color": "colore intenso",
+  "tann": "tannini morbidi",
+  "acid": "acidità bassa",
+  "mac": "macerazione breve"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "C’è un’uva che si chiama Montepulciano, ma a Montepulciano non cresce.",
+   "t": 0.35,
+   "d": 3.966
+  },
+  {
+   "i": 1,
+   "scene": "grape",
+   "text": "Il Montepulciano è un’uva del centro Italia, soprattutto dell’Abruzzo.",
+   "t": 4.736,
+   "d": 4.173
+  },
+  {
+   "i": 2,
+   "scene": "nobile",
+   "text": "Il Vino Nobile di Montepulciano, invece, prende il nome da un paese della Toscana, ed è fatto soprattutto di Sangiovese.",
+   "t": 9.329,
+   "d": 7.07
+  },
+  {
+   "i": 3,
+   "scene": "origin",
+   "text": "Il nome dell’uva richiama quel paese, ma probabilmente è nata in Abruzzo.",
+   "t": 16.819,
+   "d": 4.128
+  },
+  {
+   "i": 4,
+   "scene": "dna",
+   "text": "E non è un Sangiovese: lo dicono anche le analisi del DNA.",
+   "t": 21.367,
+   "d": 3.572
+  },
+  {
+   "i": 5,
+   "scene": "rank",
+   "text": "Dopo il Sangiovese, è l’uva autoctona più diffusa d’Italia.",
+   "t": 25.359,
+   "d": 3.844
+  },
+  {
+   "i": 6,
+   "scene": "style",
+   "text": "Dà rossi dal colore intenso, con tannini morbidi e un’acidità piuttosto bassa.",
+   "t": 29.623,
+   "d": 4.639
+  },
+  {
+   "i": 7,
+   "scene": "late",
+   "text": "Matura tardi: per questo al Nord è rara.",
+   "t": 34.682,
+   "d": 2.745
+  },
+  {
+   "i": 8,
+   "scene": "rose",
+   "text": "E con una macerazione breve diventa un rosato color ciliegia: il Cerasuolo.",
+   "t": 37.847,
+   "d": 4.587
+  },
+  {
+   "i": 9,
+   "scene": "pay",
+   "text": "Stesso nome, due vini diversi.",
+   "t": 42.854,
+   "d": 2.334
+  },
+  {
+   "i": 10,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 45.888,
+   "d": 0.902
+  },
+  {
+   "i": 11,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 47.69,
+   "d": 5.154
+  }
+ ],
+ "dur": 56.04,
+ "voiceEnd": 52.84
+}

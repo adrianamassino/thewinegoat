@@ -1,0 +1,100 @@
+{
+ "var": "MARZEMINOMAP",
+ "boxes": {
+  "tn": {
+   "lon": [
+    10.4,
+    11.9
+   ],
+   "lat": [
+    45.4,
+    46.45
+   ],
+   "w": 1000,
+   "tol": 0.002,
+   "countries": [
+    "ITA",
+    "CHE",
+    "AUT"
+   ],
+   "regions": {
+    "ITA": [
+     "Trentino-Alto Adige",
+     "Veneto",
+     "Lombardia"
+    ]
+   },
+   "provinces": {
+    "ITA": [
+     "Trento",
+     "Bozen",
+     "Verona",
+     "Vicenza",
+     "Brescia",
+     "Belluno"
+    ]
+   },
+   "rivers": [
+    "Adige"
+   ],
+   "pts": {
+    "isera": [
+     11.009,
+     45.887
+    ],
+    "rovereto": [
+     11.04,
+     45.89
+    ],
+    "trento": [
+     11.121,
+     46.067
+    ],
+    "verona": [
+     10.992,
+     45.438
+    ]
+   }
+  },
+  "ni": {
+   "lon": [
+    8.2,
+    14.2
+   ],
+   "lat": [
+    44.4,
+    47.2
+   ],
+   "w": 1000,
+   "tol": 0.004,
+   "countries": [
+    "ITA",
+    "CHE",
+    "AUT",
+    "SVN",
+    "FRA",
+    "HRV",
+    "LIE",
+    "DEU"
+   ],
+   "regions": {
+    "ITA": [
+     "Lombardia",
+     "Veneto",
+     "Friuli-Venezia Giulia",
+     "Trentino-Alto Adige",
+     "Emilia-Romagna",
+     "Piemonte",
+     "Liguria",
+     "Toscana"
+    ]
+   },
+   "pts": {
+    "isera": [
+     11.009,
+     45.887
+    ]
+   }
+  }
+ }
+}

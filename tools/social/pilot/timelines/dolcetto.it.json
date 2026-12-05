@@ -1,0 +1,110 @@
+{
+ "id": "dolcetto",
+ "lang": "it",
+ "topic": "dolcetto",
+ "labels": {
+  "a1": "Dolcetto",
+  "a2": "non è dolce",
+  "dry": "secco",
+  "name": "dolcetto = piccolo dolce",
+  "hills": "dalle colline?",
+  "where": "Dogliani · Alba · Ovada",
+  "docg": "Dogliani DOCG · 2005",
+  "y1593": "Dogliani, 1593",
+  "taste": "fruttato · acidità moderata",
+  "young": "da bere giovane",
+  "liguria": "Liguria: Ormeasco",
+  "end1": "Dolce nel nome,",
+  "end2": "secco nel bicchiere",
+  "pm": "Piemonte"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Si chiama Dolcetto, ma il vino è quasi sempre secco.",
+   "t": 0.35,
+   "d": 3.228
+  },
+  {
+   "i": 1,
+   "scene": "name",
+   "text": "Il nome vuol dire piccolo dolce, ma forse non parla di zucchero.",
+   "t": 3.998,
+   "d": 3.703
+  },
+  {
+   "i": 2,
+   "scene": "hills",
+   "text": "Potrebbe venire dal nome delle colline dove cresce.",
+   "t": 8.121,
+   "d": 2.619
+  },
+  {
+   "i": 3,
+   "scene": "where",
+   "text": "È un’uva del Piemonte, di Dogliani, Alba e Ovada.",
+   "t": 11.159,
+   "d": 3.536
+  },
+  {
+   "i": 4,
+   "scene": "docg",
+   "text": "A Dogliani è nata anche una DOCG, nel 2005.",
+   "t": 15.116,
+   "d": 3.76
+  },
+  {
+   "i": 5,
+   "scene": "y1593",
+   "text": "E un’ordinanza di Dogliani del 1593 sembra già nominarlo.",
+   "t": 19.295,
+   "d": 4.196
+  },
+  {
+   "i": 6,
+   "scene": "taste",
+   "text": "Dà rossi fruttati, con un’acidità moderata e a volte un po’ di tannino.",
+   "t": 23.911,
+   "d": 4.299
+  },
+  {
+   "i": 7,
+   "scene": "early",
+   "text": "Molte cantine lo vendono presto, mentre il Nebbiolo e la Barbera riposano più a lungo: è un vino da bere giovane.",
+   "t": 28.63,
+   "d": 6.383
+  },
+  {
+   "i": 8,
+   "scene": "liguria",
+   "text": "In Liguria lo chiamano Ormeasco.",
+   "t": 35.433,
+   "d": 2.029
+  },
+  {
+   "i": 9,
+   "scene": "pay",
+   "text": "Dolce nel nome, secco nel bicchiere.",
+   "t": 37.882,
+   "d": 2.455
+  },
+  {
+   "i": 10,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 41.037,
+   "d": 0.902
+  },
+  {
+   "i": 11,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 42.839,
+   "d": 5.154
+  }
+ ],
+ "dur": 51.19,
+ "voiceEnd": 47.99
+}

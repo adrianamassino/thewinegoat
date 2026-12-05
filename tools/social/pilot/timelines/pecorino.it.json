@@ -1,0 +1,105 @@
+{
+ "id": "pecorino",
+ "lang": "it",
+ "topic": "pecorino",
+ "labels": {
+  "a1": "Pecorino",
+  "a2": "non solo formaggio",
+  "name": "dalle pecore?",
+  "early": "matura presto",
+  "sugar": "tanto zucchero",
+  "yield": "poca uva",
+  "y80": "anni ’80: vecchie viti ritrovate",
+  "home": "Arquata del Tronto",
+  "ha2000": "2000: 87 ettari in Italia",
+  "abr": "Abruzzo: circa 1.260 ettari",
+  "docg": "Offida DOCG",
+  "taste": "acidità alta · pera · pesca bianca · agrumi",
+  "end1": "Un nome da formaggio,",
+  "end2": "un bianco da scoprire",
+  "b1": "2000 · Italia",
+  "b2": "più di recente · Abruzzo"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Il Pecorino non è solo un formaggio: è anche un’uva bianca.",
+   "t": 0.35,
+   "d": 3.43
+  },
+  {
+   "i": 1,
+   "scene": "name",
+   "text": "Si dice che il nome venga dalle pecore, golose dei suoi acini dolci.",
+   "t": 4.2,
+   "d": 4.099
+  },
+  {
+   "i": 2,
+   "scene": "early",
+   "text": "Matura presto e accumula zucchero in fretta.",
+   "t": 8.719,
+   "d": 2.619
+  },
+  {
+   "i": 3,
+   "scene": "extinct",
+   "text": "Fa poca uva, e fino agli anni Ottanta era quasi scomparsa: poi furono ritrovate alcune vecchie viti.",
+   "t": 11.757,
+   "d": 6.172
+  },
+  {
+   "i": 4,
+   "scene": "home",
+   "text": "Probabilmente è nata nelle Marche, vicino ad Arquata del Tronto.",
+   "t": 18.349,
+   "d": 3.715
+  },
+  {
+   "i": 5,
+   "scene": "growth",
+   "text": "Nel 2000, in Italia, ce n’erano 87 ettari; più di recente, solo in Abruzzo, circa 1.260.",
+   "t": 22.485,
+   "d": 7.797
+  },
+  {
+   "i": 6,
+   "scene": "docg",
+   "text": "Nelle Marche ha anche una DOCG: Offida.",
+   "t": 30.701,
+   "d": 3.17
+  },
+  {
+   "i": 7,
+   "scene": "taste",
+   "text": "Dà bianchi freschi, con un’acidità alta e profumi di pera, pesca bianca e agrumi.",
+   "t": 34.292,
+   "d": 5.055
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Un nome da formaggio, un bianco da scoprire.",
+   "t": 39.767,
+   "d": 2.875
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 43.342,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 45.144,
+   "d": 5.154
+  }
+ ],
+ "dur": 53.5,
+ "voiceEnd": 50.3
+}
