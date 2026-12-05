@@ -1,50 +1,45 @@
 {
  "per_query": 6,
  "groups": {
-  "paris": [
-   "paris eiffel tower",
-   "paris aerial",
-   "paris street"
+  "avignon": [
+   "avignon",
+   "palais des papes",
+   "pont d avignon"
   ],
-  "florence": [
-   "florence duomo",
-   "florence aerial",
-   "ponte vecchio"
+  "provence2": [
+   "provence vineyard",
+   "rhone valley vineyard",
+   "vineyard stones"
   ],
-  "rooster": [
-   "rooster crowing",
-   "black rooster",
-   "rooster"
+  "veneto2": [
+   "valdobbiadene",
+   "prosecco vineyard",
+   "veneto hills vineyard"
   ],
-  "cellar2": [
-   "wine cellar barrels",
-   "oak barrels",
-   "barrel cellar"
+  "lyon": [
+   "lyon france",
+   "lyon aerial",
+   "beaujolais"
   ],
-  "bordeaux2": [
-   "saint emilion",
-   "bordeaux city",
-   "garonne"
+  "pottery": [
+   "clay pot",
+   "amphora",
+   "pottery wheel"
   ],
-  "spain2": [
-   "la rioja spain",
-   "spanish vineyard",
-   "spain village hills"
+  "tbilisi": [
+   "tbilisi",
+   "kakheti",
+   "georgia vineyard"
   ],
-  "sicily": [
-   "sicily",
-   "taormina",
-   "catania"
+  "funchal": [
+   "funchal",
+   "madeira island",
+   "old sailing ship"
   ],
-  "champagne2": [
-   "epernay",
-   "reims cathedral",
-   "champagne vineyard"
-  ],
-  "california": [
-   "napa valley",
-   "california vineyard",
-   "sonoma"
+  "grapes2": [
+   "red grapes vine",
+   "grape harvest hands",
+   "grapes close up"
   ]
  }
 }
