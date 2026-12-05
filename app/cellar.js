@@ -231,11 +231,11 @@ function sampleAt(cv,px,py){ const c=cv.getContext("2d"), R=Math.max(6,Math.roun
 /* ---------- label text reading (on device) ---------- */
 let TP=null, TW=null; const OCR=new URL("vendor/ocr/",document.baseURI).href;
 function loadTess(){ if(W.Tesseract) return Promise.resolve(W.Tesseract); if(TP) return TP; TP=new Promise((res,rej)=>{ const s=document.createElement("script"); s.src=OCR+"tesseract.min.js"; s.onload=()=>res(W.Tesseract); s.onerror=rej; document.head.appendChild(s); }); return TP; }
-async function readLabel(dataUrl){
+async function readLabel(dataUrl,o){ o=o||{};
   const im=new Image(); im.src=dataUrl; await im.decode().catch(()=>{});
   let lines=[];
   try{ if("TextDetector" in W){ const det=new W.TextDetector(); const r=await det.detect(im); lines=r.map(z=>({t:z.rawValue,h:z.boundingBox.height})); } }catch(e){}
-  if(!lines.length){ const T=await loadTess(); if(!TW) TW=await T.createWorker("eng",1,{workerPath:OCR+"worker.min.js",corePath:OCR,langPath:OCR.replace(/\/$/,""),gzip:true}); const r=await TW.recognize(dataUrl); lines=((r&&r.data&&r.data.lines)||[]).filter(z=>z.confidence>45).map(z=>({t:z.text,h:z.bbox.y1-z.bbox.y0})); }
+  if(!lines.length){ const T=await loadTess(); if(!TW) TW=await T.createWorker("eng",1,{workerPath:OCR+"worker.min.js",corePath:OCR,langPath:OCR.replace(/\/$/,""),gzip:true}); let r; if(o.sparse){ try{ await TW.setParameters({tessedit_pageseg_mode:"11"}); r=await TW.recognize(dataUrl); } finally { try{ await TW.setParameters({tessedit_pageseg_mode:"3"}); }catch(_){} } } else r=await TW.recognize(dataUrl); lines=((r&&r.data&&r.data.lines)||[]).filter(z=>z.confidence>45).map(z=>({t:z.text,h:z.bbox.y1-z.bbox.y0})); }
   const clean=lines.map(z=>({t:z.t.replace(/[^\p{L}\p{N}' .&-]/gu," ").replace(/\s+/g," ").trim(),h:z.h})).filter(z=>/\p{L}{3}/u.test(z.t)&&z.t.length<=48);
   const seen=new Set(); const out=clean.sort((a,b)=>b.h-a.h).filter(z=>{ const k=z.t.toLowerCase(); if(seen.has(k)) return false; seen.add(k); return true; }).slice(0,8).map(z=>z.t);
   const yr=(lines.map(z=>z.t).join(" ").match(/\b(19[5-9]\d|20[0-4]\d)\b/)||[])[0]||"";
@@ -295,6 +295,7 @@ function editHTML(){ const w=CUR;
     ${MSG?`<p class="cl-msg">${es(MSG)}</p>`:""}
     <div class="cl-act"><button type="button" class="btn primary" data-cel="save">${es(x("save"))}</button>${LIST.some(z=>z.id===w.id)?`<button type="button" class="btn ghost cl-del" data-cel="del">${es(x("del"))}</button>`:""}</div>
    </div></section>`; }
+W.twgReadLabel=readLabel; /* also used by the Bottle Challenge (goatplay.js) */
 W.renderCellar=function(){ return MODE==="quiz"&&QZ?wqHTML():MODE==="edit"&&CUR?editHTML():MODE==="view"&&CUR?viewHTML():listHTML(); };
 function after(){ if(MODE==="edit"&&CUR&&CUR.glass){ const cv=document.getElementById("cl-cv"); if(!cv) return; const im=new Image(); im.onload=()=>{ const s=Math.min(1,900/Math.max(im.width,im.height)); cv.width=Math.round(im.width*s); cv.height=Math.round(im.height*s); cv.getContext("2d").drawImage(im,0,0,cv.width,cv.height); }; im.src=CUR.glass; } }
 function rr(){ if(typeof W.render==="function") W.render(); }

@@ -116,6 +116,8 @@ async function playSync(){ const A=window.twgAccount; if(!A||!A.signedIn||!A.sig
       ["pass","badge"].forEach(f=>{ if(R[f]){ S[f]=S[f]||{}; Object.keys(R[f]).forEach(k=>{ S[f][k]=early(S[f][k],R[f][k]); }); } });
       if(R.wd){ S.wd=S.wd||{}; Object.keys(R.wd).forEach(k=>{ const a=S.wd[k], b=R.wd[k]; S.wd[k]=!a?b:{d:early(a.d,b.d),xp:mx(a.xp,b.xp),n:mx(a.n,b.n)}; }); }
       if(R.st){ S.st=S.st||{}; Object.keys(R.st).forEach(k=>{ S.st[k]=mx(S.st[k],R.st[k]); }); }
+      if(R.bt){ S.bt=S.bt||{}; ["w","r","g"].forEach(f=>{ if(R.bt[f]){ S.bt[f]=S.bt[f]||{}; Object.keys(R.bt[f]).forEach(k=>{ S.bt[f][k]=early(S.bt[f][k],R.bt[f][k]); }); } });
+        if(R.bt.d){ S.bt.d=S.bt.d||{}; Object.keys(R.bt.d).forEach(k=>{ const a=S.bt.d[k], b=R.bt.d[k]; S.bt.d[k]=!a?b:!b?a:(a>b?a:b); }); } }
       if(R.wk&&S.wk&&R.wk.w===S.wk.w) S.wk.xp=mx(S.wk.xp,R.wk.xp); else if(R.wk&&!S.wk) S.wk=R.wk;
       save(); }
     await sb.from("user_docs").upsert({user_id:uid,doc_id:"play",data:S,updated_at:new Date().toISOString()},{onConflict:"user_id,doc_id"}); }catch(e){} }
@@ -281,6 +283,7 @@ function start(g,daily){ let R=[], lv=0;
   const GK={bluff:"BLUFF",aroma:"AROMA",label:"LABEL",blind:"BLIND"};
   if(GK[g]){ if(!window.GP2) return; R=lvPick(g,lv||1,6).map(x=>({t:"mc",gm:g,x})); }
   if(g==="party"){ ptOpen(); return; }
+  if(g==="bottle"){ btOpen(); return; }
   if(g==="pass"){ GM={k:"g_gp",g:"pass"}; view="g_gp"; render(); window.scrollTo(0,0); return; }
   if(g.indexOf("reg:")===0){ const reg=(window.GP2?GP2.PASS:[]).find(z=>z.id===g.slice(4)); if(!reg) return; R=reg.q.map(x=>({t:"mc",gm:"pass",x,reg})); g="pass"; R.forEach(prep); GM={k:"g_gp",g,R,i:0,score:0,xp:0,fin:false,reg:reg.id}; view="g_gp"; render(); window.scrollTo(0,0); return; }
   R.forEach(prep);
@@ -312,6 +315,7 @@ function roundHTML(G){ const r=G.R[G.i], p=(G.i+(r.done?1:0))/G.R.length; if(!r.
     else if(r.gm==="aroma") h+=`<p class="gpdishk">👃</p><h2 class="gph">${E(W(x.p))}</h2>`;
     else if(r.gm==="label") h+=`<div class="gplab">${(x.lab||[]).map((l,i)=>`<span class="l${i}">${E(l)}</span>`).join("")}</div><h2 class="gph">${E(W(x.p))}</h2><p class="gpsub gpsm">${E(tx("labelNote"))}</p>`;
     else if(r.gm==="blind") h+=`<div class="gpnote"><span>🥂</span><p>${E(W(x.p))}</p></div><h2 class="gph">${E(tx("blindQ"))}</h2>`;
+    else if(r.gm==="bottle") h+=`<p class="btqn">${E(bt("title"))} · ${G.i+1}/${G.R.length}</p><p class="gpdishk">${E(x.ic)}</p><h2 class="gph">${E(W(x.p))}</h2>`;
     else h+=`<p class="gpsub gpreg">${E(r.reg.flag)} ${E(W(r.reg.n))}</p><h2 class="gph">${E(W(x.p))}</h2>`;
     h+=`<div class="oblist">${r.ord.map(j=>`<button type="button" class="obopt gpopt${r.done?(j===0?" ok":j===r.pickd?" no":""):""}" data-gp="ans" data-v="${j}"${r.done?" disabled":""}><span class="obtx"><b>${E(W(x.o[j]))}</b></span></button>`).join("")}</div>`;
     if(r.done) h+=fb(r.ok,W(x.w));
@@ -332,14 +336,15 @@ function answer(v){ const G=GM, r=G.R[G.i]; if(r.done) return; let ok=false, xp=
   r.done=true; r.ok=ok; if(ok){ G.score++; G.xp+=xp; } render(); }
 function nextRound(){ const G=GM; if(G.i<G.R.length-1){ G.i++; render(); window.scrollTo(0,0); return; }
   let bonus=0; if(G.g==="daily"&&S.daily!==today()){ S.daily=today(); bonus=50; }
+  if(G.g==="bottle"&&G.bk){ const B=btS(); if(B.d[G.bk]===today()) G.noxp=true; else { B.d[G.bk]=today(); bonus+=15; } save(); }
   if(G.g==="pass"&&G.reg){ S.pass=S.pass||{}; G.stamp=G.score>=2; if(G.stamp&&!S.pass[G.reg]){ S.pass[G.reg]=today(); bonus+=30; } save(); }
   if(G.R&&G.R.length&&G.g!=="duel"){ const ratio=G.score/G.R.length; G.stars=ratio>=1?3:ratio>=.8?2:ratio>=.5?1:0;
     if(G.lv){ S.st=S.st||{}; const k=G.g+":"+G.lv, prev=S.st[k]||0; G.newRec=G.stars>prev&&G.stars>0; if(G.newRec) S.st[k]=G.stars; }
     const td=today(); if(!S.ch||S.ch.d!==td) S.ch={d:td,n:0,open:false}; S.ch.n++;
     if(S.ch.n>=3&&!S.ch.open){ S.ch.open=true; G.chest=20+Math.floor(Math.random()*5)*10; bonus+=G.chest; } save();
     try{ const sf=window.TWG_SFX; if(sf) sf.play(G.stars===3?"fanfare":"complete"); }catch(e){} }
-  G.xp+=bonus+5; G.fin=true; award(G.g,G.score,G.xp); if(G.g==="duel"&&G.ch) duelSave(G); render(); window.scrollTo(0,0); }
-function endHTML(G){ const lad=ladder();
+  G.xp+=bonus+5; if(G.noxp) G.xp=0; G.fin=true; award(G.g,G.score,G.xp); if(G.g==="duel"&&G.ch) duelSave(G); render(); window.scrollTo(0,0); }
+function endHTML(G){ if(G.g==="bottle") return btEndHTML(G); const lad=ladder();
   if(G.g==="pass"&&G.reg){ const reg=GP2.PASS.find(z=>z.id===G.reg);
     return `<section class="view"><div class="card mtend">${gfree(G.stamp?"n14":"n03",150)}<h2>${E(G.stamp?tx("passGot"):tx("over"))}</h2>
      ${G.stamp?`<div class="gpstamp big"><span>${E(reg.flag)}</span><b>${E(W(reg.n))}</b></div>`:`<p>${E(tx("passMiss"))}</p>`}
@@ -388,7 +393,7 @@ function passHTML(){ const P=(window.GP2&&GP2.PASS)||[], got=S.pass||{}, n=P.fil
 
 /* ---------- registry ---------- */
 try{ GNAME.g_gp="gpTitleKey"; ["it","fr","en"].forEach((l,i)=>{ T[l].gpTitleKey=TX.title[i]; }); TABG.g_gp="play"; SUBV.g_gp="play"; SUBT.g_gp="gpTitleKey";
-  GEXT.g_gp={n:()=>({}),ic:"guess",gk:"n13",r:()=>{ const G=GM; if(!G||!G.g) return homeHTML(""); if(G.g==="word") return wordHTML(G); if(G.g==="league") return leagueHTML(); if(G.g==="pass"&&!G.R) return passHTML(); if(G.g==="lvl") return lvlHTML(G.game); if(G.g==="party") return partyHTML(); if(G.g==="players") return playersHTML(); if(G.g==="player") return playerHTML(); if(G.g==="duels") return duelsHTML(); if(G.g==="invite") return inviteHTML(); if(G.g==="duel"&&G.fin) return duelEndHTML(G); return G.fin?endHTML(G):roundHTML(G); }}; }catch(e){}
+  GEXT.g_gp={n:()=>({}),ic:"guess",gk:"n13",r:()=>{ const G=GM; if(!G||!G.g) return homeHTML(""); if(G.g==="word") return wordHTML(G); if(G.g==="league") return leagueHTML(); if(G.g==="pass"&&!G.R) return passHTML(); if(G.g==="lvl") return lvlHTML(G.game); if(G.g==="party") return partyHTML(); if(G.g==="players") return playersHTML(); if(G.g==="player") return playerHTML(); if(G.g==="duels") return duelsHTML(); if(G.g==="invite") return inviteHTML(); if(G.g==="duel"&&G.fin) return duelEndHTML(G); if(G.g==="bottle"&&!G.R) return btHTML(G); return G.fin?endHTML(G):roundHTML(G); }}; }catch(e){}
 
 /* ---------- Goat Play home (the Play tab) ---------- */
 function streakHTML(){ const n=streakN(), pt=playedToday(); let dots=""; try{ const ds=duoDays(); for(let i=6;i>=0;i--){ const d=new Date(Date.now()-i*864e5), on=ds.has(dayKey(d.getTime())); dots+=`<span class="${on?"on":""}${i===0?" td":""}">${E((c=>c==="it"?"DLMMGVS":c==="fr"?"DLMMJVS":((GPD()||{}).__days||"SMTWTFS"))(GPL())[d.getDay()])}</span>`; } }catch(e){}
@@ -403,6 +408,7 @@ function homeHTML(rest){ const lad=ladder(), done=S.daily===today();
    <div class="gphero"><div><small>${E(tx("kick"))}</small><h1>${E(tx("title"))}</h1><p>${E(tx("intro"))}</p></div>${gfree("n33",110)}</div>
    <div class="gplv"><div class="gplvt"><b>${E(tx("lvl"))} ${lad.i+1} · ${E(lad.name)}</b><span>⚡ ${lad.xp} XP</span></div><div class="gplvb"><i style="width:${Math.round(lad.p*100)}%"></i></div>${lad.next?`<small>${E(tx("toNext").replace("{n}",lad.next))}</small>`:""}</div>
    <div class="gpdiff"><span class="gpdl">${E(tx("plvT"))}</span><div class="gpdseg" role="radiogroup" aria-label="${E(tx("plvT"))}">${[1,2,3].map(l=>`<button type="button" role="radio" aria-checked="${plv()===l}" class="gpdb${plv()===l?" on":""}" data-gp="plv" data-v="${l}"><span aria-hidden="true">${["","🌱","🍇","🏆"][l]}</span>${E(tx("lv"+l))}</button>`).join("")}</div><small>${E(tx("lv"+plv()+"D"))}</small></div>
+   <div class="bthome"><div><small>🍾 ${E(bt("title"))}</small><h2>${E(bt("hook"))}</h2><p>${E(bt("hookD"))}</p></div><button type="button" class="obgo btgo" data-gp="start" data-v="bottle">📷 ${E(bt("scan"))}</button></div>
    ${streakHTML()}
    ${window.twgWD?window.twgWD.card():""}
    <div class="gpdaily${done?" done":""}"><div><small>${E(tx("daily"))}</small><b>${E(done?tx("dailyDone"):tx("dailyD"))}</b></div>${done?`<span class="gpchk">✓</span>`:`<button type="button" class="obgo gpdgo" data-gp="start" data-v="daily">${E(tx("playNow"))}</button>`}</div>
@@ -424,7 +430,7 @@ const playOK=v=>v==="play"||v==="g_gp"||v==="settings"||v==="start"||v==="wd"||v
 /* ---------- entrance: the choice is made on the site home (Goat Academy / Goat Play cards).
    The link carries #mode=play or #mode=exam; the app keeps it, so each visitor opens on their own screen. ---------- */
 function setPlay(){ try{ const cur=lsGet("twg-level"); if(cur&&lsGet("twg-mode")!=="play") lsSet("twg-acad-lvl",cur); lsSet("twg-mode","play"); lsSet("wset3-onb","1"); }catch(x){}
-  if(lsGet("twg-level")!=="1"){ try{ lsSet("twg-level","1"); }catch(x){} const dm=/[#&](duel=[0-9a-f-]{36}|party=[A-Z0-9]{5})/i.exec(location.hash||""); location.hash="#go=play"+(dm?"&"+dm[1]:""); location.reload(); return true; } return false; }
+  if(lsGet("twg-level")!=="1"){ try{ lsSet("twg-level","1"); }catch(x){} const dm=/[#&](duel=[0-9a-f-]{36}|party=[A-Z0-9]{5}|bottle=[a-z0-9-]{2,52})/i.exec(location.hash||""); location.hash="#go=play"+(dm?"&"+dm[1]:""); location.reload(); return true; } return false; }
 try{ const mm=/[#&]mode=(play|exam)/.exec(location.hash||"");
   if(mm){ const clean=(location.hash||"").replace(/[#&]mode=(?:play|exam)/,"").replace(/^&/,"#"); try{ history.replaceState(null,"",location.pathname+location.search+clean); }catch(x){}
     if(mm[1]==="play"){ if(setPlay()) return; }
@@ -566,6 +572,7 @@ const ptSave=()=>{ try{ if(PT.me) sessionStorage.setItem("twg-party",JSON.string
 const ptLink=c=>location.origin+"/app/"+(GPL()==="pl"?"?lang=pl":"")+"#go=play&mode=play&party="+c;
 const PTM=[["mix","🎉","mMix"],["blind","🥂","gBlind"],["pair","🍽️","gPair"],["label","🏷️","gLabel"],["bluff","🎭","gBluff"],["grape","🍇","gGrape"],["lie","🤥","gLie"],["aroma","👃","gAroma"]];
 function ptBuild(st){ const k=st.code+":"+st.seed; if(PT.qsk===k) return PT.qs;
+  if(String(st.mode||"").indexOf("bottle:")===0){ const e=BT()&&BT().byKey(st.mode.slice(7)); PT.qs=e?seeded(st.seed,()=>BT().build(e,st.lv,st.nq)):[]; PT.qsk=k; return PT.qs; }
   const kinds=st.mode==="mix"?["blind","pair","label","bluff","grape","lie","aroma"]:[st.mode];
   const qs=seeded(st.seed,()=>{ const per={}; kinds.forEach(kd=>{ per[kd]=lvPick(kd,st.lv,Math.ceil(st.nq/kinds.length)+1); });
     const out=[]; const ks=shuffle(kinds.slice()); let i=0;
@@ -581,7 +588,9 @@ function ptBuild(st){ const k=st.code+":"+st.seed; if(PT.qsk===k) return PT.qs;
 async function ptCall(fn,args){ try{ PT.err=""; const d=await rpc(fn,args); return d; }catch(e){ const m=String(e&&e.message||e);
   PT.err=/nocode|started/.test(m)?"ptErrCode":/full/.test(m)?"ptErrFull":"ptErrNet"; render(); return null; } }
 function ptApply(d){ if(!d) return; const s=JSON.stringify(d); if(s===PT.last) return; PT.last=s; PT.st=d;
-  if(d.state==="done"&&!PT.paid&&PT.me){ PT.paid=true; const me=(d.players||[]).find(p=>p.pid===PT.me.pid); if(me){ const ok=Math.round(me.score/120); award("party",ok,Math.min(200,Math.round(me.score/10))); } }
+  if(d.state==="done"&&!PT.paid&&PT.me){ PT.paid=true; const me=(d.players||[]).find(p=>p.pid===PT.me.pid), be=btOf(d);
+    if(me){ const ok=Math.round(me.score/120); let xp=Math.min(200,Math.round(me.score/10)); PT.wonB=!!(be&&(d.players||[]).length>=3); if(PT.wonB) xp=Math.round(xp*1.5); PT.won=xp; award(be?"bottle":"party",ok,xp); }
+    if(be){ try{ btDiscover(be); }catch(e){} } }
   if(view==="g_gp"&&GM&&GM.g==="party") render(); }
 function ptPoll(){ clearInterval(PT.timer); PT.timer=setInterval(async()=>{
     if(!(view==="g_gp"&&GM&&GM.g==="party"&&PT.me)){ clearInterval(PT.timer); PT.timer=null; return; }
@@ -594,7 +603,8 @@ function ptQR(){ const el=document.querySelector(".ptv .ptqr"); if(!el||!PT.me) 
 function ptPlayers(st,showAns){ const me=PT.me&&PT.me.pid;
   return `<ol class="ptpl">${(st.players||[]).map((p,i)=>`<li class="${p.pid===me?"me":""}"><span class="ptr">${st.state==="lobby"?"🐐":i<3&&st.state==="done"?["🥇","🥈","🥉"][i]:i+1}</span><span class="ptn">${E(p.name)}${p.pid===1?` <em>(${E(tx("ptHost"))})</em>`:""}${p.pid===me?` <em>(${E(tx("ptYou"))})</em>`:""}</span>${showAns?`<span class="pta">${p.ans?(p.ans.ok?`✓ +${+p.ans.pts}`:"✗"):"…"}</span>`:""}${st.state!=="lobby"?`<b>${+p.score}</b>`:""}</li>`).join("")}</ol>`; }
 function ptQHTML(st,q,showRes){ let h="";
-  if(q.kind==="grape") h+=`<p class="gpdishk">🍇</p><h2 class="gph">${E(tx("gGrape"))}</h2><ol class="ptclues">${q.clues.map(c=>`<li>${E(W(c))}</li>`).join("")}</ol>`;
+  if(q.kind==="bottle") h+=`<p class="gpdishk">${E(q.ic)}</p><h2 class="gph">${E(W(q.p))}</h2>`;
+  else if(q.kind==="grape") h+=`<p class="gpdishk">🍇</p><h2 class="gph">${E(tx("gGrape"))}</h2><ol class="ptclues">${q.clues.map(c=>`<li>${E(W(c))}</li>`).join("")}</ol>`;
   else if(q.kind==="lie") h+=`<p class="gpdishk">🤥</p><h2 class="gph">${E(tx("lieQ"))}</h2>`;
   else if(q.kind==="pair") h+=`<p class="gpdishk">🍽️</p><h2 class="gph">${E(W(q.p))}</h2><p class="gpsub">${E(tx("pairQ"))}</p>`;
   else if(q.kind==="label") h+=`<div class="gplab">${(q.lab||[]).map((l,i)=>`<span class="l${i}">${E(l)}</span>`).join("")}</div><h2 class="gph">${E(W(q.p))}</h2>`;
@@ -619,13 +629,14 @@ function partyHTML(){ const st=PT.st, me=PT.me, host=me&&me.host;
       <button type="button" class="btn primary" data-pt="create">${E(tx("ptGo"))}</button></div>
      <p class="ptsober">${E(tx("ptSober"))} ${E(tx("ptFast"))}</p>
      <div class="row"><button type="button" class="btn" data-go="play">${E(tx("back"))}</button></div></section>`; }
-  if(st.state==="lobby"){ return head+`<div class="card ptlobby"><p class="ptlab">${E(tx("ptCode"))}</p><p class="ptbig">${E(st.code)}</p>
+  const btE=btOf(st);
+  if(st.state==="lobby"){ return head+(btE?`<div class="btlobby"><small>🍾 ${E(bt("title"))}</small><h2>${E(bt("lobbyT"))}</h2><p>${E(bt("lobbyS",{w:btE.name}))}</p></div>`:"")+`<div class="card ptlobby"><p class="ptlab">${E(tx("ptCode"))}</p><p class="ptbig">${E(st.code)}</p>
      <div class="ptqr" aria-hidden="true"><span>▦</span></div><p class="ptinv">${E(tx("ptInvite"))}</p><button type="button" class="btn" data-pt="share">🔗 ${E(tx("ptShare"))}</button></div>
-     <h3 class="ptlab">${E(tx("ptPlayers"))} · ${(st.players||[]).length}</h3>${ptPlayers(st,false)}${err}
+     <h3 class="ptlab">${E(tx("ptPlayers"))} · ${(st.players||[]).length}</h3>${ptPlayers(st,false)}${btE?`<p class="btbonus">⚡ ${E(bt("bonus"))}</p>`:""}${err}
      ${host?((st.players||[]).length<2?`<p class="gpsub">${E(tx("ptNeed2"))}</p>`:"")+`<button type="button" class="btn primary ptgo" data-pt="start"${(st.players||[]).length<2?" disabled":""}>🎉 ${E(tx("ptStart"))}</button>`:`<p class="ptwait">${E(tx("ptWaitHost"))}</p>`}
      <p class="ptsober">${E(tx("ptSober"))}</p><div class="row"><button type="button" class="btn" data-pt="leave">${E(tx("ptLeave"))}</button></div></section>`; }
   const qs=ptBuild(st);
-  if(st.state==="done"){ const w=(st.players||[])[0]; return head+`<div class="card mtend">${gfree("n14",140)}<h2>${E(tx("ptFinal"))}</h2>${w?`<p class="ptwin">${E(fill(tx("ptWins"),{n:w.name}))}</p>`:""}</div>
+  if(st.state==="done"){ const w=(st.players||[])[0]; return head+`<div class="card mtend">${gfree("n14",140)}${btE?`<p class="btqn">🍾 ${E(bt("title"))} · ${E(btE.name)}</p>`:""}<h2>${E(tx("ptFinal"))}</h2>${w?`<p class="ptwin">${E(fill(tx("ptWins"),{n:w.name}))}</p>`:""}${btE&&PT.paid&&PT.won?`<p class="btbig">+${PT.won} XP</p>${PT.wonB?`<p class="btbonus">⚡ ${E(bt("bonusOn"))}</p>`:""}`:""}</div>
      ${ptPlayers(st,false)}<div class="row">${host?`<button type="button" class="btn primary" data-pt="again">${E(tx("ptNew"))}</button>`:""}<button type="button" class="btn" data-pt="leave">${E(tx("ptLeave"))}</button></div></section>`; }
   const q=qs[st.q]; if(!q) return head+`<p>${E(tx("ptWaitNext"))}</p></section>`;
   const n=(st.players||[]).filter(p=>p.ans).length, t=(st.players||[]).length, rev=st.state==="reveal", mine=PT.ans[st.code+":"+st.q];
@@ -657,6 +668,92 @@ try{ const m=/[#&]party=([A-Z0-9]{5})/i.exec(location.hash||""); if(m){ PT.code=
   try{ history.replaceState(null,"",location.pathname+location.search+(location.hash||"").replace(/[#&]party=[A-Z0-9]{5}/i,"").replace(/^&/,"#")); }catch(x){} } }catch(e){}
 { const _r3=render; render=function(){ try{ if(PT.pending&&(view!=="start"||mode()==="play")){ PT.pending=false; GM={k:"g_gp",g:"party"}; view="g_gp"; setTimeout(ptOpen,0); } }catch(e){} const out=_r3.apply(this,arguments);
   try{ if(view==="g_gp"&&GM&&GM.g==="party"&&PT.st&&PT.st.state==="lobby"){ ptQR(); setTimeout(ptQR,60); } }catch(e){} return out; }; }
+
+/* ---------- Bottle Challenge (Scan & Play): bottle.js builds the challenges from the wine knowledge base (winedb.js);
+   here the screens, the discoveries (S.bt: wines, regions and grapes found, the day each wine was last played) and the table.
+   XP: first discovery of a wine 10, a new region 20, a new grape 20 (two at most); a solo game 10 per right answer and 15 when
+   finished, nothing more for the same wine on the same day; a table as the other tables, ×1.5 with 3 players or more. ---------- */
+const BT=()=>window.TWG_BOTTLE;
+const bt=(k,o)=>BT()?BT().t(k,o):k;
+const btTrack=(a,x)=>{ try{ if(window.twgTrack) window.twgTrack("bottle",a+(x?"_"+x:"")); }catch(e){} };   /* extra: step_wine-key (24 characters at most) */
+function btS(){ S.bt=S.bt||{}; ["w","r","g","d"].forEach(k=>{ S.bt[k]=S.bt[k]||{}; }); return S.bt; }
+function btOf(st){ const m=String(st&&st.mode||""); return m.indexOf("bottle:")===0&&BT()?BT().byKey(m.slice(7)):null; }
+function btOpen(){ GM={k:"g_gp",g:"bottle",step:"scan",c:[],q:"",year:"",photo:""}; view="g_gp"; render(); window.scrollTo(0,0); btTrack("open"); }
+function btDiscover(e){ const B=btS(), k=BT().key(e); if(B.w[k]) return 0; B.w[k]=today(); let xp=10;
+  if(e.k==="a"&&e.region&&!B.r[e.region]){ B.r[e.region]=today(); xp+=20; }
+  let ng=0; (e.grapes||[]).forEach(g=>{ if(!B.g[g]){ B.g[g]=today(); ng++; } }); xp+=20*Math.min(2,ng);
+  save(); award("bottle",0,xp); return xp; }
+function btFound(e){ const keep=GM&&GM.g==="bottle"?GM:{}; const xp=btDiscover(e);
+  GM={k:"g_gp",g:"bottle",step:"found",bk:BT().key(e),year:keep.year||"",photo:keep.photo||"",xp,newd:xp>0}; view="g_gp"; render(); window.scrollTo(0,0); btTrack("found",GM.bk); }
+function btNQ(e){ try{ return BT().build(e,plv(),6).length; }catch(x){ return 6; } }
+function btRow(e){ return `<button type="button" class="btrow" data-bt="pick" data-v="${E(BT().key(e))}"><span class="btri">${e.k==="g"?"🍇":E(BT().flag(e.c))}</span><span class="btrt"><b>${E(e.name)}</b><small>${E(e.k==="g"?BT().st(e.col):BT().region(e))}</small></span></button>`; }
+/* an empty box would be swept away by the level-mode cleanup (it removes empty divs), so it keeps a hidden child */
+const BTKEEP='<span hidden></span>';
+function btRes(q){ q=String(q||""); if(q.trim().length<2) return ""; const r=BT().search(q); return r.length?r.map(btRow).join(""):`<p class="btnone">${E(bt("noHits"))}</p>`; }
+function btHTML(G){ const head=`<section class="view gpv btv">${topBar(0,"")}`;
+  if(!BT()||!window.TWG_WINEDB) return head+`<p class="gpsub">…</p></section>`;
+  if(G.step==="read") return head+`<div class="bthero"><span class="btspin" aria-hidden="true">🍾</span><h2>${E(bt("reading"))}</h2></div>${G.photo?`<img class="btph" src="${G.photo}" alt="">`:""}</section>`;
+  if(G.step==="found"){ const e=BT().byKey(G.bk); if(!e) return head+`</section>`;
+    const where=e.k==="g"?BT().st(e.col):`${BT().flag(e.c)} ${BT().region(e)} · ${BT().ctry(e.c)}`, n=btNQ(e), mx=Math.round(n*10*LVX[plv()])+20;
+    return head+`<div class="card btfound">${G.photo?`<img class="btph" src="${G.photo}" alt="">`:`<div class="btglass" aria-hidden="true">${e.k==="g"?"🍇":"🍷"}</div>`}
+      <p class="btnew${G.newd?"":" old"}">${E(G.newd?bt("newDisc"):bt("again"))}</p><h2 class="btname">${E(e.name)}</h2><p class="btwhere">${E(where)}</p>
+      ${e.k==="a"?`<p class="btgr">🍇 ${E(BT().list(e.grapes))} · ${E(BT().st(e.col))}</p>`:""}${G.year?`<p class="btyr">${E(bt("readV",{y:G.year}))}</p>`:""}
+      ${G.newd?`<p class="btxp">⚡ ${E(bt("discXP",{n:G.xp}))}</p>`:""}</div>
+      <h3 class="bthow">${E(bt("how"))}</h3><p class="gpsub">${E(bt("howD",{n}))}</p>
+      <button type="button" class="btcta" data-bt="solo"><span class="btci" aria-hidden="true">👤</span><span class="btct"><b>${E(bt("solo"))}</b><small>${E(bt("soloD",{n:mx}))}</small></span><span class="btcg" aria-hidden="true">›</span></button>
+      <div class="bttog"><b>👥 ${E(bt("together"))}</b><p>${E(bt("togetherD"))}</p><label class="btlab">${E(bt("yourName"))}<input id="bt-name" class="ptin" maxlength="24" autocomplete="nickname" value="${E(lsGet("twg-party-name")||"")}"></label>
+       <button type="button" class="obgo btgo" data-bt="table">${E(bt("table"))}</button><small>${E(bt("shared"))}</small>${G.err?`<p class="pterr">${E(G.err)}</p>`:""}</div>
+      <p class="btnote">${E(bt("typical"))} ${E(bt("noDrink"))}</p><div class="row"><button type="button" class="btn" data-bt="other">📷 ${E(bt("other"))}</button></div></section>`; }
+  const B=btS(), mine=Object.keys(B.w).sort((a,b)=>B.w[a]<B.w[b]?1:-1).map(k=>BT().byKey(k)).filter(Boolean);
+  const pickH=G.step==="pick"?(G.c.length?`<h3 class="bthow">${E(bt("isIt"))}</h3><div class="btlist">${G.c.map(btRow).join("")}</div>`:`<p class="btnone">${E(bt("noneRead"))}</p>`):"";
+  return head+`<div class="bthero"><small>🍾 ${E(bt("title"))}</small><h2>${E(bt("hook"))}</h2><p>${E(bt("hookD"))}</p>
+     <button type="button" class="obgo btgo" data-bt="shoot">📷 ${E(G.step==="pick"?bt("retake"):bt("shoot"))}</button><input id="bt-file" type="file" accept="image/*" capture="environment" hidden></div>
+    ${G.photo&&G.step==="pick"?`<img class="btph sm" src="${G.photo}" alt="">`:""}${pickH}
+    <label class="btsearch">${E(bt("orSearch"))}<input id="bt-q" type="search" class="ptin" autocomplete="off" placeholder="${E(bt("ph"))}" value="${E(G.q||"")}"></label><div id="bt-res" class="btlist" aria-live="polite">${btRes(G.q)||BTKEEP}</div>
+    ${mine.length?`<h3 class="bthow">${E(bt("myDisc"))}</h3><p class="gpsub">${E(bt("discN",{n:mine.length,r:Object.keys(B.r).length,g:Object.keys(B.g).length}))}</p><div class="btlist">${mine.slice(0,12).map(btRow).join("")}</div>`:""}
+    <p class="btnote">${E(bt("noDrink"))}</p></section>`; }
+function btEndHTML(G){ const e=BT().byKey(G.bk), n=G.R.length;
+  return `<section class="view gpv"><div class="card mtend btend">${gfree(G.score>=n-1?"n14":"n03",140)}<p class="btqn">🍾 ${E(bt("title"))} · ${E(e?e.name:"")}</p><h2>${E(bt(G.score>=n-1?"doneT":G.score*2>=n?"doneT2":"doneT3"))}</h2>
+    ${G.noxp?`<p class="gpsub">${E(bt("noXP"))}</p>`:`<p class="btbig">+${G.xp} XP</p>`}<p>${E(bt(G.score===1?"doneN1":"doneN",{c:G.score,n}))}</p></div>
+   <div class="card btbeat"><h3>${E(bt("beat"))}</h3><p>${E(bt("beatD"))}</p><div class="row"><button type="button" class="btn primary" data-bt="table2">👥 ${E(bt("table"))}</button><button type="button" class="btn" data-bt="share">🔗 ${E(bt("share"))}</button></div></div>
+   <div class="row"><button type="button" class="btn" data-bt="other">📷 ${E(bt("other"))}</button><button type="button" class="btn" data-gp="quit">${E(tx("back"))}</button></div></section>`; }
+function btSolo(){ const e=BT().byKey(GM&&GM.bk); if(!e) return; const lv=plv(), R=BT().build(e,lv,6).map(x=>({t:"mc",gm:"bottle",x})); R.forEach(prep);
+  GM={k:"g_gp",g:"bottle",R,i:0,score:0,xp:0,fin:false,lv,bk:BT().key(e)}; view="g_gp"; render(); window.scrollTo(0,0); btTrack("solo",GM.bk); }
+function btResize(file,max){ return new Promise((ok,no)=>{ const r=new FileReader(); r.onload=()=>{ const im=new Image(); im.onload=()=>{ const k=Math.min(1,max/Math.max(im.width,im.height)), cv=document.createElement("canvas");
+  cv.width=Math.round(im.width*k); cv.height=Math.round(im.height*k); cv.getContext("2d").drawImage(im,0,0,cv.width,cv.height); ok(cv.toDataURL("image/jpeg",.86)); }; im.onerror=no; im.src=r.result; }; r.onerror=no; r.readAsDataURL(file); }); }
+async function btShot(file){ if(!file) return; let big="", small="";
+  try{ big=await btResize(file,1600); small=await btResize(file,560); }catch(e){ return; }
+  GM={k:"g_gp",g:"bottle",step:"read",c:[],q:"",photo:small,year:""}; render(); window.scrollTo(0,0);
+  const rd=async o=>{ try{ const x=window.twgReadLabel?await window.twgReadLabel(big,o):null; return {r:x,c:x?BT().cands([x.name,x.raw,(x.lines||[]).join(" ")].join(" ")):[]}; }catch(e){ return {r:null,c:[]}; } };
+  let a=await rd({sparse:true}); if(!a.c.length){ const b=await rd(); if(b.c.length||!a.r) a=b; else if(b.r&&b.r.year&&!(a.r&&a.r.year)) a.r.year=b.r.year; }
+  const r=a.r, c=a.c; btTrack("scan",c.length?"hit":"miss");
+  if(!(GM&&GM.g==="bottle"&&GM.step==="read")) return; GM={k:"g_gp",g:"bottle",step:"pick",c,q:"",photo:small,year:(r&&r.year)||""}; render(); window.scrollTo(0,0); }
+async function btTable(){ const k=GM&&GM.bk, e=BT().byKey(k); if(!e) return; const el=document.getElementById("bt-name"); const nm=((el&&el.value)||lsGet("twg-party-name")||"").trim();
+  if(!nm){ if(el) el.focus(); else btFound(e); return; } try{ lsSet("twg-party-name",nm); }catch(x){}
+  const d=await ptCall("party_create",{p_name:nm,p_mode:"bottle:"+k,p_lv:plv(),p_nq:Math.max(4,btNQ(e))});
+  if(!d){ view="g_gp"; GM={k:"g_gp",g:"bottle",step:"found",bk:k,year:"",photo:"",xp:0,newd:false,err:bt("netErr")}; render(); return; }
+  PT.me={code:d.code,token:d.token,pid:d.pid,host:d.host}; ptSave(); PT.last=""; PT.paid=false; PT.st=null; GM={k:"g_gp",g:"party"}; view="g_gp";
+  ptApply(await ptCall("party_state",{p_code:d.code})); ptPoll(); render(); window.scrollTo(0,0); btTrack("table",k); }
+document.addEventListener("click",async e=>{ const b=e.target.closest&&e.target.closest("[data-bt]"); if(!b) return; e.preventDefault(); e.stopPropagation();
+  const a=b.dataset.bt, v=b.dataset.v;
+  if(a==="shoot"){ const f=document.getElementById("bt-file"); if(f){ f.value=""; f.click(); } return; }
+  if(a==="pick"){ const w=BT()&&BT().byKey(v); if(w) btFound(w); return; }
+  if(a==="solo"){ btSolo(); return; }
+  if(a==="table"){ btTable(); return; }
+  if(a==="table2"){ const k=GM&&GM.bk, w=BT().byKey(k); if(!w) return; if(lsGet("twg-party-name")){ GM={k:"g_gp",g:"bottle",step:"found",bk:k}; btTable(); } else btFound(w); return; }
+  if(a==="share"){ const G=GM||{}, w=BT().byKey(G.bk), txt=bt("shareT",{c:G.score||0,n:G.R?G.R.length:0,w:w?w.name:""}), u=location.origin+"/app/"+(GPL()==="pl"?"?lang=pl":"")+"#go=play&mode=play&bottle="+(G.bk||"");
+    btTrack("share",G.bk); try{ if(navigator.share){ await navigator.share({title:"The Wine Goat",text:txt,url:u}); return; } }catch(x){ return; }
+    try{ await navigator.clipboard.writeText(txt+" "+u); b.textContent="✓ "+tx("chCopied"); }catch(x){} return; }
+  if(a==="other"){ btOpen(); return; }
+},true);
+document.addEventListener("change",e=>{ if(e.target&&e.target.id==="bt-file"){ btShot(e.target.files&&e.target.files[0]); } },true);
+document.addEventListener("input",e=>{ if(e.target&&e.target.id==="bt-q"&&GM&&GM.g==="bottle"){ GM.q=e.target.value; const r=document.getElementById("bt-res"); if(r) r.innerHTML=btRes(GM.q)||BTKEEP; } },true);
+/* a shared result (#bottle=KEY) opens that wine's challenge */
+let BTP=""; try{ const m=/[#&]bottle=([a-z0-9-]{2,52})/i.exec(location.hash||""); if(m){ BTP=m[1].toLowerCase();
+  /* go=play goes too: the router reads it a moment later and would cover the wine with the Goat Play home */
+  try{ history.replaceState(null,"",location.pathname+location.search+(location.hash||"").replace(/[#&]bottle=[a-z0-9-]{2,52}/i,"").replace(/[#&]go=play\b/,"").replace(/^&/,"#")); }catch(x){}
+  setTimeout(()=>{ try{ if(BTP) render(); }catch(x){} },120); } }catch(e){}
+{ const _r4=render; render=function(){ try{ if(BTP&&BT()&&(view!=="start"||mode()==="play")){ const w=BT().byKey(BTP); BTP=""; if(w){ GM={k:"g_gp",g:"bottle",step:"scan",c:[],q:""}; view="g_gp"; setTimeout(()=>btFound(w),0); } } }catch(e){} return _r4.apply(this,arguments); }; }
 
 /* ---------- Wine Goat Index: the level test (site: "Take the Wine Challenge") ends with one number out of 1000,
    a title, and the question "what is your wine ambition?" that sends the visitor to Goat Play or Goat Academy ---------- */
@@ -783,6 +880,31 @@ button.gplvb span{grid-row:1/3;font-size:1.9rem;text-align:center}button.gplvb b
 :root[data-theme="dark"] .gpopt.no,:root[data-theme="dark"] .gpfb.no{background:#43201f!important;color:#f3c1bd!important}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .gpopt.ok,:root:not([data-theme="light"]) .gpfb.ok{background:#1f3a24!important;color:#bfe6c3!important}
  :root:not([data-theme="light"]) .gpopt.no,:root:not([data-theme="light"]) .gpfb.no{background:#43201f!important;color:#f3c1bd!important}}
+
+.bthome{margin:14px 0 4px;display:flex;flex-direction:column;gap:12px;padding:18px 18px 16px;border-radius:24px;color:#fff;background:linear-gradient(135deg,#7a1534 0%,#5c1f4f 70%,#3d2152 100%);box-shadow:0 16px 32px -22px rgba(60,10,40,.85)}
+.bthome small{font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:.72rem;color:#f3cf7a}.bthome h2{margin:4px 0 4px;color:#fff;font-size:clamp(1.35rem,5.6vw,1.7rem);line-height:1.1}.bthome p{margin:0;color:#f6e6ec;font-size:.95rem}
+html body .obgo.btgo{width:100%!important;min-height:52px!important;font-size:1.05rem!important;background:linear-gradient(180deg,#f6dc95,#e9c46a)!important;color:#5a1430!important;border:0!important}
+.btv .bthero{text-align:center;padding:20px 18px;border-radius:24px;color:#fff;background:linear-gradient(135deg,#7a1534 0%,#5c1f4f 70%,#3d2152 100%);margin:0 0 14px}
+.btv .bthero small{font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:.72rem;color:#f3cf7a}.btv .bthero h2{color:#fff;margin:6px 0 6px;font-size:clamp(1.4rem,6vw,1.8rem)}.btv .bthero p{color:#f6e6ec;margin:0 0 14px}
+.btspin{display:inline-block;font-size:2.6rem;animation:btw 1.1s ease-in-out infinite}@keyframes btw{0%,100%{transform:rotate(-12deg)}50%{transform:rotate(12deg)}}
+@media (prefers-reduced-motion:reduce){.btspin{animation:none}}
+.btph{display:block;max-width:100%;max-height:300px;margin:0 auto 12px;border-radius:16px;object-fit:contain;box-shadow:0 10px 24px -16px rgba(40,10,20,.6)}.btph.sm{max-height:150px}
+.btsearch{display:flex;flex-direction:column;gap:6px;margin:14px 0 8px;font-weight:700;font-size:.95rem}
+.btlist{display:flex;flex-direction:column;gap:8px;margin:6px 0 12px}
+.btrow{font:inherit;color:inherit;text-align:left;display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:16px;background:var(--card,#fff);border:1.5px solid var(--line,#eadfd4);cursor:pointer}
+.btrow:focus-visible{outline:3px solid #d9a441;outline-offset:2px}.btri{font-size:1.4rem;width:1.8rem;text-align:center}.btrt{display:flex;flex-direction:column;gap:2px}.btrt small{color:var(--muted,#6b5a5e)}
+.btnone{margin:8px 2px;color:var(--muted,#6b5a5e)}.btnote{margin:14px 2px;font-size:.85rem;color:var(--muted,#6b5a5e)}
+.btfound{text-align:center;padding:18px 16px}.btglass{font-size:3.2rem;margin:4px 0 6px}.btnew{margin:4px 0 2px;font-weight:800;color:#2e7d32}.btnew.old{color:var(--muted,#6b5a5e)}
+.btname{margin:2px 0 4px;font:800 clamp(1.6rem,7vw,2.1rem)/1.1 Fraunces,Georgia,serif;color:#8c1d40}.btwhere{margin:0;font-size:1.02rem}.btgr{margin:6px 0 0;color:var(--muted,#6b5a5e)}.btyr{margin:6px 0 0;font-size:.88rem;color:var(--muted,#6b5a5e)}
+.btxp{margin:10px 0 0;font-weight:800;color:var(--gold-d,#a67c1b);font-size:1.1rem}.bthow{margin:16px 2px 2px;font-size:1.2rem}
+.btcta{font:inherit;color:inherit;width:100%;display:flex;align-items:center;gap:12px;text-align:left;padding:14px 16px;margin:12px 0;border-radius:18px;background:var(--card,#fff);border:2px solid #e7c873;cursor:pointer}
+.btcta:focus-visible{outline:3px solid #d9a441;outline-offset:2px}.btci{font-size:1.5rem}.btct{display:flex;flex-direction:column;flex:1}.btct b{font-size:1.1rem;color:#8c1d40}.btct small{color:var(--muted,#6b5a5e)}.btcg{font-size:1.6rem;color:#8c1d40}
+.bttog{padding:16px;margin:0 0 12px;border-radius:20px;color:#fff;background:linear-gradient(135deg,#7a1534,#4a1f45);display:flex;flex-direction:column;gap:8px;box-shadow:0 14px 28px -20px rgba(60,10,40,.8)}.bttog b{font-size:1.15rem}.bttog p{margin:0;color:#f6e6ec}.bttog small{color:#f3cf7a;text-align:center}
+.btlab{display:flex;flex-direction:column;gap:4px;font-size:.88rem;color:#f6e6ec}.bttog .ptin{color:#2a1a1f}
+.btqn{margin:0 0 4px;font-weight:800;letter-spacing:.04em;font-size:.8rem;text-transform:uppercase;color:var(--gold-d,#a67c1b)}
+.btlobby{text-align:center;margin:4px 0 12px}.btlobby small{font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:.72rem;color:var(--gold-d,#a67c1b)}.btlobby h2{margin:4px 0;font:800 clamp(1.5rem,6.4vw,1.9rem)/1.1 Fraunces,Georgia,serif;color:#8c1d40}.btlobby p{margin:0;color:var(--muted,#6b5a5e)}
+.btbonus{margin:-4px 2px 12px;padding:10px 14px;border-radius:14px;background:#f8edd2;color:#6a4a12;font-weight:700;font-size:.92rem}
+.btbig{font:800 2.2rem/1 Fraunces,Georgia,serif;color:#8c1d40;margin:6px 0}.btbeat{padding:16px}.btbeat h3{margin:0 0 4px;color:#8c1d40}.btbeat p{margin:0 0 10px}
 `; document.head.appendChild(st); }catch(e){}
 
 /* a play-mode visitor who lands on Today for the first time in a session goes to Goat Play */
