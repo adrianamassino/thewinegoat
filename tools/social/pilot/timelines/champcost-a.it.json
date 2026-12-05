@@ -1,0 +1,231 @@
+{
+ "id": "champagne-perche",
+ "lang": "it",
+ "topic": "champcost",
+ "labels": {
+  "q1": "Perché lo Champagne",
+  "q2": "costa così tanto?",
+  "time": "paghi il tempo",
+  "hand": "vendemmia solo a mano",
+  "kg": "160 kg di uva",
+  "litres": "102 litri",
+  "max": "il massimo consentito",
+  "second": "2ª fermentazione in bottiglia",
+  "chalk": "gallerie scavate nel gesso",
+  "millions": "milioni di bottiglie in attesa",
+  "years": "anni",
+  "weeks": "settimane",
+  "prosecco": "Prosecco",
+  "champagne": "Champagne",
+  "pay": "anni di attesa",
+  "comment": "Mandalo a quell’amico",
+  "notwine": "Non paghi solo il vino:",
+  "rTitle": "Il conto dello Champagne",
+  "r1": "vendemmia a mano",
+  "r2": "resa limitata",
+  "r3": "fermentazione in bottiglia",
+  "r4": "15–36 mesi di attesa",
+  "r5": "gallerie nel gesso",
+  "r6": "remuage",
+  "r7": "sboccatura e dosaggio",
+  "total": "Totale",
+  "p1": "autoclave",
+  "p2": "poche settimane",
+  "dosage": "dosaggio",
+  "kgN": "160 kg",
+  "lN": "102 L",
+  "mClassic": "Metodo classico",
+  "mTransfer": "Metodo trasferimento",
+  "mCharmat": "Metodo Martinotti · Charmat",
+  "mAsti": "Metodo Asti",
+  "mAnc": "Metodo ancestrale",
+  "mGas": "Gassificazione",
+  "eClassic": "Champagne · Franciacorta · Trento · Cava",
+  "eCharmat": "Prosecco",
+  "eAsti": "Asti · Moscato d’Asti",
+  "eAnc": "Pét-nat",
+  "eGas": "spumanti economici",
+  "cBottle": "in bottiglia",
+  "cLees": "mesi o anni con il lievito",
+  "cBread": "profumi di pane e brioche",
+  "cFilter": "poi filtrato in autoclave",
+  "cTank": "in autoclave",
+  "cWeeks": "poche settimane",
+  "cFresh": "fresco e fruttato",
+  "cOne": "una sola fermentazione",
+  "cSweet": "dolce, poco alcol",
+  "cCloudy": "spesso torbido",
+  "cCO2": "CO₂ aggiunta",
+  "cBig": "bolle grosse, durano poco",
+  "cmpT": "Le bollicine, metodo per metodo",
+  "tUnique": "un territorio unico",
+  "tChalk": "gesso",
+  "tChamp": "Champagne",
+  "tEng": "Sud dell’Inghilterra",
+  "tSame": "lo stesso gesso",
+  "howT": "Come nascono le bollicine?",
+  "hYeast": "lievito",
+  "hSugar": "zucchero",
+  "hAlc": "alcol",
+  "hCO2": "anidride carbonica",
+  "hBub": "= bollicine",
+  "listT": "I 6 metodi principali",
+  "cStop": "fermata con il freddo",
+  "cEnds": "finisce in bottiglia",
+  "cBottle2": "2ª fermentazione in bottiglia",
+  "tMarl": "marne",
+  "tLime": "calcare",
+  "tFoss": "fossili marini",
+  "tSea": "antichi fondali marini",
+  "hStill": "vino fermo, senza bolle",
+  "hGone": "il gas se ne va",
+  "hFirst": "1ª fermentazione: in vasca o in botte",
+  "hTrap": "il gas resta chiuso: bollicine",
+  "cDose": "dosaggio: vino e zucchero"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Perché lo Champagne costa così tanto?",
+   "t": 0.35,
+   "d": 2.233
+  },
+  {
+   "i": 1,
+   "scene": "hook",
+   "text": "Non paghi solo il vino: paghi il tempo.",
+   "t": 2.783,
+   "d": 2.404
+  },
+  {
+   "i": 2,
+   "scene": "terroir",
+   "text": "E un territorio unico: sotto le vigne c'è un mosaico di suoli, soprattutto gesso, marne e calcare, nati sul fondo di antichi mari e ricchi di fossili.",
+   "t": 5.608,
+   "d": 8.953
+  },
+  {
+   "i": 3,
+   "scene": "eng",
+   "text": "Lo stesso gesso passa sotto la Manica e riaffiora nel sud dell'Inghilterra.",
+   "t": 14.981,
+   "d": 4.047
+  },
+  {
+   "i": 4,
+   "scene": "hand",
+   "text": "In Champagne la vendemmia si fa solo a mano, grappolo per grappolo.",
+   "t": 19.448,
+   "d": 3.886
+  },
+  {
+   "i": 5,
+   "scene": "juice",
+   "text": "E da 160 chili di uva si possono spremere al massimo 102 litri di mosto.",
+   "t": 23.753,
+   "d": 4.568
+  },
+  {
+   "i": 6,
+   "scene": "how",
+   "text": "Ma come nascono le bollicine? Il lievito mangia lo zucchero e lo trasforma in alcol e anidride carbonica.",
+   "t": 28.742,
+   "d": 6.109
+  },
+  {
+   "i": 7,
+   "scene": "how",
+   "text": "Nella prima fermentazione, in vasca o in botte, il gas se ne va: nasce un vino fermo, senza bolle.",
+   "t": 35.051,
+   "d": 6.662
+  },
+  {
+   "i": 8,
+   "scene": "bottle",
+   "text": "Poi si aggiungono zucchero e lievito, e la seconda fermentazione avviene dentro ogni singola bottiglia: il gas resta chiuso e diventa bollicine.",
+   "t": 42.133,
+   "d": 8.25
+  },
+  {
+   "i": 9,
+   "scene": "wait",
+   "text": "In cantina il vino riposa almeno quindici mesi.",
+   "t": 50.803,
+   "d": 2.809
+  },
+  {
+   "i": 10,
+   "scene": "wait",
+   "text": "Un millesimato, fatto con l'uva di una sola annata, almeno tre anni.",
+   "t": 53.812,
+   "d": 4.324
+  },
+  {
+   "i": 11,
+   "scene": "cellar",
+   "text": "Milioni di bottiglie aspettano in chilometri di gallerie scavate nel gesso.",
+   "t": 58.556,
+   "d": 4.009
+  },
+  {
+   "i": 12,
+   "scene": "riddle",
+   "text": "Ogni bottiglia va girata e inclinata, finché il deposito di lievito scende nel collo.",
+   "t": 62.984,
+   "d": 4.965
+  },
+  {
+   "i": 13,
+   "scene": "disg",
+   "text": "Poi si ghiaccia il collo, si toglie il deposito e si aggiunge il dosaggio: un goccio di vino e zucchero.",
+   "t": 68.37,
+   "d": 5.67
+  },
+  {
+   "i": 14,
+   "scene": "list",
+   "text": "Ma questo è solo uno dei modi per fare le bollicine. I metodi principali sono sei: classico, trasferimento, Martinotti, Asti, ancestrale e gassificazione.",
+   "t": 74.46,
+   "d": 10.944
+  },
+  {
+   "i": 15,
+   "scene": "list",
+   "text": "Te li racconto uno per uno nel prossimo video.",
+   "t": 85.603,
+   "d": 2.43
+  },
+  {
+   "i": 16,
+   "scene": "pay",
+   "text": "Ecco cosa paghi in un calice di Champagne: un territorio unico e anni di attesa.",
+   "t": 88.453,
+   "d": 4.58
+  },
+  {
+   "i": 17,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 93.733,
+   "d": 0.902
+  },
+  {
+   "i": 18,
+   "scene": "ask",
+   "text": "Mandalo all’amico che dice che lo Champagne è solo marketing.",
+   "t": 94.835,
+   "d": 3.362
+  },
+  {
+   "i": 19,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 99.097,
+   "d": 5.154
+  }
+ ],
+ "dur": 107.45,
+ "voiceEnd": 104.25
+}
