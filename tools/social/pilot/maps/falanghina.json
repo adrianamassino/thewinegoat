@@ -1,0 +1,64 @@
+{
+ "var": "FALANGHINAMAP",
+ "boxes": {
+  "cm": {
+   "lon": [
+    13.8,
+    15.2
+   ],
+   "lat": [
+    40.2,
+    41.9
+   ],
+   "w": 1000,
+   "tol": 0.002,
+   "countries": [
+    "ITA"
+   ],
+   "regions": {
+    "ITA": [
+     "Campania",
+     "Lazio",
+     "Molise",
+     "Apulia",
+     "Basilicata"
+    ]
+   },
+   "provinces": {
+    "ITA": [
+     "Benevento",
+     "Napoli",
+     "Caserta",
+     "Avellino",
+     "Salerno"
+    ]
+   },
+   "pts": {
+    "benevento": [
+     14.781,
+     41.13
+    ],
+    "pozzuoli": [
+     14.12,
+     40.823
+    ],
+    "napoli": [
+     14.268,
+     40.852
+    ],
+    "guardia": [
+     14.597,
+     41.256
+    ],
+    "santagata": [
+     14.503,
+     41.09
+    ],
+    "solopaca": [
+     14.548,
+     41.19
+    ]
+   }
+  }
+ }
+}

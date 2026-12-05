@@ -1,0 +1,66 @@
+{
+ "var": "NEROTROIAMAP",
+ "boxes": {
+  "pu": {
+   "lon": [
+    14.7,
+    17.5
+   ],
+   "lat": [
+    39.8,
+    42.6
+   ],
+   "w": 1000,
+   "tol": 0.002,
+   "countries": [
+    "ITA"
+   ],
+   "regions": {
+    "ITA": [
+     "Apulia",
+     "Campania",
+     "Molise",
+     "Basilicata",
+     "Abruzzo",
+     "Calabria",
+     "Lazio"
+    ]
+   },
+   "provinces": {
+    "ITA": [
+     "Foggia",
+     "Barletta-Andria Trani",
+     "Bari",
+     "Avellino",
+     "Potenza"
+    ]
+   },
+   "pts": {
+    "troia": [
+     15.308,
+     41.361
+    ],
+    "foggia": [
+     15.552,
+     41.462
+    ],
+    "andria": [
+     16.291,
+     41.227
+    ],
+    "barletta": [
+     16.283,
+     41.318
+    ],
+    "castel": [
+     16.271,
+     41.085
+    ],
+    "bari": [
+     16.872,
+     41.117
+    ]
+   }
+  }
+ }
+}

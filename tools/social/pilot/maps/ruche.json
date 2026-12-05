@@ -1,0 +1,54 @@
+{
+ "var": "RUCHEMAP",
+ "boxes": {
+  "mf": {
+   "lon": [
+    7.85,
+    8.75
+   ],
+   "lat": [
+    44.45,
+    45.45
+   ],
+   "w": 1000,
+   "tol": 0.002,
+   "countries": [
+    "ITA"
+   ],
+   "regions": {
+    "ITA": [
+     "Piemonte",
+     "Lombardia",
+     "Liguria"
+    ]
+   },
+   "provinces": {
+    "ITA": [
+     "Asti",
+     "Alessandria",
+     "Torino",
+     "Cuneo",
+     "Vercelli"
+    ]
+   },
+   "pts": {
+    "castagnole": [
+     8.306,
+     44.958
+    ],
+    "asti": [
+     8.207,
+     44.899
+    ],
+    "alessandria": [
+     8.615,
+     44.913
+    ],
+    "torino": [
+     7.686,
+     45.07
+    ]
+   }
+  }
+ }
+}

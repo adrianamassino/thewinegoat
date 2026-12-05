@@ -1,0 +1,101 @@
+{
+ "var": "PRIORATMAP",
+ "boxes": {
+  "ct": {
+   "lon": [
+    -0.6,
+    3.6
+   ],
+   "lat": [
+    39.6,
+    43.6
+   ],
+   "w": 1000,
+   "tol": 0.003,
+   "countries": [
+    "ESP",
+    "FRA",
+    "AND"
+   ],
+   "regions": {
+    "ESP": [
+     "Cataluña"
+    ]
+   },
+   "provinces": {
+    "ESP": [
+     "Tarragona",
+     "Barcelona",
+     "Lérida",
+     "Gerona"
+    ]
+   },
+   "pts": {
+    "priorat": [
+     0.776,
+     41.193
+    ],
+    "scaladei": [
+     0.807,
+     41.251
+    ],
+    "barcellona": [
+     2.17,
+     41.387
+    ],
+    "tarragona": [
+     1.245,
+     41.119
+    ]
+   }
+  },
+  "es": {
+   "lon": [
+    -10.5,
+    5.0
+   ],
+   "lat": [
+    32.5,
+    48.0
+   ],
+   "w": 1000,
+   "tol": 0.006,
+   "countries": [
+    "ESP",
+    "PRT",
+    "FRA",
+    "AND",
+    "MAR",
+    "DZA",
+    "ITA",
+    "CHE",
+    "GBR",
+    "MCO"
+   ],
+   "regions": {
+    "ESP": [
+     "Cataluña"
+    ]
+   },
+   "provinces": {
+    "ESP": [
+     "La Rioja"
+    ]
+   },
+   "pts": {
+    "priorat": [
+     0.776,
+     41.193
+    ],
+    "rioja": [
+     -2.445,
+     42.465
+    ],
+    "madrid": [
+     -3.704,
+     40.417
+    ]
+   }
+  }
+ }
+}

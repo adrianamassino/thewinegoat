@@ -1,0 +1,56 @@
+{
+ "var": "GAVIMAP",
+ "boxes": {
+  "gv": {
+   "lon": [
+    8.25,
+    9.35
+   ],
+   "lat": [
+    43.95,
+    45.5
+   ],
+   "w": 1000,
+   "tol": 0.002,
+   "countries": [
+    "ITA"
+   ],
+   "regions": {
+    "ITA": [
+     "Piemonte",
+     "Liguria",
+     "Lombardia",
+     "Emilia-Romagna"
+    ]
+   },
+   "provinces": {
+    "ITA": [
+     "Alessandria",
+     "Genova",
+     "Asti",
+     "Pavia",
+     "Savona",
+     "Piacenza"
+    ]
+   },
+   "pts": {
+    "gavi": [
+     8.806,
+     44.689
+    ],
+    "genova": [
+     8.934,
+     44.407
+    ],
+    "alessandria": [
+     8.615,
+     44.913
+    ],
+    "novi": [
+     8.787,
+     44.762
+    ]
+   }
+  }
+ }
+}

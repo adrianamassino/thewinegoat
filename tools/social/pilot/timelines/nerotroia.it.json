@@ -1,0 +1,101 @@
+{
+ "id": "nerotroia",
+ "lang": "it",
+ "topic": "nerotroia",
+ "labels": {
+  "a1": "Nero di Troia",
+  "a2": "un nome da leggenda",
+  "town": "Troia · provincia di Foggia",
+  "legend": "fondata da Diomede, secondo la leggenda",
+  "where": "Puglia del nord · Andria · Barletta",
+  "castle": "Castel del Monte · UNESCO 1996",
+  "docg": "DOCG 2011",
+  "min90": "almeno 90% Nero di Troia",
+  "age": "2 anni, 1 in legno",
+  "grape": "tardiva · buccia spessa · tannini",
+  "end1": "Un rosso",
+  "end2": "con un nome da leggenda"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In Puglia c’è un rosso con un nome da poema epico: il Nero di Troia.",
+   "t": 0.35,
+   "d": 4.025
+  },
+  {
+   "i": 1,
+   "scene": "town",
+   "text": "Il nome viene probabilmente da Troia, un paese in provincia di Foggia.",
+   "t": 4.795,
+   "d": 4.007
+  },
+  {
+   "i": 2,
+   "scene": "legend",
+   "text": "E secondo la leggenda, quel paese lo fondò Diomede, l’eroe greco della guerra di Troia.",
+   "t": 9.223,
+   "d": 5.09
+  },
+  {
+   "i": 3,
+   "scene": "where",
+   "text": "Oggi si coltiva soprattutto nel nord della Puglia, intorno ad Andria e Barletta.",
+   "t": 14.733,
+   "d": 4.64
+  },
+  {
+   "i": 4,
+   "scene": "castle",
+   "text": "Qui c’è Castel del Monte, il castello ottagonale di Federico II, patrimonio dell’UNESCO dal 1996.",
+   "t": 19.793,
+   "d": 6.939
+  },
+  {
+   "i": 5,
+   "scene": "docg",
+   "text": "E dal 2011 il Castel del Monte Nero di Troia Riserva è DOCG.",
+   "t": 27.153,
+   "d": 4.155
+  },
+  {
+   "i": 6,
+   "scene": "rules",
+   "text": "Deve avere almeno il 90% di Nero di Troia, e invecchiare due anni, di cui uno in legno.",
+   "t": 31.728,
+   "d": 5.911
+  },
+  {
+   "i": 7,
+   "scene": "grape",
+   "text": "È un’uva tardiva, con la buccia spessa e tanti tannini.",
+   "t": 38.059,
+   "d": 3.418
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Un rosso con un nome da leggenda.",
+   "t": 41.896,
+   "d": 1.835
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 44.431,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 46.233,
+   "d": 5.154
+  }
+ ],
+ "dur": 54.59,
+ "voiceEnd": 51.39
+}

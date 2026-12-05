@@ -1,0 +1,105 @@
+{
+ "id": "gavi",
+ "lang": "it",
+ "topic": "gavi",
+ "labels": {
+  "a1": "Gavi",
+  "a2": "un bianco, una sola uva",
+  "cortese": "100% Cortese",
+  "doc": "DOC 1974",
+  "docg": "DOCG 1998",
+  "where": "11 comuni · Alessandria",
+  "liguria": "vicino alla Liguria",
+  "y972": "972: un vescovo di Genova affitta una vigna",
+  "y1659": "1659: «vigne tutte di Cortese»",
+  "comune": "«del comune di Gavi»",
+  "styles": "fermo · frizzante · spumante",
+  "ris": "Riserva: 1 anno, 6 mesi in bottiglia",
+  "end1": "Una sola uva,",
+  "end2": "più di mille anni di storia",
+  "m12": "12 mesi",
+  "m6": "6 in bottiglia"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Il Gavi è un bianco piemontese fatto con una sola uva: il Cortese.",
+   "t": 0.35,
+   "d": 4.268
+  },
+  {
+   "i": 1,
+   "scene": "doc",
+   "text": "È DOC dal 1974 e DOCG dal 1998.",
+   "t": 5.038,
+   "d": 4.923
+  },
+  {
+   "i": 2,
+   "scene": "where",
+   "text": "Si fa in undici comuni della provincia di Alessandria, vicino al confine con la Liguria.",
+   "t": 10.381,
+   "d": 4.878
+  },
+  {
+   "i": 3,
+   "scene": "y972",
+   "text": "Il primo documento sulle sue vigne è del 972: il vescovo di Genova dà in affitto una vigna a due abitanti di Gavi.",
+   "t": 15.679,
+   "d": 7.048
+  },
+  {
+   "i": 4,
+   "scene": "y1659",
+   "text": "E in una lettera del 1659 si parla di vigne tutte di Cortese.",
+   "t": 23.146,
+   "d": 4.298
+  },
+  {
+   "i": 5,
+   "scene": "comune",
+   "text": "Se le uve vengono tutte dal comune di Gavi, l’etichetta può dire «del comune di Gavi».",
+   "t": 27.864,
+   "d": 5.076
+  },
+  {
+   "i": 6,
+   "scene": "styles",
+   "text": "Può essere fermo, frizzante o spumante.",
+   "t": 33.36,
+   "d": 2.766
+  },
+  {
+   "i": 7,
+   "scene": "ris",
+   "text": "E la Riserva deve affinare almeno un anno, di cui sei mesi in bottiglia.",
+   "t": 36.546,
+   "d": 4.137
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Una sola uva, più di mille anni di storia.",
+   "t": 41.103,
+   "d": 2.869
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 44.672,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 46.473,
+   "d": 5.154
+  }
+ ],
+ "dur": 54.83,
+ "voiceEnd": 51.63
+}

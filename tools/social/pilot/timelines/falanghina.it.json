@@ -1,0 +1,100 @@
+{
+ "id": "falanghina",
+ "lang": "it",
+ "topic": "falanghina",
+ "labels": {
+  "a1": "Falanghina",
+  "a2": "un nome, due uve",
+  "name": "falanga = palo (ipotesi)",
+  "two": "Flegrea · Beneventana",
+  "sannio": "Sannio · Benevento · DOC 2011",
+  "flegrei": "Campi Flegrei: suoli vulcanici e sabbiosi",
+  "franco": "viti a piede franco",
+  "styles": "ferma · spumante · passita",
+  "falerno": "il Falerno? non dimostrato",
+  "end1": "Un nome,",
+  "end2": "due uve"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "La Falanghina è un’uva bianca campana dalle origini antichissime.",
+   "t": 0.35,
+   "d": 3.746
+  },
+  {
+   "i": 1,
+   "scene": "name",
+   "text": "Il nome verrebbe dal latino falanga, il palo che sosteneva la vite: un’ipotesi diffusa, ma non provata.",
+   "t": 4.516,
+   "d": 6.591
+  },
+  {
+   "i": 2,
+   "scene": "two",
+   "text": "E in realtà le Falanghine sono due: la Flegrea, vicino a Napoli, e la Beneventana, nel Sannio.",
+   "t": 11.527,
+   "d": 6.365
+  },
+  {
+   "i": 3,
+   "scene": "sannio",
+   "text": "La zona più grande è il Sannio, in provincia di Benevento, dove è DOC dal 2011.",
+   "t": 18.312,
+   "d": 5.459
+  },
+  {
+   "i": 4,
+   "scene": "flegrei",
+   "text": "Nei Campi Flegrei, invece, cresce su suoli vulcanici e sabbiosi.",
+   "t": 24.191,
+   "d": 4.468
+  },
+  {
+   "i": 5,
+   "scene": "franco",
+   "text": "E lì si trovano ancora viti a piede franco, senza innesto, perché la fillossera non sopporta la sabbia.",
+   "t": 29.078,
+   "d": 5.733
+  },
+  {
+   "i": 6,
+   "scene": "styles",
+   "text": "Si fa ferma, spumante e anche passita.",
+   "t": 35.232,
+   "d": 2.769
+  },
+  {
+   "i": 7,
+   "scene": "falerno",
+   "text": "Qualcuno pensa che fosse alla base del Falerno, il vino più famoso dell’antica Roma, ma non è dimostrato.",
+   "t": 38.421,
+   "d": 5.957
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Un nome, due uve.",
+   "t": 44.798,
+   "d": 1.677
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 47.176,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 48.978,
+   "d": 5.154
+  }
+ ],
+ "dur": 57.33,
+ "voiceEnd": 54.13
+}

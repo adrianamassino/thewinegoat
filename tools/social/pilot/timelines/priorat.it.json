@@ -1,0 +1,110 @@
+{
+ "id": "priorat",
+ "lang": "it",
+ "topic": "priorat",
+ "labels": {
+  "a1": "Priorat",
+  "a2": "il vino dei monaci",
+  "prior": "Priorat = priorato",
+  "y1194": "1194: i certosini di Scala Dei",
+  "legend": "Scala Dei = scala di Dio",
+  "soil": "llicorella: ardesia scura",
+  "heat": "riflette e trattiene il calore",
+  "slope": "pendenze fino al 60%",
+  "yield": "circa 1 kg d’uva per pianta",
+  "grapes": "Garnacha · Cariñena",
+  "doca": "DOCa: solo Priorat e Rioja",
+  "revival": "fine anni ’80: la rinascita",
+  "end1": "Un vino nato",
+  "end2": "su una scala verso il cielo"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In Catalogna c’è un vino nato intorno a un monastero: il Priorat.",
+   "t": 0.35,
+   "d": 4.064
+  },
+  {
+   "i": 1,
+   "scene": "name",
+   "text": "Priorat in catalano vuol dire priorato: qui nel 1194 si stabilirono i monaci certosini di Scala Dei.",
+   "t": 4.834,
+   "d": 7.384
+  },
+  {
+   "i": 2,
+   "scene": "legend",
+   "text": "Secondo la leggenda, un pastore vide una scala di angeli salire al cielo da un pino: da qui il nome Scala Dei, scala di Dio.",
+   "t": 12.638,
+   "d": 7.521
+  },
+  {
+   "i": 3,
+   "scene": "soil",
+   "text": "Il suolo è un’ardesia scura, la llicorella, che riflette e trattiene il calore.",
+   "t": 20.579,
+   "d": 4.889
+  },
+  {
+   "i": 4,
+   "scene": "slope",
+   "text": "I vigneti sono su pendii ripidissimi, con pendenze che in certi casi arrivano al 60%.",
+   "t": 25.888,
+   "d": 5.843
+  },
+  {
+   "i": 5,
+   "scene": "yield",
+   "text": "E le rese sono bassissime: circa un chilo d’uva per pianta.",
+   "t": 32.151,
+   "d": 3.602
+  },
+  {
+   "i": 6,
+   "scene": "grapes",
+   "text": "Le uve principali sono Garnacha e Cariñena.",
+   "t": 36.173,
+   "d": 2.708
+  },
+  {
+   "i": 7,
+   "scene": "doca",
+   "text": "È una delle due sole DOCa della Spagna, insieme alla Rioja.",
+   "t": 39.301,
+   "d": 3.905
+  },
+  {
+   "i": 8,
+   "scene": "revival",
+   "text": "Alla fine degli anni Ottanta, un piccolo gruppo di produttori lo riportò alla fama.",
+   "t": 43.626,
+   "d": 4.417
+  },
+  {
+   "i": 9,
+   "scene": "pay",
+   "text": "Un vino nato su una scala verso il cielo.",
+   "t": 48.462,
+   "d": 2.257
+  },
+  {
+   "i": 10,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 51.42,
+   "d": 0.902
+  },
+  {
+   "i": 11,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 53.222,
+   "d": 5.154
+  }
+ ],
+ "dur": 61.58,
+ "voiceEnd": 58.38
+}
