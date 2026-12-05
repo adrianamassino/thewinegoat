@@ -1,0 +1,64 @@
+{
+ "name": "zinfandel-it",
+ "dur": 76.02,
+ "shots": [
+  {
+   "src": "pixabay",
+   "id": 258363,
+   "fx": 0.5,
+   "fy": 0.5,
+   "in": 0.2,
+   "note": "vine leaves at golden hour, sunset over the vineyard (4K)",
+   "at": 0,
+   "end": 4.51
+  },
+  {
+   "src": "pixabay",
+   "id": 48600,
+   "fx": 0.5,
+   "fy": 0.5,
+   "in": 2.0,
+   "fade": 0.2,
+   "note": "cliffs and a turquoise bay on the Croatian coast (4K, drone)",
+   "at": 4.21,
+   "end": 9.8
+  },
+  {
+   "src": "pixabay",
+   "id": 292699,
+   "fx": 0.5,
+   "fy": 0.5,
+   "in": 2.0,
+   "note": "the Croatian coast, a lighthouse above the sea (4K, drone)",
+   "at": 14.31,
+   "end": 21.73
+  },
+  {
+   "src": "pixabay",
+   "id": 182137,
+   "fx": 0.5,
+   "fy": 0.5,
+   "in": 2.0,
+   "note": "olive groves on low hills (4K, drone)",
+   "at": 31.8,
+   "end": 35.89
+  },
+  {
+   "src": "pixabay",
+   "id": 203000,
+   "fx": 0.55,
+   "fy": 0.5,
+   "in": 3.0,
+   "note": "the coast of Salento, Puglia, from a drone (4K)",
+   "at": 59.12,
+   "end": 63.49
+  }
+ ],
+ "proxies": [
+  1.5,
+  5.71,
+  15.81,
+  33.3,
+  60.62
+ ]
+}

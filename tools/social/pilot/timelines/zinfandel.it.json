@@ -1,0 +1,151 @@
+{
+ "id": "zinfandel",
+ "lang": "it",
+ "topic": "zinfandel",
+ "labels": {
+  "q1": "Italiana",
+  "q2": "o americana?",
+  "a1": "La stessa uva,",
+  "a2": "nata altrove",
+  "primitivo": "Primitivo",
+  "zinfandel": "Zinfandel",
+  "dna": "DNA",
+  "y90": "anni ’90",
+  "croatia": "Croazia",
+  "split": "Spalato",
+  "y2001": "2001",
+  "crljenak": "Crljenak Kaštelanski",
+  "c15": "XV secolo",
+  "tribidrag": "Tribidrag",
+  "puglia": "Puglia",
+  "early": "matura presto",
+  "manduria": "Primitivo di Manduria",
+  "gioia": "Gioia del Colle",
+  "c19": "XIX secolo",
+  "gold": "corsa all’oro",
+  "california": "California",
+  "y70": "anni ’70",
+  "white": "White Zinfandel",
+  "rose": "rosato dolce",
+  "mistake": "errore",
+  "blackberry": "mora",
+  "prune": "prugna secca",
+  "spice": "spezie",
+  "alcohol": "alcol",
+  "raisin": "appassiti",
+  "green": "ancora verdi",
+  "end1": "Tre nomi, due continenti,",
+  "end2": "una sola uva",
+  "comment": "Mandalo a quell’amico"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Primitivo e Zinfandel: un’uva italiana e una americana?",
+   "t": 0.35,
+   "d": 3.709
+  },
+  {
+   "i": 1,
+   "scene": "hook",
+   "text": "No: sono la stessa uva. E non è nata né in Italia, né in America.",
+   "t": 4.259,
+   "d": 4.87
+  },
+  {
+   "i": 2,
+   "scene": "dna",
+   "text": "Negli anni Novanta il DNA ha confermato che Primitivo e Zinfandel sono identici.",
+   "t": 9.549,
+   "d": 4.392
+  },
+  {
+   "i": 3,
+   "scene": "croatia",
+   "text": "Nel 2001 la stessa uva è stata ritrovata in Croazia, vicino a Spalato, con il nome di Crljenak Kaštelanski.",
+   "t": 14.361,
+   "d": 6.702
+  },
+  {
+   "i": 4,
+   "scene": "tribidrag",
+   "text": "E in documenti del Quattrocento compare già con un altro nome: Tribidrag.",
+   "t": 21.483,
+   "d": 4.286
+  },
+  {
+   "i": 5,
+   "scene": "early",
+   "text": "In Puglia si chiama Primitivo perché matura presto: è tra le prime uve a essere vendemmiate.",
+   "t": 26.189,
+   "d": 5.239
+  },
+  {
+   "i": 6,
+   "scene": "puglia",
+   "text": "Qui nascono il Primitivo di Manduria e quello di Gioia del Colle.",
+   "t": 31.849,
+   "d": 3.367
+  },
+  {
+   "i": 7,
+   "scene": "america",
+   "text": "In America arrivò nell’Ottocento, e con la corsa all’oro conquistò la California.",
+   "t": 35.636,
+   "d": 4.459
+  },
+  {
+   "i": 8,
+   "scene": "white",
+   "text": "Negli anni Settanta nacque il White Zinfandel: un rosato dolce, nato da un errore in cantina.",
+   "t": 40.515,
+   "d": 5.603
+  },
+  {
+   "i": 9,
+   "scene": "taste",
+   "text": "Nel bicchiere è caldo e generoso: mora, prugna secca e spezie, con molto alcol.",
+   "t": 46.538,
+   "d": 5.42
+  },
+  {
+   "i": 10,
+   "scene": "uneven",
+   "text": "E i suoi grappoli maturano in modo irregolare: alcuni acini appassiscono, mentre altri sono ancora verdi.",
+   "t": 52.377,
+   "d": 6.374
+  },
+  {
+   "i": 11,
+   "scene": "pay",
+   "text": "Tre nomi, due continenti, una sola uva.",
+   "t": 59.172,
+   "d": 3.315
+  },
+  {
+   "i": 12,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 63.187,
+   "d": 0.902
+  },
+  {
+   "i": 13,
+   "scene": "ask",
+   "text": "Mandalo all’amico che ama i rossi della Puglia.",
+   "t": 64.289,
+   "d": 2.475
+  },
+  {
+   "i": 14,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 67.663,
+   "d": 5.154
+  }
+ ],
+ "dur": 76.02,
+ "voiceEnd": 72.82
+}
