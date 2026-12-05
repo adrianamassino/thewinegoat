@@ -1,0 +1,131 @@
+{
+ "topic": "tannin",
+ "lang": "en",
+ "voice": "bf_emma",
+ "id": "tannini",
+ "labels": {
+  "q1": "Dry mouth?",
+  "q2": "It’s the tannins",
+  "skins": "skins",
+  "seeds": "seeds",
+  "stems": "stems",
+  "oak": "oak barrels",
+  "saliva": "saliva",
+  "proteins": "proteins",
+  "tannins": "tannins",
+  "rough": "rough, astringent",
+  "tea": "very strong tea",
+  "kaki": "unripe persimmon",
+  "red": "red",
+  "white": "white",
+  "withSkins": "with skins",
+  "noSkins": "without skins",
+  "high": "lots of tannins",
+  "low": "few tannins",
+  "g1": "Nebbiolo",
+  "g2": "Cabernet Sauvignon",
+  "g3": "Tannat",
+  "g4": "Pinot Noir",
+  "g5": "Gamay",
+  "time": "over time",
+  "soft": "softer",
+  "young": "young: harsh",
+  "steak": "proteins and fat",
+  "softer": "the wine feels smoother",
+  "b1": "tannins",
+  "b2": "acidity",
+  "b3": "fruit",
+  "balance": "balance",
+  "comment": "Send it to that friend"
+ },
+ "anchors": {
+  "what:bucce": "skins",
+  "what:semi": "seeds",
+  "what:raspi": "stems",
+  "what:legno": "barrels",
+  "how:legano": "bind",
+  "how:proteine": "proteins",
+  "how:lubrificare": "lubricating",
+  "feel:ruvida": "rough",
+  "feel:tè": "tea",
+  "feel:cachi": "persimmon",
+  "redwhite:senza": "without",
+  "grapes:nebbiolo": "Nebbiolo",
+  "grapes:cabernet": "Cabernet",
+  "grapes:tannat": "Tannat",
+  "grapes:pinot": "Pinot",
+  "grapes:gamay": "Gamay",
+  "age:ammorbidiscono": "soften",
+  "age:giovane": "young",
+  "food:bistecca": "steak",
+  "food:grassi": "fat",
+  "food:morbido": "smoother",
+  "pay:tannini": "tannins",
+  "pay:acidità": "acidity",
+  "pay:frutto": "fruit"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Why does red wine dry out your mouth?"
+  },
+  {
+   "scene": "hook",
+   "text": "Blame the tannins."
+  },
+  {
+   "scene": "what",
+   "text": "They come from grape skins, seeds and stems, and also from oak barrels."
+  },
+  {
+   "scene": "how",
+   "text": "In your mouth, they bind to the proteins in your saliva, which stops lubricating."
+  },
+  {
+   "scene": "feel",
+   "text": "That’s the rough, astringent feeling: the same as very strong tea, or an unripe persimmon."
+  },
+  {
+   "scene": "redwhite",
+   "text": "Red wine ferments with the skins, so the tannins pass into the wine."
+  },
+  {
+   "scene": "redwhite",
+   "text": "White wine is almost always made without the skins: that’s why it has so few."
+  },
+  {
+   "scene": "grapes",
+   "text": "Some grapes are very tannic, like Nebbiolo, Cabernet Sauvignon and Tannat.",
+   "say": "Some grapes are very tannic, like Nebbyohlo, Cabernay Soveenyon and Tanat."
+  },
+  {
+   "scene": "grapes",
+   "text": "Others are gentle, like Pinot Noir and Gamay.",
+   "say": "Others are gentle, like Peeno Nwahr and Gammay."
+  },
+  {
+   "scene": "age",
+   "text": "Over time, tannins soften: that’s why a great red can taste harsh when it’s young."
+  },
+  {
+   "scene": "food",
+   "text": "And with a steak? The proteins and fat in the meat tame them: the wine feels smoother."
+  },
+  {
+   "scene": "pay",
+   "text": "The secret is balance: tannins, acidity and fruit."
+  },
+  {
+   "scene": "ask",
+   "text": "Did you know?"
+  },
+  {
+   "scene": "ask",
+   "text": "Send this to the friend who says red wine dries out their mouth."
+  },
+  {
+   "scene": "end",
+   "text": "On The Wine Goat you can train for your WSET exam, or simply learn about wine by playing."
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "topic": "tannin",
+ "lang": "de",
+ "voice": "de-DE-SeraphinaMultilingualNeural",
+ "rate": "+14%",
+ "id": "tannini",
+ "labels": {
+  "q1": "Trockener Mund?",
+  "q2": "Das sind die Tannine",
+  "skins": "Schalen",
+  "seeds": "Kerne",
+  "stems": "Stiele",
+  "oak": "Holzfass",
+  "saliva": "Speichel",
+  "proteins": "Proteine",
+  "tannins": "Tannine",
+  "rough": "rau, adstringierend",
+  "tea": "sehr starker Tee",
+  "kaki": "unreife Kaki",
+  "red": "Rot",
+  "white": "Weiß",
+  "withSkins": "mit Schalen",
+  "noSkins": "ohne Schalen",
+  "high": "viele Tannine",
+  "low": "wenig Tannine",
+  "g1": "Nebbiolo",
+  "g2": "Cabernet Sauvignon",
+  "g3": "Tannat",
+  "g4": "Pinot Noir",
+  "g5": "Gamay",
+  "time": "mit der Zeit",
+  "soft": "weicher",
+  "young": "jung: hart",
+  "steak": "Proteine und Fett",
+  "softer": "der Wein wirkt runder",
+  "b1": "Tannine",
+  "b2": "Säure",
+  "b3": "Frucht",
+  "balance": "Balance",
+  "comment": "Schick das diesem Freund"
+ },
+ "anchors": {
+  "what:bucce": "Schalen",
+  "what:semi": "Kernen",
+  "what:raspi": "Stielen",
+  "what:legno": "Holz",
+  "how:legano": "binden",
+  "how:proteine": "Proteine",
+  "how:lubrificare": "Gleitwirkung",
+  "feel:ruvida": "raue",
+  "feel:tè": "Tee",
+  "feel:cachi": "Kaki",
+  "redwhite:senza": "ohne",
+  "grapes:nebbiolo": "Nebbiolo",
+  "grapes:cabernet": "Cabernet",
+  "grapes:tannat": "Tannat",
+  "grapes:pinot": "Pinot",
+  "grapes:gamay": "Gamay",
+  "age:ammorbidiscono": "weicher",
+  "age:giovane": "jung",
+  "food:bistecca": "Steak",
+  "food:grassi": "Fett",
+  "food:morbido": "runder",
+  "pay:tannini": "Tannine",
+  "pay:acidità": "Säure",
+  "pay:frutto": "Frucht"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Warum trocknet Rotwein den Mund aus?"
+  },
+  {
+   "scene": "hook",
+   "text": "Schuld sind die Tannine."
+  },
+  {
+   "scene": "what",
+   "text": "Sie stecken in Schalen, Kernen und Stielen der Traube, und auch im Holz der Fässer."
+  },
+  {
+   "scene": "how",
+   "text": "Im Mund binden sie sich an die Proteine des Speichels, und der verliert seine Gleitwirkung."
+  },
+  {
+   "scene": "feel",
+   "text": "Daher das raue, adstringierende Gefühl: wie bei sehr starkem Tee oder einer unreifen Kaki."
+  },
+  {
+   "scene": "redwhite",
+   "text": "Rotwein gärt mit den Schalen, so gelangen die Tannine in den Wein."
+  },
+  {
+   "scene": "redwhite",
+   "text": "Weißwein entsteht fast immer ohne Schalen: Darum hat er kaum welche."
+  },
+  {
+   "scene": "grapes",
+   "text": "Manche Rebsorten sind sehr tanninreich, wie Nebbiolo, Cabernet Sauvignon und Tannat.",
+   "say": "Manche Rebsorten sind sehr tanninreich, wie <lang xml:lang=\"it-IT\">Nebbiolo</lang>, <lang xml:lang=\"fr-FR\">Cabernet Sauvignon</lang> und <lang xml:lang=\"fr-FR\">Tannat</lang>."
+  },
+  {
+   "scene": "grapes",
+   "text": "Andere sind zart, wie Pinot Noir und Gamay.",
+   "say": "Andere sind zart, wie <lang xml:lang=\"fr-FR\">Pinot Noir</lang> und <lang xml:lang=\"fr-FR\">Gamay</lang>."
+  },
+  {
+   "scene": "age",
+   "text": "Mit der Zeit werden Tannine weicher: Darum kann ein großer Rotwein jung hart wirken."
+  },
+  {
+   "scene": "food",
+   "text": "Und zum Steak? Proteine und Fett des Fleisches zähmen sie: Der Wein wirkt runder."
+  },
+  {
+   "scene": "pay",
+   "text": "Das Geheimnis ist die Balance: Tannine, Säure und Frucht."
+  },
+  {
+   "scene": "ask",
+   "text": "Hast du das gewusst?"
+  },
+  {
+   "scene": "ask",
+   "text": "Schick das dem Freund, der sagt, Rotwein trockne ihm den Mund aus."
+  },
+  {
+   "scene": "end",
+   "text": "Bei The Wine Goat trainierst du für die WSET-Prüfung oder entdeckst Wein ganz spielerisch.",
+   "say": "Bei The Wine Goat trainierst du für die <sub alias=\"dabbelju es i ti\">WSET</sub>-Prüfung oder entdeckst Wein ganz spielerisch."
+  }
+ ]
+}

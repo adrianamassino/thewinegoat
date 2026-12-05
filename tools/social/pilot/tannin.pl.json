@@ -1,0 +1,132 @@
+{
+ "topic": "tannin",
+ "lang": "pl",
+ "voice": "pl-PL-ZofiaNeural",
+ "id": "tannini",
+ "labels": {
+  "q1": "Suche usta?",
+  "q2": "To taniny",
+  "skins": "skórki",
+  "seeds": "pestki",
+  "stems": "szypułki",
+  "oak": "drewno beczek",
+  "saliva": "ślina",
+  "proteins": "białka",
+  "tannins": "taniny",
+  "rough": "szorstkie, cierpkie",
+  "tea": "bardzo mocna herbata",
+  "kaki": "niedojrzałe kaki",
+  "red": "czerwone",
+  "white": "białe",
+  "withSkins": "ze skórkami",
+  "noSkins": "bez skórek",
+  "high": "dużo tanin",
+  "low": "mało tanin",
+  "g1": "Nebbiolo",
+  "g2": "Cabernet Sauvignon",
+  "g3": "Tannat",
+  "g4": "Pinot Noir",
+  "g5": "Gamay",
+  "time": "z czasem",
+  "soft": "łagodniejsze",
+  "young": "młode: twarde",
+  "steak": "białka i tłuszcz",
+  "softer": "wino wydaje się miękkie",
+  "b1": "taniny",
+  "b2": "kwasowość",
+  "b3": "owoc",
+  "balance": "równowaga",
+  "comment": "Wyślij to temu znajomemu"
+ },
+ "anchors": {
+  "what:bucce": "skórek",
+  "what:semi": "pestek",
+  "what:raspi": "szypułek",
+  "what:legno": "drewna",
+  "how:legano": "wiążą",
+  "how:proteine": "białkami",
+  "how:lubrificare": "nawilżać",
+  "feel:ruvida": "szorstkie",
+  "feel:tè": "herbacie",
+  "feel:cachi": "kaki",
+  "redwhite:senza": "bez",
+  "grapes:nebbiolo": "Nebbiolo",
+  "grapes:cabernet": "Cabernet",
+  "grapes:tannat": "Tannat",
+  "grapes:pinot": "Pinot",
+  "grapes:gamay": "Gamay",
+  "age:ammorbidiscono": "łagodnieją",
+  "age:giovane": "młode",
+  "food:bistecca": "steku",
+  "food:grassi": "tłuszcz",
+  "food:morbido": "miękkie",
+  "pay:tannini": "taniny",
+  "pay:acidità": "kwasowość",
+  "pay:frutto": "owoc"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Dlaczego czerwone wino wysusza usta?"
+  },
+  {
+   "scene": "hook",
+   "text": "To przez taniny."
+  },
+  {
+   "scene": "what",
+   "text": "Pochodzą ze skórek, pestek i szypułek winogron, a także z drewna beczek."
+  },
+  {
+   "scene": "how",
+   "text": "W ustach wiążą się z białkami śliny, która przestaje nawilżać."
+  },
+  {
+   "scene": "feel",
+   "text": "Stąd to szorstkie, cierpkie uczucie: jak po bardzo mocnej herbacie albo niedojrzałym kaki."
+  },
+  {
+   "scene": "redwhite",
+   "text": "Czerwone wino fermentuje ze skórkami, więc taniny przechodzą do wina."
+  },
+  {
+   "scene": "redwhite",
+   "text": "Białe prawie zawsze robi się bez skórek: dlatego ma ich bardzo mało."
+  },
+  {
+   "scene": "grapes",
+   "text": "Są szczepy bardzo taniczne, jak Nebbiolo, Cabernet Sauvignon i Tannat.",
+   "say": "Są szczepy bardzo taniczne, jak <sub alias=\"Nebiolo\">Nebbiolo</sub>, <sub alias=\"Kaberne Sowinion\">Cabernet Sauvignon</sub> i <sub alias=\"Tanat\">Tannat</sub>."
+  },
+  {
+   "scene": "grapes",
+   "text": "I szczepy delikatne, jak Pinot Noir i Gamay.",
+   "say": "I szczepy delikatne, jak <sub alias=\"Pino Nuar\">Pinot Noir</sub> i <sub alias=\"Game\">Gamay</sub>."
+  },
+  {
+   "scene": "age",
+   "text": "Z czasem taniny łagodnieją: dlatego wielkie czerwone wino, młode, może wydawać się twarde."
+  },
+  {
+   "scene": "food",
+   "text": "A do steku? Białka i tłuszcz mięsa je oswajają: wino wydaje się bardziej miękkie."
+  },
+  {
+   "scene": "pay",
+   "text": "Sekret to równowaga: taniny, kwasowość i owoc."
+  },
+  {
+   "scene": "ask",
+   "text": "Wiedzieliście?"
+  },
+  {
+   "scene": "ask",
+   "text": "Wyślij to znajomemu, który mówi, że czerwone wino wysusza mu usta."
+  },
+  {
+   "scene": "end",
+   "text": "W The Wine Goat przygotujesz się do egzaminu WSET albo poznasz wino przez zabawę.",
+   "say": "W <sub alias=\"de łajn gołt\">The Wine Goat</sub> przygotujesz się do egzaminu <sub alias=\"dablju es i ti\">WSET</sub> albo poznasz wino przez zabawę."
+  }
+ ]
+}

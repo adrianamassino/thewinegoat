@@ -1,0 +1,133 @@
+{
+ "topic": "tannin",
+ "lang": "es-ar",
+ "voice": "es-AR-ElenaNeural",
+ "rate": "+5%",
+ "id": "tannini",
+ "labels": {
+  "q1": "¿Boca seca?",
+  "q2": "Son los taninos",
+  "skins": "hollejos",
+  "seeds": "semillas",
+  "stems": "escobajos",
+  "oak": "madera de barrica",
+  "saliva": "saliva",
+  "proteins": "proteínas",
+  "tannins": "taninos",
+  "rough": "áspero, astringente",
+  "tea": "té muy cargado",
+  "kaki": "caqui verde",
+  "red": "tinto",
+  "white": "blanco",
+  "withSkins": "con hollejos",
+  "noSkins": "sin hollejos",
+  "high": "muchos taninos",
+  "low": "pocos taninos",
+  "g1": "Nebbiolo",
+  "g2": "Cabernet Sauvignon",
+  "g3": "Tannat",
+  "g4": "Pinot Noir",
+  "g5": "Gamay",
+  "time": "con el tiempo",
+  "soft": "más suaves",
+  "young": "joven: duro",
+  "steak": "proteínas y grasa",
+  "softer": "el vino parece más suave",
+  "b1": "taninos",
+  "b2": "acidez",
+  "b3": "fruta",
+  "balance": "equilibrio",
+  "comment": "Mandáselo a ese amigo"
+ },
+ "anchors": {
+  "what:bucce": "hollejos",
+  "what:semi": "semillas",
+  "what:raspi": "escobajos",
+  "what:legno": "madera",
+  "how:legano": "unen",
+  "how:proteine": "proteínas",
+  "how:lubrificare": "lubricar",
+  "feel:ruvida": "áspera",
+  "feel:tè": "té",
+  "feel:cachi": "caqui",
+  "redwhite:senza": "sin",
+  "grapes:nebbiolo": "Nebbiolo",
+  "grapes:cabernet": "Cabernet",
+  "grapes:tannat": "Tannat",
+  "grapes:pinot": "Pinot",
+  "grapes:gamay": "Gamay",
+  "age:ammorbidiscono": "suavizan",
+  "age:giovane": "joven",
+  "food:bistecca": "bife",
+  "food:grassi": "grasa",
+  "food:morbido": "suave",
+  "pay:tannini": "taninos",
+  "pay:acidità": "acidez",
+  "pay:frutto": "fruta"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "¿Por qué el vino tinto te seca la boca?"
+  },
+  {
+   "scene": "hook",
+   "text": "Por culpa de los taninos."
+  },
+  {
+   "scene": "what",
+   "text": "Vienen de los hollejos, las semillas y los escobajos de la uva, y también de la madera de las barricas."
+  },
+  {
+   "scene": "how",
+   "text": "En la boca se unen a las proteínas de la saliva, que deja de lubricar."
+  },
+  {
+   "scene": "feel",
+   "text": "De ahí esa sensación áspera, astringente: la misma de un té muy cargado, o de un caqui verde."
+  },
+  {
+   "scene": "redwhite",
+   "text": "El vino tinto fermenta con los hollejos, y los taninos pasan al vino."
+  },
+  {
+   "scene": "redwhite",
+   "text": "El blanco, casi siempre, se hace sin hollejos: por eso tiene muy pocos."
+  },
+  {
+   "scene": "grapes",
+   "text": "Hay uvas muy tánicas, como Nebbiolo, Cabernet Sauvignon y Tannat.",
+   "say": "Hay uvas muy tánicas, como <sub alias=\"Nebiólo\">Nebbiolo</sub>, <sub alias=\"Cabernet Sovinión\">Cabernet Sauvignon</sub> y <sub alias=\"Tanát\">Tannat</sub>."
+  },
+  {
+   "scene": "grapes",
+   "text": "Y uvas delicadas, como Pinot Noir y Gamay.",
+   "say": "Y uvas delicadas, como <sub alias=\"Pinó Nuar\">Pinot Noir</sub> y <sub alias=\"Gamé\">Gamay</sub>."
+  },
+  {
+   "scene": "age",
+   "text": "Con el tiempo, los taninos se suavizan: por eso un gran tinto, de joven, puede parecer duro."
+  },
+  {
+   "scene": "food",
+   "text": "¿Y con un bife? Las proteínas y la grasa de la carne los amansan: el vino parece más suave."
+  },
+  {
+   "scene": "pay",
+   "text": "El secreto es el equilibrio: taninos, acidez y fruta."
+  },
+  {
+   "scene": "ask",
+   "text": "¿Lo sabías?"
+  },
+  {
+   "scene": "ask",
+   "text": "Mandáselo al amigo que dice que el tinto le seca la boca."
+  },
+  {
+   "scene": "end",
+   "text": "En The Wine Goat entrenás para el examen WSET, o descubrís el vino jugando.",
+   "say": "En <sub alias=\"de uáin góut\">The Wine Goat</sub> entrenás para el examen <sub alias=\"dábliu es i ti\">WSET</sub>, o descubrís el vino jugando."
+  }
+ ]
+}

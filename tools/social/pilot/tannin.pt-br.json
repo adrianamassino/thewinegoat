@@ -1,0 +1,132 @@
+{
+ "topic": "tannin",
+ "lang": "pt-br",
+ "voice": "pt-BR-ThalitaMultilingualNeural",
+ "id": "tannini",
+ "labels": {
+  "q1": "Boca seca?",
+  "q2": "São os taninos",
+  "skins": "cascas",
+  "seeds": "sementes",
+  "stems": "engaços",
+  "oak": "madeira do barril",
+  "saliva": "saliva",
+  "proteins": "proteínas",
+  "tannins": "taninos",
+  "rough": "áspero, adstringente",
+  "tea": "chá muito forte",
+  "kaki": "caqui verde",
+  "red": "tinto",
+  "white": "branco",
+  "withSkins": "com as cascas",
+  "noSkins": "sem as cascas",
+  "high": "muitos taninos",
+  "low": "poucos taninos",
+  "g1": "Nebbiolo",
+  "g2": "Cabernet Sauvignon",
+  "g3": "Tannat",
+  "g4": "Pinot Noir",
+  "g5": "Gamay",
+  "time": "com o tempo",
+  "soft": "mais macios",
+  "young": "jovem: duro",
+  "steak": "proteínas e gordura",
+  "softer": "o vinho parece mais macio",
+  "b1": "taninos",
+  "b2": "acidez",
+  "b3": "fruta",
+  "balance": "equilíbrio",
+  "comment": "Manda para aquele amigo"
+ },
+ "anchors": {
+  "what:bucce": "cascas",
+  "what:semi": "sementes",
+  "what:raspi": "engaços",
+  "what:legno": "madeira",
+  "how:legano": "ligam",
+  "how:proteine": "proteínas",
+  "how:lubrificare": "lubrificar",
+  "feel:ruvida": "áspera",
+  "feel:tè": "chá",
+  "feel:cachi": "caqui",
+  "redwhite:senza": "sem",
+  "grapes:nebbiolo": "Nebbiolo",
+  "grapes:cabernet": "Cabernet",
+  "grapes:tannat": "Tannat",
+  "grapes:pinot": "Pinot",
+  "grapes:gamay": "Gamay",
+  "age:ammorbidiscono": "amaciam",
+  "age:giovane": "jovem",
+  "food:bistecca": "picanha",
+  "food:grassi": "gordura",
+  "food:morbido": "macio",
+  "pay:tannini": "taninos",
+  "pay:acidità": "acidez",
+  "pay:frutto": "fruta"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Por que o vinho tinto seca a sua boca?"
+  },
+  {
+   "scene": "hook",
+   "text": "A culpa é dos taninos."
+  },
+  {
+   "scene": "what",
+   "text": "Eles vêm das cascas, das sementes e dos engaços da uva, e também da madeira dos barris."
+  },
+  {
+   "scene": "how",
+   "text": "Na boca, eles se ligam às proteínas da saliva, que para de lubrificar."
+  },
+  {
+   "scene": "feel",
+   "text": "Daí a sensação áspera, adstringente: a mesma de um chá muito forte, ou de um caqui verde."
+  },
+  {
+   "scene": "redwhite",
+   "text": "O vinho tinto fermenta com as cascas, e os taninos passam para o vinho."
+  },
+  {
+   "scene": "redwhite",
+   "text": "O branco, quase sempre, é feito sem as cascas: por isso tem pouquíssimos."
+  },
+  {
+   "scene": "grapes",
+   "text": "Há uvas muito tânicas, como Nebbiolo, Cabernet Sauvignon e Tannat.",
+   "say": "Há uvas muito tânicas, como <lang xml:lang=\"it-IT\">Nebbiolo</lang>, <lang xml:lang=\"fr-FR\">Cabernet Sauvignon</lang> e <lang xml:lang=\"fr-FR\">Tannat</lang>."
+  },
+  {
+   "scene": "grapes",
+   "text": "E uvas delicadas, como Pinot Noir e Gamay.",
+   "say": "E uvas delicadas, como <lang xml:lang=\"fr-FR\">Pinot Noir</lang> e <lang xml:lang=\"fr-FR\">Gamay</lang>."
+  },
+  {
+   "scene": "age",
+   "text": "Com o tempo, os taninos amaciam: por isso um grande tinto, jovem, pode parecer duro."
+  },
+  {
+   "scene": "food",
+   "text": "E com uma picanha? As proteínas e a gordura da carne domam os taninos: o vinho parece mais macio."
+  },
+  {
+   "scene": "pay",
+   "text": "O segredo é o equilíbrio: taninos, acidez e fruta."
+  },
+  {
+   "scene": "ask",
+   "text": "Você sabia?"
+  },
+  {
+   "scene": "ask",
+   "text": "Manda para aquele amigo que diz que o tinto seca a boca dele."
+  },
+  {
+   "scene": "end",
+   "text": "No The Wine Goat você treina para a prova do WSET, ou descobre o vinho brincando.",
+   "say": "No The Wine Goat você treina para a prova do <sub alias=\"dâbliu és i ti\">WSET</sub>, ou descobre o vinho brincando."
+  }
+ ]
+}

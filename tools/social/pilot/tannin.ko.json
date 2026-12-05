@@ -1,0 +1,131 @@
+{
+ "topic": "tannin",
+ "lang": "ko",
+ "voice": "ko-KR-SunHiNeural",
+ "rate": "+12%",
+ "id": "tannini",
+ "labels": {
+  "q1": "입이 마른다면?",
+  "q2": "범인은 타닌",
+  "skins": "껍질",
+  "seeds": "씨",
+  "stems": "줄기",
+  "oak": "오크통",
+  "saliva": "침",
+  "proteins": "단백질",
+  "tannins": "타닌",
+  "rough": "까끌하고 떫은 느낌",
+  "tea": "아주 진한 차",
+  "kaki": "덜 익은 감",
+  "red": "레드",
+  "white": "화이트",
+  "withSkins": "껍질과 함께",
+  "noSkins": "껍질 없이",
+  "high": "타닌 많음",
+  "low": "타닌 적음",
+  "g1": "네비올로",
+  "g2": "카베르네 소비뇽",
+  "g3": "타나",
+  "g4": "피노 누아",
+  "g5": "가메",
+  "time": "시간이 지나면",
+  "soft": "더 부드럽게",
+  "young": "어릴 때: 거칠다",
+  "steak": "단백질과 지방",
+  "softer": "와인이 더 부드럽게",
+  "b1": "타닌",
+  "b2": "산도",
+  "b3": "과일",
+  "balance": "균형",
+  "comment": "그 친구에게 보내기"
+ },
+ "anchors": {
+  "what:bucce": "껍질,",
+  "what:semi": "씨,",
+  "what:raspi": "줄기,",
+  "what:legno": "나무에서도",
+  "how:proteine": "단백질과",
+  "how:legano": "결합해서,",
+  "how:lubrificare": "매끄럽게",
+  "feel:ruvida": "까끌까끌하고",
+  "feel:tè": "차나",
+  "feel:cachi": "감처럼요.",
+  "redwhite:senza": "없이",
+  "grapes:nebbiolo": "네비올로,",
+  "grapes:cabernet": "카베르네",
+  "grapes:tannat": "타나처럼요.",
+  "grapes:pinot": "피노",
+  "grapes:gamay": "가메처럼요.",
+  "age:ammorbidiscono": "부드러워져요.",
+  "age:giovane": "어릴",
+  "food:bistecca": "스테이크와",
+  "food:grassi": "지방이",
+  "food:morbido": "부드럽게",
+  "pay:tannini": "타닌,",
+  "pay:acidità": "산도,",
+  "pay:frutto": "과일"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "레드 와인을 마시면 왜 입이 마를까요?"
+  },
+  {
+   "scene": "hook",
+   "text": "범인은 타닌이에요."
+  },
+  {
+   "scene": "what",
+   "text": "포도 껍질, 씨, 줄기, 그리고 오크통의 나무에서도 나와요."
+  },
+  {
+   "scene": "how",
+   "text": "입 안에서 침 속 단백질과 결합해서, 침이 입 안을 더 이상 매끄럽게 해 주지 못해요."
+  },
+  {
+   "scene": "feel",
+   "text": "그래서 까끌까끌하고 떫은 느낌이 나요. 아주 진한 차나 덜 익은 감처럼요."
+  },
+  {
+   "scene": "redwhite",
+   "text": "레드 와인은 껍질과 함께 발효해서 타닌이 와인으로 옮겨 가요."
+  },
+  {
+   "scene": "redwhite",
+   "text": "화이트 와인은 거의 언제나 껍질 없이 만들어서 타닌이 아주 적어요."
+  },
+  {
+   "scene": "grapes",
+   "text": "타닌이 아주 많은 품종도 있어요. 네비올로, 카베르네 소비뇽, 타나처럼요."
+  },
+  {
+   "scene": "grapes",
+   "text": "섬세한 품종도 있죠. 피노 누아, 가메처럼요."
+  },
+  {
+   "scene": "age",
+   "text": "시간이 지나면 타닌은 부드러워져요. 그래서 위대한 레드 와인도 어릴 때는 거칠 수 있어요."
+  },
+  {
+   "scene": "food",
+   "text": "스테이크와 함께라면요? 고기의 단백질과 지방이 타닌을 누그러뜨려서 와인이 더 부드럽게 느껴져요."
+  },
+  {
+   "scene": "pay",
+   "text": "비결은 균형이에요. 타닌, 산도, 그리고 과일 맛."
+  },
+  {
+   "scene": "ask",
+   "text": "알고 계셨나요?"
+  },
+  {
+   "scene": "ask",
+   "text": "레드 와인만 마시면 입이 마른다는 친구에게 보내 주세요."
+  },
+  {
+   "scene": "end",
+   "text": "The Wine Goat에서 WSET 시험을 준비하거나, 게임으로 와인을 알아가세요.",
+   "say": "<sub alias=\"더 와인 고트\">The Wine Goat</sub>에서 <sub alias=\"더블유 에스 이 티\">WSET</sub> 시험을 준비하거나, 게임으로 와인을 알아가세요."
+  }
+ ]
+}

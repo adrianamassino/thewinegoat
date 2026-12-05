@@ -1,0 +1,131 @@
+{
+ "topic": "tannin",
+ "lang": "fr",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "id": "tannini",
+ "labels": {
+  "q1": "Bouche sèche ?",
+  "q2": "Ce sont les tanins",
+  "skins": "peaux",
+  "seeds": "pépins",
+  "stems": "rafles",
+  "oak": "bois des fûts",
+  "saliva": "salive",
+  "proteins": "protéines",
+  "tannins": "tanins",
+  "rough": "rugueux, astringent",
+  "tea": "thé très infusé",
+  "kaki": "kaki pas mûr",
+  "red": "rouge",
+  "white": "blanc",
+  "withSkins": "avec les peaux",
+  "noSkins": "sans les peaux",
+  "high": "beaucoup de tanins",
+  "low": "peu de tanins",
+  "g1": "Nebbiolo",
+  "g2": "Cabernet Sauvignon",
+  "g3": "Tannat",
+  "g4": "Pinot noir",
+  "g5": "Gamay",
+  "time": "avec le temps",
+  "soft": "plus souples",
+  "young": "jeune : dur",
+  "steak": "protéines et graisses",
+  "softer": "le vin paraît plus souple",
+  "b1": "tanins",
+  "b2": "acidité",
+  "b3": "fruit",
+  "balance": "équilibre",
+  "comment": "Envoyez-le à cet ami"
+ },
+ "anchors": {
+  "what:bucce": "peaux",
+  "what:semi": "pépins",
+  "what:raspi": "rafles",
+  "what:legno": "bois",
+  "how:legano": "lient",
+  "how:proteine": "protéines",
+  "how:lubrificare": "lubrifier",
+  "feel:ruvida": "rugueuse",
+  "feel:tè": "thé",
+  "feel:cachi": "kaki",
+  "redwhite:senza": "sans",
+  "grapes:nebbiolo": "Nebbiolo",
+  "grapes:cabernet": "Cabernet",
+  "grapes:tannat": "Tannat",
+  "grapes:pinot": "Pinot",
+  "grapes:gamay": "Gamay",
+  "age:ammorbidiscono": "s’assouplissent",
+  "age:giovane": "jeune",
+  "food:bistecca": "steak",
+  "food:grassi": "graisses",
+  "food:morbido": "souple",
+  "pay:tannini": "tanins",
+  "pay:acidità": "acidité",
+  "pay:frutto": "fruit"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Pourquoi le vin rouge assèche-t-il la bouche ?"
+  },
+  {
+   "scene": "hook",
+   "text": "La faute aux tanins."
+  },
+  {
+   "scene": "what",
+   "text": "Ils viennent des peaux, des pépins et des rafles du raisin, et aussi du bois des fûts."
+  },
+  {
+   "scene": "how",
+   "text": "En bouche, ils se lient aux protéines de la salive, qui cesse de lubrifier."
+  },
+  {
+   "scene": "feel",
+   "text": "D’où cette sensation rugueuse, astringente : la même qu’un thé très infusé, ou qu’un kaki pas mûr."
+  },
+  {
+   "scene": "redwhite",
+   "text": "Le vin rouge fermente avec les peaux, et les tanins passent dans le vin."
+  },
+  {
+   "scene": "redwhite",
+   "text": "Le blanc, presque toujours, se fait sans les peaux : c’est pour ça qu’il en a très peu."
+  },
+  {
+   "scene": "grapes",
+   "text": "Certains cépages sont très tanniques, comme le Nebbiolo, le Cabernet Sauvignon et le Tannat.",
+   "say": "Certains cépages sont très tanniques, comme le <lang xml:lang=\"it-IT\">Nebbiolo</lang>, le Cabernet Sauvignon et le Tannat."
+  },
+  {
+   "scene": "grapes",
+   "text": "D’autres sont délicats, comme le Pinot noir et le Gamay."
+  },
+  {
+   "scene": "age",
+   "text": "Avec le temps, les tanins s’assouplissent : c’est pourquoi un grand rouge, jeune, peut sembler dur."
+  },
+  {
+   "scene": "food",
+   "text": "Et avec un steak ? Les protéines et les graisses de la viande les adoucissent : le vin paraît plus souple."
+  },
+  {
+   "scene": "pay",
+   "text": "Le secret, c’est l’équilibre : tanins, acidité et fruit."
+  },
+  {
+   "scene": "ask",
+   "text": "Le saviez-vous ?"
+  },
+  {
+   "scene": "ask",
+   "text": "Envoyez-le à l’ami qui dit que le rouge lui assèche la bouche."
+  },
+  {
+   "scene": "end",
+   "text": "Sur The Wine Goat, vous vous entraînez pour l’examen WSET, ou vous découvrez le vin en jouant.",
+   "say": "Sur The Wine Goat, vous vous entraînez pour l’examen <sub alias=\"dabeulyou esse i ti\">WSET</sub>, ou vous découvrez le vin en jouant."
+  }
+ ]
+}
