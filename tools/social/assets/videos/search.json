@@ -1,16 +1,14 @@
 {
  "per_query": 6,
  "groups": {
-  "botrytis": ["botrytis grapes", "noble rot grapes", "shriveled grapes vine"],
-  "mist": ["morning mist vineyard", "fog river sunrise", "misty vineyard autumn"],
-  "sweetwine": ["dessert wine pouring", "golden wine glass", "sweet white wine"],
-  "douro": ["douro valley", "porto wine cellar", "port wine glass"],
-  "tea": ["black tea pouring", "tea leaves close up", "strong tea cup"],
-  "butter": ["butter melting", "butter close up", "white wine pouring glass"],
-  "drying": ["drying grapes", "raisins drying", "grapes on wooden rack"],
-  "icewine": ["frozen grapes", "snow vineyard", "ice wine"],
-  "sherry": ["jerez spain", "sherry barrels", "wine barrels cellar"],
-  "cork": ["cork oak forest", "wine cork close up", "opening wine bottle corkscrew"],
-  "burgundy": ["burgundy vineyard", "pinot noir grapes", "red grapes harvest"]
+  "whitewine": ["white wine glass", "chardonnay", "white wine pouring"],
+  "butter2": ["butter", "popcorn", "melted butter"],
+  "barrels": ["wine barrels", "oak barrels cellar", "winery cellar"],
+  "valpo": ["valpolicella", "verona italy", "lake garda vineyard"],
+  "raisins": ["raisins", "dried grapes", "grapes drying sun"],
+  "icewine2": ["frozen grapes vine", "snow vineyard winter", "icicles"],
+  "jerez": ["andalusia", "cadiz", "seville"],
+  "cork2": ["cork", "wine bottle cork", "uncorking wine"],
+  "pinot": ["pinot noir", "burgundy france", "red grapes vineyard autumn"]
  }
 }
