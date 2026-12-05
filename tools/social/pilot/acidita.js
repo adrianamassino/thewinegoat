@@ -34,8 +34,8 @@ function bracket(x1, x2, y, k, col = K.wine) { if (k <= 0) return; c.save(); c.g
 function acidDisc(x, y, k, name, col) { if (k <= 0) return; c.save(); c.translate(x, y); const z = Math.min(k, 1.05); c.scale(z, z); disc(0, 0, 150, { bg: col }); c.strokeStyle = 'rgba(255,255,255,.85)'; c.lineWidth = 10; c.lineJoin = 'round';
   c.beginPath(); for (let i = 0; i < 6; i++) { const an = i / 6 * 6.28 + .52; c.lineTo(Math.cos(an) * 64, Math.sin(an) * 64 - 18); } c.closePath(); c.stroke(); c.beginPath(); c.moveTo(64 * Math.cos(.52), 64 * Math.sin(.52) - 18); c.lineTo(110, 40); c.moveTo(-64 * Math.cos(.52), 64 * Math.sin(.52) - 18); c.lineTo(-110, 40); c.stroke();
   c.restore(); tag(name, x, y + 200, k, true, 42); }
-function chart(x, y, w, h, k, t) {   // acidity falls, sugar rises, as the grapes ripen
-  if (k <= 0) return; c.save(); c.globalAlpha = Math.min(1, k); c.strokeStyle = K.bronze; c.lineWidth = 6; c.beginPath(); c.moveTo(x, y - h); c.lineTo(x, y); c.lineTo(x + w, y); c.stroke();
+function chart(x, y, w, h, k, t, a = 1) {   // acidity falls, sugar rises, as the grapes ripen; a: the axes' opacity
+  if (a <= 0) return; c.save(); c.globalAlpha = Math.min(1, a); c.strokeStyle = K.bronze; c.lineWidth = 6; c.beginPath(); c.moveTo(x, y - h); c.lineTo(x, y); c.lineTo(x + w, y); c.stroke();
   const p = Math.min(1, k), n = 30, m = Math.round(n * p); [['#3aaa5a', (u) => y - h * (.9 - .65 * u)], ['#b3262e', (u) => y - h * (.12 + .7 * u * u)]].forEach(([col, f]) => { c.strokeStyle = col; c.lineWidth = 12; c.lineCap = 'round'; c.beginPath(); for (let i = 0; i <= m; i++) { const u = i / n; i ? c.lineTo(x + u * w, f(u)) : c.moveTo(x, f(0)); } c.stroke(); });
   c.restore(); }
 function milk(x, y, s, k) { if (k <= 0) return; c.save(); c.translate(x, y); const z = s * Math.min(k, 1.05); c.scale(z, z); c.fillStyle = '#fbfbf6'; c.strokeStyle = '#c8ccd4'; c.lineWidth = 8;
@@ -49,11 +49,13 @@ function shHook(t) { bgPaper(t, .1); title2(TX.a1, TX.a2, 360, pop(t, .15, .5), 
 function shPh(t) { bgPaper(t, .1); phBar(540, 980, 960, pop(t, S.ph + .05, .5), t); const sw = 960 / 15, X = (v) => 540 - 480 + v * sw + sw / 2 - 2;
   bracket(X(3), X(4), 880, pop(t, T.tre - .5, .45)); tag(TX.ph, (X(3) + X(4)) / 2, 790, pop(t, T.tre - .4, .45), true, 50); glass((X(3) + X(4)) / 2, 700, .45 * Math.min(1, pop(t, T.tre - .4, .45)), WH[0], WH[1], .7, t);
   lemon(X(2), 1240, .7, pop(t, T.ph - .2, .45)); tag(TX.lemon, X(2), 1340, pop(t, T.ph, .45), false, 34); const wk = pop(t, T.ph + .2, .45); if (wk > 0) { c.save(); c.translate(X(7), 1230); c.scale(Math.min(wk, 1.05), Math.min(wk, 1.05)); drop2(0, 0, 1); c.scale(3, 3); drop2(0, 0, 1); c.restore(); } tag(TX.water, X(7), 1340, wk, false, 34); }
-function shAcids(t) { bgPaper(t, .1); const gk = pop(t, S.acids + .05, .45); if (gk > 0) { c.save(); c.translate(540, 760); c.scale(.6 * Math.min(gk, 1.05), .6 * Math.min(gk, 1.05)); grapes(0, 0, 1, GR.white, Math.sin(t) * .04, 3); c.restore(); }
-  acidDisc(290, 1150, pop(t, T.tar - .4, .45), TX.tart, '#b07ac0'); acidDisc(790, 1150, pop(t, T.mal - .4, .45), TX.mal, '#7aa83a'); }
+function shAcids(t) { bgPaper(t, .1); const gk = pop(t, S.acids + .05, .45); if (gk > 0) { c.save(); c.translate(540, 640); c.scale(1.45 * Math.min(gk, 1.05), 1.45 * Math.min(gk, 1.05)); grapes(0, 0, 1, GR.white, Math.sin(t) * .04, 3); c.restore(); }
+  const ta = pop(t, T.tar - .4, .45), ma = pop(t, T.mal - .4, .45);   // two '?' wait where the two acids will appear
+  if (ta <= 0) qmark(290, 1150, 110, pop(t, S.acids + .35, .45)); if (ma <= 0) qmark(790, 1150, 110, pop(t, S.acids + .5, .45));
+  acidDisc(290, 1150, ta, TX.tart, '#b07ac0'); acidDisc(790, 1150, ma, TX.mal, '#7aa83a'); }
 function shMalic(t) { bgPaper(t, .1); acidDisc(300, 900, pop(t, S.malic + .05, .45), TX.mal, '#7aa83a'); arrowLine(470, 900, 610, 900, seg(t, T.mel - .9, T.mel - .4)); appleG(790, 880, 1.25, pop(t, T.mel - .5, .45)); tag(TX.apple, 790, 1100, pop(t, T.mel - .2, .45), true, 44); }
-function shRipe(t) { bgPaper(t, .1); chart(170, 1180, 740, 560, seg(t, S.ripe + .1, CE.ripe - .2), t); const u = seg(t, S.ripe + .1, CE.ripe - .2);
-  const gk = pop(t, S.ripe + .05, .45); if (gk > 0) { const col = u < .5 ? GR.white : GR.red; c.save(); c.translate(860, 470); c.scale(.42, .42); grapes(0, 0, 1, col, 0, 2); c.restore(); }
+function shRipe(t) { bgPaper(t, .1); const u = seg(t, S.ripe + .1, CE.ripe - .2); chart(170, 1180, 740, 560, Math.max(.02, u), t, pop(t, S.ripe + .02, .4));
+  const gk = pop(t, S.ripe + .05, .45); if (gk > 0) { const col = u < .5 ? GR.white : GR.red; c.save(); c.translate(820, 470); c.scale(.85 * Math.min(gk, 1.05), .85 * Math.min(gk, 1.05)); grapes(0, 0, 1, col, 0, 2); c.restore(); }
   tag(TX.acid, 330, 600, pop(t, T.sce - .4, .45), true, 40); tag(TX.sugar, 780, 1270, pop(t, T.sal - .4, .45), true, 40); }
 function shClimate(t) { bgPaper(t, .1); const lk = pop(t, S.climate + .05, .45), rk = pop(t, S.climate + .3, .45);
   if (lk > 0) { cloud(290, 560, 1.4, t); snowflake(200, 680, 30, Math.min(1, lk), '#9ac4e6'); } if (rk > 0) sun(790, 560, 80, t);

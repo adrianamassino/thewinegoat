@@ -61,7 +61,9 @@ function shEat(t) { bgPaper(t, .1); const ek = pop(t, S.eat + .05, .5); if (ek >
   const bk = seg(t, T.ani - .6, T.ani); if (bk > 0) for (let i = 0; i < 12; i++) { const ph = (t * .45 + rnd(i)) % 1; bubP(760 + (rnd(i + 3) - .5) * 160, lerp(1350, 1000, ph), 12 + rnd(i) * 14, bk * (1 - ph)); }
   tag(TX.co2, 760, 1420, pop(t, T.ani - .3, .45), true, 40); }
 function shHeat(t) { bgPaper(t, .1); const lv = .2 + .6 * io(seg(t, T.cal - .6, T.cal + .8)); thermoM(270, 1000, 1.25, pop(t, S.heat + .05, .45), lv); tag(TX.heat, 270, 1300, pop(t, T.cal - .3, .45), true, 44);
-  const ak = seg(t, T.pro - .7, T.pro + .2); if (ak > 0) { [['cherry', 700, 700], ['rose', 870, 900], ['vanilla', 690, 1100]].forEach(([k, x, y], i) => aromaDisc(k, x, y, pop(t, T.pro - .6 + i * .15, .45), null, { r: 100 })); }
+  const ak = seg(t, T.pro - .7, T.pro + .2), yk = pop(t, S.heat + .1, .45) * (1 - ak);   // the busy yeasts, until the aromas take their place
+  if (yk > 0) { c.save(); c.globalAlpha = Math.min(1, yk); [[720, 760, 70], [880, 960, 56], [700, 1120, 62], [900, 1220, 44]].forEach(([x, y, r], i) => yeast(x + Math.sin(t * 2 + i) * 10, y + Math.cos(t * 1.7 + i) * 10, r * Math.min(1, yk), { rot: Math.sin(t + i) * .3 })); c.restore(); }
+  if (ak > 0) { [['cherry', 700, 700], ['rose', 870, 900], ['vanilla', 690, 1100]].forEach(([k, x, y], i) => aromaDisc(k, x, y, pop(t, T.pro - .6 + i * .15, .45), null, { r: 100 })); }
   tag(TX.aromas, 760, 1330, pop(t, T.pro - .3, .45), true, 44); }
 function shSacch(t) { bgPaper(t, .12); const k = pop(t, S.sacch + .05, .5); if (k > 0) { c.save(); c.translate(540, 820); const z = Math.min(k, 1.05); c.scale(z, z); yeast(0, 0, 170, { rot: Math.sin(t) * .05 }); c.restore(); }
   tag(TX.sc, 540, 520, pop(t, T.sac - .2, .45), true, 46); loaf(300, 1300, 1.1, pop(t, T.pan - .4, .45)); tag(TX.bread, 300, 1430, pop(t, T.pan - .2, .45), false, 40); mug(780, 1280, 1.05, pop(t, T.bir - .4, .45), t); tag(TX.beer, 780, 1430, pop(t, T.bir - .2, .45), false, 40); }
@@ -71,7 +73,9 @@ function shWild(t) { bgPaper(t, .1); const vk = pop(t, S.wild + .05, .45); if (v
   tag(TX.wild, 540, 440, pop(t, T.ind - .3, .45), true, 50); }
 function shSel(t) { bgPaper(t, .1); sachet(330, 950, 1.2, pop(t, S.sel + .05, .45)); target(790, 920, 150, pop(t, T.pre - .6, .45)); tag(TX.sel, 330, 1260, pop(t, T.sel - .3, .45), true, 44); tag(TX.pred, 790, 1180, pop(t, T.pre - .3, .45), false, 40); }
 function shLees(t) { bgPaper(t, .1); vessel(540, 1000, 1.25, pop(t, S.lees + .05, .45), t, seg(t, T.muo - .4, T.fon + .3)); tag(TX.lees, 540, 1430, pop(t, T.fec - .3, .45), true, 50); }
-function shBrioche(t) { bgPaper(t, .12); flute(300, 1180, 1.05, pop(t, S.brioche + .05, .45), t); brioche(760, 1060, 1.3, pop(t, T.bri - .5, .45)); loaf(760, 1320, .8, pop(t, T.pa2 - .4, .45));
+function shBrioche(t) { bgPaper(t, .12); const fk = pop(t, T.cha - .45, .45), vk = pop(t, S.brioche + .02, .4) * (1 - Math.min(1, fk));   // the wine on its lees, then the Champagne flute
+  if (vk > 0) { c.save(); c.globalAlpha = Math.min(1, vk); vessel(290, 1080, .85, 1, t, 1); c.restore(); } flute(300, 1180, 1.05, fk, t);
+  brioche(760, 1060, 1.3, pop(t, T.bri - .5, .45)); loaf(760, 1320, .8, pop(t, T.pa2 - .4, .45));
   tag(TX.brioche, 540, 470, pop(t, T.pa2 - .3, .45), true, 48); }
 function shPay(t) { const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#24101a'); g.addColorStop(1, '#4a1a2a'); c.fillStyle = g; c.fillRect(0, 0, W, H);
   for (let i = 0; i < 9; i++) { const a = i / 9 * 6.28 + t * .2, d = 220 + 60 * rnd(i); yeast(540 + Math.cos(a) * d, 1180 + Math.sin(a) * d * .7, 30 + 10 * rnd(i + 2), { rot: i + t * .3 }); }

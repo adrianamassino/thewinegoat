@@ -45,8 +45,11 @@ function shRule(t) { bgPaper(t, .1); tag(TX.eu, 540, 420, pop(t, S.rule + .1, .4
     c.beginPath(); c.moveTo(130, 560); c.lineTo(950, 560); c.lineTo(950, 1080); c.lineTo(458, 1080); c.lineTo(458, 1290); c.lineTo(130, 1290); c.closePath(); c.stroke(); c.restore(); }
   tag(TX.p85, 540, 1420, pop(t, T.p85 - .2, .5), true, 60); }
 function shWeather(t) { bgPaper(t, .1); const P = [[300, 760, T.sol, TX.sun], [780, 760, T.pio, TX.rain], [300, 1180, T.fre, TX.cold], [780, 1180, T.gra, TX.hail]];
-  P.forEach(([x, y, a, lab], i) => { const k = pop(t, a - .35, .45); if (k <= 0) return; c.save(); c.translate(x, y); const z = Math.min(k, 1.05); c.scale(z, z); disc(0, 0, 150, { bg: '#fffaf0' });
-    if (i === 0) sun(0, 0, 70, t); if (i === 1) cloud(0, -30, 1.6, t); if (i === 2) snowflake(0, 0, 80, 1, '#6aa6d6'); if (i === 3) hailCloud(0, -40, 1.5, t); c.restore(); tag(lab, x, y + 190, k, true, 40); }); }
+  P.forEach(([x, y, a, lab], i) => { const k0 = pop(t, S.weather + .05 + i * .12, .45), k = pop(t, a - .35, .45); if (k0 <= 0) return;   // four empty plates first, then the weather fills them
+    c.save(); c.translate(x, y); const z = Math.min(k0, 1.05); c.scale(z, z); disc(0, 0, 150, { bg: '#fffaf0' });
+    if (k <= 0) txt('?', 0, 18, 150, { serif: true, w: 800, col: 'rgba(122,83,32,.22)' });
+    else { const z2 = Math.min(k, 1.05); c.scale(z2, z2); if (i === 0) sun(0, 0, 70, t); if (i === 1) cloud(0, -30, 1.6, t); if (i === 2) snowflake(0, 0, 80, 1, '#6aa6d6'); if (i === 3) hailCloud(0, -40, 1.5, t); }
+    c.restore(); tag(lab, x, y + 190, k, true, 40); }); }
 function shChange(t) { bgPaper(t, .1); const Y = [['2019', 5, '#7a1428'], ['2020', 3, '#3a5a8a'], ['2021', 4, '#2e7a4a']];
   Y.forEach(([yr, n, cap], i) => { const x = 230 + i * 310, k = pop(t, S.change + .05 + i * .2, .45); yearBottle(x, 1000, 1.1, k, yr, { capsule: cap }); rate(x - 110, 1330, n, pop(t, T.cam - .3 + i * .15, .45)); });
   tag(TX.same, 540, 480, pop(t, T.cam - .3, .45), true, 46); }
