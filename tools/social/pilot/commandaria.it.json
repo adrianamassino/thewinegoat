@@ -14,8 +14,8 @@
   "hesiod": "Esiodo",
   "oak": "almeno 2 anni in rovere",
   "alc": "circa 15% naturale",
-  "end1": "Un dolce",
-  "end2": "con un nome da cavalieri"
+  "end1": "Un dolce dei cavalieri,",
+  "end2": "da più di otto secoli"
  },
  "lines": [
   {
@@ -26,7 +26,7 @@
   {
    "scene": "grapes",
    "text": "Si fa con due uve locali, lo Xynisteri bianco e il Mavro rosso, lasciate appassire al sole.",
-   "say": "Si fa con due uve locali, lo <sub alias=\"Csinistèri\">Xynisteri</sub> bianco e il Màvro rosso, lasciate appassire al sole."
+   "say": "Si fa con due uve locali, lo <sub alias=\"Ksinistèri\">Xynisteri</sub> bianco e il Màvro rosso, lasciate appassire al sole."
   },
   {
    "scene": "villages",
@@ -52,7 +52,7 @@
   },
   {
    "scene": "pay",
-   "text": "Un dolce con un nome da cavalieri."
+   "text": "Un dolce dei cavalieri, da più di otto secoli."
   },
   {
    "scene": "ask",
