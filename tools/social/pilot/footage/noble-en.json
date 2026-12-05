@@ -1,0 +1,30 @@
+{
+ "name": "noble-en",
+ "dur": 66.25,
+ "shots": [
+  {
+   "src": "pixabay",
+   "id": 353910,
+   "fx": 0.5,
+   "fy": 0.5,
+   "in": 0.3,
+   "note": "golden wine poured into a glass, candlelight (vertical)",
+   "at": 40.54,
+   "end": 46.0
+  },
+  {
+   "src": "pixabay",
+   "id": 184481,
+   "fx": 0.5,
+   "fy": 0.5,
+   "in": 3.0,
+   "note": "morning fog over a river and fields, low sun (4K, vertical crop)",
+   "at": 48.42,
+   "end": 53.38
+  }
+ ],
+ "proxies": [
+  42.04,
+  49.92
+ ]
+}
