@@ -1,0 +1,71 @@
+{
+ "topic": "academy",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "academy",
+ "labels": {
+  "a1": "La parte scritta",
+  "a2": "dell’esame WSET",
+  "l3": "Level 3 · risposte scritte",
+  "write": "scrivi come all’esame",
+  "grade": "correzione parte per parte",
+  "points": "centrato · mancante",
+  "model": "risposta modello",
+  "diploma": "Diploma · Level 4",
+  "rule": "ogni risposta almeno al 55%",
+  "updated": "materiale aggiornato",
+  "end1": "Scrivi, correggi, migliora:",
+  "end2": "così si arriva all’esame"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "La parte scritta dell’esame WSET ti preoccupa? Allenati con The Wine Goat.",
+   "say": "La parte scritta dell’esame <sub alias=\"dabliu ess i ti\">WSET</sub> ti preoccupa? Allenati con The Wine Goat."
+  },
+  {
+   "scene": "l3",
+   "text": "Nel Level 3 trovi più di cento domande aperte, su tutti gli argomenti dell’esame.",
+   "say": "Nel <lang xml:lang=\"en-GB\">Level 3</lang> trovi più di cento domande aperte, su tutti gli argomenti dell’esame."
+  },
+  {
+   "scene": "write",
+   "text": "Scrivi la risposta parte per parte, come all’esame."
+  },
+  {
+   "scene": "grade",
+   "text": "Tocca Correggi: l’app la confronta con i punti chiave e ti dà un punteggio per ogni parte."
+  },
+  {
+   "scene": "points",
+   "text": "Ti mostra cosa hai centrato e cosa manca."
+  },
+  {
+   "scene": "model",
+   "text": "E poi la risposta modello, da pieni voti."
+  },
+  {
+   "scene": "diploma",
+   "text": "Ti prepari al Diploma, il Level 4? Ci sono le risposte scritte di ogni unità.",
+   "say": "Ti prepari al Diploma, il <lang xml:lang=\"en-GB\">Level 4</lang>? Ci sono le risposte scritte di ogni unità."
+  },
+  {
+   "scene": "rule",
+   "text": "La regola: porta ogni risposta almeno al 55%.",
+   "say": "La regola: porta ogni risposta almeno al 55 per cento."
+  },
+  {
+   "scene": "updated",
+   "text": "Il materiale è aggiornato e segue gli argomenti dell’esame."
+  },
+  {
+   "scene": "pay",
+   "text": "Scrivi, correggi, migliora: è così che si arriva all’esame."
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
