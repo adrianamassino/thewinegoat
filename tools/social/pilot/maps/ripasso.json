@@ -1,0 +1,54 @@
+{
+ "var": "RIPASSOMAP",
+ "boxes": {
+  "vp": {
+   "lon": [
+    10.55,
+    11.4
+   ],
+   "lat": [
+    45.3,
+    45.75
+   ],
+   "w": 1000,
+   "tol": 0.001,
+   "countries": [
+    "ITA"
+   ],
+   "provinces": {
+    "ITA": [
+     "Verona",
+     "Trento",
+     "Vicenza",
+     "Brescia",
+     "Mantova"
+    ]
+   },
+   "rivers": [
+    "Adige"
+   ],
+   "pts": {
+    "verona": [
+     10.992,
+     45.438
+    ],
+    "negrar": [
+     10.94,
+     45.528
+    ],
+    "fumane": [
+     10.885,
+     45.543
+    ],
+    "sanpietro": [
+     10.888,
+     45.518
+    ],
+    "marano": [
+     10.917,
+     45.556
+    ]
+   }
+  }
+ }
+}

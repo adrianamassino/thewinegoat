@@ -1,0 +1,81 @@
+{
+ "var": "NEGROAMAROMAP",
+ "boxes": {
+  "it": {
+   "lon": [
+    6.5,
+    19.0
+   ],
+   "lat": [
+    36.5,
+    47.2
+   ],
+   "w": 1000,
+   "tol": 0.01,
+   "countries": [
+    "ITA",
+    "FRA",
+    "CHE",
+    "AUT",
+    "SVN",
+    "HRV",
+    "BIH",
+    "MNE",
+    "ALB",
+    "SMR",
+    "TUN",
+    "DZA",
+    "MLT"
+   ],
+   "provinces": {
+    "ITA": [
+     "Lecce",
+     "Brindisi",
+     "Taranto"
+    ]
+   }
+  },
+  "sa": {
+   "lon": [
+    16.9,
+    18.7
+   ],
+   "lat": [
+    39.7,
+    41.0
+   ],
+   "w": 1000,
+   "tol": 0.002,
+   "countries": [
+    "ITA"
+   ],
+   "provinces": {
+    "ITA": [
+     "Lecce",
+     "Brindisi",
+     "Taranto",
+     "Bari",
+     "Matera"
+    ]
+   },
+   "pts": {
+    "lecce": [
+     18.171,
+     40.352
+    ],
+    "brindisi": [
+     17.946,
+     40.632
+    ],
+    "salice": [
+     17.962,
+     40.385
+    ],
+    "taranto": [
+     17.24,
+     40.464
+    ]
+   }
+  }
+ }
+}

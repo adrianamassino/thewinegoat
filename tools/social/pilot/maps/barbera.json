@@ -1,0 +1,61 @@
+{
+ "var": "BARBERAMAP",
+ "boxes": {
+  "pm": {
+   "lon": [
+    7.35,
+    9.25
+   ],
+   "lat": [
+    44.3,
+    45.35
+   ],
+   "w": 1000,
+   "tol": 0.002,
+   "countries": [
+    "ITA",
+    "FRA",
+    "CHE"
+   ],
+   "regions": {
+    "ITA": [
+     "Piemonte",
+     "Liguria",
+     "Lombardia",
+     "Emilia-Romagna",
+     "Valle d'Aosta"
+    ]
+   },
+   "provinces": {
+    "ITA": [
+     "Asti",
+     "Alessandria",
+     "Cuneo",
+     "Turin"
+    ]
+   },
+   "rivers": [
+    "Tanaro",
+    "Po"
+   ],
+   "pts": {
+    "asti": [
+     8.207,
+     44.9
+    ],
+    "alessandria": [
+     8.615,
+     44.913
+    ],
+    "nizza": [
+     8.357,
+     44.774
+    ],
+    "torino": [
+     7.687,
+     45.07
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "id": "ripasso",
+ "lang": "it",
+ "topic": "ripasso",
+ "labels": {
+  "a1": "Ripasso",
+  "a2": "il vino che passa due volte",
+  "name": "ripasso = ripassare",
+  "vp": "Valpolicella",
+  "pom": "bucce di Amarone o Recioto",
+  "ferm": "fermenta di nuovo",
+  "more": "più alcol · più estratto · più struttura",
+  "doc": "DOC 2010",
+  "grapes": "Corvina · Corvinone · Rondinella",
+  "alc": "almeno 12,5% vol · 13% Superiore",
+  "food": "carni · salumi · formaggi",
+  "end1": "Un Valpolicella",
+  "end2": "che passa due volte"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "C’è un vino della Valpolicella che fermenta due volte: il Ripasso.",
+   "t": 0.35,
+   "d": 3.983
+  },
+  {
+   "i": 1,
+   "scene": "name",
+   "text": "Il nome viene da ripassare: il vino viene ripassato sulle vinacce.",
+   "t": 4.753,
+   "d": 3.841
+  },
+  {
+   "i": 2,
+   "scene": "how",
+   "text": "Si prende un Valpolicella già finito e lo si versa sulle bucce rimaste dall’Amarone o dal Recioto.",
+   "t": 9.013,
+   "d": 5.021
+  },
+  {
+   "i": 3,
+   "scene": "ferm",
+   "text": "Quelle bucce stanno ancora fermentando, e il vino riparte.",
+   "t": 14.454,
+   "d": 3.64
+  },
+  {
+   "i": 4,
+   "scene": "more",
+   "text": "Ne esce un vino con più alcol, più estratto e più struttura di un Valpolicella base.",
+   "t": 18.514,
+   "d": 4.598
+  },
+  {
+   "i": 5,
+   "scene": "doc",
+   "text": "È una DOC dal 2010.",
+   "t": 23.531,
+   "d": 1.782
+  },
+  {
+   "i": 6,
+   "scene": "grapes",
+   "text": "Le uve sono quelle della Valpolicella: Corvina e Corvinone, con la Rondinella.",
+   "t": 25.733,
+   "d": 4.813
+  },
+  {
+   "i": 7,
+   "scene": "alc",
+   "text": "Deve avere almeno il 12,5% di alcol, il 13% nel Superiore.",
+   "t": 30.967,
+   "d": 5.508
+  },
+  {
+   "i": 8,
+   "scene": "food",
+   "text": "Sta bene con i piatti invernali, le carni, i salumi e i formaggi di media stagionatura.",
+   "t": 36.895,
+   "d": 5.332
+  },
+  {
+   "i": 9,
+   "scene": "pay",
+   "text": "Un Valpolicella che passa due volte.",
+   "t": 42.647,
+   "d": 2.228
+  },
+  {
+   "i": 10,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 45.575,
+   "d": 0.902
+  },
+  {
+   "i": 11,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 47.377,
+   "d": 5.154
+  }
+ ],
+ "dur": 55.73,
+ "voiceEnd": 52.53
+}

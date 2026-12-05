@@ -1,0 +1,104 @@
+{
+ "id": "chenin",
+ "lang": "it",
+ "topic": "chenin",
+ "labels": {
+  "a1": "Chenin blanc",
+  "a2": "un’uva, tutti gli stili",
+  "styles": "spumante · secco · dolce",
+  "loire": "Valle della Loira",
+  "mont": "Mont Chenin?",
+  "acid": "acidità alta",
+  "vouvray": "Vouvray: dal quasi secco al dolce",
+  "saumur": "Saumur: spumante",
+  "layon": "Coteaux du Layon: muffa nobile",
+  "sa": "Sudafrica: «Steen»",
+  "share": "più della metà nel mondo",
+  "aromas": "mela cotogna · mela gialla · camomilla · miele",
+  "age": "invecchia per molti anni",
+  "end1": "Un’uva,",
+  "end2": "tutti gli stili"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Una sola uva può dare spumanti, bianchi secchi e vini dolci: lo Chenin blanc.",
+   "t": 0.35,
+   "d": 4.912
+  },
+  {
+   "i": 1,
+   "scene": "loire",
+   "text": "Viene dalla Valle della Loira, in Francia, e il nome viene probabilmente dal Mont Chenin.",
+   "t": 5.682,
+   "d": 5.11
+  },
+  {
+   "i": 2,
+   "scene": "acid",
+   "text": "Ha un’acidità alta in ogni stile: per questo è così versatile.",
+   "t": 11.212,
+   "d": 3.716
+  },
+  {
+   "i": 3,
+   "scene": "vouvray",
+   "text": "A Vouvray va dal quasi secco al dolce, e a Saumur diventa spumante.",
+   "t": 15.348,
+   "d": 4.055
+  },
+  {
+   "i": 4,
+   "scene": "layon",
+   "text": "Nei Coteaux du Layon diventa un vino dolce, con la muffa nobile.",
+   "t": 19.824,
+   "d": 3.784
+  },
+  {
+   "i": 5,
+   "scene": "sa",
+   "text": "Ma oggi più della metà dello Chenin del mondo è in Sudafrica, dove lo chiamavano Steen.",
+   "t": 24.028,
+   "d": 4.666
+  },
+  {
+   "i": 6,
+   "scene": "aromas",
+   "text": "Profuma di mela cotogna, mela gialla, camomilla e miele.",
+   "t": 29.113,
+   "d": 3.835
+  },
+  {
+   "i": 7,
+   "scene": "age",
+   "text": "E i migliori, soprattutto i dolci, invecchiano per molti anni.",
+   "t": 33.369,
+   "d": 4.09
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Un’uva, tutti gli stili.",
+   "t": 37.878,
+   "d": 1.966
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 40.544,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 42.346,
+   "d": 5.154
+  }
+ ],
+ "dur": 50.7,
+ "voiceEnd": 47.5
+}

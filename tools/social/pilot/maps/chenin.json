@@ -1,0 +1,86 @@
+{
+ "var": "CHENINMAP",
+ "boxes": {
+  "fr": {
+   "lon": [
+    -5.2,
+    8.6
+   ],
+   "lat": [
+    42.2,
+    51.2
+   ],
+   "w": 1000,
+   "tol": 0.006,
+   "countries": [
+    "FRA",
+    "ESP",
+    "ITA",
+    "CHE",
+    "DEU",
+    "BEL",
+    "LUX",
+    "GBR",
+    "AND",
+    "MCO"
+   ],
+   "rivers": [
+    "Loire"
+   ],
+   "pts": {
+    "vouvray": [
+     0.796,
+     47.411
+    ],
+    "saumur": [
+     -0.077,
+     47.26
+    ],
+    "layon": [
+     -0.55,
+     47.3
+    ],
+    "angers": [
+     -0.554,
+     47.473
+    ],
+    "parigi": [
+     2.352,
+     48.857
+    ]
+   }
+  },
+  "za": {
+   "lon": [
+    15.8,
+    33.2
+   ],
+   "lat": [
+    -35.2,
+    -21.8
+   ],
+   "w": 1000,
+   "tol": 0.008,
+   "countries": [
+    "ZAF",
+    "NAM",
+    "BWA",
+    "ZWE",
+    "MOZ",
+    "SWZ",
+    "LSO"
+   ],
+   "provinces": {
+    "ZAF": [
+     "Western Cape"
+    ]
+   },
+   "pts": {
+    "capetown": [
+     18.424,
+     -33.925
+    ]
+   }
+  }
+ }
+}

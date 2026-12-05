@@ -1,0 +1,111 @@
+{
+ "id": "negroamaro",
+ "lang": "it",
+ "topic": "negroamaro",
+ "labels": {
+  "a1": "Negroamaro",
+  "a2": "nero due volte?",
+  "name": "nero e amaro?",
+  "lat": "latino: nero",
+  "gre": "greco: nero",
+  "color": "colore molto scuro",
+  "where": "Puglia · Salento",
+  "hot": "estate lunga e calda",
+  "taste": "pieno · tannico · prugna",
+  "bitter": "a volte amarognolo",
+  "rosato": "una lunga tradizione rosata",
+  "salice": "Salice Salentino · rosso o rosato",
+  "malv": "+ Malvasia nera",
+  "end1": "Un nero del Salento,",
+  "end2": "ma anche in rosa"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Il suo nome sembra dire nero e amaro. Ma forse vuol dire nero due volte: è il Negroamaro.",
+   "t": 0.35,
+   "d": 5.941
+  },
+  {
+   "i": 1,
+   "scene": "name",
+   "text": "Una parte del nome verrebbe dal latino, l’altra dal greco: e tutte e due vogliono dire nero.",
+   "t": 6.711,
+   "d": 5.252
+  },
+  {
+   "i": 2,
+   "scene": "color",
+   "text": "E infatti dà vini dal colore molto scuro.",
+   "t": 12.383,
+   "d": 2.526
+  },
+  {
+   "i": 3,
+   "scene": "where",
+   "text": "Cresce quasi solo in Puglia, soprattutto nel Salento, il tacco d’Italia.",
+   "t": 15.328,
+   "d": 4.342
+  },
+  {
+   "i": 4,
+   "scene": "hot",
+   "text": "Qui l’estate è lunga e calda.",
+   "t": 20.091,
+   "d": 1.767
+  },
+  {
+   "i": 5,
+   "scene": "taste",
+   "text": "Dà rossi pieni, con tanto tannino, profumi di prugna e a volte una nota amarognola.",
+   "t": 22.277,
+   "d": 5.282
+  },
+  {
+   "i": 6,
+   "scene": "rosato",
+   "text": "Ma vanta anche una lunga tradizione come rosato.",
+   "t": 27.979,
+   "d": 2.828
+  },
+  {
+   "i": 7,
+   "scene": "salice",
+   "text": "La sua denominazione più famosa è il Salice Salentino, rosso oppure rosato.",
+   "t": 31.227,
+   "d": 4.889
+  },
+  {
+   "i": 8,
+   "scene": "malv",
+   "text": "Spesso è affiancato dalla Malvasia nera, più profumata.",
+   "t": 36.536,
+   "d": 3.579
+  },
+  {
+   "i": 9,
+   "scene": "pay",
+   "text": "Un nero del Salento, ma anche in rosa.",
+   "t": 40.535,
+   "d": 2.645
+  },
+  {
+   "i": 10,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 43.88,
+   "d": 0.902
+  },
+  {
+   "i": 11,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 45.682,
+   "d": 5.154
+  }
+ ],
+ "dur": 54.04,
+ "voiceEnd": 50.84
+}

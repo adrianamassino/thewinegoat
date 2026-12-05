@@ -1,0 +1,95 @@
+{
+ "var": "VALTELLINAMAP",
+ "boxes": {
+  "lo": {
+   "lon": [
+    8.4,
+    11.6
+   ],
+   "lat": [
+    44.6,
+    46.7
+   ],
+   "w": 1000,
+   "tol": 0.003,
+   "countries": [
+    "ITA",
+    "CHE",
+    "AUT"
+   ],
+   "regions": {
+    "ITA": [
+     "Lombardia",
+     "Piemonte",
+     "Trentino-Alto Adige",
+     "Veneto",
+     "Emilia-Romagna"
+    ]
+   },
+   "provinces": {
+    "ITA": [
+     "Sondrio"
+    ]
+   },
+   "pts": {
+    "sondrio": [
+     9.87,
+     46.17
+    ],
+    "milano": [
+     9.19,
+     45.464
+    ]
+   }
+  },
+  "vt": {
+   "lon": [
+    9.4,
+    10.35
+   ],
+   "lat": [
+    45.75,
+    46.6
+   ],
+   "w": 1000,
+   "tol": 0.0015,
+   "countries": [
+    "ITA",
+    "CHE",
+    "AUT"
+   ],
+   "provinces": {
+    "ITA": [
+     "Sondrio",
+     "Bergamo",
+     "Brescia",
+     "Lecco",
+     "Como",
+     "Trento",
+     "Bozen"
+    ]
+   },
+   "rivers": [
+    "Adda"
+   ],
+   "pts": {
+    "sondrio": [
+     9.87,
+     46.17
+    ],
+    "tirano": [
+     10.168,
+     46.216
+    ],
+    "ardenno": [
+     9.648,
+     46.165
+    ],
+    "morbegno": [
+     9.57,
+     46.136
+    ]
+   }
+  }
+ }
+}

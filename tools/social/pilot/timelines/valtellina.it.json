@@ -1,0 +1,111 @@
+{
+ "id": "valtellina",
+ "lang": "it",
+ "topic": "valtellina",
+ "labels": {
+  "a1": "Valtellina",
+  "a2": "il Nebbiolo delle Alpi",
+  "chia": "Nebbiolo = Chiavennasca",
+  "where": "Sondrio · Lombardia",
+  "adda": "Adda",
+  "south": "esposti a sud",
+  "terr": "terrazze · 300–800 m",
+  "walls": "≈ 2.500 km di muretti a secco",
+  "docg": "Valtellina Superiore DOCG · 1998",
+  "zones": "Sassella · Grumello · Inferno · Valgella · Maroggia",
+  "sfz": "Sforzato",
+  "gen": "appassimento fino a fine gennaio",
+  "sfzdocg": "DOCG 2003 · almeno 14% vol · 20 mesi",
+  "end1": "Nebbiolo di montagna,",
+  "end2": "con un altro nome"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In Valtellina il Nebbiolo cambia nome: qui si chiama Chiavennasca.",
+   "t": 0.35,
+   "d": 3.958
+  },
+  {
+   "i": 1,
+   "scene": "where",
+   "text": "Siamo in Lombardia, in provincia di Sondrio, lungo il fiume Adda.",
+   "t": 4.728,
+   "d": 4.336
+  },
+  {
+   "i": 2,
+   "scene": "south",
+   "text": "La valle corre da est a ovest: così i vigneti sono tutti esposti a sud.",
+   "t": 9.484,
+   "d": 4.374
+  },
+  {
+   "i": 3,
+   "scene": "terr",
+   "text": "Le viti crescono su terrazze ripide, tra i 300 e gli 800 metri.",
+   "t": 14.278,
+   "d": 4.297
+  },
+  {
+   "i": 4,
+   "scene": "walls",
+   "text": "A reggerle ci sono circa 2.500 chilometri di muretti a secco.",
+   "t": 18.996,
+   "d": 4.093
+  },
+  {
+   "i": 5,
+   "scene": "docg",
+   "text": "Il Valtellina Superiore è DOCG dal 1998, con cinque sottozone.",
+   "t": 23.508,
+   "d": 5.44
+  },
+  {
+   "i": 6,
+   "scene": "zones",
+   "text": "Sassella, Grumello, Valgella, Maroggia e una che si chiama Inferno.",
+   "t": 29.369,
+   "d": 5.112
+  },
+  {
+   "i": 7,
+   "scene": "sfz",
+   "text": "Poi c’è lo Sforzato: uve lasciate appassire fino alla fine di gennaio.",
+   "t": 34.9,
+   "d": 4.186
+  },
+  {
+   "i": 8,
+   "scene": "sfzdocg",
+   "text": "È DOCG dal 2003, con almeno il 14% di alcol e venti mesi di affinamento.",
+   "t": 39.507,
+   "d": 5.897
+  },
+  {
+   "i": 9,
+   "scene": "pay",
+   "text": "Nebbiolo di montagna, con un altro nome.",
+   "t": 45.824,
+   "d": 2.702
+  },
+  {
+   "i": 10,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 49.226,
+   "d": 0.902
+  },
+  {
+   "i": 11,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 51.028,
+   "d": 5.154
+  }
+ ],
+ "dur": 59.38,
+ "voiceEnd": 56.18
+}
