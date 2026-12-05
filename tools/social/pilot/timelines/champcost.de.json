@@ -1,0 +1,289 @@
+{
+ "id": "champagne-costa",
+ "lang": "de",
+ "topic": "champcost",
+ "labels": {
+  "q1": "Warum ist Champagner",
+  "q2": "so teuer?",
+  "years": "Jahre",
+  "prosecco": "Prosecco",
+  "comment": "Schick das diesem Freund",
+  "kgN": "160 kg",
+  "lN": "102 l",
+  "mClassic": "Traditionelle Flaschengärung",
+  "mTransfer": "Transvasierverfahren",
+  "mCharmat": "Tankgärung · Charmat · Martinotti",
+  "mAsti": "Asti-Methode",
+  "mAnc": "Méthode ancestrale",
+  "mGas": "Karbonisierung",
+  "eClassic": "Champagner · Franciacorta · Trento · Cava",
+  "eCharmat": "Prosecco",
+  "eAsti": "Asti · Moscato d’Asti",
+  "eAnc": "Pét-nat",
+  "eGas": "günstige Schaumweine",
+  "cBottle": "in der Flasche",
+  "cLees": "Monate oder Jahre auf der Hefe",
+  "cBread": "Aromen von Brot und Brioche",
+  "cFilter": "dann im Drucktank gefiltert",
+  "cTank": "im Drucktank",
+  "cWeeks": "wenige Wochen",
+  "cFresh": "frisch und fruchtig",
+  "cOne": "eine einzige Gärung",
+  "cSweet": "süß, wenig Alkohol",
+  "cCloudy": "oft trüb",
+  "cCO2": "CO₂ zugesetzt",
+  "cBig": "große Bläschen, schnell weg",
+  "tUnique": "ein einzigartiges Terroir",
+  "tChalk": "Kreide",
+  "tChamp": "Champagne",
+  "tEng": "Südengland",
+  "tSame": "dieselbe Kreide",
+  "howT": "Wie entstehen die Bläschen?",
+  "hYeast": "Hefe",
+  "hSugar": "Zucker",
+  "hAlc": "Alkohol",
+  "hCO2": "Kohlendioxid",
+  "listT": "Die 6 Hauptmethoden",
+  "cBottle2": "2. Gärung in der Flasche",
+  "tMarl": "Mergel",
+  "tLime": "Kalkstein",
+  "tFoss": "Meeresfossilien",
+  "tSea": "Grund uralter Meere",
+  "hStill": "stiller Wein, ohne Bläschen",
+  "hGone": "das Gas entweicht",
+  "hFirst": "1. Gärung: im Tank oder Fass",
+  "hTrap": "Gas eingeschlossen: Bläschen",
+  "cDose": "Dosage: Wein und Zucker"
+ },
+ "anchors": {
+  "mosaico": "Mosaik",
+  "gesso": "Kreide",
+  "marne": "Mergel",
+  "calcare": "Kalkstein",
+  "mari": "Meere",
+  "fossili": "Fossilien",
+  "passa": "verläuft",
+  "manica": "Ärmelkanal",
+  "riaffiora": "zutage",
+  "sud": "Süden",
+  "spremere": "gepresst",
+  "how:lievito": "Hefe",
+  "mangia": "frisst",
+  "how:zucchero": "Zucker",
+  "trasforma": "verwandelt",
+  "alcol": "Alkohol",
+  "how:anidride": "Kohlendioxid",
+  "vasca": "Tank",
+  "gas": "Gas",
+  "fermo": "stiller",
+  "bottle:zucchero": "Zucker",
+  "bottle:lievito": "Hefe",
+  "seconda": "zweite",
+  "chiuso": "eingeschlossen",
+  "ogni": "jeder",
+  "quindici": "fünfzehn",
+  "wait:anni": "Jahre",
+  "cellar:in": "in",
+  "finché": "bis",
+  "toglie": "entfernt",
+  "aggiunge": "zugegeben",
+  "classico": "Flaschengärung",
+  "trasferimento": "Transvasierverfahren",
+  "martinotti": "Tankgärung",
+  "asti": "Asti-Methode",
+  "ancestrale": "ancestrale",
+  "gassificazione": "Karbonisierung",
+  "pane": "Brot",
+  "mesi": "monate-",
+  "filtra": "gefiltert",
+  "autoclave": "Drucktank",
+  "poche": "wenigen",
+  "prosecco": "Proseccos",
+  "fermata": "gestoppt",
+  "dolce": "süß",
+  "imbottiglia": "abgefüllt",
+  "ancestral:lievito": "Hefe",
+  "gas:anidride": "Kohlendioxid",
+  "bibita": "Limonade",
+  "pay:anni": "Jahre"
+ },
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Warum ist Champagner so teuer?",
+   "t": 0.35,
+   "d": 1.96
+  },
+  {
+   "i": 1,
+   "scene": "hook",
+   "text": "Du bezahlst nicht nur den Wein, sondern die Zeit.",
+   "t": 2.51,
+   "d": 2.858
+  },
+  {
+   "i": 2,
+   "scene": "terroir",
+   "text": "Und für ein einzigartiges Terroir: Unter den Reben liegt ein Mosaik aus Böden, vor allem Kreide, Mergel und Kalkstein, entstanden auf dem Grund uralter Meere und reich an Fossilien.",
+   "t": 5.788,
+   "d": 9.984
+  },
+  {
+   "i": 3,
+   "scene": "eng",
+   "text": "Dieselbe Kreide verläuft unter dem Ärmelkanal und tritt im Süden Englands wieder zutage.",
+   "t": 16.192,
+   "d": 4.686
+  },
+  {
+   "i": 4,
+   "scene": "hand",
+   "text": "In der Champagne wird nur von Hand gelesen, Traube für Traube.",
+   "t": 21.298,
+   "d": 3.687
+  },
+  {
+   "i": 5,
+   "scene": "juice",
+   "text": "Und aus 160 Kilo Trauben dürfen höchstens 102 Liter Most gepresst werden.",
+   "t": 25.404,
+   "d": 4.791
+  },
+  {
+   "i": 6,
+   "scene": "how",
+   "text": "Aber wie entstehen die Bläschen? Die Hefe frisst den Zucker und verwandelt ihn in Alkohol und Kohlendioxid.",
+   "t": 30.615,
+   "d": 6.455
+  },
+  {
+   "i": 7,
+   "scene": "how",
+   "text": "Bei der ersten Gärung, im Tank oder im Fass, entweicht das Gas: Es entsteht ein stiller Wein, ohne Bläschen.",
+   "t": 37.271,
+   "d": 6.732
+  },
+  {
+   "i": 8,
+   "scene": "bottle",
+   "text": "Dann kommen Zucker und Hefe dazu, und die zweite Gärung findet in jeder einzelnen Flasche statt: Das Gas bleibt eingeschlossen und wird zu Bläschen.",
+   "t": 44.423,
+   "d": 8.144
+  },
+  {
+   "i": 9,
+   "scene": "wait",
+   "text": "Im Keller ruht der Wein mindestens fünfzehn Monate.",
+   "t": 52.987,
+   "d": 3.007
+  },
+  {
+   "i": 10,
+   "scene": "wait",
+   "text": "Ein Jahrgangschampagner, aus den Trauben eines einzigen Jahres, mindestens drei Jahre.",
+   "t": 56.194,
+   "d": 5.101
+  },
+  {
+   "i": 11,
+   "scene": "cellar",
+   "text": "Millionen Flaschen warten in kilometerlangen Stollen, die in die Kreide gegraben sind.",
+   "t": 61.715,
+   "d": 4.731
+  },
+  {
+   "i": 12,
+   "scene": "riddle",
+   "text": "Jede Flasche wird gedreht und geneigt, bis sich das Hefedepot im Flaschenhals sammelt.",
+   "t": 66.866,
+   "d": 4.916
+  },
+  {
+   "i": 13,
+   "scene": "disg",
+   "text": "Dann wird der Hals eingefroren, das Depot entfernt und die Dosage zugegeben: ein Schuss Wein mit Zucker.",
+   "t": 72.202,
+   "d": 5.944
+  },
+  {
+   "i": 14,
+   "scene": "list",
+   "text": "Aber das ist nur ein Weg zu Bläschen. Es gibt sechs Hauptmethoden: Flaschengärung, Transvasierverfahren, Tankgärung, Asti-Methode, Méthode ancestrale und Karbonisierung.",
+   "t": 78.565,
+   "d": 11.121
+  },
+  {
+   "i": 15,
+   "scene": "classic",
+   "text": "Eins: die traditionelle Flaschengärung, wie eben gesehen. Die Hefe bleibt monate- oder jahrelang im Wein, zersetzt sich und schenkt ihm Aromen von Brot und Brioche. So entstehen Champagner, Franciacorta, Trento und Cava.",
+   "t": 90.107,
+   "d": 14.626
+  },
+  {
+   "i": 16,
+   "scene": "transfer",
+   "text": "Zwei: das Transvasierverfahren. Die zweite Gärung findet in der Flasche statt, dann wird der Wein in einen Drucktank umgefüllt und auf einmal gefiltert.",
+   "t": 105.153,
+   "d": 8.677
+  },
+  {
+   "i": 17,
+   "scene": "charmat",
+   "text": "Drei: die Tankgärung, auch Charmat- oder Martinotti-Methode. Die zweite Gärung erfolgt im Drucktank, in wenigen Wochen: Der Wein bleibt frisch und fruchtig, wie die meisten Proseccos.",
+   "t": 114.25,
+   "d": 10.846
+  },
+  {
+   "i": 18,
+   "scene": "asti",
+   "text": "Vier: die Asti-Methode. Eine einzige Gärung im Drucktank, früh durch Kälte gestoppt: Es bleibt Zucker übrig, deshalb ist der Wein süß und alkoholarm.",
+   "t": 125.516,
+   "d": 9.85
+  },
+  {
+   "i": 19,
+   "scene": "ancestral",
+   "text": "Fünf: die Méthode ancestrale. Der Wein wird abgefüllt, bevor die Gärung endet: Er bleibt oft trüb, weil die Hefe in der Flasche bleibt.",
+   "t": 135.785,
+   "d": 9.079
+  },
+  {
+   "i": 20,
+   "scene": "gas",
+   "text": "Sechs: die Karbonisierung. Keine zweite Gärung: Man setzt Kohlendioxid zu, wie bei einer Limonade. Das ist billig, aber die Bläschen sind groß und verschwinden schnell.",
+   "t": 145.284,
+   "d": 11.005
+  },
+  {
+   "i": 21,
+   "scene": "pay",
+   "text": "Das bezahlst du in einem Glas Champagner: ein einzigartiges Terroir und Jahre des Wartens.",
+   "t": 156.709,
+   "d": 5.463
+  },
+  {
+   "i": 22,
+   "scene": "ask",
+   "text": "Hast du das gewusst?",
+   "t": 162.872,
+   "d": 1.333
+  },
+  {
+   "i": 23,
+   "scene": "ask",
+   "text": "Schick das dem Freund, der sagt, Champagner sei nur Marketing.",
+   "t": 164.405,
+   "d": 4.008
+  },
+  {
+   "i": 24,
+   "scene": "end",
+   "text": "Bei The Wine Goat trainierst du für die WSET-Prüfung oder entdeckst Wein ganz spielerisch.",
+   "t": 169.313,
+   "d": 5.114
+  }
+ ],
+ "dur": 177.63,
+ "voiceEnd": 174.43
+}

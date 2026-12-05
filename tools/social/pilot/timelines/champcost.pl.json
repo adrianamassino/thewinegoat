@@ -139,151 +139,151 @@
   {
    "i": 4,
    "scene": "hand",
-   "text": "W Szampanii winobranie odbywa się wyłącznie ręcznie, grono po gronie.",
+   "text": "W Szampanii winogrona zbiera się wyłącznie ręcznie, grono po gronie.",
    "t": 21.072,
-   "d": 3.452
+   "d": 3.716
   },
   {
    "i": 5,
    "scene": "juice",
    "text": "A ze 160 kilogramów winogron można wycisnąć najwyżej 102 litry moszczu.",
-   "t": 24.944,
+   "t": 25.208,
    "d": 5.149
   },
   {
    "i": 6,
    "scene": "how",
    "text": "Ale skąd biorą się bąbelki? Drożdże zjadają cukier i zamieniają go w alkohol i dwutlenek węgla.",
-   "t": 30.512,
+   "t": 30.777,
    "d": 6.628
   },
   {
    "i": 7,
    "scene": "how",
    "text": "Podczas pierwszej fermentacji, w kadzi albo w beczce, gaz ucieka: powstaje wino spokojne, bez bąbelków.",
-   "t": 37.341,
+   "t": 37.605,
    "d": 6.432
   },
   {
    "i": 8,
    "scene": "bottle",
    "text": "Potem dodaje się cukier i drożdże, a druga fermentacja zachodzi w każdej butelce: gaz zostaje zamknięty i zamienia się w bąbelki.",
-   "t": 44.193,
+   "t": 44.457,
    "d": 7.797
   },
   {
    "i": 9,
    "scene": "wait",
    "text": "W piwnicy wino leżakuje co najmniej piętnaście miesięcy.",
-   "t": 52.41,
+   "t": 52.674,
    "d": 3.433
   },
   {
    "i": 10,
    "scene": "wait",
    "text": "Rocznikowe, z winogron jednego rocznika, co najmniej trzy lata.",
-   "t": 56.043,
+   "t": 56.307,
    "d": 3.891
   },
   {
    "i": 11,
    "scene": "cellar",
    "text": "Miliony butelek czekają w kilometrach korytarzy wykutych w kredzie.",
-   "t": 60.354,
+   "t": 60.618,
    "d": 3.693
   },
   {
    "i": 12,
    "scene": "riddle",
    "text": "Każdą butelkę obraca się i przechyla, aż osad z drożdży zsunie się do szyjki.",
-   "t": 64.467,
+   "t": 64.731,
    "d": 4.38
   },
   {
    "i": 13,
    "scene": "disg",
    "text": "Potem zamraża się szyjkę, usuwa osad i dodaje dosage: odrobinę wina z cukrem.",
-   "t": 69.266,
+   "t": 69.531,
    "d": 4.921
   },
   {
    "i": 14,
    "scene": "list",
    "text": "Ale to tylko jeden ze sposobów na bąbelki. Głównych metod jest sześć: tradycyjna, transferowa, Charmata, Asti, ancestralna i gazowanie.",
-   "t": 74.607,
+   "t": 74.871,
    "d": 9.623
   },
   {
    "i": 15,
    "scene": "classic",
    "text": "Jeden: metoda tradycyjna, ta, którą przed chwilą pokazaliśmy. Drożdże zostają w winie przez miesiące albo lata, rozkładają się i nadają mu aromaty chleba i brioszki. Tak powstają szampan, Franciacorta, Trento i Cava.",
-   "t": 84.65,
+   "t": 84.915,
    "d": 14.817
   },
   {
    "i": 16,
    "scene": "transfer",
    "text": "Dwa: metoda transferowa. Druga fermentacja zachodzi w butelce, potem wino przelewa się do zbiornika pod ciśnieniem i filtruje wszystko naraz.",
-   "t": 99.888,
+   "t": 100.152,
    "d": 9.262
   },
   {
    "i": 17,
    "scene": "charmat",
    "text": "Trzy: metoda Charmata, czyli Martinottiego. Druga fermentacja zachodzi w zbiorniku ciśnieniowym w kilka tygodni: wino pozostaje świeże i owocowe, jak większość prosecco.",
-   "t": 109.57,
+   "t": 109.834,
    "d": 10.922
   },
   {
    "i": 18,
    "scene": "asti",
    "text": "Cztery: metoda Asti. Jedna fermentacja w zbiorniku, wcześnie zatrzymana chłodem: zostaje cukier, więc wino jest słodkie i ma mało alkoholu.",
-   "t": 120.912,
+   "t": 121.176,
    "d": 9.44
   },
   {
    "i": 19,
    "scene": "ancestral",
    "text": "Pięć: metoda ancestralna. Wino butelkuje się przed końcem fermentacji: często pozostaje mętne, bo drożdże zostają w środku.",
-   "t": 130.772,
+   "t": 131.036,
    "d": 8.39
   },
   {
    "i": 20,
    "scene": "gas",
    "text": "Sześć: gazowanie. Bez drugiej fermentacji: dodaje się dwutlenek węgla, jak do napoju gazowanego. To tanie, ale bąbelki są duże i szybko znikają.",
-   "t": 139.582,
+   "t": 139.846,
    "d": 10.726
   },
   {
    "i": 21,
    "scene": "pay",
    "text": "Oto za co płacisz w kieliszku szampana: wyjątkowy teren i lata czekania.",
-   "t": 150.728,
+   "t": 150.993,
    "d": 4.652
   },
   {
    "i": 22,
    "scene": "ask",
    "text": "Wiedzieliście?",
-   "t": 156.08,
+   "t": 156.345,
    "d": 0.974
   },
   {
    "i": 23,
    "scene": "ask",
    "text": "Wyślij to znajomemu, który mówi, że szampan to tylko marketing.",
-   "t": 157.255,
+   "t": 157.519,
    "d": 3.823
   },
   {
    "i": 24,
    "scene": "end",
    "text": "W The Wine Goat przygotujesz się do egzaminu WSET albo poznasz wino przez zabawę.",
-   "t": 161.978,
+   "t": 162.242,
    "d": 5.443
   }
  ],
- "dur": 170.62,
- "voiceEnd": 167.42
+ "dur": 170.89,
+ "voiceEnd": 167.69
 }
