@@ -1,0 +1,41 @@
+{
+ "name": "gewurz-it",
+ "dur": 57.09,
+ "shots": [
+  {
+   "src": "pixabay",
+   "id": 43875,
+   "fx": 0.5,
+   "fy": 0.5,
+   "in": 1.0,
+   "note": "a pink rose opening, on black (4K)",
+   "at": 0,
+   "end": 6.05
+  },
+  {
+   "src": "pixabay",
+   "id": 380391,
+   "fx": 0.5,
+   "fy": 0.5,
+   "in": 0.5,
+   "note": "Colmar, Alsace: half-timbered houses on the canal (vertical 4K)",
+   "at": 27.37,
+   "end": 31.92
+  },
+  {
+   "src": "pixabay",
+   "id": 76487,
+   "fx": 0.55,
+   "fy": 0.5,
+   "in": 3.0,
+   "note": "pink roses in a garden (4K)",
+   "at": 39.65,
+   "end": 44.57
+  }
+ ],
+ "proxies": [
+  1.5,
+  28.87,
+  41.15
+ ]
+}
