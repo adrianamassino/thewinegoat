@@ -1,0 +1,134 @@
+{
+ "id": "gallonero",
+ "lang": "it",
+ "topic": "gallonero",
+ "labels": {
+  "a1": "Perché un",
+  "a2": "gallo nero?",
+  "legend": "leggenda medievale",
+  "fi": "Firenze",
+  "si": "Siena",
+  "border": "il confine?",
+  "race": "una gara",
+  "dawn": "al canto del gallo",
+  "white": "gallo bianco",
+  "fed": "ben nutrito",
+  "black": "gallo nero",
+  "hungry": "a digiuno",
+  "early": "prima dell’alba",
+  "won": "il Chianti a Firenze",
+  "y1716": "1716",
+  "law": "confini per legge",
+  "s80": "80% Sangiovese",
+  "cc": "Chianti Classico",
+  "ch": "Chianti",
+  "diff": "due denominazioni diverse",
+  "end1": "Un gallo nero",
+  "end2": "che vale una regione intera",
+  "comment": "Mandalo a quell’amico",
+  "first": "tra le prime al mondo"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Perché sul Chianti Classico c’è un gallo nero?",
+   "t": 0.35,
+   "d": 2.409
+  },
+  {
+   "i": 1,
+   "scene": "hook",
+   "text": "Tutto nasce da una leggenda medievale.",
+   "t": 2.959,
+   "d": 2.174
+  },
+  {
+   "i": 2,
+   "scene": "rivals",
+   "text": "Firenze e Siena si contendevano il Chianti, e decisero di fissare il confine con una gara.",
+   "t": 5.553,
+   "d": 5.098
+  },
+  {
+   "i": 3,
+   "scene": "rule",
+   "text": "Due cavalieri sarebbero partiti al canto del gallo: dove si fossero incontrati, lì il confine.",
+   "t": 11.071,
+   "d": 5.535
+  },
+  {
+   "i": 4,
+   "scene": "siena",
+   "text": "Siena scelse un gallo bianco, ben nutrito.",
+   "t": 17.027,
+   "d": 2.82
+  },
+  {
+   "i": 5,
+   "scene": "florence",
+   "text": "Firenze un gallo nero, tenuto a digiuno: per la fame cantò prima dell’alba.",
+   "t": 20.267,
+   "d": 4.728
+  },
+  {
+   "i": 6,
+   "scene": "result",
+   "text": "Il cavaliere fiorentino partì molto prima, e quasi tutto il Chianti andò a Firenze.",
+   "t": 25.415,
+   "d": 4.598
+  },
+  {
+   "i": 7,
+   "scene": "medici",
+   "text": "Nel 1716 Cosimo III de’ Medici ne fissò i confini per legge: una delle prime zone del vino delimitate al mondo.",
+   "t": 30.433,
+   "d": 7.157
+  },
+  {
+   "i": 8,
+   "scene": "rules",
+   "text": "Oggi il Chianti Classico deve essere almeno all’ottanta per cento Sangiovese.",
+   "t": 38.01,
+   "d": 3.915
+  },
+  {
+   "i": 9,
+   "scene": "two",
+   "text": "E attenzione: Chianti e Chianti Classico sono due denominazioni diverse.",
+   "t": 42.345,
+   "d": 4.459
+  },
+  {
+   "i": 10,
+   "scene": "pay",
+   "text": "Un gallo nero che vale una regione intera.",
+   "t": 47.225,
+   "d": 2.331
+  },
+  {
+   "i": 11,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 50.256,
+   "d": 0.902
+  },
+  {
+   "i": 12,
+   "scene": "ask",
+   "text": "Mandalo all’amico che ama la Toscana.",
+   "t": 51.357,
+   "d": 2.209
+  },
+  {
+   "i": 13,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 54.466,
+   "d": 5.154
+  }
+ ],
+ "dur": 62.82,
+ "voiceEnd": 59.62
+}

@@ -1,0 +1,30 @@
+{
+ "name": "gallonero-it",
+ "dur": 62.82,
+ "shots": [
+  {
+   "src": "pixabay",
+   "id": 325045,
+   "fx": 0.5,
+   "fy": 0.5,
+   "in": 2.0,
+   "note": "Siena from a drone: its tower and roofs (4K)",
+   "at": 16.98,
+   "end": 20.52
+  },
+  {
+   "src": "pixabay",
+   "id": 223276,
+   "fx": 0.5,
+   "fy": 0.5,
+   "in": 2.0,
+   "note": "Tuscan hills: a winding road among olive groves (4K)",
+   "at": 47.18,
+   "end": 50.56
+  }
+ ],
+ "proxies": [
+  18.48,
+  48.68
+ ]
+}

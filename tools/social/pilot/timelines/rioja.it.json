@@ -1,0 +1,135 @@
+{
+ "id": "rioja",
+ "lang": "it",
+ "topic": "rioja",
+ "labels": {
+  "a1": "Crianza, Reserva",
+  "a2": "Gran Reserva?",
+  "label": "il tempo in etichetta",
+  "rioja": "Rioja",
+  "spain": "Spagna",
+  "ebro": "Ebro",
+  "temp": "Tempranillo",
+  "early": "temprano = presto",
+  "crianza": "Crianza",
+  "reserva": "Reserva",
+  "gran": "Gran Reserva",
+  "y2": "2 anni",
+  "y3": "3 anni",
+  "y5": "5 anni",
+  "barrel": "botte",
+  "bottle": "bottiglia",
+  "min": "almeno",
+  "seal": "il bollino",
+  "oak": "quercia americana",
+  "vanilla": "vaniglia",
+  "coconut": "cocco",
+  "ready": "pronto da bere",
+  "end1": "In Rioja il tempo",
+  "end2": "è scritto in etichetta",
+  "comment": "Mandalo a quell’amico"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Crianza, Reserva, Gran Reserva: che cosa vogliono dire?",
+   "t": 0.35,
+   "d": 4.095
+  },
+  {
+   "i": 1,
+   "scene": "hook",
+   "text": "In Rioja l’etichetta ti dice quanto ha aspettato il vino.",
+   "t": 4.645,
+   "d": 3.019
+  },
+  {
+   "i": 2,
+   "scene": "who",
+   "text": "Siamo nel nord della Spagna, lungo il fiume Ebro, e l’uva principale è il Tempranillo.",
+   "t": 8.084,
+   "d": 5.241
+  },
+  {
+   "i": 3,
+   "scene": "name",
+   "text": "Il nome viene da «temprano», presto: è un’uva che matura in anticipo.",
+   "t": 13.745,
+   "d": 4.405
+  },
+  {
+   "i": 4,
+   "scene": "crianza",
+   "text": "Crianza: almeno due anni di invecchiamento, di cui uno in botte.",
+   "t": 18.57,
+   "d": 4.33
+  },
+  {
+   "i": 5,
+   "scene": "reserva",
+   "text": "Reserva: almeno tre anni, di cui uno in botte.",
+   "t": 23.32,
+   "d": 3.645
+  },
+  {
+   "i": 6,
+   "scene": "gran",
+   "text": "Gran Reserva: almeno cinque anni, di cui due in botte e due in bottiglia.",
+   "t": 27.385,
+   "d": 4.964
+  },
+  {
+   "i": 7,
+   "scene": "seal",
+   "text": "Sul retro della bottiglia, un bollino lo conferma: rosso, granata o blu.",
+   "t": 32.769,
+   "d": 4.954
+  },
+  {
+   "i": 8,
+   "scene": "oak",
+   "text": "Per tradizione si usa la quercia americana, che dà note di vaniglia e cocco.",
+   "t": 38.143,
+   "d": 4.184
+  },
+  {
+   "i": 9,
+   "scene": "ready",
+   "text": "E il vino esce dalla cantina solo quando è pronto da bere.",
+   "t": 42.747,
+   "d": 3.03
+  },
+  {
+   "i": 10,
+   "scene": "pay",
+   "text": "In Rioja il tempo è scritto in etichetta.",
+   "t": 46.197,
+   "d": 2.507
+  },
+  {
+   "i": 11,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 49.404,
+   "d": 0.902
+  },
+  {
+   "i": 12,
+   "scene": "ask",
+   "text": "Mandalo all’amico che ama i rossi spagnoli.",
+   "t": 50.506,
+   "d": 2.43
+  },
+  {
+   "i": 13,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 53.836,
+   "d": 5.154
+  }
+ ],
+ "dur": 62.19,
+ "voiceEnd": 58.99
+}

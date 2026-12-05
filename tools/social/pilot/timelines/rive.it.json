@@ -1,0 +1,145 @@
+{
+ "id": "rive",
+ "lang": "it",
+ "topic": "rive",
+ "labels": {
+  "a1": "Riva sinistra",
+  "a2": "o riva destra?",
+  "bordeaux": "Bordeaux",
+  "gironde": "Gironda",
+  "garonne": "Garonna",
+  "dordogne": "Dordogna",
+  "left": "riva sinistra",
+  "right": "riva destra",
+  "medoc": "Médoc",
+  "gravel": "ghiaia",
+  "cs": "Cabernet Sauvignon",
+  "drain": "drena l’acqua",
+  "heat": "trattiene il calore",
+  "se": "Saint-Émilion",
+  "pom": "Pomerol",
+  "clay": "argilla e calcare",
+  "merlot": "Merlot",
+  "struct": "strutturato, tannico",
+  "soft": "morbido, rotondo",
+  "blend": "assemblaggio",
+  "y1855": "1855",
+  "g1": "1° grand cru",
+  "mouton": "Mouton Rothschild",
+  "y1973": "1973",
+  "noclass": "nessuna classificazione",
+  "end1": "Due rive, due uve",
+  "end2": "un solo grande nome",
+  "comment": "Mandalo a quell’amico"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "A Bordeaux un fiume divide i vini in due famiglie.",
+   "t": 0.35,
+   "d": 2.684
+  },
+  {
+   "i": 1,
+   "scene": "hook",
+   "text": "Riva sinistra e riva destra.",
+   "t": 3.234,
+   "d": 1.852
+  },
+  {
+   "i": 2,
+   "scene": "river",
+   "text": "La Gironda nasce dall’incontro di due fiumi: la Garonna e la Dordogna.",
+   "t": 5.506,
+   "d": 4.26
+  },
+  {
+   "i": 3,
+   "scene": "left",
+   "text": "A sinistra, nel Médoc, il terreno è di ghiaia: qui regna il Cabernet Sauvignon.",
+   "t": 10.186,
+   "d": 5.286
+  },
+  {
+   "i": 4,
+   "scene": "gravel",
+   "text": "La ghiaia drena l’acqua e trattiene il calore, e aiuta quest’uva tardiva a maturare.",
+   "t": 15.892,
+   "d": 4.648
+  },
+  {
+   "i": 5,
+   "scene": "right",
+   "text": "A destra, a Saint-Émilion e Pomerol, argilla e calcare: qui regna il Merlot.",
+   "t": 20.959,
+   "d": 5.228
+  },
+  {
+   "i": 6,
+   "scene": "style",
+   "text": "Il Cabernet dà vini più strutturati e tannici; il Merlot, più morbidi e rotondi.",
+   "t": 26.607,
+   "d": 5.193
+  },
+  {
+   "i": 7,
+   "scene": "blend",
+   "text": "Ma quasi sempre sono assemblaggi: ogni château dosa le sue uve.",
+   "t": 32.22,
+   "d": 3.773
+  },
+  {
+   "i": 8,
+   "scene": "y1855",
+   "text": "La riva sinistra ha una classificazione del 1855, quasi immutata da allora.",
+   "t": 36.413,
+   "d": 5.643
+  },
+  {
+   "i": 9,
+   "scene": "mouton",
+   "text": "Un solo château è salito di grado: Mouton Rothschild, nel 1973.",
+   "t": 42.475,
+   "d": 5.144
+  },
+  {
+   "i": 10,
+   "scene": "pomerol",
+   "text": "Pomerol, invece, non ha nessuna classificazione ufficiale.",
+   "t": 48.039,
+   "d": 3.884
+  },
+  {
+   "i": 11,
+   "scene": "pay",
+   "text": "Due rive, due uve, un solo grande nome: Bordeaux.",
+   "t": 52.343,
+   "d": 3.873
+  },
+  {
+   "i": 12,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 56.916,
+   "d": 0.902
+  },
+  {
+   "i": 13,
+   "scene": "ask",
+   "text": "Mandalo all’amico che ama i grandi rossi francesi.",
+   "t": 58.018,
+   "d": 2.768
+  },
+  {
+   "i": 14,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 61.685,
+   "d": 5.154
+  }
+ ],
+ "dur": 70.04,
+ "voiceEnd": 66.84
+}

@@ -1,0 +1,30 @@
+{
+ "name": "parigi-it",
+ "dur": 57.17,
+ "shots": [
+  {
+   "src": "pixabay",
+   "id": 215421,
+   "fx": 0.5,
+   "fy": 0.5,
+   "in": 2.0,
+   "note": "the Eiffel Tower over the Seine (4K)",
+   "at": 0,
+   "end": 7.09
+  },
+  {
+   "src": "pixabay",
+   "id": 213812,
+   "fx": 0.5,
+   "fy": 0.5,
+   "in": 1.0,
+   "note": "a boat on the Seine, the Eiffel Tower behind (vertical 4K)",
+   "at": 39.97,
+   "end": 44.24
+  }
+ ],
+ "proxies": [
+  1.5,
+  41.47
+ ]
+}

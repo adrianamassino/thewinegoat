@@ -1,0 +1,132 @@
+{
+ "id": "parigi",
+ "lang": "it",
+ "topic": "parigi",
+ "labels": {
+  "a1": "Parigi, 1976",
+  "a2": "la sfida del secolo",
+  "judgment": "il Giudizio di Parigi",
+  "fr": "Francia",
+  "us": "California",
+  "blind": "alla cieca",
+  "judges": "giudici francesi",
+  "q": "?",
+  "white": "bianchi",
+  "red": "rossi",
+  "ch": "Chardonnay",
+  "cs": "Cabernet Sauvignon",
+  "napa": "Napa Valley",
+  "winner": "vince la California",
+  "press": "1 giornalista",
+  "world": "il giro del mondo",
+  "beyond": "grandi vini, anche fuori dalla Francia",
+  "y2006": "30 anni dopo",
+  "again": "di nuovo la California",
+  "end1": "Una degustazione alla cieca",
+  "end2": "che ha cambiato la storia del vino",
+  "comment": "Mandalo a quell’amico"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Nel 1976 la Francia perse una sfida che era sicura di vincere.",
+   "t": 0.35,
+   "d": 4.362
+  },
+  {
+   "i": 1,
+   "scene": "hook",
+   "text": "È il Giudizio di Parigi.",
+   "t": 4.912,
+   "d": 1.509
+  },
+  {
+   "i": 2,
+   "scene": "setup",
+   "text": "Un mercante di vino inglese organizzò a Parigi una degustazione alla cieca: vini francesi contro vini californiani.",
+   "t": 6.841,
+   "d": 6.335
+  },
+  {
+   "i": 3,
+   "scene": "judges",
+   "text": "I giudici erano grandi nomi del vino francese.",
+   "t": 13.596,
+   "d": 2.653
+  },
+  {
+   "i": 4,
+   "scene": "blind",
+   "text": "Nessuno sapeva che cosa stava assaggiando.",
+   "t": 16.669,
+   "d": 2.363
+  },
+  {
+   "i": 5,
+   "scene": "white",
+   "text": "Tra i bianchi vinse uno Chardonnay della California.",
+   "t": 19.453,
+   "d": 2.764
+  },
+  {
+   "i": 6,
+   "scene": "red",
+   "text": "E tra i rossi, un Cabernet Sauvignon della Napa Valley.",
+   "t": 22.637,
+   "d": 3.271
+  },
+  {
+   "i": 7,
+   "scene": "press",
+   "text": "C’era un solo giornalista, e la notizia fece il giro del mondo.",
+   "t": 26.328,
+   "d": 3.665
+  },
+  {
+   "i": 8,
+   "scene": "effect",
+   "text": "Da quel giorno il mondo capì che i grandi vini potevano nascere anche fuori dalla Francia.",
+   "t": 30.413,
+   "d": 4.346
+  },
+  {
+   "i": 9,
+   "scene": "rematch",
+   "text": "Trent’anni dopo la sfida si ripeté: tra i rossi vinsero di nuovo i californiani.",
+   "t": 35.179,
+   "d": 4.424
+  },
+  {
+   "i": 10,
+   "scene": "pay",
+   "text": "Una degustazione alla cieca che ha cambiato la storia del vino.",
+   "t": 40.023,
+   "d": 3.221
+  },
+  {
+   "i": 11,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 43.944,
+   "d": 0.902
+  },
+  {
+   "i": 12,
+   "scene": "ask",
+   "text": "Mandalo all’amico che ama le degustazioni alla cieca.",
+   "t": 45.046,
+   "d": 2.867
+  },
+  {
+   "i": 13,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 48.813,
+   "d": 5.154
+  }
+ ],
+ "dur": 57.17,
+ "voiceEnd": 53.97
+}
