@@ -1,0 +1,135 @@
+{
+ "topic": "port",
+ "lang": "en",
+ "voice": "bf_emma",
+ "id": "porto-dolce-forte",
+ "labels": {
+  "q1": "Port",
+  "q2": "sweet and strong?",
+  "stop": "fermentation stopped",
+  "sugar": "sugar",
+  "alcohol": "alcohol",
+  "dry": "dry wine",
+  "spirit": "grape spirit",
+  "deg77": "77%",
+  "deg20": "about 20%",
+  "sweet": "stays sweet",
+  "portugal": "Portugal",
+  "douro": "Douro",
+  "porto": "Porto",
+  "terraces": "narrow terraces",
+  "hand": "picked by hand",
+  "unesco": "UNESCO World Heritage",
+  "y1756": "1756",
+  "lagares": "granite lagares",
+  "feet": "foot treading",
+  "london": "London",
+  "merchants": "English merchants",
+  "ruby": "Ruby",
+  "rubyD": "red fruit",
+  "tawny": "Tawny",
+  "tawnyD": "nuts, caramel",
+  "vintage": "Vintage",
+  "vintageD": "one great year",
+  "decades": "decades in bottle",
+  "end1": "Sweet, strong, long-lived",
+  "end2": "one addition at the right moment",
+  "comment": "Send it to that friend"
+ },
+ "anchors": {
+  "hook:metà": "halfway",
+  "ferm:lievito": "yeast",
+  "ferm:zucchero": "sugar",
+  "ferm:alcol": "alcohol",
+  "ferm:secco": "dry",
+  "spirit:aggiunge": "add",
+  "spirit:77": "77%",
+  "spirit:ferma": "stops",
+  "spirit:resta": "stays",
+  "spirit:20": "20%",
+  "douro:douro": "Douro",
+  "douro:portogallo": "Portugal",
+  "douro:terrazze": "terraces",
+  "douro:mano": "hand",
+  "y1756:prime": "first",
+  "y1756:1756": "1756",
+  "tread:piedi": "foot",
+  "tread:lagares": "lagares",
+  "london:mercanti": "merchants",
+  "london:londra": "London",
+  "ruby:frutta": "fruit",
+  "tawny:ambrato": "amber",
+  "tawny:caramello": "caramel",
+  "vintage:decenni": "decades",
+  "pay:dolce": "Sweet,",
+  "pay:aggiunta": "addition"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Why is Port both sweet and strong?"
+  },
+  {
+   "scene": "hook",
+   "text": "Because its fermentation is stopped halfway."
+  },
+  {
+   "scene": "ferm",
+   "text": "Normally, yeast turns all the sugar into alcohol, and the wine ends up dry."
+  },
+  {
+   "scene": "spirit",
+   "text": "With Port, partway through, they add grape spirit at 77% alcohol."
+  },
+  {
+   "scene": "spirit",
+   "text": "The yeast stops: the sugar stays, and the alcohol rises to around 20%."
+  },
+  {
+   "scene": "douro",
+   "text": "It comes from the Douro Valley, in northern Portugal, on terraces so narrow that the grapes are still picked by hand.",
+   "say": "It comes from the Dohroo Valley, in northern Portugal, on terraces so narrow that the grapes are still picked by hand."
+  },
+  {
+   "scene": "y1756",
+   "text": "And it’s one of the first demarcated wine regions in the world: since 1756."
+  },
+  {
+   "scene": "tread",
+   "text": "In the best wineries, the grapes are still trodden by foot, in granite tanks called lagares.",
+   "say": "In the best wineries, the grapes are still trodden by foot, in granite tanks called lagaresh."
+  },
+  {
+   "scene": "london",
+   "text": "The story goes that English merchants added spirit so the wine would reach London intact."
+  },
+  {
+   "scene": "ruby",
+   "text": "Ruby ages briefly, in large vats: it stays ruby red and tastes of red fruit."
+  },
+  {
+   "scene": "tawny",
+   "text": "Tawny ages for years in small casks: it turns amber and tastes of nuts and caramel."
+  },
+  {
+   "scene": "vintage",
+   "text": "And Vintage comes from a single great year: it’s bottled young and matures in the bottle for decades."
+  },
+  {
+   "scene": "pay",
+   "text": "Sweet, strong and long-lived: all thanks to one addition at the right moment."
+  },
+  {
+   "scene": "ask",
+   "text": "Did you know?"
+  },
+  {
+   "scene": "ask",
+   "text": "Send this to the friend who only drinks it at Christmas."
+  },
+  {
+   "scene": "end",
+   "text": "On The Wine Goat you can train for your WSET exam, or simply learn about wine by playing."
+  }
+ ]
+}

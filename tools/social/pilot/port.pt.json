@@ -1,0 +1,138 @@
+{
+ "topic": "port",
+ "lang": "pt",
+ "voice": "pt-PT-RaquelNeural",
+ "rate": "+3%",
+ "id": "porto-dolce-forte",
+ "labels": {
+  "q1": "O Vinho do Porto",
+  "q2": "doce e forte?",
+  "stop": "fermentação interrompida",
+  "sugar": "açúcar",
+  "alcohol": "álcool",
+  "dry": "vinho seco",
+  "spirit": "aguardente vínica",
+  "deg77": "77°",
+  "deg20": "cerca de 20°",
+  "sweet": "fica doce",
+  "portugal": "Portugal",
+  "douro": "Douro",
+  "porto": "Porto",
+  "terraces": "socalcos estreitos",
+  "hand": "vindima à mão",
+  "unesco": "Património da UNESCO",
+  "y1756": "1756",
+  "lagares": "lagares de granito",
+  "feet": "pisa a pé",
+  "london": "Londres",
+  "merchants": "mercadores ingleses",
+  "ruby": "Ruby",
+  "rubyD": "fruta vermelha",
+  "tawny": "Tawny",
+  "tawnyD": "frutos secos, caramelo",
+  "vintage": "Vintage",
+  "vintageD": "uma grande colheita",
+  "decades": "décadas em garrafa",
+  "end1": "Doce, forte, longevo",
+  "end2": "uma adição no momento certo",
+  "comment": "Envie a esse amigo"
+ },
+ "anchors": {
+  "hook:metà": "meio",
+  "ferm:lievito": "levedura",
+  "ferm:zucchero": "açúcar",
+  "ferm:alcol": "álcool",
+  "ferm:secco": "seco",
+  "spirit:aggiunge": "junta-se",
+  "spirit:77": "77",
+  "spirit:ferma": "para",
+  "spirit:resta": "fica",
+  "spirit:20": "20",
+  "douro:douro": "Douro",
+  "douro:portogallo": "Portugal",
+  "douro:terrazze": "socalcos",
+  "douro:mano": "mão",
+  "y1756:prime": "primeiras",
+  "y1756:1756": "1756",
+  "tread:piedi": "pé",
+  "tread:lagares": "lagares",
+  "london:mercanti": "mercadores",
+  "london:londra": "Londres",
+  "ruby:frutta": "fruta",
+  "tawny:ambrato": "ambarino",
+  "tawny:caramello": "caramelo",
+  "vintage:decenni": "décadas",
+  "pay:dolce": "Doce,",
+  "pay:aggiunta": "adição"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Porque é que o Vinho do Porto é doce e forte ao mesmo tempo?"
+  },
+  {
+   "scene": "hook",
+   "text": "Porque a fermentação é interrompida a meio caminho."
+  },
+  {
+   "scene": "ferm",
+   "text": "Normalmente, a levedura transforma todo o açúcar em álcool, e o vinho fica seco."
+  },
+  {
+   "scene": "spirit",
+   "text": "No Porto, a meio caminho, junta-se aguardente vínica a 77 graus."
+  },
+  {
+   "scene": "spirit",
+   "text": "A levedura para: o açúcar fica, e o álcool sobe para cerca de 20 graus."
+  },
+  {
+   "scene": "douro",
+   "text": "Nasce no vale do Douro, no norte de Portugal, em socalcos tão estreitos que ainda se vindima à mão."
+  },
+  {
+   "scene": "y1756",
+   "text": "E é uma das primeiras regiões vinícolas demarcadas do mundo: desde 1756."
+  },
+  {
+   "scene": "tread",
+   "text": "Nas melhores quintas, a uva ainda é pisada a pé, em lagares de granito."
+  },
+  {
+   "scene": "london",
+   "text": "Conta-se que os mercadores ingleses juntavam aguardente para o vinho chegar intacto a Londres."
+  },
+  {
+   "scene": "ruby",
+   "text": "O Ruby envelhece pouco, em grandes tonéis: mantém-se vermelho-rubi e sabe a fruta vermelha.",
+   "say": "O <sub alias=\"Rúbi\">Ruby</sub> envelhece pouco, em grandes tonéis: mantém-se vermelho-rubi e sabe a fruta vermelha."
+  },
+  {
+   "scene": "tawny",
+   "text": "O Tawny envelhece anos em pequenas pipas: fica ambarino e sabe a frutos secos e caramelo.",
+   "say": "O <sub alias=\"Tóni\">Tawny</sub> envelhece anos em pequenas pipas: fica ambarino e sabe a frutos secos e caramelo."
+  },
+  {
+   "scene": "vintage",
+   "text": "E o Vintage nasce de uma única grande colheita: engarrafa-se jovem e amadurece em garrafa durante décadas.",
+   "say": "E o <sub alias=\"Víntedje\">Vintage</sub> nasce de uma única grande colheita: engarrafa-se jovem e amadurece em garrafa durante décadas."
+  },
+  {
+   "scene": "pay",
+   "text": "Doce, forte e longevo: tudo graças a uma adição no momento certo."
+  },
+  {
+   "scene": "ask",
+   "text": "Sabia?"
+  },
+  {
+   "scene": "ask",
+   "text": "Envie ao amigo que só o bebe no Natal."
+  },
+  {
+   "scene": "end",
+   "text": "No The Wine Goat treina para o exame WSET, ou descobre o vinho a jogar.",
+   "say": "No <sub alias=\"dâ uáin gout\">The Wine Goat</sub> treina para o exame <sub alias=\"dâbliu ésse i tê\">WSET</sub>, ou descobre o vinho a jogar."
+  }
+ ]
+}

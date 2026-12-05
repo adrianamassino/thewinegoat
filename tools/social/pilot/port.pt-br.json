@@ -1,0 +1,137 @@
+{
+ "topic": "port",
+ "lang": "pt-br",
+ "voice": "pt-BR-ThalitaMultilingualNeural",
+ "id": "porto-dolce-forte",
+ "labels": {
+  "q1": "O vinho do Porto",
+  "q2": "doce e forte?",
+  "stop": "fermentação interrompida",
+  "sugar": "açúcar",
+  "alcohol": "álcool",
+  "dry": "vinho seco",
+  "spirit": "aguardente vínica",
+  "deg77": "77°",
+  "deg20": "cerca de 20°",
+  "sweet": "continua doce",
+  "portugal": "Portugal",
+  "douro": "Douro",
+  "porto": "Porto",
+  "terraces": "terraços estreitos",
+  "hand": "colheita manual",
+  "unesco": "Patrimônio da UNESCO",
+  "y1756": "1756",
+  "lagares": "lagares de granito",
+  "feet": "pisa com os pés",
+  "london": "Londres",
+  "merchants": "comerciantes ingleses",
+  "ruby": "Ruby",
+  "rubyD": "frutas vermelhas",
+  "tawny": "Tawny",
+  "tawnyD": "nozes, caramelo",
+  "vintage": "Vintage",
+  "vintageD": "uma grande safra",
+  "decades": "décadas na garrafa",
+  "end1": "Doce, forte, longevo",
+  "end2": "um acréscimo no momento certo",
+  "comment": "Manda para aquele amigo"
+ },
+ "anchors": {
+  "hook:metà": "meio",
+  "ferm:lievito": "levedura",
+  "ferm:zucchero": "açúcar",
+  "ferm:alcol": "álcool",
+  "ferm:secco": "seco",
+  "spirit:aggiunge": "acrescentada",
+  "spirit:77": "77",
+  "spirit:ferma": "para",
+  "spirit:resta": "fica",
+  "spirit:20": "20",
+  "douro:douro": "Douro",
+  "douro:portogallo": "Portugal",
+  "douro:terrazze": "terraços",
+  "douro:mano": "mão",
+  "y1756:prime": "primeiras",
+  "y1756:1756": "1756",
+  "tread:piedi": "pés",
+  "tread:lagares": "lagares",
+  "london:mercanti": "comerciantes",
+  "london:londra": "Londres",
+  "ruby:frutta": "frutas",
+  "tawny:ambrato": "âmbar",
+  "tawny:caramello": "caramelo",
+  "vintage:decenni": "décadas",
+  "pay:dolce": "Doce,",
+  "pay:aggiunta": "acréscimo"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Por que o vinho do Porto é doce e forte ao mesmo tempo?"
+  },
+  {
+   "scene": "hook",
+   "text": "Porque a fermentação é interrompida no meio do caminho."
+  },
+  {
+   "scene": "ferm",
+   "text": "Normalmente, a levedura transforma todo o açúcar em álcool, e o vinho fica seco."
+  },
+  {
+   "scene": "spirit",
+   "text": "No Porto, no meio do processo, é acrescentada aguardente vínica de 77 graus."
+  },
+  {
+   "scene": "spirit",
+   "text": "A levedura para: o açúcar fica, e o álcool sobe para cerca de 20 graus."
+  },
+  {
+   "scene": "douro",
+   "text": "Ele nasce no vale do Douro, no norte de Portugal, em terraços tão estreitos que a colheita ainda é feita à mão."
+  },
+  {
+   "scene": "y1756",
+   "text": "E é uma das primeiras regiões vinícolas demarcadas do mundo: desde 1756."
+  },
+  {
+   "scene": "tread",
+   "text": "Nas melhores vinícolas, a uva ainda é pisada com os pés, em tanques de granito chamados lagares."
+  },
+  {
+   "scene": "london",
+   "text": "Dizem que os comerciantes ingleses adicionavam aguardente para o vinho chegar intacto até Londres."
+  },
+  {
+   "scene": "ruby",
+   "text": "O Ruby envelhece pouco, em grandes tonéis: continua vermelho-rubi e tem sabor de frutas vermelhas.",
+   "say": "O <lang xml:lang=\"en-GB\">Ruby</lang> envelhece pouco, em grandes tonéis: continua vermelho-rubi e tem sabor de frutas vermelhas."
+  },
+  {
+   "scene": "tawny",
+   "text": "O Tawny envelhece anos em barris pequenos: fica cor de âmbar e tem notas de nozes e caramelo.",
+   "say": "O <lang xml:lang=\"en-GB\">Tawny</lang> envelhece anos em barris pequenos: fica cor de âmbar e tem notas de nozes e caramelo."
+  },
+  {
+   "scene": "vintage",
+   "text": "E o Vintage nasce de uma única grande safra: é engarrafado jovem e amadurece na garrafa por décadas.",
+   "say": "E o <lang xml:lang=\"en-GB\">Vintage</lang> nasce de uma única grande safra: é engarrafado jovem e amadurece na garrafa por décadas."
+  },
+  {
+   "scene": "pay",
+   "text": "Doce, forte e longevo: tudo graças a um acréscimo no momento certo."
+  },
+  {
+   "scene": "ask",
+   "text": "Você sabia?"
+  },
+  {
+   "scene": "ask",
+   "text": "Manda para aquele amigo que só toma vinho do Porto no Natal."
+  },
+  {
+   "scene": "end",
+   "text": "No The Wine Goat você treina para a prova do WSET, ou descobre o vinho brincando.",
+   "say": "No The Wine Goat você treina para a prova do <sub alias=\"dâbliu és i ti\">WSET</sub>, ou descobre o vinho brincando."
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "topic": "port",
+ "lang": "de",
+ "voice": "de-DE-SeraphinaMultilingualNeural",
+ "rate": "+14%",
+ "id": "porto-dolce-forte",
+ "labels": {
+  "q1": "Portwein",
+  "q2": "süß und stark?",
+  "stop": "Gärung gestoppt",
+  "sugar": "Zucker",
+  "alcohol": "Alkohol",
+  "dry": "trockener Wein",
+  "spirit": "Weindestillat",
+  "deg77": "77 %",
+  "deg20": "rund 20 %",
+  "sweet": "bleibt süß",
+  "portugal": "Portugal",
+  "douro": "Douro",
+  "porto": "Porto",
+  "terraces": "schmale Terrassen",
+  "hand": "Handlese",
+  "unesco": "UNESCO-Welterbe",
+  "y1756": "1756",
+  "lagares": "Lagares aus Granit",
+  "feet": "mit Füßen gestampft",
+  "london": "London",
+  "merchants": "englische Händler",
+  "ruby": "Ruby",
+  "rubyD": "rote Früchte",
+  "tawny": "Tawny",
+  "tawnyD": "Nüsse, Karamell",
+  "vintage": "Vintage",
+  "vintageD": "ein großer Jahrgang",
+  "decades": "Jahrzehnte in der Flasche",
+  "end1": "Süß, stark, langlebig",
+  "end2": "eine Zugabe im richtigen Moment",
+  "comment": "Schick das diesem Freund"
+ },
+ "anchors": {
+  "hook:metà": "halbem",
+  "ferm:lievito": "Hefe",
+  "ferm:zucchero": "Zucker",
+  "ferm:alcol": "Alkohol",
+  "ferm:secco": "trocken",
+  "spirit:aggiunge": "gibt",
+  "spirit:77": "77",
+  "spirit:ferma": "stoppt",
+  "spirit:resta": "bleibt",
+  "spirit:20": "20",
+  "douro:douro": "Douro",
+  "douro:portogallo": "Portugals",
+  "douro:terrazze": "Terrassen",
+  "douro:mano": "Hand",
+  "y1756:prime": "ersten",
+  "y1756:1756": "1756",
+  "tread:piedi": "Füßen",
+  "tread:lagares": "Lagares",
+  "london:mercanti": "Händler",
+  "london:londra": "London",
+  "ruby:frutta": "Früchten",
+  "tawny:ambrato": "bernsteinfarben",
+  "tawny:caramello": "Karamell",
+  "vintage:decenni": "jahrzehntelang",
+  "pay:dolce": "Süß,",
+  "pay:aggiunta": "Zugabe"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Warum ist Portwein süß und stark zugleich?"
+  },
+  {
+   "scene": "hook",
+   "text": "Weil seine Gärung auf halbem Weg gestoppt wird."
+  },
+  {
+   "scene": "ferm",
+   "text": "Normalerweise verwandelt die Hefe den ganzen Zucker in Alkohol, und der Wein wird trocken."
+  },
+  {
+   "scene": "spirit",
+   "text": "Beim Portwein gibt man mittendrin Weindestillat mit 77 Prozent hinzu."
+  },
+  {
+   "scene": "spirit",
+   "text": "Die Hefe stoppt: Der Zucker bleibt, und der Alkohol steigt auf rund 20 Prozent."
+  },
+  {
+   "scene": "douro",
+   "text": "Er stammt aus dem Tal des Douro, im Norden Portugals, von Terrassen, so schmal, dass man noch von Hand liest.",
+   "say": "Er stammt aus dem Tal des <lang xml:lang=\"pt-PT\">Douro</lang>, im Norden Portugals, von Terrassen, so schmal, dass man noch von Hand liest."
+  },
+  {
+   "scene": "y1756",
+   "text": "Und die Region ist eines der ersten abgegrenzten Weinbaugebiete der Welt: seit 1756."
+  },
+  {
+   "scene": "tread",
+   "text": "In den besten Kellereien werden die Trauben noch mit den Füßen gestampft, in Granitbecken namens Lagares."
+  },
+  {
+   "scene": "london",
+   "text": "Man erzählt, dass englische Händler Weindestillat zusetzten, damit der Wein heil bis nach London kam."
+  },
+  {
+   "scene": "ruby",
+   "text": "Ruby reift nur kurz, in großen Fässern: Er bleibt rubinrot und schmeckt nach roten Früchten.",
+   "say": "<lang xml:lang=\"en-GB\">Ruby</lang> reift nur kurz, in großen Fässern: Er bleibt rubinrot und schmeckt nach roten Früchten."
+  },
+  {
+   "scene": "tawny",
+   "text": "Tawny reift jahrelang in kleinen Fässern: Er wird bernsteinfarben und schmeckt nach Nüssen und Karamell.",
+   "say": "<lang xml:lang=\"en-GB\">Tawny</lang> reift jahrelang in kleinen Fässern: Er wird bernsteinfarben und schmeckt nach Nüssen und Karamell."
+  },
+  {
+   "scene": "vintage",
+   "text": "Und Vintage stammt aus einem einzigen großen Jahrgang: Jung abgefüllt, reift er jahrzehntelang in der Flasche.",
+   "say": "Und <lang xml:lang=\"en-GB\">Vintage</lang> stammt aus einem einzigen großen Jahrgang: Jung abgefüllt, reift er jahrzehntelang in der Flasche."
+  },
+  {
+   "scene": "pay",
+   "text": "Süß, stark und langlebig: alles dank einer Zugabe im richtigen Moment."
+  },
+  {
+   "scene": "ask",
+   "text": "Hast du das gewusst?"
+  },
+  {
+   "scene": "ask",
+   "text": "Schick das dem Freund, der ihn nur an Weihnachten trinkt."
+  },
+  {
+   "scene": "end",
+   "text": "Bei The Wine Goat trainierst du für die WSET-Prüfung oder entdeckst Wein ganz spielerisch.",
+   "say": "Bei The Wine Goat trainierst du für die <sub alias=\"dabbelju es i ti\">WSET</sub>-Prüfung oder entdeckst Wein ganz spielerisch."
+  }
+ ]
+}

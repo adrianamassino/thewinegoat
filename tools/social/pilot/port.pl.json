@@ -1,0 +1,139 @@
+{
+ "topic": "port",
+ "lang": "pl",
+ "voice": "pl-PL-ZofiaNeural",
+ "id": "porto-dolce-forte",
+ "labels": {
+  "q1": "Porto",
+  "q2": "słodkie i mocne?",
+  "stop": "przerwana fermentacja",
+  "sugar": "cukier",
+  "alcohol": "alkohol",
+  "dry": "wino wytrawne",
+  "spirit": "destylat winny",
+  "deg77": "77%",
+  "deg20": "ok. 20%",
+  "sweet": "zostaje słodkie",
+  "portugal": "Portugalia",
+  "douro": "Douro",
+  "porto": "Porto",
+  "terraces": "wąskie tarasy",
+  "hand": "zbiór ręczny",
+  "unesco": "dziedzictwo UNESCO",
+  "y1756": "1756",
+  "lagares": "granitowe lagares",
+  "feet": "deptanie stopami",
+  "london": "Londyn",
+  "merchants": "angielscy kupcy",
+  "ruby": "Ruby",
+  "rubyD": "czerwone owoce",
+  "tawny": "Tawny",
+  "tawnyD": "orzechy, karmel",
+  "vintage": "Vintage",
+  "vintageD": "jeden wielki rocznik",
+  "decades": "dekady w butelce",
+  "end1": "Słodkie, mocne, długowieczne",
+  "end2": "jeden dodatek w odpowiednim momencie",
+  "comment": "Wyślij to temu znajomemu"
+ },
+ "anchors": {
+  "hook:metà": "połowie",
+  "ferm:lievito": "drożdże",
+  "ferm:zucchero": "cukier",
+  "ferm:alcol": "alkohol",
+  "ferm:secco": "wytrawne",
+  "spirit:aggiunge": "dodaje",
+  "spirit:77": "77",
+  "spirit:ferma": "przestają",
+  "spirit:resta": "zostaje",
+  "spirit:20": "20",
+  "douro:douro": "Douro",
+  "douro:portogallo": "Portugalii",
+  "douro:terrazze": "tarasach",
+  "douro:mano": "ręcznie",
+  "y1756:prime": "pierwszych",
+  "y1756:1756": "1756",
+  "tread:piedi": "stopami",
+  "tread:lagares": "lagares",
+  "london:mercanti": "kupcy",
+  "london:londra": "Londynu",
+  "ruby:frutta": "owocami",
+  "tawny:ambrato": "bursztynowe",
+  "tawny:caramello": "karmelu",
+  "vintage:decenni": "dekady",
+  "pay:dolce": "Słodkie,",
+  "pay:aggiunta": "dodatkowi"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Dlaczego porto jest jednocześnie słodkie i mocne?"
+  },
+  {
+   "scene": "hook",
+   "text": "Bo jego fermentację przerywa się w połowie."
+  },
+  {
+   "scene": "ferm",
+   "text": "Zwykle drożdże zamieniają cały cukier w alkohol, a wino staje się wytrawne."
+  },
+  {
+   "scene": "spirit",
+   "text": "W porto w połowie fermentacji dodaje się destylat winny o mocy 77 procent."
+  },
+  {
+   "scene": "spirit",
+   "text": "Drożdże przestają pracować: cukier zostaje, a alkohol rośnie do około 20 procent."
+  },
+  {
+   "scene": "douro",
+   "text": "Powstaje w dolinie Douro, na północy Portugalii, na tarasach tak wąskich, że winogrona wciąż zbiera się ręcznie.",
+   "say": "Powstaje w dolinie <sub alias=\"Doru\">Douro</sub>, na północy Portugalii, na tarasach tak wąskich, że winogrona wciąż zbiera się ręcznie."
+  },
+  {
+   "scene": "y1756",
+   "text": "To jeden z pierwszych wyznaczonych regionów winiarskich na świecie: od 1756 roku."
+  },
+  {
+   "scene": "tread",
+   "text": "W najlepszych winiarniach winogrona wciąż depcze się stopami, w granitowych kadziach zwanych lagares.",
+   "say": "W najlepszych winiarniach winogrona wciąż depcze się stopami, w granitowych kadziach zwanych <sub alias=\"lagaresz\">lagares</sub>."
+  },
+  {
+   "scene": "london",
+   "text": "Podobno angielscy kupcy dodawali destylatu, żeby wino dotarło do Londynu w nienaruszonym stanie."
+  },
+  {
+   "scene": "ruby",
+   "text": "Ruby dojrzewa krótko, w dużych beczkach: pozostaje rubinowe i smakuje czerwonymi owocami.",
+   "say": "<sub alias=\"Rubi\">Ruby</sub> dojrzewa krótko, w dużych beczkach: pozostaje rubinowe i smakuje czerwonymi owocami."
+  },
+  {
+   "scene": "tawny",
+   "text": "Tawny dojrzewa latami w małych beczkach: staje się bursztynowe i ma nuty orzechów i karmelu.",
+   "say": "<sub alias=\"Toni\">Tawny</sub> dojrzewa latami w małych beczkach: staje się bursztynowe i ma nuty orzechów i karmelu."
+  },
+  {
+   "scene": "vintage",
+   "text": "A Vintage powstaje z jednego wielkiego rocznika: butelkuje się je młode, a potem dojrzewa w butelce przez dekady.",
+   "say": "A <sub alias=\"Wintydż\">Vintage</sub> powstaje z jednego wielkiego rocznika: butelkuje się je młode, a potem dojrzewa w butelce przez dekady."
+  },
+  {
+   "scene": "pay",
+   "text": "Słodkie, mocne i długowieczne: a wszystko dzięki jednemu dodatkowi w odpowiednim momencie."
+  },
+  {
+   "scene": "ask",
+   "text": "Wiedzieliście?"
+  },
+  {
+   "scene": "ask",
+   "text": "Wyślij to znajomemu, który pije porto tylko na święta."
+  },
+  {
+   "scene": "end",
+   "text": "W The Wine Goat przygotujesz się do egzaminu WSET albo poznasz wino przez zabawę.",
+   "say": "W <sub alias=\"de łajn gołt\">The Wine Goat</sub> przygotujesz się do egzaminu <sub alias=\"dablju es i ti\">WSET</sub> albo poznasz wino przez zabawę."
+  }
+ ]
+}

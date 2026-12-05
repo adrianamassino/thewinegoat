@@ -1,0 +1,139 @@
+{
+ "topic": "port",
+ "lang": "es",
+ "voice": "es-ES-XimenaMultilingualNeural",
+ "id": "porto-dolce-forte",
+ "labels": {
+  "q1": "El Oporto",
+  "q2": "¿dulce y fuerte?",
+  "stop": "fermentación detenida",
+  "sugar": "azúcar",
+  "alcohol": "alcohol",
+  "dry": "vino seco",
+  "spirit": "aguardiente de vino",
+  "deg77": "77°",
+  "deg20": "unos 20°",
+  "sweet": "sigue dulce",
+  "portugal": "Portugal",
+  "douro": "Douro",
+  "porto": "Oporto",
+  "terraces": "terrazas estrechas",
+  "hand": "vendimia a mano",
+  "unesco": "Patrimonio de la UNESCO",
+  "y1756": "1756",
+  "lagares": "lagares de granito",
+  "feet": "pisado con los pies",
+  "london": "Londres",
+  "merchants": "comerciantes ingleses",
+  "ruby": "Ruby",
+  "rubyD": "fruta roja",
+  "tawny": "Tawny",
+  "tawnyD": "frutos secos, caramelo",
+  "vintage": "Vintage",
+  "vintageD": "una gran añada",
+  "decades": "décadas en botella",
+  "end1": "Dulce, fuerte, longevo",
+  "end2": "una adición en el momento justo",
+  "comment": "Envíaselo a ese amigo"
+ },
+ "anchors": {
+  "hook:metà": "mitad",
+  "ferm:lievito": "levadura",
+  "ferm:zucchero": "azúcar",
+  "ferm:alcol": "alcohol",
+  "ferm:secco": "seco",
+  "spirit:aggiunge": "añade",
+  "spirit:77": "77",
+  "spirit:ferma": "detiene",
+  "spirit:resta": "permanece",
+  "spirit:20": "20",
+  "douro:douro": "Douro",
+  "douro:portogallo": "Portugal",
+  "douro:terrazze": "terrazas",
+  "douro:mano": "mano",
+  "y1756:prime": "primeras",
+  "y1756:1756": "1756",
+  "tread:piedi": "pies",
+  "tread:lagares": "lagares",
+  "london:mercanti": "comerciantes",
+  "london:londra": "Londres",
+  "ruby:frutta": "fruta",
+  "tawny:ambrato": "ambarino",
+  "tawny:caramello": "caramelo",
+  "vintage:decenni": "décadas",
+  "pay:dolce": "Dulce,",
+  "pay:aggiunta": "adición"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "¿Por qué el Oporto es dulce y fuerte a la vez?"
+  },
+  {
+   "scene": "hook",
+   "text": "Porque su fermentación se detiene a mitad de camino."
+  },
+  {
+   "scene": "ferm",
+   "text": "Normalmente, la levadura transforma todo el azúcar en alcohol, y el vino queda seco."
+  },
+  {
+   "scene": "spirit",
+   "text": "En el Oporto, a medio camino, se añade aguardiente de vino a 77 grados."
+  },
+  {
+   "scene": "spirit",
+   "text": "La levadura se detiene: el azúcar permanece, y el alcohol sube a unos 20 grados."
+  },
+  {
+   "scene": "douro",
+   "text": "Nace en el valle del Douro, en el norte de Portugal, en terrazas tan estrechas que todavía se vendimia a mano.",
+   "say": "Nace en el valle del <lang xml:lang=\"pt-PT\">Douro</lang>, en el norte de Portugal, en terrazas tan estrechas que todavía se vendimia a mano."
+  },
+  {
+   "scene": "y1756",
+   "text": "Y es una de las primeras regiones vinícolas delimitadas del mundo: desde 1756."
+  },
+  {
+   "scene": "tread",
+   "text": "En las mejores bodegas, la uva todavía se pisa con los pies, en lagares de granito.",
+   "say": "En las mejores bodegas, la uva todavía se pisa con los pies, en lagares de granito."
+  },
+  {
+   "scene": "london",
+   "text": "Se cuenta que los comerciantes ingleses añadían aguardiente para que el vino llegara intacto hasta Londres."
+  },
+  {
+   "scene": "ruby",
+   "text": "El Ruby envejece poco, en grandes toneles: sigue rojo rubí y sabe a fruta roja.",
+   "say": "El <lang xml:lang=\"en-GB\">Ruby</lang> envejece poco, en grandes toneles: sigue rojo rubí y sabe a fruta roja."
+  },
+  {
+   "scene": "tawny",
+   "text": "El Tawny envejece años en barricas pequeñas: se vuelve ambarino y sabe a frutos secos y caramelo.",
+   "say": "El <lang xml:lang=\"en-GB\">Tawny</lang> envejece años en barricas pequeñas: se vuelve ambarino y sabe a frutos secos y caramelo."
+  },
+  {
+   "scene": "vintage",
+   "text": "Y el Vintage nace de una sola gran añada: se embotella joven y madura en botella durante décadas.",
+   "say": "Y el <lang xml:lang=\"en-GB\">Vintage</lang> nace de una sola gran añada: se embotella joven y madura en botella durante décadas."
+  },
+  {
+   "scene": "pay",
+   "text": "Dulce, fuerte y longevo: todo gracias a una adición en el momento justo."
+  },
+  {
+   "scene": "ask",
+   "text": "¿Lo sabías?"
+  },
+  {
+   "scene": "ask",
+   "text": "Envíaselo al amigo que solo lo bebe en Navidad."
+  },
+  {
+   "scene": "end",
+   "text": "En The Wine Goat entrenas para el examen WSET, o descubres el vino jugando.",
+   "say": "En The Wine Goat entrenas para el examen <sub alias=\"dábliu es i ti\">WSET</sub>, o descubres el vino jugando."
+  }
+ ]
+}

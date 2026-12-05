@@ -1,0 +1,139 @@
+{
+ "topic": "port",
+ "lang": "fr",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "id": "porto-dolce-forte",
+ "labels": {
+  "q1": "Le porto",
+  "q2": "doux et fort ?",
+  "stop": "fermentation arrêtée",
+  "sugar": "sucre",
+  "alcohol": "alcool",
+  "dry": "vin sec",
+  "spirit": "eau-de-vie de vin",
+  "deg77": "77°",
+  "deg20": "environ 20°",
+  "sweet": "reste doux",
+  "portugal": "Portugal",
+  "douro": "Douro",
+  "porto": "Porto",
+  "terraces": "terrasses étroites",
+  "hand": "vendange à la main",
+  "unesco": "Patrimoine de l’UNESCO",
+  "y1756": "1756",
+  "lagares": "lagares de granit",
+  "feet": "foulage aux pieds",
+  "london": "Londres",
+  "merchants": "marchands anglais",
+  "ruby": "Ruby",
+  "rubyD": "fruits rouges",
+  "tawny": "Tawny",
+  "tawnyD": "fruits secs, caramel",
+  "vintage": "Vintage",
+  "vintageD": "un grand millésime",
+  "decades": "des décennies en bouteille",
+  "end1": "Doux, fort, de longue garde",
+  "end2": "un ajout au bon moment",
+  "comment": "Envoyez-le à cet ami"
+ },
+ "anchors": {
+  "hook:metà": "mi-chemin",
+  "ferm:lievito": "levure",
+  "ferm:zucchero": "sucre",
+  "ferm:alcol": "alcool",
+  "ferm:secco": "sec",
+  "spirit:aggiunge": "ajoute",
+  "spirit:77": "77",
+  "spirit:ferma": "s’arrête",
+  "spirit:resta": "reste",
+  "spirit:20": "20",
+  "douro:douro": "Douro",
+  "douro:portogallo": "Portugal",
+  "douro:terrazze": "terrasses",
+  "douro:mano": "main",
+  "y1756:prime": "premières",
+  "y1756:1756": "1756",
+  "tread:piedi": "pieds",
+  "tread:lagares": "lagares",
+  "london:mercanti": "marchands",
+  "london:londra": "Londres",
+  "ruby:frutta": "fruits",
+  "tawny:ambrato": "ambré",
+  "tawny:caramello": "caramel",
+  "vintage:decenni": "décennies",
+  "pay:dolce": "Doux,",
+  "pay:aggiunta": "ajout"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Pourquoi le porto est-il à la fois doux et fort ?"
+  },
+  {
+   "scene": "hook",
+   "text": "Parce que sa fermentation est arrêtée à mi-chemin."
+  },
+  {
+   "scene": "ferm",
+   "text": "D’habitude, la levure transforme tout le sucre en alcool, et le vin devient sec."
+  },
+  {
+   "scene": "spirit",
+   "text": "Pour le porto, en cours de route, on ajoute de l’eau-de-vie de vin à 77 degrés."
+  },
+  {
+   "scene": "spirit",
+   "text": "La levure s’arrête : le sucre reste, et l’alcool monte autour de 20 degrés."
+  },
+  {
+   "scene": "douro",
+   "text": "Il naît dans la vallée du Douro, dans le nord du Portugal, sur des terrasses si étroites qu’on vendange encore à la main.",
+   "say": "Il naît dans la vallée du <lang xml:lang=\"pt-PT\">Douro</lang>, dans le nord du Portugal, sur des terrasses si étroites qu’on vendange encore à la main."
+  },
+  {
+   "scene": "y1756",
+   "text": "Et c’est l’une des premières régions viticoles délimitées au monde : depuis 1756."
+  },
+  {
+   "scene": "tread",
+   "text": "Dans les meilleures caves, on foule encore le raisin aux pieds, dans des cuves de granit appelées lagares.",
+   "say": "Dans les meilleures caves, on foule encore le raisin aux pieds, dans des cuves de granit appelées <lang xml:lang=\"pt-PT\">lagares</lang>."
+  },
+  {
+   "scene": "london",
+   "text": "On raconte que des marchands anglais ajoutaient de l’eau-de-vie pour que le vin arrive intact jusqu’à Londres."
+  },
+  {
+   "scene": "ruby",
+   "text": "Le Ruby vieillit peu, en grands foudres : il reste rouge rubis, avec des arômes de fruits rouges.",
+   "say": "Le <lang xml:lang=\"en-GB\">Ruby</lang> vieillit peu, en grands foudres : il reste rouge rubis, avec des arômes de fruits rouges."
+  },
+  {
+   "scene": "tawny",
+   "text": "Le Tawny vieillit des années en petits fûts : il devient ambré et évoque les fruits secs et le caramel.",
+   "say": "Le <lang xml:lang=\"en-GB\">Tawny</lang> vieillit des années en petits fûts : il devient ambré et évoque les fruits secs et le caramel."
+  },
+  {
+   "scene": "vintage",
+   "text": "Et le Vintage naît d’un seul grand millésime : mis en bouteille jeune, il y mûrit pendant des décennies.",
+   "say": "Et le <lang xml:lang=\"en-GB\">Vintage</lang> naît d’un seul grand millésime : mis en bouteille jeune, il y mûrit pendant des décennies."
+  },
+  {
+   "scene": "pay",
+   "text": "Doux, fort et de longue garde : tout cela grâce à un ajout au bon moment."
+  },
+  {
+   "scene": "ask",
+   "text": "Le saviez-vous ?"
+  },
+  {
+   "scene": "ask",
+   "text": "Envoyez-le à l’ami qui n’en boit qu’à Noël."
+  },
+  {
+   "scene": "end",
+   "text": "Sur The Wine Goat, vous vous entraînez pour l’examen WSET, ou vous découvrez le vin en jouant.",
+   "say": "Sur The Wine Goat, vous vous entraînez pour l’examen <sub alias=\"dabeulyou esse i ti\">WSET</sub>, ou vous découvrez le vin en jouant."
+  }
+ ]
+}
