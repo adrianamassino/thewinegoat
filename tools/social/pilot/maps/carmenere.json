@@ -1,8 +1,85 @@
-{"var": "CARMENEREMAP", "boxes": {
- "fr": {"lon": [-5.6, 9.9], "lat": [41.2, 51.4], "w": 1000, "tol": 0.012,
-        "countries": ["FRA", "ESP", "ITA", "CHE", "BEL", "LUX", "DEU", "GBR", "AND", "MCO", "NLD"],
-        "provinces": {"FRA": ["Gironde"]},
-        "pts": {"bordeaux": [-0.5792, 44.8378]}},
- "w": {"lon": [-180, 180], "lat": [-57, 75], "w": 1000, "tol": 0.25, "land": true,
-       "pts": {"bordeaux": [-0.5792, 44.8378], "santiago": [-70.67, -33.45], "valparaiso": [-71.62, -33.05]}}
-}}
+{
+ "var": "CARMENEREMAP",
+ "boxes": {
+  "fr": {
+   "lon": [
+    -10,
+    14
+   ],
+   "lat": [
+    36,
+    56
+   ],
+   "w": 1000,
+   "tol": 0.012,
+   "countries": [
+    "FRA",
+    "ESP",
+    "PRT",
+    "ITA",
+    "CHE",
+    "BEL",
+    "LUX",
+    "DEU",
+    "GBR",
+    "IRL",
+    "AND",
+    "MCO",
+    "NLD",
+    "AUT",
+    "CZE",
+    "DNK",
+    "SVN",
+    "HRV",
+    "DZA",
+    "TUN",
+    "MAR",
+    "LIE",
+    "SMR",
+    "VAT"
+   ],
+   "provinces": {
+    "FRA": [
+     "Gironde"
+    ]
+   },
+   "pts": {
+    "bordeaux": [
+     -0.5792,
+     44.8378
+    ],
+    "fc": [
+     2.4,
+     46.7
+    ]
+   }
+  },
+  "w": {
+   "lon": [
+    -180,
+    180
+   ],
+   "lat": [
+    -57,
+    84
+   ],
+   "w": 1000,
+   "tol": 0.25,
+   "land": true,
+   "pts": {
+    "bordeaux": [
+     -0.5792,
+     44.8378
+    ],
+    "santiago": [
+     -70.67,
+     -33.45
+    ],
+    "valparaiso": [
+     -71.62,
+     -33.05
+    ]
+   }
+  }
+ }
+}

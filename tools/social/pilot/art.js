@@ -200,14 +200,23 @@ function crossX(x, y, r, k) { if (k <= 0) return; c.save(); c.translate(x, y); c
 function magnifier(x, y, r, k) { if (k <= 0) return; c.save(); c.translate(x, y); c.scale(Math.min(k, 1.05), Math.min(k, 1.05)); c.fillStyle = 'rgba(220,235,245,.18)'; c.beginPath(); c.arc(0, 0, r, 0, 7); c.fill();
   c.strokeStyle = K.ink; c.lineWidth = r * .12; c.beginPath(); c.arc(0, 0, r, 0, 7); c.stroke(); c.strokeStyle = K.gold; c.lineWidth = r * .05; c.beginPath(); c.arc(0, 0, r, 0, 7); c.stroke();
   c.strokeStyle = K.ink; c.lineWidth = r * .22; c.lineCap = 'round'; c.beginPath(); c.moveTo(r * .72, r * .72); c.lineTo(r * 1.45, r * 1.45); c.stroke(); c.restore(); }
-function vineLeaf(x, y, s, red = 0, rot = 0) {   // a five-lobed vine leaf; red 0..1 turns it from green to crimson (autumn)
-  c.save(); c.translate(x, y); c.rotate(rot); c.scale(s, s); const col = `rgb(${lerp(98, 196, red)},${lerp(150, 30, red)},${lerp(60, 52, red)})`, dk = `rgb(${lerp(58, 120, red)},${lerp(100, 14, red)},${lerp(36, 30, red)})`;
-  c.fillStyle = col; c.beginPath(); const P = [[0, 120], [-40, 70], [-120, 80], [-95, 20], [-150, -40], [-80, -45], [-70, -120], [-20, -70], [0, -150], [20, -70], [70, -120], [80, -45], [150, -40], [95, 20], [120, 80], [40, 70]];
-  P.forEach(([a, b], i) => (i ? c.lineTo(a, b) : c.moveTo(a, b))); c.closePath(); c.fill(); c.strokeStyle = dk; c.lineWidth = 5; c.lineCap = 'round';
-  [[0, -140], [-130, -40], [130, -40], [-100, 70], [100, 70]].forEach(([a, b]) => { c.beginPath(); c.moveTo(0, 100); c.lineTo(a * .9, b * .9); c.stroke(); }); c.beginPath(); c.moveTo(0, 100); c.lineTo(0, 170); c.lineWidth = 8; c.stroke(); c.restore(); }
+function vineLeaf(x, y, s, red = 0, rot = 0) {   // a grape-vine leaf: five rounded, toothed lobes and a heart-shaped base; red 0..1 turns it from green to crimson (autumn)
+  c.save(); c.translate(x, y); c.rotate(rot); c.scale(s, s);
+  const C = (a, b) => `rgb(${Math.round(lerp(a[0], b[0], red))},${Math.round(lerp(a[1], b[1], red))},${Math.round(lerp(a[2], b[2], red))})`;
+  const col = C([104, 152, 62], [190, 30, 50]), lt = C([156, 196, 100], [236, 90, 78]), dk = C([58, 96, 36], [112, 12, 28]);
+  const PI = Math.PI, LB = [[-PI / 2, 1, .42], [-PI / 2 - 1.2, .93, .38], [-PI / 2 + 1.2, .93, .38], [-PI / 2 - 2.2, .7, .34], [-PI / 2 + 2.2, .7, .34]], R = 150, N = 480;
+  const rad = (a) => { let r = .6; for (const [la, ll, lw] of LB) { const d = Math.atan2(Math.sin(a - la), Math.cos(a - la)); r = Math.max(r, .6 + (ll - .6) * Math.exp(-((d / lw) ** 2))); }
+    const ds = Math.atan2(Math.sin(a - PI / 2), Math.cos(a - PI / 2)); return r * (1 - .82 * Math.exp(-((ds / .2) ** 2))); };
+  c.beginPath(); for (let i = 0; i <= N; i++) { const a = -PI / 2 + i * 2 * PI / N, f = (i * 36 / N) % 1, tooth = f < .7 ? f / .7 : (1 - f) / .3, r = rad(a) * R * (1 + .05 * tooth);
+    const px = Math.cos(a) * r, py = Math.sin(a) * r; if (i) c.lineTo(px, py); else c.moveTo(px, py); } c.closePath();
+  const g = c.createRadialGradient(0, -10, 10, 0, -10, R * 1.05); g.addColorStop(0, lt); g.addColorStop(1, col); c.fillStyle = g; c.fill(); c.strokeStyle = dk; c.lineWidth = 2.5; c.stroke();
+  const P0 = [0, rad(PI / 2) * R]; c.lineCap = 'round';
+  for (const [la, ll] of LB) { const ex = Math.cos(la) * ll * R * .88, ey = Math.sin(la) * ll * R * .88, an = Math.atan2(ey - P0[1], ex - P0[0]); c.lineWidth = 5; c.beginPath(); c.moveTo(P0[0], P0[1]); c.lineTo(ex, ey); c.stroke();
+    c.lineWidth = 2.5; for (const u of [.38, .64]) { const qx = lerp(P0[0], ex, u), qy = lerp(P0[1], ey, u), L = R * .2 * (1 - u * .5); for (const sg of [-1, 1]) { const b = an + sg * .7; c.beginPath(); c.moveTo(qx, qy); c.lineTo(qx + Math.cos(b) * L, qy + Math.sin(b) * L); c.stroke(); } } }
+  c.lineWidth = 9; c.beginPath(); c.moveTo(P0[0], P0[1]); c.quadraticCurveTo(8, P0[1] + 50, -4, P0[1] + 96); c.stroke(); c.restore(); }
 function calendarPage(x, y, s, k, big, small) { if (k <= 0) return; c.save(); c.translate(x, y); const z = s * Math.min(k, 1.05); c.scale(z, z); c.shadowColor = 'rgba(40,25,5,.35)'; c.shadowBlur = 30; c.shadowOffsetY = 10;
   c.fillStyle = K.foam; rr(-200, -220, 400, 440, 30); c.fill(); c.shadowColor = 'transparent'; c.fillStyle = K.wine; rr(-200, -220, 400, 110, [30, 30, 0, 0]); c.fill();
-  c.fillStyle = K.goldL; [-110, 110].forEach((a) => { rr(a - 12, -250, 24, 70, 12); c.fill(); }); fitTxt(small, 0, -165, 52, 360, { w: 800, col: K.foam }); fitTxt(big, 0, 40, 190, 360, { serif: true, w: 800, col: K.ink }); c.restore(); }
+  c.fillStyle = K.goldL; [-120, 120].forEach((a) => { rr(a - 12, -256, 24, 52, 12); c.fill(); }); fitTxt(small, 0, -162, 52, 340, { w: 800, col: K.foam }); fitTxt(big, 0, 40, 190, 360, { serif: true, w: 800, col: K.ink }); c.restore(); }
 const flagCL = (x, y, w, k) => flagHorz(x, y, w, k, ['#ffffff', '#d52b1e'], (fw, fh) => { c.fillStyle = '#0039a6'; c.fillRect(-fw / 2, -fh / 2, fw / 3, fh / 2); c.fillStyle = '#fff'; const sx = -fw / 2 + fw / 6, sy = -fh / 4, r = fh * .14; c.beginPath();
   for (let i = 0; i < 10; i++) { const an = -Math.PI / 2 + i * Math.PI / 5, rad = i % 2 ? r * .4 : r; c.lineTo(sx + Math.cos(an) * rad, sy + Math.sin(an) * rad); } c.closePath(); c.fill(); });
 function louse(x, y, s, t, k = 1) {   // phylloxera, the tiny aphid-like insect, much enlarged
