@@ -53,7 +53,8 @@ function shAge(t) { bgPaper(t, .1); const yk = pop(t, S.age + .1, .45), ok = pop
 function shPdo(t) { bgPaper(t, .1); scrollTale(540, 940, 1.05, pop(t, S.pdo + .1, .5), TX.pdo); wineSeal(820, 1110, .9, pop(t, T.y71 - .3, .45), TX.y1971);
   flagGR(540, 430, 140, pop(t, S.pdo + .2, .45)); tag(TX.naoussa, 540, 600, pop(t, S.pdo + .3, .45), true, 50); tag(TX.xin, 380, 1300, pop(t, T.sol - .2, .45), false, 42); }
 function shCool(t) { bgPaper(t, .1); const sk = pop(t, S.cool + .1, .45); if (sk > 0) [[300, 560], [480, 520], [760, 580]].forEach(([a, b], i) => snowflake(a, b, 28, Math.min(1, sk) * (.6 + .4 * Math.sin(t * 2 + i) ** 2), '#7fb7e0'));
-  glass(330, 950, .9 * Math.min(1, pop(t, T.ros - .4, .45)), '#f0a0a8', '#d86a7a', .8, t); flute(780, 960, 1.05, pop(t, T.spu - .5, .45), t, '#f4e2b0');
+  if (sk > 0) { c.save(); c.globalAlpha = .55 * Math.min(1, sk); mountains(470, 720, 2.1, true); c.restore(); }
+  glass(330, 950, .9 * Math.min(1, pop(t, S.cool + .3, .45)), '#f0a0a8', '#d86a7a', .8, t); flute(780, 960, 1.05, pop(t, S.cool + .55, .45), t, '#f4e2b0');
   tag(TX.amyndeo, 540, 430, pop(t, T.amy - .3, .45), true, 52); tag(TX.rose, 330, 1260, pop(t, T.ros - .2, .45), false, 40); tag(TX.sparkling, 780, 1260, pop(t, T.spu - .2, .45), false, 40); }
 function shPay(t) { topShade(.55); bottomShade(.55);   // footage: a mountain road in Macedonia
   payTitle(TX.end1, TX.end2, t, S.pay - .1, T.p2 - .3); }
