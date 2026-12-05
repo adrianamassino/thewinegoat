@@ -1,0 +1,67 @@
+{
+ "topic": "commandaria",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "commandaria",
+ "labels": {
+  "a1": "Commandaria",
+  "a2": "il dolce dei cavalieri",
+  "oldest": "il vino con il nome più antico ancora prodotto",
+  "grapes": "Xynisteri · Mavro",
+  "sun": "appassite al sole",
+  "villages": "14 villaggi · monti Troodos",
+  "name": "Kolossi: la Grande Commanderie",
+  "hesiod": "Esiodo",
+  "oak": "almeno 2 anni in rovere",
+  "alc": "circa 15% naturale",
+  "end1": "Un dolce",
+  "end2": "con un nome da cavalieri"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "A Cipro si fa un vino dolce considerato il più antico ancora prodotto con lo stesso nome: la Commandaria.",
+   "say": "A Cipro si fa un vino dolce considerato il più antico ancora prodotto con lo stesso nome: la Commandarìa."
+  },
+  {
+   "scene": "grapes",
+   "text": "Si fa con due uve locali, lo Xynisteri bianco e il Mavro rosso, lasciate appassire al sole.",
+   "say": "Si fa con due uve locali, lo <sub alias=\"Csinistèri\">Xynisteri</sub> bianco e il Màvro rosso, lasciate appassire al sole."
+  },
+  {
+   "scene": "villages",
+   "text": "Per legge si produce solo in quattordici villaggi, sulle pendici dei monti Troodos.",
+   "say": "Per legge si produce solo in quattordici villaggi, sulle pendici dei monti Tròodos."
+  },
+  {
+   "scene": "name",
+   "text": "Il nome viene dai cavalieri crociati: la loro tenuta di Kolossi si chiamava la Grande Commanderie.",
+   "say": "Il nome viene dai cavalieri crociati: la loro tenuta di Kolòssi si chiamava la <lang xml:lang=\"fr-FR\">Grande Commanderie</lang>."
+  },
+  {
+   "scene": "hesiod",
+   "text": "E già il poeta greco Esiodo descriveva un vino di uve appassite di Cipro."
+  },
+  {
+   "scene": "oak",
+   "text": "Per legge deve invecchiare almeno due anni in botti di rovere."
+  },
+  {
+   "scene": "alc",
+   "text": "E la fermentazione arriva da sola a circa il 15% di alcol."
+  },
+  {
+   "scene": "pay",
+   "text": "Un dolce con un nome da cavalieri."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

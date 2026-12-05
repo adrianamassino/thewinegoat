@@ -1,0 +1,69 @@
+{
+ "topic": "carmignano",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "carmignano",
+ "labels": {
+  "a1": "Carmignano",
+  "a2": "un rosso protetto dal 1716",
+  "y1716": "1716: il bando di Cosimo III",
+  "four": "4 zone: Chianti · Carmignano · Pomino · Val d’Arno di Sopra",
+  "where": "colline di Carmignano · Prato",
+  "cab": "Sangiovese + Cabernet",
+  "y1975": "1975: la prima DOC con il Cabernet",
+  "docg": "DOCG 1990",
+  "rules": "Sangiovese 50%+ · Cabernet 10–20%",
+  "ris": "Riserva: 3 anni",
+  "end1": "Un rosso",
+  "end2": "protetto dal 1716"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Vicino a Firenze c’è un rosso protetto per legge già nel 1716: il Carmignano."
+  },
+  {
+   "scene": "y1716",
+   "text": "Quell’anno un bando del granduca Cosimo III de’ Medici fissò i confini di quattro zone del vino, e Carmignano era una di queste.",
+   "say": "Quell’anno un bando del granduca Còsimo terzo de’ Mèdici fissò i confini di quattro zone del vino, e Carmignano era una di queste."
+  },
+  {
+   "scene": "where",
+   "text": "La zona è piccola: le colline intorno a Carmignano, vicino a Prato."
+  },
+  {
+   "scene": "cab",
+   "text": "E qui, già nell’Ottocento, il Sangiovese si mescolava con il Cabernet."
+  },
+  {
+   "scene": "y1975",
+   "text": "Nel 1975 fu la prima DOC a permettere ufficialmente il Cabernet."
+  },
+  {
+   "scene": "docg",
+   "text": "Dal 1990 è DOCG.",
+   "say": "Dal 1990 è <sub alias=\"di o ci gi\">DOCG</sub>."
+  },
+  {
+   "scene": "rules",
+   "text": "Il Sangiovese deve essere almeno la metà, e il Cabernet tra il 10 e il 20%."
+  },
+  {
+   "scene": "ris",
+   "text": "E la Riserva deve invecchiare almeno tre anni."
+  },
+  {
+   "scene": "pay",
+   "text": "Un rosso protetto dal 1716."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

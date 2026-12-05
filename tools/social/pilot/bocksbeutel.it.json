@@ -1,0 +1,64 @@
+{
+ "topic": "bocksbeutel",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "bocksbeutel",
+ "labels": {
+  "a1": "Bocksbeutel",
+  "a2": "la bottiglia della Franconia",
+  "shape": "piatta e panciuta",
+  "eu": "forma protetta",
+  "where": "Franconia · Germania",
+  "others": "anche in Italia, Grecia, Portogallo",
+  "y1728": "1728: Würzburg",
+  "name": "libri di preghiera… o il caprone?",
+  "silvaner": "Silvaner",
+  "end1": "Una bottiglia",
+  "end2": "che si riconosce al volo"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In Franconia, in Germania, il vino ha una bottiglia tutta sua: il Bocksbeutel.",
+   "say": "In Franconia, in Germania, il vino ha una bottiglia tutta sua: il <lang xml:lang=\"de-DE\">Bocksbeutel</lang>."
+  },
+  {
+   "scene": "shape",
+   "text": "È piatta e panciuta, a forma di ellisse schiacciata."
+  },
+  {
+   "scene": "eu",
+   "text": "E la sua forma è protetta dall’Unione Europea."
+  },
+  {
+   "scene": "others",
+   "text": "Oltre alla Franconia la usano poche zone, anche in Italia, in Grecia e in Portogallo."
+  },
+  {
+   "scene": "y1728",
+   "text": "Nel 1728 il consiglio comunale di Würzburg decise di metterci i suoi vini migliori.",
+   "say": "Nel 1728 il consiglio comunale di <lang xml:lang=\"de-DE\">Würzburg</lang> decise di metterci i suoi vini migliori."
+  },
+  {
+   "scene": "name",
+   "text": "E il nome ha due spiegazioni: un sacchetto per i libri di preghiera, oppure una parte molto intima del caprone."
+  },
+  {
+   "scene": "silvaner",
+   "text": "Dentro c’è spesso il Silvaner, l’uva simbolo della Franconia."
+  },
+  {
+   "scene": "pay",
+   "text": "Una bottiglia che si riconosce al volo."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

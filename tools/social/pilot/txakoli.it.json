@@ -1,0 +1,72 @@
+{
+ "topic": "txakoli",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "txakoli",
+ "labels": {
+  "a1": "Txakoli",
+  "a2": "il bianco che si versa dall’alto",
+  "pour": "versato dall’alto: profumi e frizzante",
+  "grape": "Hondarrabi Zuri",
+  "style": "fresco · acidità vivace · fruttato",
+  "getaria": "Getaria · DO 1989",
+  "share": "quasi metà delle vigne",
+  "ix": "IX secolo",
+  "food": "pesce · frutti di mare · pintxos",
+  "end1": "Un bianco",
+  "end2": "da versare dall’alto"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Nei Paesi Baschi c’è un bianco che si versa dall’alto: il Txakoli.",
+   "say": "Nei Paesi Baschi c’è un bianco che si versa dall’alto: il <sub alias=\"Ciacolì\">Txakoli</sub>."
+  },
+  {
+   "scene": "pour",
+   "text": "Si versa da una certa altezza nel bicchiere, per liberare i profumi e dargli un leggero frizzante."
+  },
+  {
+   "scene": "grape",
+   "text": "L’uva principale è locale: l’Hondarrabi Zuri.",
+   "say": "L’uva principale è locale: l’<sub alias=\"Ondarràbi Sùri\">Hondarrabi Zuri</sub>."
+  },
+  {
+   "scene": "style",
+   "text": "È un bianco fresco, con un’acidità vivace e note fruttate."
+  },
+  {
+   "scene": "getaria",
+   "text": "La denominazione di Getaria è nata nel 1989.",
+   "say": "La denominazione di <sub alias=\"Ghetarìa\">Getaria</sub> è nata nel 1989."
+  },
+  {
+   "scene": "share",
+   "text": "E quasi metà delle sue vigne è proprio intorno a Getaria, sul mare.",
+   "say": "E quasi metà delle sue vigne è proprio intorno a <sub alias=\"Ghetarìa\">Getaria</sub>, sul mare."
+  },
+  {
+   "scene": "ix",
+   "text": "Nelle fattorie basche, secondo i documenti, si faceva vino già nel IX secolo.",
+   "say": "Nelle fattorie basche, secondo i documenti, si faceva vino già nel nono secolo."
+  },
+  {
+   "scene": "food",
+   "text": "Si beve con pesce, frutti di mare e pintxos.",
+   "say": "Si beve con pesce, frutti di mare e <sub alias=\"pìncios\">pintxos</sub>."
+  },
+  {
+   "scene": "pay",
+   "text": "Un bianco da versare dall’alto."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

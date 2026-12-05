@@ -1,0 +1,71 @@
+{
+ "topic": "bikaver",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "bikaver",
+ "labels": {
+  "a1": "Egri Bikavér",
+  "a2": "sangue di toro",
+  "where": "Eger · Ungheria del nord",
+  "y1552": "1552: l’assedio di Eger",
+  "beards": "barbe rosse = sangue di toro?",
+  "myth": "solo una leggenda",
+  "y1846": "1846: il nome per iscritto",
+  "blend": "almeno 3 varietà · Kékfrankos",
+  "superior": "Superior: 5 varietà, 1 anno in botte",
+  "end1": "Un rosso",
+  "end2": "nato da una leggenda"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In Ungheria c’è un rosso che si chiama sangue di toro: l’Egri Bikavér.",
+   "say": "In Ungheria c’è un rosso che si chiama sangue di toro: l’<lang xml:lang=\"hu-HU\">Egri Bikavér</lang>."
+  },
+  {
+   "scene": "where",
+   "text": "Si fa intorno alla città di Eger, nel nord dell’Ungheria.",
+   "say": "Si fa intorno alla città di <lang xml:lang=\"hu-HU\">Eger</lang>, nel nord dell’Ungheria."
+  },
+  {
+   "scene": "siege",
+   "text": "La leggenda racconta che nel 1552, durante l’assedio turco di Eger, i difensori bevevano vino rosso.",
+   "say": "La leggenda racconta che nel 1552, durante l’assedio turco di <lang xml:lang=\"hu-HU\">Eger</lang>, i difensori bevevano vino rosso."
+  },
+  {
+   "scene": "beards",
+   "text": "I turchi videro le loro barbe rosse, e pensarono che bevessero sangue di toro."
+  },
+  {
+   "scene": "myth",
+   "text": "Ma probabilmente è solo una leggenda: le uve rosse arrivarono in Ungheria più tardi."
+  },
+  {
+   "scene": "y1846",
+   "text": "Il nome Bikavér compare per iscritto nel 1846, in una canzone di un poeta ungherese.",
+   "say": "Il nome <lang xml:lang=\"hu-HU\">Bikavér</lang> compare per iscritto nel 1846, in una canzone di un poeta ungherese."
+  },
+  {
+   "scene": "blend",
+   "text": "Non nasce da un’uva sola: è un taglio di almeno tre varietà, e la più importante è il Kékfrankos.",
+   "say": "Non nasce da un’uva sola: è un taglio di almeno tre varietà, e la più importante è il <lang xml:lang=\"hu-HU\">Kékfrankos</lang>."
+  },
+  {
+   "scene": "superior",
+   "text": "Nella versione Superior le varietà sono almeno cinque, e il vino resta almeno un anno in botte."
+  },
+  {
+   "scene": "pay",
+   "text": "Un rosso nato da una leggenda."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
