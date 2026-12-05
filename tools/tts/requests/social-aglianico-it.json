@@ -1,17 +1,18 @@
 {
- "note": "reel aglianico (it)",
+ "note": "Aglianico: stress on Agliànico and Vùlture, DOCG spelled out",
  "clips": [
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Il Taurasi lo chiamano il Barolo del Sud. Il segreto è la sua uva: l’Aglianico."
+   "text": "Il Taurasi lo chiamano il Barolo del Sud. Il segreto è la sua uva: l’Agliànico."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "In Campania, vicino ad Avellino, nasce il Taurasi: DOCG dal 1993."
+   "text": "In Campania, vicino ad Avellino, nasce il Taurasi: <sub alias=\"di o ci gi\">DOCG</sub> dal 1993.",
+   "ssml": "In Campania, vicino ad Avellino, nasce il Taurasi: <sub alias=\"di o ci gi\">DOCG</sub> dal 1993."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "In Basilicata cresce sul Vulture, un vulcano spento."
+   "text": "In Basilicata cresce sul Vùlture, un vulcano spento."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",

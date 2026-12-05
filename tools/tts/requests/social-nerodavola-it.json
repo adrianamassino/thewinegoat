@@ -1,13 +1,13 @@
 {
- "note": "reel nerodavola (it)",
+ "note": "Nero d'Avola: stress on Àvola, DOCG spelled out",
  "clips": [
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Il nome dice da dove viene: Nero d’Avola, il nero di Avola."
+   "text": "Il nome dice da dove viene: Nero d’Àvola, il nero di Àvola."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Avola è una cittadina vicino a Siracusa, nel sud-est della Sicilia."
+   "text": "Àvola è una cittadina vicino a Siracusa, nel sud-est della Sicilia."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -15,7 +15,7 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Per questo lo chiamano anche Calabrese, ma la Calabria non c’entra: in dialetto voleva dire uva di Avola."
+   "text": "Per questo lo chiamano anche Calabrese, ma la Calabria non c’entra: in dialetto voleva dire uva di Àvola."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -27,11 +27,12 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "E insieme al Frappato fa il Cerasuolo di Vittoria, l’unica DOCG della Sicilia."
+   "text": "E insieme al Frappato fa il Cerasuolo di Vittoria, l’unica <sub alias=\"di o ci gi\">DOCG</sub> della Sicilia.",
+   "ssml": "E insieme al Frappato fa il Cerasuolo di Vittoria, l’unica <sub alias=\"di o ci gi\">DOCG</sub> della Sicilia."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Il nero di Avola, ormai, è di tutta la Sicilia."
+   "text": "Il nero di Àvola, ormai, è di tutta la Sicilia."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",

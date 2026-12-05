@@ -21,15 +21,18 @@
  "lines": [
   {
    "scene": "hook",
-   "text": "Il Taurasi lo chiamano il Barolo del Sud. Il segreto è la sua uva: l’Aglianico."
+   "text": "Il Taurasi lo chiamano il Barolo del Sud. Il segreto è la sua uva: l’Aglianico.",
+   "say": "Il Taurasi lo chiamano il Barolo del Sud. Il segreto è la sua uva: l’Agliànico."
   },
   {
    "scene": "where",
-   "text": "In Campania, vicino ad Avellino, nasce il Taurasi: DOCG dal 1993."
+   "text": "In Campania, vicino ad Avellino, nasce il Taurasi: DOCG dal 1993.",
+   "say": "In Campania, vicino ad Avellino, nasce il Taurasi: <sub alias=\"di o ci gi\">DOCG</sub> dal 1993."
   },
   {
    "scene": "vulture",
-   "text": "In Basilicata cresce sul Vulture, un vulcano spento."
+   "text": "In Basilicata cresce sul Vulture, un vulcano spento.",
+   "say": "In Basilicata cresce sul Vùlture, un vulcano spento."
   },
   {
    "scene": "late",
