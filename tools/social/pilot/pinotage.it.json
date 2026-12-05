@@ -1,0 +1,82 @@
+{
+ "topic": "pinotage",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "pinotage",
+ "labels": {
+  "a1": "Pinotage:",
+  "a2": "nato in un giardino",
+  "y1925": "1925",
+  "sa": "Stellenbosch, Sudafrica",
+  "pn": "Pinot Nero",
+  "cin": "Cinsault",
+  "herm": "Hermitage",
+  "plus": "Pinot + Hermitage",
+  "four": "4 piantine",
+  "forgot": "dimenticate",
+  "saved": "salvate",
+  "y1959": "1959",
+  "berries": "frutti di bosco",
+  "soft": "tannini morbidi",
+  "symbol": "l’uva simbolo del Sudafrica",
+  "end1": "Nato in un giardino,",
+  "end2": "salvato appena in tempo"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Il Pinotage è nato in un giardino, e per poco non è andato perso.",
+   "say": "Il <lang xml:lang=\"fr-FR\">Pinotage</lang> è nato in un giardino, e per poco non è andato perso."
+  },
+  {
+   "scene": "cross",
+   "text": "Nel 1925 il professor Abraham Perold, a Stellenbosch in Sudafrica, piantò i semi di un incrocio tra Pinot Nero e Cinsault.",
+   "say": "Nel 1925 il professor Abraham Pèrold, a <lang xml:lang=\"en-GB\">Stellenbosch</lang> in Sudafrica, piantò i semi di un incrocio tra Pinot Nero e <lang xml:lang=\"fr-FR\">Cinsault</lang>."
+  },
+  {
+   "scene": "name",
+   "text": "Allora lì il Cinsault si chiamava Hermitage: Pinot più Hermitage, Pinotage.",
+   "say": "Allora lì il <lang xml:lang=\"fr-FR\">Cinsault</lang> si chiamava <lang xml:lang=\"fr-FR\">Hermitage</lang>: Pinot più <lang xml:lang=\"fr-FR\">Hermitage</lang>, <lang xml:lang=\"fr-FR\">Pinotage</lang>."
+  },
+  {
+   "scene": "seeds",
+   "text": "Nacquero quattro piantine, nel suo giardino."
+  },
+  {
+   "scene": "forgot",
+   "text": "Poi Perold cambiò lavoro, e le piantine furono dimenticate.",
+   "say": "Poi Pèrold cambiò lavoro, e le piantine furono dimenticate."
+  },
+  {
+   "scene": "saved",
+   "text": "Le salvò un giovane docente, Charlie Niehaus, che le trapiantò in un vivaio.",
+   "say": "Le salvò un giovane docente, <lang xml:lang=\"en-GB\">Charlie Niehaus</lang>, che le trapiantò in un vivaio."
+  },
+  {
+   "scene": "first",
+   "text": "Il primo vino con il nome Pinotage in etichetta è del 1959.",
+   "say": "Il primo vino con il nome <lang xml:lang=\"fr-FR\">Pinotage</lang> in etichetta è del 1959."
+  },
+  {
+   "scene": "taste",
+   "text": "Profuma di frutti di bosco, con tannini morbidi."
+  },
+  {
+   "scene": "today",
+   "text": "Oggi è l’uva simbolo del Sudafrica."
+  },
+  {
+   "scene": "pay",
+   "text": "Nato in un giardino, e salvato appena in tempo."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

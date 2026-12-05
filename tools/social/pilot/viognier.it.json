@@ -1,0 +1,70 @@
+{
+ "topic": "viognier",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "viognier",
+ "labels": {
+  "a1": "Viognier:",
+  "a2": "l’uva quasi scomparsa",
+  "y60": "anni ’60",
+  "ha": "meno di 15 ettari",
+  "condrieu": "Condrieu · Rodano",
+  "hard": "pochi acini",
+  "apricot": "albicocca",
+  "peach": "pesca",
+  "flowers": "fiori",
+  "full": "pieno e morbido",
+  "lowacid": "poca acidità",
+  "cr": "Côte-Rôtie",
+  "pct": "fino al 20%",
+  "world": "oggi in tutto il mondo",
+  "end1": "Un’uva salvata",
+  "end2": "dal suo profumo"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Negli anni Sessanta il Viognier stava per scomparire.",
+   "say": "Negli anni Sessanta il <lang xml:lang=\"fr-FR\">Viognier</lang> stava per scomparire."
+  },
+  {
+   "scene": "few",
+   "text": "Ne restavano meno di quindici ettari, quasi tutti a Condrieu, nella valle del Rodano.",
+   "say": "Ne restavano meno di quindici ettari, quasi tutti a <lang xml:lang=\"fr-FR\">Condrieu</lang>, nella valle del Ròdano."
+  },
+  {
+   "scene": "hard",
+   "text": "Era un’uva difficile: molti fiori non diventano acini, e il raccolto è scarso."
+  },
+  {
+   "scene": "aroma",
+   "text": "Ma il suo vino è unico: profuma di albicocca, di pesca e di fiori."
+  },
+  {
+   "scene": "body",
+   "text": "È un bianco pieno e morbido, con poca acidità."
+  },
+  {
+   "scene": "cote",
+   "text": "Nella vicina Côte-Rôtie si può fermentare insieme al Syrah, fino al 20%: un’uva bianca dentro un vino rosso.",
+   "say": "Nella vicina <lang xml:lang=\"fr-FR\">Côte-Rôtie</lang> si può fermentare insieme al <lang xml:lang=\"fr-FR\">Syrah</lang>, fino al 20%: un’uva bianca dentro un vino rosso."
+  },
+  {
+   "scene": "world",
+   "text": "Poi è tornato di moda: oggi si coltiva in tutto il mondo, dalla California all’Australia."
+  },
+  {
+   "scene": "pay",
+   "text": "Un’uva salvata dal suo profumo."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

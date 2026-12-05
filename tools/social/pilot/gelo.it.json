@@ -1,0 +1,74 @@
+{
+ "topic": "gelo",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "gelo",
+ "labels": {
+  "a1": "Fuochi",
+  "a2": "nel vigneto",
+  "buds": "gemme",
+  "april": "aprile",
+  "m3": "-2 / -3 °C",
+  "candles": "candele antigelo",
+  "c12": "+1 / +2 °C",
+  "water": "acqua",
+  "ice": "ghiaccio: circa 0 °C",
+  "fans": "ventilatori",
+  "heli": "elicotteri",
+  "chablis": "Chablis, Borgogna",
+  "end1": "Una notte di fuochi,",
+  "end2": "per salvare un anno di vino"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Di notte, in primavera, alcuni vigneti si accendono di migliaia di fuochi."
+  },
+  {
+   "scene": "buds",
+   "text": "In aprile la vite mette le prime gemme, delicatissime."
+  },
+  {
+   "scene": "frost",
+   "text": "Basta una gelata di due o tre gradi sotto zero per bruciarle, e si può perdere gran parte del raccolto."
+  },
+  {
+   "scene": "candles",
+   "text": "Allora i viticoltori accendono tra i filari grandi candele di paraffina."
+  },
+  {
+   "scene": "heat",
+   "text": "Scaldano l’aria di uno o due gradi: abbastanza per salvare le gemme."
+  },
+  {
+   "scene": "water",
+   "text": "Altri fanno il contrario: spruzzano acqua sulle viti."
+  },
+  {
+   "scene": "ice",
+   "text": "Mentre l’acqua gela, libera calore, e tiene le gemme intorno a zero gradi."
+  },
+  {
+   "scene": "fans",
+   "text": "E c’è chi usa grandi ventilatori, o perfino gli elicotteri, per rimescolare l’aria."
+  },
+  {
+   "scene": "chablis",
+   "text": "In Chablis, in Borgogna, queste notti di fuochi sono famose.",
+   "say": "In <lang xml:lang=\"fr-FR\">Chablis</lang>, in Borgogna, queste notti di fuochi sono famose."
+  },
+  {
+   "scene": "pay",
+   "text": "Una notte di fuochi, per salvare un anno di vino."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
