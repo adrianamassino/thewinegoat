@@ -1,5 +1,5 @@
 {
- "note": "group 28: dosaggio",
+ "note": "group 28: sweetness, ending without a final Brut",
  "clips": [
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -39,8 +39,8 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "<lang xml:lang=\"en-US\">Extra Dry</lang>: più dolce di un Brut.",
-   "ssml": "<lang xml:lang=\"en-US\">Extra Dry</lang>: più dolce di un Brut."
+   "text": "Il Brut è più secco dell’<lang xml:lang=\"en-US\">Extra Dry</lang>.",
+   "ssml": "Il Brut è più secco dell’<lang xml:lang=\"en-US\">Extra Dry</lang>."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",

@@ -13,8 +13,8 @@
   "zero": "Dosaggio zero: meno di 3 g/l",
   "xbrut": "Extra Brut: 0–6 g/l",
   "tol": "tolleranza: 3 g/l",
-  "end1": "Extra Dry:",
-  "end2": "più dolce di un Brut"
+  "end1": "Il Brut",
+  "end2": "è più secco dell’Extra Dry"
  },
  "lines": [
   {
@@ -55,8 +55,8 @@
   },
   {
    "scene": "pay",
-   "text": "Extra Dry: più dolce di un Brut.",
-   "say": "<lang xml:lang=\"en-US\">Extra Dry</lang>: più dolce di un Brut."
+   "text": "Il Brut è più secco dell’Extra Dry.",
+   "say": "Il Brut è più secco dell’<lang xml:lang=\"en-US\">Extra Dry</lang>."
   },
   {
    "scene": "ask",
