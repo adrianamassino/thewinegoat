@@ -1,0 +1,134 @@
+{
+ "id": "carmenere",
+ "lang": "it",
+ "topic": "carmenere",
+ "labels": {
+  "merlot": "Merlot",
+  "a1": "Un’altra uva,",
+  "a2": "creduta scomparsa",
+  "carmenere": "Carmenère",
+  "bordeaux": "Bordeaux",
+  "c18": "XVIII secolo",
+  "phyl": "fillossera",
+  "c19": "fine Ottocento",
+  "gone": "quasi scomparsa",
+  "hard": "difficile da coltivare",
+  "chile": "Cile",
+  "before": "pochi anni prima",
+  "century": "oltre un secolo",
+  "y1994": "1994",
+  "expert": "Jean-Michel Boursiquot",
+  "day": "giornata del Carmenère",
+  "carmin": "carminio",
+  "blackfruit": "frutti neri",
+  "spice": "spezie",
+  "pepper": "peperone verde",
+  "soft": "tannini morbidi",
+  "end1": "Perduta in Francia,",
+  "end2": "ritrovata in Cile",
+  "comment": "Mandalo a quell’amico"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Per più di cent’anni, in Cile, l’hanno chiamata Merlot.",
+   "t": 0.35,
+   "d": 3.567
+  },
+  {
+   "i": 1,
+   "scene": "hook",
+   "text": "Ma era un’altra uva, che in Francia credevano scomparsa.",
+   "t": 4.117,
+   "d": 3.315
+  },
+  {
+   "i": 2,
+   "scene": "bordeaux",
+   "text": "È il Carmenère, un’antica uva di Bordeaux, molto coltivata nel Settecento.",
+   "t": 7.851,
+   "d": 4.582
+  },
+  {
+   "i": 3,
+   "scene": "phyl",
+   "text": "Poi, alla fine dell’Ottocento, la fillossera distrusse i vigneti francesi, e quasi nessuno la ripiantò: era troppo difficile da coltivare.",
+   "t": 12.853,
+   "d": 8.171
+  },
+  {
+   "i": 4,
+   "scene": "chile",
+   "text": "Ma pochi anni prima alcune viti erano partite per il Cile.",
+   "t": 21.444,
+   "d": 2.977
+  },
+  {
+   "i": 5,
+   "scene": "confused",
+   "text": "Lì crebbe insieme al Merlot, e per oltre un secolo nessuno notò la differenza.",
+   "t": 24.841,
+   "d": 4.365
+  },
+  {
+   "i": 6,
+   "scene": "found",
+   "text": "Nel 1994 un esperto di vitigni francese, Jean-Michel Boursiquot, la riconobbe: era Carmenère.",
+   "t": 29.626,
+   "d": 7.177
+  },
+  {
+   "i": 7,
+   "scene": "day",
+   "text": "Era il 24 novembre: oggi, in Cile, è la giornata del Carmenère.",
+   "t": 37.223,
+   "d": 4.877
+  },
+  {
+   "i": 8,
+   "scene": "name",
+   "text": "Il nome viene da carminio: in autunno le sue foglie diventano rosso fuoco.",
+   "t": 42.52,
+   "d": 4.331
+  },
+  {
+   "i": 9,
+   "scene": "taste",
+   "text": "Nel bicchiere: frutti neri, spezie e una nota di peperone verde, con tannini morbidi.",
+   "t": 47.271,
+   "d": 5.652
+  },
+  {
+   "i": 10,
+   "scene": "pay",
+   "text": "Un’uva perduta in Francia, ritrovata dall’altra parte del mondo.",
+   "t": 53.343,
+   "d": 3.834
+  },
+  {
+   "i": 11,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 57.877,
+   "d": 0.902
+  },
+  {
+   "i": 12,
+   "scene": "ask",
+   "text": "Mandalo all’amico che ama i rossi del Cile.",
+   "t": 58.979,
+   "d": 2.383
+  },
+  {
+   "i": 13,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 62.262,
+   "d": 5.154
+  }
+ ],
+ "dur": 70.62,
+ "voiceEnd": 67.42
+}
