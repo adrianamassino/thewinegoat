@@ -1,0 +1,100 @@
+{
+ "id": "dosaggio",
+ "lang": "it",
+ "topic": "dosaggio",
+ "labels": {
+  "a1": "Brut o Extra Dry?",
+  "a2": "chi è più dolce",
+  "brut": "Brut: meno di 12 g/l",
+  "xdry": "Extra Dry: 12–17 g/l",
+  "dry": "Dry: 17–32 g/l",
+  "demi": "Demi-Sec: 32–50 g/l · Dolce: oltre 50",
+  "zero": "Dosaggio zero: meno di 3 g/l",
+  "xbrut": "Extra Brut: 0–6 g/l",
+  "tol": "tolleranza: 3 g/l",
+  "end1": "Il Brut",
+  "end2": "è più secco dell’Extra Dry"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Brut o Extra Dry: quale spumante è più dolce? Non quello che pensi.",
+   "t": 0.35,
+   "d": 4.638
+  },
+  {
+   "i": 1,
+   "scene": "brut",
+   "text": "Un Brut ha meno di 12 grammi di zucchero per litro.",
+   "t": 5.408,
+   "d": 2.872
+  },
+  {
+   "i": 2,
+   "scene": "xdry",
+   "text": "Un Extra Dry ne ha tra 12 e 17: quindi è più dolce del Brut.",
+   "t": 8.7,
+   "d": 4.512
+  },
+  {
+   "i": 3,
+   "scene": "dry",
+   "text": "Il Dry, o secco, va da 17 a 32 grammi.",
+   "t": 13.633,
+   "d": 3.708
+  },
+  {
+   "i": 4,
+   "scene": "demi",
+   "text": "Il Demi-Sec da 32 a 50, e il Dolce oltre 50.",
+   "t": 17.76,
+   "d": 4.27
+  },
+  {
+   "i": 5,
+   "scene": "zero",
+   "text": "All’opposto c’è il Dosaggio zero: meno di 3 grammi, e nessuno zucchero aggiunto dopo la seconda fermentazione.",
+   "t": 22.45,
+   "d": 6.401
+  },
+  {
+   "i": 6,
+   "scene": "xbrut",
+   "text": "E l’Extra Brut sta tra 0 e 6 grammi.",
+   "t": 29.271,
+   "d": 2.536
+  },
+  {
+   "i": 7,
+   "scene": "tol",
+   "text": "Rispetto all’etichetta è ammessa una differenza massima di 3 grammi per litro.",
+   "t": 32.227,
+   "d": 4.074
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Il Brut è più secco dell’Extra Dry.",
+   "t": 36.721,
+   "d": 2.09
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 39.511,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 41.313,
+   "d": 5.154
+  }
+ ],
+ "dur": 49.67,
+ "voiceEnd": 46.47
+}

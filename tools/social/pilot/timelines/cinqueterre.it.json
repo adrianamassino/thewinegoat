@@ -1,0 +1,100 @@
+{
+ "id": "cinqueterre",
+ "lang": "it",
+ "topic": "cinqueterre",
+ "labels": {
+  "a1": "Cinque Terre",
+  "a2": "vigne a picco sul mare",
+  "y1973": "DOC dal 1973",
+  "walls": "muretti a secco · pendenze 35–50%",
+  "hand": "lavoro quasi tutto a mano",
+  "rail": "monorotaie con carrelli",
+  "grapes": "Bosco · Albarola · Vermentino",
+  "sciac": "Sciacchetrà: uve appassite",
+  "rules": "almeno 19 gradi · in vendita dal 1° ottobre dell’anno dopo",
+  "end1": "Un vino dolce",
+  "end2": "da vigne a picco sul mare"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Nelle Cinque Terre le vigne stanno su terrazze a picco sul mare.",
+   "t": 0.35,
+   "d": 3.345
+  },
+  {
+   "i": 1,
+   "scene": "y1973",
+   "text": "La DOC Cinque Terre è nata nel 1973.",
+   "t": 4.115,
+   "d": 3.442
+  },
+  {
+   "i": 2,
+   "scene": "walls",
+   "text": "Le terrazze sono sostenute da muretti a secco, su pendenze tra il 35 e il 50%.",
+   "t": 7.977,
+   "d": 5.7
+  },
+  {
+   "i": 3,
+   "scene": "hand",
+   "text": "Il lavoro in vigna si fa quasi tutto a mano.",
+   "t": 14.097,
+   "d": 2.41
+  },
+  {
+   "i": 4,
+   "scene": "rail",
+   "text": "E per salire e scendere si usano piccole monorotaie con dei carrelli.",
+   "t": 16.927,
+   "d": 3.78
+  },
+  {
+   "i": 5,
+   "scene": "grapes",
+   "text": "Le uve principali sono Bosco, Albarola e Vermentino.",
+   "t": 21.127,
+   "d": 3.521
+  },
+  {
+   "i": 6,
+   "scene": "sciac",
+   "text": "Con le uve lasciate appassire si fa lo Sciacchetrà, un vino dolce.",
+   "t": 25.068,
+   "d": 3.86
+  },
+  {
+   "i": 7,
+   "scene": "rules",
+   "text": "Deve avere almeno 19 gradi in tutto, e si vende solo dal primo ottobre dell’anno dopo la vendemmia.",
+   "t": 29.347,
+   "d": 5.535
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Un vino dolce, da vigne a picco sul mare.",
+   "t": 35.302,
+   "d": 2.756
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 38.758,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 40.56,
+   "d": 5.154
+  }
+ ],
+ "dur": 48.91,
+ "voiceEnd": 45.71
+}

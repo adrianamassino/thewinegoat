@@ -1,0 +1,92 @@
+{
+ "id": "tavel",
+ "lang": "it",
+ "topic": "tavel",
+ "labels": {
+  "a1": "Tavel",
+  "a2": "la denominazione del solo rosato",
+  "where": "valle del Rodano · vicino ad Avignone",
+  "y1936": "AOC dal 1936",
+  "grapes": "una decina di varietà",
+  "y1969": "Syrah e Mourvèdre: dal 1969",
+  "soils": "calcare · sabbia · ciottoli arrotondati",
+  "fans": "Luigi XIV · i papi di Avignone · Hemingway",
+  "end1": "Un rosato",
+  "end2": "con una denominazione tutta sua"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In Francia c’è una denominazione dove si fa solo rosato: Tavel.",
+   "t": 0.35,
+   "d": 3.986
+  },
+  {
+   "i": 1,
+   "scene": "where",
+   "text": "È nella valle del Rodano, poco a nord di Avignone, di fronte a Châteauneuf-du-Pape.",
+   "t": 4.756,
+   "d": 4.646
+  },
+  {
+   "i": 2,
+   "scene": "y1936",
+   "text": "È AOC dal 1936.",
+   "t": 9.822,
+   "d": 2.443
+  },
+  {
+   "i": 3,
+   "scene": "grapes",
+   "text": "Si può fare con una decina di varietà, tra cui Grenache e Cinsault.",
+   "t": 12.685,
+   "d": 3.853
+  },
+  {
+   "i": 4,
+   "scene": "y1969",
+   "text": "Syrah e Mourvèdre sono ammessi solo dal 1969.",
+   "t": 16.958,
+   "d": 3.781
+  },
+  {
+   "i": 5,
+   "scene": "soils",
+   "text": "I suoli cambiano molto: calcare, sabbia e grandi ciottoli arrotondati.",
+   "t": 21.158,
+   "d": 4.745
+  },
+  {
+   "i": 6,
+   "scene": "fans",
+   "text": "E si racconta che lo apprezzassero Luigi XIV, i papi di Avignone e perfino Hemingway.",
+   "t": 26.323,
+   "d": 5.473
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Un rosato con una denominazione tutta sua.",
+   "t": 32.217,
+   "d": 2.631
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 35.548,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 37.35,
+   "d": 5.154
+  }
+ ],
+ "dur": 45.7,
+ "voiceEnd": 42.5
+}

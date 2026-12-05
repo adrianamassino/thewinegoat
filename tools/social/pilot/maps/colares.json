@@ -1,0 +1,47 @@
+{
+ "var": "COLARESMAP",
+ "boxes": {
+  "co": {
+   "lon": [
+    -9.7,
+    -8.9
+   ],
+   "lat": [
+    38.5,
+    39.1
+   ],
+   "w": 1000,
+   "tol": 0.0008,
+   "countries": [
+    "PRT"
+   ],
+   "provinces": {
+    "PRT": [
+     "Lisboa",
+     "Setúbal"
+    ]
+   },
+   "rivers": [
+    "Tejo"
+   ],
+   "pts": {
+    "colares": [
+     -9.447,
+     38.799
+    ],
+    "sintra": [
+     -9.378,
+     38.8
+    ],
+    "lisbona": [
+     -9.139,
+     38.722
+    ],
+    "roca": [
+     -9.5,
+     38.781
+    ]
+   }
+  }
+ }
+}

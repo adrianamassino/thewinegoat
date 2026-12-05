@@ -1,0 +1,100 @@
+{
+ "id": "colares",
+ "lang": "it",
+ "topic": "colares",
+ "labels": {
+  "a1": "Colares",
+  "a2": "il vino nato nella sabbia",
+  "where": "costa atlantica · tra l’oceano e Sintra",
+  "y1908": "zona delimitata nel 1908",
+  "sand": "radici fino all’argilla",
+  "phyllo": "nella sabbia la fillossera non sopravvive",
+  "franco": "viti a piede franco",
+  "grapes": "rosso: Ramisco 80%+ · bianco: Malvasia de Colares 80%+",
+  "wind": "barriere di canne contro il vento salato",
+  "end1": "Un vino",
+  "end2": "nato nella sabbia"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In Portogallo c’è un vino che nasce nella sabbia, in riva all’oceano: il Colares.",
+   "t": 0.35,
+   "d": 5.047
+  },
+  {
+   "i": 1,
+   "scene": "where",
+   "text": "Si fa sulla costa atlantica, a nord-ovest di Lisbona, tra l’oceano e i monti di Sintra.",
+   "t": 5.817,
+   "d": 5.361
+  },
+  {
+   "i": 2,
+   "scene": "y1908",
+   "text": "La zona fu delimitata nel 1908: una delle prime del Portogallo.",
+   "t": 11.598,
+   "d": 4.563
+  },
+  {
+   "i": 3,
+   "scene": "sand",
+   "text": "Le viti si piantano nella sabbia, e le radici scendono fino allo strato di argilla.",
+   "t": 16.581,
+   "d": 4.813
+  },
+  {
+   "i": 4,
+   "scene": "phyllo",
+   "text": "E nella sabbia la fillossera non riesce a sopravvivere.",
+   "t": 21.814,
+   "d": 2.811
+  },
+  {
+   "i": 5,
+   "scene": "franco",
+   "text": "Per questo le viti non sono innestate: lo impone il disciplinare.",
+   "t": 25.045,
+   "d": 3.761
+  },
+  {
+   "i": 6,
+   "scene": "grapes",
+   "text": "Il rosso è almeno all’80% Ramisco, il bianco almeno all’80% Malvasia de Colares.",
+   "t": 29.227,
+   "d": 6.135
+  },
+  {
+   "i": 7,
+   "scene": "wind",
+   "text": "E barriere di canne proteggono le viti basse dal vento salato dell’oceano.",
+   "t": 35.782,
+   "d": 3.931
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Un vino nato nella sabbia.",
+   "t": 40.133,
+   "d": 1.609
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 42.442,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 44.244,
+   "d": 5.154
+  }
+ ],
+ "dur": 52.6,
+ "voiceEnd": 49.4
+}

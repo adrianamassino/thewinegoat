@@ -1,0 +1,63 @@
+{
+ "var": "CINQUETERREMAP",
+ "boxes": {
+  "lt": {
+   "lon": [
+    9.0,
+    10.3
+   ],
+   "lat": [
+    43.8,
+    44.6
+   ],
+   "w": 1000,
+   "tol": 0.0012,
+   "countries": [
+    "ITA"
+   ],
+   "regions": {
+    "ITA": [
+     "Liguria",
+     "Toscana",
+     "Emilia-Romagna"
+    ]
+   },
+   "provinces": {
+    "ITA": [
+     "La Spezia",
+     "Genova"
+    ]
+   },
+   "pts": {
+    "monterosso": [
+     9.654,
+     44.146
+    ],
+    "vernazza": [
+     9.684,
+     44.135
+    ],
+    "corniglia": [
+     9.709,
+     44.12
+    ],
+    "manarola": [
+     9.728,
+     44.107
+    ],
+    "riomaggiore": [
+     9.737,
+     44.099
+    ],
+    "laspezia": [
+     9.824,
+     44.102
+    ],
+    "genova": [
+     8.934,
+     44.407
+    ]
+   }
+  }
+ }
+}

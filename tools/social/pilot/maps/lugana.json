@@ -1,0 +1,64 @@
+{
+ "var": "LUGANAMAP",
+ "boxes": {
+  "lg": {
+   "lon": [
+    10.35,
+    10.95
+   ],
+   "lat": [
+    45.28,
+    45.68
+   ],
+   "w": 1000,
+   "tol": 0.0006,
+   "countries": [
+    "ITA"
+   ],
+   "regions": {
+    "ITA": [
+     "Lombardia",
+     "Veneto"
+    ]
+   },
+   "provinces": {
+    "ITA": [
+     "Brescia",
+     "Verona",
+     "Mantova"
+    ]
+   },
+   "lakes": "all",
+   "pts": {
+    "sirmione": [
+     10.607,
+     45.492
+    ],
+    "desenzano": [
+     10.54,
+     45.47
+    ],
+    "lonato": [
+     10.484,
+     45.461
+    ],
+    "pozzolengo": [
+     10.632,
+     45.405
+    ],
+    "peschiera": [
+     10.691,
+     45.439
+    ],
+    "verona": [
+     10.992,
+     45.438
+    ],
+    "brescia": [
+     10.22,
+     45.541
+    ]
+   }
+  }
+ }
+}

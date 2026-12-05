@@ -1,0 +1,100 @@
+{
+ "id": "lugana",
+ "lang": "it",
+ "topic": "lugana",
+ "labels": {
+  "a1": "Lugana",
+  "a2": "il bianco tra due regioni",
+  "where": "sud del lago di Garda · Lombardia e Veneto",
+  "y1967": "DOC dal 1967",
+  "grape": "Turbiana: almeno il 90%",
+  "soil": "argille di origine morenica",
+  "types": "Superiore · Riserva · Vendemmia Tardiva · Spumante",
+  "riserva": "Riserva: 24 mesi, 6 in bottiglia",
+  "history": "citato già nel Cinquecento",
+  "end1": "Un bianco",
+  "end2": "tra due regioni"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Sul lago di Garda c’è un bianco a cavallo tra due regioni: il Lugana.",
+   "t": 0.35,
+   "d": 4.14
+  },
+  {
+   "i": 1,
+   "scene": "where",
+   "text": "La zona è a sud del lago, tra Lombardia e Veneto: Sirmione, Desenzano, Lonato, Pozzolengo e Peschiera.",
+   "t": 4.91,
+   "d": 7.601
+  },
+  {
+   "i": 2,
+   "scene": "y1967",
+   "text": "È DOC dal 1967.",
+   "t": 12.931,
+   "d": 2.471
+  },
+  {
+   "i": 3,
+   "scene": "grape",
+   "text": "Almeno il 90% è Turbiana, chiamata anche Trebbiano di Lugana.",
+   "t": 15.822,
+   "d": 4.2
+  },
+  {
+   "i": 4,
+   "scene": "soil",
+   "text": "I suoli sono argille di origine morenica: dure con la siccità, fangose con la pioggia.",
+   "t": 20.443,
+   "d": 5.369
+  },
+  {
+   "i": 5,
+   "scene": "types",
+   "text": "Oltre al Lugana ci sono il Superiore, la Riserva, la Vendemmia Tardiva e lo Spumante.",
+   "t": 26.232,
+   "d": 5.372
+  },
+  {
+   "i": 6,
+   "scene": "riserva",
+   "text": "La Riserva deve invecchiare almeno ventiquattro mesi, di cui sei in bottiglia.",
+   "t": 32.024,
+   "d": 4.467
+  },
+  {
+   "i": 7,
+   "scene": "history",
+   "text": "E il vino di queste parti compare già in documenti del Cinquecento.",
+   "t": 36.912,
+   "d": 3.526
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Un bianco tra due regioni.",
+   "t": 40.858,
+   "d": 1.66
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 43.218,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 45.02,
+   "d": 5.154
+  }
+ ],
+ "dur": 53.37,
+ "voiceEnd": 50.17
+}

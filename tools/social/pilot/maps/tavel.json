@@ -1,0 +1,54 @@
+{
+ "var": "TAVELMAP",
+ "boxes": {
+  "tv": {
+   "lon": [
+    4.4,
+    5.2
+   ],
+   "lat": [
+    43.75,
+    44.25
+   ],
+   "w": 1000,
+   "tol": 0.0008,
+   "countries": [
+    "FRA"
+   ],
+   "provinces": {
+    "FRA": [
+     "Gard",
+     "Vaucluse",
+     "Bouches-du-Rhône",
+     "Ardèche",
+     "Drôme"
+    ]
+   },
+   "rivers": [
+    "Rhône"
+   ],
+   "pts": {
+    "tavel": [
+     4.698,
+     44.012
+    ],
+    "avignone": [
+     4.806,
+     43.949
+    ],
+    "chateauneuf": [
+     4.832,
+     44.056
+    ],
+    "orange": [
+     4.808,
+     44.138
+    ],
+    "nimes": [
+     4.36,
+     43.837
+    ]
+   }
+  }
+ }
+}
