@@ -16,7 +16,8 @@
   "young": "da bere giovane",
   "liguria": "Liguria: Ormeasco",
   "end1": "Dolce nel nome,",
-  "end2": "secco nel bicchiere"
+  "end2": "secco nel bicchiere",
+  "pm": "Piemonte"
  },
  "lines": [
   {
@@ -50,7 +51,7 @@
   },
   {
    "scene": "early",
-   "text": "Molte cantine lo vendono presto, mentre Nebbiolo e Barbera affinano: è un vino da bere giovane."
+   "text": "Molte cantine lo vendono presto, mentre il Nebbiolo e la Barbera riposano più a lungo: è un vino da bere giovane."
   },
   {
    "scene": "liguria",
