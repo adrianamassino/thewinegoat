@@ -1,55 +1,85 @@
 {
  "per_query": 6,
  "groups": {
-  "sangiovese": [
-   "sangiovese grapes",
-   "tuscany vineyard",
-   "chianti hills"
+  "pepper": [
+   "black peppercorns",
+   "pepper grinder",
+   "peppercorns macro"
   ],
-  "nebbiolo": [
-   "langhe fog vineyard",
-   "piedmont hills vineyard",
-   "fog over vineyard"
+  "barossa": [
+   "barossa valley",
+   "south australia vineyard",
+   "old grape vine trunk"
   ],
-  "cabernet": [
-   "cabernet sauvignon grapes",
-   "bordeaux vineyard",
-   "red wine glass dark"
+  "moscato": [
+   "moscato grapes",
+   "white grapes sun",
+   "asti piedmont"
   ],
-  "syrah": [
-   "rhone valley vineyard",
-   "australia vineyard",
-   "black pepper"
+  "santorini": [
+   "santorini vineyard",
+   "santorini volcano",
+   "santorini aerial"
   ],
-  "zinfandel": [
-   "croatia coast",
-   "puglia olive trees",
-   "california vineyard"
+  "koshu": [
+   "yamanashi",
+   "mount fuji vineyard",
+   "japan grapes"
   ],
-  "carmenere": [
-   "chile vineyard andes",
-   "chile vineyard",
-   "red wine pour"
+  "salta": [
+   "cafayate",
+   "salta argentina",
+   "andes valley desert"
   ],
-  "riesling": [
-   "mosel river vineyard",
-   "riesling grapes",
-   "steep vineyard"
+  "naoussa": [
+   "macedonia greece mountains",
+   "greek vineyard",
+   "greece hills"
   ],
-  "sauvignon": [
-   "cut grass",
-   "passion fruit",
-   "new zealand vineyard"
+  "bordeaux": [
+   "bordeaux vineyard chateau",
+   "gironde estuary",
+   "saint emilion"
   ],
-  "chardonnay": [
-   "chardonnay grapes",
-   "white wine glass",
-   "oak barrel winery"
+  "rioja": [
+   "rioja vineyard",
+   "la rioja spain",
+   "logrono"
   ],
-  "gewurz": [
-   "lychee",
-   "rose petals",
-   "alsace village"
+  "etna": [
+   "etna volcano",
+   "etna vineyard",
+   "lava field"
+  ],
+  "chianti2": [
+   "chianti classico",
+   "cypress road tuscany",
+   "siena italy"
+  ],
+  "napa": [
+   "napa valley",
+   "california vineyard sunset",
+   "sonoma vineyard"
+  ],
+  "chateauneuf": [
+   "provence vineyard",
+   "avignon",
+   "rhone river france"
+  ],
+  "prosecco": [
+   "prosecco hills",
+   "valdobbiadene",
+   "veneto hills vineyard"
+  ],
+  "minho": [
+   "vinho verde",
+   "north portugal green",
+   "minho river"
+  ],
+  "madeira": [
+   "madeira island",
+   "funchal",
+   "madeira cliffs"
   ]
  }
 }
