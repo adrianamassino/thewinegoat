@@ -1,0 +1,9 @@
+{"var": "ZINFANDELMAP", "boxes": {
+ "adr": {"lon": [11.8, 19.6], "lat": [39.6, 46.0], "w": 1000, "tol": 0.006,
+         "countries": ["ITA", "HRV", "SVN", "BIH", "MNE", "SRB", "ALB", "AUT", "HUN", "SMR", "MKD", "GRC", "KOS"],
+         "regions": {"ITA": ["Apulia"]},
+         "pts": {"split": [16.4402, 43.5081], "kastela": [16.35, 43.555], "manduria": [17.6339, 40.4022], "gioia": [16.9214, 40.7988], "bari": [16.8719, 41.1171], "zagreb": [15.9819, 45.815]}},
+ "us": {"lon": [-125.5, -66.0], "lat": [24.0, 50.0], "w": 1000, "tol": 0.03,
+        "countries": ["USA", "CAN", "MEX"],
+        "pts": {"lodi": [-121.27, 38.13], "sonoma": [-122.46, 38.29], "newyork": [-74.0, 40.71], "sacramento": [-121.49, 38.58]}}
+}}

@@ -1,0 +1,110 @@
+{
+ "topic": "zinfandel",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "zinfandel",
+ "labels": {
+  "q1": "Italiana",
+  "q2": "o americana?",
+  "a1": "La stessa uva,",
+  "a2": "nata altrove",
+  "primitivo": "Primitivo",
+  "zinfandel": "Zinfandel",
+  "dna": "DNA",
+  "y90": "anni ’90",
+  "croatia": "Croazia",
+  "split": "Spalato",
+  "y2001": "2001",
+  "crljenak": "Crljenak Kaštelanski",
+  "c15": "XV secolo",
+  "tribidrag": "Tribidrag",
+  "puglia": "Puglia",
+  "early": "matura presto",
+  "manduria": "Primitivo di Manduria",
+  "gioia": "Gioia del Colle",
+  "c19": "XIX secolo",
+  "gold": "corsa all’oro",
+  "california": "California",
+  "y70": "anni ’70",
+  "white": "White Zinfandel",
+  "rose": "rosato dolce",
+  "mistake": "errore",
+  "blackberry": "mora",
+  "prune": "prugna secca",
+  "spice": "spezie",
+  "alcohol": "alcol",
+  "raisin": "appassiti",
+  "green": "ancora verdi",
+  "end1": "Tre nomi, due continenti,",
+  "end2": "una sola uva",
+  "comment": "Mandalo a quell’amico"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Primitivo e Zinfandel: un’uva italiana e una americana?",
+   "say": "Primitivo e <lang xml:lang=\"en-US\">Zinfandel</lang>: un’uva italiana e una americana?"
+  },
+  {
+   "scene": "hook",
+   "text": "No: sono la stessa uva. E non è nata né in Italia, né in America."
+  },
+  {
+   "scene": "dna",
+   "text": "Negli anni Novanta il DNA ha confermato che Primitivo e Zinfandel sono identici.",
+   "say": "Negli anni Novanta il DNA ha confermato che Primitivo e <lang xml:lang=\"en-US\">Zinfandel</lang> sono identici."
+  },
+  {
+   "scene": "croatia",
+   "text": "Nel 2001 la stessa uva è stata ritrovata in Croazia, vicino a Spalato, con il nome di Crljenak Kaštelanski.",
+   "say": "Nel 2001 la stessa uva è stata ritrovata in Croazia, vicino a Spalato, con il nome di <lang xml:lang=\"hr-HR\">Crljenak Kaštelanski</lang>."
+  },
+  {
+   "scene": "tribidrag",
+   "text": "E in documenti del Quattrocento compare già con un altro nome: Tribidrag.",
+   "say": "E in documenti del Quattrocento compare già con un altro nome: <lang xml:lang=\"hr-HR\">Tribidrag</lang>."
+  },
+  {
+   "scene": "early",
+   "text": "In Puglia si chiama Primitivo perché matura presto: è tra le prime uve a essere vendemmiate."
+  },
+  {
+   "scene": "puglia",
+   "text": "Qui nascono il Primitivo di Manduria e quello di Gioia del Colle."
+  },
+  {
+   "scene": "america",
+   "text": "In America arrivò nell’Ottocento, e con la corsa all’oro conquistò la California."
+  },
+  {
+   "scene": "white",
+   "text": "Negli anni Settanta nacque il White Zinfandel: un rosato dolce, nato da un errore in cantina.",
+   "say": "Negli anni Settanta nacque il <lang xml:lang=\"en-US\">White <lang xml:lang=\"en-US\">Zinfandel</lang></lang>: un rosato dolce, nato da un errore in cantina."
+  },
+  {
+   "scene": "taste",
+   "text": "Nel bicchiere è caldo e generoso: mora, prugna secca e spezie, con molto alcol."
+  },
+  {
+   "scene": "uneven",
+   "text": "E i suoi grappoli maturano in modo irregolare: alcuni acini appassiscono, mentre altri sono ancora verdi."
+  },
+  {
+   "scene": "pay",
+   "text": "Tre nomi, due continenti, una sola uva."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "ask",
+   "text": "Mandalo all’amico che ama i rossi della Puglia."
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
