@@ -19,9 +19,13 @@
    methods a numbered list of the six, whose icons then fly up into the row of method badges. */
 'use strict';
 const CO = ['hook', 'terroir', 'eng', 'hand', 'juice', 'how', 'bottle', 'wait', 'cellar', 'riddle', 'disg', 'list', 'classic', 'transfer', 'charmat', 'asti', 'ancestral', 'gas', 'pay', 'ask', 'end'];
-const CE = {}; CO.forEach((s, i) => { CE[s] = i + 1 < CO.length ? S[CO[i + 1]] : TL.dur; });
+/* v7 (owner: "too long, make two videos: Champagne, then the methods for sparkling wine"): one renderer, two cuts. A scene the
+   cut leaves out starts at BIG ("never"): its shot, badge and marks never come, and each scene ends where the next one present starts. */
+const BIG = 1e5; CO.forEach((s) => { if (!(s in S)) S[s] = BIG; });
+const CE = {}; CO.forEach((s, i) => { if (S[s] >= BIG) { CE[s] = BIG; return; } const nx = CO.slice(i + 1).map((x) => S[x]).filter((v) => v < BIG); CE[s] = nx.length ? Math.min(...nx) : TL.dur; });
 const LN = (scene, n = 0) => TL.lines.filter((l) => l.scene === scene)[n];
 const LI = (scene, n = 0) => TL.lines.indexOf(LN(scene, n));
+const LNt = (scene, n = 0) => { const l = LN(scene, n); return l ? l.t : BIG; };
 const K = { paper: '#f6ecd4', paper2: '#ead7aa', edge: '#c9a463', ink: '#33240f', bronze: '#7a5320', gold: '#b8862b', goldL: '#e9c979', foam: '#fffaf0', green: '#2f5a3f' };
 const PH = ['harvest-secateurs-hd', 'cellar-chalk-tunnel-hd', 'cellar-dusty-tour-hd', 'cellar-racks-ay-hd', 'bottles-shelf-hd', 'tank-steel-1-hd'];
 
@@ -35,7 +39,7 @@ window.ready = (async (prev) => { await prev;
 /* the scenes are timed on Italian words; another language's script names its own word for each in "anchors"
    ({"gesso": "craie"} or, for one line only, {"bottle:lievito": "levure"}); a number there is a fraction of the line */
 const ANC = TL.anchors || {}, nw = (w) => w.toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
-function wordT(li, word, frac) { const l = TL.lines[li]; if (!l) return 0; const words = l.text.split(' ');
+function wordT(li, word, frac) { const l = TL.lines[li]; if (!l) return BIG; const words = l.text.split(' ');
   const a = ANC[l.scene + ':' + word] ?? ANC[word]; if (typeof a === 'number') return l.t + a * l.d; if (a) word = nw(a);
   const i = words.findIndex((w) => nw(w) === word);
   if (i < 0) return l.t + frac * l.d;
@@ -52,7 +56,7 @@ const T = {
   hVasca: wordT(LI('how', 1), 'vasca', .3), hGas: wordT(LI('how', 1), 'gas', .55), hFermo: wordT(LI('how', 1), 'fermo', .82),
   bZuc: wordT(LI('bottle'), 'zucchero', .12), bLiev: wordT(LI('bottle'), 'lievito', .22), bSec: wordT(LI('bottle'), 'seconda', .36), trap: wordT(LI('bottle'), 'chiuso', .86),
   each: wordT(LI('bottle'), 'ogni', .56) - .1,
-  m15: wordT(LI('wait'), 'quindici', .72), vint: LN('wait', 1).t, y3: wordT(LI('wait', 1), 'anni', .82),
+  m15: wordT(LI('wait'), 'quindici', .72), vint: LNt('wait', 1), y3: wordT(LI('wait', 1), 'anni', .82),
   gal: wordT(LI('cellar'), 'in', .39) - .1,
   dep: wordT(LI('riddle'), 'finché', .5) - .3,
   plug: wordT(LI('disg'), 'toglie', .34), dose: wordT(LI('disg'), 'aggiunge', .6),
@@ -219,7 +223,8 @@ function shHook(t) { const l2 = LN('hook', 1).t;   // footage: champagne poured 
   if (qa > 0) { c.save(); c.shadowColor = 'rgba(15,8,2,.9)'; c.shadowBlur = 40; titleTxt(TX.q1, 420, 98, K.foam, qa * pop(t, .3, .4)); titleTxt(TX.q2, 535, 108, '#f3d488', qa * pop(t, .7, .4)); c.restore(); } }
 function shTower(t) { const l2 = LN('hook', 1).t;   // footage: a champagne tower; "you pay for time": a fine gold hourglass
   topShade(.45); bottomShade(.5);
-  const k = pop(t, l2 + .15, .5); if (k > 0) { c.save(); c.globalAlpha = Math.min(1, k); hourglassLine(540, 560, 1.25 * Math.min(k, 1.04), seg(t, l2 + .3, S.hand + .4)); c.restore(); } }
+  const k = S.hand < BIG ? pop(t, l2 + .15, .5) : 0;   // the hourglass belongs to the Champagne cut ("you pay for time")
+  if (k > 0) { c.save(); c.globalAlpha = Math.min(1, k); hourglassLine(540, 560, 1.25 * Math.min(k, 1.04), seg(t, l2 + .3, S.hand + .4)); c.restore(); } }
 function shHills(t) { topShade(.4); bottomShade(.55); }   // footage: vineyard hills at sunset
 function shHand(t) { inArch(t, [['harvest-secateurs-hd', T.hand1, S.juice + .3, { s0: 1.02, s1: 1.12, x0: .42, y0: .42, x1: .45, y1: .38 }]]); }
 function shJuice(t) {   // footage: white grapes on the vine (160 kg), then sparkling wine poured into a glass (at most 102 litres)
@@ -347,7 +352,7 @@ function shAutoclave(t) { bgChamp(t, 0); const a = T.auto, z = io(seg(t, a, T.bi
 }
 function shPay(t) { const a = S.pay, s0 = (i) => a + .2 + i * .26, arr = (i) => s0(i) + .5;   // footage: a flute; every badge drops into it
   const glow = seg(t, T.years - .1, T.years + .5); if (glow > 0) { const gg = c.createRadialGradient(540, 780, 40, 540, 820, 620); gg.addColorStop(0, `rgba(255,225,150,${.35 * glow})`); gg.addColorStop(1, 'rgba(255,225,150,0)'); c.fillStyle = gg; c.fillRect(0, 200, W, 1300); }
-  BT.forEach((_, i) => { const f = seg(t, s0(i), arr(i)); if (f >= 1) { sparkle(540, PAY.rim, seg(t, arr(i), arr(i) + .5), 8, 30, '#b8862b'); return; }
+  BT.forEach((bt, i) => { if (!(bt < a)) return; const f = seg(t, s0(i), arr(i));   // only the badges this cut has shown if (f >= 1) { sparkle(540, PAY.rim, seg(t, arr(i), arr(i) + .5), 8, 30, '#b8862b'); return; }
     const x = lerp(BX(i), 540, io(f)), y = lerp(BY, PAY.rim, io(f)) - Math.sin(f * Math.PI) * 120; badgeIcon(i, x, y, lerp(1, .38, f) * seg(t, a - .15, a + .15), 1 - seg(f, .8, 1), false); });
   if (glow > 0) for (let i = 0; i < 12; i++) { const an = i / 12 * Math.PI * 2 + t * .6, r = 340 + Math.sin(t * 3 + i) * 30, k = .5 + .5 * Math.sin(t * 5 + i * 2);
     c.save(); c.globalAlpha = glow * k; c.translate(540 + Math.cos(an) * r * .7, 860 + Math.sin(an) * r); c.rotate(.785); c.fillStyle = '#b8862b'; rr(-8, -8, 16, 16, 3); c.fill(); c.restore(); } }
@@ -651,7 +656,7 @@ function shGas(t) { bgChamp(t, 0); const a = S.gas, li = LI('gas'), ct = wordT(l
 const SH = [[0, shHook, 1, 0], [LN('hook', 1).t - .02, shTower, 1, 0], [S.terroir - .05, shTerroir, 1, 0], [T.soil, shSoil, 0, 1], [S.eng - .05, shChalk, 0, 1], [S.hand, shHand, 1, 1], [S.juice - .05, shJuice, 1, 0],
   [S.how - .05, shHow, 0, 1], [S.bottle, shBottle, 0, 1], [S.wait, shWait, 1, 1], [S.cellar, shCellar, 1, 1], [S.riddle, shRiddle1, 1, 1], [T.dep, shRiddle2, 0, 1], [S.disg, shDisg, 0, 1],
   [S.list, shList, 0, 1], [S.classic, shClassic, 0, 1], [S.transfer, shTransfer, 0, 1], [S.charmat, shAutoclave, 0, 1], [S.asti, shAsti, 0, 1], [S.ancestral, shAncestral, 0, 1], [S.gas, shGas, 0, 1],
-  [S.pay - .05, shPay, 0, 0], [S.ask, shAsk, 0, 1], [S.end, shEnd, 0, 1]];
+  [S.pay - .05, shPay, 0, 0], [S.ask, shAsk, 0, 1], [S.end, shEnd, 0, 1]].filter((s) => s[0] < BIG / 2);
 const XF = .24, OFF = document.createElement('canvas'), OFF2 = document.createElement('canvas'); OFF.width = OFF2.width = W; OFF.height = OFF2.height = H;
 const oc = OFF.getContext('2d'), oc2 = OFF2.getContext('2d');
 function drawShots(t) { let i = 0; SH.forEach((s, j) => { if (t >= s[0]) i = j; });

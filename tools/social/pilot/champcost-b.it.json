@@ -1,0 +1,153 @@
+{
+ "topic": "champcost",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "bollicine-metodi",
+ "labels": {
+  "q1": "Champagne o Prosecco:",
+  "q2": "che differenza c'è?",
+  "time": "paghi il tempo",
+  "hand": "vendemmia solo a mano",
+  "kg": "160 kg di uva",
+  "litres": "102 litri",
+  "max": "il massimo consentito",
+  "second": "2ª fermentazione in bottiglia",
+  "chalk": "gallerie scavate nel gesso",
+  "millions": "milioni di bottiglie in attesa",
+  "years": "anni",
+  "weeks": "settimane",
+  "prosecco": "Prosecco",
+  "champagne": "Champagne",
+  "pay": "anni di attesa",
+  "comment": "Mandalo a quell’amico",
+  "notwine": "Non paghi solo il vino:",
+  "rTitle": "Il conto dello Champagne",
+  "r1": "vendemmia a mano",
+  "r2": "resa limitata",
+  "r3": "fermentazione in bottiglia",
+  "r4": "15–36 mesi di attesa",
+  "r5": "gallerie nel gesso",
+  "r6": "remuage",
+  "r7": "sboccatura e dosaggio",
+  "total": "Totale",
+  "p1": "autoclave",
+  "p2": "poche settimane",
+  "dosage": "dosaggio",
+  "kgN": "160 kg",
+  "lN": "102 L",
+  "mClassic": "Metodo classico",
+  "mTransfer": "Metodo trasferimento",
+  "mCharmat": "Metodo Martinotti · Charmat",
+  "mAsti": "Metodo Asti",
+  "mAnc": "Metodo ancestrale",
+  "mGas": "Gassificazione",
+  "eClassic": "Champagne · Franciacorta · Trento · Cava",
+  "eCharmat": "Prosecco",
+  "eAsti": "Asti · Moscato d’Asti",
+  "eAnc": "Pét-nat",
+  "eGas": "spumanti economici",
+  "cBottle": "in bottiglia",
+  "cLees": "mesi o anni con il lievito",
+  "cBread": "profumi di pane e brioche",
+  "cFilter": "poi filtrato in autoclave",
+  "cTank": "in autoclave",
+  "cWeeks": "poche settimane",
+  "cFresh": "fresco e fruttato",
+  "cOne": "una sola fermentazione",
+  "cSweet": "dolce, poco alcol",
+  "cCloudy": "spesso torbido",
+  "cCO2": "CO₂ aggiunta",
+  "cBig": "bolle grosse, durano poco",
+  "cmpT": "Le bollicine, metodo per metodo",
+  "tUnique": "un territorio unico",
+  "tChalk": "gesso",
+  "tChamp": "Champagne",
+  "tEng": "Sud dell’Inghilterra",
+  "tSame": "lo stesso gesso",
+  "howT": "Come nascono le bollicine?",
+  "hYeast": "lievito",
+  "hSugar": "zucchero",
+  "hAlc": "alcol",
+  "hCO2": "anidride carbonica",
+  "hBub": "= bollicine",
+  "listT": "I 6 metodi principali",
+  "cStop": "fermata con il freddo",
+  "cEnds": "finisce in bottiglia",
+  "cBottle2": "2ª fermentazione in bottiglia",
+  "tMarl": "marne",
+  "tLime": "calcare",
+  "tFoss": "fossili marini",
+  "tSea": "antichi fondali marini",
+  "hStill": "vino fermo, senza bolle",
+  "hGone": "il gas se ne va",
+  "hFirst": "1ª fermentazione: in vasca o in botte",
+  "hTrap": "il gas resta chiuso: bollicine",
+  "cDose": "dosaggio: vino e zucchero"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Champagne o Prosecco: che differenza c'è?"
+  },
+  {
+   "scene": "hook",
+   "text": "La differenza è tutta nelle bollicine."
+  },
+  {
+   "scene": "how",
+   "text": "Ma come nascono le bollicine? Il lievito mangia lo zucchero e lo trasforma in alcol e anidride carbonica."
+  },
+  {
+   "scene": "how",
+   "text": "Nella prima fermentazione, in vasca o in botte, il gas se ne va: nasce un vino fermo, senza bolle."
+  },
+  {
+   "scene": "list",
+   "text": "Per intrappolarlo nel vino ci sono sei metodi principali: classico, trasferimento, Martinotti, Asti, ancestrale e gassificazione."
+  },
+  {
+   "scene": "classic",
+   "text": "Uno: il metodo classico. Si aggiungono zucchero e lievito e la seconda fermentazione avviene in ogni bottiglia. Il lievito resta nel vino per mesi o anni, si scompone e gli regala profumi di pane e brioche. Alla fine il deposito si toglie con la sboccatura. Così nascono Champagne, Franciacorta, Trento e Cava.",
+   "say": "Uno: il metodo classico. Si aggiungono zucchero e lievito e la seconda fermentazione avviene in ogni bottiglia. Il lievito resta nel vino per mesi o anni, si scompone e gli regala profumi di pane e <lang xml:lang=\"fr-FR\">brioche</lang>. Alla fine il deposito si toglie con la sboccatura. Così nascono Champagne, Franciacorta, Trento e Cava."
+  },
+  {
+   "scene": "transfer",
+   "text": "Due: il metodo trasferimento. La seconda fermentazione è in bottiglia, poi il vino passa in una vasca sotto pressione, l'autoclave, e si filtra tutto insieme."
+  },
+  {
+   "scene": "charmat",
+   "text": "Tre: il metodo Martinotti, o Charmat. La seconda fermentazione avviene in autoclave, in poche settimane: il vino resta fresco e fruttato, come gran parte del Prosecco.",
+   "say": "Tre: il metodo Martinotti, o <lang xml:lang=\"fr-FR\">Charmat</lang>. La seconda fermentazione avviene in autoclave, in poche settimane: il vino resta fresco e fruttato, come gran parte del Prosecco."
+  },
+  {
+   "scene": "asti",
+   "text": "Quattro: il metodo Asti. Una sola fermentazione in autoclave, fermata presto con il freddo: resta zucchero, quindi il vino è dolce e poco alcolico."
+  },
+  {
+   "scene": "ancestral",
+   "text": "Cinque: il metodo ancestrale. Si imbottiglia prima che la fermentazione finisca: il vino spesso resta torbido, perché il lievito rimane dentro."
+  },
+  {
+   "scene": "gas",
+   "text": "Sei: la gassificazione. Nessuna seconda fermentazione: si aggiunge anidride carbonica, come in una bibita. Costa poco, ma le bolle sono grosse e svaniscono presto."
+  },
+  {
+   "scene": "pay",
+   "text": "Stesso gas, sei strade diverse: ecco perché ogni spumante ha il suo stile, e il suo prezzo."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "ask",
+   "text": "Mandalo all’amico che chiama Champagne qualsiasi bollicina."
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
