@@ -1,0 +1,73 @@
+{
+ "topic": "trento",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "trento",
+ "labels": {
+  "a1": "Trento DOC",
+  "a2": "la prima DOC del metodo classico",
+  "y1993": "1993",
+  "grapes": "Chardonnay · Pinot bianco · Pinot nero · Meunier",
+  "lees": "almeno 15 mesi sui lieviti",
+  "vint": "millesimato 24 · Riserva 36",
+  "area": "74 comuni · provincia di Trento",
+  "y1900": "primi del Novecento",
+  "statuti": "XII secolo: gli Statuti di Trento",
+  "ledro": "vinaccioli dell’età del bronzo",
+  "end1": "Bollicine",
+  "end2": "con una DOC tutta loro"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Il Trento è stato la prima DOC italiana riservata al metodo classico."
+  },
+  {
+   "scene": "y1993",
+   "text": "È nata nel 1993."
+  },
+  {
+   "scene": "grapes",
+   "text": "Si fa con Chardonnay, Pinot bianco, Pinot nero e Meunier.",
+   "say": "Si fa con Chardonnay, Pinot bianco, Pinot nero e <lang xml:lang=\"fr-FR\">Meunier</lang>."
+  },
+  {
+   "scene": "lees",
+   "text": "Deve restare almeno quindici mesi sui lieviti."
+  },
+  {
+   "scene": "vint",
+   "text": "Il millesimato almeno ventiquattro, e la Riserva almeno trentasei."
+  },
+  {
+   "scene": "area",
+   "text": "La zona comprende settantaquattro comuni della provincia di Trento."
+  },
+  {
+   "scene": "y1900",
+   "text": "Qui lo spumante si fa dai primi anni del Novecento."
+  },
+  {
+   "scene": "statuti",
+   "text": "E già nel XII secolo gli Statuti di Trento proteggevano il vino locale.",
+   "say": "E già nel dodicesimo secolo gli Statuti di Trento proteggevano il vino locale."
+  },
+  {
+   "scene": "ledro",
+   "text": "Al lago di Ledro sono stati trovati perfino vinaccioli dell’età del bronzo."
+  },
+  {
+   "scene": "pay",
+   "text": "Bollicine con una DOC tutta loro."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

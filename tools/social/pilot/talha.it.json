@@ -1,0 +1,66 @@
+{
+ "topic": "talha",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "talha",
+ "labels": {
+  "a1": "Vinho de Talha",
+  "a2": "il vino delle anfore",
+  "where": "Alentejo · Portogallo del sud",
+  "size": "fino a 2.000 litri",
+  "ferment": "fermentazione spontanea, con le bucce",
+  "martin": "fino a San Martino · 11 novembre",
+  "tap": "il tappo di sughero, vicino al fondo",
+  "old": "dall’epoca romana",
+  "end1": "Un vino",
+  "end2": "che aspetta San Martino"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In Portogallo c’è un vino che nasce in grandi anfore di terracotta: il vinho de talha.",
+   "say": "In Portogallo c’è un vino che nasce in grandi anfore di terracotta: il <lang xml:lang=\"pt-PT\">vinho de talha</lang>."
+  },
+  {
+   "scene": "where",
+   "text": "Si fa nell’Alentejo, nel sud del Paese.",
+   "say": "Si fa nell’<lang xml:lang=\"pt-PT\">Alentejo</lang>, nel sud del Paese."
+  },
+  {
+   "scene": "size",
+   "text": "Le anfore, le talhas, possono contenere fino a duemila litri.",
+   "say": "Le anfore, le <lang xml:lang=\"pt-PT\">talhas</lang>, possono contenere fino a duemila litri."
+  },
+  {
+   "scene": "ferment",
+   "text": "Il mosto fermenta spontaneamente, insieme alle bucce."
+  },
+  {
+   "scene": "martin",
+   "text": "E per tradizione il vino resta nell’anfora, con le bucce, fino a San Martino: l’11 novembre.",
+   "say": "E per tradizione il vino resta nell’anfora, con le bucce, fino a San Martino: l’undici novembre."
+  },
+  {
+   "scene": "tap",
+   "text": "Solo allora si fora il tappo di sughero vicino al fondo, e si spilla il vino."
+  },
+  {
+   "scene": "old",
+   "text": "E le talhas si usano probabilmente dall’epoca romana: da oltre duemila anni.",
+   "say": "E le <lang xml:lang=\"pt-PT\">talhas</lang> si usano probabilmente dall’epoca romana: da oltre duemila anni."
+  },
+  {
+   "scene": "pay",
+   "text": "Un vino che aspetta San Martino."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

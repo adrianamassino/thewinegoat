@@ -1,0 +1,66 @@
+{
+ "topic": "lavaux",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "lavaux",
+ "labels": {
+  "a1": "Lavaux",
+  "a2": "le vigne a scalini sul lago",
+  "where": "Vaud · riva nord del lago di Ginevra",
+  "span": "da Losanna al castello di Chillon",
+  "area": "circa 830 ettari · 30 km",
+  "monks": "XI secolo: monaci benedettini e cistercensi",
+  "grape": "Chasselas",
+  "unesco": "patrimonio dell’umanità · 2007",
+  "end1": "Vigne a scalini",
+  "end2": "sul lago di Ginevra"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In Svizzera, sul lago di Ginevra, ci sono vigne a terrazze patrimonio dell’UNESCO: il Lavaux.",
+   "say": "In Svizzera, sul lago di Ginevra, ci sono vigne a terrazze patrimonio dell’UNESCO: il <lang xml:lang=\"fr-FR\">Lavaux</lang>."
+  },
+  {
+   "scene": "where",
+   "text": "Sono nel cantone di Vaud, sulla riva nord del lago, esposte a sud.",
+   "say": "Sono nel cantone di <lang xml:lang=\"fr-FR\">Vaud</lang>, sulla riva nord del lago, esposte a sud."
+  },
+  {
+   "scene": "span",
+   "text": "Vanno dai dintorni di Losanna fino al castello di Chillon.",
+   "say": "Vanno dai dintorni di Losanna fino al castello di <lang xml:lang=\"fr-FR\">Chillon</lang>."
+  },
+  {
+   "scene": "area",
+   "text": "Sono circa 830 ettari di terrazze, lungo una trentina di chilometri."
+  },
+  {
+   "scene": "monks",
+   "text": "Le terrazze risalgono all’XI secolo, quando la zona era controllata da monasteri benedettini e cistercensi.",
+   "say": "Le terrazze risalgono all’undicesimo secolo, quando la zona era controllata da monasteri benedettini e cistercensi."
+  },
+  {
+   "scene": "grape",
+   "text": "L’uva principale è lo Chasselas, un’uva bianca.",
+   "say": "L’uva principale è lo <lang xml:lang=\"fr-FR\">Chasselas</lang>, un’uva bianca."
+  },
+  {
+   "scene": "unesco",
+   "text": "E dal 2007 queste terrazze sono patrimonio dell’umanità."
+  },
+  {
+   "scene": "pay",
+   "text": "Vigne a scalini sul lago di Ginevra."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

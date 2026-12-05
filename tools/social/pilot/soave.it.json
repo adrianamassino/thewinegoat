@@ -1,0 +1,72 @@
+{
+ "topic": "soave",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "soave",
+ "labels": {
+  "a1": "Soave",
+  "a2": "il bianco col nome del suo paese",
+  "doc": "DOC 1968",
+  "grape": "Garganega: almeno il 70%",
+  "classico": "zona classica · 1927",
+  "y1931": "1931: Soave e Chianti",
+  "soils": "ovest calcare · est roccia vulcanica",
+  "sup": "Soave Superiore DOCG · 2002",
+  "recioto": "Recioto di Soave DOCG · 1998",
+  "end1": "Un bianco",
+  "end2": "col nome del suo paese"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Nel Veneto c’è un bianco che si chiama come il paese da cui viene: il Soave.",
+   "say": "Nel Veneto c’è un bianco che si chiama come il paese da cui viene: il So-àve."
+  },
+  {
+   "scene": "doc",
+   "text": "È DOC dal 1968."
+  },
+  {
+   "scene": "grape",
+   "text": "Almeno il 70% dell’uva deve essere Garganega.",
+   "say": "Almeno il 70% dell’uva deve essere Gargànega."
+  },
+  {
+   "scene": "classico",
+   "text": "La zona classica fu delimitata già nel 1927, sulle colline di Soave e Monteforte d’Alpone.",
+   "say": "La zona classica fu delimitata già nel 1927, sulle colline di So-àve e Monteforte d’Alpóne."
+  },
+  {
+   "scene": "y1931",
+   "text": "E nel 1931 Soave e Chianti furono le prime zone riconosciute per decreto reale come terre di vini pregiati.",
+   "say": "E nel 1931 So-àve e Chianti furono le prime zone riconosciute per decreto reale come terre di vini pregiati."
+  },
+  {
+   "scene": "soils",
+   "text": "A ovest i suoli sono ricchi di calcare, a est di roccia vulcanica."
+  },
+  {
+   "scene": "sup",
+   "text": "Il Soave Superiore è DOCG dalla vendemmia 2002.",
+   "say": "Il So-àve Superiore è <sub alias=\"di o ci gi\">DOCG</sub> dalla vendemmia 2002."
+  },
+  {
+   "scene": "recioto",
+   "text": "E il Recioto di Soave, dolce, è DOCG dal 1998.",
+   "say": "E il Reciòto di So-àve, dolce, è <sub alias=\"di o ci gi\">DOCG</sub> dal 1998."
+  },
+  {
+   "scene": "pay",
+   "text": "Un bianco con il nome del suo paese."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

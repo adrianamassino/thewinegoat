@@ -1,0 +1,67 @@
+{
+ "topic": "pantelleria",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "pantelleria",
+ "labels": {
+  "a1": "Pantelleria",
+  "a2": "la vite ad alberello",
+  "bush": "vite ad alberello: bassa, a cespuglio",
+  "hollow": "una buca rimodellata di continuo",
+  "six": "6 rami a raggiera",
+  "unesco": "patrimonio immateriale · 2014",
+  "harvest": "vendemmia a mano · da fine luglio",
+  "family": "si tramanda in famiglia, in dialetto",
+  "grape": "Zibibbo",
+  "end1": "Una vite bassa,",
+  "end2": "un patrimonio grande"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "A Pantelleria la vite si coltiva in un modo che l’UNESCO ha reso patrimonio dell’umanità."
+  },
+  {
+   "scene": "bush",
+   "text": "È la vite ad alberello: una pianta bassa, a forma di cespuglio."
+  },
+  {
+   "scene": "hollow",
+   "text": "Si pianta in una buca nel terreno, che viene rimodellata di continuo."
+  },
+  {
+   "scene": "six",
+   "text": "E il tronco si pota in modo che si apra in sei rami, a raggiera."
+  },
+  {
+   "scene": "unesco",
+   "text": "Dal 2014 questa pratica è patrimonio immateriale dell’UNESCO."
+  },
+  {
+   "scene": "harvest",
+   "text": "La vendemmia si fa a mano, e comincia alla fine di luglio."
+  },
+  {
+   "scene": "family",
+   "text": "Il sapere si tramanda nelle famiglie, a voce, nel dialetto dell’isola."
+  },
+  {
+   "scene": "grape",
+   "text": "E l’uva simbolo dell’isola è lo Zibibbo.",
+   "say": "E l’uva simbolo dell’isola è lo Zibìbbo."
+  },
+  {
+   "scene": "pay",
+   "text": "Una vite bassa, un patrimonio grande."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
