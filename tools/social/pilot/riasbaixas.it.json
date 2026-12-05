@@ -1,0 +1,75 @@
+{
+ "topic": "riasbaixas",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "riasbaixas",
+ "labels": {
+  "a1": "Albariño",
+  "a2": "il bianco dell’Atlantico",
+  "where": "Rías Baixas · Galizia",
+  "do": "DO 1988",
+  "p90": "più del 90%: Albariño",
+  "climate": "inverni umidi · nebbie · pioggia",
+  "rain": "oltre 2.000 mm l’anno",
+  "parral": "pergole su pali di granito",
+  "sun": "più aria, più sole",
+  "zones": "5 sottozone",
+  "style": "fresco · profumato · acidità vivace",
+  "end1": "Un bianco",
+  "end2": "nato dall’Atlantico"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In Galizia, sull’Atlantico, c’è un bianco che cresce tra la pioggia e il mare: l’Albariño.",
+   "say": "In Galizia, sull’Atlantico, c’è un bianco che cresce tra la pioggia e il mare: l’<lang xml:lang=\"es-ES\">Albariño</lang>."
+  },
+  {
+   "scene": "where",
+   "text": "Siamo nelle Rías Baixas, nel nord-ovest della Spagna, dove il mare entra nella terra.",
+   "say": "Siamo nelle <lang xml:lang=\"es-ES\">Rías Baixas</lang>, nel nord-ovest della Spagna, dove il mare entra nella terra."
+  },
+  {
+   "scene": "do",
+   "text": "È una denominazione dal 1988, e più del 90% delle viti è Albariño.",
+   "say": "È una denominazione dal 1988, e più del 90% delle viti è <lang xml:lang=\"es-ES\">Albariño</lang>."
+  },
+  {
+   "scene": "climate",
+   "text": "Il clima è atlantico: inverni umidi, nebbie dal mare e tanta pioggia."
+  },
+  {
+   "scene": "rain",
+   "text": "Nella zona più calda cadono più di 2.000 millimetri d’acqua l’anno."
+  },
+  {
+   "scene": "parral",
+   "text": "Per difendersi dall’umidità, le viti crescono alte, su pergole sostenute da pali di granito."
+  },
+  {
+   "scene": "sun",
+   "text": "Così l’uva sta lontana dal terreno umido e prende più sole."
+  },
+  {
+   "scene": "zones",
+   "text": "Le sottozone sono cinque, lungo la costa e le valli dei fiumi."
+  },
+  {
+   "scene": "style",
+   "text": "Ne nasce un bianco fresco e profumato, con un’acidità vivace."
+  },
+  {
+   "scene": "pay",
+   "text": "Un bianco nato dall’Atlantico."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

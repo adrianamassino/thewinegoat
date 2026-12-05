@@ -1,0 +1,76 @@
+{
+ "topic": "picolit",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "picolit",
+ "labels": {
+  "a1": "Picolit",
+  "a2": "pochi acini, molto valore",
+  "berries": "15–30 acini a grappolo",
+  "pollen": "polline poco fertile",
+  "helper": "serve un’altra uva vicina",
+  "y1700": "Settecento",
+  "bottles": "circa 100.000 bottiglie",
+  "courts": "alle corti d’Europa",
+  "murano": "50 cl · vetro di Murano",
+  "dry": "da 10 a 90 giorni",
+  "growers": "una ventina di produttori",
+  "ha": "circa 60 ettari",
+  "rese": "max 40 quintali per ettaro",
+  "end1": "Poco,",
+  "end2": "ma prezioso"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "C’è un’uva friulana che fa pochissimi acini: il Picolit.",
+   "say": "C’è un’uva friulana che fa pochissimi acini: il Picolìt."
+  },
+  {
+   "scene": "berries",
+   "text": "I suoi grappoli hanno spesso solo 15 o 30 acini: molti fiori cadono prima di diventare uva."
+  },
+  {
+   "scene": "pollen",
+   "text": "Il motivo è il polline: è poco fertile, e la vite ha bisogno di un’altra uva vicina."
+  },
+  {
+   "scene": "history",
+   "text": "Nel Settecento, il conte Fabio Asquini ne esportò circa 100.000 bottiglie verso le corti d’Europa."
+  },
+  {
+   "scene": "murano",
+   "text": "In bottigliette da mezzo litro, soffiate a Murano."
+  },
+  {
+   "scene": "dry",
+   "text": "Si fa passito: le uve appassiscono da dieci giorni fino a tre mesi."
+  },
+  {
+   "scene": "decline",
+   "text": "Poi la fillossera lo colpì duramente, e per anni lo coltivavano solo una ventina di produttori."
+  },
+  {
+   "scene": "today",
+   "text": "Oggi la DOCG conta appena una sessantina di ettari.",
+   "say": "Oggi la <sub alias=\"di o ci gi\">DOCG</sub> conta appena una sessantina di ettari."
+  },
+  {
+   "scene": "rese",
+   "text": "E le rese sono basse per legge: al massimo 40 quintali per ettaro."
+  },
+  {
+   "scene": "pay",
+   "text": "Poco, ma prezioso."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

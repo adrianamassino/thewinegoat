@@ -1,0 +1,69 @@
+{
+ "topic": "ribolla",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "ribolla",
+ "labels": {
+  "a1": "Ribolla Gialla",
+  "a2": "un’uva di confine",
+  "greece": "Grecia? no",
+  "dna": "DNA 2007–2008",
+  "origin": "Collio · Gorizia",
+  "y1289": "1289",
+  "y1402": "1402 · Udine",
+  "rebula": "Slovenia: Rebula",
+  "style": "leggera · fresca · floreale",
+  "orange": "macerata = ambrata",
+  "aging": "frutta secca",
+  "end1": "Un’uva di confine,",
+  "end2": "con due nomi"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Si pensava che la Ribolla Gialla venisse dalla Grecia. Il DNA ha detto di no."
+  },
+  {
+   "scene": "origin",
+   "text": "Oggi si pensa che sia nata tra il Collio e le colline di Gorizia."
+  },
+  {
+   "scene": "y1289",
+   "text": "Il primo documento che la nomina è un contratto del 1289, in Friuli."
+  },
+  {
+   "scene": "y1402",
+   "text": "E nel 1402, a Udine, una legge vietava di adulterare la Ribolla."
+  },
+  {
+   "scene": "rebula",
+   "text": "Oltre il confine, in Slovenia, si chiama Rebula: e lì se ne coltiva di più."
+  },
+  {
+   "scene": "style",
+   "text": "Di solito dà un bianco leggero e fresco, con profumi di fiori."
+  },
+  {
+   "scene": "orange",
+   "text": "Ma se fermenta con le bucce diventa ambrata: è uno dei vini simbolo degli orange wine.",
+   "say": "Ma se fermenta con le bucce diventa ambrata: è uno dei vini simbolo degli <lang xml:lang=\"en-GB\">orange wine</lang>."
+  },
+  {
+   "scene": "aging",
+   "text": "E invecchiando può prendere note di frutta secca."
+  },
+  {
+   "scene": "pay",
+   "text": "Un’uva di confine, con due nomi."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

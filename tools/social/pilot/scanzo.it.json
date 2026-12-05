@@ -1,0 +1,77 @@
+{
+ "topic": "scanzo",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "scanzo",
+ "labels": {
+  "a1": "Moscato di Scanzo",
+  "a2": "la DOCG più piccola d’Italia",
+  "where": "Scanzorosciate · Bergamo",
+  "flat": "solo colline",
+  "ha": "circa 12 ettari",
+  "grape": "moscato a bacca nera",
+  "d21": "almeno 21 giorni",
+  "g280": "almeno 280 g/l di zucchero",
+  "y2": "almeno 2 anni",
+  "alc": "almeno 17% vol",
+  "b75": "bottiglie fino a 75 cl",
+  "doc": "DOC 2002",
+  "docg": "DOCG 2009",
+  "end1": "Piccola DOCG,",
+  "end2": "grande passito"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "La DOCG più piccola d’Italia sta in un solo comune: è il Moscato di Scanzo.",
+   "say": "La <sub alias=\"di o ci gi\">DOCG</sub> più piccola d’Italia sta in un solo comune: è il Moscato di Scanzo."
+  },
+  {
+   "scene": "where",
+   "text": "Siamo a Scanzorosciate, sulle colline vicino a Bergamo: la pianura è esclusa."
+  },
+  {
+   "scene": "size",
+   "text": "I vigneti sono pochissimi: circa una dozzina di ettari."
+  },
+  {
+   "scene": "grape",
+   "text": "L’uva è una sola, il Moscato di Scanzo: un moscato a bacca nera."
+  },
+  {
+   "scene": "drying",
+   "text": "I grappoli appassiscono almeno 21 giorni, finché lo zucchero arriva ad almeno 280 grammi per litro."
+  },
+  {
+   "scene": "aging",
+   "text": "Poi il vino affina almeno due anni prima di uscire."
+  },
+  {
+   "scene": "alc",
+   "text": "Ed è potente: almeno 17 gradi in tutto."
+  },
+  {
+   "scene": "bottle",
+   "text": "E le bottiglie non possono superare i 75 centilitri."
+  },
+  {
+   "scene": "docg",
+   "text": "È DOC dal 2002 e DOCG dal 2009.",
+   "say": "È DOC dal 2002 e <sub alias=\"di o ci gi\">DOCG</sub> dal 2009."
+  },
+  {
+   "scene": "pay",
+   "text": "Piccola DOCG, grande passito.",
+   "say": "Piccola <sub alias=\"di o ci gi\">DOCG</sub>, grande passito."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "topic": "teroldego",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "teroldego",
+ "labels": {
+  "a1": "Teroldego",
+  "a2": "lo zio della Syrah",
+  "sib": "fratello della Dureza",
+  "parent": "Dureza → genitore della Syrah",
+  "where": "Campo Rotaliano · Trentino",
+  "rivers": "tra l’Adige e il Noce",
+  "doc": "DOC 1971",
+  "wine": "scuro · speziato · morbido",
+  "name": "tirelle?",
+  "gold": "«oro del Tirolo»",
+  "lagrein": "Lagrein: figlio del Teroldego",
+  "family": "Teroldego · Lagrein · Syrah",
+  "end1": "Una famiglia di rossi,",
+  "end2": "dalle Alpi al Rodano"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Il Teroldego, rosso del Trentino, è lo zio della Syrah.",
+   "say": "Il Teròldego, rosso del Trentino, è lo zio della <lang xml:lang=\"fr-FR\">Syrah</lang>."
+  },
+  {
+   "scene": "dna",
+   "text": "Il DNA lo dice: è fratello della Dureza, un’uva francese che è uno dei genitori della Syrah.",
+   "say": "Il DNA lo dice: è fratello della <lang xml:lang=\"fr-FR\">Dureza</lang>, un’uva francese che è uno dei genitori della <lang xml:lang=\"fr-FR\">Syrah</lang>."
+  },
+  {
+   "scene": "where",
+   "text": "Cresce soprattutto nel Campo Rotaliano, una piana alluvionale tra l’Adige e il Noce."
+  },
+  {
+   "scene": "doc",
+   "text": "Il Teroldego Rotaliano è DOC dal 1971.",
+   "say": "Il Teròldego Rotaliano è DOC dal 1971."
+  },
+  {
+   "scene": "wine",
+   "text": "Dà rossi dal colore scuro, speziati, morbidi, con tannini rotondi."
+  },
+  {
+   "scene": "name",
+   "text": "Il nome? Forse viene dalle tirelle, i sostegni su cui si allevava. Una leggenda lo lega all’oro del Tirolo."
+  },
+  {
+   "scene": "lagrein",
+   "text": "E il Lagrein, il rosso dell’Alto Adige, discende proprio dal Teroldego.",
+   "say": "E il Lagrèin, il rosso dell’Alto Adige, discende proprio dal Teròldego."
+  },
+  {
+   "scene": "family",
+   "text": "Così Teroldego, Lagrein e Syrah sono parenti.",
+   "say": "Così Teròldego, Lagrèin e <lang xml:lang=\"fr-FR\">Syrah</lang> sono parenti."
+  },
+  {
+   "scene": "pay",
+   "text": "Una famiglia di rossi, dalle Alpi al Rodano.",
+   "say": "Una famiglia di rossi, dalle Alpi al Ròdano."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
