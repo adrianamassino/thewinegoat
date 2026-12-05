@@ -58,7 +58,7 @@ function shTerp(t) { bgPaper(t, .1); const bk = pop(t, S.terp + .1, .5); if (bk 
 function shAromas(t) { bgPaper(t, .15); glass(540, 900, Math.min(1, pop(t, S.aromas + .1, .45)), PALE[0], PALE[1], .8, t);
   [['grape', TX.grape, T.uva, 190, 650], ['blossom', TX.orange, T.ara, 890, 650], ['peach', TX.peach, T.pes, 190, 1150], ['sage', TX.sage, T.sal, 890, 1150]].forEach(([f, n, a, x, y]) => aromaDisc(f, x, y, pop(t, a - .3, .45), n, { r: 96 })); }
 function shFamily(t) { bgPaper(t, .1); const C = [GR.gold, GR.white, GR.pink, GR.black, GR.red];
-  for (let i = 0; i < 20; i++) { const k = pop(t, S.family + .1 + i * .07, .4); if (k <= 0) continue; const x = 180 + (i % 5) * 180, y = 640 + Math.floor(i / 5) * 190; c.save(); c.translate(x, y); c.scale(Math.min(k, 1.05) * .5, Math.min(k, 1.05) * .5); grapes(0, 0, 1, C[(i * 3) % 5], Math.sin(t * 1.2 + i) * .05, i); c.restore(); }
+  for (let i = 0; i < 20; i++) { const k = pop(t, S.family + .1 + i * .07, .4); if (k <= 0) continue; const x = 180 + (i % 5) * 180, y = 640 + Math.floor(i / 5) * 190; c.save(); c.translate(x, y); c.scale(Math.min(k, 1.05) * .5, Math.min(k, 1.05) * .5); grapes(0, 0, 1, C[(i * 3 + Math.floor(i / 5) * 2) % 5], Math.sin(t * 1.2 + i) * .05, i); c.restore(); }
   tag(TX.family, 540, 430, pop(t, T.ant - .3, .45), true, 50); const nk = pop(t, T.due - .35, .45); if (nk > 0) { c.save(); c.translate(540, 1420); const z = Math.min(nk, 1.05); c.scale(z, z); c.shadowColor = 'rgba(40,25,5,.3)'; c.shadowBlur = 20;
     c.fillStyle = K.wine; rr(-230, -70, 460, 140, 70); c.fill(); c.shadowColor = 'transparent'; fitTxt(TX.n200, 0, 4, 74, 400, { serif: true, w: 800, col: K.foam }); c.restore(); } }
 function shAsti(t) { bgPaper(t, .1); flute(380, 920, 1.15, pop(t, S.asti + .1, .5), t, PALE[1]); bottleB(790, 880, 1.0, pop(t, S.asti + .3, .45), { glass: '#9fb57a', capsule: '#d9a93a' });
@@ -74,7 +74,7 @@ function shPant(t) { sea(false); if (!MM) return; const M = MM.it, [ix, iy] = M.
   const [px, py] = mapAt(M, 'pantelleria', s, cx, cy); pin(px, py, pop(t, T.pan - .2, .4)); tag(TX.pant, px, py - 110, pop(t, T.pan - .1, .4), true, 48);
   raisinsCard(540, 1290, pop(t, T.app - .4, .45), t); tag(TX.passito, 540, 1080, pop(t, T.pas - .3, .45), true, 50); vignette(); }
 function shDry(t) { bgPaper(t, .15); flagFR(540, 420, 140, pop(t, S.dry + .1, .45)); glass(400, 900, Math.min(1, pop(t, S.dry + .2, .45)), PALE[0], PALE[1], .8, t);
-  tag(TX.alsace, 540, 580, pop(t, T.als - .25, .45), true, 50); const dk = pop(t, T.sec - .4, .45); if (dk > 0) { cubes(760, 880, 1.1 * Math.min(1, dk), 1); crossX(760, 870, 80, dk); }
+  tag(TX.alsace, 540, 580, pop(t, T.als - .25, .45), true, 50); const dk = pop(t, T.sec - .4, .45); if (dk > 0) { aromaDisc((x, y, r) => cubes(x, y + 6, r / 70, 3), 760, 880, dk, null, { r: 110 }); crossX(760, 880, 95, pop(t, T.sec - .15, .4)); }
   tag(TX.dry, 760, 1060, pop(t, T.sec - .2, .45), true, 46); }
 function shPay(t) { topShade(.55); bottomShade(.55);   // footage
   payTitle(TX.end1, TX.end2, t, S.pay - .1, T.p2 - .3); }

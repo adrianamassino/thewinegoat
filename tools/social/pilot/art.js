@@ -262,7 +262,7 @@ function medal(x, y, s, k, text) {   // a gold medal with a ribbon: first place
   const g = c.createRadialGradient(-24, -24, 6, 0, 0, 90); g.addColorStop(0, '#fff0a8'); g.addColorStop(.5, '#e2b43a'); g.addColorStop(1, '#a8761c'); c.fillStyle = g; c.beginPath(); c.arc(0, 0, 80, 0, 7); c.fill(); c.shadowColor = 'transparent';
   c.strokeStyle = 'rgba(255,250,220,.7)'; c.lineWidth = 5; c.beginPath(); c.arc(0, 0, 64, 0, 7); c.stroke(); fitTxt(text, 0, 6, 84, 110, { serif: true, w: 800, col: '#6a4a10' }); c.restore(); }
 function cubes(x, y, s, n) {   // n sugar cubes in a little pile
-  c.save(); c.translate(x, y); c.scale(s, s); [[-30, 14], [30, 14], [0, -26], [-60, -26], [60, -26]].slice(0, n).forEach(([a, b], i) => { c.fillStyle = '#fbfbf6'; rr(a - 26, b - 26, 52, 52, 8); c.fill(); c.strokeStyle = '#cfc8b4'; c.lineWidth = 3; c.stroke();
+  c.save(); c.translate(x, y); c.scale(s, s); [[-30, 14], [30, 14], [0, -26], [-60, -26], [60, -26]].slice(0, n).forEach(([a, b], i) => { c.shadowColor = 'rgba(60,40,10,.25)'; c.shadowBlur = 8; c.shadowOffsetY = 3; c.fillStyle = '#fefefb'; rr(a - 26, b - 26, 52, 52, 8); c.fill(); c.shadowColor = 'transparent'; c.strokeStyle = '#a89a7a'; c.lineWidth = 4; c.stroke();
     c.fillStyle = 'rgba(200,190,170,.5)'; for (let j = 0; j < 6; j++) { c.beginPath(); c.arc(a - 14 + rnd(j + i * 7) * 28, b - 14 + rnd(j + i * 7 + 3) * 28, 2, 0, 7); c.fill(); } }); c.restore(); }
 function flagNZ(x, y, w, k) { if (k <= 0) return; c.save(); c.translate(x, y); c.scale(Math.min(k, 1.05), Math.min(k, 1.05)); const h = w * .5; c.shadowColor = 'rgba(0,0,0,.3)'; c.shadowBlur = 10; c.shadowOffsetY = 3;
   c.fillStyle = '#012169'; c.fillRect(-w / 2, -h / 2, w, h); c.shadowColor = 'transparent'; c.save(); c.beginPath(); c.rect(-w / 2, -h / 2, w / 2, h / 2); c.clip();   // the Union Jack in the canton
@@ -312,6 +312,6 @@ Object.assign(ARO, {
     c.fillStyle = '#f2e6a0'; c.beginPath(); c.arc(0, 0, r * .1, 0, 7); c.fill(); c.restore(); },
   grape(x, y, r) { c.save(); c.translate(x, y + r * .08); c.scale(r / 120, r / 120); grapes(0, 0, 1, GR.gold, 0, 1); c.restore(); },
   salt(x, y, r) { c.save(); c.translate(x, y + r * .1); for (let i = 0; i < 9; i++) { const a = (rnd(i) - .5) * r * 1.1, b = (rnd(i + 4) - .5) * r * .7, z = r * (.12 + rnd(i + 8) * .14); c.save(); c.translate(a, b); c.rotate(rnd(i + 2) * 2);
-      c.fillStyle = '#ffffff'; c.strokeStyle = '#c8d4da'; c.lineWidth = r * .02; c.fillRect(-z / 2, -z / 2, z, z); c.strokeRect(-z / 2, -z / 2, z, z); c.restore(); } c.restore(); },
+      c.fillStyle = '#ffffff'; c.strokeStyle = '#8a9aa6'; c.lineWidth = r * .035; c.fillRect(-z / 2, -z / 2, z, z); c.strokeRect(-z / 2, -z / 2, z, z); c.fillStyle = 'rgba(160,180,195,.45)'; c.fillRect(-z / 2, z * .1, z, z * .4); c.restore(); } c.restore(); },
 });
 const flagJP = (x, y, w, k) => flagHorz(x, y, w, k, ['#ffffff'], (fw, fh) => { c.fillStyle = '#bc002d'; c.beginPath(); c.arc(0, 0, fh * .3, 0, 7); c.fill(); });

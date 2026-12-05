@@ -1,0 +1,133 @@
+{
+ "id": "assyrtiko",
+ "lang": "it",
+ "topic": "assyrtiko",
+ "labels": {
+  "a1": "Viti a forma",
+  "a2": "di cesto?",
+  "wind": "vento",
+  "santorini": "Santorini",
+  "greece": "Grecia",
+  "assyrtiko": "Assyrtiko",
+  "basket": "il cesto: kouloura",
+  "grapes": "grappoli al riparo",
+  "meltemi": "vento forte",
+  "sun": "sole",
+  "ash": "cenere e pomice",
+  "volcano": "vulcano",
+  "phyl": "niente fillossera",
+  "roots": "radici proprie",
+  "rain": "pochissima pioggia",
+  "dew": "umidità dal mare",
+  "acid": "acidità",
+  "salty": "sapido",
+  "vinsanto": "Vinsanto",
+  "sweet": "dolce e ambrato",
+  "end1": "Nato dal vulcano",
+  "end2": "cresciuto nel vento",
+  "comment": "Mandalo a quell’amico"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Ci sono viti che crescono a forma di cesto.",
+   "t": 0.35,
+   "d": 2.294
+  },
+  {
+   "i": 1,
+   "scene": "hook",
+   "text": "Non è arte: è il modo per sopravvivere al vento.",
+   "t": 2.844,
+   "d": 3.05
+  },
+  {
+   "i": 2,
+   "scene": "who",
+   "text": "Siamo a Santorini, in Grecia, e l’uva è l’Assyrtiko.",
+   "t": 6.314,
+   "d": 4.003
+  },
+  {
+   "i": 3,
+   "scene": "basket",
+   "text": "I tralci vengono intrecciati in cerchio, a terra, e i grappoli crescono dentro, al riparo.",
+   "t": 10.737,
+   "d": 5.746
+  },
+  {
+   "i": 4,
+   "scene": "wind",
+   "text": "Così si difendono dal vento forte e dal sole dell’Egeo.",
+   "t": 16.903,
+   "d": 3.178
+  },
+  {
+   "i": 5,
+   "scene": "volcano",
+   "text": "Il suolo è di cenere e pietra pomice, lasciate da un’antica eruzione.",
+   "t": 20.501,
+   "d": 4.351
+  },
+  {
+   "i": 6,
+   "scene": "phyl",
+   "text": "E qui la fillossera non è mai arrivata: le viti crescono ancora sulle loro radici.",
+   "t": 25.272,
+   "d": 4.698
+  },
+  {
+   "i": 7,
+   "scene": "water",
+   "text": "Piove pochissimo: di notte le viti bevono l’umidità che arriva dal mare.",
+   "t": 30.39,
+   "d": 4.164
+  },
+  {
+   "i": 8,
+   "scene": "taste",
+   "text": "E nonostante il caldo, il vino resta fresco, acido e sapido, quasi salato.",
+   "t": 34.973,
+   "d": 5.265
+  },
+  {
+   "i": 9,
+   "scene": "vinsanto",
+   "text": "Con le uve appassite al sole nasce anche il Vinsanto, dolce e ambrato.",
+   "t": 40.658,
+   "d": 4.147
+  },
+  {
+   "i": 10,
+   "scene": "pay",
+   "text": "Un vino nato dal vulcano e cresciuto nel vento.",
+   "t": 45.225,
+   "d": 2.79
+  },
+  {
+   "i": 11,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 48.715,
+   "d": 0.902
+  },
+  {
+   "i": 12,
+   "scene": "ask",
+   "text": "Mandalo all’amico che sogna la Grecia.",
+   "t": 49.817,
+   "d": 2.133
+  },
+  {
+   "i": 13,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 52.849,
+   "d": 5.154
+  }
+ ],
+ "dur": 61.2,
+ "voiceEnd": 58.0
+}

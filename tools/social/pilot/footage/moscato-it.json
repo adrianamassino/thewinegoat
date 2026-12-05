@@ -1,0 +1,30 @@
+{
+ "name": "moscato-it",
+ "dur": 63.28,
+ "shots": [
+  {
+   "src": "pixabay",
+   "id": 244778,
+   "fx": 0.5,
+   "fy": 0.5,
+   "in": 1.0,
+   "note": "green grapes on the vine in the sun (4K)",
+   "at": 0,
+   "end": 5.43
+  },
+  {
+   "src": "pixabay",
+   "id": 176238,
+   "fx": 0.5,
+   "fy": 0.5,
+   "in": 1.0,
+   "note": "grape leaves and grapes against the light (4K)",
+   "at": 46.51,
+   "end": 50.85
+  }
+ ],
+ "proxies": [
+  1.5,
+  48.01
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "id": "moscato",
+ "lang": "it",
+ "topic": "moscato",
+ "labels": {
+  "a1": "Perché il vino",
+  "a2": "non sa d’uva?",
+  "but": "tranne il Moscato",
+  "hidden": "profumi nascosti",
+  "ferm": "fermentazione",
+  "terp": "terpeni liberi",
+  "lin": "linalolo",
+  "ger": "geraniolo",
+  "grape": "uva fresca",
+  "orange": "fiori d’arancio",
+  "peach": "pesca",
+  "sage": "salvia",
+  "n200": "200+ varietà",
+  "family": "famiglia Moscato",
+  "asti": "Moscato d’Asti",
+  "sweet": "dolce",
+  "fizz": "appena frizzante",
+  "abv": "5% vol.",
+  "cold": "freddo",
+  "stop": "fermentazione fermata",
+  "sugar": "zucchero",
+  "bubbles": "bollicine",
+  "pant": "Pantelleria",
+  "passito": "passito",
+  "alsace": "Alsazia",
+  "dry": "secco",
+  "end1": "Il vino che sa d’uva",
+  "end2": "un’eccezione da provare",
+  "comment": "Mandalo a quell’amico"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Perché quasi nessun vino profuma d’uva?",
+   "t": 0.35,
+   "d": 2.224
+  },
+  {
+   "i": 1,
+   "scene": "hook",
+   "text": "Tranne uno: il Moscato.",
+   "t": 2.774,
+   "d": 1.99
+  },
+  {
+   "i": 2,
+   "scene": "why",
+   "text": "Di solito i profumi dell’uva sono nascosti, e si liberano solo durante la fermentazione.",
+   "t": 5.184,
+   "d": 5.09
+  },
+  {
+   "i": 3,
+   "scene": "terp",
+   "text": "Il Moscato invece è pieno di terpeni liberi, come linalolo e geraniolo: profuma già nell’acino.",
+   "t": 10.694,
+   "d": 5.984
+  },
+  {
+   "i": 4,
+   "scene": "aromas",
+   "text": "Per questo sa di uva fresca, fiori d’arancio, pesca e salvia.",
+   "t": 17.098,
+   "d": 4.054
+  },
+  {
+   "i": 5,
+   "scene": "family",
+   "text": "Ed è una famiglia antichissima: esistono più di duecento varietà di Moscato.",
+   "t": 21.572,
+   "d": 4.598
+  },
+  {
+   "i": 6,
+   "scene": "asti",
+   "text": "In Piemonte dà il Moscato d’Asti: dolce, appena frizzante, con circa cinque gradi.",
+   "t": 26.59,
+   "d": 5.52
+  },
+  {
+   "i": 7,
+   "scene": "how",
+   "text": "Il segreto? La fermentazione viene fermata a metà con il freddo: restano zucchero e bollicine.",
+   "t": 32.53,
+   "d": 5.928
+  },
+  {
+   "i": 8,
+   "scene": "pant",
+   "text": "A Pantelleria, con le uve appassite al sole, diventa un passito ambrato.",
+   "t": 38.878,
+   "d": 4.66
+  },
+  {
+   "i": 9,
+   "scene": "dry",
+   "text": "E in Alsazia lo fanno perfino secco.",
+   "t": 43.958,
+   "d": 2.18
+  },
+  {
+   "i": 10,
+   "scene": "pay",
+   "text": "Il vino che sa d’uva: un’eccezione tutta da provare.",
+   "t": 46.558,
+   "d": 3.29
+  },
+  {
+   "i": 11,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 50.549,
+   "d": 0.902
+  },
+  {
+   "i": 12,
+   "scene": "ask",
+   "text": "Mandalo all’amico che ama i vini dolci.",
+   "t": 51.65,
+   "d": 2.373
+  },
+  {
+   "i": 13,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 54.923,
+   "d": 5.154
+  }
+ ],
+ "dur": 63.28,
+ "voiceEnd": 60.08
+}

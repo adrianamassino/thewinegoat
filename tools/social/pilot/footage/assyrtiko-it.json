@@ -1,0 +1,30 @@
+{
+ "name": "assyrtiko-it",
+ "dur": 61.2,
+ "shots": [
+  {
+   "src": "pixabay",
+   "id": 43232,
+   "fx": 0.5,
+   "fy": 0.5,
+   "in": 3.0,
+   "note": "Oia, Santorini: white houses over the sea (4K)",
+   "at": 0,
+   "end": 6.56
+  },
+  {
+   "src": "pixabay",
+   "id": 124393,
+   "fx": 0.5,
+   "fy": 0.5,
+   "in": 2.0,
+   "note": "the caldera of Santorini from above (4K)",
+   "at": 45.18,
+   "end": 49.02
+  }
+ ],
+ "proxies": [
+  1.5,
+  46.68
+ ]
+}

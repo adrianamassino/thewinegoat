@@ -55,17 +55,18 @@ function night(t) { const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop
 function shHook(t) { topShade(.7); bottomShade(.5);   // footage: Santorini, the white houses over the sea
   title2(TX.a1, TX.a2, 420, pop(t, .15, .5), true, 100); windLines(t, seg(t, T.h2 - .2, T.h2 + .3), 760, 1260); tag(TX.wind, 540, 1300, pop(t, T.ven0 - .3, .45), true, 54); }
 function shWho(t) { sea(false); if (!GM) return; const M = GM.gr, [gx, gy] = M.pt.gc, [sx0, sy0] = M.pt.santorini;
-  const [cx, cy, s] = camEase([[0, gx, gy, 1.15], [T.san - .45, sx0, sy0 - 12, 5.5]], t);
+  const [cx, cy, s] = camEase([[0, gx, gy, 1.15], [T.san - .45, sx0, sy0 - 8, 8]], t);
   drawMap(M, s, cx, cy, [...['ALB', 'MKD', 'BGR', 'TUR', 'ITA', 'MNE', 'SRB', 'KOS', 'CYP'].map((k) => [k, K.land2, '#b49a6c', 2]), ['GRC', K.land, '#8a6a3a', 3]]);
   const [px, py] = mapAt(M, 'santorini', s, cx, cy); pin(px, py, pop(t, T.san - .2, .4)); tag(TX.santorini, px, py + 90, pop(t, T.san - .1, .4), true, 48);
   flagGR(540, 400, 140, pop(t, S.who + .1, .45)); tag(TX.assyrtiko, 540, 1400, pop(t, T.ass - .3, .45), true, 60); vignette(); }
-function shBasket(t) { bgPaper(t, .1); const g = c.createLinearGradient(0, 700, 0, 1300); g.addColorStop(0, 'rgba(120,100,80,0)'); g.addColorStop(.3, 'rgba(120,100,80,.25)'); g.addColorStop(1, 'rgba(90,72,58,.35)'); c.fillStyle = g; c.fillRect(0, 700, W, 600);
+function ground(y0, a) { const g = c.createLinearGradient(0, y0, 0, H); g.addColorStop(0, 'rgba(120,100,80,0)'); g.addColorStop(.25, `rgba(120,100,80,${a * .7})`); g.addColorStop(1, `rgba(90,72,58,${a})`); c.fillStyle = g; c.fillRect(0, y0, W, H - y0); }
+function shBasket(t) { bgPaper(t, .1); ground(680, .35);
   kouloura(540, 950, 1.35, pop(t, S.basket + .1, .5), t); tag(TX.basket, 540, 440, pop(t, T.cer - .3, .45), true, 52); tag(TX.grapes, 540, 1320, pop(t, T.rip - .3, .45), false, 42); }
 function shWind(t) { bgPaper(t, .1); kouloura(540, 1080, 1.1, pop(t, S.wind + .1, .5), t); const wk = seg(t, T.ven - .5, T.ven + .2); windLines(t, wk, 620, 980);
   const sk = pop(t, T.sol - .3, .45); if (sk > 0) sun(830, 470, 70 * Math.min(1, sk), t); tag(TX.meltemi, 330, 470, pop(t, T.ven - .3, .45), true, 46); tag(TX.sun, 830, 600, pop(t, T.sol - .2, .45), false, 40); }
 function shVolcano(t) { bgPaper(t, .1); volcano(540, 900, 1.05, pop(t, S.volcano + .1, .5), t); pumice(820, 1300, 1.0, pop(t, T.pom - .3, .45));
   tag(TX.ash, 380, 1300, pop(t, T.cen - .2, .45), true, 44); tag(TX.volcano, 540, 430, pop(t, T.eru - .35, .45), false, 46); }
-function shPhyl(t) { bgPaper(t, .1); const vk = pop(t, S.phyl + .1, .5); if (vk > 0) { c.save(); c.globalAlpha = Math.min(1, vk); c.fillStyle = 'rgba(120,100,80,.3)'; c.fillRect(0, 960, W, 600); c.restore(); }
+function shPhyl(t) { bgPaper(t, .1); const vk = pop(t, S.phyl + .1, .5); if (vk > 0) { c.save(); c.globalAlpha = Math.min(1, vk); ground(880, .35); c.restore(); }
   roots(540, 980, 1.2, vk); kouloura(540, 930, .8, vk, t); louse(800, 560, 1.1, t, pop(t, T.fil - .3, .45)); crossX(800, 560, 150, pop(t, T.fil + .1, .4));
   tag(TX.phyl, 330, 560, pop(t, T.fil - .1, .45), true, 44); tag(TX.roots, 540, 1420, pop(t, T.rad - .3, .45), true, 46); }
 function shWater(t) { night(t); kouloura(540, 1350, 1.0, pop(t, S.water + .05, .5), t); fogBands(t, 1150, 1500, seg(t, T.not - .3, T.not + .8) * .9);

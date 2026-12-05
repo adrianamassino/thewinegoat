@@ -1,0 +1,141 @@
+{
+ "id": "koshu",
+ "lang": "it",
+ "topic": "koshu",
+ "labels": {
+  "a1": "Un’uva",
+  "a2": "con il cappello?",
+  "umb": "un ombrellino per grappolo",
+  "koshu": "Koshu",
+  "japan": "Giappone",
+  "fuji": "monte Fuji",
+  "rain": "tanta pioggia",
+  "mould": "niente muffe",
+  "pergola": "pergolato",
+  "air": "aria",
+  "silk": "Via della Seta",
+  "y1000": "1000+ anni",
+  "eu": "vite europea",
+  "wild": "vite selvatica asiatica",
+  "pink": "acini rosa-violacei",
+  "white": "vino bianco",
+  "yuzu": "yuzu",
+  "peach": "pesca bianca",
+  "sushi": "sushi",
+  "y2010": "2010",
+  "first": "prima uva giapponese",
+  "end1": "Un’uva antica",
+  "end2": "protetta come un tesoro",
+  "comment": "Mandalo a quell’amico"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In Giappone c’è un’uva che porta il cappello.",
+   "t": 0.35,
+   "d": 2.41
+  },
+  {
+   "i": 1,
+   "scene": "hook",
+   "text": "Ogni grappolo ha il suo ombrellino di carta.",
+   "t": 2.96,
+   "d": 2.379
+  },
+  {
+   "i": 2,
+   "scene": "who",
+   "text": "È il Koshu, l’uva simbolo del Giappone, coltivata ai piedi del monte Fuji.",
+   "t": 5.759,
+   "d": 4.75
+  },
+  {
+   "i": 3,
+   "scene": "rain",
+   "text": "Lì piove molto: i cappellini proteggono gli acini dall’acqua e dalle muffe.",
+   "t": 10.928,
+   "d": 4.363
+  },
+  {
+   "i": 4,
+   "scene": "pergola",
+   "text": "E le viti crescono alte, su pergolati, perché l’aria circoli sotto i grappoli.",
+   "t": 15.712,
+   "d": 4.693
+  },
+  {
+   "i": 5,
+   "scene": "silk",
+   "text": "Si pensa che sia arrivato più di mille anni fa, lungo la Via della Seta.",
+   "t": 20.825,
+   "d": 3.987
+  },
+  {
+   "i": 6,
+   "scene": "dna",
+   "text": "Il DNA dice che è per circa il settanta per cento vite europea, e per il resto vite selvatica asiatica.",
+   "t": 25.231,
+   "d": 6.005
+  },
+  {
+   "i": 7,
+   "scene": "skin",
+   "text": "Gli acini sono rosa-violacei, ma il vino è bianco, leggero e delicato.",
+   "t": 31.656,
+   "d": 4.785
+  },
+  {
+   "i": 8,
+   "scene": "taste",
+   "text": "Profuma di agrumi come lo yuzu e di pesca bianca.",
+   "t": 36.862,
+   "d": 2.8
+  },
+  {
+   "i": 9,
+   "scene": "food",
+   "text": "Ed è perfetto con il sushi.",
+   "t": 40.082,
+   "d": 1.65
+  },
+  {
+   "i": 10,
+   "scene": "oiv",
+   "text": "Nel 2010 è stata la prima uva giapponese iscritta nel registro internazionale delle varietà.",
+   "t": 42.152,
+   "d": 5.18
+  },
+  {
+   "i": 11,
+   "scene": "pay",
+   "text": "Un’uva antica, protetta come un tesoro.",
+   "t": 47.752,
+   "d": 2.75
+  },
+  {
+   "i": 12,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 51.202,
+   "d": 0.902
+  },
+  {
+   "i": 13,
+   "scene": "ask",
+   "text": "Mandalo all’amico che ama il Giappone.",
+   "t": 52.304,
+   "d": 2.195
+  },
+  {
+   "i": 14,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 55.398,
+   "d": 5.154
+  }
+ ],
+ "dur": 63.75,
+ "voiceEnd": 60.55
+}

@@ -1,0 +1,30 @@
+{
+ "name": "koshu-it",
+ "dur": 63.75,
+ "shots": [
+  {
+   "src": "pixabay",
+   "id": 258092,
+   "fx": 0.38,
+   "fy": 0.5,
+   "in": 1.0,
+   "note": "Mount Fuji over Lake Kawaguchi, Yamanashi (4K)",
+   "at": 5.71,
+   "end": 11.18
+  },
+  {
+   "src": "pixabay",
+   "id": 246271,
+   "fx": 0.6,
+   "fy": 0.5,
+   "in": 1.0,
+   "note": "Mount Fuji over a sea of clouds at sunrise (4K)",
+   "at": 47.7,
+   "end": 51.5
+  }
+ ],
+ "proxies": [
+  7.21,
+  49.2
+ ]
+}

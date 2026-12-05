@@ -1,0 +1,124 @@
+{
+ "id": "torrontes",
+ "lang": "it",
+ "topic": "torrontes",
+ "labels": {
+  "a1": "Profuma di dolce",
+  "a2": "ma è secco",
+  "tor": "Torrontés",
+  "arg": "Argentina",
+  "mosc": "Moscato d’Alessandria",
+  "criolla": "uva rossa dalla Spagna",
+  "rose": "rosa",
+  "jasmine": "gelsomino",
+  "peach": "pesca",
+  "dry": "secco",
+  "salta": "Salta",
+  "cafayate": "Cafayate",
+  "m3000": "3000 m",
+  "high": "tra i più alti del mondo",
+  "sun": "sole forte",
+  "cold": "notti fredde",
+  "spicy": "cucina speziata",
+  "emp": "empanadas",
+  "end1": "Profuma di dolce, ma è secco",
+  "end2": "inganna il naso",
+  "comment": "Mandalo a quell’amico"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Profuma come un vino dolce, ma in bocca è secco.",
+   "t": 0.35,
+   "d": 3.126
+  },
+  {
+   "i": 1,
+   "scene": "hook",
+   "text": "È il Torrontés, l’uva bianca dell’Argentina.",
+   "t": 3.676,
+   "d": 3.071
+  },
+  {
+   "i": 2,
+   "scene": "born",
+   "text": "È nato in Sud America, da un incrocio naturale tra il Moscato d’Alessandria e un’uva rossa portata dagli spagnoli.",
+   "t": 7.167,
+   "d": 6.117
+  },
+  {
+   "i": 3,
+   "scene": "aroma",
+   "text": "Dal Moscato ha preso il profumo: rosa, gelsomino e pesca.",
+   "t": 13.705,
+   "d": 4.161
+  },
+  {
+   "i": 4,
+   "scene": "dry",
+   "text": "Ma di solito è vinificato secco, e al primo sorso sorprende.",
+   "t": 18.286,
+   "d": 3.668
+  },
+  {
+   "i": 5,
+   "scene": "salta",
+   "text": "Il più famoso nasce a Salta, nel nord, tra le valli di Cafayate.",
+   "t": 22.374,
+   "d": 4.307
+  },
+  {
+   "i": 6,
+   "scene": "alt",
+   "text": "Qui i vigneti arrivano fino a tremila metri: tra i più alti del mondo.",
+   "t": 27.101,
+   "d": 4.119
+  },
+  {
+   "i": 7,
+   "scene": "sun",
+   "text": "Sole fortissimo e notti fredde danno vini profumati e freschi.",
+   "t": 31.64,
+   "d": 3.422
+  },
+  {
+   "i": 8,
+   "scene": "food",
+   "text": "Provalo con la cucina speziata, o con le empanadas.",
+   "t": 35.483,
+   "d": 3.278
+  },
+  {
+   "i": 9,
+   "scene": "pay",
+   "text": "Profuma di dolce, ma è secco: il Torrontés inganna il naso.",
+   "t": 39.18,
+   "d": 4.065
+  },
+  {
+   "i": 10,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 43.946,
+   "d": 0.902
+  },
+  {
+   "i": 11,
+   "scene": "ask",
+   "text": "Mandalo all’amico che ama l’Argentina.",
+   "t": 45.047,
+   "d": 2.257
+  },
+  {
+   "i": 12,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 48.204,
+   "d": 5.154
+  }
+ ],
+ "dur": 56.56,
+ "voiceEnd": 53.36
+}

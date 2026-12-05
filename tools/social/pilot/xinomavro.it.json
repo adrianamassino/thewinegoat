@@ -43,12 +43,12 @@
   {
    "scene": "who",
    "text": "È lo Xinomavro: «xino» significa acido, «mavro» nero.",
-   "say": "È lo <lang xml:lang=\"el-GR\">Ξινόμαυρο</lang>: <lang xml:lang=\"el-GR\">ξινό</lang> significa acido, <lang xml:lang=\"el-GR\">μαύρο</lang> nero."
+   "say": "È lo <sub alias=\"csinòmavro\">Xinomavro</sub>: <sub alias=\"csinò\">xino</sub> significa acido, <sub alias=\"màvro\">mavro</sub> nero."
   },
   {
    "scene": "where",
    "text": "Cresce nel nord della Grecia, in Macedonia, soprattutto a Naoussa.",
-   "say": "Cresce nel nord della Grecia, in Macedonia, soprattutto a <lang xml:lang=\"el-GR\">Νάουσα</lang>."
+   "say": "Cresce nel nord della Grecia, in Macedonia, soprattutto a <sub alias=\"Nàussa\">Naoussa</sub>."
   },
   {
    "scene": "nebb",
@@ -65,12 +65,12 @@
   {
    "scene": "pdo",
    "text": "Naoussa è una denominazione d’origine dal 1971, solo per lo Xinomavro.",
-   "say": "<lang xml:lang=\"el-GR\">Νάουσα</lang> è una denominazione d’origine dal 1971, solo per lo <lang xml:lang=\"el-GR\">Ξινόμαυρο</lang>."
+   "say": "<sub alias=\"Nàussa\">Naoussa</sub> è una denominazione d’origine dal 1971, solo per lo <sub alias=\"csinòmavro\">Xinomavro</sub>."
   },
   {
    "scene": "cool",
    "text": "Nelle zone più fresche, come Amyndeo, diventa anche rosato e spumante.",
-   "say": "Nelle zone più fresche, come <lang xml:lang=\"el-GR\">Αμύνταιο</lang>, diventa anche rosato e spumante."
+   "say": "Nelle zone più fresche, come <sub alias=\"Amìndeo\">Amyndeo</sub>, diventa anche rosato e spumante."
   },
   {
    "scene": "pay",
