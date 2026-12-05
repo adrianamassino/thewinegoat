@@ -1,0 +1,143 @@
+{
+ "id": "chateauneuf",
+ "lang": "it",
+ "topic": "chateauneuf",
+ "labels": {
+  "a1": "Vietato atterrare",
+  "a2": "ai dischi volanti",
+  "y1954": "1954",
+  "cdp": "Châteauneuf-du-Pape",
+  "castle": "castello nuovo del Papa",
+  "avignon": "Avignone",
+  "y1300": "Trecento",
+  "papi": "i papi ad Avignone",
+  "y1923": "1923",
+  "union": "i vignaioli si uniscono",
+  "leroy": "barone Le Roy",
+  "aoc": "una delle prime AOC",
+  "y1936": "1936",
+  "v13": "13 vitigni",
+  "grenache": "Grenache",
+  "galets": "galets",
+  "day": "di giorno",
+  "night": "la sera",
+  "red": "rosso",
+  "white": "bianco",
+  "under10": "meno di 1 su 10",
+  "end1": "Papi, sassi",
+  "end2": "e dischi volanti",
+  "comment": "Mandalo a quell’amico",
+  "warm": "caldo",
+  "spicy": "speziato",
+  "fr1": "Château",
+  "it1": "castello",
+  "fr2": "neuf",
+  "it2": "nuovo",
+  "fr3": "du Pape",
+  "it3": "del Papa",
+  "protect": "proteggere il vino"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Nel 1954 un paese francese vietò ai dischi volanti di atterrare.",
+   "t": 0.35,
+   "d": 4.803
+  },
+  {
+   "i": 1,
+   "scene": "hook",
+   "text": "È Châteauneuf-du-Pape, la patria di un grande rosso.",
+   "t": 5.353,
+   "d": 3.118
+  },
+  {
+   "i": 2,
+   "scene": "name",
+   "text": "Il nome vuol dire «castello nuovo del Papa».",
+   "t": 8.89,
+   "d": 2.433
+  },
+  {
+   "i": 3,
+   "scene": "avignon",
+   "text": "Nel Trecento i papi vivevano ad Avignone, e uno di loro si fece costruire qui un castello.",
+   "t": 11.743,
+   "d": 5.172
+  },
+  {
+   "i": 4,
+   "scene": "union",
+   "text": "Nel 1923 i vignaioli si unirono per proteggere il loro vino, guidati dal barone Le Roy.",
+   "t": 17.335,
+   "d": 5.642
+  },
+  {
+   "i": 5,
+   "scene": "aoc",
+   "text": "E nel 1936 diventò una delle prime denominazioni d’origine di Francia.",
+   "t": 23.397,
+   "d": 4.774
+  },
+  {
+   "i": 6,
+   "scene": "grapes",
+   "text": "Si possono usare tredici vitigni, ma il protagonista è il Grenache.",
+   "t": 28.591,
+   "d": 4.23
+  },
+  {
+   "i": 7,
+   "scene": "galets",
+   "text": "In alcuni vigneti il suolo è coperto di grandi ciottoli arrotondati: i galets.",
+   "t": 33.241,
+   "d": 4.708
+  },
+  {
+   "i": 8,
+   "scene": "heat",
+   "text": "Di giorno si scaldano al sole, e la sera restituiscono il calore alle viti.",
+   "t": 38.369,
+   "d": 4.493
+  },
+  {
+   "i": 9,
+   "scene": "style",
+   "text": "Quasi tutto è rosso, caldo e speziato: il bianco è meno di una bottiglia su dieci.",
+   "t": 43.282,
+   "d": 5.237
+  },
+  {
+   "i": 10,
+   "scene": "pay",
+   "text": "Papi, sassi e dischi volanti: tutto in un bicchiere.",
+   "t": 48.938,
+   "d": 3.594
+  },
+  {
+   "i": 11,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 53.233,
+   "d": 0.902
+  },
+  {
+   "i": 12,
+   "scene": "ask",
+   "text": "Mandalo all’amico che ama i rossi del Rodano.",
+   "t": 54.335,
+   "d": 2.458
+  },
+  {
+   "i": 13,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 57.692,
+   "d": 5.154
+  }
+ ],
+ "dur": 66.05,
+ "voiceEnd": 62.85
+}

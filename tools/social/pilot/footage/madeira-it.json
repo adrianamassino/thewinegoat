@@ -1,0 +1,41 @@
+{
+ "name": "madeira-it",
+ "dur": 65.62,
+ "shots": [
+  {
+   "src": "pixabay",
+   "id": 125021,
+   "fx": 0.64,
+   "fy": 0.5,
+   "in": 3.0,
+   "note": "Cabo Girao and the bay of Camara de Lobos, Madeira (4K)",
+   "at": 0,
+   "end": 6.04
+  },
+  {
+   "src": "pixabay",
+   "id": 374656,
+   "fx": 0.5,
+   "fy": 0.5,
+   "in": 1.0,
+   "note": "a tall sailing ship moored in port (vertical 4K)",
+   "at": 9.78,
+   "end": 15.59
+  },
+  {
+   "src": "pixabay",
+   "id": 125023,
+   "fx": 0.55,
+   "fy": 0.5,
+   "in": 3.0,
+   "note": "the harbour of Camara de Lobos, Madeira, terraces above (4K)",
+   "at": 48.18,
+   "end": 52.93
+  }
+ ],
+ "proxies": [
+  1.5,
+  11.28,
+  49.68
+ ]
+}

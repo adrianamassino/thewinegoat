@@ -43,7 +43,7 @@ function dustyBottle(x, y, s, k) { if (k <= 0) return; bottleB(x, y, s, k, { gla
   for (let r = 1; r <= 4; r++) { c.beginPath(); for (let i = 0; i < 6; i++) { const an = Math.PI * .5 + i * .26, rr0 = r * 26; const px = ox + Math.cos(an) * rr0, py = oy + Math.sin(an) * rr0 - r * 13; i ? c.lineTo(px, py) : c.moveTo(px, py); } c.stroke(); } c.restore(); }
 /* ---------- shots ---------- */
 function shHook(t) { topShade(.6); bottomShade(.55); title2(TX.a1, TX.a2, 420, pop(t, .15, .5), true, 96);   // footage: the bay of Câmara de Lobos, Madeira
-  thermoM(880, 1060, .9, pop(t, T.sca - .4, .45), .25 + .7 * io(seg(t, T.sca - .2, T.sca + 1.2))); dustyBottle(540, 1120, .9, pop(t, T.ape - .5, .45));
+  thermoM(880, 1060, .9, pop(t, T.sca - .4, .45), .25 + .7 * io(seg(t, T.sca - .2, T.sca + 1.2))); dustyBottle(540, 1120, .9, pop(t, T.ape - .5, .45)); const ck = io(seg(t, T.ape - .2, T.ape + .4)); if (ck > 0) { c.save(); c.translate(540 + 70 * ck, 1120 - 250 * .9 - 30 - 90 * ck); c.rotate(.9 * ck); c.fillStyle = '#c9a26a'; rr(-16, -28, 32, 56, 8); c.fill(); c.restore(); }
   tag(TX.open, 540, 1420, pop(t, T.ape - .1, .45), false, 44); }
 function shIsland(t) { sea(false); if (!MM) return; const M = MM.at, [mx, my] = M.pt.mc, [ix, iy] = M.pt.madeira; const [cx, cy, s] = camEase([[0, mx, my, 1.15], [T.por - .3, ix, iy - 20, 3.2]], t);
   drawMap(M, s, cx, cy, [...['ESP', 'MAR', 'FRA', 'AND', 'GIB', 'DZA', 'SAH', 'MRT', 'MLI', 'GBR', 'IRL'].map((k) => [k, K.land2, '#b49a6c', 2]), ['PRT', K.land, '#8a6a3a', 3], ['PRT/Madeira', '#e8c088', '#8a5a2a', 3]]);

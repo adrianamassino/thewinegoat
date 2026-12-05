@@ -1,0 +1,138 @@
+{
+ "id": "madeira",
+ "lang": "it",
+ "topic": "madeira",
+ "labels": {
+  "a1": "Un vino",
+  "a2": "scaldato apposta",
+  "open": "aperto: buono per mesi",
+  "mad": "Madeira",
+  "pt": "Portogallo",
+  "atl": "Oceano Atlantico",
+  "ships": "scorta di bordo",
+  "brandy": "+ acquavite",
+  "hot": "stive caldissime",
+  "better": "più buono",
+  "estufa": "45–50 °C",
+  "m3": "3 mesi",
+  "cant": "anni in botte",
+  "ser": "Sercial",
+  "ver": "Verdelho",
+  "boa": "Boal",
+  "mal": "Malvasia",
+  "dryer": "più secco",
+  "sweeter": "più dolce",
+  "y100": "100+ anni",
+  "ind": "quasi indistruttibile",
+  "y1776": "1776",
+  "legend": "si racconta",
+  "end1": "Il calore",
+  "end2": "lo rende immortale",
+  "comment": "Mandalo a quell’amico",
+  "oxid": "già ossidato",
+  "months": "mesi"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Questo vino viene scaldato apposta.",
+   "t": 0.35,
+   "d": 2.024
+  },
+  {
+   "i": 1,
+   "scene": "hook",
+   "text": "E una volta aperto, resta buono per mesi.",
+   "t": 2.574,
+   "d": 2.797
+  },
+  {
+   "i": 2,
+   "scene": "island",
+   "text": "È il Madeira, da un’isola portoghese in mezzo all’Atlantico.",
+   "t": 5.791,
+   "d": 3.622
+  },
+  {
+   "i": 3,
+   "scene": "ships",
+   "text": "Secoli fa le navi lo caricavano per i lunghi viaggi, e nelle botti si aggiungeva acquavite.",
+   "t": 9.833,
+   "d": 5.088
+  },
+  {
+   "i": 4,
+   "scene": "heat",
+   "text": "Nelle stive faceva caldissimo, e si notò che il calore lo rendeva più buono.",
+   "t": 15.341,
+   "d": 4.341
+  },
+  {
+   "i": 5,
+   "scene": "estufa",
+   "text": "Oggi il viaggio si imita a terra: il vino viene scaldato a 45-50 gradi per tre mesi.",
+   "t": 20.102,
+   "d": 6.126
+  },
+  {
+   "i": 6,
+   "scene": "cant",
+   "text": "Oppure riposa per anni in botte, nei magazzini caldi dell’isola.",
+   "t": 26.648,
+   "d": 3.789
+  },
+  {
+   "i": 7,
+   "scene": "grapes",
+   "text": "Dal più secco al più dolce: Sercial, Verdelho, Boal e Malvasia.",
+   "t": 30.857,
+   "d": 4.711
+  },
+  {
+   "i": 8,
+   "scene": "old",
+   "text": "È già ossidato, quindi è quasi indistruttibile: alcune bottiglie superano i cent’anni.",
+   "t": 35.988,
+   "d": 5.323
+  },
+  {
+   "i": 9,
+   "scene": "usa",
+   "text": "Si racconta perfino che nel 1776 i padri fondatori degli Stati Uniti brindarono con il Madeira.",
+   "t": 41.731,
+   "d": 6.082
+  },
+  {
+   "i": 10,
+   "scene": "pay",
+   "text": "Il calore, che rovina gli altri vini, lo rende immortale.",
+   "t": 48.233,
+   "d": 3.694
+  },
+  {
+   "i": 11,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 52.627,
+   "d": 0.902
+  },
+  {
+   "i": 12,
+   "scene": "ask",
+   "text": "Mandalo all’amico che ama i vini fortificati.",
+   "t": 53.729,
+   "d": 2.635
+  },
+  {
+   "i": 13,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 57.264,
+   "d": 5.154
+  }
+ ],
+ "dur": 65.62,
+ "voiceEnd": 62.42
+}

@@ -1,0 +1,142 @@
+{
+ "id": "beaujolais",
+ "lang": "it",
+ "topic": "beaujolais",
+ "labels": {
+  "a1": "Un vino con",
+  "a2": "la data di uscita",
+  "bn": "Beaujolais Nouveau",
+  "thu": "3° giovedì di novembre",
+  "m2": "< 2 mesi",
+  "grape": "uva",
+  "bottle": "bottiglia",
+  "gamay": "Gamay",
+  "lyon": "Lione",
+  "carbo": "macerazione carbonica",
+  "co2": "CO₂",
+  "whole": "grappoli interi",
+  "inside": "dentro l’acino",
+  "light": "leggero",
+  "tan": "pochi tannini",
+  "straw": "fragola",
+  "rasp": "lampone",
+  "banana": "banana",
+  "y1951": "1951",
+  "nov15": "15 novembre",
+  "y1985": "1985",
+  "paris": "Parigi",
+  "arrive": "Le Beaujolais Nouveau est arrivé!",
+  "end1": "Un vino da festa,",
+  "end2": "da bere giovane",
+  "comment": "Mandalo a quell’amico",
+  "nov": "novembre",
+  "bj": "Beaujolais",
+  "thu2": "giovedì",
+  "tannin": "tannini",
+  "fifties": "anni ’50",
+  "y15": "15"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "C’è un vino che ha una data di uscita, come un film.",
+   "t": 0.35,
+   "d": 3.042
+  },
+  {
+   "i": 1,
+   "scene": "hook",
+   "text": "È il Beaujolais Nouveau, e arriva il terzo giovedì di novembre.",
+   "t": 3.592,
+   "d": 3.408
+  },
+  {
+   "i": 2,
+   "scene": "fast",
+   "text": "Passa dall’uva alla bottiglia in meno di due mesi.",
+   "t": 7.421,
+   "d": 2.536
+  },
+  {
+   "i": 3,
+   "scene": "gamay",
+   "text": "L’uva è il Gamay, coltivata poco a nord di Lione.",
+   "t": 10.377,
+   "d": 3.212
+  },
+  {
+   "i": 4,
+   "scene": "carbo",
+   "text": "Il segreto è la macerazione carbonica: grappoli interi in vasche piene di anidride carbonica.",
+   "t": 14.009,
+   "d": 5.418
+  },
+  {
+   "i": 5,
+   "scene": "inside",
+   "text": "Così la fermentazione comincia dentro gli acini, ancora interi.",
+   "t": 19.848,
+   "d": 3.855
+  },
+  {
+   "i": 6,
+   "scene": "taste",
+   "text": "Ne esce un rosso leggero, con pochi tannini, che profuma di fragola, lampone e banana.",
+   "t": 24.122,
+   "d": 5.478
+  },
+  {
+   "i": 7,
+   "scene": "dates",
+   "text": "La data d’uscita esiste dal 1951; dal 1985 è il terzo giovedì di novembre.",
+   "t": 30.02,
+   "d": 6.662
+  },
+  {
+   "i": 8,
+   "scene": "race",
+   "text": "Negli anni Cinquanta nacque perfino una corsa per portarlo per primi a Parigi.",
+   "t": 37.102,
+   "d": 4.003
+  },
+  {
+   "i": 9,
+   "scene": "slogan",
+   "text": "E lo slogan diceva: «Le Beaujolais Nouveau est arrivé!»",
+   "t": 41.526,
+   "d": 3.06
+  },
+  {
+   "i": 10,
+   "scene": "pay",
+   "text": "Un vino da festa, da bere giovane.",
+   "t": 45.005,
+   "d": 2.454
+  },
+  {
+   "i": 11,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 48.159,
+   "d": 0.902
+  },
+  {
+   "i": 12,
+   "scene": "ask",
+   "text": "Mandalo all’amico che non perde mai una festa.",
+   "t": 49.261,
+   "d": 2.618
+  },
+  {
+   "i": 13,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 52.779,
+   "d": 5.154
+  }
+ ],
+ "dur": 61.13,
+ "voiceEnd": 57.93
+}

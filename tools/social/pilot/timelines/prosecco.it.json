@@ -1,0 +1,142 @@
+{
+ "id": "prosecco",
+ "lang": "it",
+ "topic": "prosecco",
+ "labels": {
+  "a1": "«Extra Dry»",
+  "a2": "= extra secco?",
+  "sweet": "più dolce",
+  "dry": "più secco",
+  "exb": "Extra Brut",
+  "brut": "Brut",
+  "exd": "Extra Dry",
+  "dryl": "Dry",
+  "trieste": "Trieste",
+  "village": "Prosecco",
+  "glera": "Glera",
+  "y2009": "2009",
+  "wine": "Prosecco = il vino",
+  "con": "Conegliano",
+  "val": "Valdobbiadene",
+  "unesco": "patrimonio UNESCO",
+  "y2019": "2019",
+  "cig": "ciglioni",
+  "hand": "a mano",
+  "cart": "Cartizze",
+  "ha107": "107 ettari",
+  "tank": "autoclave",
+  "apple": "mela",
+  "pear": "pera",
+  "end1": "Colline eroiche,",
+  "end2": "bollicine leggere",
+  "comment": "Mandalo a quell’amico",
+  "stamp": "più dolce del Brut",
+  "steep": "pendii ripidissimi",
+  "fresh": "fresco",
+  "q": "E il nome?",
+  "mach": "niente macchine"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Pensi che «Extra Dry» voglia dire extra secco?",
+   "t": 0.35,
+   "d": 2.715
+  },
+  {
+   "i": 1,
+   "scene": "hook",
+   "text": "Sorpresa: nel Prosecco, l’Extra Dry è più dolce del Brut.",
+   "t": 3.265,
+   "d": 4.399
+  },
+  {
+   "i": 2,
+   "scene": "scale",
+   "text": "Dal più secco al più dolce: Extra Brut, Brut, Extra Dry e Dry.",
+   "t": 8.084,
+   "d": 4.741
+  },
+  {
+   "i": 3,
+   "scene": "name",
+   "text": "E il nome? Viene da un paese vicino a Trieste, che si chiama proprio Prosecco.",
+   "t": 13.244,
+   "d": 4.864
+  },
+  {
+   "i": 4,
+   "scene": "glera",
+   "text": "L’uva oggi si chiama Glera: dal 2009 il nome Prosecco è riservato al vino.",
+   "t": 18.528,
+   "d": 4.711
+  },
+  {
+   "i": 5,
+   "scene": "hills",
+   "text": "Il Prosecco Superiore nasce sulle colline tra Conegliano e Valdobbiadene, patrimonio UNESCO dal 2019.",
+   "t": 23.659,
+   "d": 6.42
+  },
+  {
+   "i": 6,
+   "scene": "cig",
+   "text": "Le viti crescono su pendii ripidissimi, su strette terrazze erbose: i ciglioni.",
+   "t": 30.5,
+   "d": 5.182
+  },
+  {
+   "i": 7,
+   "scene": "hand",
+   "text": "Le macchine qui non arrivano: quasi tutto il lavoro si fa a mano.",
+   "t": 36.101,
+   "d": 3.564
+  },
+  {
+   "i": 8,
+   "scene": "cart",
+   "text": "E il vigneto più celebre, Cartizze, misura appena centosette ettari.",
+   "t": 40.085,
+   "d": 4.495
+  },
+  {
+   "i": 9,
+   "scene": "tank",
+   "text": "Le bollicine nascono in grandi vasche chiuse, le autoclavi: così il vino resta fresco e profuma di mela e pera.",
+   "t": 45.0,
+   "d": 6.556
+  },
+  {
+   "i": 10,
+   "scene": "pay",
+   "text": "Colline eroiche, bollicine leggere: questo è il Prosecco.",
+   "t": 51.976,
+   "d": 4.082
+  },
+  {
+   "i": 11,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 56.758,
+   "d": 0.902
+  },
+  {
+   "i": 12,
+   "scene": "ask",
+   "text": "Mandalo all’amico che brinda sempre con il Prosecco.",
+   "t": 57.86,
+   "d": 2.88
+  },
+  {
+   "i": 13,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 61.64,
+   "d": 5.154
+  }
+ ],
+ "dur": 69.99,
+ "voiceEnd": 66.79
+}

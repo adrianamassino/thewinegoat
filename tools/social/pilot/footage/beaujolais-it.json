@@ -1,0 +1,30 @@
+{
+ "name": "beaujolais-it",
+ "dur": 61.13,
+ "shots": [
+  {
+   "src": "pixabay",
+   "id": 282814,
+   "fx": 0.5,
+   "fy": 0.5,
+   "in": 1.0,
+   "note": "the Eiffel Tower and the Seine, Paris (4K)",
+   "at": 37.05,
+   "end": 41.78
+  },
+  {
+   "src": "pixabay",
+   "id": 130573,
+   "fx": 0.45,
+   "fy": 0.5,
+   "in": 1.0,
+   "note": "dark grapes on the vine (4K)",
+   "at": 44.96,
+   "end": 48.46
+  }
+ ],
+ "proxies": [
+  38.55,
+  46.46
+ ]
+}
