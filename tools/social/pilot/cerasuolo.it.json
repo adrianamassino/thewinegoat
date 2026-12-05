@@ -22,11 +22,12 @@
   {
    "scene": "hook",
    "text": "La Sicilia ha una sola DOCG: il Cerasuolo di Vittoria.",
-   "say": "La Sicilia ha una sola <sub alias=\"di o ci gi\">DOCG</sub>: il Cerasuolo di Vittoria."
+   "say": "La Sicilia ha una sola <sub alias=\"di o ci gi\">DOCG</sub>: il Cerasuòlo di Vittoria."
   },
   {
    "scene": "name",
-   "text": "Cerasuolo vuol dire color ciliegia, come il colore di questo rosso."
+   "text": "Cerasuolo vuol dire color ciliegia, come il colore di questo rosso.",
+   "say": "Cerasuòlo vuol dire color ciliegia, come il colore di questo rosso."
   },
   {
    "scene": "doc",
