@@ -52,7 +52,7 @@ function shName(t) { bgPaper(t, .12); const k1 = pop(t, T.zz - .3, .45), k2 = po
   if (k1 > 0) { c.save(); c.translate(540, 560); c.scale(Math.min(k1, 1.05), Math.min(k1, 1.05)); txt(TX.w1, 0, 0, 108, { serif: true, w: 800, col: K.wine }); c.restore(); }
   if (k2 > 0) { c.save(); c.translate(540, 720); c.scale(Math.min(k2, 1.05), Math.min(k2, 1.05)); txt(TX.w2, 0, 0, 84, { serif: true, w: 800, col: K.bronze }); c.restore(); flagFR(540, 860, 120, k2); }
   flask(540, 1230, 1.1, pop(t, T.chi - .4, .45)); tag(TX.chaptal, 540, 1500, pop(t, T.cht - .4, .45), true, 46); }
-function shWhen(t) { bgPaper(t, .12); calendarPage(540, 640, .85, pop(t, T.y01 - .35, .45), '1801', ''); bicorne(540, 1250, 1.2, pop(t, T.nap - .6, .45)); }
+function shWhen(t) { bgPaper(t, .12); calendarPage(540, 640, .85, pop(t, S.when + .05, .45), '1801', ''); bicorne(540, 1250, 1.2, pop(t, T.nap - .6, .45)); }
 function shPurpose(t) { bgPaper(t, .1); tankS(380, 1150, 1.1, pop(t, S.purpose + .05, .45), t, { fill: MUST[0], level: 140 });
   for (let i = 0; i < 5; i++) { const ph = seg(t, S.purpose + .3 + i * .15, S.purpose + 1.1 + i * .15); if (ph > 0 && ph < 1) cube(330 + (i % 3) * 50, lerp(620, 900, ph), .6, i * 1.3, 1 - seg(ph, .8, 1)); }
   for (let i = 0; i < 4; i++) yeastC(740 + (i % 2) * 150, 820 + Math.floor(i / 2) * 150, 50, pop(t, T.fer - .4 + i * .1, .4), t, i);
@@ -61,10 +61,10 @@ function shWhy(t) { const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop
   cloud(300, 560, 1.2, t); cloud(760, 480, 1, t + 3); for (let i = 0; i < 14; i++) { const ph = (t * .2 + rnd(i)) % 1; snowflake(80 + rnd(i + 2) * 920, lerp(560, 1700, ph), 10 + rnd(i + 5) * 10, .8); }
   thermoM(200, 1180, 1, pop(t, T.fre - .4, .45), .18, '#3a7ab8'); const k = pop(t, T.mat - .4, .45); if (k > 0) { c.save(); c.translate(540, 1040); c.scale(Math.min(k, 1.05), Math.min(k, 1.05)); grapes(0, 0, .8, ['#9ab86a', '#5a7a2a'], 0, 3); c.restore(); }
   glass(820, 1320, .7 * Math.min(1.05, pop(t, T.leg - .5, .45)), PALE[0], PALE[1], .4, t); tag(TX.why, 540, 380, pop(t, T.fre - .2, .45), true, 48); }
-function shZones(t) { bgPaper(t, .1); thermoM(170, 1050, 1.1, pop(t, T.cli - .4, .45), lerp(.2, .85, io(seg(t, T.fr2, T.cal))), lerp(0, 1, seg(t, T.fr2, T.cal)) > .5 ? '#d9822b' : '#3a7ab8');
-  snowflake(360, 780, 46, pop(t, T.fr2 - .3, .45), '#3a7ab8'); bar(330, 900, 620, io(seg(t, T.g3 - .3, T.g3 + .4)), pop(t, T.fr2 - .2, .45), '#3a7ab8', TX.zA);
-  if (t > T.cal - .5) sun(380, 1220, 46 * Math.min(1, pop(t, T.cal - .4, .45)), t); bar(330, 1330, 620, .5 * io(seg(t, T.g15 - .3, T.g15 + .4)), pop(t, T.cal - .2, .45), '#d9822b', TX.zC);
-  tag(TX.zones, 540, 470, pop(t, T.cli - .3, .45), true, 46); }
+function shZones(t) { bgPaper(t, .1); thermoM(170, 1050, 1.1, pop(t, S.zones + .05, .45), lerp(.2, .85, io(seg(t, T.fr2, T.cal))), lerp(0, 1, seg(t, T.fr2, T.cal)) > .5 ? '#d9822b' : '#3a7ab8');
+  snowflake(360, 780, 46, Math.min(1, pop(t, S.zones + .15, .45)), '#3a7ab8'); bar(330, 900, 620, io(seg(t, T.g3 - .3, T.g3 + .4)), pop(t, S.zones + .15, .45), '#3a7ab8', TX.zA);
+  if (t > S.zones + .2) sun(380, 1220, 46 * Math.min(1, pop(t, S.zones + .3, .45)), t); bar(330, 1330, 620, .5 * io(seg(t, T.g15 - .3, T.g15 + .4)), pop(t, S.zones + .3, .45), '#d9822b', TX.zC);
+  tag(TX.zones, 540, 470, pop(t, S.zones + .1, .45), true, 46); }
 function shItaly(t) { sea(false); if (!ZM) return; const M = ZM.eu, s = .9, cx = 520, cy = 500, A = (a) => .15 + .45 * seg(t, a - .3, a);
   drawMap(M, s, cx, cy, [['land', K.land2, '#b49a6c', 1.2], ['ITA', `rgba(200,48,63,${A(T.it2)})`, '#8a2a2a', 2], ['ESP', `rgba(200,48,63,${A(T.spa)})`, '#8a2a2a', 2], ['PRT', `rgba(200,48,63,${A(T.por)})`, '#8a2a2a', 2],
     ['GRC', `rgba(200,48,63,${A(T.gre)})`, '#8a2a2a', 2], ['CYP', `rgba(200,48,63,${A(T.gre)})`, '#8a2a2a', 2]]);
