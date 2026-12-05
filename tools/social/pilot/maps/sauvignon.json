@@ -1,0 +1,7 @@
+{"var": "SAUVIGNONMAP", "boxes": {
+ "fr": {"lon": [-10, 14], "lat": [36, 56], "w": 1000, "tol": 0.01,
+        "countries": ["FRA", "ESP", "PRT", "ITA", "CHE", "BEL", "LUX", "DEU", "GBR", "IRL", "AND", "MCO", "NLD", "AUT", "CZE", "DNK", "SVN", "HRV", "DZA", "TUN", "MAR", "LIE", "SMR", "VAT"],
+        "provinces": {"FRA": ["Gironde"]},
+        "rivers": ["Loire"],
+        "pts": {"sancerre": [2.837, 47.332], "pouilly": [2.952, 47.283], "bordeaux": [-0.5792, 44.8378], "fc": [2.4, 46.7], "nantes": [-1.55, 47.22], "orleans": [1.91, 47.9]}}
+}}

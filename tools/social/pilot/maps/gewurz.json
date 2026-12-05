@@ -1,0 +1,6 @@
+{"var": "GEWURZMAP", "boxes": {
+ "eu": {"lon": [-1, 19], "lat": [40.5, 53], "w": 1000, "tol": 0.008,
+        "countries": ["ITA", "FRA", "CHE", "AUT", "DEU", "SVN", "HRV", "LIE", "MCO", "SMR", "VAT", "LUX", "BEL", "NLD", "CZE", "ESP", "AND", "HUN", "SVK", "POL", "BIH", "GBR"],
+        "provinces": {"ITA": ["Bozen"], "FRA": ["Bas-Rhin", "Haute-Rhin"]},
+        "pts": {"termeno": [11.244, 46.341], "colmar": [7.358, 48.079], "bolzano": [11.354, 46.498], "ic": [10.6, 44.6], "fc": [5.0, 47.6]}}
+}}

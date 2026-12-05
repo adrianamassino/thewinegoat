@@ -1,0 +1,6 @@
+{"var": "CHARDONNAYMAP", "boxes": {
+ "fr": {"lon": [-10, 14], "lat": [36, 56], "w": 1000, "tol": 0.01,
+        "countries": ["FRA", "ESP", "PRT", "ITA", "CHE", "BEL", "LUX", "DEU", "GBR", "IRL", "AND", "MCO", "NLD", "AUT", "CZE", "DNK", "SVN", "HRV", "DZA", "TUN", "MAR", "LIE", "SMR", "VAT"],
+        "provinces": {"FRA": ["Côte-d'Or", "Saône-et-Loire", "Yonne"]},
+        "pts": {"village": [4.854, 46.565], "chablis": [3.799, 47.814], "fc": [2.4, 46.7], "bourg": [4.4, 47.2]}}
+}}
