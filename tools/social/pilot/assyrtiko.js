@@ -33,20 +33,9 @@ function kouloura(x, y, s, k, t) {   // the vine woven into a basket on the grou
   c.restore(); }
 function windLines(t, k, y0, y1) { if (k <= 0) return; c.save(); c.strokeStyle = 'rgba(255,255,255,.9)'; c.lineCap = 'round'; for (let i = 0; i < 9; i++) { const y = lerp(y0, y1, rnd(i)), sp = 700 + rnd(i + 3) * 500, L = 160 + rnd(i + 5) * 220, x = ((t * sp + rnd(i + 7) * 2000) % 1700) - 300;
   c.globalAlpha = Math.min(1, k) * .85; c.lineWidth = 5 + rnd(i + 2) * 5; c.beginPath(); c.moveTo(x, y); c.bezierCurveTo(x + L * .3, y - 14, x + L * .6, y + 14, x + L, y); c.stroke(); } c.restore(); }
-function volcano(x, y, s, k, t) {   // a volcano in section: layers of ash, the conduit, smoke
-  if (k <= 0) return; c.save(); c.translate(x, y); const z = s * Math.min(k, 1.05); c.scale(z, z);
-  const cone = () => { c.beginPath(); c.moveTo(-400, 230); c.lineTo(-110, -190); c.quadraticCurveTo(0, -215, 110, -190); c.lineTo(400, 230); c.closePath(); };
-  c.save(); cone(); c.clip(); const g = c.createLinearGradient(0, -200, 0, 230); g.addColorStop(0, '#8a7a6a'); g.addColorStop(1, '#5a4a3e'); c.fillStyle = g; c.fillRect(-400, -220, 800, 460);
-  for (let i = 0; i < 7; i++) { c.fillStyle = i % 2 ? 'rgba(230,220,200,.35)' : 'rgba(40,30,25,.25)'; c.beginPath(); c.moveTo(-420, 230 - i * 60); c.quadraticCurveTo(0, 200 - i * 60, 420, 230 - i * 60); c.lineTo(420, 260 - i * 60); c.quadraticCurveTo(0, 230 - i * 60, -420, 260 - i * 60); c.fill(); }
-  const m = c.createLinearGradient(0, -200, 0, 230); m.addColorStop(0, '#f2a23a'); m.addColorStop(1, '#c8321e'); c.fillStyle = m; c.beginPath(); c.moveTo(-14, -200); c.lineTo(14, -200); c.lineTo(22, 240); c.lineTo(-22, 240); c.fill(); c.restore();
-  c.fillStyle = '#c8321e'; c.beginPath(); c.ellipse(0, 250, 120, 36, 0, 0, 7); c.fill();
-  for (let i = 0; i < 6; i++) { const p = (t * .25 + i / 6) % 1; c.fillStyle = `rgba(150,140,130,${.55 * (1 - p)})`; c.beginPath(); c.arc(Math.sin(i * 2 + t) * 30 * p, -220 - p * 260, 30 + p * 70, 0, 7); c.fill(); }
-  c.restore(); }
 function pumice(x, y, s, k) { if (k <= 0) return; c.save(); c.translate(x, y); const z = s * Math.min(k, 1.05); c.scale(z, z);
   [[-60, 10, 52], [40, 20, 44], [0, -36, 38], [80, -30, 30]].forEach(([a, b, r], i) => { c.fillStyle = '#e6e0d2'; c.strokeStyle = '#b8b0a0'; c.lineWidth = 3; c.beginPath(); for (let j = 0; j < 9; j++) { const an = j / 9 * Math.PI * 2, rr2 = r * (.82 + rnd(i * 9 + j) * .3); c.lineTo(a + Math.cos(an) * rr2, b + Math.sin(an) * rr2 * .8); } c.closePath(); c.fill(); c.stroke();
     c.fillStyle = 'rgba(150,140,120,.6)'; for (let j = 0; j < 7; j++) { c.beginPath(); c.arc(a + (rnd(i + j * 3) - .5) * r * 1.2, b + (rnd(i + j * 5) - .5) * r * .9, 3 + rnd(i + j) * 4, 0, 7); c.fill(); } }); c.restore(); }
-function roots(x, y, s, k) { if (k <= 0) return; c.save(); c.translate(x, y); c.scale(s, s); c.globalAlpha = Math.min(1, k); c.strokeStyle = '#7a5530'; c.lineCap = 'round';
-  for (let i = 0; i < 7; i++) { const an = -.9 + i * .3; c.lineWidth = 8 - Math.abs(i - 3); c.beginPath(); c.moveTo(0, 0); c.bezierCurveTo(Math.sin(an) * 60, 80, Math.sin(an) * 140, 160, Math.sin(an) * 190 + rnd(i) * 30, 260 + rnd(i + 2) * 60); c.stroke(); } c.restore(); }
 function night(t) { const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#0f1a33'); g.addColorStop(.6, '#22325a'); g.addColorStop(1, '#2a3a5a'); c.fillStyle = g; c.fillRect(0, 0, W, H);
   c.fillStyle = 'rgba(255,255,255,.8)'; for (let i = 0; i < 40; i++) { c.globalAlpha = .4 + .6 * Math.abs(Math.sin(t * 1.3 + i)); c.beginPath(); c.arc(rnd(i) * W, rnd(i + 40) * 700, 1.5 + rnd(i + 9) * 2, 0, 7); c.fill(); } c.globalAlpha = 1;
   c.fillStyle = '#f1e7c4'; c.beginPath(); c.arc(820, 300, 70, 0, 7); c.fill(); c.fillStyle = '#13203d'; c.beginPath(); c.arc(852, 278, 62, 0, 7); c.fill();

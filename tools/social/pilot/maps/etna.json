@@ -1,0 +1,6 @@
+{"var": "ETNAMAP", "boxes": {
+ "si": {"lon": [11.6, 16.2], "lat": [35.9, 38.9], "w": 1000, "tol": 0.004,
+        "countries": ["ITA", "MLT"],
+        "regions": {"ITA": ["Sicily"]},
+        "pts": {"etna": [14.995, 37.751], "catania": [15.087, 37.502], "taormina": [15.288, 37.852], "sc": [14.1, 37.55]}}
+}}

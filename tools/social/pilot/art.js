@@ -315,3 +315,14 @@ Object.assign(ARO, {
       c.fillStyle = '#ffffff'; c.strokeStyle = '#8a9aa6'; c.lineWidth = r * .035; c.fillRect(-z / 2, -z / 2, z, z); c.strokeRect(-z / 2, -z / 2, z, z); c.fillStyle = 'rgba(160,180,195,.45)'; c.fillRect(-z / 2, z * .1, z, z * .4); c.restore(); } c.restore(); },
 });
 const flagJP = (x, y, w, k) => flagHorz(x, y, w, k, ['#ffffff'], (fw, fh) => { c.fillStyle = '#bc002d'; c.beginPath(); c.arc(0, 0, fh * .3, 0, 7); c.fill(); });
+function volcano(x, y, s, k, t) {   // a volcano in section: layers of ash, the conduit, smoke
+  if (k <= 0) return; c.save(); c.translate(x, y); const z = s * Math.min(k, 1.05); c.scale(z, z);
+  const cone = () => { c.beginPath(); c.moveTo(-400, 230); c.lineTo(-110, -190); c.quadraticCurveTo(0, -215, 110, -190); c.lineTo(400, 230); c.closePath(); };
+  c.save(); cone(); c.clip(); const g = c.createLinearGradient(0, -200, 0, 230); g.addColorStop(0, '#8a7a6a'); g.addColorStop(1, '#5a4a3e'); c.fillStyle = g; c.fillRect(-400, -220, 800, 460);
+  for (let i = 0; i < 7; i++) { c.fillStyle = i % 2 ? 'rgba(230,220,200,.35)' : 'rgba(40,30,25,.25)'; c.beginPath(); c.moveTo(-420, 230 - i * 60); c.quadraticCurveTo(0, 200 - i * 60, 420, 230 - i * 60); c.lineTo(420, 260 - i * 60); c.quadraticCurveTo(0, 230 - i * 60, -420, 260 - i * 60); c.fill(); }
+  const m = c.createLinearGradient(0, -200, 0, 230); m.addColorStop(0, '#f2a23a'); m.addColorStop(1, '#c8321e'); c.fillStyle = m; c.beginPath(); c.moveTo(-14, -200); c.lineTo(14, -200); c.lineTo(22, 240); c.lineTo(-22, 240); c.fill(); c.restore();
+  c.fillStyle = '#c8321e'; c.beginPath(); c.ellipse(0, 250, 120, 36, 0, 0, 7); c.fill();
+  for (let i = 0; i < 6; i++) { const p = (t * .25 + i / 6) % 1; c.fillStyle = `rgba(150,140,130,${.55 * (1 - p)})`; c.beginPath(); c.arc(Math.sin(i * 2 + t) * 30 * p, -220 - p * 260, 30 + p * 70, 0, 7); c.fill(); }
+  c.restore(); }
+function roots(x, y, s, k) { if (k <= 0) return; c.save(); c.translate(x, y); c.scale(s, s); c.globalAlpha = Math.min(1, k); c.strokeStyle = '#7a5530'; c.lineCap = 'round';
+  for (let i = 0; i < 7; i++) { const an = -.9 + i * .3; c.lineWidth = 8 - Math.abs(i - 3); c.beginPath(); c.moveTo(0, 0); c.bezierCurveTo(Math.sin(an) * 60, 80, Math.sin(an) * 140, 160, Math.sin(an) * 190 + rnd(i) * 30, 260 + rnd(i + 2) * 60); c.stroke(); } c.restore(); }
