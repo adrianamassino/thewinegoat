@@ -41,7 +41,7 @@ function shRoute(t) { sea(false); if (!MS) return; const M = MS.eu, [ex, ey] = M
   const R = [[12.43, 37.8], [9.5, 37.6], [3, 37.4], [-5.6, 36], [-9.6, 38.5], [-10.2, 44], [-6, 48.8], [-2, 50.3]].map(([a, b]) => EUP(a, b)), rk = io(seg(t, T.y73 - .3, T.inn + .3));
   c.save(); cam(cx, cy, s); goldRoute(R, rk, s, 7); c.restore(); const q = partial(R, rk), [bx, by] = q[q.length - 1]; if (rk > 0 && rk < 1) { const [sx, sy] = atMap(bx, by, s, cx, cy); boat(sx, sy - 6, 1.5, 0, true); }
   const [mx, my] = mapAt(M, 'marsala', s, cx, cy); pin(mx, my, pop(t, T.h2, .4)); tag('Marsala', mx + 20, my + 80, pop(t, T.h2 + .1, .4), true, 40);
-  tag(TX.y1773, 540, 400, pop(t, T.y73 - .2, .45), true, 56); tag(TX.wh, 540, 520, pop(t, T.woo - .3, .45), false, 44); tag(TX.eng, 300, 1400, pop(t, T.inn - .4, .45), false, 44); vignette(); }
+  tag(TX.y1773, 540, 400, pop(t, T.y73 - .2, .45), true, 56); tag(TX.wh, 540, 520, pop(t, T.woo - .3, .45), false, 44); const [ex2, ey2] = atMap(...EUP(-1.5, 51.2), s, cx, cy); tag(TX.eng, ex2, ey2 - 80, pop(t, T.inn - .4, .45), true, 44); vignette(); }
 function shSpirit(t) { bgPaper(t, .1); barrelS(330, 900, .9, pop(t, S.spirit + .05, .5)); tag(TX.brandy, 330, 1180, pop(t, T.acq - .3, .45), true, 46);
   bottleB(790, 900, 1, pop(t, T.for - .7, .45), { glass: '#3a2414', capsule: '#c8a46a', band: K.gold }); tag(TX.fort, 790, 1220, pop(t, T.for - .3, .45), false, 40); }
 function shNelson(t) { const g = c.createLinearGradient(0, 0, 0, 1300); g.addColorStop(0, '#cfe3ef'); g.addColorStop(1, '#eef3f0'); c.fillStyle = g; c.fillRect(0, 0, W, H); seaBand(t);

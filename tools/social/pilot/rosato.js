@@ -29,8 +29,8 @@ function jug(x, y, s, k, fill, col) { if (k <= 0) return; c.save(); c.translate(
   c.save(); c.clip(); c.fillStyle = col; c.fillRect(-100, 100 - 200 * fill, 200, 200 * fill); c.restore(); c.strokeStyle = 'rgba(120,110,90,.6)'; c.lineWidth = 5; c.beginPath(); c.moveTo(-70, -100); c.lineTo(70, -100); c.lineTo(90, 100); c.lineTo(-90, 100); c.closePath(); c.stroke(); c.restore(); }
 /* ---------- shots ---------- */
 function shHook(t) { bgPaper(t, .1); title2(TX.a1, TX.a2, 400, pop(t, .15, .5), false, 96);
-  glass(210, 950, .62 * Math.min(1, pop(t, T.bia - .5, .45)), '#f4ecb8', '#e4d488', .8, t); txt('+', 375, 950, 90, { w: 800, col: K.ink }); glass(540, 950, .62 * Math.min(1, pop(t, T.ros - .5, .45)), RED[0], RED[1], .8, t);
-  txt('=', 705, 950, 90, { w: 800, col: K.ink }); glass(870, 950, .62 * Math.min(1, pop(t, T.ros - .2, .45)), RO[0], RO[1], .8, t); qmark(870, 700, 56, pop(t, T.ros, .4));
+  glass(210, 950, .62 * Math.min(1, pop(t, .35, .45)), '#f4ecb8', '#e4d488', .8, t); txt('+', 375, 950, 90, { w: 800, col: K.ink }); glass(540, 950, .62 * Math.min(1, pop(t, .5, .45)), RED[0], RED[1], .8, t);
+  txt('=', 705, 950, 90, { w: 800, col: K.ink }); glass(870, 950, .62 * Math.min(1, pop(t, .65, .45)), RO[0], RO[1], .8, t); qmark(870, 700, 56, pop(t, T.ros - .3, .4));
   crossX(540, 950, 300, pop(t, T.vie - .3, .4)); stamp(TX.no, 540, 1340, pop(t, T.vie - .2, .4), -.06); tag(TX.still, 540, 1460, pop(t, T.fer - .3, .45), false, 40); }
 function shChamp(t) { bgPaper(t, .15); flute(540, 980, 1.5, pop(t, S.champ + .05, .5), t, '#f4b8c0'); tag(TX.champ, 540, 1370, pop(t, T.cha - .4, .45), true, 46); }
 function shSkins(t) { bgPaper(t, .1); berryCut(540, 860, 260, pop(t, S.skins + .05, .5)); arrowLine(880, 560, 760, 680, seg(t, T.buc - .4, T.buc), K.wine, 8); tag(TX.skins, 760, 470, pop(t, T.buc - .3, .45), true, 42);
@@ -43,8 +43,8 @@ function shPress(t) { bgPaper(t, .1); const gk = pop(t, S.press + .05, .45); if 
   pressR(520, 860, .85, pop(t, S.press + .2, .45), t, PALE[0]); glass(860, 900, .75 * Math.min(1, pop(t, T.chs - .6, .45)), PALE[0], PALE[1], .8, t); tag(TX.press, 520, 470, pop(t, T.pre - .3, .45), true, 46); tag(TX.pale, 860, 1180, pop(t, T.chs - .3, .45), false, 40); }
 function shSal(t) { bgPaper(t, .1); tankS(380, 860, 1, pop(t, S.sal + .05, .5), t, { fill: RED[0], level: 40 }); const fk = seg(t, T.mos - .3, CE.sal - .3);
   if (fk > 0) { c.fillStyle = RO[0]; c.fillRect(560, 1060, 120, 14); c.fillRect(668, 1060, 12, 70 + 10 * Math.sin(t * 9)); } jug(760, 1200, .9, pop(t, T.mos - .5, .45), fk * .7, RO[0]); tag(TX.sal, 540, 470, pop(t, T.sal - .2, .45), true, 52); }
-function shEu(t) { bgPaper(t, .1); calendarPage(540, 760, .8, pop(t, S.eu + .05, .45), '2009', 'UE'); const gk = pop(t, T.mis - .4, .45); if (gk > 0) { c.save(); c.globalAlpha = Math.min(1, gk); glass(300, 1180, .45, '#f4ecb8', '#e4d488', .8, t); txt('+', 420, 1180, 70, { w: 800, col: K.ink }); glass(540, 1180, .45, RED[0], RED[1], .8, t); c.restore(); }
-  stamp(TX.eu, 540, 1180, pop(t, T.rit - .5, .4), -.08); }
+function shEu(t) { bgPaper(t, .1); calendarPage(540, 760, .8, pop(t, S.eu + .05, .45), '2009', 'UE'); const gk = pop(t, T.mis - .4, .45); if (gk > 0) { c.save(); c.globalAlpha = Math.min(1, gk); glass(400, 1110, .45, '#f4ecb8', '#e4d488', .8, t); txt('+', 540, 1110, 70, { w: 800, col: K.ink }); glass(680, 1110, .45, RED[0], RED[1], .8, t); c.restore(); }
+  stamp(TX.eu, 540, 1390, pop(t, T.rit - .5, .4), -.08); }
 function shPay(t) { const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#3a1a3a'); g.addColorStop(1, '#a8506a'); c.fillStyle = g; c.fillRect(0, 0, W, H);
   glass(380, 1200, .9, RO[0], RO[1], .8, t); glass(700, 1200, .9, PALE[0], PALE[1], .8, t); payTitle(TX.end1, TX.end2, t, S.pay - .1, T.p2 - .3); }
 SH = [[0, shHook, 0, 1], [S.champ - .05, shChamp, 0, 1], [S.skins - .05, shSkins, 0, 1], [S.hours - .05, shHours, 0, 1], [S.press - .05, shPress, 0, 1], [S.sal - .05, shSal, 0, 1],
