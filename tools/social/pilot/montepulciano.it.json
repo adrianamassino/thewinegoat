@@ -1,0 +1,74 @@
+{
+ "topic": "montepulciano",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "montepulciano",
+ "labels": {
+  "a1": "Montepulciano",
+  "a2": "il paese e l’uva",
+  "grape": "un’uva del centro Italia",
+  "abr": "Abruzzo",
+  "nobile": "Vino Nobile = Sangiovese",
+  "town": "Montepulciano (Siena)",
+  "origin": "nata in Abruzzo?",
+  "dna": "DNA: non è Sangiovese",
+  "rank": "la più diffusa dopo il Sangiovese",
+  "style": "colore intenso · tannini morbidi",
+  "late": "matura tardi",
+  "north": "al Nord è rara",
+  "rose": "Cerasuolo",
+  "end1": "Stesso nome,",
+  "end2": "due vini diversi"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "C’è un’uva che si chiama Montepulciano, ma a Montepulciano non cresce."
+  },
+  {
+   "scene": "grape",
+   "text": "Il Montepulciano è un’uva del centro Italia, soprattutto dell’Abruzzo."
+  },
+  {
+   "scene": "nobile",
+   "text": "Il Vino Nobile di Montepulciano, invece, prende il nome da un paese della Toscana, ed è fatto soprattutto di Sangiovese."
+  },
+  {
+   "scene": "origin",
+   "text": "Il nome dell’uva richiama quel paese, ma probabilmente è nata in Abruzzo."
+  },
+  {
+   "scene": "dna",
+   "text": "E non è un Sangiovese: lo dicono anche le analisi del DNA."
+  },
+  {
+   "scene": "rank",
+   "text": "Dopo il Sangiovese, è l’uva autoctona più diffusa d’Italia."
+  },
+  {
+   "scene": "style",
+   "text": "Dà rossi dal colore intenso, con tannini morbidi e un’acidità piuttosto bassa."
+  },
+  {
+   "scene": "late",
+   "text": "Matura tardi: per questo al Nord è rara."
+  },
+  {
+   "scene": "rose",
+   "text": "E con una macerazione breve diventa un rosato color ciliegia: il Cerasuolo."
+  },
+  {
+   "scene": "pay",
+   "text": "Stesso nome, due vini diversi."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

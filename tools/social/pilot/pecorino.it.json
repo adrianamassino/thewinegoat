@@ -1,0 +1,70 @@
+{
+ "topic": "pecorino",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "pecorino",
+ "labels": {
+  "a1": "Pecorino",
+  "a2": "non solo formaggio",
+  "name": "dalle pecore?",
+  "early": "matura presto",
+  "sugar": "tanto zucchero",
+  "yield": "poca uva",
+  "y80": "anni ’80: vecchie viti ritrovate",
+  "home": "Arquata del Tronto",
+  "ha2000": "2000: 87 ettari in Italia",
+  "abr": "Abruzzo: circa 1.260 ettari",
+  "docg": "Offida DOCG",
+  "taste": "acidità alta · pera · pesca bianca · agrumi",
+  "end1": "Un nome da formaggio,",
+  "end2": "un bianco da scoprire"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Il Pecorino non è solo un formaggio: è anche un’uva bianca."
+  },
+  {
+   "scene": "name",
+   "text": "Si dice che il nome venga dalle pecore, golose dei suoi acini dolci."
+  },
+  {
+   "scene": "early",
+   "text": "Matura presto e accumula zucchero in fretta."
+  },
+  {
+   "scene": "extinct",
+   "text": "Fa poca uva, e fino agli anni Ottanta era quasi estinta: poi furono ritrovate alcune vecchie viti."
+  },
+  {
+   "scene": "home",
+   "text": "Probabilmente è nata nelle Marche, vicino ad Arquata del Tronto."
+  },
+  {
+   "scene": "growth",
+   "text": "Nel 2000, in Italia, ce n’erano 87 ettari; più di recente, solo in Abruzzo, circa 1.260."
+  },
+  {
+   "scene": "docg",
+   "text": "Nelle Marche ha anche una DOCG: Offida.",
+   "say": "Nelle Marche ha anche una <sub alias=\"di o ci gi\">DOCG</sub>: Òffida."
+  },
+  {
+   "scene": "taste",
+   "text": "Dà bianchi freschi, con un’acidità alta e profumi di pera, pesca bianca e agrumi."
+  },
+  {
+   "scene": "pay",
+   "text": "Un nome da formaggio, un bianco da scoprire."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

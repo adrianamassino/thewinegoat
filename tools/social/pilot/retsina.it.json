@@ -1,0 +1,76 @@
+{
+ "topic": "retsina",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "retsina",
+ "labels": {
+  "a1": "Retsina",
+  "a2": "il vino che sa di pino",
+  "resin": "resina di pino d’Aleppo",
+  "must": "nel mosto, in fermentazione",
+  "remove": "al travaso la resina si toglie",
+  "amph": "anfore sigillate con la resina",
+  "air": "l’aria rovinava il vino",
+  "rome": "Columella · Plinio il Vecchio",
+  "sav": "Savatiano · Attica",
+  "blend": "+ Assyrtiko · Rhoditis",
+  "eu": "nome protetto nell’UE",
+  "less": "oggi meno resina",
+  "end1": "Un bianco greco,",
+  "end2": "con il profumo dei pini"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In Grecia c’è un vino che profuma di pino: la Retsina.",
+   "say": "In Grecia c’è un vino che profuma di pino: la Retsìna."
+  },
+  {
+   "scene": "resin",
+   "text": "Durante la fermentazione, nel mosto si mettono pezzetti di resina di pino d’Aleppo."
+  },
+  {
+   "scene": "remove",
+   "text": "Al travaso il vino si pulisce e la resina si toglie: resta il profumo."
+  },
+  {
+   "scene": "amph",
+   "text": "L’idea è antichissima: le anfore si sigillavano con la resina di pino."
+  },
+  {
+   "scene": "air",
+   "text": "L’aria rovinava molti vini entro un anno: la resina la teneva fuori, e lasciava il suo sapore."
+  },
+  {
+   "scene": "rome",
+   "text": "Ne scrivevano anche i Romani, come Columella e Plinio il Vecchio."
+  },
+  {
+   "scene": "grape",
+   "text": "L’uva tradizionale è il Savatiano, coltivato soprattutto in Attica, vicino ad Atene.",
+   "say": "L’uva tradizionale è il <sub alias=\"Savatianò\">Savatiano</sub>, coltivato soprattutto in Àttica, vicino ad Atene."
+  },
+  {
+   "scene": "blend",
+   "text": "Ha poca acidità: per questo spesso si aggiungono Assyrtiko e Rhoditis.",
+   "say": "Ha poca acidità: per questo spesso si aggiungono <lang xml:lang=\"el-GR\">Ασύρτικο</lang> e <sub alias=\"Rodìtis\">Rhoditis</sub>."
+  },
+  {
+   "scene": "eu",
+   "text": "Il nome è protetto nell’Unione Europea, e oggi si usa molta meno resina di un tempo."
+  },
+  {
+   "scene": "pay",
+   "text": "Un bianco greco, con il profumo dei pini."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

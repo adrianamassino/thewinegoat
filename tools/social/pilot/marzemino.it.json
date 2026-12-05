@@ -1,0 +1,74 @@
+{
+ "topic": "marzemino",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "marzemino",
+ "labels": {
+  "a1": "Marzemino",
+  "a2": "il vino del Don Giovanni",
+  "quote": "«Versa il vino! Eccellente Marzimino!»",
+  "inferno": "poco prima dell’inferno",
+  "y1787": "1787 · Mozart e Da Ponte",
+  "where": "Vallagarina · Trentino",
+  "isera": "Isera",
+  "also": "Lombardia · Veneto · Friuli",
+  "dna": "genitore o figlio",
+  "style": "colore intenso · prugna · violetta",
+  "passito": "anche passito",
+  "end1": "Un rosso",
+  "end2": "entrato nell’opera"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "C’è un vino rosso che compare nel Don Giovanni di Mozart: il Marzemino.",
+   "say": "C’è un vino rosso che compare nel Don Giovanni di <lang xml:lang=\"de-DE\">Mozart</lang>: il Marzemino."
+  },
+  {
+   "scene": "opera",
+   "text": "Nel finale, Don Giovanni chiede: «Versa il vino! Eccellente Marzimino!»"
+  },
+  {
+   "scene": "inferno",
+   "text": "Poco dopo, viene trascinato all’inferno."
+  },
+  {
+   "scene": "y1787",
+   "text": "L’opera è del 1787, con il libretto di Lorenzo Da Ponte."
+  },
+  {
+   "scene": "where",
+   "text": "Il Marzemino cresce soprattutto in Vallagarina, nel sud del Trentino."
+  },
+  {
+   "scene": "also",
+   "text": "Si trova anche in Lombardia, in Veneto e in Friuli."
+  },
+  {
+   "scene": "dna",
+   "text": "Il DNA dice che è genitore, o figlio, del Teroldego e del Refosco dal peduncolo rosso.",
+   "say": "Il DNA dice che è genitore, o figlio, del Teròldego e del Refosco dal pedùncolo rosso."
+  },
+  {
+   "scene": "style",
+   "text": "Dà un rosso dal colore intenso, che sa di prugna e di violetta, con un’acidità vivace."
+  },
+  {
+   "scene": "passito",
+   "text": "In alcune zone del Nord se ne fa anche un passito dolce."
+  },
+  {
+   "scene": "pay",
+   "text": "Un rosso entrato nell’opera."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

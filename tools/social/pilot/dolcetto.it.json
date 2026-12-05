@@ -1,0 +1,73 @@
+{
+ "topic": "dolcetto",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "dolcetto",
+ "labels": {
+  "a1": "Dolcetto",
+  "a2": "non è dolce",
+  "dry": "secco",
+  "name": "dolcetto = piccolo dolce",
+  "hills": "dalle colline?",
+  "where": "Dogliani · Alba · Ovada",
+  "docg": "Dogliani DOCG · 2005",
+  "y1593": "Dogliani, 1593",
+  "taste": "fruttato · acidità moderata",
+  "young": "da bere giovane",
+  "liguria": "Liguria: Ormeasco",
+  "end1": "Dolce nel nome,",
+  "end2": "secco nel bicchiere"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Si chiama Dolcetto, ma il vino è quasi sempre secco."
+  },
+  {
+   "scene": "name",
+   "text": "Il nome vuol dire piccolo dolce, ma forse non parla di zucchero."
+  },
+  {
+   "scene": "hills",
+   "text": "Potrebbe venire dal nome delle colline dove cresce."
+  },
+  {
+   "scene": "where",
+   "text": "È un’uva del Piemonte, di Dogliani, Alba e Ovada."
+  },
+  {
+   "scene": "docg",
+   "text": "A Dogliani è nata anche una DOCG, nel 2005.",
+   "say": "A Dogliani è nata anche una <sub alias=\"di o ci gi\">DOCG</sub>, nel 2005."
+  },
+  {
+   "scene": "y1593",
+   "text": "E un’ordinanza di Dogliani del 1593 sembra già nominarlo."
+  },
+  {
+   "scene": "taste",
+   "text": "Dà rossi fruttati, con un’acidità moderata e a volte un po’ di tannino."
+  },
+  {
+   "scene": "early",
+   "text": "Molte cantine lo vendono presto, mentre Nebbiolo e Barbera affinano: è un vino da bere giovane."
+  },
+  {
+   "scene": "liguria",
+   "text": "In Liguria lo chiamano Ormeasco."
+  },
+  {
+   "scene": "pay",
+   "text": "Dolce nel nome, secco nel bicchiere."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
