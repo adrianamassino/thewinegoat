@@ -1,0 +1,111 @@
+{
+ "topic": "amarone",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "amarone-appassimento",
+ "labels": {
+  "q1": "L’Amarone",
+  "q2": "perché è così potente?",
+  "italy": "Italia",
+  "verona": "Verona",
+  "valpo": "Valpolicella",
+  "garda": "Lago di Garda",
+  "adige": "Adige",
+  "north": "a nord di Verona",
+  "corvina": "Corvina",
+  "corvinone": "Corvinone",
+  "rondinella": "Rondinella",
+  "local": "uve del posto",
+  "racks": "graticci",
+  "crates": "cassette",
+  "fruttaio": "fruttaio",
+  "air": "aria che circola",
+  "months": "3–4 mesi",
+  "weight": "−⅓ del peso",
+  "sugar": "zuccheri",
+  "aroma": "aromi",
+  "colour": "colore",
+  "dry": "secco",
+  "abv": "15° e più",
+  "amaro": "amaro",
+  "amarone": "Amarone",
+  "secco": "secco",
+  "recioto": "Recioto",
+  "dolce": "dolce",
+  "legend": "Leggenda",
+  "forgotten": "un Recioto dimenticato",
+  "vinacce": "vinacce dell’Amarone",
+  "ripasso": "Ripasso",
+  "valpowine": "Valpolicella",
+  "cherry": "ciliegia sotto spirito",
+  "raisin": "uvetta",
+  "choc": "cioccolato",
+  "spice": "spezie",
+  "pay1": "Poca acqua,",
+  "pay2": "tanto sapore",
+  "comment": "Mandalo a quell’amico"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Perché l’Amarone è così potente?"
+  },
+  {
+   "scene": "hook",
+   "text": "Perché le sue uve riposano per mesi, prima di diventare vino."
+  },
+  {
+   "scene": "where",
+   "text": "Nasce in Valpolicella, sulle colline a nord di Verona."
+  },
+  {
+   "scene": "grapes",
+   "text": "Con uve del posto: soprattutto Corvina, Corvinone e Rondinella."
+  },
+  {
+   "scene": "dry",
+   "text": "Dopo la vendemmia, i grappoli migliori si stendono su graticci o in cassette, in locali pieni d’aria chiamati fruttai."
+  },
+  {
+   "scene": "months",
+   "text": "Lì appassiscono per tre o quattro mesi e perdono circa un terzo del loro peso: zuccheri, aromi e colore si concentrano."
+  },
+  {
+   "scene": "ferm",
+   "text": "Poi fermentano fino a diventare secchi, con tanto alcol: spesso 15 gradi o più."
+  },
+  {
+   "scene": "name",
+   "text": "E il nome? Amarone viene da «amaro»: cioè secco, per distinguerlo dal Recioto, il fratello dolce."
+  },
+  {
+   "scene": "legend",
+   "text": "Si racconta che sia nato per caso, da un Recioto dimenticato che aveva fermentato troppo."
+  },
+  {
+   "scene": "ripasso",
+   "text": "E le sue vinacce non si buttano: ci si ripassa il Valpolicella, e nasce il Ripasso."
+  },
+  {
+   "scene": "taste",
+   "text": "Nel bicchiere: ciliegia sotto spirito, uvetta, cioccolato e spezie."
+  },
+  {
+   "scene": "pay",
+   "text": "Poca acqua, tanto sapore: è la magia dell’appassimento."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "ask",
+   "text": "Mandalo all’amico che lo apre solo nelle grandi occasioni."
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
