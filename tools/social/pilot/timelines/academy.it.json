@@ -1,0 +1,101 @@
+{
+ "id": "academy",
+ "lang": "it",
+ "topic": "academy",
+ "labels": {
+  "a1": "La parte scritta",
+  "a2": "dell’esame WSET",
+  "l3": "Level 3 · risposte scritte",
+  "write": "scrivi come all’esame",
+  "grade": "correzione parte per parte",
+  "points": "centrato · mancante",
+  "model": "risposta modello",
+  "diploma": "Diploma · Level 4",
+  "rule": "ogni risposta almeno al 55%",
+  "updated": "materiale aggiornato",
+  "end1": "Scrivi, correggi, migliora:",
+  "end2": "così si arriva all’esame"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "La parte scritta dell’esame WSET ti preoccupa? Allenati con The Wine Goat.",
+   "t": 0.35,
+   "d": 4.881
+  },
+  {
+   "i": 1,
+   "scene": "l3",
+   "text": "Nel Level 3 trovi più di cento domande aperte, su tutti gli argomenti dell’esame.",
+   "t": 5.651,
+   "d": 4.535
+  },
+  {
+   "i": 2,
+   "scene": "write",
+   "text": "Scrivi la risposta parte per parte, come all’esame.",
+   "t": 10.606,
+   "d": 3.172
+  },
+  {
+   "i": 3,
+   "scene": "grade",
+   "text": "Tocca Correggi: l’app la confronta con i punti chiave e ti dà un punteggio per ogni parte.",
+   "t": 14.198,
+   "d": 5.141
+  },
+  {
+   "i": 4,
+   "scene": "points",
+   "text": "Ti mostra cosa hai centrato e cosa manca.",
+   "t": 19.759,
+   "d": 2.288
+  },
+  {
+   "i": 5,
+   "scene": "model",
+   "text": "E poi la risposta modello, da pieni voti.",
+   "t": 22.467,
+   "d": 2.709
+  },
+  {
+   "i": 6,
+   "scene": "diploma",
+   "text": "Ti prepari al Diploma, il Level 4? Ci sono le risposte scritte di ogni unità.",
+   "t": 25.596,
+   "d": 4.947
+  },
+  {
+   "i": 7,
+   "scene": "rule",
+   "text": "La regola: porta ogni risposta almeno al 55%.",
+   "t": 30.963,
+   "d": 4.191
+  },
+  {
+   "i": 8,
+   "scene": "updated",
+   "text": "Il materiale è aggiornato e segue gli argomenti dell’esame.",
+   "t": 35.573,
+   "d": 3.157
+  },
+  {
+   "i": 9,
+   "scene": "pay",
+   "text": "Scrivi, correggi, migliora: è così che si arriva all’esame.",
+   "t": 39.15,
+   "d": 4.244
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 44.294,
+   "d": 5.154
+  }
+ ],
+ "dur": 52.65,
+ "voiceEnd": 49.45
+}
