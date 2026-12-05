@@ -1,0 +1,101 @@
+{
+ "var": "VERDICCHIOMAP",
+ "boxes": {
+  "it": {
+   "lon": [
+    9.6,
+    14.6
+   ],
+   "lat": [
+    42.4,
+    46.2
+   ],
+   "w": 1000,
+   "tol": 0.006,
+   "countries": [
+    "ITA",
+    "SMR",
+    "SVN",
+    "CHE",
+    "AUT",
+    "HRV"
+   ],
+   "regions": {
+    "ITA": [
+     "Veneto",
+     "Marche",
+     "Lombardia",
+     "Emilia-Romagna",
+     "Toscana",
+     "Umbria",
+     "Trentino-Alto Adige",
+     "Friuli-Venezia Giulia"
+    ]
+   },
+   "pts": {
+    "soave": [
+     11.247,
+     45.418
+    ],
+    "lugana": [
+     10.66,
+     45.47
+    ],
+    "jesi": [
+     13.244,
+     43.523
+    ],
+    "matelica": [
+     13.009,
+     43.256
+    ]
+   }
+  },
+  "ma": {
+   "lon": [
+    12.0,
+    14.0
+   ],
+   "lat": [
+    42.65,
+    44.05
+   ],
+   "w": 1000,
+   "tol": 0.003,
+   "countries": [
+    "ITA",
+    "SMR"
+   ],
+   "regions": {
+    "ITA": [
+     "Marche",
+     "Umbria",
+     "Emilia-Romagna",
+     "Abruzzo",
+     "Lazio",
+     "Toscana"
+    ]
+   },
+   "provinces": {
+    "ITA": [
+     "Ancona",
+     "Macerata"
+    ]
+   },
+   "pts": {
+    "jesi": [
+     13.244,
+     43.523
+    ],
+    "matelica": [
+     13.009,
+     43.256
+    ],
+    "ancona": [
+     13.518,
+     43.616
+    ]
+   }
+  }
+ }
+}

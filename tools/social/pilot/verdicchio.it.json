@@ -16,12 +16,16 @@
   "docg": "Riserva DOCG · 2010",
   "bottle": "anni ’70: la bottiglia ad anfora",
   "end1": "Tre nomi,",
-  "end2": "una sola uva"
+  "end2": "una sola uva",
+  "soave": "Trebbiano di Soave",
+  "anni": "anni",
+  "adr": "Adriatico"
  },
  "lines": [
   {
    "scene": "hook",
-   "text": "Il Verdicchio delle Marche e il Trebbiano di Soave hanno nomi diversi, ma sono la stessa uva."
+   "text": "Il Verdicchio delle Marche e il Trebbiano di Soave hanno nomi diversi, ma sono la stessa uva.",
+   "say": "Il Verdicchio delle Marche e il Trebbiano di So-àve hanno nomi diversi, ma sono la stessa uva."
   },
   {
    "scene": "dna",

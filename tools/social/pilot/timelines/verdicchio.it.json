@@ -1,0 +1,105 @@
+{
+ "id": "verdicchio",
+ "lang": "it",
+ "topic": "verdicchio",
+ "labels": {
+  "a1": "Verdicchio",
+  "a2": "= Trebbiano di Soave",
+  "dna": "stesso DNA",
+  "turb": "Turbiana · Lugana",
+  "treb": "«Trebbiano»: tante uve diverse",
+  "y1569": "1569",
+  "jesi": "Castelli di Jesi",
+  "mat": "Matelica",
+  "taste": "acidità · mandorla",
+  "docg": "Riserva DOCG · 2010",
+  "bottle": "anni ’70: la bottiglia ad anfora",
+  "end1": "Tre nomi,",
+  "end2": "una sola uva",
+  "soave": "Trebbiano di Soave",
+  "anni": "anni",
+  "adr": "Adriatico"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Il Verdicchio delle Marche e il Trebbiano di Soave hanno nomi diversi, ma sono la stessa uva.",
+   "t": 0.35,
+   "d": 4.941
+  },
+  {
+   "i": 1,
+   "scene": "dna",
+   "text": "Lo ha mostrato il DNA. E anche la Turbiana, l’uva del Lugana, è considerata una sua variante.",
+   "t": 5.711,
+   "d": 6.368
+  },
+  {
+   "i": 2,
+   "scene": "trebbiano",
+   "text": "Attenzione: in Italia il nome Trebbiano lo portano tante uve diverse.",
+   "t": 12.498,
+   "d": 4.427
+  },
+  {
+   "i": 3,
+   "scene": "veneto",
+   "text": "Probabilmente arrivò dal Veneto nelle Marche nel Quattrocento; il nome Verdicchio compare nel 1569.",
+   "t": 17.345,
+   "d": 6.746
+  },
+  {
+   "i": 4,
+   "scene": "zones",
+   "text": "Le zone storiche sono due: i Castelli di Jesi, verso l’Adriatico, e Matelica, ai piedi dell’Appennino.",
+   "t": 24.511,
+   "d": 6.749
+  },
+  {
+   "i": 5,
+   "scene": "taste",
+   "text": "Ha un’acidità decisa e un finale un po’ amarognolo, che ricorda la mandorla.",
+   "t": 31.68,
+   "d": 4.315
+  },
+  {
+   "i": 6,
+   "scene": "aging",
+   "text": "E invecchia bene: dal 2010 le Riserve di Jesi e di Matelica sono DOCG.",
+   "t": 36.415,
+   "d": 4.926
+  },
+  {
+   "i": 7,
+   "scene": "bottle",
+   "text": "Negli anni Settanta era famoso per la bottiglia a forma di anfora.",
+   "t": 41.761,
+   "d": 3.384
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Tre nomi, una sola uva.",
+   "t": 45.565,
+   "d": 2.043
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 48.308,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 50.11,
+   "d": 5.154
+  }
+ ],
+ "dur": 58.46,
+ "voiceEnd": 55.26
+}
