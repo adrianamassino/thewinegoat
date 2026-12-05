@@ -1,0 +1,146 @@
+{
+ "id": "vini-burro",
+ "lang": "it",
+ "topic": "butter",
+ "labels": {
+  "q1": "Sa di burro?",
+  "q2": "Merito dei batteri",
+  "malic": "acido malico",
+  "apple": "mela verde",
+  "lactic": "acido lattico",
+  "milk": "latte",
+  "bact": "batteri lattici",
+  "mlf": "fermentazione malolattica",
+  "diac": "diacetile",
+  "butter": "burro",
+  "reds": "rossi",
+  "almost": "quasi sempre",
+  "whites": "bianchi",
+  "choice": "a scelta",
+  "chard": "Chardonnay",
+  "burg": "Borgogna",
+  "cal": "California",
+  "ries": "Riesling",
+  "sauv": "Sauvignon Blanc",
+  "fresh": "freschi e fruttati",
+  "lees": "fecce",
+  "dead": "lieviti morti",
+  "baton": "bâtonnage",
+  "creamy": "cremoso",
+  "oak": "botti nuove",
+  "vanilla": "vaniglia",
+  "toast": "tostato",
+  "choices": "scelte di cantina",
+  "comment": "Mandalo a quell’amico"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Perché alcuni vini bianchi sanno di burro?",
+   "t": 0.35,
+   "d": 2.461
+  },
+  {
+   "i": 1,
+   "scene": "hook",
+   "text": "Il burro non c’entra: è merito di alcuni batteri.",
+   "t": 3.011,
+   "d": 3.132
+  },
+  {
+   "i": 2,
+   "scene": "malo",
+   "text": "Dopo la fermentazione, trasformano l’acido malico, aspro come una mela verde, in acido lattico, più morbido, come quello del latte.",
+   "t": 6.563,
+   "d": 8.54
+  },
+  {
+   "i": 3,
+   "scene": "name",
+   "text": "Si chiama fermentazione malolattica.",
+   "t": 15.524,
+   "d": 2.438
+  },
+  {
+   "i": 4,
+   "scene": "diac",
+   "text": "E produce il diacetile: la molecola che dà il profumo al burro.",
+   "t": 18.382,
+   "d": 3.718
+  },
+  {
+   "i": 5,
+   "scene": "redwhite",
+   "text": "Nei vini rossi si fa quasi sempre: li rende più morbidi.",
+   "t": 22.52,
+   "d": 3.534
+  },
+  {
+   "i": 6,
+   "scene": "redwhite",
+   "text": "Nei bianchi, invece, è una scelta del produttore.",
+   "t": 26.254,
+   "d": 3.539
+  },
+  {
+   "i": 7,
+   "scene": "chard",
+   "text": "Il classico è lo Chardonnay, dalla Borgogna alla California.",
+   "t": 30.213,
+   "d": 3.503
+  },
+  {
+   "i": 8,
+   "scene": "fresh",
+   "text": "Riesling e Sauvignon Blanc, di solito, la evitano: devono restare freschi e fruttati.",
+   "t": 34.136,
+   "d": 5.496
+  },
+  {
+   "i": 9,
+   "scene": "lees",
+   "text": "E la sensazione cremosa? Arriva anche dalle fecce, cioè i lieviti morti, che si rimescolano nel vino: è il bâtonnage.",
+   "t": 40.052,
+   "d": 7.631
+  },
+  {
+   "i": 10,
+   "scene": "oak",
+   "text": "E le botti nuove aggiungono vaniglia e tostato.",
+   "t": 48.103,
+   "d": 2.665
+  },
+  {
+   "i": 11,
+   "scene": "pay",
+   "text": "Burro, vaniglia, tostato: non sono ingredienti, sono scelte di cantina.",
+   "t": 51.188,
+   "d": 5.446
+  },
+  {
+   "i": 12,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 57.334,
+   "d": 0.902
+  },
+  {
+   "i": 13,
+   "scene": "ask",
+   "text": "Mandalo all’amico che ordina sempre lo Chardonnay.",
+   "t": 58.436,
+   "d": 2.771
+  },
+  {
+   "i": 14,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 62.107,
+   "d": 5.154
+  }
+ ],
+ "dur": 70.46,
+ "voiceEnd": 67.26
+}

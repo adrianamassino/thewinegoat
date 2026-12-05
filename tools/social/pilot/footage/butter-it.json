@@ -1,0 +1,30 @@
+{
+ "name": "butter-it",
+ "dur": 70.46,
+ "shots": [
+  {
+   "src": "pixabay",
+   "id": 72930,
+   "fx": 0.42,
+   "fy": 0.5,
+   "in": 3.0,
+   "note": "butter melting in a pan on a gas flame (4K)",
+   "at": 0,
+   "end": 6.81
+  },
+  {
+   "src": "pixabay",
+   "id": 180354,
+   "fx": 0.42,
+   "fy": 0.5,
+   "in": 1.5,
+   "note": "white grapes on the vine (4K)",
+   "at": 30.16,
+   "end": 34.39
+  }
+ ],
+ "proxies": [
+  1.5,
+  31.66
+ ]
+}
