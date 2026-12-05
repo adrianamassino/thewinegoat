@@ -1,0 +1,81 @@
+{
+ "topic": "rosevigna",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "rosevigna",
+ "labels": {
+  "a1": "Perché ci sono rose",
+  "a2": "nei vigneti?",
+  "alarm": "allarme malattie?",
+  "oidio": "oidio",
+  "white": "muffa bianca",
+  "first": "si ammalano prima?",
+  "ucal": "Università della California",
+  "notrel": "non affidabile",
+  "two": "due funghi diversi",
+  "rosef": "oidio della rosa",
+  "vinef": "oidio della vite",
+  "same": "condizioni simili",
+  "sulfur": "zolfo",
+  "both": "funziona per entrambe",
+  "trad": "una tradizione",
+  "end1": "Più una tradizione",
+  "end2": "che un allarme",
+  "comment": "Mandalo a quell’amico"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Perché in molti vigneti, in fondo ai filari, ci sono delle rose?"
+  },
+  {
+   "scene": "hook",
+   "text": "La risposta classica: per dare l’allarme."
+  },
+  {
+   "scene": "oidio",
+   "text": "Rose e viti possono prendere l’oidio, una muffa bianca che ricopre foglie e acini."
+  },
+  {
+   "scene": "first",
+   "text": "Si diceva che le rose si ammalassero prima, e avvisassero il vignaiolo in tempo."
+  },
+  {
+   "scene": "ucal",
+   "text": "Ma secondo l’Università della California non è un segnale affidabile."
+  },
+  {
+   "scene": "two",
+   "text": "L’oidio della rosa e quello della vite sono due funghi diversi."
+  },
+  {
+   "scene": "same",
+   "text": "Amano condizioni simili, e per questo a volte compaiono insieme."
+  },
+  {
+   "scene": "sulfur",
+   "text": "E lo zolfo funziona contro tutti e due."
+  },
+  {
+   "scene": "trad",
+   "text": "Oggi le rose nei vigneti sono soprattutto una bella tradizione."
+  },
+  {
+   "scene": "pay",
+   "text": "Più una tradizione che un allarme."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "ask",
+   "text": "Mandalo all’amico che ama le rose."
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

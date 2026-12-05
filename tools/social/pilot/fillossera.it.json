@@ -1,0 +1,89 @@
+{
+ "topic": "fillossera",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "fillossera",
+ "labels": {
+  "a1": "Un insetto di 1 mm",
+  "a2": "contro il vino europeo",
+  "name": "fillossera",
+  "usa": "Nord America",
+  "y1860": "metà Ottocento",
+  "y1863": "1863",
+  "south": "sud della Francia",
+  "roots": "radici",
+  "dies": "la vite muore",
+  "y15": "in circa 15 anni",
+  "p40": "oltre il 40%",
+  "fr": "vigneti francesi",
+  "europe": "quasi tutta Europa",
+  "graft": "innesto",
+  "eu": "vite europea",
+  "am": "radici americane",
+  "today": "ancora oggi",
+  "sand": "terreni sabbiosi",
+  "chile": "Cile",
+  "end1": "Un insetto minuscolo",
+  "end2": "che ha cambiato il vino",
+  "comment": "Mandalo a quell’amico"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Un insetto di circa un millimetro ha quasi distrutto il vino europeo."
+  },
+  {
+   "scene": "hook",
+   "text": "Si chiama fillossera."
+  },
+  {
+   "scene": "came",
+   "text": "Arrivò dal Nord America a metà dell’Ottocento, con viti importate."
+  },
+  {
+   "scene": "first",
+   "text": "In Francia fu notata nel 1863, nel sud del Paese."
+  },
+  {
+   "scene": "roots",
+   "text": "Si nutre delle radici della vite, che a poco a poco muore."
+  },
+  {
+   "scene": "damage",
+   "text": "In circa quindici anni devastò oltre il quaranta per cento dei vigneti francesi."
+  },
+  {
+   "scene": "europe",
+   "text": "E poi si diffuse in quasi tutta Europa."
+  },
+  {
+   "scene": "graft",
+   "text": "La soluzione? Innestare le viti europee su radici americane, che resistono all’insetto."
+  },
+  {
+   "scene": "today",
+   "text": "Ancora oggi, in gran parte del mondo, le viti si piantano innestate."
+  },
+  {
+   "scene": "safe",
+   "text": "Si salvano i terreni sabbiosi, dove l’insetto fatica a vivere, e il Cile, dove non è mai arrivato."
+  },
+  {
+   "scene": "pay",
+   "text": "Un insetto minuscolo che ha cambiato per sempre il vino."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "ask",
+   "text": "Mandalo all’amico che ama la storia del vino."
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

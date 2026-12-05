@@ -1,0 +1,95 @@
+{
+ "topic": "corpo",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "corpo",
+ "labels": {
+  "a1": "Un vino «corposo»:",
+  "a2": "che cosa vuol dire?",
+  "weight": "peso in bocca",
+  "skim": "scremato",
+  "whole": "intero",
+  "cream": "panna",
+  "alc": "alcol",
+  "sug": "zucchero",
+  "tan": "tannini",
+  "warm": "clima caldo",
+  "ripe": "uve più mature",
+  "more": "più alcol",
+  "light": "leggero",
+  "full": "corposo",
+  "pg": "Pinot Grigio",
+  "gam": "Gamay",
+  "chard": "Chardonnay in botte",
+  "syrah": "Syrah",
+  "l125": "< 12,5%",
+  "g135": "> 13,5%",
+  "often": "spesso",
+  "q": "acqua, latte o panna?",
+  "style": "non è qualità: è stile",
+  "end1": "Il corpo non è qualità:",
+  "end2": "è stile",
+  "comment": "Mandalo a quell’amico"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Quando un vino è «corposo», che cosa vuol dire?"
+  },
+  {
+   "scene": "hook",
+   "text": "Il corpo è la sensazione di peso del vino in bocca."
+  },
+  {
+   "scene": "milk",
+   "text": "Pensa al latte: scremato, intero, panna. Cambia il peso in bocca."
+  },
+  {
+   "scene": "alc",
+   "text": "Nel vino, il corpo dipende soprattutto dall’alcol."
+  },
+  {
+   "scene": "other",
+   "text": "Ma contano anche lo zucchero e i tannini."
+  },
+  {
+   "scene": "warm",
+   "text": "Per questo i climi caldi, con uve più mature e più alcol, danno spesso vini più corposi."
+  },
+  {
+   "scene": "light",
+   "text": "Un vino leggero? Un Pinot Grigio, o un rosso di Gamay.",
+   "say": "Un vino leggero? Un Pinot Grigio, o un rosso di <lang xml:lang=\"fr-FR\">Gamay</lang>."
+  },
+  {
+   "scene": "full",
+   "text": "Un vino corposo? Uno Chardonnay affinato in botte, o un Syrah.",
+   "say": "Un vino corposo? Uno <lang xml:lang=\"fr-FR\">Chardonnay</lang> affinato in botte, o un <lang xml:lang=\"fr-FR\">Syrah</lang>."
+  },
+  {
+   "scene": "abv",
+   "text": "Un indizio in etichetta: sotto il dodici e mezzo per cento di alcol è spesso leggero, sopra il tredici e mezzo spesso è corposo."
+  },
+  {
+   "scene": "tip",
+   "text": "Al prossimo sorso chiediti: è acqua, latte o panna?"
+  },
+  {
+   "scene": "pay",
+   "text": "Il corpo non è qualità: è stile."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "ask",
+   "text": "Mandalo all’amico che ama i vini corposi."
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

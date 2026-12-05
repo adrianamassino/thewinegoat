@@ -1,0 +1,90 @@
+{
+ "topic": "luce",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "luce",
+ "labels": {
+  "a1": "Perché le bottiglie",
+  "a2": "sono scure?",
+  "light": "luce",
+  "uv": "blu e ultravioletta",
+  "react": "reazioni chimiche",
+  "gl": "gusto di luce",
+  "cab": "cavolo cotto",
+  "card": "cartone bagnato",
+  "hour": "anche in 1 ora",
+  "amber": "ambra",
+  "green": "verde",
+  "clear": "trasparente",
+  "p90": "90%+",
+  "p50": "~50%",
+  "p10": "~10%",
+  "block": "luce bloccata",
+  "risk": "più a rischio",
+  "spark": "spumanti",
+  "rose": "rosati",
+  "dark": "al buio",
+  "end1": "Il buio è",
+  "end2": "il miglior amico del vino",
+  "comment": "Mandalo a quell’amico"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Perché quasi tutte le bottiglie di vino sono scure?"
+  },
+  {
+   "scene": "hook",
+   "text": "Per proteggere il vino dalla luce."
+  },
+  {
+   "scene": "light",
+   "text": "La luce, soprattutto quella blu e ultravioletta, scatena reazioni chimiche nel vino."
+  },
+  {
+   "scene": "taste",
+   "text": "Il risultato si chiama gusto di luce: odore di cavolo cotto e di cartone bagnato."
+  },
+  {
+   "scene": "fast",
+   "text": "E succede in fretta: in una bottiglia trasparente, anche in un’ora."
+  },
+  {
+   "scene": "amber",
+   "text": "Il vetro color ambra blocca il novanta per cento della luce dannosa, o anche di più."
+  },
+  {
+   "scene": "green",
+   "text": "Quello verde, più o meno la metà."
+  },
+  {
+   "scene": "clear",
+   "text": "Il vetro trasparente, a volte appena il dieci per cento."
+  },
+  {
+   "scene": "risk",
+   "text": "I più a rischio? Gli spumanti, e i rosati in bottiglia trasparente."
+  },
+  {
+   "scene": "dark",
+   "text": "Per questo il vino si conserva al buio."
+  },
+  {
+   "scene": "pay",
+   "text": "Il buio è il miglior amico del vino."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "ask",
+   "text": "Mandalo all’amico che ama gli spumanti."
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

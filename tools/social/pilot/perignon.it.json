@@ -1,0 +1,87 @@
+{
+ "topic": "perignon",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "perignon",
+ "labels": {
+  "a1": "«Sto bevendo",
+  "a2": "le stelle!»",
+  "ad": "pubblicità dell’Ottocento",
+  "monk": "monaco benedettino",
+  "abbey": "abbazia di Hautvillers",
+  "y1668": "dal 1668",
+  "notinv": "non ha inventato le bollicine",
+  "boom": "bottiglie che esplodono",
+  "avoid": "le voleva evitare",
+  "y1662": "1662",
+  "london": "Londra",
+  "merret": "Christopher Merret",
+  "sugar": "+ zucchero = bollicine",
+  "blend": "uve di vigneti diversi",
+  "bdn": "bianco da uve nere",
+  "myth": "il mito: 100 anni dopo",
+  "end1": "Il monaco che",
+  "end2": "non voleva le bollicine",
+  "comment": "Mandalo a quell’amico"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "«Venite presto, sto bevendo le stelle!»"
+  },
+  {
+   "scene": "hook",
+   "text": "È la frase più famosa dello Champagne, ma non l’ha detta Dom Pérignon: viene da una pubblicità dell’Ottocento.",
+   "say": "È la frase più famosa dello <lang xml:lang=\"fr-FR\">Champagne</lang>, ma non l’ha detta <lang xml:lang=\"fr-FR\">Dom Pérignon</lang>: viene da una pubblicità dell’Ottocento."
+  },
+  {
+   "scene": "who",
+   "text": "Dom Pérignon era un monaco benedettino, e dal 1668 curava le cantine dell’abbazia di Hautvillers.",
+   "say": "<lang xml:lang=\"fr-FR\">Dom Pérignon</lang> era un monaco benedettino, e dal 1668 curava le cantine dell’abbazia di <lang xml:lang=\"fr-FR\">Hautvillers</lang>."
+  },
+  {
+   "scene": "notinv",
+   "text": "E non ha inventato lo Champagne con le bollicine.",
+   "say": "E non ha inventato lo <lang xml:lang=\"fr-FR\">Champagne</lang> con le bollicine."
+  },
+  {
+   "scene": "boom",
+   "text": "A quei tempi le bollicine erano un problema: potevano far esplodere le bottiglie."
+  },
+  {
+   "scene": "avoid",
+   "text": "Lui, anzi, cercava di evitarle."
+  },
+  {
+   "scene": "merret",
+   "text": "Già nel 1662, a Londra, Christopher Merret descriveva come rendere frizzante il vino aggiungendo zucchero.",
+   "say": "Già nel 1662, a Londra, <lang xml:lang=\"en-GB\">Christopher Merret</lang> descriveva come rendere frizzante il vino aggiungendo zucchero."
+  },
+  {
+   "scene": "merits",
+   "text": "I suoi veri meriti? Unire uve di vigneti diversi, e ottenere vino bianco da uve nere, con una pressatura delicata."
+  },
+  {
+   "scene": "myth",
+   "text": "Il mito nacque più di cent’anni dopo la sua morte."
+  },
+  {
+   "scene": "pay",
+   "text": "Il monaco che non voleva le bollicine."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "ask",
+   "text": "Mandalo all’amico che ama lo Champagne.",
+   "say": "Mandalo all’amico che ama lo <lang xml:lang=\"fr-FR\">Champagne</lang>."
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
