@@ -1,0 +1,85 @@
+{
+ "topic": "clima",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "clima",
+ "labels": {
+  "a1": "Stessa uva,",
+  "a2": "due climi",
+  "belt": "tra 30° e 50° di latitudine",
+  "eq": "equatore",
+  "hot": "troppo caldo",
+  "cold": "troppo freddo",
+  "cool": "clima fresco",
+  "warm": "clima caldo",
+  "acid": "tanta acidità",
+  "slow": "matura piano",
+  "fast": "matura in fretta",
+  "sugar": "più zucchero",
+  "light": "più leggero",
+  "lessalc": "meno alcol",
+  "fresh": "frutta fresca",
+  "alc": "più alcol",
+  "body": "più corpo",
+  "ripe": "frutta matura",
+  "chab": "Chablis",
+  "cal": "California",
+  "alt": "altitudine",
+  "sea": "mare",
+  "end1": "Stessa uva, clima diverso:",
+  "end2": "un altro vino"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "La stessa uva può dare vini molto diversi: dipende anche dal clima."
+  },
+  {
+   "scene": "belt",
+   "text": "Quasi tutti i vigneti del mondo stanno tra i 30 e i 50 gradi di latitudine, a nord e a sud dell’equatore.",
+   "say": "Quasi tutti i vigneti del mondo stanno tra i trenta e i cinquanta gradi di latitudine, a nord e a sud dell’equatore."
+  },
+  {
+   "scene": "why",
+   "text": "Più vicino all’equatore fa troppo caldo; più lontano, troppo freddo."
+  },
+  {
+   "scene": "cool",
+   "text": "Nei climi freschi l’uva matura piano e conserva tanta acidità."
+  },
+  {
+   "scene": "coolwine",
+   "text": "I vini sono più leggeri, con meno alcol e profumi di frutta fresca: mela verde, limone, ribes."
+  },
+  {
+   "scene": "warm",
+   "text": "Nei climi caldi l’uva matura in fretta e accumula più zucchero."
+  },
+  {
+   "scene": "warmwine",
+   "text": "I vini hanno più alcol e più corpo, con profumi di frutta matura."
+  },
+  {
+   "scene": "same",
+   "text": "Uno Chardonnay di Chablis e uno della California, per esempio, sono molto diversi.",
+   "say": "Uno Chardonnay di <lang xml:lang=\"fr-FR\">Chablis</lang> e uno della California, per esempio, sono molto diversi."
+  },
+  {
+   "scene": "more",
+   "text": "E non conta solo la latitudine: anche l’altitudine e il mare cambiano il clima."
+  },
+  {
+   "scene": "pay",
+   "text": "Stessa uva, clima diverso: un altro vino."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

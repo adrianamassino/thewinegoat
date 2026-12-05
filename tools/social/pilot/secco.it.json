@@ -1,0 +1,73 @@
+{
+ "topic": "secco",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "secco",
+ "labels": {
+  "a1": "Fruttato",
+  "a2": "non vuol dire dolce",
+  "sugar": "zucchero",
+  "alcohol": "alcol",
+  "dry": "secco",
+  "g4": "fino a 4 g/l",
+  "g9": "fino a 9 g/l con acidità alta",
+  "nose": "il naso: profumi",
+  "tongue": "la lingua: dolcezza",
+  "brain": "il cervello si confonde",
+  "fruit": "tanta frutta",
+  "lowacid": "poca acidità",
+  "alcsweet": "alcol alto: sembra più dolce",
+  "pinch": "naso tappato",
+  "test": "se non senti dolce, è secco",
+  "end1": "Il naso sente la frutta,",
+  "end2": "la lingua lo zucchero"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Un vino che profuma di frutta non è per forza dolce."
+  },
+  {
+   "scene": "dry",
+   "text": "Secco vuol dire che non ha quasi più zucchero: i lieviti l’hanno trasformato in alcol."
+  },
+  {
+   "scene": "law",
+   "text": "Per la legge europea un vino secco ha al massimo 4 grammi di zucchero per litro, o 9 se l’acidità è alta.",
+   "say": "Per la legge europea un vino secco ha al massimo quattro grammi di zucchero per litro, o nove se l’acidità è alta."
+  },
+  {
+   "scene": "nose",
+   "text": "I profumi di frutta li sente il naso: fragola, pesca, frutto della passione."
+  },
+  {
+   "scene": "tongue",
+   "text": "La dolcezza, invece, la sente solo la lingua."
+  },
+  {
+   "scene": "trick",
+   "text": "Ma il cervello si confonde: tanta frutta e poca acidità possono sembrare dolcezza."
+  },
+  {
+   "scene": "alc",
+   "text": "Anche tanto alcol dà una sensazione un po’ dolce."
+  },
+  {
+   "scene": "test",
+   "text": "Il trucco? Tappati il naso e assaggia: se non senti dolce, è secco."
+  },
+  {
+   "scene": "pay",
+   "text": "Il naso sente la frutta, la lingua lo zucchero."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

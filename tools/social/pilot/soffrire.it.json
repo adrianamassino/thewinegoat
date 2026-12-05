@@ -1,0 +1,72 @@
+{
+ "topic": "soffrire",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "soffrire",
+ "labels": {
+  "a1": "La vite",
+  "a2": "deve soffrire?",
+  "rich": "terreno fertile",
+  "poor": "terreno povero",
+  "leaves": "tante foglie",
+  "shade": "grappoli all’ombra",
+  "big": "tanta uva, meno concentrata",
+  "roots": "radici profonde",
+  "hill": "colline sassose",
+  "drain": "l’acqua scorre via",
+  "thirst": "un po’ di sete",
+  "slowleaf": "meno foglie",
+  "stop": "troppo stress",
+  "unripe": "l’uva non matura",
+  "balance": "equilibrio",
+  "end1": "Né troppo comoda,",
+  "end2": "né troppo sofferente"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Si dice che la vite debba soffrire per dare un buon vino. È vero?"
+  },
+  {
+   "scene": "rich",
+   "text": "In parte sì: su un terreno troppo fertile, la vite cresce troppo."
+  },
+  {
+   "scene": "leaves",
+   "text": "Fa tante foglie, che fanno ombra ai grappoli, e tanta uva, meno concentrata."
+  },
+  {
+   "scene": "poor",
+   "text": "Su un terreno più povero, invece, cresce meno e spinge le radici in profondità."
+  },
+  {
+   "scene": "hill",
+   "text": "Per questo molti grandi vigneti stanno su colline sassose, dove l’acqua scorre via."
+  },
+  {
+   "scene": "thirst",
+   "text": "Anche un po’ di sete, al momento giusto, rallenta la crescita delle foglie."
+  },
+  {
+   "scene": "stop",
+   "text": "Ma senza esagerare: con troppo stress la pianta si blocca, e l’uva non matura."
+  },
+  {
+   "scene": "balance",
+   "text": "Il segreto è l’equilibrio tra foglie e grappoli."
+  },
+  {
+   "scene": "pay",
+   "text": "Né troppo comoda, né troppo sofferente."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

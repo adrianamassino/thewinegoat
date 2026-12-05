@@ -1,0 +1,71 @@
+{
+ "topic": "biodinamica",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "biodinamica",
+ "labels": {
+  "a1": "Che cos’è",
+  "a2": "il vino biodinamico?",
+  "y1924": "1924",
+  "lessons": "8 lezioni",
+  "steiner": "Rudolf Steiner",
+  "kob": "Koberwitz, oggi in Polonia",
+  "organism": "la fattoria come un organismo",
+  "nochem": "niente chimica di sintesi",
+  "p500": "letame nel corno · inverno",
+  "p501": "quarzo nel corno · estate",
+  "spray": "spruzzato sulle foglie",
+  "cal": "calendario: Luna e pianeti",
+  "debate": "effetti ancora discussi",
+  "end1": "Una vigna trattata",
+  "end2": "come un essere vivente"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Il vino biodinamico nasce da otto lezioni tenute nel 1924."
+  },
+  {
+   "scene": "steiner",
+   "text": "Le tenne Rudolf Steiner, un filosofo austriaco, a Koberwitz, oggi in Polonia.",
+   "say": "Le tenne <lang xml:lang=\"de-DE\">Rudolf Steiner</lang>, un filosofo austriaco, a <lang xml:lang=\"de-DE\">Koberwitz</lang>, oggi in Polonia."
+  },
+  {
+   "scene": "organism",
+   "text": "L’idea è considerare la fattoria come un unico organismo vivente."
+  },
+  {
+   "scene": "organic",
+   "text": "Come nel biologico, niente prodotti chimici di sintesi."
+  },
+  {
+   "scene": "p500",
+   "text": "In più si usano preparati speciali: per esempio letame chiuso in un corno di vacca e interrato durante l’inverno."
+  },
+  {
+   "scene": "p501",
+   "text": "Oppure polvere di quarzo, nel corno durante l’estate, poi spruzzata sulle foglie."
+  },
+  {
+   "scene": "cal",
+   "text": "E molti lavori seguono un calendario legato alla Luna e ai pianeti."
+  },
+  {
+   "scene": "debate",
+   "text": "Gli effetti dei preparati sono ancora discussi dagli scienziati, ma molti produttori famosi la praticano."
+  },
+  {
+   "scene": "pay",
+   "text": "Una vigna trattata come un essere vivente."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
