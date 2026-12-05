@@ -3,6 +3,7 @@
  "topic": "champcost",
  "lang": "de",
  "voice": "de-DE-SeraphinaMultilingualNeural",
+ "rate": "+14%",
  "labels": {
   "q1": "Warum ist Champagner",
   "q2": "so teuer?",
@@ -115,7 +116,7 @@
   },
   {
    "scene": "hook",
-   "text": "Du zahlst nicht nur für den Wein: Du zahlst für die Zeit."
+   "text": "Du bezahlst nicht nur den Wein, sondern die Zeit."
   },
   {
    "scene": "terroir",
@@ -171,7 +172,7 @@
   },
   {
    "scene": "classic",
-   "text": "Eins: die traditionelle Flaschengärung, die du gerade gesehen hast. Die Hefe bleibt monate- oder jahrelang im Wein, zersetzt sich und schenkt ihm Aromen von Brot und Brioche. So entstehen Champagner, Franciacorta, Trento und Cava."
+   "text": "Eins: die traditionelle Flaschengärung, wie eben gesehen. Die Hefe bleibt monate- oder jahrelang im Wein, zersetzt sich und schenkt ihm Aromen von Brot und Brioche. So entstehen Champagner, Franciacorta, Trento und Cava."
   },
   {
    "scene": "transfer",
