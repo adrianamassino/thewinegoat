@@ -74,11 +74,6 @@
    "text": "Lo sapevi?"
   },
   {
-   "scene": "ask",
-   "text": "Mandalo all’amico che ama lo Champagne.",
-   "say": "Mandalo all’amico che ama lo <lang xml:lang=\"fr-FR\">Champagne</lang>."
-  },
-  {
    "scene": "end",
    "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
    "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
