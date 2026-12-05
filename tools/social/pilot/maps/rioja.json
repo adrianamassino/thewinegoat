@@ -1,0 +1,7 @@
+{"var": "RIOJAMAP", "boxes": {
+ "es": {"lon": [-10.5, 5.5], "lat": [35.5, 44.5], "w": 1000, "tol": 0.01,
+        "countries": ["ESP", "PRT", "FRA", "AND", "MAR", "DZA", "GIB"],
+        "provinces": {"ESP": ["La Rioja"]},
+        "rivers": ["Ebro"],
+        "pts": {"logrono": [-2.445, 42.465], "haro": [-2.847, 42.578], "ec": [-3.7, 40.2], "rc": [-2.5, 42.3]}}
+}}

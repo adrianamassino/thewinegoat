@@ -326,3 +326,8 @@ function volcano(x, y, s, k, t) {   // a volcano in section: layers of ash, the 
   c.restore(); }
 function roots(x, y, s, k) { if (k <= 0) return; c.save(); c.translate(x, y); c.scale(s, s); c.globalAlpha = Math.min(1, k); c.strokeStyle = '#7a5530'; c.lineCap = 'round';
   for (let i = 0; i < 7; i++) { const an = -.9 + i * .3; c.lineWidth = 8 - Math.abs(i - 3); c.beginPath(); c.moveTo(0, 0); c.bezierCurveTo(Math.sin(an) * 60, 80, Math.sin(an) * 140, 160, Math.sin(an) * 190 + rnd(i) * 30, 260 + rnd(i + 2) * 60); c.stroke(); } c.restore(); }
+Object.assign(ARO, {
+  coconut(x, y, r) { c.save(); c.translate(x, y + r * .08); c.fillStyle = '#6a4424'; c.beginPath(); c.arc(0, 0, r * .8, Math.PI * .05, Math.PI * .95); c.closePath(); c.fill(); c.fillStyle = '#fbf8f0'; c.beginPath(); c.ellipse(0, r * .02, r * .72, r * .2, 0, 0, 7); c.fill();
+    c.strokeStyle = 'rgba(70,40,20,.6)'; c.lineWidth = r * .04; for (let i = 0; i < 7; i++) { c.beginPath(); c.moveTo(-r * .6 + i * r * .2, r * .25); c.lineTo(-r * .55 + i * r * .2, r * .6); c.stroke(); }
+    c.fillStyle = '#8a5a34'; c.beginPath(); c.arc(r * .35, -r * .45, r * .32, 0, 7); c.fill(); c.fillStyle = '#5a3a1e'; [[.28, -.52], [.42, -.5], [.35, -.38]].forEach(([a, b]) => { c.beginPath(); c.arc(a * r, b * r, r * .05, 0, 7); c.fill(); }); c.restore(); },
+});

@@ -70,7 +70,7 @@ function shResult(t) { const ck = io(seg(t, T.fir - .8, T.fir + .2)); const m = 
   tag(TX.won, 540, 430, pop(t, T.fir - .3, .45), true, 50); }
 function shMedici(t) { bgPaper(t, .15); scrollTale(540, 960, 1.1, pop(t, S.medici + .1, .5), TX.law); const yk = pop(t, T.y16 - .2, .5);
   if (yk > 0) { c.save(); c.globalAlpha = Math.min(1, yk); c.translate(540, 600); const z = Math.min(yk, 1.05); c.scale(z, z); fitTxt(TX.y1716, 0, 0, 170, 700, { serif: true, w: 800, col: K.wine }); c.restore(); }
-  stamp(TX.first, 760, 1180, pop(t, T.pri - .2, .45), -.1, '#b3262e'); }
+  stamp(TX.first, 540, 1250, pop(t, T.pri - .2, .45), -.08, '#b3262e'); }
 function shRules(t) { bgPaper(t, .1); const bk = pop(t, S.rules + .1, .5); if (bk > 0) { c.save(); c.translate(540, 820); c.scale(Math.min(bk, 1.05) * 1.6, Math.min(bk, 1.05) * 1.6); grapes(0, 0, 1, GR.black, Math.sin(t * 1.2) * .04, 4); c.restore(); }
   const f = .8 * io(seg(t, T.ott - .4, T.ott + .5)); if (bk > 0) { c.save(); c.globalAlpha = Math.min(1, bk); c.fillStyle = 'rgba(94,18,48,.15)'; rr(170, 1150, 740, 40, 20); c.fill(); c.fillStyle = K.wine; rr(170, 1150, 740 * f, 40, 20); c.fill(); c.restore(); }
   tag(TX.cc, 540, 430, pop(t, S.rules + .2, .45), true, 52); tag(TX.s80, 540, 1270, pop(t, T.san - .4, .45), true, 50); }
