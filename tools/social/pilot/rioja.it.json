@@ -1,0 +1,100 @@
+{
+ "topic": "rioja",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "rioja",
+ "labels": {
+  "a1": "Crianza, Reserva",
+  "a2": "Gran Reserva?",
+  "label": "il tempo in etichetta",
+  "rioja": "Rioja",
+  "spain": "Spagna",
+  "ebro": "Ebro",
+  "temp": "Tempranillo",
+  "early": "temprano = presto",
+  "crianza": "Crianza",
+  "reserva": "Reserva",
+  "gran": "Gran Reserva",
+  "y2": "2 anni",
+  "y3": "3 anni",
+  "y5": "5 anni",
+  "barrel": "botte",
+  "bottle": "bottiglia",
+  "min": "almeno",
+  "seal": "il bollino",
+  "oak": "quercia americana",
+  "vanilla": "vaniglia",
+  "coconut": "cocco",
+  "ready": "pronto da bere",
+  "end1": "In Rioja il tempo",
+  "end2": "è scritto in etichetta",
+  "comment": "Mandalo a quell’amico"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Crianza, Reserva, Gran Reserva: che cosa vogliono dire?",
+   "say": "<lang xml:lang=\"es-ES\">Crianza</lang>, <lang xml:lang=\"es-ES\">Reserva</lang>, <lang xml:lang=\"es-ES\">Gran Reserva</lang>: che cosa vogliono dire?"
+  },
+  {
+   "scene": "hook",
+   "text": "In Rioja l’etichetta ti dice quanto ha aspettato il vino.",
+   "say": "In <lang xml:lang=\"es-ES\">Rioja</lang> l’etichetta ti dice quanto ha aspettato il vino."
+  },
+  {
+   "scene": "who",
+   "text": "Siamo nel nord della Spagna, lungo il fiume Ebro, e l’uva principale è il Tempranillo.",
+   "say": "Siamo nel nord della Spagna, lungo il fiume Ebro, e l’uva principale è il <lang xml:lang=\"es-ES\">Tempranillo</lang>."
+  },
+  {
+   "scene": "name",
+   "text": "Il nome viene da «temprano», presto: è un’uva che matura in anticipo.",
+   "say": "Il nome viene da <lang xml:lang=\"es-ES\">temprano</lang>, presto: è un’uva che matura in anticipo."
+  },
+  {
+   "scene": "crianza",
+   "text": "Crianza: almeno due anni di invecchiamento, di cui uno in botte.",
+   "say": "<lang xml:lang=\"es-ES\">Crianza</lang>: almeno due anni di invecchiamento, di cui uno in botte."
+  },
+  {
+   "scene": "reserva",
+   "text": "Reserva: almeno tre anni, di cui uno in botte.",
+   "say": "<lang xml:lang=\"es-ES\">Reserva</lang>: almeno tre anni, di cui uno in botte."
+  },
+  {
+   "scene": "gran",
+   "text": "Gran Reserva: almeno cinque anni, di cui due in botte e due in bottiglia.",
+   "say": "<lang xml:lang=\"es-ES\">Gran Reserva</lang>: almeno cinque anni, di cui due in botte e due in bottiglia."
+  },
+  {
+   "scene": "seal",
+   "text": "Sul retro della bottiglia, un bollino lo conferma: rosso, granata o blu."
+  },
+  {
+   "scene": "oak",
+   "text": "Per tradizione si usa la quercia americana, che dà note di vaniglia e cocco."
+  },
+  {
+   "scene": "ready",
+   "text": "E il vino esce dalla cantina solo quando è pronto da bere."
+  },
+  {
+   "scene": "pay",
+   "text": "In Rioja il tempo è scritto in etichetta.",
+   "say": "In <lang xml:lang=\"es-ES\">Rioja</lang> il tempo è scritto in etichetta."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "ask",
+   "text": "Mandalo all’amico che ama i rossi spagnoli."
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

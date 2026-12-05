@@ -1,0 +1,107 @@
+{
+ "topic": "rive",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "rive",
+ "labels": {
+  "a1": "Riva sinistra",
+  "a2": "o riva destra?",
+  "bordeaux": "Bordeaux",
+  "gironde": "Gironda",
+  "garonne": "Garonna",
+  "dordogne": "Dordogna",
+  "left": "riva sinistra",
+  "right": "riva destra",
+  "medoc": "Médoc",
+  "gravel": "ghiaia",
+  "cs": "Cabernet Sauvignon",
+  "drain": "drena l’acqua",
+  "heat": "trattiene il calore",
+  "se": "Saint-Émilion",
+  "pom": "Pomerol",
+  "clay": "argilla e calcare",
+  "merlot": "Merlot",
+  "struct": "strutturato, tannico",
+  "soft": "morbido, rotondo",
+  "blend": "assemblaggio",
+  "y1855": "1855",
+  "g1": "1° grand cru",
+  "mouton": "Mouton Rothschild",
+  "y1973": "1973",
+  "noclass": "nessuna classificazione",
+  "end1": "Due rive, due uve",
+  "end2": "un solo grande nome",
+  "comment": "Mandalo a quell’amico"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "A Bordeaux un fiume divide i vini in due famiglie.",
+   "say": "A <lang xml:lang=\"fr-FR\">Bordeaux</lang> un fiume divide i vini in due famiglie."
+  },
+  {
+   "scene": "hook",
+   "text": "Riva sinistra e riva destra."
+  },
+  {
+   "scene": "river",
+   "text": "La Gironda nasce dall’incontro di due fiumi: la Garonna e la Dordogna."
+  },
+  {
+   "scene": "left",
+   "text": "A sinistra, nel Médoc, il terreno è di ghiaia: qui regna il Cabernet Sauvignon.",
+   "say": "A sinistra, nel <lang xml:lang=\"fr-FR\">Médoc</lang>, il terreno è di ghiaia: qui regna il <lang xml:lang=\"fr-FR\">Cabernet Sauvignon</lang>."
+  },
+  {
+   "scene": "gravel",
+   "text": "La ghiaia drena l’acqua e trattiene il calore, e aiuta quest’uva tardiva a maturare."
+  },
+  {
+   "scene": "right",
+   "text": "A destra, a Saint-Émilion e Pomerol, argilla e calcare: qui regna il Merlot.",
+   "say": "A destra, a <lang xml:lang=\"fr-FR\">Saint-Émilion</lang> e <lang xml:lang=\"fr-FR\">Pomerol</lang>, argilla e calcare: qui regna il <lang xml:lang=\"fr-FR\">Merlot</lang>."
+  },
+  {
+   "scene": "style",
+   "text": "Il Cabernet dà vini più strutturati e tannici; il Merlot, più morbidi e rotondi.",
+   "say": "Il <lang xml:lang=\"fr-FR\">Cabernet</lang> dà vini più strutturati e tannici; il <lang xml:lang=\"fr-FR\">Merlot</lang>, più morbidi e rotondi."
+  },
+  {
+   "scene": "blend",
+   "text": "Ma quasi sempre sono assemblaggi: ogni château dosa le sue uve.",
+   "say": "Ma quasi sempre sono assemblaggi: ogni <lang xml:lang=\"fr-FR\">château</lang> dosa le sue uve."
+  },
+  {
+   "scene": "y1855",
+   "text": "La riva sinistra ha una classificazione del 1855, quasi immutata da allora."
+  },
+  {
+   "scene": "mouton",
+   "text": "Un solo château è salito di grado: Mouton Rothschild, nel 1973.",
+   "say": "Un solo <lang xml:lang=\"fr-FR\">château</lang> è salito di grado: <lang xml:lang=\"fr-FR\">Mouton Rothschild</lang>, nel 1973."
+  },
+  {
+   "scene": "pomerol",
+   "text": "Pomerol, invece, non ha nessuna classificazione ufficiale.",
+   "say": "<lang xml:lang=\"fr-FR\">Pomerol</lang>, invece, non ha nessuna classificazione ufficiale."
+  },
+  {
+   "scene": "pay",
+   "text": "Due rive, due uve, un solo grande nome: Bordeaux.",
+   "say": "Due rive, due uve, un solo grande nome: <lang xml:lang=\"fr-FR\">Bordeaux</lang>."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "ask",
+   "text": "Mandalo all’amico che ama i grandi rossi francesi."
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

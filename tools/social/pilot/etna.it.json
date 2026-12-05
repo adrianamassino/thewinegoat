@@ -1,0 +1,95 @@
+{
+ "topic": "etna",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "etna",
+ "labels": {
+  "a1": "Vigne su un vulcano",
+  "a2": "attivo?",
+  "etna": "Etna",
+  "highest": "il vulcano attivo più alto d’Europa",
+  "m1000": "1000+ m",
+  "sand": "sabbia vulcanica",
+  "lava": "colate di lava",
+  "contrade": "contrade",
+  "cru": "come i cru di Borgogna",
+  "nm": "Nerello Mascalese",
+  "car": "Carricante",
+  "red": "rossa",
+  "white": "bianca",
+  "light": "chiaro ed elegante",
+  "acid": "acidità vivace",
+  "pinot": "come il Pinot Nero?",
+  "alb": "alberello",
+  "y100": "100+ anni",
+  "phyl": "niente fillossera",
+  "roots": "radici proprie",
+  "doc": "prima DOC della Sicilia",
+  "y1968": "1968",
+  "end1": "Un vino",
+  "end2": "che nasce dal fuoco",
+  "comment": "Mandalo a quell’amico"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Si può coltivare la vite su un vulcano attivo?"
+  },
+  {
+   "scene": "hook",
+   "text": "Sull’Etna sì, da secoli."
+  },
+  {
+   "scene": "volcano",
+   "text": "È il vulcano attivo più alto d’Europa, e le vigne salgono oltre i mille metri."
+  },
+  {
+   "scene": "soil",
+   "text": "Il suolo è sabbia vulcanica: colate di lava di epoche diverse, ognuna con il suo carattere."
+  },
+  {
+   "scene": "contrade",
+   "text": "Per questo il vino si distingue per contrade, un po’ come i cru di Borgogna.",
+   "say": "Per questo il vino si distingue per contrade, un po’ come i <lang xml:lang=\"fr-FR\">cru</lang> di Borgogna."
+  },
+  {
+   "scene": "grapes",
+   "text": "L’uva rossa principale è il Nerello Mascalese; la bianca, il Carricante."
+  },
+  {
+   "scene": "style",
+   "text": "Il Nerello dà rossi chiari ed eleganti, con un’acidità vivace: c’è chi lo paragona al Pinot Nero.",
+   "say": "Il Nerello dà rossi chiari ed eleganti, con un’acidità vivace: c’è chi lo paragona al <lang xml:lang=\"fr-FR\">Pinot</lang> Nero."
+  },
+  {
+   "scene": "bush",
+   "text": "Molte viti sono allevate ad alberello, e alcune hanno più di cent’anni."
+  },
+  {
+   "scene": "phyl",
+   "text": "Nella sabbia vulcanica la fillossera sopravvive a fatica, e tante viti crescono sulle loro radici."
+  },
+  {
+   "scene": "doc",
+   "text": "L’Etna è stata la prima DOC della Sicilia, nel 1968.",
+   "say": "L’Etna è stata la prima <sub alias=\"doc\">DOC</sub> della Sicilia, nel 1968."
+  },
+  {
+   "scene": "pay",
+   "text": "Un vino che nasce dal fuoco."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "ask",
+   "text": "Mandalo all’amico che ama la Sicilia."
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

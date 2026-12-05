@@ -1,0 +1,91 @@
+{
+ "topic": "parigi",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "parigi",
+ "labels": {
+  "a1": "Parigi, 1976",
+  "a2": "la sfida del secolo",
+  "judgment": "il Giudizio di Parigi",
+  "fr": "Francia",
+  "us": "California",
+  "blind": "alla cieca",
+  "judges": "giudici francesi",
+  "q": "?",
+  "white": "bianchi",
+  "red": "rossi",
+  "ch": "Chardonnay",
+  "cs": "Cabernet Sauvignon",
+  "napa": "Napa Valley",
+  "winner": "vince la California",
+  "press": "1 giornalista",
+  "world": "il giro del mondo",
+  "beyond": "grandi vini, anche fuori dalla Francia",
+  "y2006": "30 anni dopo",
+  "again": "di nuovo la California",
+  "end1": "Una degustazione alla cieca",
+  "end2": "che ha cambiato la storia del vino",
+  "comment": "Mandalo a quell’amico"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Nel 1976 la Francia perse una sfida che era sicura di vincere."
+  },
+  {
+   "scene": "hook",
+   "text": "È il Giudizio di Parigi."
+  },
+  {
+   "scene": "setup",
+   "text": "Un mercante di vino inglese organizzò a Parigi una degustazione alla cieca: vini francesi contro vini californiani."
+  },
+  {
+   "scene": "judges",
+   "text": "I giudici erano grandi nomi del vino francese."
+  },
+  {
+   "scene": "blind",
+   "text": "Nessuno sapeva che cosa stava assaggiando."
+  },
+  {
+   "scene": "white",
+   "text": "Tra i bianchi vinse uno Chardonnay della California.",
+   "say": "Tra i bianchi vinse uno <lang xml:lang=\"fr-FR\">Chardonnay</lang> della California."
+  },
+  {
+   "scene": "red",
+   "text": "E tra i rossi, un Cabernet Sauvignon della Napa Valley.",
+   "say": "E tra i rossi, un <lang xml:lang=\"fr-FR\">Cabernet Sauvignon</lang> della <lang xml:lang=\"en-US\">Napa Valley</lang>."
+  },
+  {
+   "scene": "press",
+   "text": "C’era un solo giornalista, e la notizia fece il giro del mondo."
+  },
+  {
+   "scene": "effect",
+   "text": "Da quel giorno il mondo capì che i grandi vini potevano nascere anche fuori dalla Francia."
+  },
+  {
+   "scene": "rematch",
+   "text": "Trent’anni dopo la sfida si ripeté: tra i rossi vinsero di nuovo i californiani."
+  },
+  {
+   "scene": "pay",
+   "text": "Una degustazione alla cieca che ha cambiato la storia del vino."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "ask",
+   "text": "Mandalo all’amico che ama le degustazioni alla cieca."
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
