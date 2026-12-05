@@ -69,7 +69,7 @@ function shWhat(t) { bgPaper(t, .1); tag(TX.crystals, 540, 470, pop(t, T.tar - .
   if (gk > 0) { c.save(); c.translate(190, 880); c.scale(.85 * Math.min(gk, 1.05), .85 * Math.min(gk, 1.05)); grapes(0, 0, 1, GR.red, Math.sin(t) * .04, 3); c.restore(); }
   arrowLine(300, 880, 380, 880, seg(t, T.uva - .6, T.uva - .2)); acidDisc(540, 880, pop(t, T.tac - .4, .45), TX.tart, '#b07ac0'); arrowLine(700, 880, 780, 880, seg(t, T.tac - .1, T.tac + .3));
   crystals(895, 960, 190, 9, pop(t, S.what + .05, .5), t, { s: 1.8, seed: 2 }); const ck = pop(t, S.what + .05, .5); if (ck > 0) { c.save(); c.globalAlpha = Math.min(1, ck) * .6; c.fillStyle = '#c9b08a'; rr(780, 960, 230, 14, 7); c.fill(); c.restore(); } }
-function shCold(t) { bgPaper(t, .1); fridge(300, 1000, 1, pop(t, T.fri - .4, .45), t); const lv = .6 - .48 * io(seg(t, T.fre - .4, T.fre + .9)); thermoM(760, 760, .85, pop(t, S.cold + .05, .45), lv, '#6aa6d6');
+function shCold(t) { bgPaper(t, .1); fridge(300, 1000, 1, pop(t, S.cold + .1, .45), t); const lv = .6 - .48 * io(seg(t, T.fre - .4, T.fre + .9)); thermoM(760, 760, .85, pop(t, S.cold + .05, .45), lv, '#6aa6d6');
   tag(TX.cold, 760, 470, pop(t, T.fre - .2, .45), true, 46); const lk = pop(t, T.sep - .5, .45); if (lk > 0) { c.save(); c.translate(760, 1230); const z = Math.min(lk, 1.05); c.scale(z, z); disc(0, 0, 170, { bg: '#f6f1d4' });
     c.save(); c.beginPath(); c.arc(0, 0, 152, 0, 7); c.clip(); c.fillStyle = 'rgba(241,237,184,.85)'; c.fillRect(-170, -170, 340, 340); crystals(0, 110, 230, 12, seg(t, T.sep - .3, T.cr2 + .3), t, { s: 1.2, seed: 8 }); c.restore(); c.restore(); } }
 function shHarmless(t) { bgPaper(t, .1); const hk = pop(t, T.inn - .4, .45); tag(TX.harmless, 580, 470, hk, true, 50); check(390, 470, 46, hk);

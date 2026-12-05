@@ -62,7 +62,7 @@ function ice(x, y, s, k) { if (k <= 0) return; c.save(); c.translate(x, y); cons
 /* ---------- shots ---------- */
 function shHook(t) { bgPaper(t, .1); title2(TX.a1, TX.a2, 360, pop(t, .15, .5), false, 92); glass(380, 1180, 1.1, RED[0], RED[1], .65, t * Math.min(1, pop(t, .3, .5)));
   thermoM(780, 1080, 1, pop(t, T.amb - .5, .45), .55, '#d0302a'); qmark(780, 700, 90, pop(t, T.qua - .3, .45)); }
-function shOld(t) { bgPaper(t, .1); house(290, 1000, 1.2, pop(t, T.cas - .4, .45), true, t); tag(TX.old, 290, 1330, pop(t, T.cas - .2, .45), false, 38); snowflake(130, 560, 40, pop(t, T.fre - .3, .45), '#6aa6d6');
+function shOld(t) { bgPaper(t, .1); const mv = io(seg(t, T.ris - .9, T.ris - .3)); house(lerp(540, 290, mv), 1000, lerp(1.35, 1.2, mv), pop(t, S.old + .05, .45), true, t); tag(TX.old, lerp(540, 290, mv), 1330, pop(t, T.cas - .2, .45), false, 38); snowflake(130, 560, 40, pop(t, T.fre - .3, .45), '#6aa6d6');
   house(800, 1000, 1.2, pop(t, T.ris - .6, .45), false, t, seg(t, T.ris - .2, T.ogg + .3)); tag(TX.modern, 800, 1330, pop(t, T.ris - .4, .45), false, 38); }
 function shTemp(t) { bgPaper(t, .1); tempScale(250, 1000, 640, pop(t, S.temp + .05, .45), [15, 18, seg(t, T.d15 - .3, T.d18)], null); glass(700, 1180, 1.05, RED[0], RED[1], .65, t);
   tag(TX.t1518, 700, 640, pop(t, T.d18 - .3, .45), true, 50); }
