@@ -1,0 +1,6 @@
+{"var": "TUTMAP", "boxes": {
+ "eg": {"lon": [24.6, 36.4], "lat": [21.6, 31.9], "w": 1000, "tol": 0.004,
+        "countries": ["EGY", "LBY", "SDN", "ISR", "JOR", "SAU"],
+        "rivers": ["Nile"],
+        "pts": {"valle": [32.601, 25.740], "cairo": [31.236, 30.044]}}
+}}

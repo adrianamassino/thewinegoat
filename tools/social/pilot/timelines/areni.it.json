@@ -1,0 +1,111 @@
+{
+ "id": "areni",
+ "lang": "it",
+ "topic": "areni",
+ "labels": {
+  "a1": "La cantina",
+  "a2": "più antica del mondo",
+  "age": "più di 6.000 anni",
+  "where": "Areni · Armenia",
+  "press": "pigiatura con i piedi",
+  "vat": "fermentazione · 60 cm",
+  "finds": "semi · bucce · coppe · vasi",
+  "date": "4100–4000 a.C.",
+  "chem": "malvidina",
+  "ritual": "riti per i defunti",
+  "shoe": "scarpa di cuoio · 5.500 anni",
+  "end1": "Seimila anni fa",
+  "end2": "l’uva si pigiava già con i piedi",
+  "bc": "4000 a.C.",
+  "today": "oggi"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "La cantina più antica del mondo ha più di seimila anni.",
+   "t": 0.35,
+   "d": 2.894
+  },
+  {
+   "i": 1,
+   "scene": "where",
+   "text": "È in una grotta dell’Armenia, vicino al villaggio di Areni.",
+   "t": 3.664,
+   "d": 3.401
+  },
+  {
+   "i": 2,
+   "scene": "press",
+   "text": "Gli archeologi ci hanno trovato una vasca per pigiare l’uva con i piedi.",
+   "t": 7.485,
+   "d": 3.572
+  },
+  {
+   "i": 3,
+   "scene": "vat",
+   "text": "E accanto un grande recipiente, profondo circa sessanta centimetri, dove il succo fermentava.",
+   "t": 11.478,
+   "d": 5.56
+  },
+  {
+   "i": 4,
+   "scene": "finds",
+   "text": "Poi semi e bucce d’uva, tralci, coppe per bere e vasi per conservare il vino.",
+   "t": 17.458,
+   "d": 4.954
+  },
+  {
+   "i": 5,
+   "scene": "date",
+   "text": "Il radiocarbonio li data tra il 4100 e il 4000 avanti Cristo.",
+   "t": 22.832,
+   "d": 4.138
+  },
+  {
+   "i": 6,
+   "scene": "chem",
+   "text": "Nei cocci ci sono tracce di malvidina, il pigmento che dà il colore al vino rosso.",
+   "t": 27.39,
+   "d": 4.653
+  },
+  {
+   "i": 7,
+   "scene": "ritual",
+   "text": "Intorno c’erano delle sepolture: forse il vino serviva per i riti dedicati ai defunti.",
+   "t": 32.463,
+   "d": 4.99
+  },
+  {
+   "i": 8,
+   "scene": "shoe",
+   "text": "E nella stessa grotta è stata trovata la scarpa di cuoio più antica del mondo: ha 5.500 anni.",
+   "t": 37.873,
+   "d": 6.098
+  },
+  {
+   "i": 9,
+   "scene": "pay",
+   "text": "Seimila anni fa, l’uva si pigiava già con i piedi.",
+   "t": 44.391,
+   "d": 3.1
+  },
+  {
+   "i": 10,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 48.192,
+   "d": 0.902
+  },
+  {
+   "i": 11,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 49.993,
+   "d": 5.154
+  }
+ ],
+ "dur": 58.35,
+ "voiceEnd": 55.15
+}

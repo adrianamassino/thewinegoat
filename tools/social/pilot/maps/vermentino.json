@@ -1,0 +1,66 @@
+{
+ "var": "VERMENTINOMAP",
+ "boxes": {
+  "ty": {
+   "lon": [
+    2.5,
+    15.5
+   ],
+   "lat": [
+    37.8,
+    48.6
+   ],
+   "w": 1000,
+   "tol": 0.004,
+   "countries": [
+    "ITA",
+    "FRA",
+    "MCO"
+   ],
+   "regions": {
+    "ITA": [
+     "Sardegna",
+     "Liguria",
+     "Toscana",
+     "Piemonte"
+    ],
+    "FRA": [
+     "Corse",
+     "Provence-Alpes-C\u00f4te-d'Azur",
+     "Occitanie"
+    ]
+   },
+   "provinces": {
+    "ITA": [
+     "Olbia-Tempio"
+    ]
+   },
+   "pts": {
+    "gallura": [
+     9.25,
+     40.95
+    ],
+    "liguria": [
+     8.45,
+     44.3
+    ],
+    "toscana": [
+     10.75,
+     43.0
+    ],
+    "corsica": [
+     9.05,
+     42.15
+    ],
+    "provenza": [
+     6.3,
+     43.55
+    ],
+    "piemonte": [
+     8.0,
+     44.65
+    ]
+   }
+  }
+ }
+}

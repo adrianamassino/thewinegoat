@@ -1,0 +1,101 @@
+{
+ "id": "vermentino",
+ "lang": "it",
+ "topic": "vermentino",
+ "labels": {
+  "a1": "Vermentino:",
+  "a2": "il bianco del mare",
+  "where": "Sardegna · Liguria · Toscana · Corsica · Francia",
+  "names": "Pigato · Favorita · Rolle",
+  "gallura": "Vermentino di Gallura · DOCG 1996",
+  "only": "l’unica DOCG della Sardegna",
+  "granite": "granito e vento",
+  "aroma": "fiori · agrumi · sapidità",
+  "rule": "Francia, dal 2022: «Rolle»",
+  "food": "pesce e frutti di mare",
+  "end1": "Un bianco",
+  "end2": "che sa di mare"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "C’è un bianco che cresce quasi sempre vicino al mare: il Vermentino.",
+   "t": 0.35,
+   "d": 4.079
+  },
+  {
+   "i": 1,
+   "scene": "where",
+   "text": "Lo trovi in Sardegna, in Liguria, sulla costa toscana, in Corsica e nel sud della Francia.",
+   "t": 4.849,
+   "d": 5.757
+  },
+  {
+   "i": 2,
+   "scene": "names",
+   "text": "E cambia nome: in Liguria c’è il Pigato, in Piemonte la Favorita, in Francia il Rolle.",
+   "t": 11.026,
+   "d": 5.662
+  },
+  {
+   "i": 3,
+   "scene": "gallura",
+   "text": "In Sardegna, nel nord-est, c’è il Vermentino di Gallura: l’unica DOCG dell’isola, dal 1996.",
+   "t": 17.108,
+   "d": 7.307
+  },
+  {
+   "i": 4,
+   "scene": "granite",
+   "text": "Le vigne crescono su colline di granito, battute dal vento.",
+   "t": 24.835,
+   "d": 3.702
+  },
+  {
+   "i": 5,
+   "scene": "aroma",
+   "text": "Profuma di fiori e agrumi, e in bocca è sapido.",
+   "t": 28.957,
+   "d": 3.211
+  },
+  {
+   "i": 6,
+   "scene": "rule",
+   "text": "Dalla vendemmia 2022, in Francia, in etichetta non si può più scrivere Vermentino: si usa l’altro nome, Rolle.",
+   "t": 32.589,
+   "d": 7.356
+  },
+  {
+   "i": 7,
+   "scene": "food",
+   "text": "Con il pesce e i frutti di mare è perfetto.",
+   "t": 40.365,
+   "d": 2.296
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Un bianco che sa di mare.",
+   "t": 43.081,
+   "d": 1.485
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 45.266,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 47.068,
+   "d": 5.154
+  }
+ ],
+ "dur": 55.42,
+ "voiceEnd": 52.22
+}

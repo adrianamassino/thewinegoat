@@ -1,0 +1,109 @@
+{
+ "id": "lambrusco",
+ "lang": "it",
+ "topic": "lambrusco",
+ "labels": {
+  "a1": "Lambrusco:",
+  "a2": "il rosso con le bollicine",
+  "where": "Modena · Reggio Emilia · Parma · Mantova",
+  "latin": "labrusca = vite selvatica",
+  "many": "tante varietà, un solo nome",
+  "sorbara": "Sorbara: chiaro e fresco",
+  "grasp": "Grasparossa: più scuro, più tannico",
+  "salamino": "Salamino: frutti rossi e rosa",
+  "styles": "secco · amabile · dolce",
+  "food": "salumi e piatti ricchi",
+  "end1": "Un rosso con le bollicine,",
+  "end2": "da bere fresco",
+  "tan": "tannino"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Un vino rosso con le bollicine? Esiste: è il Lambrusco.",
+   "t": 0.35,
+   "d": 4.02
+  },
+  {
+   "i": 1,
+   "scene": "where",
+   "text": "Viene soprattutto dall’Emilia, tra Modena, Reggio Emilia e Parma, e in parte dalla provincia di Mantova.",
+   "t": 4.79,
+   "d": 6.061
+  },
+  {
+   "i": 2,
+   "scene": "name",
+   "text": "Il nome viene dal latino labrusca: la vite selvatica che cresceva ai margini dei campi.",
+   "t": 11.271,
+   "d": 5.069
+  },
+  {
+   "i": 3,
+   "scene": "many",
+   "text": "E non è una sola uva: con questo nome si chiamano diverse varietà.",
+   "t": 16.76,
+   "d": 3.705
+  },
+  {
+   "i": 4,
+   "scene": "sorbara",
+   "text": "Il Lambrusco di Sorbara è il più chiaro, quasi rosato, e molto fresco.",
+   "t": 20.885,
+   "d": 4.532
+  },
+  {
+   "i": 5,
+   "scene": "grasp",
+   "text": "Il Grasparossa di Castelvetro è più scuro e ha più tannino.",
+   "t": 25.838,
+   "d": 3.253
+  },
+  {
+   "i": 6,
+   "scene": "salamino",
+   "text": "E il Salamino di Santa Croce profuma di frutti rossi e di rosa.",
+   "t": 29.51,
+   "d": 3.371
+  },
+  {
+   "i": 7,
+   "scene": "styles",
+   "text": "Può essere secco, amabile o dolce.",
+   "t": 33.301,
+   "d": 2.619
+  },
+  {
+   "i": 8,
+   "scene": "food",
+   "text": "In Emilia accompagna salumi e piatti ricchi: le bollicine e l’acidità puliscono la bocca.",
+   "t": 36.341,
+   "d": 5.237
+  },
+  {
+   "i": 9,
+   "scene": "pay",
+   "text": "Un rosso con le bollicine, da bere fresco.",
+   "t": 41.998,
+   "d": 2.831
+  },
+  {
+   "i": 10,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 45.529,
+   "d": 0.902
+  },
+  {
+   "i": 11,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 47.331,
+   "d": 5.154
+  }
+ ],
+ "dur": 55.69,
+ "voiceEnd": 52.49
+}

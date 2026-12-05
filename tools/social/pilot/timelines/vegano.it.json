@@ -1,0 +1,108 @@
+{
+ "id": "vegano",
+ "lang": "it",
+ "topic": "vegano",
+ "labels": {
+  "a1": "Vino vegano?",
+  "a2": "Non sempre",
+  "fining": "chiarifica = vino limpido",
+  "agents": "uovo · latte · gelatina · colla di pesce",
+  "how": "legano le particelle",
+  "tannin": "tannini più morbidi",
+  "traces": "possono restare tracce",
+  "label": "contiene: uova · latte",
+  "vegan": "pisello · bentonite",
+  "unfined": "senza chiarifica",
+  "end1": "Vegano o no?",
+  "end2": "Dipende da come diventa limpido"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Il vino si fa con l’uva. Allora perché non sempre è vegano?",
+   "t": 0.35,
+   "d": 3.824
+  },
+  {
+   "i": 1,
+   "scene": "fining",
+   "text": "Il motivo è la chiarifica: un passaggio che rende il vino limpido.",
+   "t": 4.594,
+   "d": 3.845
+  },
+  {
+   "i": 2,
+   "scene": "agents",
+   "text": "Spesso si usano sostanze di origine animale: albume d’uovo, caseina del latte, gelatina o colla di pesce.",
+   "t": 8.86,
+   "d": 7.032
+  },
+  {
+   "i": 3,
+   "scene": "how",
+   "text": "Si legano alle particelle che intorbidiscono il vino e cadono con loro sul fondo.",
+   "t": 16.312,
+   "d": 4.447
+  },
+  {
+   "i": 4,
+   "scene": "tannin",
+   "text": "L’albume è un metodo tradizionale nei rossi: ammorbidisce i tannini.",
+   "t": 21.178,
+   "d": 4.327
+  },
+  {
+   "i": 5,
+   "scene": "removed",
+   "text": "Poi vengono tolte, ma possono restarne tracce.",
+   "t": 25.925,
+   "d": 3.034
+  },
+  {
+   "i": 6,
+   "scene": "label",
+   "text": "Per questo in Europa, dai vini del 2012, se restano tracce di uovo o di latte bisogna scriverlo in etichetta.",
+   "t": 29.379,
+   "d": 6.759
+  },
+  {
+   "i": 7,
+   "scene": "vegan",
+   "text": "I vini vegani usano alternative vegetali o minerali, come le proteine del pisello o un’argilla, la bentonite.",
+   "t": 36.559,
+   "d": 6.661
+  },
+  {
+   "i": 8,
+   "scene": "unfined",
+   "text": "Oppure non si chiarificano affatto: il vino si pulisce da solo, con il tempo.",
+   "t": 43.639,
+   "d": 4.778
+  },
+  {
+   "i": 9,
+   "scene": "pay",
+   "text": "Vegano o no? Dipende da come diventa limpido.",
+   "t": 48.837,
+   "d": 3.262
+  },
+  {
+   "i": 10,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 52.799,
+   "d": 0.902
+  },
+  {
+   "i": 11,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 54.601,
+   "d": 5.154
+  }
+ ],
+ "dur": 62.96,
+ "voiceEnd": 59.76
+}

@@ -1,0 +1,5 @@
+{"var": "ARENIMAP", "boxes": {
+ "cau": {"lon": [38.6, 50.4], "lat": [37.2, 43.7], "w": 1000, "tol": 0.004,
+         "countries": ["ARM", "GEO", "AZE", "TUR", "IRN", "RUS"],
+         "pts": {"areni": [45.183, 39.718], "yerevan": [44.513, 40.177]}}
+}}

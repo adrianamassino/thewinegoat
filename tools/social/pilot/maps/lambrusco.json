@@ -1,0 +1,9 @@
+{"var": "LAMBRUSCOMAP", "boxes": {
+ "em": {"lon": [9.3, 12.3], "lat": [43.95, 45.45], "w": 1000, "tol": 0.003,
+        "countries": ["ITA"],
+        "regions": {"ITA": ["Emilia-Romagna", "Lombardia", "Veneto", "Toscana", "Liguria", "Piemonte"]},
+        "provinces": {"ITA": ["Modena", "Reggio Emilia", "Parma", "Mantova"]},
+        "rivers": ["Po"],
+        "pts": {"modena": [10.925, 44.647], "reggio": [10.631, 44.698], "parma": [10.328, 44.801], "mantova": [10.791, 45.156],
+                "sorbara": [11.035, 44.735], "castelvetro": [10.946, 44.505], "santacroce": [10.895, 44.805]}}
+}}

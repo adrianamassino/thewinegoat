@@ -1,0 +1,113 @@
+{
+ "id": "tutankhamon",
+ "lang": "it",
+ "topic": "tutankhamon",
+ "labels": {
+  "a1": "Etichette del vino",
+  "a2": "più di 3.000 anni fa",
+  "where": "Egitto · Valle dei Re",
+  "amph": "decine di anfore",
+  "lab": "anno · tenuta · capo vignaiolo",
+  "ex1": "anno 5",
+  "ex2": "vino della tenuta di Tutankhamon",
+  "ex3": "dal Fiume Occidentale",
+  "vint": "anno di regno = annata",
+  "red": "2004: vino rosso",
+  "white": "anche vino bianco",
+  "walls": "rosso a ovest · bianco di fronte",
+  "sym": "rinascita?",
+  "end1": "Annata, tenuta e produttore:",
+  "end2": "tremila anni fa, come oggi",
+  "w": "O",
+  "e": "E"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Le etichette del vino esistevano già più di tremila anni fa.",
+   "t": 0.35,
+   "d": 3.247
+  },
+  {
+   "i": 1,
+   "scene": "tomb",
+   "text": "Nella tomba di Tutankhamon, in Egitto, c’erano decine di anfore di vino.",
+   "t": 4.017,
+   "d": 4.617
+  },
+  {
+   "i": 2,
+   "scene": "labels",
+   "text": "Su molte c’era scritto l’anno, la tenuta e il nome del capo vignaiolo.",
+   "t": 9.054,
+   "d": 4.164
+  },
+  {
+   "i": 3,
+   "scene": "example",
+   "text": "Una dice: anno 5, vino della tenuta di Tutankhamon, dal Fiume Occidentale.",
+   "t": 13.638,
+   "d": 5.582
+  },
+  {
+   "i": 4,
+   "scene": "vintage",
+   "text": "L’anno era quello del regno del faraone: insomma, un’annata.",
+   "t": 19.64,
+   "d": 3.963
+  },
+  {
+   "i": 5,
+   "scene": "red",
+   "text": "Nel 2004 le analisi dei residui hanno confermato che in alcune anfore c’era vino rosso.",
+   "t": 24.023,
+   "d": 4.956
+  },
+  {
+   "i": 6,
+   "scene": "white",
+   "text": "E poco dopo, in altre, anche vino bianco: la prima prova del bianco nell’antico Egitto.",
+   "t": 29.399,
+   "d": 5.499
+  },
+  {
+   "i": 7,
+   "scene": "walls",
+   "text": "Un’anfora di rosso era vicino alla parete ovest della camera funeraria, una di bianco a quella opposta.",
+   "t": 35.319,
+   "d": 5.805
+  },
+  {
+   "i": 8,
+   "scene": "meaning",
+   "text": "Forse con un significato simbolico, legato alla rinascita.",
+   "t": 41.544,
+   "d": 3.746
+  },
+  {
+   "i": 9,
+   "scene": "pay",
+   "text": "Annata, tenuta e produttore: tremila anni fa, come oggi.",
+   "t": 45.71,
+   "d": 4.303
+  },
+  {
+   "i": 10,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 50.713,
+   "d": 0.902
+  },
+  {
+   "i": 11,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 52.515,
+   "d": 5.154
+  }
+ ],
+ "dur": 60.87,
+ "voiceEnd": 57.67
+}
