@@ -1,45 +1,30 @@
 {
  "per_query": 6,
  "groups": {
-  "avignon": [
-   "avignon",
-   "palais des papes",
-   "pont d avignon"
+  "sparkle3": [
+   "sparkling wine glass",
+   "prosecco",
+   "toast glasses bubbles"
   ],
-  "provence2": [
-   "provence vineyard",
-   "rhone valley vineyard",
-   "vineyard stones"
+  "redglass": [
+   "red wine glass",
+   "wine tasting glass",
+   "glass of red wine"
   ],
-  "veneto2": [
-   "valdobbiadene",
-   "prosecco vineyard",
-   "veneto hills vineyard"
+  "stones": [
+   "river stones",
+   "pebbles sun",
+   "stone wall vineyard"
   ],
-  "lyon": [
-   "lyon france",
-   "lyon aerial",
-   "beaujolais"
+  "castle3": [
+   "castle ruins hill",
+   "medieval tower ruins",
+   "provence village sunset"
   ],
-  "pottery": [
-   "clay pot",
-   "amphora",
-   "pottery wheel"
-  ],
-  "tbilisi": [
-   "tbilisi",
-   "kakheti",
-   "georgia vineyard"
-  ],
-  "funchal": [
-   "funchal",
-   "madeira island",
-   "old sailing ship"
-  ],
-  "grapes2": [
-   "red grapes vine",
-   "grape harvest hands",
-   "grapes close up"
+  "night": [
+   "starry night sky",
+   "night sky stars timelapse",
+   "milky way"
   ]
  }
 }
