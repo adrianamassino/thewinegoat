@@ -1,0 +1,75 @@
+{
+ "topic": "acidita",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "acidita",
+ "labels": {
+  "a1": "L’acquolina in bocca?",
+  "a2": "È l’acidità",
+  "ph": "pH 3–4",
+  "lemon": "limone",
+  "water": "acqua",
+  "tart": "tartarico",
+  "mal": "malico",
+  "apple": "mela verde",
+  "acid": "acidità",
+  "sugar": "zucchero",
+  "cool": "clima fresco",
+  "warm": "clima caldo",
+  "malo": "fermentazione malolattica",
+  "lac": "lattico",
+  "soft": "più morbido",
+  "fresh": "freschezza",
+  "fat": "cibi grassi",
+  "end1": "L’acidità è",
+  "end2": "la freschezza del vino"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Se un vino ti fa venire l’acquolina in bocca, è merito della sua acidità."
+  },
+  {
+   "scene": "ph",
+   "text": "Il vino è acido: quasi tutti i vini hanno un pH tra 3 e 4.",
+   "say": "Il vino è acido: quasi tutti i vini hanno un <sub alias=\"pi acca\">pH</sub> tra tre e quattro."
+  },
+  {
+   "scene": "acids",
+   "text": "Gli acidi principali dell’uva sono due: il tartarico e il malico."
+  },
+  {
+   "scene": "malic",
+   "text": "Il malico è lo stesso acido delle mele verdi."
+  },
+  {
+   "scene": "ripe",
+   "text": "Mentre l’uva matura, l’acidità scende e lo zucchero sale."
+  },
+  {
+   "scene": "climate",
+   "text": "Nei climi freschi l’uva conserva più acidità: per questo i vini del nord sono spesso più freschi."
+  },
+  {
+   "scene": "malo",
+   "text": "E con la fermentazione malolattica il malico diventa lattico: più morbido."
+  },
+  {
+   "scene": "food",
+   "text": "L’acidità rende il vino fresco, e lo fa andare d’accordo con i cibi grassi."
+  },
+  {
+   "scene": "pay",
+   "text": "L’acidità è la freschezza del vino."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

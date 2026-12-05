@@ -1,0 +1,77 @@
+{
+ "topic": "annata",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "annata",
+ "labels": {
+  "a1": "Che cosa vuol dire",
+  "a2": "questo numero?",
+  "harvest": "l’anno della vendemmia",
+  "notbottle": "non dell’imbottigliamento",
+  "eu": "in Europa",
+  "p85": "almeno 85%",
+  "sun": "sole",
+  "rain": "pioggia",
+  "cold": "freddo",
+  "hail": "grandine",
+  "same": "stesso vino, annate diverse",
+  "nv": "senza annata",
+  "blend": "vini di anni diversi",
+  "style": "sempre lo stesso stile",
+  "mill": "millesimato",
+  "jan": "vendemmia a gennaio",
+  "prev": "in etichetta: l’anno prima",
+  "end1": "Un numero piccolo,",
+  "end2": "un anno intero in vigna"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Il numero sull’etichetta non è l’anno in cui il vino è stato imbottigliato."
+  },
+  {
+   "scene": "hook",
+   "text": "È l’annata: l’anno in cui è stata raccolta l’uva."
+  },
+  {
+   "scene": "rule",
+   "text": "In Europa, se l’annata è scritta in etichetta, almeno l’85% dell’uva deve venire da quell’anno.",
+   "say": "In Europa, se l’annata è scritta in etichetta, almeno l’ottantacinque per cento dell’uva deve venire da quell’anno."
+  },
+  {
+   "scene": "weather",
+   "text": "E ogni anno il tempo è diverso: sole, pioggia, freddo, grandine."
+  },
+  {
+   "scene": "change",
+   "text": "Per questo lo stesso vino può cambiare da un’annata all’altra."
+  },
+  {
+   "scene": "nv",
+   "text": "Molti Champagne invece non hanno annata: mescolano vini di anni diversi, per avere sempre lo stesso stile.",
+   "say": "Molti <lang xml:lang=\"fr-FR\">Champagne</lang> invece non hanno annata: mescolano vini di anni diversi, per avere sempre lo stesso stile."
+  },
+  {
+   "scene": "mill",
+   "text": "Quando un’annata è speciale, nasce lo Champagne millesimato.",
+   "say": "Quando un’annata è speciale, nasce lo <lang xml:lang=\"fr-FR\">Champagne</lang> millesimato."
+  },
+  {
+   "scene": "jan",
+   "text": "E un vino fatto con uva raccolta a gennaio? In etichetta porta l’anno prima."
+  },
+  {
+   "scene": "pay",
+   "text": "Un numero piccolo, che racconta un anno intero in vigna."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "topic": "barossa",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "barossa",
+ "labels": {
+  "a1": "Viti che danno uva",
+  "a2": "da più di 150 anni",
+  "au": "Australia",
+  "bv": "Barossa Valley",
+  "adl": "Adelaide",
+  "y1800": "metà Ottocento",
+  "phyl": "fillossera",
+  "eu": "Europa",
+  "quar": "quarantena",
+  "own": "radici proprie",
+  "nograft": "nessun innesto",
+  "charter": "Barossa Old Vine Charter",
+  "ov": "Old Vine",
+  "sv": "Survivor",
+  "cv": "Centenarian",
+  "av": "Ancestor",
+  "less": "meno uva",
+  "deep": "radici profonde",
+  "shz": "Shiraz",
+  "gre": "Grenache",
+  "mou": "Mourvèdre",
+  "end1": "Una vite può vivere",
+  "end2": "più di chi l’ha piantata"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In Australia ci sono viti che danno uva da più di centocinquant’anni."
+  },
+  {
+   "scene": "hook",
+   "text": "Siamo nella Barossa Valley, vicino ad Adelaide.",
+   "say": "Siamo nella <lang xml:lang=\"en-GB\">Barossa Valley</lang>, vicino ad Adelaide."
+  },
+  {
+   "scene": "old",
+   "text": "Le prime viti arrivarono con i coloni europei, a metà dell’Ottocento."
+  },
+  {
+   "scene": "phyl",
+   "text": "Quando la fillossera devastò i vigneti d’Europa, l’Australia Meridionale si difese con una quarantena severa."
+  },
+  {
+   "scene": "roots",
+   "text": "Così molte viti vivono ancora sulle loro radici, senza innesto."
+  },
+  {
+   "scene": "charter",
+   "text": "Nel 2009 la Barossa ha creato una carta per proteggere le viti vecchie.",
+   "say": "Nel 2009 la <lang xml:lang=\"en-GB\">Barossa</lang> ha creato una carta per proteggere le viti vecchie."
+  },
+  {
+   "scene": "levels",
+   "text": "Old Vine: almeno trentacinque anni. Survivor: settanta. Centenarian: cento. Ancestor: centoventicinque.",
+   "say": "<lang xml:lang=\"en-GB\">Old Vine</lang>: almeno trentacinque anni. <lang xml:lang=\"en-GB\">Survivor</lang>: settanta. <lang xml:lang=\"en-GB\">Centenarian</lang>: cento. <lang xml:lang=\"en-GB\">Ancestor</lang>: centoventicinque."
+  },
+  {
+   "scene": "less",
+   "text": "Le viti vecchie danno meno uva, e hanno radici profonde."
+  },
+  {
+   "scene": "grapes",
+   "text": "Molte sono di Shiraz, ma ci sono anche Grenache e Mourvèdre.",
+   "say": "Molte sono di <lang xml:lang=\"en-GB\">Shiraz</lang>, ma ci sono anche <lang xml:lang=\"fr-FR\">Grenache</lang> e <lang xml:lang=\"fr-FR\">Mourvèdre</lang>."
+  },
+  {
+   "scene": "pay",
+   "text": "Una vite può vivere più a lungo di chi l’ha piantata."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

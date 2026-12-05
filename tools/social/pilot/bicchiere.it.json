@@ -1,0 +1,72 @@
+{
+ "topic": "bicchiere",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "bicchiere",
+ "labels": {
+  "a1": "Il bicchiere",
+  "a2": "a norma ISO",
+  "iso": "ISO 3591 · 1977",
+  "h": "15,5 cm",
+  "ml": "215 ml",
+  "wide": "larga in basso",
+  "narrow": "stretta in alto",
+  "nose": "i profumi salgono al naso",
+  "clear": "vetro trasparente",
+  "stem": "stelo",
+  "warm": "la mano non scalda il vino",
+  "little": "poco vino",
+  "swirl": "spazio per roteare",
+  "dot": "punto ruvido",
+  "end1": "Un bicchiere semplice,",
+  "end2": "pensato per sentire tutto"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Esiste un bicchiere da degustazione con le misure fissate da una norma internazionale."
+  },
+  {
+   "scene": "hook",
+   "text": "È il bicchiere ISO, del 1977.",
+   "say": "È il bicchiere <sub alias=\"ìso\">ISO</sub>, del 1977."
+  },
+  {
+   "scene": "size",
+   "text": "È alto quindici centimetri e mezzo e contiene duecentoquindici millilitri."
+  },
+  {
+   "scene": "shape",
+   "text": "La coppa è larga in basso e più stretta in alto: così i profumi si raccolgono verso il naso."
+  },
+  {
+   "scene": "clear",
+   "text": "Il vetro è trasparente e senza colore, per vedere bene il vino."
+  },
+  {
+   "scene": "stem",
+   "text": "E c’è lo stelo: tenendolo lì, la mano non scalda il vino."
+  },
+  {
+   "scene": "pour",
+   "text": "Se ne versa poco, così si può far roteare il vino senza rovesciarlo."
+  },
+  {
+   "scene": "bubbles",
+   "text": "Per gli spumanti può avere un piccolo punto ruvido sul fondo, da cui partono le bollicine."
+  },
+  {
+   "scene": "pay",
+   "text": "Un bicchiere semplice, pensato per sentire tutto."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
