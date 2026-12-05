@@ -1,0 +1,101 @@
+{
+ "id": "invaiatura",
+ "lang": "it",
+ "topic": "invaiatura",
+ "labels": {
+  "a1": "L’uva",
+  "a2": "cambia colore",
+  "inv": "invaiatura",
+  "before": "verde · piccola · dura · acida",
+  "red": "uve rosse",
+  "white": "uve bianche",
+  "sugar": "zucchero",
+  "acid": "acidità",
+  "when": "da fine luglio",
+  "harvest": "vendemmia: 1–2 mesi dopo",
+  "end1": "Un cambio di colore",
+  "end2": "che annuncia la vendemmia"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "D’estate, in pochi giorni, i grappoli cambiano colore.",
+   "t": 0.35,
+   "d": 3.74
+  },
+  {
+   "i": 1,
+   "scene": "name",
+   "text": "Si chiama invaiatura, ed è l’inizio della maturazione.",
+   "t": 4.51,
+   "d": 3.496
+  },
+  {
+   "i": 2,
+   "scene": "before",
+   "text": "Prima, l’uva è verde, piccola, dura e molto acida.",
+   "t": 8.426,
+   "d": 4.032
+  },
+  {
+   "i": 3,
+   "scene": "red",
+   "text": "Poi gli acini delle uve rosse diventano rossi, e poi viola.",
+   "t": 12.878,
+   "d": 3.698
+  },
+  {
+   "i": 4,
+   "scene": "white",
+   "text": "Quelli delle uve bianche diventano più chiari e trasparenti.",
+   "t": 16.996,
+   "d": 3.337
+  },
+  {
+   "i": 5,
+   "scene": "sugar",
+   "text": "Da qui lo zucchero sale, l’acidità scende e gli acini si ingrossano.",
+   "t": 20.753,
+   "d": 4.082
+  },
+  {
+   "i": 6,
+   "scene": "when",
+   "text": "Nel nostro emisfero comincia di solito a fine luglio.",
+   "t": 25.255,
+   "d": 2.935
+  },
+  {
+   "i": 7,
+   "scene": "harvest",
+   "text": "La vendemmia arriva circa uno o due mesi dopo.",
+   "t": 28.61,
+   "d": 2.658
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Un cambio di colore che annuncia la vendemmia.",
+   "t": 31.688,
+   "d": 2.285
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 34.672,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 36.474,
+   "d": 5.154
+  }
+ ],
+ "dur": 44.83,
+ "voiceEnd": 41.63
+}

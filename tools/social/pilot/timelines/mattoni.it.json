@@ -1,0 +1,101 @@
+{
+ "id": "mattoni",
+ "lang": "it",
+ "topic": "mattoni",
+ "labels": {
+  "a1": "Vino",
+  "a2": "in mattoni",
+  "years": "1920–1933",
+  "banned": "alcolici vietati",
+  "juice": "succo d’uva: permesso",
+  "brick": "succo d’uva concentrato",
+  "gallon": "1 gallone ≈ 3,8 litri",
+  "warning": "non lasciare 21 giorni al fresco",
+  "wink": "in realtà, una ricetta",
+  "cal": "California",
+  "end1": "Proibito produrlo,",
+  "end2": "ma non spiegare come"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Durante il Proibizionismo, in America, il vino si vendeva in mattoni.",
+   "t": 0.35,
+   "d": 4.494
+  },
+  {
+   "i": 1,
+   "scene": "years",
+   "text": "Dal 1920 al 1933, negli Stati Uniti era vietato produrre e vendere alcolici.",
+   "t": 5.264,
+   "d": 6.135
+  },
+  {
+   "i": 2,
+   "scene": "juice",
+   "text": "Ma il succo d’uva no.",
+   "t": 11.82,
+   "d": 1.35
+  },
+  {
+   "i": 3,
+   "scene": "bricks",
+   "text": "Così i produttori della California vendevano mattoni di succo d’uva concentrato.",
+   "t": 13.589,
+   "d": 4.263
+  },
+  {
+   "i": 4,
+   "scene": "water",
+   "text": "Si scioglievano in un gallone d’acqua, quasi quattro litri.",
+   "t": 18.272,
+   "d": 3.357
+  },
+  {
+   "i": 5,
+   "scene": "warning",
+   "text": "E sulla confezione c’era un avviso: non lasciare la brocca in un armadio fresco per ventun giorni, perché diventerebbe vino.",
+   "t": 22.05,
+   "d": 6.46
+  },
+  {
+   "i": 6,
+   "scene": "wink",
+   "text": "Un avvertimento che, in realtà, era una ricetta.",
+   "t": 28.929,
+   "d": 3.525
+  },
+  {
+   "i": 7,
+   "scene": "survive",
+   "text": "Anche così, molti vigneti della California riuscirono a sopravvivere.",
+   "t": 32.874,
+   "d": 4.125
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Proibito produrlo, ma non spiegare come.",
+   "t": 37.419,
+   "d": 2.759
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 40.878,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 42.679,
+   "d": 5.154
+  }
+ ],
+ "dur": 51.03,
+ "voiceEnd": 47.83
+}

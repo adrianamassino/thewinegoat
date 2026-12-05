@@ -1,0 +1,98 @@
+{
+ "id": "cabfranc",
+ "lang": "it",
+ "topic": "cabfranc",
+ "labels": {
+  "a1": "Cabernet Franc:",
+  "a2": "il genitore nascosto",
+  "cs": "Cabernet Sauvignon",
+  "mer": "Merlot",
+  "dna": "DNA",
+  "loire": "Loira",
+  "apps": "Chinon · Bourgueil · Saumur-Champigny",
+  "bdx": "Bordeaux, riva destra",
+  "week": "una settimana prima",
+  "cool": "climi freschi",
+  "rasp": "lampone",
+  "leaf": "foglie",
+  "pencil": "matita temperata",
+  "light": "più leggero e morbido",
+  "end1": "Il genitore meno famoso",
+  "end2": "di due grandi uve"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Il Cabernet Sauvignon e il Merlot hanno un genitore in comune: il Cabernet Franc.",
+   "t": 0.35,
+   "d": 4.506
+  },
+  {
+   "i": 1,
+   "scene": "dna",
+   "text": "Lo ha scoperto il DNA.",
+   "t": 5.276,
+   "d": 1.631
+  },
+  {
+   "i": 2,
+   "scene": "loire",
+   "text": "In Francia è il grande rosso della Loira: Chinon, Bourgueil, Saumur-Champigny.",
+   "t": 7.327,
+   "d": 5.03
+  },
+  {
+   "i": 3,
+   "scene": "bdx",
+   "text": "E a Bordeaux, sulla riva destra, si unisce al Merlot.",
+   "t": 12.777,
+   "d": 3.415
+  },
+  {
+   "i": 4,
+   "scene": "early",
+   "text": "Matura almeno una settimana prima del Cabernet Sauvignon, e si trova bene nei climi più freschi.",
+   "t": 16.612,
+   "d": 5.164
+  },
+  {
+   "i": 5,
+   "scene": "aroma",
+   "text": "Profuma di lampone, di foglie e a volte di matita appena temperata.",
+   "t": 22.196,
+   "d": 4.017
+  },
+  {
+   "i": 6,
+   "scene": "style",
+   "text": "Di solito è più leggero e morbido del Cabernet Sauvignon.",
+   "t": 26.633,
+   "d": 3.132
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Il genitore meno famoso di due grandi uve.",
+   "t": 30.185,
+   "d": 2.687
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 33.572,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 35.374,
+   "d": 5.154
+  }
+ ],
+ "dur": 43.73,
+ "voiceEnd": 40.53
+}

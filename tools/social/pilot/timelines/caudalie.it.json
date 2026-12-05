@@ -1,0 +1,100 @@
+{
+ "id": "caudalie",
+ "lang": "it",
+ "topic": "caudalie",
+ "labels": {
+  "a1": "Quanto dura",
+  "a2": "un sorso di vino?",
+  "persist": "persistenza",
+  "unit": "1 caudalia = 1 secondo",
+  "cauda": "cauda = coda",
+  "count": "conta i secondi",
+  "short": "corta: fino a 5 secondi",
+  "long": "lunga: 10 secondi e più",
+  "blic": "equilibrio · lunghezza · intensità · complessità",
+  "end1": "Un buon vino",
+  "end2": "non finisce con l’ultimo sorso"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Quanto dura un vino, dopo che l’hai bevuto?",
+   "t": 0.35,
+   "d": 2.618
+  },
+  {
+   "i": 1,
+   "scene": "finish",
+   "text": "Dopo il sorso, i profumi restano in bocca ancora per qualche secondo: è la persistenza.",
+   "t": 3.388,
+   "d": 5.41
+  },
+  {
+   "i": 2,
+   "scene": "unit",
+   "text": "In Francia la misurano in caudalie: una caudalia è un secondo.",
+   "t": 9.219,
+   "d": 4.126
+  },
+  {
+   "i": 3,
+   "scene": "latin",
+   "text": "La parola viene dal latino cauda, la coda: la coda del vino.",
+   "t": 13.764,
+   "d": 4.153
+  },
+  {
+   "i": 4,
+   "scene": "count",
+   "text": "Per misurarla, dopo aver deglutito conta i secondi, finché i profumi spariscono.",
+   "t": 18.338,
+   "d": 4.968
+  },
+  {
+   "i": 5,
+   "scene": "short",
+   "text": "Fino a circa cinque secondi, la persistenza è corta.",
+   "t": 23.726,
+   "d": 3.541
+  },
+  {
+   "i": 6,
+   "scene": "long",
+   "text": "I vini più complessi arrivano a dieci secondi, e anche di più.",
+   "t": 27.687,
+   "d": 3.665
+  },
+  {
+   "i": 7,
+   "scene": "wset",
+   "text": "Per il WSET la lunghezza è uno dei segni della qualità, insieme a equilibrio, intensità e complessità.",
+   "t": 31.772,
+   "d": 6.835
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Un buon vino non finisce con l’ultimo sorso.",
+   "t": 39.027,
+   "d": 2.384
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 42.112,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 43.913,
+   "d": 5.154
+  }
+ ],
+ "dur": 52.27,
+ "voiceEnd": 49.07
+}

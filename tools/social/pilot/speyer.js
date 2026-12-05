@@ -45,7 +45,7 @@ function jug(x, y, s, k, tilt) { if (k <= 0) return; c.save(); c.translate(x, y)
   c.fillStyle = '#d4784a'; rr(-70, -110, 140, 30, 10); c.fill(); c.strokeStyle = '#c0663a'; c.lineWidth = 16; c.beginPath(); c.arc(110, 10, 46, -1.2, 1.2); c.stroke(); c.restore(); }
 /* ---------- shots ---------- */
 function shHook(t) { bgPaper(t, .12); title2(TX.a1, TX.a2, 360, pop(t, .15, .5), false, 104); speyer(540, 1150, 1.35, pop(t, .35, .5), { wine: 1, oil: 1, wax: 1, glow: .6 + .4 * Math.sin(t * 2) }); sparkle(540, 700, seg(t, T.chi - .3, T.chi + .6), 10, 70); }
-function shFound(t) { bgPaper(t, .1); calendarPage(270, 650, .55, pop(t, T.y67 - .3, .45), '1867', ''); tag(TX.spira, 700, 600, pop(t, T.spi - .3, .45), true, 42); const ok = seg(t, T.tom - .2, T.rom);
+function shFound(t) { bgPaper(t, .1); calendarPage(270, 650, .55, pop(t, S.found + .05, .45), '1867', ''); tag(TX.spira, 700, 600, pop(t, T.spi - .3, .45), true, 42); const ok = seg(t, T.tom - .2, T.rom);
   speyer(540, 1150, .75, pop(t, T.tom, .45), { wine: 1, oil: 1, wax: 1 }); sarcophagus(540, 1300, 1, pop(t, T.tom - .5, .45), io(ok)); tag(TX.tomb, 540, 1480 - 30, pop(t, T.rom - .4, .45), false, 40); }
 function shAge(t) { bgPaper(t, .1); const k = pop(t, S.age + .05, .45); if (k > 0) { c.save(); c.globalAlpha = Math.min(1, k); c.strokeStyle = K.bronze; c.lineWidth = 12; c.lineCap = 'round'; c.beginPath(); c.moveTo(150, 1150); c.lineTo(150 + 780 * Math.min(1, seg(t, S.age + .1, T.y17)), 1150); c.stroke();
     c.fillStyle = K.wine; c.beginPath(); c.arc(150, 1150, 22, 0, 7); c.fill(); c.restore(); } tag(TX.c4, 230, 1250, pop(t, T.qua - .3, .45), true, 38);
