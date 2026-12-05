@@ -120,7 +120,7 @@ async function playSync(){ const A=window.twgAccount; if(!A||!A.signedIn||!A.sig
       save(); }
     await sb.from("user_docs").upsert({user_id:uid,doc_id:"play",data:S,updated_at:new Date().toISOString()},{onConflict:"user_id,doc_id"}); }catch(e){} }
 window.addEventListener("twg-account",()=>{ setTimeout(playSync,900); });
-window.twgGP={award,ladder,save,state:()=>S,level:()=>plv(),setLevel:n=>setPlv(n),
+window.twgGP={award,ladder,save,goPlay:()=>{ if(!setPlay()){ go("play"); window.scrollTo(0,0); } },state:()=>S,level:()=>plv(),setLevel:n=>setPlv(n),
   stamp(id){ S.pass=S.pass||{}; const fresh=!S.pass[id]; if(fresh) S.pass[id]=today(); save(); return fresh; },
   badge(k){ S.badge=S.badge||{}; if(!S.badge[k]){ S.badge[k]=today(); save(); return true; } return false; },
   mission(id,xp,secs){ S.wd=S.wd||{}; const p=S.wd[id]; S.wd[id]={d:(p&&p.d)||today(),xp:Math.max(xp,(p&&p.xp)||0),n:((p&&p.n)||0)+1,s:secs||0}; save(); }};
@@ -416,7 +416,7 @@ function homeHTML(rest){ const lad=ladder(), done=S.daily===today();
    ${pm?`<button type="button" class="gpset" data-go="settings">⚙️ ${E(t("meSet"))}</button>`:""}
   </section>`; }
 /* Play mode is its own world: only Goat Play, its games and the settings; nothing from exam prep */
-const playOK=v=>v==="play"||v==="g_gp"||v==="settings"||v==="start"||v==="wd"||v==="goal"||v==="acad"||v==="cellar";   // "cellar": the wine scanner and My wines work in Goat Play too
+const playOK=v=>v==="play"||v==="g_gp"||v==="settings"||v==="start"||v==="wd"||v==="goal"||v==="acad"||v==="ptopic"||v==="cellar";   // "cellar": the wine scanner and My wines work in Goat Play too
 { const _rg=render; render=function(){ try{ const pm=mode()==="play"; if(pm&&!playOK(view)){ view="play"; if(typeof quiz!=="undefined") quiz=null; }
     document.body.classList.toggle("gpmode",pm&&view!=="start"); document.body.classList.toggle("gpon",view==="g_gp"); }catch(e){} return _rg.apply(this,arguments); }; }
 { const _rp=renderPlay; renderPlay=function(){ let rest=""; try{ rest=_rp.apply(this,arguments); }catch(e){} return homeHTML(rest); }; }

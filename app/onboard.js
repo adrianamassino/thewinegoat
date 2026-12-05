@@ -70,6 +70,38 @@ function acadHTML(){ const cur=acadLv(), step=AC.s==="lvl"?1:2;
   return `<section class="view onb oacadv"><div class="otop"><button type="button" class="oback" data-onb="back" aria-label="${E(o("back"))}">←</button><div class="obar" role="progressbar" aria-valuemin="0" aria-valuemax="4" aria-valuenow="${step}"><i style="width:${step*25}%"></i></div></div>
    <div class="osay">${gfree("n07",84)}<div class="obub">${E(q)}</div></div><p class="onote">${E(o("lvN"))}</p><div class="olist">${list}</div></section>`; }
 
+/* ---------- after the Goat Play card: "what are you most curious about?" (owner: wine, spirits, sake, beer or all of
+   them; changeable later in Settings). One tap answers and opens that world's first mission. ---------- */
+const TPS=[["wine","🍷","tW","tWd"],["spirits","🥃","tS","tSd"],["sake","🍶","tK","tKd"],["beer","🍺","tB","tBd"],["all","✨","tA","tAd"]];
+const ALLT=["wine","spirits","sake","beer"];
+function myTopics(){ try{ const a=JSON.parse(lsGet("twg-topics")||"null"); if(Array.isArray(a)){ const b=a.filter(t=>ALLT.indexOf(t)>=0); if(b.length) return b; } }catch(e){} return ["wine"]; }
+function setTopics(a){ try{ lsSet("twg-topics",JSON.stringify(a)); }catch(e){} try{ if(window.twgGP&&window.twgGP.save) window.twgGP.save(); }catch(e){} }
+function topicHTML(){
+  return `<section class="view onb oacadv otopic">${bubHTML(12,"obubs")}<div class="otop"><button type="button" class="oback" data-onb="back" aria-label="${E(o("back"))}">←</button><div class="obar" role="progressbar" aria-valuemin="0" aria-valuemax="2" aria-valuenow="1"><i style="width:50%"></i></div></div>
+   <div class="osay">${gfree("n04",84)}<div class="obub">${E(o("tpQ"))}</div></div><p class="onote">${E(o("tpN"))}</p>
+   <div class="olist">${TPS.map(([v,ic,t,d],i)=>`<button type="button" class="orow otp" data-onbt="${v}" style="--i:${i}"><span class="obadge otpi" aria-hidden="true">${ic}</span><span class="ort"><b>${E(o(t))}</b><span class="otpd">${E(o(d))}</span></span><span class="och">${CHEV}</span></button>`).join("")}</div></section>`; }
+function pickTopic(v){ setTopics(v==="all"?ALLT.slice():[v]); track("onb","topic_"+v);
+  try{ const cur=lsGet("twg-level"); if(cur&&lsGet("twg-mode")!=="play") lsSet("twg-acad-lvl",cur); lsSet("twg-mode","play"); lsSet("wset3-onb","1"); }catch(e){}
+  if(window.twgWD) window.twgWD.start(window.twgWD.firstFor?window.twgWD.firstFor(v):1,true); else go("play"); }
+
+/* ---------- Settings: the path (Goat Play, Goat Academy or both) and the interests, changeable any time ---------- */
+const pathNow=()=>lsGet("twg-mode")==="play"?"play":(lsGet("twg-route")==="acad"?"acad":"both");
+function prefHTML(){ const cur=pathNow(), my=myTopics();
+  const P=[["play","🎮","pPlay","pPlayD"],["acad","🎓","pAcad","pAcadD"],["both","✨","pBoth","pBothD"]];
+  return `<div class="setrow oprefs"><b>${E(o("sPath"))}</b><div class="opath" role="radiogroup" aria-label="${E(o("sPath"))}">${P.map(([v,ic,t,d])=>`<button type="button" role="radio" aria-checked="${cur===v}" class="opb${cur===v?" on":""}" data-onbp="${v}"><span class="opi" aria-hidden="true">${ic}</span><b>${E(o(t))}</b><small>${E(o(d))}</small></button>`).join("")}</div><span class="muted">${E(o("sPathD"))}</span></div>
+   <div class="setrow oprefs"><b>${E(o("sInt"))}</b><div class="otps">${TPS.slice(0,4).map(([v,ic,t])=>{ const on=my.indexOf(v)>=0; return `<button type="button" class="otpc${on?" on":""}" aria-pressed="${on}" data-onbi="${v}"><span aria-hidden="true">${ic}</span>${E(o(t))}</button>`; }).join("")}</div><span class="muted">${E(o("sIntD"))}</span></div>`; }
+{ const _rset=renderSettings; renderSettings=function(){ let h=_rset.apply(this,arguments); try{ const i=h.indexOf('<div class="setrow">'); if(i>0) h=h.slice(0,i)+prefHTML()+h.slice(i); }catch(e){} return h; }; }
+function setPath(v){ const cur=pathNow(); if(v===cur) return; track("onb","path_"+v);
+  if(v==="play"){ try{ lsSet("twg-route","play"); }catch(e){} if(window.twgGP&&window.twgGP.goPlay) window.twgGP.goPlay(); else go("play"); return; }
+  try{ lsSet("twg-route",v); }catch(e){}
+  if(cur!=="play"){ render(); return; }   // Academy ↔ both: only the Games tab changes
+  const lv=lsGet("twg-acad-lvl");
+  if(!lv){ AC.s="lvl"; show("acad"); return; }   // never set up: choose the exam first
+  try{ lsSet("twg-mode","exam"); }catch(e){}
+  if(lsGet("twg-level")!==lv){ try{ lsSet("twg-level",lv); }catch(e){} location.hash="#go=home"; location.reload(); return; }
+  go("home"); window.scrollTo(0,0); }
+const acadOnly=()=>lsGet("twg-mode")!=="play"&&lsGet("twg-route")==="acad";
+
 /* ---------- the assessment ---------- */
 const DG=()=>!!(typeof LVS!=="undefined"&&LVS&&LVS.diag&&typeof quiz!=="undefined"&&quiz);
 function runDiag(lv,unit){ let pool=BANK.slice();
@@ -130,21 +162,22 @@ window.addEventListener("twg-account",()=>{ const A=window.twgAccount; if(!A||!A
       h=h.replace('<div class="obfoot">',`<div class="oprem"><p>${E(o("premK"))}</p>${buyCard()}</div><div class="obfoot">`); } }catch(e){} return h; }; }
 
 /* ---------- views and clicks ---------- */
-const VIEWS={goal:goalHTML,acad:acadHTML};
-try{ TABG.goal="home"; TABG.acad="home"; }catch(e){}
+const VIEWS={goal:goalHTML,acad:acadHTML,ptopic:topicHTML};
+try{ TABG.goal="home"; TABG.acad="home"; TABG.ptopic="home"; }catch(e){}
 { const _r=render; render=function(){ const mine=VIEWS[view]&&!(typeof quiz!=="undefined"&&quiz);
-    document.body.classList.toggle("onbon",!!mine); document.body.classList.toggle("ongoal",!!mine&&view==="goal"); document.body.classList.toggle("onbdiag",DG());
+    document.body.classList.toggle("onbon",!!mine); document.body.classList.toggle("ongoal",!!mine&&(view==="goal"||view==="ptopic")); document.body.classList.toggle("onbdiag",DG()); document.body.classList.toggle("acadonly",acadOnly());
     if(mine){ try{ TES.sync(); }catch(e){} try{ chrome(); }catch(e){} ["obon","gpon","gpmode","wdon"].forEach(c=>document.body.classList.remove(c));
       const m=document.getElementById("main"); if(m) m.innerHTML=VIEWS[view](); hold(false); return; }
     return _r.apply(this,arguments); }; }
 function show(v){ try{ quiz=null; GM=null; }catch(e){} view=v; render(); window.scrollTo(0,0); }
 function showGoal(){ AC.s="lvl"; track("onb","goal"); show("goal"); }
 function showAcad(){ AC.s="lvl"; track("onb","acad"); show("acad"); }
-function toPlay(){ markFirst("play"); track("onb","pick_play");
-  try{ const cur=lsGet("twg-level"); if(cur&&lsGet("twg-mode")!=="play") lsSet("twg-acad-lvl",cur); lsSet("twg-mode","play"); lsSet("wset3-onb","1"); }catch(e){}
-  if(window.twgWD) window.twgWD.start(1,true); else go("play"); }
-document.addEventListener("click",e=>{ const b=e.target.closest&&e.target.closest("[data-onb],[data-onblv],[data-onbs]"); if(!b) return; e.preventDefault(); e.stopPropagation();
+function toPlay(){ markFirst("play"); track("onb","pick_play"); show("ptopic"); }
+document.addEventListener("click",e=>{ const b=e.target.closest&&e.target.closest("[data-onb],[data-onblv],[data-onbs],[data-onbt],[data-onbp],[data-onbi]"); if(!b) return; e.preventDefault(); e.stopPropagation();
   const d=b.dataset, k=d.onb;
+  if(d.onbt){ pickTopic(d.onbt); return; }
+  if(d.onbp){ setPath(d.onbp); return; }
+  if(d.onbi){ const my=myTopics(), i=my.indexOf(d.onbi); if(i>=0){ if(my.length>1) my.splice(i,1); } else my.push(d.onbi); setTopics(ALLT.filter(t=>my.indexOf(t)>=0)); track("onb","int_"+d.onbi+(i>=0?"_off":"_on")); render(); return; }
   if(d.onbs){ AC.s=d.onbs; track("onb","lvl_"+(d.onbs==="d4"?"4":"s")); render(); window.scrollTo(0,0); return; }
   if(d.onblv){ wantDiag(d.onblv,d.onbu||""); return; }
   if(k==="play"){ toPlay(); return; }
@@ -281,6 +314,20 @@ html[lang^="ja"] .ogh h1,html[lang^="ko"] .ogh h1,html[lang^="zh"] .ogh h1,html[
 @media (max-height:720px){.ocin{width:180px;height:88px}.ocg{width:70px;height:86px}.ocg.l{left:12px}.ocg.r{right:12px}.ocx{top:10px}}
 @media (max-height:720px){.ogh .gfree{display:none}.ocard{padding:16px 14px 16px 15px}.oic{width:50px;height:50px}.oic svg{width:28px;height:28px}.otx b{font-size:1.2rem}.otx .od{font-size:.93rem}.ogh h1{font-size:1.85rem}}
 .otop{display:flex;align-items:center;gap:12px}
+.otopic{position:relative}.otopic>:not(.obubs){position:relative;z-index:1}
+.otp{animation:oin .45s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i) * 60ms)}
+.orow .otpi{background:linear-gradient(150deg,#fffdf8,#f2e0b9);box-shadow:inset 0 0 0 1px rgba(196,152,70,.5);font-size:1.45rem;font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif}
+.otpd{font-size:.9rem;line-height:1.3;color:var(--muted,#7b6a5c);font-weight:500}
+.oprefs .opath{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.opb{font:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:center;text-align:center;gap:3px;padding:12px 6px 11px;border-radius:16px;border:2px solid var(--line,#eadfd4);background:var(--surface,#fff);color:var(--fg,#2b1a1f);transition:border-color .2s,background .2s}
+.opb .opi{font-size:1.45rem;line-height:1}.opb b{font-size:.92rem;line-height:1.2}.opb small{font-size:.74rem;line-height:1.25;color:var(--muted,#7b6a5c)}
+.opb.on{border-color:#7a1838;background:linear-gradient(160deg,rgba(122,24,56,.08),rgba(212,162,58,.12));box-shadow:0 0 0 3px rgba(122,24,56,.12)}
+.otps{display:flex;flex-wrap:wrap;gap:8px}
+.otpc{font:inherit;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border-radius:999px;border:2px solid var(--line,#eadfd4);background:var(--surface,#fff);color:var(--fg,#2b1a1f)}
+.otpc.on{border-color:#a87b22;background:rgba(212,162,58,.16);color:#6e4a0e}
+:root[data-theme="dark"] .otpc.on{color:#f3d692}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .otpc.on{color:#f3d692}}
+body.acadonly #tab-play{display:none!important}body.acadonly .tabs{grid-template-columns:repeat(4,1fr)}
 .oback{font:inherit;font-size:1.35rem;font-weight:900;width:44px;height:44px;border-radius:50%;border:0;background:var(--sunk,#f1e7dc);color:inherit;cursor:pointer;flex:none}
 .obar{flex:1;height:14px;border-radius:999px;background:var(--sunk,#efe4d8);overflow:hidden}.obar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#c2185b,#7a1d3a);transition:width .35s}
 .osay{display:flex;align-items:flex-end;gap:10px}.osay .gfree{flex:none}
