@@ -6,7 +6,7 @@
    Footage: red wine poured into a glass (the last words); the rest is drawn; maps from Natural Earth (corkmap.js). */
 'use strict';
 kitScenes(['hook', 'cork', 'harvest', 'pro', 'tca', 'screw', 'nz', 'aging', 'other', 'pay', 'ask', 'end']);
-KIT.askGoat = 'gAsk';
+KIT.askGoat = 'gAsk'; KIT.noCaps = ['pay'];   // the last words are already the title, over the red wine
 kitLoad([['gAsk', 'img/goats/goat-with-glasses-and-pencil-on-wine-books.webp'], ['map', 'tools/social/pilot/corkmap.js']]);
 let CM = null; KIT.after = () => { const M = window.CORKMAP, P = (b) => ({ ...b, P: Object.fromEntries(Object.entries(b.p).map(([k, d]) => [k, new Path2D(d)])) }); CM = { ib: P(M.ib), oz: P(M.oz) }; };
 const T = {
