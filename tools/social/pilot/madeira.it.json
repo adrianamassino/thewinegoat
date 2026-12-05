@@ -67,7 +67,7 @@
   {
    "scene": "grapes",
    "text": "Dal più secco al più dolce: Sercial, Verdelho, Boal e Malvasia.",
-   "say": "Dal più secco al più dolce: <lang xml:lang=\"pt-PT\">Sercial</lang>, <lang xml:lang=\"pt-PT\">Verdelho</lang>, <lang xml:lang=\"pt-PT\">Boal</lang> e Malvasia."
+   "say": "Dal più secco al più dolce: <lang xml:lang=\"pt-PT\">Sercial</lang>, <lang xml:lang=\"pt-PT\">Verdelho</lang>, <lang xml:lang=\"pt-PT\">Boal</lang> e <phoneme alphabet=\"ipa\" ph=\"malvaˈziːa\">Malvasia</phoneme>."
   },
   {
    "scene": "old",
@@ -85,10 +85,6 @@
   {
    "scene": "ask",
    "text": "Lo sapevi?"
-  },
-  {
-   "scene": "ask",
-   "text": "Mandalo all’amico che ama i vini fortificati."
   },
   {
    "scene": "end",

@@ -57,7 +57,7 @@
   {
    "scene": "croatia",
    "text": "Nel 2001 la stessa uva è stata ritrovata in Croazia, vicino a Spalato, con il nome di Crljenak Kaštelanski.",
-   "say": "Nel 2001 la stessa uva è stata ritrovata in Croazia, vicino a Spalato, con il nome di <lang xml:lang=\"hr-HR\">Crljenak Kaštelanski</lang>."
+   "say": "Nel 2001 la stessa uva è stata ritrovata in Croazia, vicino a <phoneme alphabet=\"ipa\" ph=\"ˈspaːlato\">Spalato</phoneme>, con il nome di <lang xml:lang=\"hr-HR\">Crljenak Kaštelanski</lang>."
   },
   {
    "scene": "tribidrag",
@@ -96,10 +96,6 @@
   {
    "scene": "ask",
    "text": "Lo sapevi?"
-  },
-  {
-   "scene": "ask",
-   "text": "Mandalo all’amico che ama i rossi della Puglia."
   },
   {
    "scene": "end",

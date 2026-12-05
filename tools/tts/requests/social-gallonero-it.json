@@ -1,5 +1,5 @@
 {
- "note": "gallonero reel (it): voice-over",
+ "note": "Pronunciation fix (it): gallonero",
  "clips": [
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -31,7 +31,8 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Nel 1716 Cosimo III de’ Medici ne fissò i confini per legge: una delle prime zone del vino delimitate al mondo."
+   "text": "Nel 1716 <phoneme alphabet=\"ipa\" ph=\"ˈkɔːzimo\">Cosimo</phoneme> III de’ <phoneme alphabet=\"ipa\" ph=\"ˈmɛːditʃi\">Medici</phoneme> ne fissò i confini per legge: una delle prime zone del vino delimitate al mondo.",
+   "ssml": "Nel 1716 <phoneme alphabet=\"ipa\" ph=\"ˈkɔːzimo\">Cosimo</phoneme> III de’ <phoneme alphabet=\"ipa\" ph=\"ˈmɛːditʃi\">Medici</phoneme> ne fissò i confini per legge: una delle prime zone del vino delimitate al mondo."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -48,10 +49,6 @@
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
    "text": "Lo sapevi?"
-  },
-  {
-   "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Mandalo all’amico che ama la Toscana."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",

@@ -60,7 +60,8 @@
   },
   {
    "scene": "medici",
-   "text": "Nel 1716 Cosimo III de’ Medici ne fissò i confini per legge: una delle prime zone del vino delimitate al mondo."
+   "text": "Nel 1716 Cosimo III de’ Medici ne fissò i confini per legge: una delle prime zone del vino delimitate al mondo.",
+   "say": "Nel 1716 <phoneme alphabet=\"ipa\" ph=\"ˈkɔːzimo\">Cosimo</phoneme> III de’ <phoneme alphabet=\"ipa\" ph=\"ˈmɛːditʃi\">Medici</phoneme> ne fissò i confini per legge: una delle prime zone del vino delimitate al mondo."
   },
   {
    "scene": "rules",
@@ -77,10 +78,6 @@
   {
    "scene": "ask",
    "text": "Lo sapevi?"
-  },
-  {
-   "scene": "ask",
-   "text": "Mandalo all’amico che ama la Toscana."
   },
   {
    "scene": "end",

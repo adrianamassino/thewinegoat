@@ -48,7 +48,8 @@
  "lines": [
   {
    "scene": "hook",
-   "text": "Perché l’Amarone è così potente?"
+   "text": "Perché l’Amarone è così potente?",
+   "say": "Perché l’<phoneme alphabet=\"ipa\" ph=\"amaˈroːne\">Amarone</phoneme> è così potente?"
   },
   {
    "scene": "hook",
@@ -64,7 +65,8 @@
   },
   {
    "scene": "dry",
-   "text": "Dopo la vendemmia, i grappoli migliori si stendono su graticci o in cassette, in locali pieni d’aria chiamati fruttai."
+   "text": "Dopo la vendemmia, i grappoli migliori si stendono su graticci o in cassette, in locali pieni d’aria chiamati fruttai.",
+   "say": "Dopo la vendemmia, i grappoli migliori si stendono su graticci o in cassette, in locali pieni d’aria chiamati <phoneme alphabet=\"ipa\" ph=\"frutˈtaːi\">fruttai</phoneme>."
   },
   {
    "scene": "months",
@@ -76,7 +78,8 @@
   },
   {
    "scene": "name",
-   "text": "E il nome? Amarone viene da «amaro»: cioè secco, per distinguerlo dal Recioto, il fratello dolce."
+   "text": "E il nome? Amarone viene da «amaro»: cioè secco, per distinguerlo dal Recioto, il fratello dolce.",
+   "say": "E il nome? <phoneme alphabet=\"ipa\" ph=\"amaˈroːne\">Amarone</phoneme> viene da «amaro»: cioè secco, per distinguerlo dal Recioto, il fratello dolce."
   },
   {
    "scene": "legend",
@@ -97,10 +100,6 @@
   {
    "scene": "ask",
    "text": "Lo sapevi?"
-  },
-  {
-   "scene": "ask",
-   "text": "Mandalo all’amico che lo apre solo nelle grandi occasioni."
   },
   {
    "scene": "end",

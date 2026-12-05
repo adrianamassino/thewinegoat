@@ -1,5 +1,5 @@
 {
- "note": "Reel madeira (it), batch 5 of the 50",
+ "note": "Pronunciation fix (it): madeira",
  "clips": [
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -32,8 +32,8 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Dal più secco al più dolce: <lang xml:lang=\"pt-PT\">Sercial</lang>, <lang xml:lang=\"pt-PT\">Verdelho</lang>, <lang xml:lang=\"pt-PT\">Boal</lang> e Malvasia.",
-   "ssml": "Dal più secco al più dolce: <lang xml:lang=\"pt-PT\">Sercial</lang>, <lang xml:lang=\"pt-PT\">Verdelho</lang>, <lang xml:lang=\"pt-PT\">Boal</lang> e Malvasia."
+   "text": "Dal più secco al più dolce: <lang xml:lang=\"pt-PT\">Sercial</lang>, <lang xml:lang=\"pt-PT\">Verdelho</lang>, <lang xml:lang=\"pt-PT\">Boal</lang> e <phoneme alphabet=\"ipa\" ph=\"malvaˈziːa\">Malvasia</phoneme>.",
+   "ssml": "Dal più secco al più dolce: <lang xml:lang=\"pt-PT\">Sercial</lang>, <lang xml:lang=\"pt-PT\">Verdelho</lang>, <lang xml:lang=\"pt-PT\">Boal</lang> e <phoneme alphabet=\"ipa\" ph=\"malvaˈziːa\">Malvasia</phoneme>."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -51,10 +51,6 @@
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
    "text": "Lo sapevi?"
-  },
-  {
-   "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Mandalo all’amico che ama i vini fortificati."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",

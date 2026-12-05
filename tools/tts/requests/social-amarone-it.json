@@ -1,9 +1,10 @@
 {
- "note": "Amarone reel (it)",
+ "note": "Pronunciation fix (it): amarone",
  "clips": [
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Perché l’Amarone è così potente?"
+   "text": "Perché l’<phoneme alphabet=\"ipa\" ph=\"amaˈroːne\">Amarone</phoneme> è così potente?",
+   "ssml": "Perché l’<phoneme alphabet=\"ipa\" ph=\"amaˈroːne\">Amarone</phoneme> è così potente?"
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -19,7 +20,8 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Dopo la vendemmia, i grappoli migliori si stendono su graticci o in cassette, in locali pieni d’aria chiamati fruttai."
+   "text": "Dopo la vendemmia, i grappoli migliori si stendono su graticci o in cassette, in locali pieni d’aria chiamati <phoneme alphabet=\"ipa\" ph=\"frutˈtaːi\">fruttai</phoneme>.",
+   "ssml": "Dopo la vendemmia, i grappoli migliori si stendono su graticci o in cassette, in locali pieni d’aria chiamati <phoneme alphabet=\"ipa\" ph=\"frutˈtaːi\">fruttai</phoneme>."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -31,7 +33,8 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "E il nome? Amarone viene da «amaro»: cioè secco, per distinguerlo dal Recioto, il fratello dolce."
+   "text": "E il nome? <phoneme alphabet=\"ipa\" ph=\"amaˈroːne\">Amarone</phoneme> viene da «amaro»: cioè secco, per distinguerlo dal Recioto, il fratello dolce.",
+   "ssml": "E il nome? <phoneme alphabet=\"ipa\" ph=\"amaˈroːne\">Amarone</phoneme> viene da «amaro»: cioè secco, per distinguerlo dal Recioto, il fratello dolce."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -52,10 +55,6 @@
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
    "text": "Lo sapevi?"
-  },
-  {
-   "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Mandalo all’amico che lo apre solo nelle grandi occasioni."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",

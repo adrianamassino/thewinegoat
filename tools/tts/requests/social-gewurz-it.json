@@ -1,5 +1,5 @@
 {
- "note": "Gewürztraminer reel (it): litchi said as lìci",
+ "note": "Pronunciation fix (it): gewurz",
  "clips": [
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -17,8 +17,8 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "E <lang xml:lang=\"de-DE\">Traminer</lang> viene da Termeno, un paese dell’Alto Adige.",
-   "ssml": "E <lang xml:lang=\"de-DE\">Traminer</lang> viene da Termeno, un paese dell’Alto Adige."
+   "text": "E <lang xml:lang=\"de-DE\">Traminer</lang> viene da <phoneme alphabet=\"ipa\" ph=\"ˈtɛrmeno\">Termeno</phoneme>, un paese dell’Alto Adige.",
+   "ssml": "E <lang xml:lang=\"de-DE\">Traminer</lang> viene da <phoneme alphabet=\"ipa\" ph=\"ˈtɛrmeno\">Termeno</phoneme>, un paese dell’Alto Adige."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -54,10 +54,6 @@
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
    "text": "Lo sapevi?"
-  },
-  {
-   "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Mandalo all’amico che ama i vini profumati."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",

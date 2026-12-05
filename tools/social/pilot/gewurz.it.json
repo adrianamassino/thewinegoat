@@ -45,7 +45,7 @@
   {
    "scene": "name",
    "text": "E «Traminer» viene da Termeno, un paese dell’Alto Adige.",
-   "say": "E <lang xml:lang=\"de-DE\">Traminer</lang> viene da Termeno, un paese dell’Alto Adige."
+   "say": "E <lang xml:lang=\"de-DE\">Traminer</lang> viene da <phoneme alphabet=\"ipa\" ph=\"ˈtɛrmeno\">Termeno</phoneme>, un paese dell’Alto Adige."
   },
   {
    "scene": "pink",
@@ -81,10 +81,6 @@
   {
    "scene": "ask",
    "text": "Lo sapevi?"
-  },
-  {
-   "scene": "ask",
-   "text": "Mandalo all’amico che ama i vini profumati."
   },
   {
    "scene": "end",

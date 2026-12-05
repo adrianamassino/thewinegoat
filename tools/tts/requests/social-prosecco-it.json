@@ -1,5 +1,5 @@
 {
- "note": "Reel prosecco (it), batch 5 of the 50",
+ "note": "Pronunciation fix (it): prosecco",
  "clips": [
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -26,8 +26,8 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Il Prosecco Superiore nasce sulle colline tra Conegliano e Valdobbiadene, patrimonio <sub alias=\"unèsco\">UNESCO</sub> dal 2019.",
-   "ssml": "Il Prosecco Superiore nasce sulle colline tra Conegliano e Valdobbiadene, patrimonio <sub alias=\"unèsco\">UNESCO</sub> dal 2019."
+   "text": "Il Prosecco Superiore nasce sulle colline tra Conegliano e <phoneme alphabet=\"ipa\" ph=\"valdobˈbjaːdene\">Valdobbiadene</phoneme>, patrimonio <sub alias=\"unèsco\">UNESCO</sub> dal 2019.",
+   "ssml": "Il Prosecco Superiore nasce sulle colline tra Conegliano e <phoneme alphabet=\"ipa\" ph=\"valdobˈbjaːdene\">Valdobbiadene</phoneme>, patrimonio <sub alias=\"unèsco\">UNESCO</sub> dal 2019."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -52,10 +52,6 @@
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
    "text": "Lo sapevi?"
-  },
-  {
-   "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Mandalo all’amico che brinda sempre con il Prosecco."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",

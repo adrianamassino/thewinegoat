@@ -88,7 +88,8 @@
   },
   {
    "scene": "nobile",
-   "text": "A Montepulciano diventa Prugnolo Gentile, l’anima del Vino Nobile."
+   "text": "A Montepulciano diventa Prugnolo Gentile, l’anima del Vino Nobile.",
+   "say": "A Montepulciano diventa <phoneme alphabet=\"ipa\" ph=\"ˈpruɲɲolo\">Prugnolo</phoneme> Gentile, l’anima del Vino Nobile."
   },
   {
    "scene": "trap",
@@ -113,10 +114,6 @@
   {
    "scene": "ask",
    "text": "Lo sapevi?"
-  },
-  {
-   "scene": "ask",
-   "text": "Mandalo all’amico che ama i rossi toscani."
   },
   {
    "scene": "end",

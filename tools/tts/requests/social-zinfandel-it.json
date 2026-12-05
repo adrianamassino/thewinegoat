@@ -1,5 +1,5 @@
 {
- "note": "Primitivo / Zinfandel reel (it)",
+ "note": "Pronunciation fix (it): zinfandel",
  "clips": [
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -17,8 +17,8 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Nel 2001 la stessa uva è stata ritrovata in Croazia, vicino a Spalato, con il nome di <lang xml:lang=\"hr-HR\">Crljenak Kaštelanski</lang>.",
-   "ssml": "Nel 2001 la stessa uva è stata ritrovata in Croazia, vicino a Spalato, con il nome di <lang xml:lang=\"hr-HR\">Crljenak Kaštelanski</lang>."
+   "text": "Nel 2001 la stessa uva è stata ritrovata in Croazia, vicino a <phoneme alphabet=\"ipa\" ph=\"ˈspaːlato\">Spalato</phoneme>, con il nome di <lang xml:lang=\"hr-HR\">Crljenak Kaštelanski</lang>.",
+   "ssml": "Nel 2001 la stessa uva è stata ritrovata in Croazia, vicino a <phoneme alphabet=\"ipa\" ph=\"ˈspaːlato\">Spalato</phoneme>, con il nome di <lang xml:lang=\"hr-HR\">Crljenak Kaštelanski</lang>."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -57,10 +57,6 @@
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
    "text": "Lo sapevi?"
-  },
-  {
-   "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Mandalo all’amico che ama i rossi della Puglia."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",

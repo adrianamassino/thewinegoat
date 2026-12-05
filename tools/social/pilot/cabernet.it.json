@@ -78,7 +78,8 @@
   },
   {
    "scene": "world",
-   "text": "Oggi è ovunque: in California, in Cile, in Australia, e in Toscana a Bolgheri."
+   "text": "Oggi è ovunque: in California, in Cile, in Australia, e in Toscana a Bolgheri.",
+   "say": "Oggi è ovunque: in California, in Cile, in Australia, e in Toscana a <phoneme alphabet=\"ipa\" ph=\"ˈbɔlɡeri\">Bolgheri</phoneme>."
   },
   {
    "scene": "taste",
@@ -95,11 +96,6 @@
   {
    "scene": "ask",
    "text": "Lo sapevi?"
-  },
-  {
-   "scene": "ask",
-   "text": "Mandalo all’amico che ordina sempre un Cabernet.",
-   "say": "Mandalo all’amico che ordina sempre un <lang xml:lang=\"fr-FR\">Cabernet</lang>."
   },
   {
    "scene": "end",

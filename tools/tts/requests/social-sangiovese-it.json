@@ -1,5 +1,5 @@
 {
- "note": "Sangiovese reel (it)",
+ "note": "Pronunciation fix (it): sangiovese",
  "clips": [
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -35,7 +35,8 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "A Montepulciano diventa Prugnolo Gentile, l’anima del Vino Nobile."
+   "text": "A Montepulciano diventa <phoneme alphabet=\"ipa\" ph=\"ˈpruɲɲolo\">Prugnolo</phoneme> Gentile, l’anima del Vino Nobile.",
+   "ssml": "A Montepulciano diventa <phoneme alphabet=\"ipa\" ph=\"ˈpruɲɲolo\">Prugnolo</phoneme> Gentile, l’anima del Vino Nobile."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -60,10 +61,6 @@
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
    "text": "Lo sapevi?"
-  },
-  {
-   "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Mandalo all’amico che ama i rossi toscani."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",

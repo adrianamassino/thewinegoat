@@ -1,5 +1,5 @@
 {
- "note": "Cabernet Sauvignon reel (it)",
+ "note": "Pronunciation fix (it): cabernet",
  "clips": [
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -33,7 +33,8 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Oggi è ovunque: in California, in Cile, in Australia, e in Toscana a Bolgheri."
+   "text": "Oggi è ovunque: in California, in Cile, in Australia, e in Toscana a <phoneme alphabet=\"ipa\" ph=\"ˈbɔlɡeri\">Bolgheri</phoneme>.",
+   "ssml": "Oggi è ovunque: in California, in Cile, in Australia, e in Toscana a <phoneme alphabet=\"ipa\" ph=\"ˈbɔlɡeri\">Bolgheri</phoneme>."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -50,11 +51,6 @@
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
    "text": "Lo sapevi?"
-  },
-  {
-   "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Mandalo all’amico che ordina sempre un <lang xml:lang=\"fr-FR\">Cabernet</lang>.",
-   "ssml": "Mandalo all’amico che ordina sempre un <lang xml:lang=\"fr-FR\">Cabernet</lang>."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
