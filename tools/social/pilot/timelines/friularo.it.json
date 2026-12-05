@@ -1,0 +1,100 @@
+{
+ "id": "friularo",
+ "lang": "it",
+ "topic": "friularo",
+ "labels": {
+  "a1": "Bagnoli Friularo",
+  "a2": "il rosso nato dalle paludi",
+  "grape": "Friularo = Raboso Piave · almeno 90%",
+  "docg": "DOC 1995 · DOCG 2011",
+  "zone": "14 comuni · Classico: Bagnoli di Sopra",
+  "monks": "954: i monaci benedettini",
+  "late": "Vendemmia Tardiva: dopo l’11 novembre",
+  "ageing": "Friularo: 12 mesi · Riserva: 24",
+  "viajo": "«vin da viajo»: vino da viaggio",
+  "end1": "Un rosso",
+  "end2": "nato dalle paludi"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In provincia di Padova c’è un rosso dal nome curioso: il Bagnoli Friularo.",
+   "t": 0.35,
+   "d": 4.298
+  },
+  {
+   "i": 1,
+   "scene": "grape",
+   "text": "Friularo è il nome locale del Raboso Piave, che deve essere almeno il 90%.",
+   "t": 5.068,
+   "d": 5.008
+  },
+  {
+   "i": 2,
+   "scene": "docg",
+   "text": "È DOC dal 1995 e DOCG dal 2011.",
+   "t": 10.496,
+   "d": 4.318
+  },
+  {
+   "i": 3,
+   "scene": "zone",
+   "text": "Si fa in quattordici comuni, e la versione Classico solo a Bagnoli di Sopra.",
+   "t": 15.234,
+   "d": 4.508
+  },
+  {
+   "i": 4,
+   "scene": "monks",
+   "text": "Il primo documento è del 954, quando i monaci benedettini bonificavano queste paludi.",
+   "t": 20.162,
+   "d": 5.876
+  },
+  {
+   "i": 5,
+   "scene": "late",
+   "text": "La Vendemmia Tardiva si raccoglie dopo l’11 novembre, San Martino.",
+   "t": 26.458,
+   "d": 4.001
+  },
+  {
+   "i": 6,
+   "scene": "ageing",
+   "text": "Il Friularo matura almeno 12 mesi, la Riserva almeno 24.",
+   "t": 30.879,
+   "d": 4.231
+  },
+  {
+   "i": 7,
+   "scene": "viajo",
+   "text": "Lo chiamavano «vin da viajo», vino da viaggio, perché reggeva i lunghi viaggi per mare.",
+   "t": 35.53,
+   "d": 4.941
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Un rosso nato dalle paludi.",
+   "t": 40.892,
+   "d": 1.711
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 43.303,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 45.104,
+   "d": 5.154
+  }
+ ],
+ "dur": 53.46,
+ "voiceEnd": 50.26
+}

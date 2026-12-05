@@ -1,0 +1,108 @@
+{
+ "id": "durello",
+ "lang": "it",
+ "topic": "durello",
+ "labels": {
+  "a1": "Lessini Durello",
+  "a2": "lo spumante dalla buccia dura",
+  "name": "Durella: da «dura»",
+  "acid": "buccia spessa · acidità altissima",
+  "where": "Monti Lessini · 250–800 metri",
+  "soil": "basalto vulcanico",
+  "doc": "DOC dal 1987",
+  "grape": "Durella: almeno l’85%",
+  "methods": "metodo Martinotti · metodo classico",
+  "lees": "classico: 24 mesi · Riserva: 36",
+  "end1": "Uno spumante",
+  "end2": "dalla buccia dura"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Tra Verona e Vicenza c’è uno spumante fatto con un’uva dalla buccia dura: il Lessini Durello.",
+   "t": 0.35,
+   "d": 5.088
+  },
+  {
+   "i": 1,
+   "scene": "name",
+   "text": "L’uva si chiama Durella, e il nome viene proprio da «dura».",
+   "t": 5.858,
+   "d": 3.429
+  },
+  {
+   "i": 2,
+   "scene": "acid",
+   "text": "Ha la buccia spessa e un’acidità altissima.",
+   "t": 9.707,
+   "d": 2.484
+  },
+  {
+   "i": 3,
+   "scene": "where",
+   "text": "Cresce sui Lessini, i monti a nord di Verona e Vicenza, tra 250 e 800 metri.",
+   "t": 12.611,
+   "d": 5.922
+  },
+  {
+   "i": 4,
+   "scene": "soil",
+   "text": "E i suoli sono soprattutto di basalto vulcanico.",
+   "t": 18.953,
+   "d": 2.804
+  },
+  {
+   "i": 5,
+   "scene": "doc",
+   "text": "La DOC è nata nel 1987.",
+   "t": 22.177,
+   "d": 2.735
+  },
+  {
+   "i": 6,
+   "scene": "grape",
+   "text": "Deve avere almeno l’85% di Durella.",
+   "t": 25.332,
+   "d": 3.127
+  },
+  {
+   "i": 7,
+   "scene": "methods",
+   "text": "Si fa con il metodo Martinotti, in autoclave, oppure con il metodo classico.",
+   "t": 28.879,
+   "d": 4.83
+  },
+  {
+   "i": 8,
+   "scene": "lees",
+   "text": "Il metodo classico resta almeno 24 mesi sui lieviti, la Riserva almeno 36.",
+   "t": 34.129,
+   "d": 5.05
+  },
+  {
+   "i": 9,
+   "scene": "pay",
+   "text": "Uno spumante dalla buccia dura.",
+   "t": 39.599,
+   "d": 1.805
+  },
+  {
+   "i": 10,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 42.104,
+   "d": 0.902
+  },
+  {
+   "i": 11,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 43.906,
+   "d": 5.154
+  }
+ ],
+ "dur": 52.26,
+ "voiceEnd": 49.06
+}

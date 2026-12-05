@@ -1,0 +1,116 @@
+{
+ "id": "classificazione",
+ "lang": "it",
+ "topic": "classificazione",
+ "labels": {
+  "a1": "DOCG, DOC, IGT",
+  "a2": "la piramide dei vini italiani",
+  "base": "Vino",
+  "igt": "IGT = IGP",
+  "doc": "DOC",
+  "docg": "DOCG",
+  "dop": "DOC + DOCG = DOP",
+  "seven": "DOC da almeno 7 anni",
+  "seal": "contrassegno numerato",
+  "first": "1980: le prime DOCG",
+  "count": "circa 80 DOCG · oltre 330 DOC",
+  "end1": "Quattro gradini,",
+  "end2": "dal vino alla DOCG"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "DOCG, DOC, IGT: che cosa vogliono dire queste sigle sull’etichetta? Sono i gradini di una piramide.",
+   "t": 0.35,
+   "d": 7.188
+  },
+  {
+   "i": 1,
+   "scene": "base",
+   "text": "Alla base c’è il vino senza denominazione.",
+   "t": 7.958,
+   "d": 2.59
+  },
+  {
+   "i": 2,
+   "scene": "igt",
+   "text": "Poi l’IGT, Indicazione Geografica Tipica: in Europa è un’IGP.",
+   "t": 10.968,
+   "d": 5.438
+  },
+  {
+   "i": 3,
+   "scene": "doc",
+   "text": "Sopra c’è la DOC, Denominazione di Origine Controllata.",
+   "t": 16.826,
+   "d": 3.55
+  },
+  {
+   "i": 4,
+   "scene": "docg",
+   "text": "E in cima la DOCG, dove la G sta per Garantita.",
+   "t": 20.796,
+   "d": 3.529
+  },
+  {
+   "i": 5,
+   "scene": "dop",
+   "text": "Per l’Unione Europea, DOC e DOCG sono entrambe DOP.",
+   "t": 24.745,
+   "d": 3.97
+  },
+  {
+   "i": 6,
+   "scene": "seven",
+   "text": "Per diventare DOCG, un vino deve essere DOC da almeno sette anni.",
+   "t": 29.135,
+   "d": 4.378
+  },
+  {
+   "i": 7,
+   "scene": "seal",
+   "text": "E ogni bottiglia di DOCG porta un contrassegno con un numero.",
+   "t": 33.932,
+   "d": 3.594
+  },
+  {
+   "i": 8,
+   "scene": "first",
+   "text": "Le prime DOCG arrivarono nel 1980: tra queste Barolo, Brunello di Montalcino e Vino Nobile di Montepulciano.",
+   "t": 37.946,
+   "d": 7.88
+  },
+  {
+   "i": 9,
+   "scene": "count",
+   "text": "Oggi le DOCG sono circa ottanta, e le DOC più di trecentotrenta.",
+   "t": 46.247,
+   "d": 4.727
+  },
+  {
+   "i": 10,
+   "scene": "pay",
+   "text": "Quattro gradini, dal vino alla DOCG.",
+   "t": 51.394,
+   "d": 2.898
+  },
+  {
+   "i": 11,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 54.992,
+   "d": 0.902
+  },
+  {
+   "i": 12,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 56.794,
+   "d": 5.154
+  }
+ ],
+ "dur": 65.15,
+ "voiceEnd": 61.95
+}
