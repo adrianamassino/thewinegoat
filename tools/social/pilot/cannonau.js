@@ -44,7 +44,7 @@ function shDoc(t) { sea(false); if (!NM) return; const M = NM.sa, s = .86, cx = 
   drawMap(M, s, cx, cy, [['FRA', K.land2, '#b49a6c', 1.5], ['ITA', K.land2, '#b49a6c', 1.5], ['ITA:Sardegna', `rgba(201,166,70,${.25 + .45 * ki})`, K.wine, 3]]);
   [['oliena', 'Oliena'], ['jerzu', 'Jerzu'], ['muravera', 'Capo Ferrato']].forEach(([p, n], i) => { const [x, y] = mapAt(M, p, s, cx, cy), k = pop(t, T.iso + .1 + i * .15, .4); if (k > 0) { disc(x, y, 12, { fill: K.wine }); tag(n, x - 170, y, k, false, 34); } });
   stamp(TX.doc, 300, 520, pop(t, T.y72 - .3, .4), -.14, K.wine); tag(TX.isola, 540, 1450, pop(t, T.iso - .3, .45), true, 44); vignette(); }
-function shShare(t) { bgPaper(t, .12); const u = io(seg(t, T.qua - .6, T.qua + .3)), k = pop(t, T.vig - .4, .45);
+function shShare(t) { bgPaper(t, .12); const u = io(seg(t, T.vig, T.qua + .2)), k = pop(t, S.share + .05, .45);
   if (k > 0) { c.save(); c.translate(540, 1000); c.scale(Math.min(k, 1.05), Math.min(k, 1.05)); c.shadowColor = 'rgba(40,25,5,.3)'; c.shadowBlur = 22; c.fillStyle = K.land2; c.beginPath(); c.arc(0, 0, 260, 0, 7); c.fill(); c.shadowColor = 'transparent';
     c.fillStyle = K.wine; c.beginPath(); c.moveTo(0, 0); c.arc(0, 0, 260, -Math.PI / 2, -Math.PI / 2 + 6.283 * .27 * u); c.closePath(); c.fill(); c.strokeStyle = K.foam; c.lineWidth = 8; c.beginPath(); c.arc(0, 0, 260, 0, 7); c.stroke(); c.restore(); }
   tag(TX.quarter, 540, 1380, pop(t, T.qua - .3, .45), true, 44); tag(TX.a1, 540, 560, k, false, 44); }

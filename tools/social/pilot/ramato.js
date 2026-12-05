@@ -40,7 +40,8 @@ function shSkins(t) { bgPaper(t, .1); const kg = pop(t, S.skins + .05, .45) * (1
   wbunch(540, 1050, 1.3, pop(t, T.buc - .2, .45), SKIN, t, 5); tag(TX.skins, 540, 520, pop(t, T.gro - .4, .45), true, 50); }
 function shContact(t) { bgPaper(t, .12); vat(540, 1100, 1.25, pop(t, S.contact + .05, .45), t, io(seg(t, T.bu2 - .3, T.co2 + .3))); tag(TX.contact, 540, 520, pop(t, T.mos - .2, .45), true, 50); }
 function shTime(t) { bgPaper(t, .1); const G = [[PEACH, T.pes, TX.hours], [COPPER, T.lun, TX.days], [ORANGE, T.ara, TX.orange]];
-  G.forEach(([cl, a, lab], i) => { const x = 220 + i * 320, k = pop(t, a - .45, .45); glass(x, 1080, .78 * Math.min(1.05, k), cl[0], cl[1], .5, t + i); if (lab) tag(lab, x, 1360, k, false, 36); });
+  G.forEach(([cl, a, lab], i) => { const x = 220 + i * 320, k0 = pop(t, S.time + .05 + i * .1, .45), u = io(seg(t, a - .45, a)), k = pop(t, a - .45, .45), z = .78 * Math.min(1.05, k0);   // empty glasses first, each fills at its word
+    if (k0 > 0) { if (u > 0) glass(x, 1080, z, cl[0], cl[1], .5 * u, t + i); else glass(x, 1080, z, 'rgba(0,0,0,0)', 'rgba(0,0,0,0)', 0, t + i); } if (lab) tag(lab, x, 1360, k, false, 36); });
   const k = seg(t, T.bre - .2, T.ara); if (k > 0) arrowLine(150, 1460, lerp(150, 930, k), 1460, 1, K.gold, 10); }
 function shArrive(t) { sea(false); if (!RM) return; const M = RM.fv, s = 1.0, cx = 500, cy = 420, kf = seg(t, T.fri - .4, T.fri);
   drawMap(M, s, cx, cy, [['SVN', K.land2, '#b49a6c', 2], ['AUT', K.land2, '#b49a6c', 2], ['HRV', K.land2, '#b49a6c', 2], ['ITA', K.land, '#8a6a3a', 2.5], ['ITA:Veneto', K.land2, 'rgba(138,106,58,.5)', 1.5],

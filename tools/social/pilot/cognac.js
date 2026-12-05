@@ -44,7 +44,7 @@ function ring(x, y, r, v, k, label) { if (k <= 0) return; c.save(); c.translate(
 /* ---------- shots ---------- */
 function shHook(t) { bgPaper(t, .14); title2(TX.a1, TX.a2, 360, pop(t, .15, .5), false, 104); snifter(540, 1150, 1.5, pop(t, .35, .5), t);
   flagFR(250, 1500, 160, pop(t, T.fra - .3, .45)); flagIT(830, 1500, 160, pop(t, T.ita - .4, .45)); }
-function shUgni(t) { bgPaper(t, .12); wbunch(330, 1020, 1.15, pop(t, T.bia - .4, .45), UGNI, t, 4); tag(TX.ugni, 330, 1330, pop(t, T.ugn - .3, .45), true, 48);
+function shUgni(t) { bgPaper(t, .12); wbunch(330, 1020, 1.15, pop(t, S.ugni + .05, .45), UGNI, t, 4); tag(TX.ugni, 330, 1330, pop(t, T.ugn - .3, .45), true, 48);
   const u = io(seg(t, T.p98 - .6, T.p98 + .3)); ring(780, 1000, 170, .98 * u, pop(t, T.p98 - .7, .45), Math.round(98 * u) + '%'); tag(TX.p98, 780, 1260, pop(t, T.p98 - .2, .45), false, 34); }
 function shTreb(t) { sea(false); if (!CM) return; const M = CM.fi, s = 1.0, cx = 500, cy = 420, kt = seg(t, T.tos - .4, T.tos);
   drawMap(M, s, cx, cy, [['FRA', K.land2, '#b49a6c', 2], ['ESP', K.land2, '#b49a6c', 1.5], ['CHE', K.land2, '#b49a6c', 1.5], ['DEU', K.land2, '#b49a6c', 1.5], ['BEL', K.land2, '#b49a6c', 1.5], ['GBR', K.land2, '#b49a6c', 1.5],

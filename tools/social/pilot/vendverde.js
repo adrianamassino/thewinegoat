@@ -55,7 +55,7 @@ function shWhy(t) { bgPaper(t, .14); vineArms(540, 800, 860, 1); const g = seg(t
   [150, 480, 640, 950].forEach((x, i) => { bunchC(x, 905, .5 + .08 * g, 1, t, .78 + .2 * g, i % 3 + 2); if (g > 0) sparkle(x, 905, (g * 1.4 + i * .2) % 1, 8, 70); });
   tag(TX.conc, 540, 1300, pop(t, T.con - .3, .45), true, 48); }
 function shLeaves(t) { bgPaper(t, .1); scale2(540, 960, pop(t, S.leaves + .05, .45), -.18 * io(seg(t, T.tro - .3, T.fog + .3)), t); tag(TX.leaves, 540, 470, pop(t, T.tro - .2, .45), true, 44); }
-function shUse(t) { bgPaper(t, .1); glass(330, 1150, 1.05 * Math.min(1.05, pop(t, T.ros - .4, .45)), DEEP[0], DEEP[1], .6, t); const kh = pop(t, T.ann - .4, .45); if (kh > 0) { c.save(); c.globalAlpha = Math.min(1, kh); hourglass(790, 960, 1.2 * Math.min(kh, 1.05), seg(t, T.ann - .2, S.cost)); c.restore(); }
+function shUse(t) { bgPaper(t, .1); glass(330, 1150, 1.05 * Math.min(1.05, pop(t, S.use + .05, .45)), DEEP[0], DEEP[1], .6, t); const kh = pop(t, T.ann - .4, .45); if (kh > 0) { c.save(); c.globalAlpha = Math.min(1, kh); hourglass(790, 960, 1.2 * Math.min(kh, 1.05), seg(t, T.ann - .2, S.cost)); c.restore(); }
   tag(TX.use, 540, 470, pop(t, T.ros - .2, .45), true, 42); }
 function shCost(t) { bgPaper(t, .12); const k = pop(t, T.lav - .4, .45); if (k > 0) { c.save(); c.translate(380, 1120); c.scale(Math.min(k, 1.05), Math.min(k, 1.05)); c.fillStyle = '#b07a42'; c.beginPath(); c.moveTo(-200, -60); c.lineTo(200, -60); c.lineTo(160, 120); c.lineTo(-160, 120); c.closePath(); c.fill();
     c.strokeStyle = '#7a5232'; c.lineWidth = 6; for (let i = 0; i < 5; i++) { c.beginPath(); c.moveTo(-190 + i * 8, -30 + i * 34); c.lineTo(190 - i * 8, -30 + i * 34); c.stroke(); } c.restore();
