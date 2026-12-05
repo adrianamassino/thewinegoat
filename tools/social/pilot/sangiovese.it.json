@@ -1,0 +1,122 @@
+{
+ "topic": "sangiovese",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "sangiovese",
+ "labels": {
+  "q1": "Quattro grandi rossi,",
+  "q2": "un segreto",
+  "chianti": "Chianti Classico",
+  "brunello": "Brunello",
+  "nobile": "Vino Nobile",
+  "morellino": "Morellino",
+  "sangiovese": "Sangiovese",
+  "most": "l’uva più coltivata d’Italia",
+  "ha": "67.634 ettari",
+  "glera": "Glera",
+  "pgrigio": "Pinot Grigio",
+  "source": "dati ISMEA 2021",
+  "latin": "SANGVIS IOVIS",
+  "blood": "il sangue di Giove",
+  "legend": "tradizione",
+  "dna": "DNA",
+  "p1": "Ciliegiolo",
+  "p2": "Calabrese di Montenuovo",
+  "south": "antica uva del Sud",
+  "toscana": "Toscana",
+  "firenze": "Firenze",
+  "siena": "Siena",
+  "min80": "almeno 80%",
+  "only": "100% Sangiovese",
+  "prugnolo": "Prugnolo Gentile",
+  "min70": "almeno 70%",
+  "grapeM": "uva Montepulciano",
+  "abruzzo": "Abruzzo",
+  "townM": "Montepulciano (Toscana)",
+  "maremma": "Maremma",
+  "min85": "almeno 85%",
+  "cherry": "ciliegia",
+  "plum": "prugna",
+  "herbs": "erbe aromatiche",
+  "acid": "acidità",
+  "tannin": "tannini",
+  "years": "con gli anni",
+  "leather": "cuoio",
+  "earth": "terra",
+  "tobacco": "tabacco",
+  "end1": "Un’uva sola,",
+  "end2": "tanti nomi",
+  "comment": "Mandalo a quell’amico"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Brunello, Chianti, Vino Nobile e Morellino: che cos’hanno in comune?"
+  },
+  {
+   "scene": "hook",
+   "text": "La stessa uva: il Sangiovese."
+  },
+  {
+   "scene": "most",
+   "text": "È l’uva più coltivata d’Italia: oltre sessantacinquemila ettari."
+  },
+  {
+   "scene": "name",
+   "text": "Il nome, secondo la tradizione, viene dal latino sanguis Jovis: il sangue di Giove."
+  },
+  {
+   "scene": "dna",
+   "text": "Ma il DNA racconta un’altra storia: è figlio del Ciliegiolo e di un’antica uva del Sud, il Calabrese di Montenuovo."
+  },
+  {
+   "scene": "tuscany",
+   "text": "E in Toscana cambia nome da un paese all’altro."
+  },
+  {
+   "scene": "chianti",
+   "text": "Nel Chianti Classico è almeno l’ottanta per cento del vino."
+  },
+  {
+   "scene": "brunello",
+   "text": "A Montalcino lo chiamano Brunello, e lì il vino è solo Sangiovese."
+  },
+  {
+   "scene": "nobile",
+   "text": "A Montepulciano diventa Prugnolo Gentile, l’anima del Vino Nobile."
+  },
+  {
+   "scene": "trap",
+   "text": "Attenzione: l’uva Montepulciano è un’altra, e cresce soprattutto in Abruzzo."
+  },
+  {
+   "scene": "morellino",
+   "text": "E in Maremma, a Scansano, si chiama Morellino."
+  },
+  {
+   "scene": "taste",
+   "text": "Nel bicchiere: ciliegia, prugna ed erbe aromatiche, con acidità alta e tannini decisi."
+  },
+  {
+   "scene": "age",
+   "text": "Con gli anni arrivano note di cuoio, terra e tabacco."
+  },
+  {
+   "scene": "pay",
+   "text": "Un’uva sola, tanti nomi: in ogni paese, un Sangiovese diverso."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "ask",
+   "text": "Mandalo all’amico che ama i rossi toscani."
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
