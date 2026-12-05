@@ -42,7 +42,7 @@ function shWord(t) { bgPaper(t, .1); const k = pop(t, S.word + .05, .45); if (k 
 function shGerman(t) { bgPaper(t, .1); bubbleS(540, 620, 600, pop(t, T.bring - .3, .45), TX.german, '#e8e0d0', K.ink, 60); tag(TX.meaning, 540, 800, pop(t, T.por - .3, .45), true, 48);
   const mv = io(seg(t, T.sal - 1.2, T.sal)); tiltGlass(lerp(320, 520, mv), 1250, .95, .28 * mv, RED, t); tiltGlass(760, 1250, .95, -.2 * mv, SP, t); }
 function shSoldiers(t) { bgPaper(t, .1); plumedHat(480, 980, 1.3, pop(t, S.soldiers + .1, .45), t); tag(TX.lanz, 540, 1250, pop(t, T.lan - .4, .45), true, 48); bubbleS(780, 600, 400, pop(t, T.rin, .45), TX.german, '#e8e0d0', K.ink, 48, -1); }
-function shCincin(t) { bgPaper(t, .1); bubbleS(540, 700, 560, pop(t, T.qin - .4, .45), TX.qing, '#f6e0d8', '#b3262e', 72); tag(TX.polite, 540, 900, pop(t, T.pre - .5, .45), true, 50); clink(540, 1320, io(seg(t, S.cincin, T.cne)), t); }
+function shCincin(t) { bgPaper(t, .1); bubbleS(540, 700, 560, pop(t, T.qin - .4, .45), TX.qing, '#f6e0d8', '#b3262e', 72); tag(TX.polite, 540, 900, pop(t, T.pre - .5, .45), true, 50); clink(540, 1230, io(seg(t, S.cincin, T.cne)), t, 0, .85); }
 function shSailors(t) { const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#cfe4ee'); g.addColorStop(1, '#f4ecd2'); c.fillStyle = g; c.fillRect(0, 0, W, H); waves(1220, t); ship(lerp(820, 460, seg(t, S.sailors, CE.sailors)), 1200, 1.1, pop(t, S.sailors + .05, .45), t);
   tag(TX.sailors, 540, 560, pop(t, T.mar - .3, .45), true, 46); bubbleS(840, 780, 360, pop(t, T.cna - .5, .45), TX.qing, '#f6e0d8', '#b3262e', 48); plateBand(); }
 function plateBand() { c.save(); c.globalAlpha = .88; c.fillStyle = '#faf4e4'; rr(70, 1525, 940, 150, 75); c.fill(); c.restore(); }   // keeps captions readable over the sea

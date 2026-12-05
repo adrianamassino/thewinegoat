@@ -1,0 +1,105 @@
+{
+ "id": "gruner",
+ "lang": "it",
+ "topic": "gruner",
+ "labels": {
+  "a1": "Grüner Veltliner:",
+  "a2": "il bianco col pepe",
+  "third": "1 vigneto su 3",
+  "pepper": "pepe bianco",
+  "rot": "rotundone",
+  "syrah": "come nel Syrah",
+  "pfefferl": "Pfefferl",
+  "citrus": "lime · pompelmo",
+  "herbs": "erbe",
+  "acid": "acidità alta",
+  "dry": "secco",
+  "regions": "Weinviertel · Kamptal · Wachau",
+  "danube": "Danubio",
+  "schnitzel": "cotoletta alla viennese",
+  "end1": "Un bianco austriaco",
+  "end2": "con un pizzico di pepe"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In Austria un vigneto su tre è di una sola uva: il Grüner Veltliner.",
+   "t": 0.35,
+   "d": 4.256
+  },
+  {
+   "i": 1,
+   "scene": "pepper",
+   "text": "Il suo segno particolare? Un pizzico di pepe bianco.",
+   "t": 5.026,
+   "d": 3.653
+  },
+  {
+   "i": 2,
+   "scene": "rot",
+   "text": "Viene da una molecola, il rotundone: la stessa che dà il pepe al Syrah.",
+   "t": 9.099,
+   "d": 4.515
+  },
+  {
+   "i": 3,
+   "scene": "pfefferl",
+   "text": "In Austria questo tocco piccante lo chiamano Pfefferl.",
+   "t": 14.034,
+   "d": 2.878
+  },
+  {
+   "i": 4,
+   "scene": "aroma",
+   "text": "Poi agrumi, come lime e pompelmo, e note verdi di erbe.",
+   "t": 17.332,
+   "d": 4.036
+  },
+  {
+   "i": 5,
+   "scene": "acid",
+   "text": "Ha un’acidità alta, e di solito è secco.",
+   "t": 21.787,
+   "d": 2.831
+  },
+  {
+   "i": 6,
+   "scene": "regions",
+   "text": "Le zone più famose sono il Weinviertel, il Kamptal e la Wachau, sul Danubio.",
+   "t": 25.038,
+   "d": 4.817
+  },
+  {
+   "i": 7,
+   "scene": "food",
+   "text": "E con una cotoletta alla viennese è un classico.",
+   "t": 30.275,
+   "d": 2.583
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Un bianco austriaco, con un pizzico di pepe.",
+   "t": 33.279,
+   "d": 2.857
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 36.835,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 38.637,
+   "d": 5.154
+  }
+ ],
+ "dur": 46.99,
+ "voiceEnd": 43.79
+}

@@ -1,0 +1,94 @@
+{
+ "id": "sommelier",
+ "lang": "it",
+ "topic": "sommelier",
+ "labels": {
+  "a1": "Sommelier:",
+  "a2": "prima del vino",
+  "middle": "Medioevo",
+  "soma": "somme = soma, il carico",
+  "court": "la corte",
+  "pantry": "provviste",
+  "wine": "solo il vino",
+  "tasks": "scegliere · conservare · servire · abbinare",
+  "tastevin": "tastevin",
+  "end1": "Da custode delle provviste",
+  "end2": "a custode del vino",
+  "mule": "a dorso di mulo"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Il sommelier, all’inizio, non si occupava di vino.",
+   "t": 0.35,
+   "d": 3.414
+  },
+  {
+   "i": 1,
+   "scene": "mules",
+   "text": "Nel Medioevo, in Francia, era l’addetto alle provviste che viaggiavano a dorso di mulo.",
+   "t": 4.184,
+   "d": 5.001
+  },
+  {
+   "i": 2,
+   "scene": "word",
+   "text": "Il nome viene da somme, la soma: il carico degli animali da trasporto.",
+   "t": 9.605,
+   "d": 4.469
+  },
+  {
+   "i": 3,
+   "scene": "court",
+   "text": "Poi, nelle corti, diventò il responsabile delle provviste del signore.",
+   "t": 14.493,
+   "d": 4.315
+  },
+  {
+   "i": 4,
+   "scene": "wine",
+   "text": "Con il tempo, il suo compito si restrinse al vino.",
+   "t": 19.228,
+   "d": 3.213
+  },
+  {
+   "i": 5,
+   "scene": "today",
+   "text": "Oggi il sommelier sceglie i vini, li conserva, li serve alla giusta temperatura e consiglia gli abbinamenti.",
+   "t": 22.862,
+   "d": 6.326
+  },
+  {
+   "i": 6,
+   "scene": "tastevin",
+   "text": "Alcuni portano ancora al collo il tastevin, la piccola tazza d’argento per assaggiare.",
+   "t": 29.608,
+   "d": 4.717
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Da custode delle provviste a custode del vino.",
+   "t": 34.745,
+   "d": 2.525
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 37.97,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 39.772,
+   "d": 5.154
+  }
+ ],
+ "dur": 48.13,
+ "voiceEnd": 44.93
+}

@@ -1,0 +1,102 @@
+{
+ "id": "brindisi",
+ "lang": "it",
+ "topic": "brindisi",
+ "labels": {
+  "a1": "Cin cin:",
+  "a2": "da dove viene?",
+  "brindis": "brindis",
+  "german": "bring dir’s",
+  "meaning": "«te lo porgo»",
+  "qing": "qǐng qǐng",
+  "polite": "«prego, prego»",
+  "sailors": "marinai e mercanti",
+  "sound": "il suono dei calici",
+  "etiquette": "galateo: si alzano, non si toccano",
+  "end1": "Tedesco, spagnolo e cinese,",
+  "end2": "in un solo brindisi",
+  "lanz": "lanzichenecchi"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Perché per brindare diciamo cin cin?",
+   "t": 0.35,
+   "d": 2.114
+  },
+  {
+   "i": 1,
+   "scene": "word",
+   "text": "Partiamo dalla parola brindisi: viene dallo spagnolo brindis.",
+   "t": 2.884,
+   "d": 3.656
+  },
+  {
+   "i": 2,
+   "scene": "german",
+   "text": "E prima ancora dal tedesco bring dir’s: «te lo porgo», cioè bevo alla tua salute.",
+   "t": 6.96,
+   "d": 4.929
+  },
+  {
+   "i": 3,
+   "scene": "soldiers",
+   "text": "Nel Rinascimento lo avrebbero diffuso i lanzichenecchi, i soldati tedeschi.",
+   "t": 12.308,
+   "d": 4.455
+  },
+  {
+   "i": 4,
+   "scene": "cincin",
+   "text": "E cin cin? Probabilmente viene dal cinese qǐng qǐng, una formula di cortesia, come dire «prego, prego».",
+   "t": 17.184,
+   "d": 6.649
+  },
+  {
+   "i": 5,
+   "scene": "sailors",
+   "text": "In Europa l’avrebbero portata marinai e mercanti che commerciavano con la Cina.",
+   "t": 24.253,
+   "d": 4.204
+  },
+  {
+   "i": 6,
+   "scene": "sound",
+   "text": "E ci piace anche perché ricorda il suono dei bicchieri.",
+   "t": 28.877,
+   "d": 2.899
+  },
+  {
+   "i": 7,
+   "scene": "etiquette",
+   "text": "Per il galateo più formale, però, i calici non si toccano: si alzano, guardandosi negli occhi.",
+   "t": 32.196,
+   "d": 5.975
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Tedesco, spagnolo e cinese, in un solo brindisi.",
+   "t": 38.591,
+   "d": 3.536
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 42.827,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 44.629,
+   "d": 5.154
+  }
+ ],
+ "dur": 52.98,
+ "voiceEnd": 49.78
+}

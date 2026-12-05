@@ -1,0 +1,100 @@
+{
+ "id": "estest",
+ "lang": "it",
+ "topic": "estest",
+ "labels": {
+  "a1": "Est! Est!! Est!!!",
+  "a2": "la leggenda",
+  "y1111": "1111",
+  "bishop": "un vescovo tedesco",
+  "servant": "il servo Martino",
+  "est": "Est = c’è",
+  "mtf": "Montefiascone",
+  "tomb": "San Flaviano",
+  "doc": "DOC · Lazio · lago di Bolsena",
+  "end1": "Tre punti esclamativi:",
+  "end2": "la recensione più famosa"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Un vino con tre punti esclamativi nel nome: Est! Est!! Est!!!",
+   "t": 0.35,
+   "d": 4.579
+  },
+  {
+   "i": 1,
+   "scene": "legend",
+   "text": "La leggenda racconta che nel 1111 un vescovo tedesco, Johannes Defuk, viaggiava verso Roma.",
+   "t": 5.349,
+   "d": 6.11
+  },
+  {
+   "i": 2,
+   "scene": "servant",
+   "text": "Mandava avanti il suo servo, Martino, a cercare le locande con il vino buono.",
+   "t": 11.879,
+   "d": 4.728
+  },
+  {
+   "i": 3,
+   "scene": "est",
+   "text": "Sulla porta delle migliori, Martino scriveva Est: in latino, «c’è».",
+   "t": 17.027,
+   "d": 4.771
+  },
+  {
+   "i": 4,
+   "scene": "mtf",
+   "text": "A Montefiascone il vino era così buono che scrisse: Est! Est!! Est!!!",
+   "t": 22.218,
+   "d": 5.302
+  },
+  {
+   "i": 5,
+   "scene": "stayed",
+   "text": "Il vescovo si fermò lì, e lì rimase fino alla fine dei suoi giorni.",
+   "t": 27.94,
+   "d": 4.013
+  },
+  {
+   "i": 6,
+   "scene": "tomb",
+   "text": "Nella basilica di San Flaviano c’è ancora la sua tomba.",
+   "t": 32.372,
+   "d": 3.004
+  },
+  {
+   "i": 7,
+   "scene": "doc",
+   "text": "Oggi Est! Est!! Est!!! di Montefiascone è una DOC del Lazio, vicino al lago di Bolsena.",
+   "t": 35.796,
+   "d": 6.551
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Tre punti esclamativi: forse la recensione più famosa del vino italiano.",
+   "t": 42.767,
+   "d": 4.417
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 47.884,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 49.686,
+   "d": 5.154
+  }
+ ],
+ "dur": 58.04,
+ "voiceEnd": 54.84
+}

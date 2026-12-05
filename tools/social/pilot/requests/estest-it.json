@@ -1,0 +1,7 @@
+{
+ "rev": 1,
+ "edit": "tools/social/pilot/footage/estest-it.json",
+ "timeline": "tools/social/pilot/timelines/estest.it.json",
+ "out": "estest-it",
+ "render": true
+}

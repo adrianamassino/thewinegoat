@@ -46,7 +46,7 @@ function shPfefferl(t) { bgPaper(t, .12); const k = pop(t, T.pfe - .5, .45); if 
   grinder(540, 1220, .9, pop(t, S.pfefferl + .05, .45), t); peppercorns(540, 1380, 8, pop(t, T.pic - .2, .45), t); }
 function shAroma(t) { bgPaper(t, .1); glass(300, 1250, 1.05, GV[0], GV[1], .6, t); citrus(780, 640, 105, pop(t, T.lim - .4, .45), '#7ab040', '#c8e070'); citrus(780, 940, 105, pop(t, T.pom - .4, .45), '#f0a070', '#f8c8a8');
   aromaDisc('herbs', 780, 1240, pop(t, T.erb - .4, .45), null, { r: 105 }); tag(TX.citrus, 300, 560, pop(t, T.pom - .2, .45), true, 40); tag(TX.herbs, 780, 1390, pop(t, T.erb - .2, .45), false, 36); }
-function shAcid(t) { bgPaper(t, .1); glass(540, 980, .95, GV[0], GV[1], .6, t); meterH(540, 1330, 620, .9, pop(t, T.aci - .3, .45), '#5aa84a', TX.acid); tag(TX.dry, 540, 520, pop(t, T.sec - .4, .45), true, 50); }
+function shAcid(t) { bgPaper(t, .1); glass(540, 980, .95, GV[0], GV[1], .6, t); meterH(540, 1400, 620, .9, pop(t, T.aci - .3, .45), '#5aa84a', TX.acid); tag(TX.dry, 540, 520, pop(t, T.sec - .4, .45), true, 50); }
 function shRegions(t) { bgPaper(t, .1); danube(pop(t, S.regions + .05, .5), t); const N = TX.regions.split(' · ');
   [[760, 860, T.wei, N[0], 760, 770], [470, 820, T.kam, N[1], 470, 730], [250, 1080, T.wac, N[2], 250, 990]].forEach(([x, y, a, n, lx, ly]) => { pin(x, y, pop(t, a - .3, .45)); tag(n, lx, ly, pop(t, a - .2, .45), false, 36); });
   tag(TX.danube, 700, 1200, pop(t, T.dan - .3, .45), true, 40); }

@@ -1,0 +1,92 @@
+{
+ "id": "veritas",
+ "lang": "it",
+ "topic": "veritas",
+ "labels": {
+  "a1": "In vino",
+  "a2": "veritas",
+  "greek": "Alceo · Grecia",
+  "latin": "Plinio il Vecchio · I secolo",
+  "persians": "Persiani: ubriachi, poi sobri",
+  "germans": "Germani: a banchetto",
+  "erasmus": "Erasmo · Adagia",
+  "end1": "Un proverbio",
+  "end2": "di più di duemila anni",
+  "today": "oggi"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In vino veritas: nel vino c’è la verità.",
+   "t": 0.35,
+   "d": 2.846
+  },
+  {
+   "i": 1,
+   "scene": "greek",
+   "text": "L’idea è antichissima: il poeta greco Alceo scriveva già «vino, caro ragazzo, e verità».",
+   "t": 3.616,
+   "d": 5.807
+  },
+  {
+   "i": 2,
+   "scene": "latin",
+   "text": "Plinio il Vecchio, nel primo secolo, scrive che la verità ormai si attribuisce al vino.",
+   "t": 9.844,
+   "d": 4.999
+  },
+  {
+   "i": 3,
+   "scene": "persians",
+   "text": "Erodoto racconta che i Persiani discutevano le cose importanti da ubriachi, e poi le riconsideravano da sobri.",
+   "t": 15.263,
+   "d": 6.277
+  },
+  {
+   "i": 4,
+   "scene": "germans",
+   "text": "E Tacito dice che i Germani ne parlavano a banchetto, perché il vino non lascia nascondere i pensieri.",
+   "t": 21.96,
+   "d": 5.25
+  },
+  {
+   "i": 5,
+   "scene": "erasmus",
+   "text": "Nel Cinquecento Erasmo da Rotterdam la mise nella sua raccolta di proverbi.",
+   "t": 27.63,
+   "d": 3.925
+  },
+  {
+   "i": 6,
+   "scene": "today",
+   "text": "Oggi la usiamo per dire che, dopo un bicchiere, si dice quello che si pensa.",
+   "t": 31.975,
+   "d": 4.567
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Un proverbio di più di duemila anni.",
+   "t": 36.962,
+   "d": 1.99
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 39.652,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 41.454,
+   "d": 5.154
+  }
+ ],
+ "dur": 49.81,
+ "voiceEnd": 46.61
+}
