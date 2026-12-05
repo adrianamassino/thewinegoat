@@ -91,11 +91,33 @@ function shMapPT(t, mode) { sea(false); const M = PM, a = mode ? S.london : S.y1
   vignette(); }
 function shY1756(t) { shMapPT(t, 0); }
 function shLondon(t) { shMapPT(t, 1); }
-function shTread(t) { bgPaper(t, .1); const a = S.tread;
-  c.save(); c.translate(540, 1030); const g = c.createLinearGradient(0, -120, 0, 200); g.addColorStop(0, '#a7a39c'); g.addColorStop(1, '#6f6b64'); c.fillStyle = g; rr(-430, -120, 860, 330, 30); c.fill();   // the granite lagar
-  c.fillStyle = 'rgba(255,255,255,.1)'; for (let i = 0; i < 60; i++) { c.beginPath(); c.arc((rnd(i) - .5) * 840, -100 + rnd(i * 3) * 300, 3, 0, 7); c.fill(); }
-  c.fillStyle = '#5c0b22'; rr(-390, -90, 780, 120, 20); c.fill(); c.fillStyle = 'rgba(160,40,80,.5)'; for (let i = 0; i < 14; i++) { c.beginPath(); c.arc(-360 + i * 55, -70 + Math.sin(t * 3 + i) * 6, 14, 0, 7); c.fill(); } c.restore();
-  feet(540, 960, t, pop(t, T.feet - .5, .5)); tag(TX.feet, 540, 420, pop(t, T.feet - .1, .4), true, 46); tag(TX.lagares, 540, 1330, pop(t, T.lag - .1, .4), false, 46); }
+function treader(x, t, ph, trouser, skin, k) {   // one person treading, seen from the knees down: rolled-up trousers, legs, purple feet
+  [-62, 62].forEach((dx, j) => { const up = Math.max(0, Math.sin(t * 5.2 + ph + j * Math.PI)) * 86 * Math.min(1, k), lx = x + dx;
+    c.save(); c.translate(lx, -up);
+    c.fillStyle = trouser; c.beginPath(); c.moveTo(-58, 0); c.lineTo(58, 0); c.lineTo(52, 600); c.lineTo(-52, 600); c.closePath(); c.fill();
+    c.fillStyle = 'rgba(255,255,255,.18)'; rr(-56, 560, 112, 52, 14); c.fill(); c.strokeStyle = 'rgba(0,0,0,.18)'; c.lineWidth = 3; c.beginPath(); c.moveTo(-54, 586); c.lineTo(54, 586); c.stroke();   // the rolled-up cuff
+    const g = c.createLinearGradient(0, 610, 0, 1010); g.addColorStop(0, skin); g.addColorStop(.62, skin); g.addColorStop(.8, '#8a3a5a'); g.addColorStop(1, '#5a1030'); c.fillStyle = g;
+    c.beginPath(); c.moveTo(-40, 610); c.bezierCurveTo(-52, 700, -44, 780, -30, 900); c.quadraticCurveTo(-46, 960, -40, 1000); c.quadraticCurveTo(0, 1024, 40, 1000); c.quadraticCurveTo(46, 960, 30, 900); c.bezierCurveTo(44, 780, 52, 700, 40, 610); c.closePath(); c.fill();
+    c.restore(); }); }
+function shTread(t) { bgPaper(t, .1);
+  c.save(); c.strokeStyle = 'rgba(122,83,32,.12)'; c.lineWidth = 3; for (let r = 0; r < 7; r++) { const y = 300 + r * 84; c.beginPath(); c.moveTo(0, y); c.lineTo(W, y); c.stroke();   // the cellar wall
+    for (let i = 0; i < 7; i++) { const x = (r % 2 ? 80 : 0) + i * 170; c.beginPath(); c.moveTo(x, y); c.lineTo(x, y + 84); c.stroke(); } } c.restore();
+  const lk = pop(t, S.tread + .05, .5), fk = pop(t, Math.min(T.feet - .6, S.tread + .4), .5);
+  if (fk > 0) { c.save(); c.translate(0, lerp(-260, 0, Math.min(1, fk))); treader(330, t, 0, '#34466a', '#e2b48e', fk); treader(750, t, 1.7, '#a8865a', '#c99670', fk); c.restore(); }
+  const fade = c.createLinearGradient(0, 240, 0, 640); fade.addColorStop(0, 'rgba(246,236,212,1)'); fade.addColorStop(1, 'rgba(246,236,212,0)'); c.fillStyle = fade; c.fillRect(0, 0, W, 640); c.fillStyle = 'rgba(246,236,212,1)'; c.fillRect(0, 0, W, 240);
+  if (lk > 0) { c.save(); c.globalAlpha = Math.min(1, lk);
+    const m = c.createLinearGradient(0, 930, 0, 1280); m.addColorStop(0, 'rgba(120,16,52,.93)'); m.addColorStop(1, 'rgba(60,4,24,.98)'); c.fillStyle = m; c.beginPath(); c.moveTo(130, 935);   // the must
+    for (let x = 130; x <= 950; x += 20) c.lineTo(x, 935 + Math.sin(t * 4 + x * .04) * 6); c.lineTo(950, 1272); c.lineTo(130, 1272); c.closePath(); c.fill();
+    for (let i = 0; i < 40; i++) { const x = 150 + rnd(i) * 780, y = 945 + rnd(i + 40) * 300 + Math.sin(t * 2 + i) * 4; c.fillStyle = i % 3 ? 'rgba(40,4,20,.75)' : 'rgba(150,40,90,.6)'; c.beginPath(); c.ellipse(x, y, 13, 7, i, 0, 7); c.fill(); }
+    c.fillStyle = 'rgba(230,170,200,.55)'; for (let i = 0; i < 30; i++) { c.beginPath(); c.arc(140 + i * 28, 936 + Math.sin(t * 4 + i) * 5, 9 + rnd(i) * 6, 0, 7); c.fill(); }   // the foam
+    const sg = c.createLinearGradient(0, 860, 0, 1340); sg.addColorStop(0, '#b4afa6'); sg.addColorStop(1, '#77726a'); c.fillStyle = sg;   // the granite: walls and floor of the lagar, cut open
+    c.beginPath(); c.moveTo(70, 860); c.lineTo(130, 860); c.lineTo(130, 1272); c.lineTo(950, 1272); c.lineTo(950, 860); c.lineTo(1010, 860); c.lineTo(1010, 1340); c.lineTo(70, 1340); c.closePath(); c.fill();
+    for (let i = 0; i < 160; i++) { const side = i % 3, x = side === 0 ? 72 + rnd(i) * 56 : side === 1 ? 952 + rnd(i) * 56 : 72 + rnd(i) * 936, y = side === 2 ? 1274 + rnd(i + 5) * 64 : 862 + rnd(i + 5) * 476;
+      c.fillStyle = i % 2 ? 'rgba(40,36,30,.35)' : 'rgba(255,255,255,.35)'; c.beginPath(); c.arc(x, y, 2 + rnd(i + 9) * 3, 0, 7); c.fill(); }
+    c.fillStyle = 'rgba(255,255,255,.25)'; c.fillRect(70, 860, 60, 10); c.fillRect(950, 860, 60, 10); c.restore(); }
+  for (let p = 0; p < 4; p++) { const x = [268, 392, 688, 812][p], ph = [0, Math.PI, 1.7, 1.7 + Math.PI][p], q = ((t * 5.2 + ph) / (2 * Math.PI) % 1 + 1) % 1;   // splashes when a foot comes down
+    if (q > .5 && q < .72 && fk > .5) { const u = (q - .5) / .22; for (let i = 0; i < 5; i++) { const dx = (i - 2) * 26, h = 70 * Math.sin(u * Math.PI) * (.6 + rnd(i + p * 9) * .6); c.fillStyle = `rgba(120,16,52,${.85 * (1 - u)})`; c.beginPath(); c.arc(x + dx * (1 + u), 930 - h, 7, 0, 7); c.fill(); } } }
+  tag(TX.feet, 540, 470, pop(t, T.feet - .1, .4), true, 46); tag(TX.lagares, 540, 1440, pop(t, T.lag - .1, .4), false, 46); }
 function shStyles(t) { bgPaper(t, .15); const cols = [[TX.ruby, TX.rubyD, PORT.ruby, S.ruby], [TX.tawny, TX.tawnyD, PORT.tawny, S.tawny], [TX.vintage, TX.vintageD, PORT.vintage, S.vintage]];
   cols.forEach(([n, d, col, at], i) => { const x = 220 + i * 320, on = t >= at - .1, cur = on && (i === 2 || t < cols[i + 1][3] - .1), k = pop(t, at - .05, .45); if (k <= 0) return;
     c.save(); c.globalAlpha = cur ? 1 : .55; portGlass(x, 760, cur ? 1.15 : .95, col, k, t);
