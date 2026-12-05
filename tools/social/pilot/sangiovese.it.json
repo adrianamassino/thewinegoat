@@ -4,8 +4,8 @@
  "voice": "it-IT-IsabellaMultilingualNeural",
  "id": "sangiovese",
  "labels": {
-  "q1": "Quattro grandi rossi,",
-  "q2": "un segreto",
+  "q1": "Che cos’hanno",
+  "q2": "in comune?",
   "chianti": "Chianti Classico",
   "brunello": "Brunello",
   "nobile": "Vino Nobile",
@@ -46,7 +46,12 @@
   "tobacco": "tabacco",
   "end1": "Un’uva sola,",
   "end2": "tanti nomi",
-  "comment": "Mandalo a quell’amico"
+  "comment": "Mandalo a quell’amico",
+  "a1": "La stessa uva:",
+  "a2": "il Sangiovese",
+  "v1": "67.634",
+  "v2": "38.892",
+  "v3": "32.335"
  },
  "lines": [
   {
