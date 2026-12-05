@@ -14,7 +14,8 @@ const TX = Object.assign(JSON.parse(fs.readFileSync(path.join(__dirname, `labels
 const BG = path.join(wd, 'bg.mp4'), OVER = mode === 'pngs' || (mode === 'video' && fs.existsSync(BG));
 const TOPICJS = TL.topic && TL.topic !== 'champagne' ? path.join(__dirname, `${TL.topic}.js`) : null;
 const KIT = TOPICJS && /\buses kit\.js\b/.test(fs.readFileSync(TOPICJS, 'utf8')) ? '<script src="tools/social/pilot/kit.js"></script>' : '';   // the shared drawing kit, for the topics that ask for it
-const TOPIC = TOPICJS ? `<script src="tools/social/pilot/goat.js"></script>${KIT}<script src="tools/social/pilot/${TL.topic}.js"></script>` : '';
+const ART = TOPICJS && /\buses art\.js\b/.test(fs.readFileSync(TOPICJS, 'utf8')) ? '<script src="tools/social/pilot/art.js"></script>' : '';   // shared drawings of the newer reels
+const TOPIC = TOPICJS ? `<script src="tools/social/pilot/goat.js"></script>${KIT}${ART}<script src="tools/social/pilot/${TL.topic}.js"></script>` : '';
 const html = `<!doctype html><html><head><meta charset="utf-8"><base href="file://${ROOT}/"><style>
 @font-face{font-family:"Fraunces";font-weight:600;src:url(fonts/fraunces-600.woff2) format("woff2")}
 @font-face{font-family:"Fraunces";font-weight:800;src:url(fonts/fraunces-800.woff2) format("woff2")}
