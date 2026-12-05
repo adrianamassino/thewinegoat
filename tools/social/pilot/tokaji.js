@@ -40,9 +40,13 @@ function shClass(t) { bgPaper(t, .12); calendarPage(270, 600, .55, pop(t, S.clas
   tag(TX.decree, 540, 1460, pop(t, T.con - .5, .45), true, 40); }
 function shChianti(t) { bgPaper(t, .1); calendarPage(300, 900, .7, pop(t, T.chi - .4, .45), '1716', 'Chianti'); calendarPage(780, 900, .7, pop(t, S.chianti + .05, .45), '1730', 'Tokaj');
   tag('Chianti', 300, 1180, pop(t, T.chi - .3, .45), false, 40); tag('Tokaj', 780, 1180, pop(t, S.chianti + .15, .45), true, 40); qmark(540, 860, 54, pop(t, T.pri - .2, .4)); }
-function shWhere(t) { c.fillStyle = K.land2; c.fillRect(0, 0, W, H); if (!TM) return;   // all land around Hungary: no sea outside the map box const M = TM.hu, s = 1.0, cx = 520, cy = 430, ks = seg(t, T.slo - .5, T.slo);
+function shWhere(t) {   // all land around Hungary, so the background is land, not sea
+  c.fillStyle = K.land2; c.fillRect(0, 0, W, H); if (!TM) return; const M = TM.hu, s = 1.0, cx = 520, cy = 430, ks = seg(t, T.slo - .5, T.slo);
   drawMap(M, s, cx, cy, [...['AUT', 'SVN', 'HRV', 'SRB', 'ROU', 'UKR', 'POL', 'CZE', 'BIH'].map((k) => [k, K.land2, '#b49a6c', 2]), ['SVK', K.land2, '#b49a6c', 2], ['HUN', K.land, '#8a6a3a', 2],
     ['HUN/Borsod-Abaúj-Zemplén', `rgba(140,42,79,${.12 + .35 * seg(t, T.nor - .4, T.nor)})`, K.wine, 2], ['SVK/Košický', `rgba(140,42,79,${.08 + .22 * ks})`, K.wine, 1.5]]);
+  const mg = M.h / 4.4, yt = 880 + (-mg - cy) * s, yb = 880 + (M.h + mg - cy) * s;   // the map data ends 1 degree past the box: fade it into the land colour
+  [[yt, 1], [yb, -1]].forEach(([y0, d]) => { c.fillStyle = K.land2; d > 0 ? c.fillRect(0, 0, W, y0 + 3) : c.fillRect(0, y0 - 3, W, H); const g = c.createLinearGradient(0, y0, 0, y0 + d * 150);
+    g.addColorStop(0, K.land2); g.addColorStop(1, 'rgba(236,224,196,0)'); c.fillStyle = g; d > 0 ? c.fillRect(0, y0, W, 150) : c.fillRect(0, y0 - 150, W, 150); });
   const [bx, by] = mapAt(M, 'budapest', s, cx, cy); disc(bx, by, 10, { fill: K.bronze }); tag('Budapest', bx, by + 46, 1, false, 30);
   const [x, y] = mapAt(M, 'tokaj', s, cx, cy), k = pop(t, S.where + .1, .45); if (k > 0) { pin(x, y, k, K.gold); tag('Tokaj', x, y - 92, k, true, 36); } tag(TX.where, 540, 1470, pop(t, T.nor - .3, .45), true, 38); vignette(); }
 function shAszu(t) { bgPaper(t, .12); botry(330, 880, 1.0, pop(t, S.aszu + .05, .45), t); basket(760, 1180, .9, pop(t, T.man - .5, .45), t, seg(t, T.man - .3, T.man + 1.2));

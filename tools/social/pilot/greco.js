@@ -93,8 +93,8 @@ function shWhere(t) { sea(false); if (!GM) return; const M = GM.ca, [cx, cy, s] 
 function shGrapes(t) { bgPaper(t, .1); const k0 = pop(t, S.grapes + .05, .45); if (k0 > 0) { c.save(); c.globalAlpha = Math.min(1, k0); donut(540, 860, 270, 96, .85 * io(seg(t, T.p85 - .3, T.p85 + .8)), seg(t, T.cod - .4, T.cod)); c.restore(); }
   c.save(); c.translate(540, 830); const z = .55 * Math.min(1.05, k0); if (k0 > 0) { c.scale(z, z); grapes(0, 0, 1, GRK, Math.sin(t * .8) * .03, 4); } c.restore();
   tag(TX.min85, 540, 1260, pop(t, T.grk - .3, .45), true, 42); tag(TX.coda, 540, 1360, pop(t, T.cod - .3, .45), false, 38); }
-function shOrigin(t) { sea(false); if (!GM) return; const M = GM.gr, s = 1.0, cx = 500, cy = 300;
-  drawMap(M, s, cx, cy, [...['ALB', 'MKD', 'MNE', 'KOS', 'SRB', 'BGR', 'BIH', 'HRV'].map((k) => [k, K.land2, '#b49a6c', 1.5]), ['GRC', K.land, '#8a6a3a', 2], ['ITA', K.land, '#8a6a3a', 2],
+function shOrigin(t) { sea(false); if (!GM) return; const M = GM.gr, s = 1.4, cx = 508, cy = 536;   // the map data reaches past every edge of the frame
+  drawMap(M, s, cx, cy, [...['ALB', 'MKD', 'MNE', 'KOS', 'SRB', 'BGR', 'TUR', 'BIH', 'HRV', 'SVN', 'HUN', 'ROU', 'AUT', 'SVK', 'DEU', 'SMR', 'MLT', 'TUN'].map((k) => [k, K.land2, '#b49a6c', 1.5]), ['GRC', K.land, '#8a6a3a', 2], ['ITA', K.land, '#8a6a3a', 2],
     ['ITA:Campania', `rgba(140,42,79,${.1 + .35 * seg(t, T.cmp - .4, T.cmp)})`, K.wine, 2]]);
   const a = M.pt.larissa, b = M.pt.tufo, kr = io(seg(t, T.pel - .3, T.tes + .4)); if (kr > 0) { c.save(); cam(cx, cy, s); goldRoute([a, [a[0] - 160, a[1] - 190], [(a[0] + b[0]) / 2, Math.min(a[1], b[1]) - 150], [b[0] + 60, b[1] - 50], b], kr, s); c.restore(); }
   const [lx, ly] = mapAt(M, 'larissa', s, cx, cy), kl = pop(t, S.origin + .1, .45); if (kl > 0) { pin(lx, ly, kl, K.gold); tag('Tessaglia', lx - 40, ly + 62, kl, false, 32); }
