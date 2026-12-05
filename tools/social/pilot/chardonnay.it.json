@@ -1,0 +1,101 @@
+{
+ "topic": "chardonnay",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "chardonnay",
+ "labels": {
+  "a1": "Famosissima",
+  "a2": "eppure quasi neutra",
+  "cellar": "diventa ciò che ne fai",
+  "ch": "Chardonnay",
+  "bourg": "Borgogna",
+  "village": "Chardonnay, il paese",
+  "pinot": "Pinot",
+  "gouais": "Gouais",
+  "cool": "clima fresco",
+  "warm": "clima caldo",
+  "apple": "mela verde",
+  "lemon": "limone",
+  "peach": "pesca",
+  "pine": "ananas",
+  "chablis": "Chablis",
+  "fossils": "fossili di ostriche",
+  "oak": "barrique",
+  "vanilla": "vaniglia",
+  "toast": "pane tostato",
+  "malo": "malolattica",
+  "butter": "burroso",
+  "lees": "sui lieviti",
+  "biscuit": "biscotto",
+  "bdb": "Blanc de Blancs",
+  "white": "solo uve bianche",
+  "end1": "Un’uva, mille vini",
+  "end2": "lo specchio di chi lo fa",
+  "comment": "Mandalo a quell’amico"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "È una delle uve bianche più famose del mondo, eppure da sola è quasi neutra."
+  },
+  {
+   "scene": "hook",
+   "text": "Il suo segreto? Diventa ciò che ne fai."
+  },
+  {
+   "scene": "who",
+   "text": "È lo Chardonnay, nato in Borgogna, dove c’è perfino un paese con il suo nome.",
+   "say": "È lo <lang xml:lang=\"fr-FR\">Chardonnay</lang>, nato in Borgogna, dove c’è perfino un paese con il suo nome."
+  },
+  {
+   "scene": "dna",
+   "text": "Il DNA dice che è figlio del Pinot e di un’antica uva bianca, il Gouais.",
+   "say": "Il DNA dice che è figlio del <lang xml:lang=\"fr-FR\">Pinot</lang> e di un’antica uva bianca, il <lang xml:lang=\"fr-FR\">Gouais</lang>."
+  },
+  {
+   "scene": "climate",
+   "text": "Al fresco sa di mela verde e limone; al caldo, di pesca e ananas."
+  },
+  {
+   "scene": "chablis",
+   "text": "A Chablis cresce su terreni pieni di fossili di ostriche, e dà vini tesi e sapidi.",
+   "say": "A <lang xml:lang=\"fr-FR\">Chablis</lang> cresce su terreni pieni di fossili di ostriche, e dà vini tesi e sapidi."
+  },
+  {
+   "scene": "oak",
+   "text": "In barrique prende note di vaniglia e pane tostato.",
+   "say": "In <lang xml:lang=\"fr-FR\">barrique</lang> prende note di vaniglia e pane tostato."
+  },
+  {
+   "scene": "malo",
+   "text": "Con la fermentazione malolattica diventa burroso."
+  },
+  {
+   "scene": "lees",
+   "text": "E il riposo sui lieviti aggiunge crosta di pane e biscotto."
+  },
+  {
+   "scene": "champ",
+   "text": "È anche l’uva dei Blanc de Blancs, gli Champagne fatti solo con uve bianche.",
+   "say": "È anche l’uva dei <lang xml:lang=\"fr-FR\">Blanc de Blancs</lang>, gli <lang xml:lang=\"fr-FR\">Champagne</lang> fatti solo con uve bianche."
+  },
+  {
+   "scene": "pay",
+   "text": "Un’uva, mille vini: lo Chardonnay è lo specchio di chi lo fa.",
+   "say": "Un’uva, mille vini: lo <lang xml:lang=\"fr-FR\">Chardonnay</lang> è lo specchio di chi lo fa."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "ask",
+   "text": "Mandalo all’amico che ama i grandi bianchi."
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

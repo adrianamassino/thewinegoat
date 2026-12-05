@@ -1,0 +1,102 @@
+{
+ "topic": "sauvignon",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "sauvignon",
+ "labels": {
+  "a1": "Un bianco che sa",
+  "a2": "di erba tagliata?",
+  "mol": "una molecola",
+  "sb": "Sauvignon Blanc",
+  "sauvage": "sauvage = selvatico",
+  "loire": "Loira",
+  "bordeaux": "Bordeaux",
+  "cf": "Cabernet Franc",
+  "cs": "Cabernet Sauvignon",
+  "pyr": "pirazine",
+  "pepper": "peperone",
+  "grass": "erba",
+  "drop": "1 goccia",
+  "pool": "piscina olimpionica",
+  "cool": "clima fresco",
+  "warm": "più sole",
+  "passion": "frutto della passione",
+  "grapefruit": "pompelmo",
+  "sancerre": "Sancerre",
+  "pouilly": "Pouilly-Fumé",
+  "fresh": "freschi e tesi",
+  "nz": "Nuova Zelanda",
+  "y80": "anni ’80",
+  "share": "2 viti su 3",
+  "end1": "Da uva selvatica",
+  "end2": "a star dei bianchi",
+  "comment": "Mandalo a quell’amico"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Perché questo vino bianco sa di erba appena tagliata?"
+  },
+  {
+   "scene": "hook",
+   "text": "Merito di una molecola potentissima."
+  },
+  {
+   "scene": "who",
+   "text": "È il Sauvignon Blanc: il nome viene dal francese «sauvage», selvatico.",
+   "say": "È il <lang xml:lang=\"fr-FR\">Sauvignon Blanc</lang>: il nome viene dal francese <lang xml:lang=\"fr-FR\">sauvage</lang>, selvatico."
+  },
+  {
+   "scene": "home",
+   "text": "Nasce in Francia, tra la Loira e Bordeaux.",
+   "say": "Nasce in Francia, tra la Loira e <lang xml:lang=\"fr-FR\">Bordeaux</lang>."
+  },
+  {
+   "scene": "parent",
+   "text": "E con il Cabernet Franc ha dato vita al Cabernet Sauvignon.",
+   "say": "E con il <lang xml:lang=\"fr-FR\">Cabernet Franc</lang> ha dato vita al <lang xml:lang=\"fr-FR\">Cabernet Sauvignon</lang>."
+  },
+  {
+   "scene": "pyr",
+   "text": "Quel profumo verde viene dalle pirazine, le stesse molecole del peperone."
+  },
+  {
+   "scene": "drop",
+   "text": "Il naso le sente anche in quantità minime: basterebbe una goccia in una piscina olimpionica."
+  },
+  {
+   "scene": "climate",
+   "text": "Nei climi freschi prevalgono erba e peperone; con più sole, frutto della passione e pompelmo."
+  },
+  {
+   "scene": "loire",
+   "text": "Sulla Loira dà i bianchi di Sancerre e Pouilly-Fumé, freschi e tesi.",
+   "say": "Sulla Loira dà i bianchi di <lang xml:lang=\"fr-FR\">Sancerre</lang> e <lang xml:lang=\"fr-FR\">Pouilly-Fumé</lang>, freschi e tesi."
+  },
+  {
+   "scene": "nz",
+   "text": "Ma è stata la Nuova Zelanda, negli anni Ottanta, a renderlo famoso nel mondo."
+  },
+  {
+   "scene": "share",
+   "text": "Oggi è quasi due viti su tre di tutto il Paese."
+  },
+  {
+   "scene": "pay",
+   "text": "Da uva selvatica a star dei vini bianchi."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "ask",
+   "text": "Mandalo all’amico che ama i bianchi freschi."
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "topic": "gewurz",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "gewurz",
+ "labels": {
+  "a1": "Rose e litchi",
+  "a2": "in un vino?",
+  "nothing": "niente di aggiunto",
+  "gw": "Gewürztraminer",
+  "spice": "Gewürz = spezia",
+  "termeno": "Termeno",
+  "aa": "Alto Adige",
+  "pink": "acini rosa",
+  "gold": "giallo intenso",
+  "lychee": "litchi",
+  "rose": "rosa",
+  "ginger": "zenzero",
+  "rox": "ossido di rosa",
+  "alsace": "Alsazia",
+  "offdry": "morbido, appena dolce",
+  "acid": "acidità",
+  "body": "corpo",
+  "oily": "quasi oleoso",
+  "thai": "cucina thailandese",
+  "end1": "Rose, litchi e spezie",
+  "end2": "lo riconosci al primo naso",
+  "comment": "Mandalo a quell’amico"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Un vino che profuma di rose e di litchi?"
+  },
+  {
+   "scene": "hook",
+   "text": "Nessun aroma aggiunto: è tutto nell’uva."
+  },
+  {
+   "scene": "who",
+   "text": "È il Gewürztraminer: in tedesco «Gewürz» vuol dire spezia.",
+   "say": "È il <lang xml:lang=\"de-DE\">Gewürztraminer</lang>: in tedesco <lang xml:lang=\"de-DE\">Gewürz</lang> vuol dire spezia."
+  },
+  {
+   "scene": "name",
+   "text": "E «Traminer» viene da Termeno, un paese dell’Alto Adige.",
+   "say": "E <lang xml:lang=\"de-DE\">Traminer</lang> viene da Termeno, un paese dell’Alto Adige."
+  },
+  {
+   "scene": "pink",
+   "text": "I suoi acini sono rosa, ma il vino è bianco, di un giallo intenso."
+  },
+  {
+   "scene": "nose",
+   "text": "Il profumo è inconfondibile: litchi, rosa e zenzero."
+  },
+  {
+   "scene": "rose",
+   "text": "Con il litchi condivide perfino una molecola: l’ossido di rosa."
+  },
+  {
+   "scene": "alsace",
+   "text": "Dà il meglio in Alsazia, dove spesso è morbido e appena dolce."
+  },
+  {
+   "scene": "body",
+   "text": "Ha poca acidità e tanto corpo: in bocca è quasi oleoso."
+  },
+  {
+   "scene": "food",
+   "text": "Perfetto con la cucina speziata, come quella thailandese."
+  },
+  {
+   "scene": "pay",
+   "text": "Rose, litchi e spezie: un vino che riconosci al primo naso."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "ask",
+   "text": "Mandalo all’amico che ama i vini profumati."
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
