@@ -1,0 +1,117 @@
+{
+ "id": "mosella",
+ "lang": "it",
+ "topic": "mosella",
+ "labels": {
+  "a1": "Il vigneto più ripido",
+  "a2": "d’Europa",
+  "cal": "Calmont",
+  "mos": "Mosella",
+  "de": "Germania",
+  "slate": "ardesia",
+  "my400": "400 milioni di anni",
+  "heat": "trattiene il calore",
+  "sun": "più luce",
+  "walls": "muretti di ardesia",
+  "hand": "a mano",
+  "h1800": "fino a 1800 ore per ettaro",
+  "rail": "monorotaia",
+  "y90": "dagli anni ’90",
+  "ries": "Riesling",
+  "light": "leggero",
+  "acid": "acido",
+  "arom": "profumato",
+  "end1": "Un vino che si conquista",
+  "end2": "in salita",
+  "comment": "Mandalo a quell’amico"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Sulla Mosella c’è il vigneto più ripido d’Europa.",
+   "t": 0.35,
+   "d": 2.791
+  },
+  {
+   "i": 1,
+   "scene": "hook",
+   "text": "Si chiama Calmont, ed è in Germania.",
+   "t": 3.341,
+   "d": 2.681
+  },
+  {
+   "i": 2,
+   "scene": "slate",
+   "text": "Il suolo è di ardesia, una roccia nata circa quattrocento milioni di anni fa.",
+   "t": 6.441,
+   "d": 4.458
+  },
+  {
+   "i": 3,
+   "scene": "heat",
+   "text": "L’ardesia trattiene il calore del sole, e aiuta l’uva a maturare così a nord.",
+   "t": 11.319,
+   "d": 4.546
+  },
+  {
+   "i": 4,
+   "scene": "sun",
+   "text": "E i pendii ripidi, rivolti al sole, ricevono più luce.",
+   "t": 16.285,
+   "d": 3.706
+  },
+  {
+   "i": 5,
+   "scene": "walls",
+   "text": "Muretti di ardesia tengono la terra al suo posto.",
+   "t": 20.411,
+   "d": 2.597
+  },
+  {
+   "i": 6,
+   "scene": "hand",
+   "text": "Qui si lavora quasi solo a mano: fino a milleottocento ore per ettaro.",
+   "t": 23.428,
+   "d": 4.042
+  },
+  {
+   "i": 7,
+   "scene": "rail",
+   "text": "Dagli anni Novanta, un trenino su monorotaia aiuta a portare su e giù il carico.",
+   "t": 27.89,
+   "d": 4.893
+  },
+  {
+   "i": 8,
+   "scene": "ries",
+   "text": "L’uva regina è il Riesling, che qui dà vini leggeri, acidi e profumati.",
+   "t": 33.204,
+   "d": 4.692
+  },
+  {
+   "i": 9,
+   "scene": "pay",
+   "text": "Un vino che si conquista in salita.",
+   "t": 38.316,
+   "d": 2.017
+  },
+  {
+   "i": 10,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 41.034,
+   "d": 0.902
+  },
+  {
+   "i": 11,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 42.836,
+   "d": 5.154
+  }
+ ],
+ "dur": 51.19,
+ "voiceEnd": 47.99
+}

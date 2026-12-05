@@ -1,0 +1,105 @@
+{
+ "id": "decantare",
+ "lang": "it",
+ "topic": "decantare",
+ "labels": {
+  "a1": "Perché la caraffa?",
+  "a2": "",
+  "two": "due motivi",
+  "one": "1. il deposito",
+  "twoa": "2. l’ossigeno",
+  "old": "rossi invecchiati",
+  "up": "in piedi per un giorno",
+  "light": "una luce sotto il collo",
+  "stop": "stop al deposito",
+  "young": "vini giovani e chiusi",
+  "h1": "1 ora o più",
+  "fragile": "vini molto vecchi",
+  "fade": "si spengono in fretta",
+  "end1": "Un gesto elegante,",
+  "end2": "con uno scopo preciso",
+  "comment": "Mandalo a quell’amico"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Perché si versa il vino in una caraffa?",
+   "t": 0.35,
+   "d": 2.186
+  },
+  {
+   "i": 1,
+   "scene": "hook",
+   "text": "I motivi sono due.",
+   "t": 2.736,
+   "d": 1.337
+  },
+  {
+   "i": 2,
+   "scene": "sed",
+   "text": "Primo: i rossi invecchiati formano un deposito, che è meglio lasciare in bottiglia.",
+   "t": 4.493,
+   "d": 4.75
+  },
+  {
+   "i": 3,
+   "scene": "up",
+   "text": "Si tiene la bottiglia in piedi per un giorno, così il deposito scende sul fondo.",
+   "t": 9.663,
+   "d": 4.446
+  },
+  {
+   "i": 4,
+   "scene": "pour",
+   "text": "Poi si versa piano, con una luce sotto il collo, e ci si ferma quando arriva il deposito.",
+   "t": 14.529,
+   "d": 5.046
+  },
+  {
+   "i": 5,
+   "scene": "air",
+   "text": "Secondo: l’ossigeno aiuta i vini giovani e chiusi ad aprirsi.",
+   "t": 19.996,
+   "d": 3.833
+  },
+  {
+   "i": 6,
+   "scene": "time",
+   "text": "Per un rosso giovane e strutturato, anche un’ora o più prima di servirlo.",
+   "t": 24.248,
+   "d": 4.072
+  },
+  {
+   "i": 7,
+   "scene": "old",
+   "text": "Ma attenzione ai vini molto vecchi: all’aria possono spegnersi in fretta.",
+   "t": 28.74,
+   "d": 4.184
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Un gesto elegante, con uno scopo preciso.",
+   "t": 33.344,
+   "d": 2.851
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 36.895,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 38.697,
+   "d": 5.154
+  }
+ ],
+ "dur": 47.05,
+ "voiceEnd": 43.85
+}

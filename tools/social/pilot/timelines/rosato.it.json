@@ -1,0 +1,105 @@
+{
+ "id": "rosato",
+ "lang": "it",
+ "topic": "rosato",
+ "labels": {
+  "a1": "Rosato =",
+  "a2": "bianco + rosso?",
+  "no": "vietato nell’UE",
+  "still": "vini fermi",
+  "champ": "eccezione: Champagne rosé",
+  "skins": "il colore è nelle bucce",
+  "juice": "succo chiaro",
+  "hours": "poche ore – 2 giorni",
+  "press": "pressatura diretta",
+  "pale": "rosati chiarissimi",
+  "sal": "salasso",
+  "y2009": "2009",
+  "eu": "proposta ritirata",
+  "end1": "Il rosato non è un mezzo rosso:",
+  "end2": "è un vino a sé",
+  "comment": "Mandalo a quell’amico"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Il rosato si fa mescolando vino bianco e vino rosso?",
+   "t": 0.35,
+   "d": 3.076
+  },
+  {
+   "i": 1,
+   "scene": "hook",
+   "text": "Nell’Unione Europea, per i vini fermi, è vietato.",
+   "t": 3.626,
+   "d": 3.425
+  },
+  {
+   "i": 2,
+   "scene": "champ",
+   "text": "L’eccezione più famosa è lo Champagne rosé.",
+   "t": 7.471,
+   "d": 2.541
+  },
+  {
+   "i": 3,
+   "scene": "skins",
+   "text": "Il colore del vino rosso viene dalle bucce: il succo di quasi tutte le uve è chiaro.",
+   "t": 10.432,
+   "d": 4.532
+  },
+  {
+   "i": 4,
+   "scene": "hours",
+   "text": "Per il rosato, le uve rosse restano con le bucce da poche ore a un paio di giorni.",
+   "t": 15.385,
+   "d": 4.511
+  },
+  {
+   "i": 5,
+   "scene": "press",
+   "text": "Oppure si pressano subito, e nascono rosati chiarissimi.",
+   "t": 20.316,
+   "d": 3.473
+  },
+  {
+   "i": 6,
+   "scene": "sal",
+   "text": "E c’è il salasso: si toglie un po’ di mosto rosato da una vasca destinata al vino rosso.",
+   "t": 24.209,
+   "d": 4.656
+  },
+  {
+   "i": 7,
+   "scene": "eu",
+   "text": "Nel 2009 l’Unione Europea propose di permettere la miscela, ma i produttori protestarono e la proposta fu ritirata.",
+   "t": 29.285,
+   "d": 6.704
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Il rosato non è un mezzo rosso: è un vino a sé.",
+   "t": 36.409,
+   "d": 3.05
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 40.159,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 41.961,
+   "d": 5.154
+  }
+ ],
+ "dur": 50.31,
+ "voiceEnd": 47.11
+}

@@ -1,0 +1,119 @@
+{
+ "id": "marsala",
+ "lang": "it",
+ "topic": "marsala",
+ "labels": {
+  "a1": "Un vino siciliano",
+  "a2": "nato da un inglese",
+  "y1773": "1773",
+  "wh": "John Woodhouse",
+  "eng": "Inghilterra",
+  "brandy": "+ acquavite",
+  "fort": "vino fortificato",
+  "nelson": "l’ammiraglio Nelson",
+  "y1860": "1860",
+  "gar": "Garibaldi",
+  "mille": "lo sbarco dei Mille",
+  "gd": "Garibaldi Dolce",
+  "gri": "Grillo",
+  "cat": "Catarratto",
+  "inz": "Inzolia",
+  "fine": "Fine: 1 anno",
+  "verg": "Vergine Stravecchio: 10 anni",
+  "secco": "secco",
+  "semi": "semisecco",
+  "dolce": "dolce",
+  "end1": "Un vino siciliano",
+  "end2": "con il passaporto inglese",
+  "comment": "Mandalo a quell’amico"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Il Marsala è nato grazie a un mercante inglese.",
+   "t": 0.35,
+   "d": 2.666
+  },
+  {
+   "i": 1,
+   "scene": "hook",
+   "text": "Nel 1773, John Woodhouse ne spedì il primo carico in Inghilterra.",
+   "t": 3.216,
+   "d": 4.999
+  },
+  {
+   "i": 2,
+   "scene": "spirit",
+   "text": "Per farlo arrivare intatto aggiunse acquavite: così nacque un vino fortificato.",
+   "t": 8.636,
+   "d": 4.571
+  },
+  {
+   "i": 3,
+   "scene": "nelson",
+   "text": "Anche l’ammiraglio Nelson ne ordinò grandi quantità per i suoi marinai.",
+   "t": 13.626,
+   "d": 3.655
+  },
+  {
+   "i": 4,
+   "scene": "gar",
+   "text": "E nel 1860 Garibaldi sbarcò proprio a Marsala, con i Mille.",
+   "t": 17.701,
+   "d": 4.375
+  },
+  {
+   "i": 5,
+   "scene": "gd",
+   "text": "Un tipo di Marsala dolce porta ancora il suo nome: Garibaldi Dolce.",
+   "t": 22.495,
+   "d": 3.912
+  },
+  {
+   "i": 6,
+   "scene": "grapes",
+   "text": "Le uve bianche sono soprattutto Grillo, Catarratto e Inzolia.",
+   "t": 26.827,
+   "d": 3.803
+  },
+  {
+   "i": 7,
+   "scene": "ages",
+   "text": "Si va dal Fine, con un anno di invecchiamento, al Vergine Stravecchio, con almeno dieci.",
+   "t": 31.05,
+   "d": 5.237
+  },
+  {
+   "i": 8,
+   "scene": "styles",
+   "text": "E può essere secco, semisecco o dolce.",
+   "t": 36.707,
+   "d": 2.717
+  },
+  {
+   "i": 9,
+   "scene": "pay",
+   "text": "Un vino siciliano con il passaporto inglese.",
+   "t": 39.844,
+   "d": 2.588
+  },
+  {
+   "i": 10,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 43.132,
+   "d": 0.902
+  },
+  {
+   "i": 11,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 44.934,
+   "d": 5.154
+  }
+ ],
+ "dur": 53.29,
+ "voiceEnd": 50.09
+}

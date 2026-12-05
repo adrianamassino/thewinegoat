@@ -1,0 +1,30 @@
+{
+ "name": "marsala-it",
+ "dur": 53.29,
+ "shots": [
+  {
+   "src": "pixabay",
+   "id": 206912,
+   "fx": 0.48,
+   "fy": 0.5,
+   "in": 6.0,
+   "note": "an old watchtower on the coast of Sicily, from a drone (4K)",
+   "at": 0,
+   "end": 3.47
+  },
+  {
+   "src": "pixabay",
+   "id": 206910,
+   "fx": 0.5,
+   "fy": 0.5,
+   "in": 1.0,
+   "note": "rocks and turquoise sea on the Sicilian coast, from a drone (4K)",
+   "at": 39.79,
+   "end": 43.43
+  }
+ ],
+ "proxies": [
+  1.5,
+  41.29
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "id": "lacrime",
+ "lang": "it",
+ "topic": "lacrime",
+ "labels": {
+  "a1": "Più lacrime",
+  "a2": "= vino migliore?",
+  "no": "niente a che fare con la qualità",
+  "drops": "lacrime",
+  "alc": "l’alcol evapora prima",
+  "tension": "tensione superficiale",
+  "mar": "effetto Marangoni",
+  "it": "fisico italiano",
+  "more": "più alcol, più zucchero",
+  "glass": "bicchiere",
+  "temp": "temperatura",
+  "hum": "umidità",
+  "legs": "«gambe»",
+  "church": "«finestre di chiesa»",
+  "nose": "naso e bocca",
+  "end1": "Belle da guardare,",
+  "end2": "ma conta naso e bocca",
+  "comment": "Mandalo a quell’amico"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Più «lacrime» nel bicchiere vuol dire vino migliore?",
+   "t": 0.35,
+   "d": 2.64
+  },
+  {
+   "i": 1,
+   "scene": "hook",
+   "text": "No: le lacrime non dicono nulla sulla qualità.",
+   "t": 3.19,
+   "d": 3.055
+  },
+  {
+   "i": 2,
+   "scene": "what",
+   "text": "Sono le gocce che scendono lungo il vetro dopo aver fatto roteare il vino.",
+   "t": 6.665,
+   "d": 3.778
+  },
+  {
+   "i": 3,
+   "scene": "why",
+   "text": "Si formano perché l’alcol evapora più in fretta dell’acqua.",
+   "t": 10.863,
+   "d": 3.176
+  },
+  {
+   "i": 4,
+   "scene": "tension",
+   "text": "Così cambia la tensione superficiale: il liquido risale sul vetro, e poi ricade a gocce.",
+   "t": 14.459,
+   "d": 5.727
+  },
+  {
+   "i": 5,
+   "scene": "mar",
+   "text": "È l’effetto Marangoni, dal nome di un fisico italiano.",
+   "t": 20.605,
+   "d": 3.353
+  },
+  {
+   "i": 6,
+   "scene": "more",
+   "text": "Più alcol, o più zucchero, di solito vogliono dire più lacrime.",
+   "t": 24.378,
+   "d": 4.01
+  },
+  {
+   "i": 7,
+   "scene": "other",
+   "text": "E contano anche il bicchiere, la temperatura e l’umidità.",
+   "t": 28.809,
+   "d": 3.311
+  },
+  {
+   "i": 8,
+   "scene": "names",
+   "text": "In inglese le chiamano «gambe»; in tedesco, «finestre di chiesa».",
+   "t": 32.54,
+   "d": 4.126
+  },
+  {
+   "i": 9,
+   "scene": "pay",
+   "text": "Belle da guardare, ma la qualità si giudica con naso e bocca.",
+   "t": 37.086,
+   "d": 3.617
+  },
+  {
+   "i": 10,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 41.403,
+   "d": 0.902
+  },
+  {
+   "i": 11,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 43.205,
+   "d": 5.154
+  }
+ ],
+ "dur": 51.56,
+ "voiceEnd": 48.36
+}

@@ -35,8 +35,8 @@ function monorail(t, k) { if (k <= 0) return; c.save(); c.globalAlpha = Math.min
 function sunAngle(t, k) { if (k <= 0) return; c.save(); c.globalAlpha = Math.min(1, k); sun(880, 380, 70, t); c.strokeStyle = 'rgba(233,169,47,.55)'; c.lineWidth = 10; c.setLineDash([24, 18]);
   [[880, 380, 560, 1180], [880, 380, 260, 1500]].forEach(([a, b, cc, d]) => { c.beginPath(); c.moveTo(a, b); c.lineTo(cc, d); c.stroke(); }); c.setLineDash([]); c.restore(); }
 /* ---------- shots ---------- */
-function shHook(t) { topShade(.65); bottomShade(.55); title2(TX.a1, TX.a2, 420, pop(t, .15, .5), true, 96);   // footage: a boat on the Moselle
-  flagDE(540, 1150, 170, pop(t, T.ger - .4, .45)); tag(TX.cal, 540, 1320, pop(t, T.cal - .2, .45), true, 58); }
+function shHook(t) { topShade(.65); bottomShade(.55); title2(TX.a1, TX.a2, 420, pop(t, .15, .5), true, 96); }   // footage: a boat on the Moselle
+function shCal(t) { steepHill(t, { walls: 1 }); tag(TX.cal, 330, 470, pop(t, T.h2 + .05, .45), true, 66); flagDE(330, 660, 150, pop(t, T.ger - .4, .45)); }   // drawn: the Calmont itself
 function shSlate(t) { bgPaper(t, .1); slateBlock(540, 700, 980, 560, 0, t); tag(TX.slate, 540, 470, pop(t, T.ard - .3, .45), true, 56); tag(TX.my400, 540, 1360, pop(t, T.qua - .3, .45), false, 46);
   c.save(); c.globalAlpha = 1 - pop(t, S.slate + .05, .5) * 0; c.restore(); }
 function shHeat(t) { bgPaper(t, .1); sun(200, 420, 70, t); const hk = seg(t, T.cal2 - .5, T.cal2 + .5); slateBlock(540, 1060, 980, 380, hk, t);
@@ -51,5 +51,5 @@ function shRies(t) { bgPaper(t, .15); glass(330, 880, Math.min(1, pop(t, S.ries 
   rate(760, 700, 2, pop(t, T.leg - .3, .45), TX.light); rate(760, 840, 5, pop(t, T.aci - .3, .45), TX.acid); aromaDisc('apple', 700, 1120, pop(t, T.pro - .4, .45), null, { r: 80 }); aromaDisc('lemon', 880, 1120, pop(t, T.pro - .3, .45), null, { r: 80 });
   tag(TX.arom, 790, 1260, pop(t, T.pro - .2, .45), false, 40); }
 function shPay(t) { steepHill(t, { s0: '#2f2448', s1: '#e0905a', hill: '#3e4a2e', rows: '#2e3a22', river: '#6a5a7a' }); monorail(t, 1); payTitle(TX.end1, TX.end2, t, S.pay - .1, T.p2 - .3); }
-SH = [[0, shHook, 1, 0], [S.slate - .05, shSlate, 0, 1], [S.heat - .05, shHeat, 0, 1], [S.sun - .05, shSun, 0, 1], [S.walls - .05, shWalls, 0, 1], [S.hand - .05, shHand, 0, 1],
+SH = [[0, shHook, 1, 0], [T.h2 - .05, shCal, 0, 1], [S.slate - .05, shSlate, 0, 1], [S.heat - .05, shHeat, 0, 1], [S.sun - .05, shSun, 0, 1], [S.walls - .05, shWalls, 0, 1], [S.hand - .05, shHand, 0, 1],
   [S.rail - .05, shRail, 0, 1], [S.ries - .05, shRies, 0, 1], [S.pay - .05, shPay, 1, 0], [S.ask, shAsk, 0, 1], [S.end, shEnd, 0, 1]].filter((s) => s[0] < BIG / 2);
