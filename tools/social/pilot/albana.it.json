@@ -1,0 +1,70 @@
+{
+ "topic": "albana",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "albana",
+ "labels": {
+  "a1": "Albana",
+  "a2": "il primo bianco DOCG",
+  "y1987": "DOCG 1987",
+  "name": "oggi: Romagna Albana",
+  "y435": "435",
+  "legend": "«da bere in oro»",
+  "bert": "Bertinoro",
+  "min95": "almeno 95% Albana",
+  "styles": "secco · amabile · dolce · passito",
+  "tann": "buccia spessa: un po’ di tannino",
+  "aromas": "pesca · albicocca · mandorla",
+  "passito": "passito: miele · albicocca secca",
+  "end1": "Il primo bianco DOCG,",
+  "end2": "da bere in oro"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Il primo bianco DOCG d’Italia viene dalla Romagna: è l’Albana.",
+   "say": "Il primo bianco <sub alias=\"di o ci gi\">DOCG</sub> d’Italia viene dalla Romagna: è l’Albana."
+  },
+  {
+   "scene": "y1987",
+   "text": "Diventò DOCG nel 1987, e dal 2011 il suo nome ufficiale è Romagna Albana.",
+   "say": "Diventò <sub alias=\"di o ci gi\">DOCG</sub> nel 1987, e dal 2011 il suo nome ufficiale è Romagna Albana."
+  },
+  {
+   "scene": "legend",
+   "text": "Una leggenda racconta che nel 435 Galla Placidia la assaggiò in una brocca di terracotta, e disse che andava bevuta in oro.",
+   "say": "Una leggenda racconta che nel 435 Galla Placìdia la assaggiò in una brocca di terracotta, e disse che andava bevuta in oro."
+  },
+  {
+   "scene": "bert",
+   "text": "E da quella frase il paese avrebbe preso il nome di Bertinoro.",
+   "say": "E da quella frase il paese avrebbe preso il nome di Bertinòro."
+  },
+  {
+   "scene": "rules",
+   "text": "Deve avere almeno il 95% di Albana, e si fa in quattro stili: secco, amabile, dolce e passito."
+  },
+  {
+   "scene": "tann",
+   "text": "Ha una buccia spessa, che dà un po’ di tannino: raro, per un bianco."
+  },
+  {
+   "scene": "aromas",
+   "text": "Profuma di pesca, albicocca e mandorla; il passito, di miele e albicocca secca."
+  },
+  {
+   "scene": "pay",
+   "text": "Il primo bianco DOCG, da bere in oro.",
+   "say": "Il primo bianco <sub alias=\"di o ci gi\">DOCG</sub>, da bere in oro."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

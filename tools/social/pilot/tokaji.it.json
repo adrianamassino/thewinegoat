@@ -1,0 +1,77 @@
+{
+ "topic": "tokaji",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "tokaji",
+ "labels": {
+  "a1": "Tokaji",
+  "a2": "vino dei re, re dei vini",
+  "y1730": "1730",
+  "decree": "decreto reale · zona chiusa",
+  "chianti": "Chianti: 1716",
+  "where": "Ungheria nord-orientale · Slovacchia",
+  "aszu": "Aszú: acini con muffa nobile",
+  "hand": "raccolti uno per uno",
+  "oldest": "il più antico vino botritizzato",
+  "furmint": "Furmint",
+  "unesco": "patrimonio dell’umanità · 2002",
+  "louis": "«vino dei re, re dei vini»",
+  "end1": "Un dolce",
+  "end2": "con 300 anni di regole"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Tra le prime zone del vino delimitate per legge c’è Tokaj, in Ungheria.",
+   "say": "Tra le prime zone del vino delimitate per legge c’è <sub alias=\"Tòkai\">Tokaj</sub>, in Ungheria."
+  },
+  {
+   "scene": "class",
+   "text": "La classificazione dei suoi vigneti iniziò nel 1730, e nel Settecento un decreto reale ne chiuse i confini."
+  },
+  {
+   "scene": "chianti",
+   "text": "Per alcuni è la prima denominazione al mondo, ma il Chianti, delimitato nel 1716, non è d’accordo."
+  },
+  {
+   "scene": "where",
+   "text": "La zona è nel nord-est dell’Ungheria, con una piccola parte in Slovacchia."
+  },
+  {
+   "scene": "aszu",
+   "text": "Il vino più famoso è l’Aszú: gli acini colpiti dalla muffa nobile si raccolgono a mano, uno per uno.",
+   "say": "Il vino più famoso è l’<sub alias=\"Àssu\">Aszú</sub>: gli acini colpiti dalla muffa nobile si raccolgono a mano, uno per uno."
+  },
+  {
+   "scene": "oldest",
+   "text": "È considerato il più antico vino al mondo fatto con uve colpite dalla muffa nobile."
+  },
+  {
+   "scene": "furmint",
+   "text": "L’uva principale è il Furmint.",
+   "say": "L’uva principale è il <sub alias=\"Fùrmint\">Furmint</sub>."
+  },
+  {
+   "scene": "unesco",
+   "text": "Dal 2002 il suo paesaggio è patrimonio dell’umanità."
+  },
+  {
+   "scene": "louis",
+   "text": "E secondo la tradizione, Luigi XIV lo chiamò vino dei re, re dei vini.",
+   "say": "E secondo la tradizione, Luigi quattordicesimo lo chiamò vino dei re, re dei vini."
+  },
+  {
+   "scene": "pay",
+   "text": "Un dolce con trecento anni di regole."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "topic": "cerasuolo",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "cerasuolo",
+ "labels": {
+  "a1": "Cerasuolo di Vittoria",
+  "a2": "l’unica DOCG della Sicilia",
+  "name": "cerasuolo = color ciliegia",
+  "doc": "DOC 1973",
+  "docg": "DOCG 2005",
+  "nero": "Nero d’Avola 50–70%",
+  "frap": "Frappato: il resto",
+  "roles": "corpo e tannini · profumi floreali",
+  "where": "Vittoria · Sicilia sud-orientale",
+  "alc": "almeno 13% vol",
+  "amph": "anche in anfora",
+  "end1": "Un’isola,",
+  "end2": "una sola DOCG"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "La Sicilia ha una sola DOCG: il Cerasuolo di Vittoria.",
+   "say": "La Sicilia ha una sola <sub alias=\"di o ci gi\">DOCG</sub>: il Cerasuolo di Vittoria."
+  },
+  {
+   "scene": "name",
+   "text": "Cerasuolo vuol dire color ciliegia, come il colore di questo rosso."
+  },
+  {
+   "scene": "doc",
+   "text": "Nato come DOC nel 1973, è diventato DOCG nel 2005.",
+   "say": "Nato come DOC nel 1973, è diventato <sub alias=\"di o ci gi\">DOCG</sub> nel 2005."
+  },
+  {
+   "scene": "blend",
+   "text": "È un blend di due uve: Nero d’Avola, dal 50 al 70%, e Frappato per il resto.",
+   "say": "È un blend di due uve: Nero d’Àvola, dal 50 al 70%, e Frappato per il resto."
+  },
+  {
+   "scene": "roles",
+   "text": "Il Nero d’Avola porta corpo e tannini; il Frappato, profumi floreali.",
+   "say": "Il Nero d’Àvola porta corpo e tannini; il Frappato, profumi floreali."
+  },
+  {
+   "scene": "where",
+   "text": "Si fa intorno a Vittoria, nel sud-est della Sicilia."
+  },
+  {
+   "scene": "alc",
+   "text": "Deve avere almeno il 13% di alcol."
+  },
+  {
+   "scene": "amph",
+   "text": "E qualche produttore lo fa affinare in anfore di terracotta, invece che nel legno."
+  },
+  {
+   "scene": "pay",
+   "text": "Un’isola, una sola DOCG.",
+   "say": "Un’isola, una sola <sub alias=\"di o ci gi\">DOCG</sub>."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

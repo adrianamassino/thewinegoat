@@ -1,0 +1,76 @@
+{
+ "topic": "greco",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "greco",
+ "labels": {
+  "a1": "Greco di Tufo",
+  "a2": "un bianco nato sul tufo",
+  "tuff": "tufo = cenere vulcanica compattata",
+  "sulfur": "zolfo sotto i vigneti",
+  "c800": "XIX secolo",
+  "doc": "DOC 1970",
+  "docg": "DOCG 2003",
+  "where": "8 comuni · Irpinia · Avellino",
+  "min85": "almeno 85% Greco",
+  "coda": "+ Coda di Volpe",
+  "origin": "i Pelasgi · Tessaglia",
+  "taste": "acidità vivace · minerale · mandorla amara",
+  "spum": "spumante: almeno 36 mesi sui lieviti",
+  "end1": "Un bianco",
+  "end2": "con le radici nel tufo"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "C’è un bianco campano che prende il nome da un paese costruito sul tufo: il Greco di Tufo."
+  },
+  {
+   "scene": "tuff",
+   "text": "Il tufo è cenere vulcanica compattata, e il paese di Tufo prende il nome proprio da questa roccia."
+  },
+  {
+   "scene": "sulfur",
+   "text": "E sotto molti vigneti ci sono giacimenti di zolfo, scoperti nell’Ottocento."
+  },
+  {
+   "scene": "doc",
+   "text": "È DOC dal 1970 e DOCG dal 2003.",
+   "say": "È DOC dal 1970 e <sub alias=\"di o ci gi\">DOCG</sub> dal 2003."
+  },
+  {
+   "scene": "where",
+   "text": "Si fa in otto comuni della provincia di Avellino, in Irpinia."
+  },
+  {
+   "scene": "grapes",
+   "text": "Almeno l’85% deve essere Greco; il resto può essere Coda di Volpe."
+  },
+  {
+   "scene": "origin",
+   "text": "Secondo la tradizione, il Greco arrivò in Campania con i Pelasgi, un antico popolo della Tessaglia.",
+   "say": "Secondo la tradizione, il Greco arrivò in Campania con i Pelàsgi, un antico popolo della Tessaglia."
+  },
+  {
+   "scene": "taste",
+   "text": "Ha un’acidità vivace, una nota minerale e un finale di mandorla amara."
+  },
+  {
+   "scene": "spum",
+   "text": "Esiste anche spumante, con almeno 36 mesi sui lieviti."
+  },
+  {
+   "scene": "pay",
+   "text": "Un bianco con le radici nel tufo."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

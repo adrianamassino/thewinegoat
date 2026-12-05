@@ -1,0 +1,74 @@
+{
+ "topic": "cesanese",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "cesanese",
+ "labels": {
+  "a1": "Cesanese del Piglio",
+  "a2": "il rosso DOCG del Lazio",
+  "doc": "DOC 1973",
+  "docg": "DOCG 2008",
+  "where": "Ciociaria · Frosinone",
+  "rome": "a est di Roma",
+  "comuni": "Piglio · Serrone · Acuto · Anagni · Paliano",
+  "min90": "almeno 90% Cesanese",
+  "romans": "citato dagli agronomi romani",
+  "taste": "viola · ciliegia nera · more · finale amarognolo",
+  "ris": "Superiore Riserva: 20 mesi, 6 in bottiglia",
+  "end1": "Il rosso DOCG",
+  "end2": "del Lazio"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Il Lazio ha un solo rosso DOCG: il Cesanese del Piglio.",
+   "say": "Il Lazio ha un solo rosso <sub alias=\"di o ci gi\">DOCG</sub>: il Cesanese del Piglio."
+  },
+  {
+   "scene": "docg",
+   "text": "Era DOC dal 1973, ed è diventato DOCG nel 2008.",
+   "say": "Era DOC dal 1973, ed è diventato <sub alias=\"di o ci gi\">DOCG</sub> nel 2008."
+  },
+  {
+   "scene": "where",
+   "text": "Si fa sulle colline a est di Roma, in provincia di Frosinone, in Ciociaria.",
+   "say": "Si fa sulle colline a est di Roma, in provincia di Frosinone, in Ciociarìa."
+  },
+  {
+   "scene": "comuni",
+   "text": "La zona comprende cinque comuni: Piglio, Serrone, Acuto, Anagni e Paliano.",
+   "say": "La zona comprende cinque comuni: Piglio, Serrone, Acuto, Anàgni e Paliàno."
+  },
+  {
+   "scene": "grape",
+   "text": "Deve avere almeno il 90% di Cesanese, di Affile o Comune.",
+   "say": "Deve avere almeno il 90% di Cesanese, di Àffile o Comune."
+  },
+  {
+   "scene": "romans",
+   "text": "Le prime notizie su quest’uva risalgono agli scrittori agricoli dell’antica Roma."
+  },
+  {
+   "scene": "taste",
+   "text": "Profuma di viola, di ciliegia nera e di more, con un’acidità viva e un finale un po’ amarognolo."
+  },
+  {
+   "scene": "ris",
+   "text": "La Superiore Riserva affina almeno venti mesi, di cui sei in bottiglia."
+  },
+  {
+   "scene": "pay",
+   "text": "Il rosso DOCG del Lazio.",
+   "say": "Il rosso <sub alias=\"di o ci gi\">DOCG</sub> del Lazio."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
