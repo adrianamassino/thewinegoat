@@ -1,0 +1,48 @@
+{
+ "var": "FRIULAROMAP",
+ "boxes": {
+  "fr": {
+   "lon": [
+    11.35,
+    12.45
+   ],
+   "lat": [
+    44.95,
+    45.65
+   ],
+   "w": 1000,
+   "tol": 0.001,
+   "countries": [
+    "ITA"
+   ],
+   "regions": {
+    "ITA": [
+     "Veneto",
+     "Emilia-Romagna"
+    ]
+   },
+   "provinces": {
+    "ITA": [
+     "Padova",
+     "Venezia",
+     "Rovigo",
+     "Vicenza"
+    ]
+   },
+   "pts": {
+    "padova": [
+     11.877,
+     45.408
+    ],
+    "bagnoli": [
+     11.883,
+     45.183
+    ],
+    "venezia": [
+     12.316,
+     45.44
+    ]
+   }
+  }
+ }
+}

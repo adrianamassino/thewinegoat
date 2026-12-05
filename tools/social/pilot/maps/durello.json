@@ -1,0 +1,49 @@
+{
+ "var": "DURELLOMAP",
+ "boxes": {
+  "ld": {
+   "lon": [
+    10.8,
+    11.8
+   ],
+   "lat": [
+    45.3,
+    45.9
+   ],
+   "w": 1000,
+   "tol": 0.0008,
+   "countries": [
+    "ITA"
+   ],
+   "regions": {
+    "ITA": [
+     "Veneto",
+     "Trentino-Alto Adige",
+     "Lombardia"
+    ]
+   },
+   "provinces": {
+    "ITA": [
+     "Verona",
+     "Vicenza",
+     "Trento"
+    ]
+   },
+   "lakes": "all",
+   "pts": {
+    "verona": [
+     10.992,
+     45.438
+    ],
+    "vicenza": [
+     11.546,
+     45.548
+    ],
+    "lessini": [
+     11.17,
+     45.64
+    ]
+   }
+  }
+ }
+}
