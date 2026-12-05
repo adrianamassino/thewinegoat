@@ -1,0 +1,71 @@
+{
+ "topic": "tartaro",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "tartaro",
+ "labels": {
+  "a1": "Cristalli",
+  "a2": "nel vino?",
+  "glass": "non è vetro",
+  "sugar": "non è zucchero",
+  "tart": "acido tartarico",
+  "cold": "freddo",
+  "crystals": "cristalli di tartaro",
+  "harmless": "innocui",
+  "cream": "cremor tartaro",
+  "near0": "vicino a 0 °C",
+  "before": "prima dell’imbottigliamento",
+  "white": "nei bianchi",
+  "red": "nei rossi",
+  "pour": "versa piano",
+  "end1": "Non è un difetto:",
+  "end2": "sono i diamanti del vino"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Hai trovato dei cristalli sul fondo della bottiglia o sul tappo? Niente paura."
+  },
+  {
+   "scene": "not",
+   "text": "Non sono vetro e non sono zucchero."
+  },
+  {
+   "scene": "what",
+   "text": "Sono cristalli di tartaro: vengono dall’acido tartarico, l’acido tipico dell’uva."
+  },
+  {
+   "scene": "cold",
+   "text": "Quando il vino diventa molto freddo, per esempio in frigorifero, il tartaro si separa e forma piccoli cristalli."
+  },
+  {
+   "scene": "harmless",
+   "text": "Sono del tutto innocui: è lo stesso cremor tartaro che si usa in cucina."
+  },
+  {
+   "scene": "stab",
+   "text": "Per evitarli, molte cantine raffreddano il vino vicino a zero gradi prima di imbottigliarlo."
+  },
+  {
+   "scene": "colour",
+   "text": "Nei vini bianchi sembrano zucchero, nei rossi prendono il colore del vino."
+  },
+  {
+   "scene": "pour",
+   "text": "Se ti danno fastidio, basta versare piano o usare un decanter."
+  },
+  {
+   "scene": "pay",
+   "text": "Non è un difetto: li chiamano i diamanti del vino."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

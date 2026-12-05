@@ -1,0 +1,83 @@
+{
+ "topic": "merlot",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "merlot",
+ "labels": {
+  "a1": "Merlot:",
+  "a2": "l’uva del merlo?",
+  "merle": "merle = merlo",
+  "bdx": "Bordeaux, riva destra",
+  "pom": "Pomerol · Saint-Émilion",
+  "early": "matura prima",
+  "cab": "Cabernet Sauvignon",
+  "clay": "argilla",
+  "soft": "tannini morbidi",
+  "plum": "prugna",
+  "cherry": "ciliegia nera",
+  "choc": "cioccolato",
+  "cf": "Cabernet Franc",
+  "mn": "Magdeleine Noire des Charentes",
+  "sib": "fratellastri",
+  "world": "tra le uve rosse più piantate",
+  "end1": "Morbido, generoso,",
+  "end2": "e con un nome da uccello"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Il nome Merlot viene forse dal merlo, l’uccello.",
+   "say": "Il nome <lang xml:lang=\"fr-FR\">Merlot</lang> viene forse dal merlo, l’uccello."
+  },
+  {
+   "scene": "merle",
+   "text": "In francese si dice merle, e si pensa che il nome venga dal colore scuro dei suoi acini.",
+   "say": "In francese si dice <lang xml:lang=\"fr-FR\">merle</lang>, e si pensa che il nome venga dal colore scuro dei suoi acini."
+  },
+  {
+   "scene": "bdx",
+   "text": "È l’uva più importante della riva destra di Bordeaux, a Pomerol e Saint-Émilion.",
+   "say": "È l’uva più importante della riva destra di <lang xml:lang=\"fr-FR\">Bordeaux</lang>, a <lang xml:lang=\"fr-FR\">Pomerol</lang> e <lang xml:lang=\"fr-FR\">Saint-Émilion</lang>."
+  },
+  {
+   "scene": "early",
+   "text": "Matura prima del Cabernet Sauvignon, e ama i terreni più freschi, di argilla.",
+   "say": "Matura prima del <lang xml:lang=\"fr-FR\">Cabernet Sauvignon</lang>, e ama i terreni più freschi, di argilla."
+  },
+  {
+   "scene": "soft",
+   "text": "Dà vini morbidi, con tannini meno duri."
+  },
+  {
+   "scene": "aromas",
+   "text": "Profuma di prugna, ciliegia nera e, con il legno, di cioccolato."
+  },
+  {
+   "scene": "parents",
+   "text": "Il DNA ha rivelato i suoi genitori: il Cabernet Franc e un’uva quasi sconosciuta, la Magdeleine Noire des Charentes.",
+   "say": "Il DNA ha rivelato i suoi genitori: il <lang xml:lang=\"fr-FR\">Cabernet Franc</lang> e un’uva quasi sconosciuta, la <lang xml:lang=\"fr-FR\">Magdeleine Noire des Charentes</lang>."
+  },
+  {
+   "scene": "sib",
+   "text": "Così è fratellastro del Cabernet Sauvignon: hanno un genitore in comune.",
+   "say": "Così è fratellastro del <lang xml:lang=\"fr-FR\">Cabernet Sauvignon</lang>: hanno un genitore in comune."
+  },
+  {
+   "scene": "world",
+   "text": "Oggi è una delle uve rosse più piantate al mondo."
+  },
+  {
+   "scene": "pay",
+   "text": "Morbido, generoso, e con un nome da uccello."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

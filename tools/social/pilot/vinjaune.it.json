@@ -1,0 +1,82 @@
+{
+ "topic": "vinjaune",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "vinjaune",
+ "labels": {
+  "a1": "Il vino",
+  "a2": "da 62 centilitri",
+  "jura": "Jura, Francia",
+  "vj": "vin jaune",
+  "sav": "Savagnin",
+  "barrel": "mai rabboccato",
+  "veil": "velo di lieviti",
+  "evap": "evaporazione",
+  "y6": "6 anni e 3 mesi",
+  "liter": "1 litro",
+  "cl62": "62 cl",
+  "clav": "clavelin",
+  "nut": "noce",
+  "curry": "curry",
+  "cc": "Château-Chalon",
+  "only": "solo vin jaune",
+  "end1": "Quello che resta di un litro,",
+  "end2": "dopo sei anni"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Nel Jura, in Francia, c’è un vino che si vende in bottiglie da 62 centilitri.",
+   "say": "Nel <lang xml:lang=\"fr-FR\">Jura</lang>, in Francia, c’è un vino che si vende in bottiglie da sessantadue centilitri."
+  },
+  {
+   "scene": "grape",
+   "text": "È il vin jaune, il vino giallo, fatto solo con l’uva Savagnin.",
+   "say": "È il <lang xml:lang=\"fr-FR\">vin jaune</lang>, il vino giallo, fatto solo con l’uva <lang xml:lang=\"fr-FR\">Savagnin</lang>."
+  },
+  {
+   "scene": "barrel",
+   "text": "Invecchia in botte per anni, senza mai essere rabboccato."
+  },
+  {
+   "scene": "veil",
+   "text": "Mentre una parte evapora, sulla superficie si forma un velo di lieviti che lo protegge dall’aria."
+  },
+  {
+   "scene": "time",
+   "text": "Può uscire solo dopo sei anni e tre mesi dalla vendemmia."
+  },
+  {
+   "scene": "why62",
+   "text": "E la bottiglia? Si racconta che 62 centilitri siano quello che resta di un litro dopo tutti quegli anni.",
+   "say": "E la bottiglia? Si racconta che sessantadue centilitri siano quello che resta di un litro dopo tutti quegli anni."
+  },
+  {
+   "scene": "clav",
+   "text": "Si chiama clavelin.",
+   "say": "Si chiama <lang xml:lang=\"fr-FR\">clavelin</lang>."
+  },
+  {
+   "scene": "aroma",
+   "text": "Profuma di noce, e a volte di curry."
+  },
+  {
+   "scene": "cc",
+   "text": "E a Château-Chalon si fa solo vin jaune.",
+   "say": "E a <lang xml:lang=\"fr-FR\">Château-Chalon</lang> si fa solo <lang xml:lang=\"fr-FR\">vin jaune</lang>."
+  },
+  {
+   "scene": "pay",
+   "text": "Quello che resta di un litro, dopo sei anni."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

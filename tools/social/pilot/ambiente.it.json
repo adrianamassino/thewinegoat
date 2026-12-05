@@ -1,0 +1,68 @@
+{
+ "topic": "ambiente",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "ambiente",
+ "labels": {
+  "a1": "Rosso a temperatura",
+  "a2": "ambiente?",
+  "old": "case di una volta",
+  "modern": "case di oggi",
+  "t1518": "15–18 °C",
+  "t22": "22 °C",
+  "alcohol": "si sente di più l’alcol",
+  "light": "rossi leggeri",
+  "t13": "circa 13 °C",
+  "whites": "bianchi",
+  "icy": "troppo freddo: meno profumi",
+  "fridge": "15 minuti in frigorifero",
+  "end1": "Temperatura ambiente sì,",
+  "end2": "ma di una cantina"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "«Il rosso si serve a temperatura ambiente». Ma quale ambiente?"
+  },
+  {
+   "scene": "old",
+   "text": "La regola nasce quando le case erano più fresche, senza il riscaldamento di oggi."
+  },
+  {
+   "scene": "temp",
+   "text": "Per i rossi strutturati l’ideale è tra 15 e 18 gradi.",
+   "say": "Per i rossi strutturati l’ideale è tra quindici e diciotto gradi."
+  },
+  {
+   "scene": "warm",
+   "text": "A 22 gradi, la temperatura di molte case, il vino sembra più alcolico e meno fresco.",
+   "say": "A ventidue gradi, la temperatura di molte case, il vino sembra più alcolico e meno fresco."
+  },
+  {
+   "scene": "light",
+   "text": "I rossi leggeri, come un Beaujolais, sono buoni anche più freschi, intorno ai 13 gradi.",
+   "say": "I rossi leggeri, come un <lang xml:lang=\"fr-FR\">Beaujolais</lang>, sono buoni anche più freschi, intorno ai tredici gradi."
+  },
+  {
+   "scene": "whites",
+   "text": "E i bianchi non vanno serviti gelati: troppo freddo spegne i profumi."
+  },
+  {
+   "scene": "trick",
+   "text": "Il trucco? Se il rosso è troppo caldo, mettilo un quarto d’ora in frigorifero."
+  },
+  {
+   "scene": "pay",
+   "text": "Temperatura ambiente sì, ma di una cantina."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
