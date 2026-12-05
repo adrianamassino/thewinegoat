@@ -1,0 +1,68 @@
+{
+ "topic": "aglianico",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "aglianico",
+ "labels": {
+  "a1": "Aglianico:",
+  "a2": "il Barolo del Sud",
+  "campania": "Campania · Taurasi",
+  "docg": "DOCG dal 1993",
+  "vulture": "Basilicata · Vulture",
+  "volcano": "vulcano spento",
+  "late": "vendemmia fino a novembre",
+  "tannin": "tannini potenti",
+  "acid": "tanta acidità",
+  "aging": "almeno 3 anni, 1 in legno",
+  "greek": "«ellenico»?",
+  "end1": "Un rosso del Sud",
+  "end2": "che sa aspettare"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Il Taurasi lo chiamano il Barolo del Sud. Il segreto è la sua uva: l’Aglianico."
+  },
+  {
+   "scene": "where",
+   "text": "In Campania, vicino ad Avellino, nasce il Taurasi: DOCG dal 1993."
+  },
+  {
+   "scene": "vulture",
+   "text": "In Basilicata cresce sul Vulture, un vulcano spento."
+  },
+  {
+   "scene": "late",
+   "text": "È tra le ultime uve a essere vendemmiate in Italia: a volte si arriva a novembre."
+  },
+  {
+   "scene": "struct",
+   "text": "Dà vini con tannini potenti e tanta acidità."
+  },
+  {
+   "scene": "aroma",
+   "text": "Profuma di ciliegia nera e prugna, e con gli anni di cuoio e tabacco."
+  },
+  {
+   "scene": "aging",
+   "text": "Il Taurasi deve invecchiare almeno tre anni, di cui uno in legno."
+  },
+  {
+   "scene": "name",
+   "text": "Il nome, secondo alcuni, verrebbe da «ellenico», greco: ma è solo un’ipotesi."
+  },
+  {
+   "scene": "pay",
+   "text": "Un rosso del Sud, che sa aspettare."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

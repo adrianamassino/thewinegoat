@@ -1,0 +1,68 @@
+{
+ "topic": "uvatavola",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "uvatavola",
+ "labels": {
+  "a1": "Uva da tavola",
+  "a2": "o uva da vino?",
+  "same": "stessa specie, varietà diverse",
+  "table": "uva da tavola",
+  "wine": "uva da vino",
+  "big": "acini grandi · buccia sottile · niente semi",
+  "small": "acini piccoli · buccia spessa · semi",
+  "skin": "colore · aromi · tannini",
+  "sweet": "più dolce",
+  "acid": "più acida",
+  "poor": "vino povero",
+  "end1": "Piccola, spessa e piena di semi:",
+  "end2": "l’uva perfetta per il vino"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Perché il vino non si fa con l’uva da tavola?"
+  },
+  {
+   "scene": "same",
+   "text": "Sono quasi sempre della stessa specie, la vite europea, ma sono varietà diverse."
+  },
+  {
+   "scene": "table",
+   "text": "L’uva da tavola ha acini grandi, buccia sottile e spesso niente semi."
+  },
+  {
+   "scene": "wine",
+   "text": "L’uva da vino ha acini piccoli, buccia spessa e semi."
+  },
+  {
+   "scene": "skin",
+   "text": "Ed è nella buccia che ci sono colore, aromi e tannini."
+  },
+  {
+   "scene": "sugar",
+   "text": "In più, alla vendemmia, l’uva da vino è più dolce e più acida."
+  },
+  {
+   "scene": "result",
+   "text": "Con l’uva da tavola si otterrebbe un vino povero di colore, di profumi e di alcol."
+  },
+  {
+   "scene": "eat",
+   "text": "E l’uva da vino si può mangiare? Sì: è buonissima, ma piena di semi."
+  },
+  {
+   "scene": "pay",
+   "text": "Piccola, spessa e piena di semi: l’uva perfetta per il vino."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

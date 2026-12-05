@@ -1,0 +1,67 @@
+{
+ "topic": "tappovite",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "tappovite",
+ "labels": {
+  "a1": "Tappo a vite:",
+  "a2": "vino scadente?",
+  "y70": "anni ’60–’70",
+  "y72": "1972 · Svizzera",
+  "clare": "Clare Valley · 2000",
+  "taint": "niente sapore di tappo",
+  "fresh": "freschezza",
+  "nz": "Nuova Zelanda: dall’1% al 70%",
+  "debate": "lungo invecchiamento: si discute",
+  "end1": "Non è il tappo",
+  "end2": "a fare il vino"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Il tappo a vite non vuol dire che il vino è scadente."
+  },
+  {
+   "scene": "born",
+   "text": "Per il vino nasce tra gli anni Sessanta e Settanta, da un’idea australiana e da un’azienda francese."
+  },
+  {
+   "scene": "first",
+   "text": "Il primo uso commerciale è del 1972, in Svizzera."
+  },
+  {
+   "scene": "clare",
+   "text": "Nel 2000, in Australia, i produttori di Riesling della Clare Valley lo scelsero per i loro vini.",
+   "say": "Nel 2000, in Australia, i produttori di <lang xml:lang=\"de-DE\">Riesling</lang> della <lang xml:lang=\"en-GB\">Clare Valley</lang> lo scelsero per i loro vini."
+  },
+  {
+   "scene": "taint",
+   "text": "Il motivo? Evitare il sapore di tappo, che può rovinare le bottiglie chiuse con il sughero."
+  },
+  {
+   "scene": "fresh",
+   "text": "Chiude bene e conserva la freschezza: è perfetto per i bianchi aromatici."
+  },
+  {
+   "scene": "nz",
+   "text": "In Nuova Zelanda è passato dall’1% delle bottiglie nel 2001 al 70% nel 2004."
+  },
+  {
+   "scene": "debate",
+   "text": "Per i vini da lunghissimo invecchiamento, invece, il dibattito è ancora aperto."
+  },
+  {
+   "scene": "pay",
+   "text": "Non è il tappo a fare il vino."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "topic": "nerodavola",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "nerodavola",
+ "labels": {
+  "a1": "Nero d’Avola:",
+  "a2": "il nero di Avola",
+  "avola": "Avola · Siracusa",
+  "y1696": "1696",
+  "calavrisi": "Calavrisi",
+  "calabrese": "Calabrese",
+  "notcal": "la Calabria non c’entra",
+  "island": "quasi tutta la Sicilia",
+  "full": "pieno e morbido",
+  "cherry": "ciliegia nera",
+  "plum": "prugna",
+  "spice": "spezie",
+  "sun": "sole e caldo",
+  "cerasuolo": "Cerasuolo di Vittoria",
+  "only": "l’unica DOCG della Sicilia",
+  "frappato": "Frappato",
+  "end1": "Il nero di Avola",
+  "end2": "ormai è di tutta la Sicilia"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Il nome dice da dove viene: Nero d’Avola, il nero di Avola."
+  },
+  {
+   "scene": "where",
+   "text": "Avola è una cittadina vicino a Siracusa, nel sud-est della Sicilia."
+  },
+  {
+   "scene": "y1696",
+   "text": "Se ne parla già nel 1696, con il nome di Calavrisi."
+  },
+  {
+   "scene": "calabrese",
+   "text": "Per questo lo chiamano anche Calabrese, ma la Calabria non c’entra: in dialetto voleva dire uva di Avola."
+  },
+  {
+   "scene": "island",
+   "text": "Oggi si coltiva in quasi tutta la Sicilia, e ama il sole e il caldo."
+  },
+  {
+   "scene": "style",
+   "text": "Dà rossi pieni e morbidi, di ciliegia nera, prugna e un tocco di spezie."
+  },
+  {
+   "scene": "cerasuolo",
+   "text": "E insieme al Frappato fa il Cerasuolo di Vittoria, l’unica DOCG della Sicilia."
+  },
+  {
+   "scene": "pay",
+   "text": "Il nero di Avola, ormai, è di tutta la Sicilia."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "topic": "vinsanto",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "vinsanto",
+ "labels": {
+  "a1": "Vin Santo:",
+  "a2": "un vino che si aspetta",
+  "dry": "uva appassita per mesi",
+  "grapes": "Trebbiano · Malvasia",
+  "mats": "graticci",
+  "barrels": "piccole botti, mai colmate",
+  "madre": "la madre",
+  "years": "almeno 3 anni",
+  "mass": "il vino della Messa",
+  "y1439": "1439 · Firenze",
+  "xantos": "Xantos?",
+  "cantucci": "cantucci",
+  "occhio": "Occhio di Pernice · Sangiovese",
+  "end1": "Un vino",
+  "end2": "che si aspetta per anni"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Il Vin Santo si fa con l’uva lasciata ad appassire per mesi."
+  },
+  {
+   "scene": "grapes",
+   "text": "In Toscana si usano soprattutto Trebbiano e Malvasia.",
+   "say": "In Toscana si usano soprattutto Trebbiano e Malvasìa."
+  },
+  {
+   "scene": "dry",
+   "text": "I grappoli si stendono su graticci o si appendono, in stanze ben ventilate."
+  },
+  {
+   "scene": "barrels",
+   "text": "Il mosto, dolcissimo, fermenta in piccole botti di legno, che non vengono colmate."
+  },
+  {
+   "scene": "madre",
+   "text": "Spesso con la madre: un fondo di Vin Santo delle annate precedenti."
+  },
+  {
+   "scene": "years",
+   "text": "E ci resta per anni: almeno tre, spesso molti di più."
+  },
+  {
+   "scene": "mass",
+   "text": "E il nome? La spiegazione più probabile è che si usasse per la Messa."
+  },
+  {
+   "scene": "legend",
+   "text": "Ma c’è anche una leggenda: nel 1439, a Firenze, un prelato greco l’avrebbe paragonato al vino di Xantos.",
+   "say": "Ma c’è anche una leggenda: nel 1439, a Firenze, un prelato greco l’avrebbe paragonato al vino di <lang xml:lang=\"el-GR\">Ξάνθος</lang>."
+  },
+  {
+   "scene": "cantucci",
+   "text": "E in Toscana si accompagna con i cantucci."
+  },
+  {
+   "scene": "pay",
+   "text": "Un vino che si aspetta per anni."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
