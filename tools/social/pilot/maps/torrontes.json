@@ -1,0 +1,6 @@
+{"var": "TORRONTESMAP", "boxes": {
+ "ar": {"lon": [-80, -50], "lat": [-56, -19], "w": 1000, "tol": 0.01,
+        "countries": ["ARG", "CHL", "BOL", "PRY", "BRA", "URY", "PER"],
+        "provinces": {"ARG": ["Salta"]},
+        "pts": {"salta": [-65.41, -24.79], "cafayate": [-65.97, -26.07], "mendoza": [-68.84, -32.89], "ac": [-64.5, -35.5]}}
+}}

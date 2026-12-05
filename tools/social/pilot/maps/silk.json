@@ -1,0 +1,5 @@
+{"var": "SILKMAP", "boxes": {
+ "w": {"lon": [-180, 180], "lat": [-57, 84], "w": 1000, "tol": 0.2, "land": true,
+       "countries": ["JPN", "CHN"],
+       "pts": {"fuji": [138.73, 35.36], "yamanashi": [138.57, 35.66], "xian": [108.94, 34.34], "samarkand": [66.96, 39.65], "caucasus": [44.8, 41.7], "nara": [135.8, 34.68]}}
+}}

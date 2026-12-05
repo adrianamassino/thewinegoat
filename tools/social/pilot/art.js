@@ -296,3 +296,22 @@ function flute(x, y, s, k, t, col = '#f2e2a0') {   // a Champagne flute, with bu
   c.strokeStyle = 'rgba(120,110,90,.55)'; c.lineWidth = 4; c.beginPath(); c.moveTo(-58, -260); c.bezierCurveTo(-62, -60, -44, 30, 0, 52); c.bezierCurveTo(44, 30, 62, -60, 58, -260); c.stroke();
   c.fillStyle = 'rgba(230,225,210,.9)'; rr(-5, 50, 10, 150, 4); c.fill(); c.beginPath(); c.ellipse(0, 204, 66, 14, 0, 0, 7); c.fill(); c.strokeStyle = 'rgba(120,110,90,.4)'; c.lineWidth = 3; c.stroke();
   c.fillStyle = 'rgba(255,255,255,.45)'; c.beginPath(); c.ellipse(-36, -150, 6, 60, .05, 0, 7); c.fill(); c.restore(); }
+Object.assign(ARO, {
+  sage(x, y, r) { c.save(); c.translate(x, y + r * .2); c.strokeStyle = '#6a7a5a'; c.lineWidth = r * .06; c.lineCap = 'round'; c.beginPath(); c.moveTo(0, r * .6); c.lineTo(0, -r * .5); c.stroke();
+    [[-1, -.35, -.5], [1, -.15, .5], [-1, .1, -.6], [1, .3, .6], [0, -.62, 0]].forEach(([sd, yy, rot]) => { c.save(); c.translate(sd * r * .22, yy * r); c.rotate(rot); c.fillStyle = '#9aab88'; c.beginPath(); c.ellipse(0, 0, r * .2, r * .4, 0, 0, 7); c.fill();
+      c.strokeStyle = 'rgba(70,90,60,.5)'; c.lineWidth = r * .025; c.beginPath(); c.moveTo(0, -r * .35); c.lineTo(0, r * .35); c.stroke(); c.restore(); }); c.restore(); },
+  yuzu(x, y, r) { c.save(); c.translate(x, y); const g = c.createRadialGradient(-r * .25, -r * .3, 4, 0, 0, r * .85); g.addColorStop(0, '#fff07a'); g.addColorStop(1, '#d8b41a'); c.fillStyle = g; c.beginPath(); c.arc(0, r * .05, r * .78, 0, 7); c.fill();
+    c.fillStyle = 'rgba(170,140,20,.35)'; for (let i = 0; i < 26; i++) { const an = i * 2.4, rad = r * .7 * Math.sqrt((i + .5) / 26); c.beginPath(); c.arc(Math.cos(an) * rad, r * .05 + Math.sin(an) * rad, r * .035, 0, 7); c.fill(); }
+    c.fillStyle = '#4f8a2a'; c.beginPath(); c.ellipse(r * .25, -r * .78, r * .3, r * .12, -.4, 0, 7); c.fill(); c.restore(); },
+  tomato(x, y, r) { c.save(); c.translate(x, y); [[-.32, .05, -.4], [.3, -.05, .5], [0, .3, .1]].forEach(([a, b, rot]) => { c.save(); c.translate(a * r, b * r); c.rotate(rot); c.fillStyle = '#a8321e'; c.beginPath(); c.ellipse(0, 0, r * .4, r * .28, 0, 0, 7); c.fill();
+      c.fillStyle = 'rgba(255,170,120,.35)'; c.beginPath(); c.ellipse(-r * .08, -r * .06, r * .2, r * .1, 0, 0, 7); c.fill(); c.strokeStyle = 'rgba(90,20,10,.5)'; c.lineWidth = r * .03; c.beginPath(); c.ellipse(0, 0, r * .3, r * .18, 0, 0, 7); c.stroke(); c.restore(); }); c.restore(); },
+  olive(x, y, r) { c.save(); c.translate(x, y); c.strokeStyle = '#6a5a3a'; c.lineWidth = r * .05; c.beginPath(); c.moveTo(-r * .7, -r * .5); c.quadraticCurveTo(0, -r * .7, r * .7, -r * .4); c.stroke();
+    [[-.45, -.62, .5], [.35, -.58, -.4]].forEach(([a, b, rot]) => { c.save(); c.translate(a * r, b * r); c.rotate(rot); c.fillStyle = '#7a8a4a'; c.beginPath(); c.ellipse(0, 0, r * .32, r * .09, 0, 0, 7); c.fill(); c.restore(); });
+    [[-.25, .1, '#4a5a2a'], [.25, .2, '#2a2a1a']].forEach(([a, b, col]) => { const g = c.createRadialGradient(a * r - r * .1, b * r - r * .1, 2, a * r, b * r, r * .35); g.addColorStop(0, '#9aaa5a'); g.addColorStop(1, col); c.fillStyle = g; c.beginPath(); c.ellipse(a * r, b * r, r * .26, r * .34, .2, 0, 7); c.fill(); }); c.restore(); },
+  jasmine(x, y, r) { c.save(); c.translate(x, y); for (let i = 0; i < 5; i++) { c.save(); c.rotate(i * Math.PI * 2 / 5 + .3); c.fillStyle = '#fffef8'; c.strokeStyle = '#e6dcc4'; c.lineWidth = r * .03; c.beginPath(); c.moveTo(0, 0); c.bezierCurveTo(r * .22, -r * .2, r * .2, -r * .7, 0, -r * .8); c.bezierCurveTo(-r * .2, -r * .7, -r * .22, -r * .2, 0, 0); c.fill(); c.stroke(); c.restore(); }
+    c.fillStyle = '#f2e6a0'; c.beginPath(); c.arc(0, 0, r * .1, 0, 7); c.fill(); c.restore(); },
+  grape(x, y, r) { c.save(); c.translate(x, y + r * .08); c.scale(r / 120, r / 120); grapes(0, 0, 1, GR.gold, 0, 1); c.restore(); },
+  salt(x, y, r) { c.save(); c.translate(x, y + r * .1); for (let i = 0; i < 9; i++) { const a = (rnd(i) - .5) * r * 1.1, b = (rnd(i + 4) - .5) * r * .7, z = r * (.12 + rnd(i + 8) * .14); c.save(); c.translate(a, b); c.rotate(rnd(i + 2) * 2);
+      c.fillStyle = '#ffffff'; c.strokeStyle = '#c8d4da'; c.lineWidth = r * .02; c.fillRect(-z / 2, -z / 2, z, z); c.strokeRect(-z / 2, -z / 2, z, z); c.restore(); } c.restore(); },
+});
+const flagJP = (x, y, w, k) => flagHorz(x, y, w, k, ['#ffffff'], (fw, fh) => { c.fillStyle = '#bc002d'; c.beginPath(); c.arc(0, 0, fh * .3, 0, 7); c.fill(); });

@@ -1,0 +1,6 @@
+{"var": "MOSCATOMAP", "boxes": {
+ "it": {"lon": [4, 21], "lat": [34, 48.5], "w": 1000, "tol": 0.008,
+        "countries": ["ITA", "FRA", "CHE", "AUT", "SVN", "HRV", "TUN", "DZA", "LBY", "MLT", "SMR", "VAT", "MCO", "BIH", "MNE", "ALB", "GRC", "DEU", "LIE", "SRB", "HUN"],
+        "regions": {"ITA": ["Piemonte", "Sicily"]},
+        "pts": {"asti": [8.206, 44.9], "pantelleria": [11.95, 36.79], "ic": [12.4, 41.8], "sic": [13.4, 37.7]}}
+}}
