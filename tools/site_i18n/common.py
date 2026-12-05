@@ -63,7 +63,7 @@ def disclaimer(l):
     return DISC_EN
 
 
-APP_NATIVE = {'en': 'en', 'it': 'it', 'fr': 'fr', 'es': 'es', 'es-ar': 'es-ar'}
+APP_NATIVE = {'en': 'en', 'it': 'it', 'fr': 'fr', 'es': 'es', 'es-ar': 'es-ar', 'pt-br': 'pt'}   # Brazilian pages open the app's Portuguese
 
 
 def app_lang(l):
