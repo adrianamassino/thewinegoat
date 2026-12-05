@@ -1,0 +1,71 @@
+{
+ "topic": "chiaretto",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "chiaretto",
+ "labels": {
+  "a1": "Chiaretto di Bardolino",
+  "a2": "il rosato del lago di Garda",
+  "where": "sponda orientale del Garda · Verona",
+  "grapes": "Corvina · Rondinella",
+  "skins": "poche ore sulle bucce",
+  "dry": "secco: massimo 9 g/l di zucchero",
+  "y2014": "2014: la Chiaretto Revolution",
+  "y2018": "dal 2018: Chiaretto di Bardolino",
+  "roman": "rosato sul Garda dall’epoca romana",
+  "end1": "Un rosato",
+  "end2": "con un nome tutto suo"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Sul lago di Garda c’è un rosato con un nome tutto suo: il Chiaretto di Bardolino."
+  },
+  {
+   "scene": "where",
+   "text": "Si fa sulla sponda orientale del lago, in provincia di Verona."
+  },
+  {
+   "scene": "grapes",
+   "text": "Le uve sono quelle del Bardolino: soprattutto Corvina, con Rondinella."
+  },
+  {
+   "scene": "skins",
+   "text": "Il mosto resta a contatto con le bucce solo per poche ore."
+  },
+  {
+   "scene": "color",
+   "text": "Per questo il colore è un rosa chiaro."
+  },
+  {
+   "scene": "dry",
+   "text": "È un vino secco: al massimo 9 grammi di zucchero per litro."
+  },
+  {
+   "scene": "y2014",
+   "text": "Nel 2014 è partita la Chiaretto Revolution, per dargli un’identità separata dal Bardolino rosso.",
+   "say": "Nel 2014 è partita la Chiaretto <lang xml:lang=\"en-US\">Revolution</lang>, per dargli un’identità separata dal Bardolino rosso."
+  },
+  {
+   "scene": "y2018",
+   "text": "E dal 2018 la denominazione si chiama ufficialmente Chiaretto di Bardolino."
+  },
+  {
+   "scene": "roman",
+   "text": "Si dice che sul Garda il rosato si facesse già in epoca romana."
+  },
+  {
+   "scene": "pay",
+   "text": "Un rosato con un nome tutto suo."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "topic": "classificazione",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "classificazione",
+ "labels": {
+  "a1": "DOCG, DOC, IGT",
+  "a2": "la piramide dei vini italiani",
+  "base": "Vino",
+  "igt": "IGT = IGP",
+  "doc": "DOC",
+  "docg": "DOCG",
+  "dop": "DOC + DOCG = DOP",
+  "seven": "DOC da almeno 7 anni",
+  "seal": "contrassegno numerato",
+  "first": "1980: le prime DOCG",
+  "count": "circa 80 DOCG · oltre 330 DOC",
+  "end1": "Quattro gradini,",
+  "end2": "dal vino alla DOCG"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "DOCG, DOC, IGT: che cosa vogliono dire queste sigle sull’etichetta? Sono i gradini di una piramide.",
+   "say": "<sub alias=\"di o ci gi\">DOCG</sub>, DOC, <sub alias=\"i gi ti\">IGT</sub>: che cosa vogliono dire queste sigle sull’etichetta? Sono i gradini di una piramide."
+  },
+  {
+   "scene": "base",
+   "text": "Alla base c’è il vino senza denominazione."
+  },
+  {
+   "scene": "igt",
+   "text": "Poi l’IGT, Indicazione Geografica Tipica: in Europa è un’IGP.",
+   "say": "Poi l’<sub alias=\"i gi ti\">IGT</sub>, Indicazione Geografica Tipica: in Europa è un’<sub alias=\"i gi pi\">IGP</sub>."
+  },
+  {
+   "scene": "doc",
+   "text": "Sopra c’è la DOC, Denominazione di Origine Controllata."
+  },
+  {
+   "scene": "docg",
+   "text": "E in cima la DOCG, dove la G sta per Garantita.",
+   "say": "E in cima la <sub alias=\"di o ci gi\">DOCG</sub>, dove la <sub alias=\"gi\">G</sub> sta per Garantita."
+  },
+  {
+   "scene": "dop",
+   "text": "Per l’Unione Europea, DOC e DOCG sono entrambe DOP.",
+   "say": "Per l’Unione Europea, DOC e <sub alias=\"di o ci gi\">DOCG</sub> sono entrambe DOP."
+  },
+  {
+   "scene": "seven",
+   "text": "Per diventare DOCG, un vino deve essere DOC da almeno sette anni.",
+   "say": "Per diventare <sub alias=\"di o ci gi\">DOCG</sub>, un vino deve essere DOC da almeno sette anni."
+  },
+  {
+   "scene": "seal",
+   "text": "E ogni bottiglia di DOCG porta un contrassegno con un numero.",
+   "say": "E ogni bottiglia di <sub alias=\"di o ci gi\">DOCG</sub> porta un contrassegno con un numero."
+  },
+  {
+   "scene": "first",
+   "text": "Le prime DOCG arrivarono nel 1980: tra queste Barolo, Brunello di Montalcino e Vino Nobile di Montepulciano.",
+   "say": "Le prime <sub alias=\"di o ci gi\">DOCG</sub> arrivarono nel 1980: tra queste Barolo, Brunello di Montalcino e Vino Nobile di Montepulciano."
+  },
+  {
+   "scene": "count",
+   "text": "Oggi le DOCG sono circa ottanta, e le DOC più di trecentotrenta.",
+   "say": "Oggi le <sub alias=\"di o ci gi\">DOCG</sub> sono circa ottanta, e le DOC più di trecentotrenta."
+  },
+  {
+   "scene": "pay",
+   "text": "Quattro gradini, dal vino alla DOCG.",
+   "say": "Quattro gradini, dal vino alla <sub alias=\"di o ci gi\">DOCG</sub>."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

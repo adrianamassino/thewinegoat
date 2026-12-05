@@ -1,0 +1,70 @@
+{
+ "topic": "malanotte",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "malanotte",
+ "labels": {
+  "a1": "Piave Malanotte",
+  "a2": "il Raboso che appassisce",
+  "docg": "DOCG dal 2010",
+  "grape": "Raboso Piave: almeno il 70%",
+  "traits": "acidità molto alta · tannini decisi",
+  "dried": "15–30% delle uve appassite",
+  "ageing": "36 mesi: 12 in botte, 4 in bottiglia",
+  "zone": "lungo il Piave · Treviso e Venezia",
+  "name": "Borgo Malanotte · Tezze di Piave",
+  "end1": "Un rosso deciso",
+  "end2": "dalle rive del Piave"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Nel Veneto c’è un rosso fatto con un’uva dall’acidità altissima, il Raboso: è il Piave Malanotte.",
+   "say": "Nel Veneto c’è un rosso fatto con un’uva dall’acidità altissima, il Rabóso: è il Piave Malanòtte."
+  },
+  {
+   "scene": "docg",
+   "text": "È DOCG dalla fine del 2010.",
+   "say": "È <sub alias=\"di o ci gi\">DOCG</sub> dalla fine del 2010."
+  },
+  {
+   "scene": "grape",
+   "text": "Almeno il 70% è Raboso Piave; il resto può essere Raboso Veronese.",
+   "say": "Almeno il 70% è Rabóso Piave; il resto può essere Rabóso Veronese."
+  },
+  {
+   "scene": "traits",
+   "text": "È un’uva con un’acidità molto alta e tannini decisi."
+  },
+  {
+   "scene": "dried",
+   "text": "Tra il 15 e il 30% delle uve deve appassire sui graticci, prima della pigiatura."
+  },
+  {
+   "scene": "ageing",
+   "text": "Il vino matura almeno 36 mesi, di cui 12 in botte e 4 in bottiglia."
+  },
+  {
+   "scene": "zone",
+   "text": "Si fa lungo il fiume Piave, nelle province di Treviso e Venezia."
+  },
+  {
+   "scene": "name",
+   "text": "Il nome viene da Borgo Malanotte, a Tezze di Piave, legato alla famiglia Malanotti.",
+   "say": "Il nome viene da Borgo Malanòtte, a Tezze di Piave, legato alla famiglia Malanòtti."
+  },
+  {
+   "scene": "pay",
+   "text": "Un rosso deciso, dalle rive del Piave."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

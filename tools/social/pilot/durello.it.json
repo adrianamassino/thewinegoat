@@ -1,0 +1,75 @@
+{
+ "topic": "durello",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "durello",
+ "labels": {
+  "a1": "Lessini Durello",
+  "a2": "lo spumante dalla buccia dura",
+  "name": "Durella: da «dura»",
+  "acid": "buccia spessa · acidità altissima",
+  "where": "Monti Lessini · 250–800 metri",
+  "soil": "basalto vulcanico",
+  "doc": "DOC dal 1987",
+  "grape": "Durella: almeno l’85%",
+  "methods": "metodo Martinotti · metodo classico",
+  "lees": "classico: 24 mesi · Riserva: 36",
+  "end1": "Uno spumante",
+  "end2": "dalla buccia dura"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Tra Verona e Vicenza c’è uno spumante fatto con un’uva dalla buccia dura: il Lessini Durello.",
+   "say": "Tra Verona e Vicenza c’è uno spumante fatto con un’uva dalla buccia dura: il Lèssini Durello."
+  },
+  {
+   "scene": "name",
+   "text": "L’uva si chiama Durella, e il nome viene proprio da «dura».",
+   "say": "L’uva si chiama Durèlla, e il nome viene proprio da «dura»."
+  },
+  {
+   "scene": "acid",
+   "text": "Ha la buccia spessa e un’acidità altissima."
+  },
+  {
+   "scene": "where",
+   "text": "Cresce sui Monti Lessini, a nord di Verona e Vicenza, tra 250 e 800 metri.",
+   "say": "Cresce sui Monti Lèssini, a nord di Verona e Vicenza, tra 250 e 800 metri."
+  },
+  {
+   "scene": "soil",
+   "text": "E i suoli sono soprattutto di basalto vulcanico."
+  },
+  {
+   "scene": "doc",
+   "text": "La DOC è nata nel 1987."
+  },
+  {
+   "scene": "grape",
+   "text": "Deve avere almeno l’85% di Durella.",
+   "say": "Deve avere almeno l’85% di Durèlla."
+  },
+  {
+   "scene": "methods",
+   "text": "Si fa con il metodo Martinotti, in autoclave, oppure con il metodo classico."
+  },
+  {
+   "scene": "lees",
+   "text": "Il metodo classico resta almeno 24 mesi sui lieviti, la Riserva almeno 36."
+  },
+  {
+   "scene": "pay",
+   "text": "Uno spumante dalla buccia dura."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

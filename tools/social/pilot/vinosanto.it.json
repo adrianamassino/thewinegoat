@@ -1,0 +1,69 @@
+{
+ "topic": "vinosanto",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "vinosanto",
+ "labels": {
+  "a1": "Vino Santo Trentino",
+  "a2": "il dolce delle uve appassite",
+  "grape": "Nosiola: almeno l’85%",
+  "zone": "a nord del lago di Garda",
+  "arele": "graticci: le arele",
+  "feb": "pigiatura dal 1° febbraio",
+  "yield": "massimo 30 litri ogni 100 kg d’uva",
+  "alcohol": "almeno 16 gradi in tutto",
+  "release": "in vendita dal terzo anno",
+  "end1": "Un vino dolce",
+  "end2": "che sa aspettare"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In Trentino c’è un vino dolce fatto con uve lasciate appassire per mesi: il Vino Santo."
+  },
+  {
+   "scene": "grape",
+   "text": "Si fa con almeno l’85% di Nosiola, un’uva bianca.",
+   "say": "Si fa con almeno l’85% di Nosiòla, un’uva bianca."
+  },
+  {
+   "scene": "zone",
+   "text": "Le vigne sono a nord del lago di Garda, tra Arco, Riva, Dro e Vezzano.",
+   "say": "Le vigne sono a nord del lago di Garda, tra Arco, Riva, Dro e Vezzàno."
+  },
+  {
+   "scene": "arele",
+   "text": "Dopo la vendemmia, le uve appassiscono su graticci chiamati arele.",
+   "say": "Dopo la vendemmia, le uve appassiscono su graticci chiamati arèle."
+  },
+  {
+   "scene": "feb",
+   "text": "E non si possono pigiare prima del primo febbraio."
+  },
+  {
+   "scene": "yield",
+   "text": "Da cento chili d’uva si ottengono al massimo trenta litri di vino."
+  },
+  {
+   "scene": "alcohol",
+   "text": "Deve avere almeno 16 gradi in tutto, tra alcol e zucchero."
+  },
+  {
+   "scene": "release",
+   "text": "E si può vendere solo dal terzo anno dopo la vendemmia."
+  },
+  {
+   "scene": "pay",
+   "text": "Un vino dolce che sa aspettare."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

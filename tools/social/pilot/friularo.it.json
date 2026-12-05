@@ -1,0 +1,72 @@
+{
+ "topic": "friularo",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "friularo",
+ "labels": {
+  "a1": "Bagnoli Friularo",
+  "a2": "il rosso nato dalle paludi",
+  "grape": "Friularo = Raboso Piave · almeno 90%",
+  "docg": "DOC 1995 · DOCG 2011",
+  "zone": "14 comuni · Classico: Bagnoli di Sopra",
+  "monks": "954: i monaci benedettini",
+  "late": "Vendemmia Tardiva: dopo l’11 novembre",
+  "ageing": "Friularo: 12 mesi · Riserva: 24",
+  "viajo": "«vin da viajo»: vino da viaggio",
+  "end1": "Un rosso",
+  "end2": "nato dalle paludi"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In provincia di Padova c’è un rosso dal nome curioso: il Bagnoli Friularo.",
+   "say": "In provincia di Padova c’è un rosso dal nome curioso: il Bagnoli Friulàro."
+  },
+  {
+   "scene": "grape",
+   "text": "Friularo è il nome locale del Raboso Piave, che deve essere almeno il 90%.",
+   "say": "Friulàro è il nome locale del Rabóso Piave, che deve essere almeno il 90%."
+  },
+  {
+   "scene": "docg",
+   "text": "È DOC dal 1995 e DOCG dal 2011.",
+   "say": "È DOC dal 1995 e <sub alias=\"di o ci gi\">DOCG</sub> dal 2011."
+  },
+  {
+   "scene": "zone",
+   "text": "Si fa in quattordici comuni, e la versione Classico solo a Bagnoli di Sopra."
+  },
+  {
+   "scene": "monks",
+   "text": "Il primo documento è del 954, quando i monaci benedettini bonificavano queste paludi."
+  },
+  {
+   "scene": "late",
+   "text": "La Vendemmia Tardiva si raccoglie dopo l’11 novembre, San Martino.",
+   "say": "La Vendemmia Tardiva si raccoglie dopo l’undici novembre, San Martino."
+  },
+  {
+   "scene": "ageing",
+   "text": "Il Friularo matura almeno 12 mesi, la Riserva almeno 24.",
+   "say": "Il Friulàro matura almeno 12 mesi, la Riserva almeno 24."
+  },
+  {
+   "scene": "viajo",
+   "text": "Lo chiamavano «vin da viajo», vino da viaggio, perché reggeva i lunghi viaggi per mare.",
+   "say": "Lo chiamavano «vin da <sub alias=\"viàio\">viajo</sub>», vino da viaggio, perché reggeva i lunghi viaggi per mare."
+  },
+  {
+   "scene": "pay",
+   "text": "Un rosso nato dalle paludi."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
