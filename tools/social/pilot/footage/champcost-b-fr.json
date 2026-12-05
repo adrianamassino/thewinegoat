@@ -1,0 +1,41 @@
+{
+ "name": "champcost-b-fr",
+ "dur": 109.52,
+ "shots": [
+  {
+   "at": 0.0,
+   "end": 3.32,
+   "src": "mixkit",
+   "id": 51571,
+   "q": "1080",
+   "in": 3.0,
+   "note": "pour into a crystal glass (vertical)"
+  },
+  {
+   "at": 3.12,
+   "end": 5.33,
+   "src": "pixabay",
+   "id": 360174,
+   "in": 1.0,
+   "fade": 0.3,
+   "note": "champagne tower (vertical)"
+  },
+  {
+   "at": 90.87,
+   "end": 97.01,
+   "src": "pixabay",
+   "id": 337476,
+   "in": 0.0,
+   "note": "flute on beige (4K vertical), slowed a little to cover the longer ending",
+   "speed": 0.798
+  }
+ ],
+ "proxies": [
+  0.5,
+  2.0,
+  4.12,
+  4.83,
+  91.57,
+  96.31
+ ]
+}
