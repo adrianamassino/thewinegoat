@@ -1,0 +1,125 @@
+{
+ "id": "grappoli",
+ "lang": "it",
+ "topic": "grappoli",
+ "labels": {
+  "a1": "Quanta uva",
+  "a2": "in una bottiglia?",
+  "kg": "≈ 1,2 kg",
+  "cornell": "Cornell University",
+  "kg900": "≈ 900 kg di uva",
+  "b750": "≈ 750 bottiglie",
+  "berries": "600–800 acini",
+  "glass100": "più di 100 acini in un bicchiere",
+  "skins": "bucce",
+  "seeds": "semi",
+  "stems": "raspi",
+  "pomace": "le vinacce",
+  "free": "mosto fiore",
+  "dried": "uve appassite",
+  "water": "meno acqua, meno peso",
+  "doc": "Disciplinare",
+  "yield": "resa massima per ettaro",
+  "many": "tanta uva",
+  "few": "poca uva",
+  "conc": "meno uva, più concentrata",
+  "end1": "In ogni bottiglia,",
+  "end2": "più di un chilo d’uva"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Quanta uva c’è in una bottiglia di vino?",
+   "t": 0.35,
+   "d": 2.018
+  },
+  {
+   "i": 1,
+   "scene": "hook",
+   "text": "Circa un chilo e duecento grammi.",
+   "t": 2.568,
+   "d": 2.04
+  },
+  {
+   "i": 2,
+   "scene": "calc",
+   "text": "Lo calcola la Cornell University: da circa novecento chili d’uva escono più o meno settecentocinquanta bottiglie.",
+   "t": 5.027,
+   "d": 6.495
+  },
+  {
+   "i": 3,
+   "scene": "berries",
+   "text": "Cioè, in ogni bottiglia, tra seicento e ottocento acini.",
+   "t": 11.943,
+   "d": 3.943
+  },
+  {
+   "i": 4,
+   "scene": "glass",
+   "text": "E in un solo bicchiere ce ne sono più di cento.",
+   "t": 16.306,
+   "d": 2.384
+  },
+  {
+   "i": 5,
+   "scene": "rest",
+   "text": "Non tutto diventa vino: restano bucce, semi e raspi, le vinacce.",
+   "t": 19.11,
+   "d": 4.661
+  },
+  {
+   "i": 6,
+   "scene": "free",
+   "text": "Il primo succo, che esce quasi senza pressare, si chiama mosto fiore.",
+   "t": 24.191,
+   "d": 4.34
+  },
+  {
+   "i": 7,
+   "scene": "dried",
+   "text": "Per i vini da uve appassite ne serve molta di più: l’uva perde acqua, e quindi peso.",
+   "t": 28.951,
+   "d": 5.026
+  },
+  {
+   "i": 8,
+   "scene": "rules",
+   "text": "E in Italia i disciplinari fissano quanta uva si può raccogliere, al massimo, per ettaro.",
+   "t": 34.398,
+   "d": 5.183
+  },
+  {
+   "i": 9,
+   "scene": "less",
+   "text": "Meno uva per pianta, di solito, vuol dire uva più concentrata.",
+   "t": 40.0,
+   "d": 4.241
+  },
+  {
+   "i": 10,
+   "scene": "pay",
+   "text": "In ogni bottiglia, più di un chilo d’uva.",
+   "t": 44.662,
+   "d": 2.524
+  },
+  {
+   "i": 11,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 47.886,
+   "d": 0.902
+  },
+  {
+   "i": 12,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 49.688,
+   "d": 5.154
+  }
+ ],
+ "dur": 58.04,
+ "voiceEnd": 54.84
+}

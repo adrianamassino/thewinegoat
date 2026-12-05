@@ -1,0 +1,145 @@
+{
+ "id": "verde",
+ "lang": "it",
+ "topic": "verde",
+ "labels": {
+  "a1": "Vinho Verde",
+  "a2": "non è verde",
+  "young": "verde = giovane",
+  "portugal": "Portogallo",
+  "minho": "Minho",
+  "rain": "qui piove molto",
+  "harvest": "vendemmia",
+  "months": "3–6 mesi",
+  "release": "in commercio",
+  "white": "bianco",
+  "rose": "rosato",
+  "red": "rosso",
+  "mostly": "quasi sempre bianco",
+  "light": "leggero",
+  "abv": "8,5–11% vol",
+  "fizz": "leggero frizzante",
+  "once": "un tempo: in bottiglia",
+  "now": "oggi: CO₂ aggiunta",
+  "high": "viti in alto",
+  "crops": "sotto: ortaggi e mais",
+  "alvarinho": "Alvarinho",
+  "loureiro": "Loureiro",
+  "arinto": "Arinto",
+  "moncao": "Monção e Melgaço",
+  "spain": "Spagna",
+  "same": "= Albariño",
+  "end1": "Verde è un’età,",
+  "end2": "non un colore"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Il Vinho Verde non è verde.",
+   "t": 0.35,
+   "d": 1.679
+  },
+  {
+   "i": 1,
+   "scene": "hook",
+   "text": "«Verde», qui, vuol dire giovane.",
+   "t": 2.229,
+   "d": 2.643
+  },
+  {
+   "i": 2,
+   "scene": "where",
+   "text": "Nasce nell’estremo nord del Portogallo, nel Minho, dove piove molto.",
+   "t": 5.291,
+   "d": 4.494
+  },
+  {
+   "i": 3,
+   "scene": "young",
+   "text": "Tradizionalmente esce da tre a sei mesi dopo la vendemmia.",
+   "t": 10.206,
+   "d": 3.096
+  },
+  {
+   "i": 4,
+   "scene": "white",
+   "text": "Può essere bianco, rosato o rosso, ma quasi sempre è bianco.",
+   "t": 13.722,
+   "d": 4.105
+  },
+  {
+   "i": 5,
+   "scene": "light",
+   "text": "I bianchi sono spesso leggeri: tra otto gradi e mezzo e undici.",
+   "t": 18.247,
+   "d": 3.784
+  },
+  {
+   "i": 6,
+   "scene": "spritz",
+   "text": "E molti hanno un leggero frizzante.",
+   "t": 22.451,
+   "d": 1.964
+  },
+  {
+   "i": 7,
+   "scene": "co2",
+   "text": "Un tempo nasceva da una fermentazione in bottiglia; oggi, di solito, si aggiunge anidride carbonica.",
+   "t": 24.835,
+   "d": 6.471
+  },
+  {
+   "i": 8,
+   "scene": "trees",
+   "text": "E le viti? Un tempo le facevano salire in alto: sugli alberi, sui recinti, perfino sui pali del telefono.",
+   "t": 31.725,
+   "d": 7.028
+  },
+  {
+   "i": 9,
+   "scene": "crops",
+   "text": "Così sotto restava la terra per coltivare ortaggi e mais.",
+   "t": 39.173,
+   "d": 3.286
+  },
+  {
+   "i": 10,
+   "scene": "grapes",
+   "text": "Le uve più note sono Alvarinho, Loureiro e Arinto.",
+   "t": 42.88,
+   "d": 3.232
+  },
+  {
+   "i": 11,
+   "scene": "alv",
+   "text": "L’Alvarinho, nella zona di Monção e Melgaço, è la stessa uva che in Spagna si chiama Albariño.",
+   "t": 46.532,
+   "d": 5.373
+  },
+  {
+   "i": 12,
+   "scene": "pay",
+   "text": "Giovane, fresco, leggero: verde è un’età, non un colore.",
+   "t": 52.325,
+   "d": 4.841
+  },
+  {
+   "i": 13,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 57.866,
+   "d": 0.902
+  },
+  {
+   "i": 14,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 59.668,
+   "d": 5.154
+  }
+ ],
+ "dur": 68.02,
+ "voiceEnd": 64.82
+}

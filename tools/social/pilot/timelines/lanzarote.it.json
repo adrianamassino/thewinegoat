@@ -1,0 +1,127 @@
+{
+ "id": "lanzarote",
+ "lang": "it",
+ "topic": "lanzarote",
+ "labels": {
+  "a1": "Viti nella cenere",
+  "a2": "di un vulcano",
+  "geria": "La Geria",
+  "lanza": "Lanzarote",
+  "canarie": "Isole Canarie (Spagna)",
+  "years": "1730–1736",
+  "volc": "più di 30 vulcani",
+  "quarter": "un quarto dell’isola sotto lava e cenere",
+  "rain": "meno di 150 mm di pioggia all’anno",
+  "ash": "cenere vulcanica",
+  "soil": "terra",
+  "holes": "buche profonde",
+  "wind": "vento",
+  "zoco": "zoco",
+  "cover": "la cenere fa da coperta",
+  "hum": "trattiene l’umidità",
+  "evap": "meno evaporazione",
+  "malv": "Malvasía Volcánica",
+  "own": "radici proprie",
+  "ungraft": "mai innestate",
+  "fao": "Patrimonio agricolo di importanza mondiale",
+  "faoyear": "FAO, 2025",
+  "end1": "Un vigneto",
+  "end2": "nato da un’eruzione"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Queste viti crescono dentro buche scavate nella cenere di un vulcano.",
+   "t": 0.35,
+   "d": 3.581
+  },
+  {
+   "i": 1,
+   "scene": "hook",
+   "text": "Siamo a La Geria, sull’isola di Lanzarote, nelle Canarie.",
+   "t": 4.131,
+   "d": 3.693
+  },
+  {
+   "i": 2,
+   "scene": "erupt",
+   "text": "Tra il 1730 e il 1736 eruttarono più di trenta vulcani, e un quarto dell’isola finì sotto lava e cenere.",
+   "t": 8.243,
+   "d": 7.785
+  },
+  {
+   "i": 3,
+   "scene": "dry",
+   "text": "E qui piove pochissimo: meno di centocinquanta millimetri all’anno.",
+   "t": 16.448,
+   "d": 4.119
+  },
+  {
+   "i": 4,
+   "scene": "holes",
+   "text": "Così i contadini scavarono buche profonde, per far arrivare le radici alla terra sotto la cenere.",
+   "t": 20.987,
+   "d": 5.245
+  },
+  {
+   "i": 5,
+   "scene": "zoco",
+   "text": "Ogni vite ha il suo muretto di pietra a mezzaluna, contro il vento: si chiama zoco.",
+   "t": 26.652,
+   "d": 4.795
+  },
+  {
+   "i": 6,
+   "scene": "ash",
+   "text": "E la cenere fa da coperta: trattiene l’umidità e riduce l’evaporazione.",
+   "t": 31.867,
+   "d": 4.319
+  },
+  {
+   "i": 7,
+   "scene": "grape",
+   "text": "L’uva simbolo dell’isola è la Malvasía Volcánica.",
+   "t": 36.606,
+   "d": 2.923
+  },
+  {
+   "i": 8,
+   "scene": "ungraft",
+   "text": "E qui le viti non sono mai state innestate su radici americane.",
+   "t": 39.949,
+   "d": 3.426
+  },
+  {
+   "i": 9,
+   "scene": "fao",
+   "text": "Dal 2025 la FAO lo inserisce tra i patrimoni agricoli di importanza mondiale.",
+   "t": 43.795,
+   "d": 4.69
+  },
+  {
+   "i": 10,
+   "scene": "pay",
+   "text": "Un vigneto nato da un’eruzione.",
+   "t": 48.904,
+   "d": 1.906
+  },
+  {
+   "i": 11,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 51.51,
+   "d": 0.902
+  },
+  {
+   "i": 12,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 53.312,
+   "d": 5.154
+  }
+ ],
+ "dur": 61.67,
+ "voiceEnd": 58.47
+}

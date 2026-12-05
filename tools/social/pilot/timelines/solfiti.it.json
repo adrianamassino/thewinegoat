@@ -1,0 +1,139 @@
+{
+ "id": "solfiti",
+ "lang": "it",
+ "topic": "solfiti",
+ "labels": {
+  "a1": "Contiene solfiti",
+  "a2": "perché?",
+  "back": "CONTIENE SOLFITI",
+  "sulfur": "zolfo + ossigeno",
+  "cons": "conservanti",
+  "o2": "ossigeno",
+  "bact": "batteri",
+  "yeast": "li producono anche i lieviti",
+  "all": "tutti i vini ne contengono",
+  "nosulf": "anche «senza solfiti aggiunti»",
+  "ten": "10 mg/L",
+  "must": "SCRITTA OBBLIGATORIA",
+  "eu": "in Europa",
+  "max": "limiti per i vini secchi",
+  "red": "rossi",
+  "wr": "bianchi e rosati",
+  "r150": "150 mg/L",
+  "w200": "200 mg/L",
+  "sweet": "dolci",
+  "more": "di più",
+  "red2": "rosso",
+  "white2": "bianco",
+  "apr2000": "fino a 2000 mg/kg",
+  "apr": "albicocca secca",
+  "who": "per chi è sensibile, come alcuni asmatici",
+  "myth": "di solito i solfiti non c’entrano",
+  "src": "fonte: EUFIC",
+  "end1": "Pochi milligrammi,",
+  "end2": "per proteggere il vino"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "«Contiene solfiti»: perché c’è scritto su quasi ogni bottiglia di vino?",
+   "t": 0.35,
+   "d": 4.033
+  },
+  {
+   "i": 1,
+   "scene": "what",
+   "text": "I solfiti sono sali dello zolfo, usati come conservanti.",
+   "t": 4.803,
+   "d": 3.807
+  },
+  {
+   "i": 2,
+   "scene": "why",
+   "text": "Nel vino proteggono dall’ossigeno e dai batteri che lo rovinerebbero.",
+   "t": 9.03,
+   "d": 3.627
+  },
+  {
+   "i": 3,
+   "scene": "yeast",
+   "text": "Ma un po’ di solfiti li producono anche i lieviti, durante la fermentazione.",
+   "t": 13.077,
+   "d": 4.28
+  },
+  {
+   "i": 4,
+   "scene": "all",
+   "text": "Per questo tutti i vini ne contengono, anche quelli senza solfiti aggiunti.",
+   "t": 17.777,
+   "d": 4.005
+  },
+  {
+   "i": 5,
+   "scene": "label",
+   "text": "In Europa, sopra i dieci milligrammi per litro, la scritta è obbligatoria.",
+   "t": 22.203,
+   "d": 4.726
+  },
+  {
+   "i": 6,
+   "scene": "limits",
+   "text": "E ci sono dei limiti: centocinquanta milligrammi per litro nei rossi secchi, duecento nei bianchi e nei rosati secchi.",
+   "t": 27.348,
+   "d": 6.846
+  },
+  {
+   "i": 7,
+   "scene": "sweet",
+   "text": "Nei vini dolci il limite è più alto.",
+   "t": 34.614,
+   "d": 2.132
+  },
+  {
+   "i": 8,
+   "scene": "apricot",
+   "text": "Un’albicocca secca, invece, può arrivare a duemila milligrammi per chilo.",
+   "t": 37.166,
+   "d": 4.453
+  },
+  {
+   "i": 9,
+   "scene": "who",
+   "text": "La scritta serve soprattutto a chi è sensibile, come alcune persone con l’asma.",
+   "t": 42.039,
+   "d": 4.434
+  },
+  {
+   "i": 10,
+   "scene": "head",
+   "text": "E il mal di testa? Secondo l’EUFIC, nella maggior parte dei casi i solfiti non c’entrano.",
+   "t": 46.893,
+   "d": 5.474
+  },
+  {
+   "i": 11,
+   "scene": "pay",
+   "text": "Pochi milligrammi, per proteggere il vino.",
+   "t": 52.787,
+   "d": 2.649
+  },
+  {
+   "i": 12,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 56.136,
+   "d": 0.902
+  },
+  {
+   "i": 13,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 57.938,
+   "d": 5.154
+  }
+ ],
+ "dur": 66.29,
+ "voiceEnd": 63.09
+}

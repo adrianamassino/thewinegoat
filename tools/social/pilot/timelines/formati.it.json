@@ -1,0 +1,123 @@
+{
+ "id": "formati",
+ "lang": "it",
+ "topic": "formati",
+ "labels": {
+  "a1": "Una bottiglia",
+  "a2": "da 15 litri",
+  "nab": "Nabuchodonosor",
+  "babylon": "re di Babilonia",
+  "std": "la bottiglia classica",
+  "magnum": "Magnum",
+  "jer": "Jéroboam",
+  "reh": "Réhoboam",
+  "mat": "Mathusalem",
+  "sal": "Salmanazar",
+  "bal": "Balthazar",
+  "bible": "Re e personaggi della Bibbia",
+  "bdx": "Bordeaux",
+  "jer5": "Jéroboam = 5 litri",
+  "slow": "evolve più lentamente",
+  "ratio": "ossigeno in proporzione al vino",
+  "more": "di più",
+  "less": "di meno",
+  "end1": "Più grande è la bottiglia,",
+  "end2": "più lento il tempo"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Esiste una bottiglia di Champagne da quindici litri.",
+   "t": 0.35,
+   "d": 2.87
+  },
+  {
+   "i": 1,
+   "scene": "hook",
+   "text": "E porta il nome di un re di Babilonia: Nabuchodonosor.",
+   "t": 3.42,
+   "d": 3.459
+  },
+  {
+   "i": 2,
+   "scene": "std",
+   "text": "La bottiglia classica contiene settantacinque centilitri.",
+   "t": 7.299,
+   "d": 3.24
+  },
+  {
+   "i": 3,
+   "scene": "magnum",
+   "text": "La Magnum, il doppio: un litro e mezzo.",
+   "t": 10.959,
+   "d": 3.012
+  },
+  {
+   "i": 4,
+   "scene": "mid",
+   "text": "Poi ci sono la Jéroboam, tre litri, la Réhoboam, quattro e mezzo, e la Mathusalem, sei.",
+   "t": 14.391,
+   "d": 6.639
+  },
+  {
+   "i": 5,
+   "scene": "big",
+   "text": "Salmanazar, nove litri. Balthazar, dodici. Nabuchodonosor, quindici.",
+   "t": 21.45,
+   "d": 7.155
+  },
+  {
+   "i": 6,
+   "scene": "bible",
+   "text": "Sono quasi tutti nomi di re e personaggi della Bibbia. Perché? Nessuno lo sa con certezza.",
+   "t": 29.026,
+   "d": 5.828
+  },
+  {
+   "i": 7,
+   "scene": "bdx",
+   "text": "E attenzione: a Bordeaux la Jéroboam contiene cinque litri.",
+   "t": 35.274,
+   "d": 3.722
+  },
+  {
+   "i": 8,
+   "scene": "age",
+   "text": "Nelle bottiglie grandi il vino evolve più lentamente.",
+   "t": 39.416,
+   "d": 2.994
+  },
+  {
+   "i": 9,
+   "scene": "why",
+   "text": "Perché c’è meno ossigeno, in proporzione al vino.",
+   "t": 42.831,
+   "d": 3.085
+  },
+  {
+   "i": 10,
+   "scene": "pay",
+   "text": "Più è grande la bottiglia, più lento scorre il tempo.",
+   "t": 46.336,
+   "d": 3.142
+  },
+  {
+   "i": 11,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 50.178,
+   "d": 0.902
+  },
+  {
+   "i": 12,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 51.98,
+   "d": 5.154
+  }
+ ],
+ "dur": 60.33,
+ "voiceEnd": 57.13
+}
