@@ -1,0 +1,68 @@
+{
+ "topic": "gplay",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "gplay",
+ "labels": {
+  "a1": "Goat Play",
+  "a2": "il vino si impara giocando",
+  "lv": "facile · medio · difficile",
+  "daily": "la sfida del giorno",
+  "grape": "Indovina il vitigno",
+  "bluff": "Bluff del vino",
+  "aroma": "Caccia agli aromi",
+  "label": "Detective dell’etichetta",
+  "pass": "Passaporto del vino",
+  "duel": "Sfida un amico",
+  "end1": "Il vino,",
+  "end2": "finalmente, è un gioco"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Imparare il vino ti sembra difficile? Allora giocaci."
+  },
+  {
+   "scene": "levels",
+   "text": "Su The Wine Goat c’è Goat Play: pochi minuti al giorno, al tuo livello: facile, medio o difficile.",
+   "say": "Su The Wine Goat c’è <lang xml:lang=\"en-GB\">Goat Play</lang>: pochi minuti al giorno, al tuo livello: facile, medio o difficile."
+  },
+  {
+   "scene": "daily",
+   "text": "Ogni giorno c’è una sfida nuova: cinque domande, due minuti."
+  },
+  {
+   "scene": "grape",
+   "text": "Indovina il vitigno: meno indizi usi, più punti prendi."
+  },
+  {
+   "scene": "bluff",
+   "text": "Scopri la definizione vera tra due bluff."
+  },
+  {
+   "scene": "aroma",
+   "text": "Scopri quale uva c’è dietro un profumo."
+  },
+  {
+   "scene": "label",
+   "text": "E impara a leggere un’etichetta come un professionista."
+  },
+  {
+   "scene": "pass",
+   "text": "Ogni regione conquistata è un timbro sul tuo passaporto del vino."
+  },
+  {
+   "scene": "duel",
+   "text": "E puoi sfidare un amico: stesse sei domande, vince chi ne indovina di più."
+  },
+  {
+   "scene": "pay",
+   "text": "Il vino, finalmente, è un gioco."
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
