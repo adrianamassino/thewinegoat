@@ -1,0 +1,100 @@
+{
+ "id": "bikaver",
+ "lang": "it",
+ "topic": "bikaver",
+ "labels": {
+  "a1": "Egri Bikavér",
+  "a2": "sangue di toro",
+  "where": "Eger · Ungheria del nord",
+  "y1552": "1552: l’assedio di Eger",
+  "beards": "barbe rosse = sangue di toro?",
+  "myth": "solo una leggenda",
+  "y1846": "1846: il nome per iscritto",
+  "blend": "almeno 3 varietà · Kékfrankos",
+  "superior": "Superior: 5 varietà, 1 anno in botte",
+  "end1": "Un rosso",
+  "end2": "nato da una leggenda"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In Ungheria c’è un rosso che si chiama sangue di toro: l’Egri Bikavér.",
+   "t": 0.35,
+   "d": 4.118
+  },
+  {
+   "i": 1,
+   "scene": "where",
+   "text": "Si fa intorno alla città di Eger, nel nord dell’Ungheria.",
+   "t": 4.888,
+   "d": 3.563
+  },
+  {
+   "i": 2,
+   "scene": "siege",
+   "text": "La leggenda racconta che nel 1552, durante l’assedio turco di Eger, i difensori bevevano vino rosso.",
+   "t": 8.87,
+   "d": 7.08
+  },
+  {
+   "i": 3,
+   "scene": "beards",
+   "text": "I turchi videro le loro barbe rosse, e pensarono che bevessero sangue di toro.",
+   "t": 16.37,
+   "d": 4.497
+  },
+  {
+   "i": 4,
+   "scene": "myth",
+   "text": "Ma probabilmente è solo una leggenda: le uve rosse arrivarono in Ungheria più tardi.",
+   "t": 21.287,
+   "d": 4.84
+  },
+  {
+   "i": 5,
+   "scene": "y1846",
+   "text": "Il nome Bikavér compare per iscritto nel 1846, in una canzone di un poeta ungherese.",
+   "t": 26.547,
+   "d": 6.053
+  },
+  {
+   "i": 6,
+   "scene": "blend",
+   "text": "Non nasce da un’uva sola: è un taglio di almeno tre varietà, e la più importante è il Kékfrankos.",
+   "t": 33.02,
+   "d": 6.021
+  },
+  {
+   "i": 7,
+   "scene": "superior",
+   "text": "Nella versione Superior le varietà sono almeno cinque, e il vino resta almeno un anno in botte.",
+   "t": 39.461,
+   "d": 5.158
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Un rosso nato da una leggenda.",
+   "t": 45.039,
+   "d": 1.852
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 47.59,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 49.392,
+   "d": 5.154
+  }
+ ],
+ "dur": 57.75,
+ "voiceEnd": 54.55
+}

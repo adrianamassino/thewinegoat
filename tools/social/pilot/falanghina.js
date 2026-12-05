@@ -53,7 +53,8 @@ function cmMap(t, cam, kB) { sea(false); if (!FM) return null; const M = FM.cm, 
 function shHook(t) { bgPaper(t, .12); title2(TX.a1, TX.a2, 360, pop(t, .15, .5), false, 104); glass(280, 1240, .95 * Math.min(1.05, pop(t, .35, .5)), PALE[0], PALE[1], .5, t);
   fbunch(560, 1180, .5, pop(t, T.bia - .4, .45), t, 3); amphora(820, 1170, .85, pop(t, T.ant - .5, .5)); }
 function shName(t) { bgPaper(t, .12); stakeVine(470, 1420, 1.25, pop(t, S.name + .05, .45), t, seg(t, T.pal - .3, T.pal + .3)); tag(TX.name, 540, 470, pop(t, T.fal - .3, .45), true, 40); qmark(820, 900, 70, pop(t, T.ipo - .25, .4)); }
-function shTwo(t) { bgPaper(t, .1); const L = TX.two.split(' · '); card(300, 900, L[0], pop(t, T.fle - .4, .45), t, FLE); card(780, 900, L[1], pop(t, T.ben - .4, .45), t, BEN);
+function shTwo(t) { bgPaper(t, .1); const L = TX.two.split(' · '); card(300, 900, L[0], pop(t, S.two + .1, .45) * (1 + .06 * Math.sin(Math.PI * seg(t, T.fle - .3, T.fle + .3))), t, FLE); card(780, 900, L[1], pop(t, S.two + .2, .45) * (1 + .06 * Math.sin(Math.PI * seg(t, T.ben - .3, T.ben + .3))), t, BEN);
+  tag('Napoli', 300, 1130, pop(t, T.fle + .2, .45), false, 34); tag('Sannio', 780, 1130, pop(t, T.ben + .2, .45), true, 34);
   const kd = pop(t, S.two + .05, .45); if (kd > 0) { c.save(); c.translate(540, 560); c.scale(Math.min(kd, 1.05), Math.min(kd, 1.05)); disc(0, 0, 70, { bg: K.wine }); txt('2', 0, 24, 80, { serif: true, w: 800, col: K.foam }); c.restore(); } }
 function shSannio(t) { const m = cmMap(t, camEase([[0, 520, 820, 1.2], [S.sannio + .2, 600, 760, 1.5]], t), seg(t, T.bnv - .4, T.bnv)); if (!m) return; const { M, cx, cy, s } = m;
   const [nx, ny] = mapAt(M, 'napoli', s, cx, cy); disc(nx, ny, 10); tag('Napoli', nx, ny + 46, 1, false, 30);

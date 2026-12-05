@@ -1,0 +1,51 @@
+{
+ "var": "COMMANDARIAMAP",
+ "boxes": {
+  "cy": {
+   "lon": [
+    32.1,
+    34.7
+   ],
+   "lat": [
+    33.9,
+    36.2
+   ],
+   "w": 1000,
+   "tol": 0.002,
+   "countries": [
+    "CYP",
+    "CYN",
+    "CNM",
+    "ESB",
+    "WSB"
+   ],
+   "provinces": {
+    "CYP": [
+     "Limassol",
+     "Nicosia",
+     "Paphos",
+     "Larnaca",
+     "Famagusta"
+    ]
+   },
+   "pts": {
+    "limassol": [
+     33.044,
+     34.684
+    ],
+    "kolossi": [
+     32.933,
+     34.665
+    ],
+    "troodos": [
+     32.864,
+     34.937
+    ],
+    "nicosia": [
+     33.365,
+     35.175
+    ]
+   }
+  }
+ }
+}

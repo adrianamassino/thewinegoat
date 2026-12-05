@@ -1,0 +1,43 @@
+{
+ "var": "BOCKSBEUTELMAP",
+ "boxes": {
+  "de": {
+   "lon": [
+    5.6,
+    15.3
+   ],
+   "lat": [
+    47.2,
+    55.1
+   ],
+   "w": 1000,
+   "tol": 0.006,
+   "countries": [
+    "DEU",
+    "FRA",
+    "BEL",
+    "NLD",
+    "LUX",
+    "CHE",
+    "AUT",
+    "CZE",
+    "POL",
+    "DNK",
+    "SWE",
+    "ITA",
+    "LIE"
+   ],
+   "regions": {
+    "DEU": [
+     "Bayern"
+    ]
+   },
+   "pts": {
+    "wurzburg": [
+     9.929,
+     49.792
+    ]
+   }
+  }
+ }
+}

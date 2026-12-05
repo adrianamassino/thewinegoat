@@ -1,0 +1,93 @@
+{
+ "id": "bocksbeutel",
+ "lang": "it",
+ "topic": "bocksbeutel",
+ "labels": {
+  "a1": "Bocksbeutel",
+  "a2": "la bottiglia della Franconia",
+  "shape": "piatta e panciuta",
+  "eu": "forma protetta",
+  "where": "Franconia · Germania",
+  "others": "anche in Italia, Grecia, Portogallo",
+  "y1728": "1728: Würzburg",
+  "name": "libri di preghiera… o il caprone?",
+  "silvaner": "Silvaner",
+  "end1": "Una bottiglia",
+  "end2": "che si riconosce al volo"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In Franconia, in Germania, il vino ha una bottiglia tutta sua: il Bocksbeutel.",
+   "t": 0.35,
+   "d": 5.38
+  },
+  {
+   "i": 1,
+   "scene": "shape",
+   "text": "È piatta e panciuta, a forma di ellisse schiacciata.",
+   "t": 6.15,
+   "d": 3.355
+  },
+  {
+   "i": 2,
+   "scene": "eu",
+   "text": "E la sua forma è protetta dall’Unione Europea.",
+   "t": 9.925,
+   "d": 2.521
+  },
+  {
+   "i": 3,
+   "scene": "others",
+   "text": "Oltre alla Franconia la usano poche zone, anche in Italia, in Grecia e in Portogallo.",
+   "t": 12.866,
+   "d": 5.05
+  },
+  {
+   "i": 4,
+   "scene": "y1728",
+   "text": "Nel 1728 il consiglio comunale di Würzburg decise di metterci i suoi vini migliori.",
+   "t": 18.336,
+   "d": 5.329
+  },
+  {
+   "i": 5,
+   "scene": "name",
+   "text": "E il nome ha due spiegazioni: un sacchetto per i libri di preghiera, oppure una parte molto intima del caprone.",
+   "t": 24.086,
+   "d": 6.487
+  },
+  {
+   "i": 6,
+   "scene": "silvaner",
+   "text": "Dentro c’è spesso il Silvaner, l’uva simbolo della Franconia.",
+   "t": 30.992,
+   "d": 3.619
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Una bottiglia che si riconosce al volo.",
+   "t": 35.031,
+   "d": 2.124
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 37.855,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 39.657,
+   "d": 5.154
+  }
+ ],
+ "dur": 48.01,
+ "voiceEnd": 44.81
+}

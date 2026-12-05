@@ -1,0 +1,51 @@
+{
+ "var": "CARMIGNANOMAP",
+ "boxes": {
+  "tc": {
+   "lon": [
+    10.75,
+    11.45
+   ],
+   "lat": [
+    43.55,
+    44.05
+   ],
+   "w": 1000,
+   "tol": 0.001,
+   "countries": [
+    "ITA"
+   ],
+   "regions": {
+    "ITA": [
+     "Toscana",
+     "Emilia-Romagna"
+    ]
+   },
+   "provinces": {
+    "ITA": [
+     "Prato",
+     "Firenze",
+     "Pistoia"
+    ]
+   },
+   "pts": {
+    "carmignano": [
+     11.014,
+     43.81
+    ],
+    "firenze": [
+     11.256,
+     43.77
+    ],
+    "prato": [
+     11.096,
+     43.88
+    ],
+    "pistoia": [
+     10.917,
+     43.933
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "var": "BIKAVERMAP",
+ "boxes": {
+  "hu": {
+   "lon": [
+    18.0,
+    21.4
+   ],
+   "lat": [
+    45.9,
+    50.0
+   ],
+   "w": 1000,
+   "tol": 0.003,
+   "countries": [
+    "HUN",
+    "SVK",
+    "AUT",
+    "SRB",
+    "ROU",
+    "UKR",
+    "HRV",
+    "SVN",
+    "POL",
+    "CZE"
+   ],
+   "provinces": {
+    "HUN": [
+     "Heves",
+     "Budapest"
+    ]
+   },
+   "pts": {
+    "eger": [
+     20.377,
+     47.902
+    ],
+    "budapest": [
+     19.04,
+     47.4975
+    ]
+   }
+  }
+ }
+}

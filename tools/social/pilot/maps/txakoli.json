@@ -1,0 +1,50 @@
+{
+ "var": "TXAKOLIMAP",
+ "boxes": {
+  "eu": {
+   "lon": [
+    -3.5,
+    -1.5
+   ],
+   "lat": [
+    42.3,
+    43.75
+   ],
+   "w": 1000,
+   "tol": 0.002,
+   "countries": [
+    "ESP",
+    "FRA"
+   ],
+   "regions": {
+    "ESP": [
+     "País Vasco"
+    ]
+   },
+   "provinces": {
+    "ESP": [
+     "Gipuzkoa",
+     "Bizkaia",
+     "Álava",
+     "Navarra",
+     "Cantabria",
+     "Burgos"
+    ]
+   },
+   "pts": {
+    "getaria": [
+     -2.204,
+     43.304
+    ],
+    "bilbao": [
+     -2.935,
+     43.263
+    ],
+    "donostia": [
+     -1.981,
+     43.318
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "id": "txakoli",
+ "lang": "it",
+ "topic": "txakoli",
+ "labels": {
+  "a1": "Txakoli",
+  "a2": "il bianco che si versa dall’alto",
+  "pour": "versato dall’alto: profumi e frizzante",
+  "grape": "Hondarrabi Zuri",
+  "style": "fresco · acidità vivace · fruttato",
+  "getaria": "Getaria · DO 1989",
+  "share": "quasi metà delle vigne",
+  "ix": "IX secolo",
+  "food": "pesce · frutti di mare · pintxos",
+  "end1": "Un bianco",
+  "end2": "da versare dall’alto"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Nei Paesi Baschi c’è un bianco che si versa dall’alto: il Txakoli.",
+   "t": 0.35,
+   "d": 3.877
+  },
+  {
+   "i": 1,
+   "scene": "pour",
+   "text": "Si versa da una certa altezza nel bicchiere, per liberare i profumi e dargli un leggero frizzante.",
+   "t": 4.647,
+   "d": 5.206
+  },
+  {
+   "i": 2,
+   "scene": "grape",
+   "text": "L’uva principale è locale: l’Hondarrabi Zuri.",
+   "t": 10.272,
+   "d": 3.078
+  },
+  {
+   "i": 3,
+   "scene": "style",
+   "text": "È un bianco fresco, con un’acidità vivace e note fruttate.",
+   "t": 13.77,
+   "d": 3.768
+  },
+  {
+   "i": 4,
+   "scene": "getaria",
+   "text": "La denominazione di Getaria è nata nel 1989.",
+   "t": 17.958,
+   "d": 3.799
+  },
+  {
+   "i": 5,
+   "scene": "share",
+   "text": "E quasi metà delle sue vigne è proprio intorno a Getaria, sul mare.",
+   "t": 22.177,
+   "d": 3.801
+  },
+  {
+   "i": 6,
+   "scene": "ix",
+   "text": "Nelle fattorie basche, secondo i documenti, si faceva vino già nel IX secolo.",
+   "t": 26.398,
+   "d": 4.8
+  },
+  {
+   "i": 7,
+   "scene": "food",
+   "text": "Si beve con pesce, frutti di mare e pintxos.",
+   "t": 31.619,
+   "d": 2.909
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Un bianco da versare dall’alto.",
+   "t": 34.948,
+   "d": 1.875
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 37.522,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 39.324,
+   "d": 5.154
+  }
+ ],
+ "dur": 47.68,
+ "voiceEnd": 44.48
+}
