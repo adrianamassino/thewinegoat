@@ -1,0 +1,93 @@
+{
+ "topic": "academy",
+ "lang": "en",
+ "voice": "bf_emma",
+ "id": "academy",
+ "labels": {
+  "a1": "The written part",
+  "a2": "of the WSET exam",
+  "l3": "Level 3 · written answers",
+  "write": "write it like the exam",
+  "grade": "marked part by part",
+  "points": "credited · missing",
+  "model": "model answer",
+  "diploma": "Diploma · Level 4",
+  "rule": "every answer at least 55%",
+  "updated": "updated material",
+  "end1": "Write, mark, improve:",
+  "end2": "that’s how you get ready"
+ },
+ "anchors": {
+  "hook:scritta": "written",
+  "hook:allenati": "Train",
+  "l3:cento": "hundred",
+  "l3:aperte": "open",
+  "l3:argomenti": "topic",
+  "write:scrivi": "Write",
+  "write:parte": "part",
+  "write:allesame": "exam",
+  "grade:correggi": "Mark",
+  "grade:confronta": "checks",
+  "grade:punteggio": "scores",
+  "points:centrato": "right",
+  "points:manca": "missing",
+  "model:modello": "model",
+  "model:pieni": "full-marks",
+  "diploma:diploma": "Diploma",
+  "diploma:scritte": "written",
+  "diploma:unità": "unit",
+  "rule:regola": "rule",
+  "rule:55": "55%",
+  "updated:aggiornato": "updated",
+  "updated:argomenti": "topics"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Worried about the written part of the WSET exam? Train with The Wine Goat.",
+   "say": "Worried about the written part of the W S E T exam? Train with The Wine Goat."
+  },
+  {
+   "scene": "l3",
+   "text": "In Level 3 there are over a hundred open questions, covering every topic of the exam."
+  },
+  {
+   "scene": "write",
+   "text": "Write your answer part by part, just like in the exam."
+  },
+  {
+   "scene": "grade",
+   "text": "Tap Mark: the app checks it against the key points and scores each part."
+  },
+  {
+   "scene": "points",
+   "text": "It shows you what you got right, and what’s missing."
+  },
+  {
+   "scene": "model",
+   "text": "And then a full-marks model answer."
+  },
+  {
+   "scene": "diploma",
+   "text": "Preparing for the Diploma, Level 4? There are written answers for every unit."
+  },
+  {
+   "scene": "rule",
+   "text": "The rule: bring every answer up to at least 55%.",
+   "say": "The rule: bring every answer up to at least fifty-five percent."
+  },
+  {
+   "scene": "updated",
+   "text": "The material is updated and follows the exam topics."
+  },
+  {
+   "scene": "pay",
+   "text": "Write, mark, improve: that’s how you get ready for the exam."
+  },
+  {
+   "scene": "end",
+   "text": "On The Wine Goat you can train for your WSET exam, or simply learn about wine by playing.",
+   "say": "On The Wine Goat you can train for your W S E T exam, or simply learn about wine by playing."
+  }
+ ]
+}

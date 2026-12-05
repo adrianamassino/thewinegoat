@@ -1,0 +1,126 @@
+{
+ "id": "gplay",
+ "lang": "en",
+ "topic": "gplay",
+ "labels": {
+  "a1": "Goat Play",
+  "a2": "learn wine by playing",
+  "lv": "easy · medium · hard",
+  "daily": "daily challenge",
+  "grape": "Guess the grape",
+  "bluff": "Wine Bluff",
+  "aroma": "Aroma Hunter",
+  "label": "Label Detective",
+  "pass": "Wine passport",
+  "duel": "Challenge a friend",
+  "end1": "At last,",
+  "end2": "wine is a game"
+ },
+ "anchors": {
+  "hook:difficile": "hard",
+  "hook:giocaci": "play",
+  "levels:play": "Play",
+  "levels:minuti": "minutes",
+  "levels:facile": "easy",
+  "levels:difficile": "hard",
+  "daily:sfida": "challenge",
+  "daily:cinque": "five",
+  "daily:minuti": "minutes",
+  "grape:indizi": "clues",
+  "grape:punti": "points",
+  "bluff:definizione": "definition",
+  "bluff:bluff": "bluffs",
+  "aroma:uva": "grape",
+  "aroma:profumo": "aroma",
+  "label:unetichetta": "label",
+  "label:professionista": "pro",
+  "pass:regione": "region",
+  "pass:timbro": "stamp",
+  "pass:passaporto": "passport",
+  "duel:amico": "friend",
+  "duel:sei": "six",
+  "duel:vince": "wins",
+  "pay:finalmente": "wine"
+ },
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Think wine is hard to learn? Then play with it.",
+   "t": 0.35,
+   "d": 2.572
+  },
+  {
+   "i": 1,
+   "scene": "levels",
+   "text": "On The Wine Goat there’s Goat Play: a few minutes a day, at your level: easy, medium or hard.",
+   "t": 3.342,
+   "d": 5.596
+  },
+  {
+   "i": 2,
+   "scene": "daily",
+   "text": "Every day there’s a new challenge: five questions, two minutes.",
+   "t": 9.358,
+   "d": 3.498
+  },
+  {
+   "i": 3,
+   "scene": "grape",
+   "text": "Guess the grape: the fewer clues you use, the more points you score.",
+   "t": 13.276,
+   "d": 3.44
+  },
+  {
+   "i": 4,
+   "scene": "bluff",
+   "text": "Spot the real definition among two bluffs.",
+   "t": 17.136,
+   "d": 2.408
+  },
+  {
+   "i": 5,
+   "scene": "aroma",
+   "text": "Find the grape behind an aroma.",
+   "t": 19.964,
+   "d": 1.797
+  },
+  {
+   "i": 6,
+   "scene": "label",
+   "text": "And learn to read a label like a pro.",
+   "t": 22.181,
+   "d": 1.853
+  },
+  {
+   "i": 7,
+   "scene": "pass",
+   "text": "Every region you conquer is a stamp in your wine passport.",
+   "t": 24.454,
+   "d": 3.176
+  },
+  {
+   "i": 8,
+   "scene": "duel",
+   "text": "And you can challenge a friend: the same six questions, and whoever gets more right wins.",
+   "t": 28.05,
+   "d": 5.077
+  },
+  {
+   "i": 9,
+   "scene": "pay",
+   "text": "At last, wine is a game.",
+   "t": 33.547,
+   "d": 1.549
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "On The Wine Goat you can train for your WSET exam, or simply learn about wine by playing.",
+   "t": 35.996,
+   "d": 5.946
+  }
+ ],
+ "dur": 45.14,
+ "voiceEnd": 41.94
+}
