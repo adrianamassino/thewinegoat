@@ -43,11 +43,21 @@ const ICP=`<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="14" width=
 const ICA=`<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M4 18 24 9l20 9-20 9z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M12 22v9c0 3 5.5 6 12 6s12-3 12-6v-9" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M44 18v11" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>`;
 const CHEV=`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 const CHK=`<svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor" opacity=".16"/><path d="M6 10.4l2.6 2.6L14.2 7.4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+/* the goal screen in motion (owner: "goats, bubbles, glasses that clink, effects on the cards"): champagne bubbles rise
+   behind the page, two goats clink their glasses above the title, bubbles fizz inside Goat Play, sparkles twinkle on Goat
+   Academy. Pure CSS (transform and opacity only); "reduce motion" keeps a still picture. */
+const CINW={it:"Cin cin!",en:"Cheers!",fr:"Santé !",es:"¡Salud!","es-ar":"¡Salud!",de:"Prost!",nl:"Proost!",el:"Γεια μας!",ja:"乾杯！",ko:"건배!","zh-hant":"乾杯！",pt:"Saúde!",tr:"Şerefe!",th:"ชนแก้ว!",pl:"Na zdrowie!"};
+function cinHTML(){ const w=CINW[OL()]||CINW.en, sp=[0,45,90,135,180,225,270,315].map(r=>`<u style="--r:${r}deg"></u>`).join("");
+  return `<div class="ocin" aria-hidden="true"><span class="ocg l"><img src="${gsrc("dance")}" alt=""></span><span class="ocg r"><img src="${gsrc("g01")}" alt=""></span><span class="ocx"><i class="ocs">${sp}</i><b>${E(w)}</b></span></div>`; }
+function bubHTML(n,cls,top){ let h="";
+  for(let i=0;i<n;i++){ const r=k=>(((i+1)*9301+k*49297)%233280)/233280, d=(top?3.2:7)+r(3)*(top?2.6:8);
+    h+=`<i style="--x:${((i*37)%96+r(1)*4).toFixed(1)}%;--s:${3+Math.round(r(2)*(top?6:7))}px;--d:${d.toFixed(1)}s;--dl:${(-r(4)*d).toFixed(1)}s;--w:${(5+r(5)*(top?6:16)).toFixed(0)}px"><b></b></i>`; }
+  return `<span class="${cls}" aria-hidden="true">${h}</span>`; }
 function goalHTML(){ const aL=o("aL"), cut=aL.indexOf(" · "), aB=cut>0?aL.slice(0,cut):aL, aV=cut>0?aL.slice(cut+3):"";
-  return `<section class="view onb ogoal"><div class="ogh">${gfree("n04",78)}<h1>${E(o("gT"))}</h1><p>${E(o("gS"))}</p></div>
+  return `<section class="view onb ogoal">${bubHTML(18,"obubs")}<div class="ogh">${cinHTML()}<h1>${E(o("gT"))}</h1><p>${E(o("gS"))}</p></div>
    <div class="ocards">
-   <button type="button" class="ocard oplay" data-onb="play"><span class="oic">${ICP}</span><span class="otx"><b>${E(o("pT"))}</b><span class="od">${E(o("pD"))}</span><span class="otag"><i>${E(o("pL"))}</i></span></span><span class="och">${CHEV}</span></button>
-   <button type="button" class="ocard oacad" data-onb="acad"><span class="oic">${ICA}</span><span class="otx"><b>${E(o("aT"))}</b><span class="od">${E(o("aD"))}</span><span class="otag"><i>${E(aB)}</i>${aV?`<em>${E(aV)}</em>`:""}</span></span><span class="och">${CHEV}</span></button>
+   <button type="button" class="ocard oplay" data-onb="play">${bubHTML(8,"ocb",1)}<span class="oic">${ICP}</span><span class="otx"><b>${E(o("pT"))}</b><span class="od">${E(o("pD"))}</span><span class="otag"><i>${E(o("pL"))}</i></span></span><span class="och">${CHEV}</span></button>
+   <button type="button" class="ocard oacad" data-onb="acad"><span class="osp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="oic">${ICA}</span><span class="otx"><b>${E(o("aT"))}</b><span class="od">${E(o("aD"))}</span><span class="otag"><i>${E(aB)}</i>${aV?`<em>${E(aV)}</em>`:""}</span></span><span class="och">${CHEV}</span></button>
    </div>
    <ul class="ofoot">${o("foot").split(" · ").map(f=>`<li>${CHK}<span>${E(f)}</span></li>`).join("")}</ul></section>`; }
 function acadHTML(){ const cur=acadLv(), step=AC.s==="lvl"?1:2;
@@ -227,7 +237,48 @@ html[lang^="ja"] .ogh h1,html[lang^="ko"] .ogh h1,html[lang^="zh"] .ogh h1,html[
 :root[data-theme="dark"] .oplay .otag i{background:rgba(233,203,134,.12);color:#ecca84;box-shadow:inset 0 0 0 1px rgba(233,203,134,.4)}
 :root[data-theme="dark"] .oplay .och{background:rgba(255,255,255,.1);color:#f4e4cf}
 :root[data-theme="dark"] .oacad{border-color:rgba(226,194,122,.62);box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 24px 50px -22px rgba(0,0,0,.9)}
+/* motion: bubbles behind the page and inside Goat Play, the goats' toast, sparkles on Goat Academy */
+.ogoal{position:relative}.ogoal>.ogh,.ogoal>.ocards,.ogoal>.ofoot{position:relative;z-index:1}
+.obubs{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.obubs i,.ocb i{position:absolute;left:var(--x);bottom:-24px;width:var(--s);height:var(--s);animation:obrise var(--d) linear var(--dl) infinite;will-change:transform}
+.obubs b,.ocb b{display:block;width:100%;height:100%;border-radius:50%;background:radial-gradient(circle at 32% 28%,rgba(255,255,255,.95) 0 11%,rgba(255,255,255,0) 24%),radial-gradient(circle,rgba(255,236,186,0) 52%,rgba(214,168,72,.32) 74%,rgba(214,168,72,.08) 100%);box-shadow:inset 0 0 0 1px rgba(190,140,50,.42);animation:obsway calc(var(--d) / 3.2) ease-in-out var(--dl) infinite alternate}
+@keyframes obrise{0%{transform:translate3d(0,0,0);opacity:0}10%{opacity:.85}80%{opacity:.7}100%{transform:translate3d(0,-108vh,0);opacity:0}}
+@keyframes obsway{from{transform:translateX(calc(var(--w) * -1))}to{transform:translateX(var(--w))}}
+.ocb{position:absolute;inset:0;pointer-events:none;overflow:hidden;border-radius:inherit;z-index:0}
+.ocb i{bottom:-12px;animation-name:obfizz}
+@keyframes obfizz{0%{transform:translate3d(0,0,0);opacity:0}12%{opacity:.95}70%{opacity:.7}100%{transform:translate3d(0,-210px,0);opacity:0}}
+.ocard>.oic,.ocard>.otx,.ocard>.och{position:relative;z-index:1}
+.ocin{position:relative;width:210px;height:112px;margin:0 auto -4px}
+.ocg{position:absolute;bottom:0;width:88px;height:108px;transform-origin:50% 100%}
+.ocg.l{left:14px;animation:ocinL 4.4s cubic-bezier(.45,.05,.3,1) infinite}.ocg.r{right:14px;animation:ocinR 4.4s cubic-bezier(.45,.05,.3,1) infinite}
+.ocg img{display:block;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 9px 12px rgba(80,20,40,.22))}
+.ocg.r img{transform:scaleX(-1)}
+@keyframes ocinL{0%,16%{transform:translateX(0) rotate(0)}36%{transform:translateX(9px) rotate(8deg)}40%{transform:translateX(7px) rotate(5.5deg)}44%{transform:translateX(9px) rotate(8deg)}64%,100%{transform:translateX(0) rotate(0)}}
+@keyframes ocinR{0%,16%{transform:translateX(0) rotate(0)}36%{transform:translateX(-9px) rotate(-8deg)}40%{transform:translateX(-7px) rotate(-5.5deg)}44%{transform:translateX(-9px) rotate(-8deg)}64%,100%{transform:translateX(0) rotate(0)}}
+.ocx{position:absolute;left:50%;top:14px;width:0;height:0}
+.ocs u{position:absolute;left:-1.5px;bottom:0;width:3px;height:11px;border-radius:2px;background:linear-gradient(#fff3c6,#d4a23a);transform-origin:50% 100%;opacity:0;animation:ocspark 4.4s ease-out infinite}
+@keyframes ocspark{0%,35%{opacity:0;transform:rotate(var(--r)) translateY(-3px) scaleY(.3)}39%{opacity:1;transform:rotate(var(--r)) translateY(-12px) scaleY(1)}52%{opacity:0;transform:rotate(var(--r)) translateY(-24px) scaleY(.4)}100%{opacity:0}}
+.ocx b{position:absolute;left:0;top:-12px;white-space:nowrap;font:800 .92rem/1 "DM Sans",system-ui,sans-serif;letter-spacing:.01em;color:#7a1838;background:#fff8e8;border:1.5px solid #e2c27a;border-radius:999px;padding:5px 11px;box-shadow:0 6px 14px -6px rgba(110,26,51,.4);opacity:0;transform:translate(-50%,-30%) scale(.4);animation:ocword 4.4s ease-out infinite}
+@keyframes ocword{0%,36%{opacity:0;transform:translate(-50%,-30%) scale(.4)}41%{opacity:1;transform:translate(-50%,-75%) scale(1.08)}46%{transform:translate(-50%,-75%) scale(1)}68%{opacity:1;transform:translate(-50%,-85%) scale(1)}78%,100%{opacity:0;transform:translate(-50%,-95%) scale(.92)}}
+.osp{position:absolute;inset:0;pointer-events:none;z-index:0}
+.osp i{position:absolute;width:11px;height:11px;background:#f6dd9b;clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%);opacity:0;animation:otwk 3.8s ease-in-out infinite}
+.osp i:nth-child(1){top:11%;right:15%;animation-delay:.5s}.osp i:nth-child(2){top:30%;right:6%;width:7px;height:7px;animation-delay:1.7s}
+.osp i:nth-child(3){bottom:16%;right:20%;width:8px;height:8px;animation-delay:2.6s}.osp i:nth-child(4){top:7%;left:44%;width:6px;height:6px;animation-delay:3.2s}
+.osp i:nth-child(5){bottom:10%;left:30%;width:7px;height:7px;animation-delay:1.1s}
+@keyframes otwk{0%,100%{opacity:0;transform:scale(.3) rotate(0)}16%{opacity:1;transform:scale(1) rotate(45deg)}36%{opacity:0;transform:scale(.4) rotate(90deg)}}
+.oacad::after{animation:osheen2 7s .75s ease-in-out infinite}
+@keyframes osheen2{0%{background-position:130% 0}22%,100%{background-position:-70% 0}}
+.oplay .oic svg{animation:owig 5s ease-in-out 1.4s infinite}
+@keyframes owig{0%,70%,100%{transform:rotate(0)}74%{transform:rotate(-12deg)}78%{transform:rotate(10deg)}82%{transform:rotate(-6deg)}86%{transform:rotate(0)}}
+.oacad .oic svg{animation:ocap 5s ease-in-out 2.6s infinite}
+@keyframes ocap{0%,62%,100%{transform:translateY(0) rotate(0)}70%{transform:translateY(-6px) rotate(-9deg)}78%{transform:translateY(0) rotate(0)}}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .ocx b{background:#3b1f2a;color:#f6dea0;border-color:rgba(226,194,122,.7)}
+ :root:not([data-theme="light"]) :is(.obubs,.ocb) b{background:radial-gradient(circle at 32% 28%,rgba(255,255,255,.95) 0 11%,rgba(255,255,255,0) 24%),radial-gradient(circle,rgba(255,236,186,0) 50%,rgba(255,226,160,.28) 74%,rgba(255,226,160,.06) 100%);box-shadow:inset 0 0 0 1px rgba(255,228,168,.55),0 0 6px rgba(255,214,140,.22)}}
+:root[data-theme="dark"] .ocx b{background:#3b1f2a;color:#f6dea0;border-color:rgba(226,194,122,.7)}
+:root[data-theme="dark"] :is(.obubs,.ocb) b{background:radial-gradient(circle at 32% 28%,rgba(255,255,255,.95) 0 11%,rgba(255,255,255,0) 24%),radial-gradient(circle,rgba(255,236,186,0) 50%,rgba(255,226,160,.28) 74%,rgba(255,226,160,.06) 100%);box-shadow:inset 0 0 0 1px rgba(255,228,168,.55),0 0 6px rgba(255,214,140,.22)}
+@media (prefers-reduced-motion:reduce){.obubs,.ocb,.osp,.ocx{display:none}.ocg,.oic svg,.oacad::after{animation:none!important}.ocg.l{transform:translateX(7px) rotate(5deg)}.ocg.r{transform:translateX(-7px) rotate(-5deg)}}
 @media (prefers-reduced-motion:reduce){.ocard,.oacad::after{animation:none}.ocard{transition:none}}
+@media (max-height:720px){.ocin{width:180px;height:88px}.ocg{width:70px;height:86px}.ocg.l{left:12px}.ocg.r{right:12px}.ocx{top:10px}}
 @media (max-height:720px){.ogh .gfree{display:none}.ocard{padding:16px 14px 16px 15px}.oic{width:50px;height:50px}.oic svg{width:28px;height:28px}.otx b{font-size:1.2rem}.otx .od{font-size:.93rem}.ogh h1{font-size:1.85rem}}
 .otop{display:flex;align-items:center;gap:12px}
 .oback{font:inherit;font-size:1.35rem;font-weight:900;width:44px;height:44px;border-radius:50%;border:0;background:var(--sunk,#f1e7dc);color:inherit;cursor:pointer;flex:none}
