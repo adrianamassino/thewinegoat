@@ -1,0 +1,53 @@
+{
+ "var": "CAVAMAP",
+ "boxes": {
+  "pn": {
+   "lon": [
+    0.6,
+    3.0
+   ],
+   "lat": [
+    40.3,
+    42.6
+   ],
+   "w": 1000,
+   "tol": 0.002,
+   "countries": [
+    "ESP",
+    "FRA",
+    "AND"
+   ],
+   "regions": {
+    "ESP": [
+     "Cataluña"
+    ]
+   },
+   "provinces": {
+    "ESP": [
+     "Barcelona",
+     "Tarragona",
+     "Lérida",
+     "Gerona"
+    ]
+   },
+   "pts": {
+    "sadurni": [
+     1.785,
+     41.426
+    ],
+    "barcellona": [
+     2.17,
+     41.387
+    ],
+    "vilafranca": [
+     1.698,
+     41.346
+    ],
+    "tarragona": [
+     1.245,
+     41.119
+    ]
+   }
+  }
+ }
+}

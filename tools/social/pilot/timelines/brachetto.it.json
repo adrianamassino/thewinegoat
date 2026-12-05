@@ -1,0 +1,109 @@
+{
+ "id": "brachetto",
+ "lang": "it",
+ "topic": "brachetto",
+ "labels": {
+  "a1": "Brachetto d’Acqui",
+  "a2": "il rosso aromatico",
+  "name": "Acqui Terme · città termale",
+  "min97": "almeno 97% Brachetto",
+  "zone": "26 comuni · Asti e Alessandria",
+  "doc": "DOC 1969",
+  "docg": "DOCG 1996",
+  "types": "fermo · spumante · passito",
+  "charmat": "anni ’50: lo spumante Charmat",
+  "passito": "passito: 50 g/l di zucchero",
+  "roman": "vinum acquense",
+  "end1": "Un rosso aromatico,",
+  "end2": "anche con le bollicine"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In Piemonte c’è un rosso aromatico, spesso dolce e frizzante: il Brachetto d’Acqui.",
+   "t": 0.35,
+   "d": 5.079
+  },
+  {
+   "i": 1,
+   "scene": "name",
+   "text": "Prende il nome da Acqui Terme, una città termale in provincia di Alessandria.",
+   "t": 5.849,
+   "d": 4.419
+  },
+  {
+   "i": 2,
+   "scene": "grape",
+   "text": "Deve avere almeno il 97% di Brachetto.",
+   "t": 10.688,
+   "d": 3.029
+  },
+  {
+   "i": 3,
+   "scene": "zone",
+   "text": "Si fa in ventisei comuni, tra le province di Asti e di Alessandria.",
+   "t": 14.137,
+   "d": 3.929
+  },
+  {
+   "i": 4,
+   "scene": "doc",
+   "text": "È DOC dal 1969 e DOCG dal 1996.",
+   "t": 18.486,
+   "d": 4.989
+  },
+  {
+   "i": 5,
+   "scene": "types",
+   "text": "Può essere fermo, spumante o passito.",
+   "t": 23.895,
+   "d": 2.676
+  },
+  {
+   "i": 6,
+   "scene": "charmat",
+   "text": "La versione spumante con il metodo Charmat nacque intorno agli anni Cinquanta.",
+   "t": 26.991,
+   "d": 4.023
+  },
+  {
+   "i": 7,
+   "scene": "passito",
+   "text": "E il passito deve avere almeno 50 grammi di zucchero per litro.",
+   "t": 31.434,
+   "d": 3.591
+  },
+  {
+   "i": 8,
+   "scene": "roman",
+   "text": "Già in epoca romana si parlava di un vino di queste parti: il vinum acquense.",
+   "t": 35.445,
+   "d": 4.589
+  },
+  {
+   "i": 9,
+   "scene": "pay",
+   "text": "Un rosso aromatico, anche con le bollicine.",
+   "t": 40.454,
+   "d": 2.766
+  },
+  {
+   "i": 10,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 43.92,
+   "d": 0.902
+  },
+  {
+   "i": 11,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 45.722,
+   "d": 5.154
+  }
+ ],
+ "dur": 54.08,
+ "voiceEnd": 50.88
+}

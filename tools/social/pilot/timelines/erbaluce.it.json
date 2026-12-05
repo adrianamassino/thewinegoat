@@ -1,0 +1,109 @@
+{
+ "id": "erbaluce",
+ "lang": "it",
+ "topic": "erbaluce",
+ "labels": {
+  "a1": "Erbaluce di Caluso",
+  "a2": "la luce nel nome",
+  "legend": "Albaluce, una figura mitica",
+  "doc": "DOC 1967",
+  "docg": "DOCG 2010",
+  "zone": "33 comuni · provincia di Torino",
+  "moraine": "anfiteatro morenico",
+  "grape": "100% Erbaluce",
+  "acid": "acidità alta",
+  "styles": "secco · spumante · passito",
+  "spum": "spumante: almeno 15 mesi sui lieviti",
+  "end1": "Un bianco",
+  "end2": "con la luce nel nome"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Vicino a Torino c’è un bianco con la luce nel nome: l’Erbaluce di Caluso.",
+   "t": 0.35,
+   "d": 4.233
+  },
+  {
+   "i": 1,
+   "scene": "legend",
+   "text": "Una leggenda locale lo lega ad Albaluce, una figura mitica.",
+   "t": 5.003,
+   "d": 3.865
+  },
+  {
+   "i": 2,
+   "scene": "doc",
+   "text": "È DOC dal 1967 e DOCG dal 2010.",
+   "t": 9.289,
+   "d": 4.207
+  },
+  {
+   "i": 3,
+   "scene": "zone",
+   "text": "Si fa in trentatré comuni della provincia di Torino, intorno a Caluso.",
+   "t": 13.916,
+   "d": 4.122
+  },
+  {
+   "i": 4,
+   "scene": "moraine",
+   "text": "Le vigne crescono su un anfiteatro morenico, lasciato dai ghiacciai.",
+   "t": 18.458,
+   "d": 4.077
+  },
+  {
+   "i": 5,
+   "scene": "grape",
+   "text": "Si usa solo uva Erbaluce.",
+   "t": 22.955,
+   "d": 1.892
+  },
+  {
+   "i": 6,
+   "scene": "acid",
+   "text": "E la sua caratteristica principale è un’acidità alta.",
+   "t": 25.267,
+   "d": 2.969
+  },
+  {
+   "i": 7,
+   "scene": "styles",
+   "text": "Si fa secco, spumante metodo classico e passito.",
+   "t": 28.656,
+   "d": 3.221
+  },
+  {
+   "i": 8,
+   "scene": "spum",
+   "text": "Lo spumante resta almeno quindici mesi sui lieviti.",
+   "t": 32.297,
+   "d": 2.951
+  },
+  {
+   "i": 9,
+   "scene": "pay",
+   "text": "Un bianco con la luce nel nome.",
+   "t": 35.668,
+   "d": 1.771
+  },
+  {
+   "i": 10,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 38.138,
+   "d": 0.902
+  },
+  {
+   "i": 11,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 39.94,
+   "d": 5.154
+  }
+ ],
+ "dur": 48.29,
+ "voiceEnd": 45.09
+}

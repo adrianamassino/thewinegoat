@@ -1,0 +1,55 @@
+{
+ "var": "BRACHETTOMAP",
+ "boxes": {
+  "pa": {
+   "lon": [
+    8.0,
+    8.95
+   ],
+   "lat": [
+    44.0,
+    45.4
+   ],
+   "w": 1000,
+   "tol": 0.0015,
+   "countries": [
+    "ITA"
+   ],
+   "regions": {
+    "ITA": [
+     "Piemonte",
+     "Liguria",
+     "Lombardia"
+    ]
+   },
+   "provinces": {
+    "ITA": [
+     "Asti",
+     "Alessandria",
+     "Cuneo",
+     "Torino",
+     "Genova",
+     "Savona"
+    ]
+   },
+   "pts": {
+    "acqui": [
+     8.468,
+     44.675
+    ],
+    "asti": [
+     8.207,
+     44.899
+    ],
+    "alessandria": [
+     8.615,
+     44.913
+    ],
+    "strevi": [
+     8.525,
+     44.697
+    ]
+   }
+  }
+ }
+}

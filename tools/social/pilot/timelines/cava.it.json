@@ -1,0 +1,108 @@
+{
+ "id": "cava",
+ "lang": "it",
+ "topic": "cava",
+ "labels": {
+  "a1": "Cava",
+  "a2": "lo spumante della cantina",
+  "name": "cava = grotta, cantina",
+  "y1970": "1970: il nome ufficiale",
+  "method": "solo metodo classico",
+  "grapes": "Macabeo · Xarel·lo · Parellada",
+  "penedes": "95% nel Penedès",
+  "sadurni": "Sant Sadurní d’Anoia",
+  "y1851": "già a metà Ottocento",
+  "spain": "anche fuori dalla Catalogna",
+  "end1": "Uno spumante",
+  "end2": "nato in cantina"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In Spagna c’è uno spumante che porta la cantina nel nome: il Cava.",
+   "t": 0.35,
+   "d": 3.919
+  },
+  {
+   "i": 1,
+   "scene": "name",
+   "text": "Cava, in spagnolo, vuol dire grotta o cantina: è dove riposava il vino.",
+   "t": 4.689,
+   "d": 4.98
+  },
+  {
+   "i": 2,
+   "scene": "y1970",
+   "text": "Il nome fu adottato ufficialmente nel 1970, per distinguerlo dallo Champagne.",
+   "t": 10.089,
+   "d": 5.302
+  },
+  {
+   "i": 3,
+   "scene": "method",
+   "text": "Si fa solo con il metodo classico, con la seconda fermentazione in bottiglia.",
+   "t": 15.812,
+   "d": 4.333
+  },
+  {
+   "i": 4,
+   "scene": "grapes",
+   "text": "Le uve tradizionali sono tre: Macabeo, Xarel·lo e Parellada.",
+   "t": 20.565,
+   "d": 4.252
+  },
+  {
+   "i": 5,
+   "scene": "penedes",
+   "text": "Circa il 95% nasce nel Penedès, in Catalogna.",
+   "t": 25.236,
+   "d": 3.999
+  },
+  {
+   "i": 6,
+   "scene": "sadurni",
+   "text": "E il cuore della produzione è il paese di Sant Sadurní d’Anoia.",
+   "t": 29.656,
+   "d": 3.337
+  },
+  {
+   "i": 7,
+   "scene": "y1851",
+   "text": "Spumanti catalani si facevano già a metà dell’Ottocento.",
+   "t": 33.413,
+   "d": 3.294
+  },
+  {
+   "i": 8,
+   "scene": "spain",
+   "text": "E non è solo catalano: si può fare anche in altre zone della Spagna.",
+   "t": 37.127,
+   "d": 3.807
+  },
+  {
+   "i": 9,
+   "scene": "pay",
+   "text": "Uno spumante nato in cantina.",
+   "t": 41.353,
+   "d": 1.87
+  },
+  {
+   "i": 10,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 43.924,
+   "d": 0.902
+  },
+  {
+   "i": 11,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 45.725,
+   "d": 5.154
+  }
+ ],
+ "dur": 54.08,
+ "voiceEnd": 50.88
+}

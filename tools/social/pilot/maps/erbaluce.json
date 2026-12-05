@@ -1,0 +1,51 @@
+{
+ "var": "ERBALUCEMAP",
+ "boxes": {
+  "cv": {
+   "lon": [
+    7.45,
+    8.25
+   ],
+   "lat": [
+    44.75,
+    45.95
+   ],
+   "w": 1000,
+   "tol": 0.0015,
+   "countries": [
+    "ITA",
+    "CHE"
+   ],
+   "regions": {
+    "ITA": [
+     "Piemonte",
+     "Valle d'Aosta",
+     "Lombardia"
+    ]
+   },
+   "provinces": {
+    "ITA": [
+     "Torino",
+     "Biella",
+     "Vercelli",
+     "Novara",
+     "Asti"
+    ]
+   },
+   "pts": {
+    "caluso": [
+     7.894,
+     45.307
+    ],
+    "ivrea": [
+     7.876,
+     45.467
+    ],
+    "torino": [
+     7.686,
+     45.07
+    ]
+   }
+  }
+ }
+}

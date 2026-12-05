@@ -1,0 +1,108 @@
+{
+ "id": "lacrima",
+ "lang": "it",
+ "topic": "lacrima",
+ "labels": {
+  "a1": "Lacrima di Morro d’Alba",
+  "a2": "l’uva che piange",
+  "name": "gocce di succo come lacrime",
+  "doc": "DOC 1985",
+  "zone": "6 comuni · provincia di Ancona",
+  "min85": "almeno 85% Lacrima",
+  "aroma": "rosa · viola",
+  "fruit": "fragolina · lampone",
+  "y1167": "1167, secondo la tradizione",
+  "types": "Superiore · passito",
+  "end1": "Un rosso",
+  "end2": "che piange profumo"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Nelle Marche c’è un’uva che sembra piangere: la Lacrima di Morro d’Alba.",
+   "t": 0.35,
+   "d": 4.104
+  },
+  {
+   "i": 1,
+   "scene": "name",
+   "text": "Quando è matura, la buccia tende a rompersi e lascia uscire gocce di succo, come lacrime.",
+   "t": 4.874,
+   "d": 5.245
+  },
+  {
+   "i": 2,
+   "scene": "doc",
+   "text": "È DOC dal 1985.",
+   "t": 10.539,
+   "d": 2.454
+  },
+  {
+   "i": 3,
+   "scene": "zone",
+   "text": "Si fa in sei comuni della provincia di Ancona, intorno a Morro d’Alba.",
+   "t": 13.413,
+   "d": 4.213
+  },
+  {
+   "i": 4,
+   "scene": "grape",
+   "text": "Deve avere almeno l’85% di Lacrima.",
+   "t": 18.046,
+   "d": 3.17
+  },
+  {
+   "i": 5,
+   "scene": "aroma",
+   "text": "È molto aromatica: profuma soprattutto di rosa e di viola.",
+   "t": 21.636,
+   "d": 3.668
+  },
+  {
+   "i": 6,
+   "scene": "fruit",
+   "text": "E poi di frutti di bosco, come fragolina e lampone.",
+   "t": 25.724,
+   "d": 3.238
+  },
+  {
+   "i": 7,
+   "scene": "y1167",
+   "text": "Secondo la tradizione, la sua storia risale almeno al 1167.",
+   "t": 29.381,
+   "d": 4.712
+  },
+  {
+   "i": 8,
+   "scene": "types",
+   "text": "C’è anche la versione Superiore, e il passito.",
+   "t": 34.514,
+   "d": 2.929
+  },
+  {
+   "i": 9,
+   "scene": "pay",
+   "text": "Un rosso che piange profumo.",
+   "t": 37.862,
+   "d": 1.73
+  },
+  {
+   "i": 10,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 40.292,
+   "d": 0.902
+  },
+  {
+   "i": 11,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 42.094,
+   "d": 5.154
+  }
+ ],
+ "dur": 50.45,
+ "voiceEnd": 47.25
+}

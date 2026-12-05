@@ -1,0 +1,53 @@
+{
+ "var": "LACRIMAMAP",
+ "boxes": {
+  "mr": {
+   "lon": [
+    12.75,
+    13.85
+   ],
+   "lat": [
+    42.9,
+    44.3
+   ],
+   "w": 1000,
+   "tol": 0.0015,
+   "countries": [
+    "ITA",
+    "SMR"
+   ],
+   "regions": {
+    "ITA": [
+     "Marche",
+     "Emilia-Romagna",
+     "Umbria"
+    ]
+   },
+   "provinces": {
+    "ITA": [
+     "Ancona",
+     "Pesaro e Urbino",
+     "Macerata"
+    ]
+   },
+   "pts": {
+    "morro": [
+     13.214,
+     43.6
+    ],
+    "ancona": [
+     13.518,
+     43.617
+    ],
+    "senigallia": [
+     13.216,
+     43.715
+    ],
+    "jesi": [
+     13.243,
+     43.522
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "id": "ribera",
+ "lang": "it",
+ "topic": "ribera",
+ "labels": {
+  "a1": "Ribera del Duero",
+  "a2": "il rosso d’alta quota",
+  "alt": "750–900 metri",
+  "climate": "estate 40° · inverno vicino a 0°",
+  "grape": "Tempranillo = Tinto Fino",
+  "do": "DO 1982",
+  "monks": "XII secolo: i monaci di Cluny",
+  "prov": "Burgos · Valladolid · Segovia · Soria",
+  "wineries": "più di 300 cantine",
+  "end1": "Un rosso",
+  "end2": "che cresce in alto"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In Spagna, lungo il fiume Duero, c’è un rosso d’alta quota: il Ribera del Duero.",
+   "t": 0.35,
+   "d": 5.183
+  },
+  {
+   "i": 1,
+   "scene": "alt",
+   "text": "Le vigne stanno tra i 750 e i 900 metri d’altezza.",
+   "t": 5.953,
+   "d": 3.86
+  },
+  {
+   "i": 2,
+   "scene": "climate",
+   "text": "D’estate si arriva a 40 gradi, e d’inverno spesso si sfiora lo zero.",
+   "t": 10.233,
+   "d": 4.167
+  },
+  {
+   "i": 3,
+   "scene": "grape",
+   "text": "L’uva principale è il Tempranillo, che qui si chiama Tinto Fino.",
+   "t": 14.819,
+   "d": 3.963
+  },
+  {
+   "i": 4,
+   "scene": "do",
+   "text": "La denominazione è nata nel 1982.",
+   "t": 19.202,
+   "d": 3.124
+  },
+  {
+   "i": 5,
+   "scene": "monks",
+   "text": "Il vino forse arrivò qui nel XII secolo, con i monaci benedettini di Cluny.",
+   "t": 22.746,
+   "d": 4.678
+  },
+  {
+   "i": 6,
+   "scene": "prov",
+   "text": "La zona si estende su quattro province: Burgos, Valladolid, Segovia e Soria.",
+   "t": 27.844,
+   "d": 5.338
+  },
+  {
+   "i": 7,
+   "scene": "wineries",
+   "text": "E oggi le cantine della denominazione sono più di trecento.",
+   "t": 33.602,
+   "d": 3.351
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Un rosso che cresce in alto.",
+   "t": 37.373,
+   "d": 1.68
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 39.753,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 41.554,
+   "d": 5.154
+  }
+ ],
+ "dur": 49.91,
+ "voiceEnd": 46.71
+}

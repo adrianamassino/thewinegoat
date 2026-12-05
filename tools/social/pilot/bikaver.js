@@ -60,10 +60,10 @@ function shMyth(t) { bgPaper(t, .12); bull(540, 720, .8, pop(t, S.myth + .05, .4
   hourglassK(750, 1290, 1.0, pop(t, T.tar - .5, .45), io(seg(t, T.tar - .4, T.tar + 1))); }
 function shY1846(t) { bgPaper(t, .12); songSheet(360, 980, 1.0, pop(t, S.y1846 + .05, .45), t); calendarPage(800, 760, .5, pop(t, T.y46 - .45, .45), '1846', ''); glass(800, 1280, .55 * Math.min(1.05, pop(t, T.can - .4, .45)), BLOOD[0], BLOOD[1], .55, t);
   tag(TX.y1846, 540, 470, pop(t, T.isc - .3, .45), true, 38); }
-function shBlend(t) { bgPaper(t, .1); const n = 3; for (let i = 0; i < n; i++) bbunch(250 + i * 290, 720, i === 0 ? .62 : .5, pop(t, T.tre - .5 + i * .12, .45), t, 3, VAR[i]);
-  const ka = seg(t, T.tre + .3, T.kek - .3); if (ka > 0) [250, 540, 830].forEach((x) => arrowLine(x, 860, lerp(x, 540, ka), lerp(860, 1020, ka), 1, K.gold, 8));
-  glass(540, 1290, .8 * Math.min(1.05, pop(t, S.blend + .05, .45)), BLOOD[0], BLOOD[1], .55, t); tag('Kékfrankos', 250, 560, pop(t, T.kek - .35, .45), true, 34); tag(TX.blend, 540, 470, pop(t, T.tre - .3, .45), false, 36); }
-function shSuperior(t) { bgPaper(t, .12); for (let i = 0; i < 5; i++) bbunch(150 + i * 195, 760, .42, pop(t, T.cin - .5 + i * .1, .45), t, 3, VAR[i]); const kb = pop(t, T.bot - .5, .45);
+function shBlend(t) { bgPaper(t, .1); const n = 3; for (let i = 0; i < n; i++) bbunch(250 + i * 290, 700, (i === 0 ? 1.0 + .2 * io(seg(t, T.kek - .4, T.kek + .2)) : 1.0), pop(t, S.blend + .05 + i * .25, .45), t, 3, VAR[i]);
+  const ka = seg(t, T.tre + .3, T.kek - .3); if (ka > 0) [250, 540, 830].forEach((x) => arrowLine(x, 900, lerp(x, 540, ka), lerp(900, 1040, ka), 1, K.gold, 8));
+  glass(540, 1300, 1.0 * Math.min(1.05, pop(t, S.blend + .05, .45)), BLOOD[0], BLOOD[1], .55, t); tag('Kékfrankos', 250, 520, pop(t, T.kek - .35, .45), true, 34); tag(TX.blend, 540, 470, pop(t, T.tre - .3, .45), false, 36); }
+function shSuperior(t) { bgPaper(t, .12); for (let i = 0; i < 5; i++) bbunch(150 + i * 195, 740, .7, pop(t, S.superior + .15 + i * .15, .45), t, 3, VAR[i]); const kb = pop(t, T.bot - .5, .45);
   if (kb > 0) { c.save(); c.globalAlpha = Math.min(1, kb); barrelS(540, 1200, 1.0, 1); c.restore(); } stamp('Superior', 540, 470, pop(t, S.superior + .1, .4), -.06, K.wine); tag(TX.superior, 540, 1420, pop(t, T.cin - .3, .45), true, 36); }
 function shPay(t) { const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#1c1420'); g.addColorStop(1, '#3a1a2a'); c.fillStyle = g; c.fillRect(0, 0, W, H);
   for (let i = 0; i < 22; i++) sparkle(80 + rnd(i) * 920, 760 + rnd(i + 3) * 860, .4 + .4 * Math.sin(t * 2 + i), 6, 16); c.save(); c.globalAlpha = .45; bull(780, 1150, .8, 1); c.restore(); glass(400, 1260, .95, BLOOD[0], BLOOD[1], .55, t);

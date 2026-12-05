@@ -1,0 +1,64 @@
+{
+ "var": "RIBERAMAP",
+ "boxes": {
+  "cl": {
+   "lon": [
+    -5.3,
+    -2.0
+   ],
+   "lat": [
+    40.4,
+    42.9
+   ],
+   "w": 1000,
+   "tol": 0.003,
+   "countries": [
+    "ESP"
+   ],
+   "regions": {
+    "ESP": [
+     "Castilla y León"
+    ]
+   },
+   "provinces": {
+    "ESP": [
+     "Burgos",
+     "Valladolid",
+     "Segovia",
+     "Soria",
+     "Palencia",
+     "Ávila"
+    ]
+   },
+   "rivers": [
+    "Duero"
+   ],
+   "pts": {
+    "aranda": [
+     -3.689,
+     41.67
+    ],
+    "penafiel": [
+     -4.117,
+     41.6
+    ],
+    "valladolid": [
+     -4.724,
+     41.652
+    ],
+    "burgos": [
+     -3.7,
+     42.34
+    ],
+    "soria": [
+     -2.465,
+     41.764
+    ],
+    "segovia": [
+     -4.118,
+     40.95
+    ]
+   }
+  }
+ }
+}
