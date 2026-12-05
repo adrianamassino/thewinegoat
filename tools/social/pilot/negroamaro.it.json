@@ -1,0 +1,75 @@
+{
+ "topic": "negroamaro",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "negroamaro",
+ "labels": {
+  "a1": "Negroamaro",
+  "a2": "nero due volte?",
+  "name": "nero e amaro?",
+  "lat": "latino: nero",
+  "gre": "greco: nero",
+  "color": "colore molto scuro",
+  "where": "Puglia · Salento",
+  "hot": "estati lunghe e calde",
+  "taste": "pieno · tannico · prugna",
+  "bitter": "a volte amarognolo",
+  "rosato": "una lunga tradizione rosata",
+  "salice": "Salice Salentino · rosso o rosato",
+  "malv": "+ Malvasia nera",
+  "end1": "Un nero del Salento,",
+  "end2": "anche in rosa"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Il suo nome sembra dire nero e amaro. Ma forse vuol dire nero due volte: è il Negroamaro."
+  },
+  {
+   "scene": "name",
+   "text": "Una parte del nome verrebbe dal latino, l’altra dal greco: e tutte e due vogliono dire nero."
+  },
+  {
+   "scene": "color",
+   "text": "E infatti dà vini dal colore molto scuro."
+  },
+  {
+   "scene": "where",
+   "text": "Cresce quasi solo in Puglia, soprattutto nel Salento, il tacco d’Italia."
+  },
+  {
+   "scene": "hot",
+   "text": "Qui le estati sono lunghe e calde."
+  },
+  {
+   "scene": "taste",
+   "text": "Dà rossi pieni, con tanto tannino, profumi di prugna e a volte una nota amarognola."
+  },
+  {
+   "scene": "rosato",
+   "text": "Ma ha anche una lunga tradizione come rosato."
+  },
+  {
+   "scene": "salice",
+   "text": "La sua denominazione più famosa è il Salice Salentino, rosso o rosato."
+  },
+  {
+   "scene": "malv",
+   "text": "Spesso è affiancato dalla Malvasia nera, più profumata.",
+   "say": "Spesso è affiancato dalla Malvasìa nera, più profumata."
+  },
+  {
+   "scene": "pay",
+   "text": "Un nero del Salento, che sa essere anche rosa."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

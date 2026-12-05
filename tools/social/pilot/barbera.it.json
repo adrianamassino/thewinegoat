@@ -1,0 +1,79 @@
+{
+ "topic": "barbera",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "barbera",
+ "labels": {
+  "a1": "Barbera",
+  "a2": "tanta acidità, poco tannino",
+  "acid": "acidità alta",
+  "tann": "tannino basso",
+  "rank": "3º rosso più piantato d’Italia (2000)",
+  "color": "rubino intenso → granato",
+  "fruit": "ciliegia · more",
+  "asti": "Barbera d’Asti",
+  "doc": "DOC 1970",
+  "docg": "DOCG 2008",
+  "area": "Asti · Alessandria",
+  "min90": "almeno 90% Barbera",
+  "nizza": "Nizza DOCG · 2014",
+  "n18": "almeno 18 mesi, 6 in legno",
+  "oak": "rovere tostato · vaniglia",
+  "old": "vigne di cento anni",
+  "end1": "Acida, fruttata,",
+  "end2": "generosa"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "C’è un rosso del Piemonte con tanta acidità e pochissimo tannino: la Barbera."
+  },
+  {
+   "scene": "rank",
+   "text": "Nel 2000 era il terzo rosso più piantato d’Italia, dopo Sangiovese e Montepulciano."
+  },
+  {
+   "scene": "color",
+   "text": "Il colore è un rubino intenso, che con gli anni diventa granato."
+  },
+  {
+   "scene": "fruit",
+   "text": "Da giovane profuma di ciliegia e di more."
+  },
+  {
+   "scene": "asti",
+   "text": "La denominazione più famosa è la Barbera d’Asti: DOC dal 1970, DOCG dal 2008.",
+   "say": "La denominazione più famosa è la Barbera d’Asti: DOC dal 1970, <sub alias=\"di o ci gi\">DOCG</sub> dal 2008."
+  },
+  {
+   "scene": "area",
+   "text": "Si fa in provincia di Asti e in parte di quella di Alessandria, con almeno il 90% di Barbera."
+  },
+  {
+   "scene": "nizza",
+   "text": "Dal 2014 c’è anche il Nizza DOCG, che affina almeno diciotto mesi, sei in legno.",
+   "say": "Dal 2014 c’è anche il Nizza <sub alias=\"di o ci gi\">DOCG</sub>, che affina almeno diciotto mesi, sei in legno."
+  },
+  {
+   "scene": "oak",
+   "text": "Molti produttori usano botti di rovere tostato, che danno note di vaniglia e più longevità."
+  },
+  {
+   "scene": "old",
+   "text": "E in Piemonte ci sono ancora vigne di Barbera vecchie di cento anni."
+  },
+  {
+   "scene": "pay",
+   "text": "Acida, fruttata, generosa: è la Barbera."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

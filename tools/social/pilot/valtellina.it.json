@@ -1,0 +1,76 @@
+{
+ "topic": "valtellina",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "valtellina",
+ "labels": {
+  "a1": "Valtellina",
+  "a2": "il Nebbiolo delle Alpi",
+  "chia": "Nebbiolo = Chiavennasca",
+  "where": "Sondrio · Lombardia",
+  "adda": "Adda",
+  "south": "esposti a sud",
+  "terr": "terrazze · 300–800 m",
+  "walls": "≈ 2.500 km di muretti a secco",
+  "docg": "Valtellina Superiore DOCG · 1998",
+  "zones": "Sassella · Grumello · Inferno · Valgella · Maroggia",
+  "sfz": "Sforzato",
+  "gen": "appassimento fino a fine gennaio",
+  "sfzdocg": "DOCG 2003 · almeno 14% vol · 20 mesi",
+  "end1": "Nebbiolo di montagna,",
+  "end2": "con un altro nome"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In Valtellina il Nebbiolo cambia nome: qui si chiama Chiavennasca."
+  },
+  {
+   "scene": "where",
+   "text": "Siamo in Lombardia, in provincia di Sondrio, lungo il fiume Adda."
+  },
+  {
+   "scene": "south",
+   "text": "La valle corre da est a ovest: così i vigneti sono tutti esposti a sud."
+  },
+  {
+   "scene": "terr",
+   "text": "Le viti crescono su terrazze ripide, tra i 300 e gli 800 metri."
+  },
+  {
+   "scene": "walls",
+   "text": "A reggerle ci sono circa 2.500 chilometri di muretti a secco."
+  },
+  {
+   "scene": "docg",
+   "text": "Il Valtellina Superiore è DOCG dal 1998, con cinque sottozone.",
+   "say": "Il Valtellina Superiore è <sub alias=\"di o ci gi\">DOCG</sub> dal 1998, con cinque sottozone."
+  },
+  {
+   "scene": "zones",
+   "text": "Sassella, Grumello, Valgella, Maroggia e una che si chiama Inferno."
+  },
+  {
+   "scene": "sfz",
+   "text": "Poi c’è lo Sforzato: uve lasciate appassire fino alla fine di gennaio."
+  },
+  {
+   "scene": "sfzdocg",
+   "text": "È DOCG dal 2003, con almeno il 14% di alcol e venti mesi di affinamento.",
+   "say": "È <sub alias=\"di o ci gi\">DOCG</sub> dal 2003, con almeno il 14% di alcol e venti mesi di affinamento."
+  },
+  {
+   "scene": "pay",
+   "text": "Nebbiolo di montagna, con un altro nome."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

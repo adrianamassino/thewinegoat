@@ -1,0 +1,75 @@
+{
+ "topic": "chenin",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "chenin",
+ "labels": {
+  "a1": "Chenin blanc",
+  "a2": "un’uva, tutti gli stili",
+  "styles": "spumante · secco · dolce",
+  "loire": "Valle della Loira",
+  "mont": "Mont Chenin?",
+  "acid": "acidità alta",
+  "vouvray": "Vouvray: dal quasi secco al dolce",
+  "saumur": "Saumur: spumante",
+  "layon": "Coteaux du Layon: muffa nobile",
+  "sa": "Sudafrica: «Steen»",
+  "share": "più della metà nel mondo",
+  "aromas": "mela cotogna · mela gialla · camomilla · miele",
+  "age": "invecchia per molti anni",
+  "end1": "Un’uva,",
+  "end2": "tutti gli stili"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Una sola uva può dare spumanti, bianchi secchi e vini dolci: lo Chenin blanc.",
+   "say": "Una sola uva può dare spumanti, bianchi secchi e vini dolci: lo <lang xml:lang=\"fr-FR\">Chenin blanc</lang>."
+  },
+  {
+   "scene": "loire",
+   "text": "Viene dalla Valle della Loira, in Francia, e il nome viene probabilmente dal Mont Chenin.",
+   "say": "Viene dalla Valle della Loira, in Francia, e il nome viene probabilmente dal <lang xml:lang=\"fr-FR\">Mont Chenin</lang>."
+  },
+  {
+   "scene": "acid",
+   "text": "Ha un’acidità alta in ogni stile: per questo è così versatile."
+  },
+  {
+   "scene": "vouvray",
+   "text": "A Vouvray va dal quasi secco al dolce, e a Saumur diventa spumante.",
+   "say": "A <lang xml:lang=\"fr-FR\">Vouvray</lang> va dal quasi secco al dolce, e a <lang xml:lang=\"fr-FR\">Saumur</lang> diventa spumante."
+  },
+  {
+   "scene": "layon",
+   "text": "Nei Coteaux du Layon diventa un vino dolce, con la muffa nobile.",
+   "say": "Nei <lang xml:lang=\"fr-FR\">Coteaux du Layon</lang> diventa un vino dolce, con la muffa nobile."
+  },
+  {
+   "scene": "sa",
+   "text": "Ma oggi più della metà dello Chenin del mondo è in Sudafrica, dove lo chiamavano Steen.",
+   "say": "Ma oggi più della metà dello <lang xml:lang=\"fr-FR\">Chenin</lang> del mondo è in Sudafrica, dove lo chiamavano <lang xml:lang=\"en-GB\">Steen</lang>."
+  },
+  {
+   "scene": "aromas",
+   "text": "Profuma di mela cotogna, mela gialla, camomilla e miele."
+  },
+  {
+   "scene": "age",
+   "text": "E i migliori, soprattutto i dolci, invecchiano per molti anni."
+  },
+  {
+   "scene": "pay",
+   "text": "Un’uva, tutti gli stili."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
