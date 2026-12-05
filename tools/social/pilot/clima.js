@@ -63,10 +63,21 @@ function shWarmwine(t) { bgPaper(t, .1); glass(300, 1200, 1.2, DEEP[0], DEEP[1],
   [['plum', 780, 700], ['prune', 780, 960], ['blackberry', 780, 1220]].forEach(([k, x, y], i) => aromaDisc(k, x, y, pop(t, T.mat - .6 + i * .15, .45), null, { r: 100 })); tag(TX.ripe, 780, 1380, pop(t, T.mat - .3, .45), true, 40); }
 function shSame(t) { bgPaper(t, .1); bigBottle(300, 1050, 1.5, pop(t, T.cha - .4, .45), TX.chab); bigBottle(780, 1050, 1.5, pop(t, T.cal2 - .4, .45), TX.cal);
   const a = pop(t, T.cha - .2, .45), b = pop(t, T.cal2 - .2, .45); if (a > 0) { snowflake(300, 560, 50 * Math.min(1, a), Math.min(1, a), ICE); } if (b > 0) sun(780, 560, 54 * Math.min(1, b), t); neq(540, 1050, 60, pop(t, T.dv2 - .4, .45)); }
-function shMore(t) { const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#d6e8f0'); g.addColorStop(1, '#f4ecd2'); c.fillStyle = g; c.fillRect(0, 0, W, H);
-  const mk = pop(t, T.alt - .4, .45); if (mk > 0) { c.save(); c.globalAlpha = Math.min(1, mk); mountains(300, 1150, 1.3, true); c.restore(); }
-  const sk = seg(t, T.mar - .5, T.mar + .2); if (sk > 0) { c.save(); c.globalAlpha = sk; c.fillStyle = '#7fb0c8'; c.beginPath(); c.moveTo(560, H); c.lineTo(560, 1150); for (let x = 560; x <= W; x += 20) c.lineTo(x, 1150 + Math.sin(x / 60 + t * 2) * 12); c.lineTo(W, H); c.closePath(); c.fill(); c.restore(); }
-  c.fillStyle = '#9ab86a'; c.fillRect(0, 1150, 560, H - 1150); tag(TX.alt, 300, 520, pop(t, T.alt - .3, .45), true, 44); tag(TX.sea, 800, 1050, pop(t, T.mar - .3, .45), true, 44); }
+function shMore(t) { bgPaper(t, .1);
+  const gk = 1 - seg(t, T.alt - .8, T.alt - .3); if (gk > 0) { c.save(); c.globalAlpha = gk; globe(540, 960, 360, pop(t, S.more + .02, .4), t, { band: 1 }); c.restore(); }   // the latitude belt first…
+  const lk = pop(t, T.alt - .55, .45); if (lk <= 0) return; const X0 = 70, Y0 = 640, Wc = 940, Hc = 760, B = Y0 + Hc;   // …then a landscape: a mountain with vines on its slopes, and the sea
+  c.save(); c.globalAlpha = Math.min(1, lk); c.shadowColor = 'rgba(40,25,5,.25)'; c.shadowBlur = 24; c.fillStyle = '#fffaf0'; rr(X0, Y0, Wc, Hc, 40); c.fill(); c.shadowColor = 'transparent';
+  c.beginPath(); rr(X0, Y0, Wc, Hc, 40); c.clip(); const g = c.createLinearGradient(0, Y0, 0, B); g.addColorStop(0, '#cfe4ee'); g.addColorStop(1, '#f4ecd2'); c.fillStyle = g; c.fillRect(X0, Y0, Wc, Hc);
+  const PK = [360, 790], L = X0 - 40, R = 700, base = B;   // the mountain: green slopes, rock and snow at the top
+  c.fillStyle = '#8aa85a'; c.beginPath(); c.moveTo(L, base); c.lineTo(PK[0], PK[1]); c.lineTo(R, base); c.closePath(); c.fill();
+  const at = (y) => { const u = (y - PK[1]) / (base - PK[1]); return [PK[0] - (PK[0] - L) * u, PK[0] + (R - PK[0]) * u]; };
+  c.fillStyle = '#86735f'; const [ra, rb] = at(960); c.beginPath(); c.moveTo(ra, 960); c.lineTo(PK[0], PK[1]); c.lineTo(rb, 960); c.closePath(); c.fill();
+  c.fillStyle = '#fbfaf6'; const [sa, sb] = at(860); c.beginPath(); c.moveTo(sa, 860); c.lineTo(PK[0], PK[1]); c.lineTo(sb, 860); c.lineTo(PK[0] + 14, 878); c.lineTo(PK[0] - 10, 862); c.closePath(); c.fill();
+  const vk = seg(t, T.alt - .3, T.alt + .6); for (let r = 0; r < 6; r++) { const y = 1010 + r * 62, [a, b] = at(y); for (let x = a + 30; x < b - 30; x += 34) { if (rnd(r * 31 + x) > vk * 1.2) continue; c.fillStyle = '#4f7a2a'; c.beginPath(); c.arc(x, y, 9, 0, 7); c.fill(); c.fillStyle = '#6b4a22'; c.fillRect(x - 2, y + 6, 4, 12); } }
+  const sk = seg(t, T.mar - .5, T.mar + .2); if (sk > 0) { c.fillStyle = '#7fb0c8'; c.beginPath(); c.moveTo(X0 + Wc, B); const sl = 1180 + (1 - sk) * 240; c.lineTo(620, B); c.lineTo(620, sl); for (let x = 620; x <= X0 + Wc; x += 20) c.lineTo(x, sl + Math.sin(x / 60 + t * 2) * 12); c.closePath(); c.fill();
+    c.strokeStyle = 'rgba(255,255,255,.85)'; c.lineWidth = 7; c.lineCap = 'round'; for (let i = 0; i < 3; i++) { const ph = (t * .5 + i / 3) % 1, x0 = 940 - ph * 300, y0 = 1010 + i * 50; c.globalAlpha = Math.min(1, lk) * sk * Math.sin(ph * Math.PI); c.beginPath(); c.moveTo(x0, y0); c.quadraticCurveTo(x0 - 60, y0 - 26, x0 - 120, y0); c.stroke(); } }
+  c.restore(); thermoM(520, 860, .5, pop(t, T.alt - .1, .45), .22, ICE);
+  tag(TX.alt, 360, 720, pop(t, T.alt - .3, .45), true, 44); tag(TX.sea, 830, 1090, pop(t, T.mar - .3, .45), true, 44); }
 function shPay(t) { const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#14202a'); g.addColorStop(1, '#2a3a4a'); c.fillStyle = g; c.fillRect(0, 0, W, H);
   for (let i = 0; i < 22; i++) sparkle(80 + rnd(i) * 920, 760 + rnd(i + 3) * 860, .4 + .4 * Math.sin(t * 2 + i), 6, 16); glass(330, 1320, 1, PALE[0], PALE[1], .55, t); glass(750, 1320, 1, DEEP[0], DEEP[1], .75, t); payTitle(TX.end1, TX.end2, t, S.pay - .1, T.p2 - .5); }
 SH = [[0, shHook, 0, 1], [S.belt - .05, shBelt, 0, 1], [S.why - .05, shWhy, 0, 1], [S.cool - .05, shCool, 0, 1], [S.coolwine - .05, shCoolwine, 0, 1], [S.warm - .05, shWarm, 0, 1],
