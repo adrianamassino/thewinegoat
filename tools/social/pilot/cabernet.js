@@ -37,8 +37,9 @@ function shHook(t) { topShade(.65); bottomShade(.5);   // footage: vineyards fro
     c.shadowColor = 'rgba(10,4,6,.85)'; c.shadowBlur = 30; fitTxt(TX.ha, 0, 0, 110, 960, { serif: true, w: 800, col: '#f3d488' }); c.restore(); } tag(TX.source, 540, 1110, hk, false, 30); }
   if (q <= 0) { title2(TX.a1, TX.a2, 420, pop(t, T.h2 - .15, .5), true, 104); const wk = pop(t, T.white - .45, .5); if (wk > 0) { c.save(); c.translate(540, 1000); c.scale(Math.min(wk, 1.05) * 2, Math.min(wk, 1.05) * 2); grapes(0, 0, 1, GR.white, Math.sin(t * 1.5) * .04, 3); c.restore(); sparkle(540, 1000, seg(t, T.white - .2, T.white + .6), 12, 140, '#f3e6a0'); } } }
 function shDna(t) { bgPaper(t, .1);
-  const hk = pop(t, T.dna - .2, .45); if (hk > 0) { c.save(); c.translate(540, 560); c.scale(Math.min(hk, 1.05) * 1.2, Math.min(hk, 1.05) * 1.2); helix(0, 0, 1, t); c.restore(); }
+  const hk = pop(t, S.dna + .2, .45); if (hk > 0) { c.save(); c.translate(540, 560); c.scale(Math.min(hk, 1.05) * 1.2, Math.min(hk, 1.05) * 1.2); helix(0, 0, 1, t); c.restore(); }
   tag(TX.y1997, 330, 560, pop(t, T.y97 - .15, .45), true, 44); tag(TX.uc, 540, 440, pop(t, T.cal - .3, .45), false, 34);
+  const sq = pop(t, S.dna + .45, .45); [[260, 860, T.cf - .35], [820, 860, T.sb - .35], [540, 1255, T.par - .2]].forEach(([x, y, at]) => slotQ(x, y, 115, sq * (1 - seg(t, at, at + .25))));   // the family tree waits, empty
   const P = [[TX.cf, T.cf, 260, GR.black], [TX.sb, T.sb, 820, GR.white]];
   P.forEach(([n, at, x, cols], i) => { const k = pop(t, at - .35, .45); if (k <= 0) return; c.save(); c.translate(x, 860); c.scale(Math.min(k, 1.05) * 1.15, Math.min(k, 1.05) * 1.15); grapes(0, 0, 1, cols, Math.sin(t * 1.2 + i) * .04, i * 4); c.restore();
     tag(n, x, 1050, k, true, 36); const lk = seg(t, at, at + .6); if (lk > 0) { c.save(); c.strokeStyle = K.gold; c.lineWidth = 8; c.lineCap = 'round'; c.beginPath(); c.moveTo(x, 1090); c.quadraticCurveTo(x, 1180, lerp(x, 540, lk), lerp(1090, 1180, lk)); c.stroke(); c.restore(); } });

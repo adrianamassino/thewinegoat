@@ -64,6 +64,7 @@ function shName(t) { const g = c.createRadialGradient(540, 860, 80, 540, 900, 11
   stamp(TX.legend, 800, 560, pop(t, T.trad - .2, .45), .12, '#e0a040'); }
 function shDna(t) { bgPaper(t, .1);
   const hk = pop(t, T.dna - .2, .45); if (hk > 0) { c.save(); c.translate(540, 560); c.scale(Math.min(hk, 1.05) * 1.3, Math.min(hk, 1.05) * 1.3); helix(0, 0, 1, t); c.restore(); tag(TX.dna, 700, 560, hk, false, 40); }
+  const sq = pop(t, S.dna + .4, .45); [[260, 850, T.cil - .3], [820, 850, T.cal - .3], [540, 1250, T.son - .2]].forEach(([x, y, at]) => slotQ(x, y, 115, sq * (1 - seg(t, at, at + .25))));   // the family tree waits, empty
   const P = [[TX.p1, T.cil, 260, GR.cherry], [TX.p2, T.cal, 820, GR.black]];
   P.forEach(([n, at, x, cols], i) => { const k = pop(t, at - .3, .45); if (k <= 0) return; c.save(); c.translate(x, 850); c.scale(Math.min(k, 1.05) * 1.15, Math.min(k, 1.05) * 1.15); grapes(0, 0, 1, cols, Math.sin(t * 1.2 + i) * .04, i * 3); c.restore();
     tag(n, x, 1040, k, true, i ? 30 : 36); const lk = seg(t, at, at + .6); if (lk > 0) { c.save(); c.strokeStyle = K.gold; c.lineWidth = 8; c.lineCap = 'round'; c.beginPath(); const x2 = lerp(x, 540, lk), y2 = lerp(1080, 1170, lk); c.moveTo(x, 1080); c.quadraticCurveTo(x, 1170, x2, y2); c.stroke(); c.restore(); } });

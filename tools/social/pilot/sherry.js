@@ -97,7 +97,7 @@ function shSoil(t) { const g = c.createLinearGradient(0, 0, 0, 900); g.addColorS
     c.strokeStyle = 'rgba(107,74,42,.6)'; c.lineWidth = 6; c.beginPath(); c.moveTo(0, 0); c.lineTo(-30, 120); c.moveTo(0, 0); c.lineTo(36, 160); c.stroke(); c.restore(); }
   tag(TX.albariza, 540, 1000, pop(t, T.albariza - .1, .45), true, 50); tag(TX.white, 540, 1100, pop(t, T.white - .1, .4), false, 40); tag(TX.water, 540, 1460, pop(t, T.water - .2, .45), false, 40, '#e6f2fa'); }
 function dropIconS(x, y, s) { c.save(); c.translate(x, y); c.scale(s, s); c.fillStyle = '#5aa8d8'; c.beginPath(); c.moveTo(0, -50); c.bezierCurveTo(30, -10, 40, 10, 40, 22); c.arc(0, 22, 40, 0, Math.PI); c.bezierCurveTo(-40, 10, -30, -10, 0, -50); c.fill(); c.restore(); }
-function shGrape(t) { bgPaper(t, .1); const k = pop(t, T.palomino - .3, .5);
+function shGrape(t) { bgPaper(t, .1); const k = pop(t, S.grape + .1, .5);
   if (k > 0) { c.save(); c.translate(540, 880); c.scale(Math.min(k, 1.05) * 2.1, Math.min(k, 1.05) * 2.1); wbunch(0, 0, 1, Math.sin(t * 1.3) * .04); c.restore(); }
   tag(TX.palomino, 540, 460, pop(t, T.palomino - .15, .45), true, 54); tag(TX.neutral, 330, 1290, pop(t, T.neutral - .1, .4), false, 42); tag(TX.lowacid, 750, 1290, pop(t, T.acid - .2, .4), false, 42); }
 function shFlor(t) { bgPaper(t, .1); const f = io(seg(t, T.surface - .2, T.flor + .3));

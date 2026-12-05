@@ -89,6 +89,7 @@ function shPro(t) { bgPaper(t, .1); const ek = pop(t, S.pro + .05, .45);
   tag(TX.elastic, 330, 470, pop(t, T.elastic - .1, .4), true, 42); tag(TX.air, 330, 1340, pop(t, T.air - .1, .4), false, 38, '#e6f2fa');
   const gk = pop(t, T.centuries - .2, .45); if (gk > 0) { bottleC(780, 1020, 1.2 * squeeze, 'cork', gk); } tag(TX.classic, 760, 1400, pop(t, T.great - .3, .45), false, 36); }
 function shTca(t) { bgPaper(t, .1); const mk = pop(t, T.tca - .3, .45), gk = pop(t, T.card - .4, .45);
+  const nk = pop(t, S.tca + .05, .45) * (1 - seg(t, T.tca - .5, T.tca - .2)); if (nk > 0) { c.save(); c.globalAlpha = Math.min(1, nk); c.translate(540, 820); c.scale(Math.min(nk, 1.05) * 1.2, Math.min(nk, 1.05) * 1.2); neckCut(0, 0, 1, t, 'cork'); c.restore(); }   // the cork first: the molecule is in it
   if (mk > 0) { c.save(); c.translate(520, 760); c.scale(Math.min(mk, 1.05) * 1.15, Math.min(mk, 1.05) * 1.15); tcaMolecule(0, 0, 1, t); c.restore(); } tag(TX.tca, 540, 420, pop(t, T.tca - .1, .4), true, 52);
   if (gk > 0) { c.save(); c.translate(540, 1290); c.scale(Math.min(gk, 1.05), Math.min(gk, 1.05)); glass(0, 0, .55, '#6a1a2a', '#3a0a14', .7, t); c.restore(); stink(540, 1160, t, Math.min(1, gk)); }
   tag(TX.cardboard, 250, 1250, pop(t, T.card, .4), false, 38); tag(TX.mould, 830, 1250, pop(t, T.mould - .1, .4), false, 38); tag(TX.corked, 540, 1490, pop(t, T.corked - .3, .45), true, 50); }
@@ -111,6 +112,7 @@ function shAging(t) { bgPaper(t, .15); const a = S.aging, u = io(seg(t, a + .3, 
   c.save(); c.strokeStyle = K.gold; c.lineWidth = 6; c.beginPath(); c.moveTo(330, 1420); c.lineTo(330 + 600 * u, 1420); c.stroke(); c.restore(); tag(TX.years, 930, 1420, pop(t, a + .5, .4), false, 32);
   tag(TX.ages, 540, 440, pop(t, T.ages - .1, .4), true, 46); tag(TX.slower, 760, 1050, pop(t, T.slow - .3, .45), true, 40); }
 function shOther(t) { bgPaper(t, .1); const I = [[TX.technical, T.tech, 230, techCork], [TX.synthetic, T.synth, 540, synthCork], [TX.glass, T.glassc, 850, glassStopper]];
+  const sq = pop(t, S.other + .1, .45); I.forEach(([n, at, x]) => slotQ(x, 900, 135, sq * (1 - seg(t, at - .3, at - .05)), ''));   // three empty places, filled one by one
   I.forEach(([n, at, x, fn]) => { const k = pop(t, at - .3, .45); if (k <= 0) return; c.save(); c.translate(x, 900); c.scale(Math.min(k, 1.05) * 1.6, Math.min(k, 1.05) * 1.6); fn(0, 0, 1); c.restore(); tag(n, x, 1150, k, true, 40); }); }
 function shPay(t) { const vg = c.createLinearGradient(0, 0, 0, 700); vg.addColorStop(0, 'rgba(255,255,255,.85)'); vg.addColorStop(1, 'rgba(255,255,255,0)'); c.fillStyle = vg; c.fillRect(0, 0, W, 700);   // footage: red wine poured into a glass, on white
   const k1 = pop(t, S.pay - .1, .45), k2 = pop(t, T.p2 - .4, .45);

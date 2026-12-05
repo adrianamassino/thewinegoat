@@ -45,9 +45,10 @@ function shOrigin(t) { sea(false); if (!YM) return; const M = YM.fr, s = 1.0, cx
   const [lx, ly] = mapAt(M, 'lyon', s, cx, cy); c.fillStyle = K.ink; c.beginPath(); c.arc(lx, ly, 9, 0, 7); c.fill(); txt('Lyon', lx + 18, ly - 6, 32, { al: 'left', w: 800, col: K.ink });
   tag(TX.rhone, 540, 450, pop(t, T.rod - .2, .45), true, 50); flagFR(320, 560, 120, pop(t, T.fra - .2, .45));
   slope(800, 1290, .8, pop(t, T.gra - .35, .45)); tag(TX.slopes, 540, 1460, pop(t, T.gra - .2, .45), false, 36); vignette(); }
-function shMyth(t) { bgPaper(t, .1); const lk = pop(t, T.per - .3, .45), dk = pop(t, T.dna - .3, .45);
-  if (lk > 0) { c.save(); c.globalAlpha = 1 - .55 * seg(t, T.dna, T.dna + .4); tag(TX.persia, 540, 470, lk, false, 46); c.restore(); }
-  stamp(TX.legend, 760, 560, pop(t, T.dna - .15, .45), .12);
+function shMyth(t) { bgPaper(t, .1); const lk = pop(t, S.myth + .15, .5), dk = pop(t, T.dna - .2, .45), mv = io(seg(t, T.dna - .6, T.dna + .05)), py = lerp(860, 470, mv), ps = lerp(1.05, .62, mv);
+  if (lk > 0) { c.save(); c.globalAlpha = 1 - .45 * mv; scrollTale(540, py, ps, lk, TX.persia); c.restore(); }   // the tale, on an old scroll, from the first word
+  stamp(TX.legend, 540 + 230 * ps, py + 95 * ps, pop(t, T.dna - .15, .45), .12);
+  const sq = pop(t, T.dna + .1, .45); [[270, T.gen - .3], [810, T.gen + .05]].forEach(([x, at]) => slotQ(x, 960, 120, sq * (1 - seg(t, at, at + .25))));
   if (dk > 0) { c.save(); c.translate(540, 720); c.scale(Math.min(dk, 1.05), Math.min(dk, 1.05)); helix(0, 0, 1, t); c.restore(); tag(TX.dna, 700, 720, dk, false, 36); }
   const P = [[TX.p1, T.gen - .1, 270, GR.black], [TX.p2, T.gen + .25, 810, GR.white]];
   P.forEach(([n, at, x, cols], i) => { const k = pop(t, at - .2, .45); if (k <= 0) return; c.save(); c.translate(x, 960); c.scale(Math.min(k, 1.05) * .95, Math.min(k, 1.05) * .95); grapes(0, 0, 1, cols, Math.sin(t * 1.3 + i) * .04, i * 5); c.restore();
@@ -62,9 +63,9 @@ function shRhone(t) { sea(false); if (!YM) return; const M = YM.rh, s = .98, cx 
 function shPepper(t) { bgPaper(t, .15); glass(540, 930, .95, SY[0], SY[1], .8, t);
   [['blackberry', TX.blackberry, T.mora, 210, 700, false], ['violet', TX.violet, T.vio, 870, 700, false], ['peppercorns', TX.pepper, T.pep, 540, 1330, true]].forEach(([f, n, a, x, y, up]) => aromaDisc(f, x, y, pop(t, a - .2, .45), n, { r: 100, above: up })); }
 function shRotund(t) { bgPaper(t, .1);
-  molecule(540, 690, 1.05, t, pop(t, T.rot - .4, .5)); tag(TX.rotundone, 540, 450, pop(t, T.rot - .2, .45), true, 50);
+  molecule(540, 690, 1.05, t, pop(t, T.rot - .2, .5)); tag(TX.rotundone, 540, 450, pop(t, T.rot - .2, .45), true, 50);
   aromaDisc('peppercorns', 270, 1150, pop(t, T.grani - .35, .45), null, { r: 120 });
-  const gk = pop(t, T.real - .2, .45); if (gk > 0) { c.save(); c.translate(810, 1150); c.scale(Math.min(gk, 1.05) * .55, Math.min(gk, 1.05) * .55); glass(0, 0, 1, SY[0], SY[1], .8, t); c.restore(); }
+  const gk = pop(t, S.rotund + .1, .45), gm = io(seg(t, T.rot - .75, T.rot - .15)); if (gk > 0) { c.save(); c.translate(lerp(540, 810, gm), lerp(860, 1150, gm)); const gz = Math.min(gk, 1.05) * lerp(.95, .55, gm); c.scale(gz, gz); glass(0, 0, 1, SY[0], SY[1], .8, t); c.restore(); }   // the glass first, big; it steps aside for the molecule
   const ek = pop(t, T.mol - .2, .45); if (ek > 0) { c.save(); c.translate(540, 1150); c.scale(Math.min(ek, 1.05), Math.min(ek, 1.05)); disc(0, 0, 66); txt('=', 0, 4, 96, { serif: true, w: 800, col: K.wine }); c.restore(); }
   tag(TX.same, 540, 1390, pop(t, T.mol - .1, .45), false, 40); }
 function shAustralia(t) { sea(false); if (!YM) return; const M = YM.w, s = 1.05, cx = 600, cy = 200;
@@ -79,8 +80,8 @@ function shBarossa(t) { topShade(.6); bottomShade(.55);   // footage: green hill
 function shStyle(t) { bgPaper(t, .25); sun(860, 470, 50, t); tag(TX.warm, 470, 460, pop(t, T.hot - .2, .45), true, 44);
   glass(540, 930, .95, SY[0], SY[1], .8, t);
   [['blackberry', TX.blackfruit, T.nera, 210, 760, false], ['chocolate', TX.chocolate, T.cio, 870, 760, false], ['spice', TX.spice, T.spe, 540, 1330, true]].forEach(([f, n, a, x, y, up]) => aromaDisc(f, x, y, pop(t, a - .2, .45), n, { r: 100, above: up })); }
-function shLabel(t) { bgPaper(t, .1); const k = pop(t, T.lab - .3, .45);
-  bottleB(300, 860, 1.0, k, { glass: '#2a3a22' }); bottleB(780, 860, 1.0, k, { glass: '#2a2a3a', band: '#b8862b' });
+function shLabel(t) { bgPaper(t, .1); const k = pop(t, T.lab - .3, .45), bk = pop(t, S.label + .1, .45);
+  bottleB(300, 860, 1.0, bk, { glass: '#2a3a22' }); bottleB(780, 860, 1.0, bk, { glass: '#2a2a3a', band: '#b8862b' });
   tag(TX.syrah, 300, 1130, k, true, 48); tag(TX.shiraz, 780, 1130, k, true, 48);
   const fk = pop(t, T.fre - .3, .45), rk = pop(t, T.ric - .3, .45); if (fk > 0) snowflake(300, 560, 50 * Math.min(fk, 1), Math.min(1, fk), '#7fb0d8'); if (rk > 0) sun(780, 560, 46 * Math.min(rk, 1), t);
   tag(TX.fresh, 300, 1240, fk, false, 40); tag(TX.rich, 780, 1240, rk, false, 40); }

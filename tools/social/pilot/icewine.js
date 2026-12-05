@@ -134,7 +134,7 @@ function shWhere(t) { sea(false); const a = S.where, s = 1.12, cx = 520, cy = 20
 function shGrapes(t) { bgPaper(t, .1); const G = [[TX.ries, T.ries, 250, false], [TX.vidal, T.vidal, 540, false], [TX.cabfranc, T.cf, 830, true]];
   G.forEach(([n, at, x, red]) => { const k = pop(t, at - .25, .45); if (k <= 0) return; c.save(); c.translate(x, 900); c.scale(Math.min(k, 1.05) * 1.25, Math.min(k, 1.05) * 1.25); if (red) bunch(0, 0, 1, true); else wbunch(0, 0, 1, 0, .4); c.restore(); tag(n, x, 1150, k, true, 40); });
   const rk = pop(t, T.red - .3, .45); if (rk > 0) { c.save(); c.translate(830, 1340); c.scale(Math.min(rk, 1.05), Math.min(rk, 1.05)); glass(0, 0, .5, '#c0392b', '#e8705a', .7, t); c.restore(); } tag(TX.icewine + ' ' + TX.red, 830, 1490, rk, false, 36); }
-function shRule(t) { bgPaper(t, .1); const fk = pop(t, T.freezer - .3, .45), xk = pop(t, T.freezer + .2, .4), vk = pop(t, T.vineyard - .6, .45);
+function shRule(t) { bgPaper(t, .1); const fk = pop(t, S.rule + .1, .45), xk = pop(t, T.freezer + .2, .4), vk = pop(t, T.vineyard - .6, .45);
   if (fk > 0) { c.save(); c.translate(290, 900); c.scale(Math.min(fk, 1.05) * 1.15, Math.min(fk, 1.05) * 1.15); freezer(0, 0, 1); c.restore(); } noX(290, 900, 150, xk); tag(TX.freezer, 290, 1160, fk, true, 40);
   if (vk > 0) { c.save(); c.translate(790, 900); c.scale(Math.min(vk, 1.05), Math.min(vk, 1.05)); c.fillStyle = '#eef3f6'; c.beginPath(); c.arc(0, 0, 200, 0, 7); c.fill(); c.strokeStyle = K.goldL; c.lineWidth = 8; c.stroke();
     c.save(); c.beginPath(); c.arc(0, 0, 192, 0, 7); c.clip(); vineBare(0, 40, .42, t, 1); for (let i = 0; i < 3; i++) wbunch(-110 + i * 110, 90, .5, 0, 1); snowfall(t, 1, 20); c.restore(); c.restore(); }

@@ -203,3 +203,13 @@ window.draw = function (t) {
   capsLight(t, dark);
   const fin = seg(t, 0, .35); if (fin < 1) { c.fillStyle = `rgba(20,8,10,${1 - fin})`; c.fillRect(0, 0, W, H); }
 };
+/* ---------- openers: something on screen from the first word of a scene ---------- */
+function qmark(x, y, r, k) { if (k <= 0) return; c.save(); c.translate(x, y); const z = Math.min(k, 1.05); c.scale(z, z); disc(0, 0, r); txt('?', 0, r * .1, r * 1.35, { serif: true, w: 800, col: K.wine }); c.restore(); }
+function slotQ(x, y, r, k, mark = '?') {   // an empty place, dashed, waiting for what the voice is about to name
+  if (k <= 0) return; c.save(); c.globalAlpha = Math.min(1, k) * .85; c.translate(x, y); const z = Math.min(k, 1.05); c.scale(z, z); c.fillStyle = 'rgba(255,250,238,.55)'; c.beginPath(); c.arc(0, 0, r, 0, 7); c.fill();
+  c.setLineDash([16, 12]); c.lineDashOffset = -NOW * 20; c.strokeStyle = K.gold; c.lineWidth = 5; c.stroke(); c.setLineDash([]); if (mark) txt(mark, 0, r * .12, r * .9, { serif: true, w: 800, col: K.gold }); c.restore(); }
+function scrollTale(x, y, s, k, text) {   // an old scroll: a tale, a legend
+  if (k <= 0) return; c.save(); c.translate(x, y); const z = s * Math.min(k, 1.05); c.scale(z, z); c.shadowColor = 'rgba(60,35,10,.3)'; c.shadowBlur = 26; c.shadowOffsetY = 10;
+  const g = c.createLinearGradient(0, -140, 0, 140); g.addColorStop(0, '#f6e7c4'); g.addColorStop(.5, '#fbf0d6'); g.addColorStop(1, '#ecd5a4'); c.fillStyle = g; rr(-330, -130, 660, 260, 10); c.fill(); c.shadowColor = 'transparent';
+  for (const yy of [-150, 150]) { const h = c.createLinearGradient(0, yy - 26, 0, yy + 26); h.addColorStop(0, '#d9b97c'); h.addColorStop(.5, '#f3dfb1'); h.addColorStop(1, '#b8924e'); c.fillStyle = h; rr(-360, yy - 26, 720, 52, 26); c.fill(); }
+  fitTxt(text, 0, 8, 84, 580, { serif: true, w: 800, col: K.ink }); c.restore(); }

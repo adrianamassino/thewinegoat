@@ -125,6 +125,7 @@ function shFerm(t) { bgPaper(t, .1); const a = S.ferm, u = io(seg(t, a + .3, T.a
   gaugeV(150, 1100, 380, lerp(.85, .05, u), '#f2d27a', TX.sugar, pop(t, a + .1, .4)); gaugeV(930, 1100, 380, lerp(.05, .78, u), K.wine, TX.abv, pop(t, a + .1, .4));
   tag(TX.dry, 540, 520, pop(t, T.dryw - .15, .4), true, 50); tag(TX.abv, 540, 1300, pop(t, T.abv - .1, .45), true, 50); }
 function shName(t) { bgPaper(t, .15); const a = S.name, k1 = pop(t, T.amaro - .3, .45), grow = io(seg(t, T.amaro + .2, T.secco - .1));
+  qmark(540, 560, 150, pop(t, a + .1, .45) * (1 - seg(t, T.amaro - .5, T.amaro - .25)));   // "E il nome?"
   if (k1 > 0) { c.save(); c.translate(540, 520); c.scale(Math.min(k1, 1.05), Math.min(k1, 1.05)); c.shadowColor = 'rgba(255,250,235,.95)'; c.shadowBlur = 22;
     fitTxt(grow < .5 ? '«' + TX.amaro + '»' : TX.amarone, 0, 0, 130, 940, { serif: true, w: 800, col: K.wine }); c.restore(); }
   const ak = pop(t, T.secco - .3, .45), rk = pop(t, T.recioto - .2, .45);

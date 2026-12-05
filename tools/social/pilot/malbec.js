@@ -232,11 +232,12 @@ function shRoute(t) { sea(false); const F = MP.fr, a = S.route, e = CE.route;
   if (sk > 0 && sk < 1) { const b = along(F.route.sea, sk), [x, y] = pt([b.x, b.y]); boat(x, y - 10, 1, b.an, true); }
   vignette(); mapTitle(TX.middle, pop(t, T.medio - .1, .4)); }
 function shName(t) { bgPaper(t, .3); const a = S.name, l2 = LNt('name', 1);
-  const k1 = pop(t, T.mal - .1, .5), sh = io(seg(t, T.teoria - .2, T.teoria + .4));   // the legend card slides up and shrinks when the real theory comes
+  const k1 = pop(t, T.mal - .1, .5), kc = pop(t, a + .1, .5), sh = io(seg(t, T.teoria - .2, T.teoria + .4));   // the legend card slides up and shrinks when the real theory comes
   c.save(); c.translate(540, lerp(640, 480, sh)); const zz = lerp(1, .72, sh); c.scale(zz, zz);
-  if (k1 > 0) { c.save(); c.scale(Math.min(k1, 1.05), Math.min(k1, 1.05)); c.shadowColor = 'rgba(80,40,10,.25)'; c.shadowBlur = 30; c.shadowOffsetY = 10; rr(-420, -200, 840, 400, 40); c.fillStyle = K.foam; c.fill(); c.shadowColor = 'transparent';
+  if (kc > 0) { c.save(); c.scale(Math.min(kc, 1.05), Math.min(kc, 1.05)); c.shadowColor = 'rgba(80,40,10,.25)'; c.shadowBlur = 30; c.shadowOffsetY = 10; rr(-420, -200, 840, 400, 40); c.fillStyle = K.foam; c.fill(); c.shadowColor = 'transparent';
     c.strokeStyle = K.goldL; c.lineWidth = 6; rr(-400, -180, 800, 360, 30); c.stroke();
-    fitTxt('«' + TX.malbec + '»', 0, -60, 150, 720, { serif: true, w: 800, col: K.wine });
+    const q = 1 - seg(t, T.mal - .4, T.mal - .1); if (q > 0) { c.globalAlpha = q; fitTxt('?', 0, 30, 240, 720, { serif: true, w: 800, col: K.wine }); }   // "E il nome?": a question mark until the word comes
+    c.globalAlpha = Math.min(1, Math.max(0, k1)); fitTxt('«' + TX.malbec + '»', 0, -60, 150, 720, { serif: true, w: 800, col: K.wine }); c.globalAlpha = 1;
     const bk = pop(t, T.bocca - .1, .4); if (bk > 0) { c.globalAlpha = Math.min(1, bk); fitTxt('= ' + TX.badmouth, 0, 80, 70, 720, { w: 800, col: K.ink }); c.globalAlpha = 1; }
     c.restore(); }
   const sk = pop(t, T.legg - .05, .35); if (sk > 0) { c.save(); c.translate(170, 150); c.rotate(-.14); const z = lerp(2.2, 1, Math.min(1, seg(t, T.legg - .05, T.legg + .2))); c.scale(z, z); c.globalAlpha = Math.min(1, sk);
@@ -250,12 +251,16 @@ function shName(t) { bgPaper(t, .3); const a = S.name, l2 = LNt('name', 1);
       c.strokeStyle = K.gold; c.lineWidth = 5; rr(-380, -170, 760, 340, 20); c.stroke(); c.lineWidth = 2; rr(-366, -156, 732, 312, 14); c.stroke();
       fitTxt('Malbeck', 0, -40, 130, 640, { serif: true, w: 800, col: K.ink }); fitTxt(TX.grower, 0, 70, 54, 640, { w: 700, col: K.bronze }); c.restore();
       tag(TX.bordeaux, 540, 1270, pop(t, T.bdx2 - .1, .4), true, 42); img(IMG.gBeret, 880, 1385, 260, pop(t, T.malbeck, .5), Math.sin(t * 2) * .03); } } }
+function slotM(x, y, r, k) {   // an empty place in the family tree, dashed, with a question mark, until the voice names the grape
+  if (k <= 0) return; c.save(); c.globalAlpha = Math.min(1, k) * .85; c.translate(x, y); const z = Math.min(k, 1.05); c.scale(z, z); c.fillStyle = 'rgba(255,250,238,.55)'; c.beginPath(); c.arc(0, 0, r, 0, 7); c.fill();
+  c.setLineDash([16, 12]); c.lineDashOffset = -NOW * 20; c.strokeStyle = K.gold; c.lineWidth = 5; c.stroke(); c.setLineDash([]); fitTxt('?', 0, r * .12, r * .9, r * 1.4, { serif: true, w: 800, col: K.gold }); c.restore(); }
 function shDna(t) { bgPaper(t, .2); const a = S.dna, PR = [270, 650], MA = [810, 650], MB = [420, 1090], ME = [830, 1090];
   helix(540, 330, 1.1, t); tag(TX.dna, 540, 455, pop(t, a + .1, .4), true, 44);
   const link = (p, q, k, col = K.gold) => { if (k <= 0) return; c.save(); c.strokeStyle = col; c.lineWidth = 12; c.lineCap = 'round'; const m = [(p[0] + q[0]) / 2, p[1] + 250];
     const e = partial([[p[0], p[1] + 175], m, [q[0], q[1] - 175]], k); smooth(e, false); c.stroke(); c.restore(); };
   link(PR, MB, seg(t, T.magd + .2, T.magd + .9)); link(MA, MB, seg(t, T.magd + .3, T.magd + 1.0)); link(MA, ME, seg(t, T.merlot - .2, T.merlot + .5));
   const kp = pop(t, T.prun - .15, .45), km = pop(t, T.magd - .15, .45), kb = pop(t, T.magd + .8, .45), ke = pop(t, T.merlot, .45);
+  const sq = pop(t, a + .25, .45); [[PR, kp, 1.25], [MA, km, 1.25], [MB, kb, 1.4], [ME, ke, 1.25]].forEach(([p, k, z]) => slotM(p[0], p[1], 100 * z, sq * (1 - Math.min(1, Math.max(0, k) * 1.6))));
   bunch(PR[0], PR[1], 1.25 * Math.min(1, kp), true); bunch(MA[0], MA[1], 1.25 * Math.min(1, km), true); bunch(MB[0], MB[1], 1.4 * Math.min(1, kb), true, -.05); bunch(ME[0], ME[1], 1.25 * Math.min(1, ke), true, .05);
   const label = (s, x, y, k, size) => { if (k <= 0) return; c.save(); const z = Math.min(k, 1.05); c.translate(x, y); c.scale(z, z); c.font = `800 ${size}px "DM Sans"`;
     let lines = [s]; if (c.measureText(s).width > 470 && s.includes(' ')) { const ws = s.split(' '); let best = 1, bd = 1e9;   // a long name goes on two lines
@@ -304,11 +309,11 @@ function vineRows(x, y, w, h, col, t, dense = 1) { c.save(); rr(x, y, w, h, 18);
   c.strokeStyle = 'rgba(255,255,255,.28)'; c.lineWidth = 4; for (let yy = y + 18; yy < y + h; yy += 26 / dense) { c.beginPath(); c.moveTo(x, yy); c.lineTo(x + w, yy + 10); c.stroke(); }
   c.fillStyle = 'rgba(40,90,40,.35)'; for (let yy = y + 18; yy < y + h; yy += 26 / dense) for (let xx = x + 12; xx < x + w; xx += 22) { c.beginPath(); c.arc(xx, yy + (xx - x) / w * 10 - 3, 5, 0, 7); c.fill(); } c.restore(); }
 function shHa(t) { bgPaper(t, .2); const a = S.ha, big = 640, small = Math.round(big * Math.sqrt(4200 / 47064));
-  const bk = io(seg(t, T.ha - .3, T.ha + .6)), sk = io(seg(t, T.dieci - .5, T.dieci + .2));
+  const bk = io(seg(t, a + .05, Math.min(a + 1.1, T.ha))), nk = seg(t, T.ha - .35, T.ha), sk = io(seg(t, T.dieci - .5, T.dieci + .2));
   const bx = 540 - big / 2, by = 470;
   if (bk > 0) { const s = big * bk; c.save(); c.shadowColor = 'rgba(40,25,5,.3)'; c.shadowBlur = 30; c.shadowOffsetY = 10; rr(bx, by + big - s, s, s, 18); c.fillStyle = K.ar1; c.fill(); c.restore();
     vineRows(bx, by + big - s, s, s, '#6fa7d8', t); c.save(); c.strokeStyle = '#fff'; c.lineWidth = 6; rr(bx, by + big - s, s, s, 18); c.stroke(); c.restore();
-    flagAR(bx + 70, by + big - s + 50, 80, Math.min(1, bk * 1.2)); if (bk > .7) { c.save(); c.globalAlpha = seg(bk, .7, 1); c.shadowColor = 'rgba(0,40,80,.6)'; c.shadowBlur = 18;
+    flagAR(bx + 70, by + big - s + 50, 80, Math.min(1, bk * 1.2)); if (bk > .7 && nk > 0) { c.save(); c.globalAlpha = seg(bk, .7, 1) * nk; c.shadowColor = 'rgba(0,40,80,.6)'; c.shadowBlur = 18;
       fitTxt(TX.haAr, bx + big / 2, by + big / 2 - 30, 112, big - 60, { serif: true, w: 800, col: '#fff' }); fitTxt(TX.haArL, bx + big / 2, by + big / 2 + 60, 44, big - 60, { w: 800, col: '#fff' }); c.restore(); } }
   if (sk > 0) { const s = small * sk, x = bx + big - small - 26, y = by + big + 40; c.save(); c.shadowColor = 'rgba(40,25,5,.3)'; c.shadowBlur = 20; c.shadowOffsetY = 8; rr(x, y, s, s, 12); c.fillStyle = K.wine; c.fill(); c.restore();
     vineRows(x, y, s, s, K.wineL, t, 1.4); flagFR(x - 70, y + 40, 70, sk);
