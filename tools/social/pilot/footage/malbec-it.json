@@ -1,64 +1,64 @@
 {
  "name": "malbec-it",
- "dur": 102.74,
+ "dur": 103.05,
  "shots": [
   {
-   "at": 0,
-   "end": 3.33,
    "src": "pixabay",
    "id": 129709,
-   "in": 2.0,
    "fx": 0.55,
    "fy": 0.5,
-   "note": "dark grapes on the vine in the sun (4K, vertical crop)"
+   "in": 2.0,
+   "note": "dark grapes on the vine in the sun (4K, vertical crop)",
+   "at": 0,
+   "end": 3.41
   },
   {
-   "at": 3.03,
-   "end": 5.04,
    "src": "pixabay",
    "id": 130690,
-   "in": 4.0,
    "fx": 0.24,
    "fy": 0.5,
+   "in": 4.0,
    "fade": 0.2,
-   "note": "a ripe dark bunch, close (4K, vertical crop)"
+   "note": "a ripe dark bunch, close (4K, vertical crop)",
+   "at": 3.11,
+   "end": 5.12
   },
   {
-   "at": 12.89,
-   "end": 16.0,
    "src": "pixabay",
    "id": 326916,
-   "in": 1.5,
    "fx": 0.48,
    "fy": 0.5,
-   "note": "red wine poured into a glass, dark warm light (4K, vertical crop)"
+   "in": 1.5,
+   "note": "red wine poured into a glass, dark warm light (4K, vertical crop)",
+   "at": 12.97,
+   "end": 16.08
   },
   {
-   "at": 49.01,
-   "end": 55.97,
    "src": "pixabay",
    "id": 255499,
-   "in": 3.0,
    "fx": 0.6,
    "fy": 0.5,
-   "note": "frost crystals on a twig over water (4K, vertical crop)"
+   "in": 3.0,
+   "note": "frost crystals on a twig over water (4K, vertical crop)",
+   "at": 49.15,
+   "end": 56.11
   },
   {
-   "at": 84.67,
-   "end": 89.75,
    "src": "pixabay",
    "id": 191181,
-   "in": 1.0,
    "fx": 0.62,
    "fy": 0.5,
-   "note": "the Andes in mist (4K, vertical crop)"
+   "in": 1.0,
+   "note": "the Andes in mist (4K, vertical crop)",
+   "at": 84.81,
+   "end": 89.89
   }
  ],
  "proxies": [
-  0.8,
-  3.48,
-  13.94,
-  50.56,
-  86.22
+  1.5,
+  4.12,
+  14.47,
+  50.65,
+  86.31
  ]
 }

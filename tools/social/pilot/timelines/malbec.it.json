@@ -71,142 +71,142 @@
    "scene": "hook",
    "text": "Il Malbec è il vino simbolo dell’Argentina.",
    "t": 0.35,
-   "d": 2.531
+   "d": 2.611
   },
   {
    "i": 1,
    "scene": "hook",
    "text": "Ma è nato in Francia.",
-   "t": 3.081,
+   "t": 3.161,
    "d": 1.287
   },
   {
    "i": 2,
    "scene": "origin",
    "text": "Nel Sud-Ovest, intorno a Cahors, lungo il fiume Lot.",
-   "t": 4.788,
+   "t": 4.868,
    "d": 3.62
   },
   {
    "i": 3,
    "scene": "origin",
    "text": "In Francia si chiama anche Côt, e a Cahors Auxerrois.",
-   "t": 8.608,
+   "t": 8.688,
    "d": 3.911
   },
   {
    "i": 4,
    "scene": "black",
    "text": "Era così scuro che lo chiamavano vino nero.",
-   "t": 12.939,
+   "t": 13.018,
    "d": 2.389
   },
   {
    "i": 5,
    "scene": "route",
    "text": "Già nel Medioevo scendeva il fiume fino a Bordeaux, e da lì partiva per l’Inghilterra.",
-   "t": 15.748,
+   "t": 15.828,
    "d": 4.603
   },
   {
    "i": 6,
    "scene": "name",
    "text": "E il nome? Si dice che venga da «mal bec»: bocca cattiva, per il gusto aspro.",
-   "t": 20.771,
+   "t": 20.851,
    "d": 5.235
   },
   {
    "i": 7,
    "scene": "name",
    "text": "Ma è una leggenda: la teoria più accreditata è il cognome di un vignaiolo, Malbeck, che l’avrebbe diffuso vicino a Bordeaux.",
-   "t": 26.207,
-   "d": 7.256
+   "t": 26.286,
+   "d": 7.276
   },
   {
    "i": 8,
    "scene": "dna",
    "text": "Il DNA ha svelato i suoi genitori: il Prunelard e la Magdeleine Noire des Charentes, la stessa mamma del Merlot.",
-   "t": 33.882,
+   "t": 33.982,
    "d": 6.438
   },
   {
    "i": 9,
    "scene": "dna",
    "text": "Malbec e Merlot sono fratellastri!",
-   "t": 40.52,
-   "d": 2.281
+   "t": 40.62,
+   "d": 2.321
   },
   {
    "i": 10,
    "scene": "trip",
    "text": "A metà Ottocento, l’agronomo francese Michel Aimé Pouget lo porta a Mendoza, in Argentina.",
-   "t": 43.221,
+   "t": 43.361,
    "d": 5.42
   },
   {
    "i": 11,
    "scene": "frost",
    "text": "In Francia, invece, la gelata del 1956 distrugge quasi tutte le vigne di Cahors.",
-   "t": 49.061,
+   "t": 49.201,
    "d": 6.237
   },
   {
    "i": 12,
    "scene": "ha",
    "text": "Oggi l’Argentina ne coltiva più di 47.000 ettari: oltre dieci volte tutto il vigneto di Cahors.",
-   "t": 55.719,
+   "t": 55.859,
    "d": 5.917
   },
   {
    "i": 13,
    "scene": "diff",
    "text": "Stessa uva, due vini diversi.",
-   "t": 62.055,
+   "t": 62.195,
    "d": 2.444
   },
   {
    "i": 14,
    "scene": "fr",
    "text": "A Cahors: terrazze sul fiume e altipiani di calcare, con più pioggia. Il vino è scuro, tannico e fresco, e migliora con gli anni.",
-   "t": 64.92,
+   "t": 65.06,
    "d": 8.86
   },
   {
    "i": 15,
    "scene": "ar",
    "text": "A Mendoza: deserto ai piedi delle Ande, fino a 1.600 metri, tanto sole e notti fresche. Il vino è viola, fruttato, con tannini morbidi.",
-   "t": 74.2,
+   "t": 74.34,
    "d": 10.103
   },
   {
    "i": 16,
    "scene": "pay",
    "text": "Insomma: francese di nascita, argentino d’adozione.",
-   "t": 84.722,
+   "t": 84.862,
    "d": 4.028
   },
   {
    "i": 17,
    "scene": "ask",
    "text": "Lo sapevi?",
-   "t": 89.451,
+   "t": 89.591,
    "d": 0.902
   },
   {
    "i": 18,
    "scene": "ask",
-   "text": "Mandalo all’amico che giura che il Malbec è argentino.",
-   "t": 90.553,
-   "d": 2.93
+   "text": "Mandalo all’amico con cui aprirai il prossimo Malbec.",
+   "t": 90.693,
+   "d": 3.104
   },
   {
    "i": 19,
    "scene": "end",
    "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
-   "t": 94.383,
+   "t": 94.697,
    "d": 5.154
   }
  ],
- "dur": 102.74,
- "voiceEnd": 99.54
+ "dur": 103.05,
+ "voiceEnd": 99.85
 }
