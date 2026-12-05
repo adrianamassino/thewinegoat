@@ -1,0 +1,104 @@
+{
+ "var": "MARSALAMAP",
+ "boxes": {
+  "eu": {
+   "lon": [
+    -14,
+    22
+   ],
+   "lat": [
+    26,
+    64
+   ],
+   "w": 1000,
+   "tol": 0.02,
+   "countries": [
+    "GBR",
+    "IRL",
+    "FRA",
+    "ESP",
+    "PRT",
+    "ITA",
+    "CHE",
+    "BEL",
+    "LUX",
+    "DEU",
+    "AUT",
+    "NLD",
+    "DNK",
+    "MAR",
+    "DZA",
+    "TUN",
+    "LBY",
+    "MLT",
+    "AND",
+    "MCO",
+    "SVN",
+    "HRV",
+    "BIH",
+    "MNE",
+    "ALB",
+    "GRC",
+    "CZE",
+    "POL",
+    "HUN",
+    "SVK",
+    "SRB",
+    "KOS",
+    "MKD",
+    "NOR",
+    "SWE"
+   ],
+   "pts": {
+    "marsala": [
+     12.43,
+     37.8
+    ],
+    "london": [
+     -0.12,
+     51.5
+    ],
+    "ec": [
+     4.0,
+     45.0
+    ]
+   }
+  },
+  "si": {
+   "lon": [
+    10.8,
+    16.4
+   ],
+   "lat": [
+    35.4,
+    39.6
+   ],
+   "w": 1000,
+   "tol": 0.004,
+   "countries": [
+    "ITA",
+    "MLT",
+    "TUN"
+   ],
+   "regions": {
+    "ITA": [
+     "Sicily"
+    ]
+   },
+   "pts": {
+    "marsala": [
+     12.437,
+     37.799
+    ],
+    "trapani": [
+     12.513,
+     38.018
+    ],
+    "sc": [
+     13.7,
+     37.6
+    ]
+   }
+  }
+ }
+}
