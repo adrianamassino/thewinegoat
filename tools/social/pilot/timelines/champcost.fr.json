@@ -253,37 +253,37 @@
    "scene": "gas",
    "text": "Six : la gazéification. Pas de seconde fermentation : on ajoute du gaz carbonique, comme dans un soda. C’est bon marché, mais les bulles sont grosses et disparaissent vite.",
    "t": 121.819,
-   "d": 9.983
+   "d": 10.142
   },
   {
    "i": 21,
    "scene": "pay",
    "text": "Voilà ce que vous payez dans une coupe de champagne : un terroir unique et des années d’attente.",
-   "t": 132.221,
+   "t": 132.381,
    "d": 4.058
   },
   {
    "i": 22,
    "scene": "ask",
    "text": "Le saviez-vous ?",
-   "t": 136.98,
+   "t": 137.14,
    "d": 0.848
   },
   {
    "i": 23,
    "scene": "ask",
    "text": "Envoyez-le à l’ami qui dit que le champagne, c’est juste du marketing.",
-   "t": 138.028,
+   "t": 138.188,
    "d": 3.293
   },
   {
    "i": 24,
    "scene": "end",
    "text": "Sur The Wine Goat, vous vous entraînez pour l’examen WSET, ou vous découvrez le vin en jouant.",
-   "t": 142.221,
+   "t": 142.381,
    "d": 5.177
   }
  ],
- "dur": 150.6,
- "voiceEnd": 147.4
+ "dur": 150.76,
+ "voiceEnd": 147.56
 }
