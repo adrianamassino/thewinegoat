@@ -1,0 +1,110 @@
+{
+ "id": "gelo",
+ "lang": "it",
+ "topic": "gelo",
+ "labels": {
+  "a1": "Fuochi",
+  "a2": "nel vigneto",
+  "buds": "gemme",
+  "april": "aprile",
+  "m3": "-2 / -3 °C",
+  "candles": "candele antigelo",
+  "c12": "+1 / +2 °C",
+  "water": "acqua",
+  "ice": "ghiaccio: circa 0 °C",
+  "fans": "ventilatori",
+  "heli": "elicotteri",
+  "chablis": "Chablis, Borgogna",
+  "end1": "Una notte di fuochi,",
+  "end2": "per salvare un anno di vino"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Di notte, in primavera, alcuni vigneti si accendono di migliaia di fuochi.",
+   "t": 0.35,
+   "d": 4.634
+  },
+  {
+   "i": 1,
+   "scene": "buds",
+   "text": "In aprile la vite mette le prime gemme, delicatissime.",
+   "t": 5.404,
+   "d": 3.385
+  },
+  {
+   "i": 2,
+   "scene": "frost",
+   "text": "Basta una gelata di due o tre gradi sotto zero per bruciarle, e si può perdere gran parte del raccolto.",
+   "t": 9.209,
+   "d": 5.614
+  },
+  {
+   "i": 3,
+   "scene": "candles",
+   "text": "Allora i viticoltori accendono tra i filari grandi candele di paraffina.",
+   "t": 15.243,
+   "d": 3.969
+  },
+  {
+   "i": 4,
+   "scene": "heat",
+   "text": "Scaldano l’aria di uno o due gradi: abbastanza per salvare le gemme.",
+   "t": 19.632,
+   "d": 4.094
+  },
+  {
+   "i": 5,
+   "scene": "water",
+   "text": "Altri fanno il contrario: spruzzano acqua sulle viti.",
+   "t": 24.146,
+   "d": 3.209
+  },
+  {
+   "i": 6,
+   "scene": "ice",
+   "text": "Mentre l’acqua gela, libera calore, e tiene le gemme intorno a zero gradi.",
+   "t": 27.775,
+   "d": 4.479
+  },
+  {
+   "i": 7,
+   "scene": "fans",
+   "text": "E c’è chi usa grandi ventilatori, o perfino gli elicotteri, per rimescolare l’aria.",
+   "t": 32.674,
+   "d": 4.961
+  },
+  {
+   "i": 8,
+   "scene": "chablis",
+   "text": "In Chablis, in Borgogna, queste notti di fuochi sono famose.",
+   "t": 38.055,
+   "d": 3.866
+  },
+  {
+   "i": 9,
+   "scene": "pay",
+   "text": "Una notte di fuochi, per salvare un anno di vino.",
+   "t": 42.341,
+   "d": 2.961
+  },
+  {
+   "i": 10,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 46.002,
+   "d": 0.902
+  },
+  {
+   "i": 11,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 47.803,
+   "d": 5.154
+  }
+ ],
+ "dur": 56.16,
+ "voiceEnd": 52.96
+}

@@ -1,0 +1,98 @@
+{
+ "id": "viognier",
+ "lang": "it",
+ "topic": "viognier",
+ "labels": {
+  "a1": "Viognier:",
+  "a2": "l’uva quasi scomparsa",
+  "y60": "anni ’60",
+  "ha": "meno di 15 ettari",
+  "condrieu": "Condrieu · Rodano",
+  "hard": "pochi acini",
+  "apricot": "albicocca",
+  "peach": "pesca",
+  "flowers": "fiori",
+  "full": "pieno e morbido",
+  "lowacid": "poca acidità",
+  "cr": "Côte-Rôtie",
+  "pct": "fino al 20%",
+  "world": "oggi in tutto il mondo",
+  "end1": "Un’uva salvata",
+  "end2": "dal suo profumo"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Negli anni Sessanta il Viognier stava per scomparire.",
+   "t": 0.35,
+   "d": 2.756
+  },
+  {
+   "i": 1,
+   "scene": "few",
+   "text": "Ne restavano meno di quindici ettari, quasi tutti a Condrieu, nella valle del Rodano.",
+   "t": 3.526,
+   "d": 4.764
+  },
+  {
+   "i": 2,
+   "scene": "hard",
+   "text": "Era un’uva difficile: molti fiori non diventano acini, e il raccolto è scarso.",
+   "t": 8.71,
+   "d": 5.019
+  },
+  {
+   "i": 3,
+   "scene": "aroma",
+   "text": "Ma il suo vino è unico: profuma di albicocca, di pesca e di fiori.",
+   "t": 14.149,
+   "d": 4.378
+  },
+  {
+   "i": 4,
+   "scene": "body",
+   "text": "È un bianco pieno e morbido, con poca acidità.",
+   "t": 18.947,
+   "d": 2.949
+  },
+  {
+   "i": 5,
+   "scene": "cote",
+   "text": "Nella vicina Côte-Rôtie si può fermentare insieme al Syrah, fino al 20%: un’uva bianca dentro un vino rosso.",
+   "t": 22.316,
+   "d": 6.811
+  },
+  {
+   "i": 6,
+   "scene": "world",
+   "text": "Poi è tornato di moda: oggi si coltiva in tutto il mondo, dalla California all’Australia.",
+   "t": 29.546,
+   "d": 5.266
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Un’uva salvata dal suo profumo.",
+   "t": 35.232,
+   "d": 1.973
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 37.905,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 39.707,
+   "d": 5.154
+  }
+ ],
+ "dur": 48.06,
+ "voiceEnd": 44.86
+}

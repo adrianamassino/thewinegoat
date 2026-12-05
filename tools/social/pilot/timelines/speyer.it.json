@@ -1,0 +1,103 @@
+{
+ "id": "speyer",
+ "lang": "it",
+ "topic": "speyer",
+ "labels": {
+  "a1": "1700 anni",
+  "a2": "e mai aperta",
+  "y1867": "1867",
+  "spira": "Spira, Germania",
+  "tomb": "tomba romana",
+  "c4": "IV secolo d.C.",
+  "l15": "1,5 litri",
+  "dolphins": "manici a delfino",
+  "oil": "olio d’oliva",
+  "wax": "cera",
+  "museum": "Museo storico del Palatinato",
+  "never": "mai aperta",
+  "end1": "Diciassette secoli",
+  "end2": "sotto uno strato d’olio"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Questa è la più antica bottiglia di vino ancora chiusa.",
+   "t": 0.35,
+   "d": 2.905
+  },
+  {
+   "i": 1,
+   "scene": "found",
+   "text": "Fu trovata nel 1867 vicino a Spira, in Germania, nella tomba di un nobile romano.",
+   "t": 3.675,
+   "d": 6.222
+  },
+  {
+   "i": 2,
+   "scene": "age",
+   "text": "È del quarto secolo dopo Cristo: ha circa 1700 anni.",
+   "t": 10.318,
+   "d": 4.006
+  },
+  {
+   "i": 3,
+   "scene": "glass",
+   "text": "È di vetro, contiene un litro e mezzo, e ha due manici a forma di delfino.",
+   "t": 14.744,
+   "d": 4.574
+  },
+  {
+   "i": 4,
+   "scene": "oil",
+   "text": "Per proteggere il vino dall’aria, ci versarono sopra uno strato di olio d’oliva.",
+   "t": 19.738,
+   "d": 4.51
+  },
+  {
+   "i": 5,
+   "scene": "wax",
+   "text": "E la chiusero con la cera.",
+   "t": 24.667,
+   "d": 1.503
+  },
+  {
+   "i": 6,
+   "scene": "museum",
+   "text": "Oggi è esposta nel Museo storico del Palatinato, a Spira.",
+   "t": 26.591,
+   "d": 3.701
+  },
+  {
+   "i": 7,
+   "scene": "never",
+   "text": "Nessuno l’ha mai aperta: gli esperti temono che il contenuto non resista all’aria.",
+   "t": 30.712,
+   "d": 4.493
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Diciassette secoli, sotto uno strato d’olio.",
+   "t": 35.624,
+   "d": 2.764
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 39.089,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 40.89,
+   "d": 5.154
+  }
+ ],
+ "dur": 49.24,
+ "voiceEnd": 46.04
+}

@@ -1,0 +1,109 @@
+{
+ "id": "notte",
+ "lang": "it",
+ "topic": "notte",
+ "labels": {
+  "a1": "Vendemmia",
+  "a2": "di notte",
+  "c30": "più di 30 °C",
+  "aroma": "meno profumi",
+  "ox": "si ossida",
+  "ferm": "fermentazione più difficile",
+  "cool": "uva fresca",
+  "energy": "meno energia",
+  "workers": "niente caldo",
+  "lamp": "lampade frontali",
+  "where": "California · Australia · Provenza · Bordeaux",
+  "end1": "Per un vino fresco,",
+  "end2": "si vendemmia al buio"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In molte regioni calde l’uva si raccoglie di notte.",
+   "t": 0.35,
+   "d": 2.649
+  },
+  {
+   "i": 1,
+   "scene": "hot",
+   "text": "Di giorno, al sole, gli acini possono superare i trenta gradi.",
+   "t": 3.419,
+   "d": 4.198
+  },
+  {
+   "i": 2,
+   "scene": "lose",
+   "text": "E l’uva calda perde profumi e si ossida più in fretta.",
+   "t": 8.036,
+   "d": 2.999
+  },
+  {
+   "i": 3,
+   "scene": "ferm",
+   "text": "Anche la fermentazione è più difficile da controllare.",
+   "t": 11.455,
+   "d": 2.937
+  },
+  {
+   "i": 4,
+   "scene": "cool",
+   "text": "Di notte, invece, l’uva arriva in cantina fresca.",
+   "t": 14.813,
+   "d": 3.61
+  },
+  {
+   "i": 5,
+   "scene": "energy",
+   "text": "Così serve anche meno energia per raffreddarla.",
+   "t": 18.843,
+   "d": 2.767
+  },
+  {
+   "i": 6,
+   "scene": "workers",
+   "text": "E chi lavora evita il caldo.",
+   "t": 22.03,
+   "d": 1.732
+  },
+  {
+   "i": 7,
+   "scene": "how",
+   "text": "Si raccoglie con le macchine, oppure a mano, con le lampade frontali.",
+   "t": 24.182,
+   "d": 4.021
+  },
+  {
+   "i": 8,
+   "scene": "where",
+   "text": "Succede in California, in Australia, in Provenza, e ormai anche a Bordeaux.",
+   "t": 28.623,
+   "d": 5.026
+  },
+  {
+   "i": 9,
+   "scene": "pay",
+   "text": "Per un vino fresco, si vendemmia al buio.",
+   "t": 34.068,
+   "d": 2.54
+  },
+  {
+   "i": 10,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 37.309,
+   "d": 0.902
+  },
+  {
+   "i": 11,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 39.11,
+   "d": 5.154
+  }
+ ],
+ "dur": 47.46,
+ "voiceEnd": 44.26
+}

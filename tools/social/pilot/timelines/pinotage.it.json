@@ -1,0 +1,113 @@
+{
+ "id": "pinotage",
+ "lang": "it",
+ "topic": "pinotage",
+ "labels": {
+  "a1": "Pinotage:",
+  "a2": "nato in un giardino",
+  "y1925": "1925",
+  "sa": "Stellenbosch, Sudafrica",
+  "pn": "Pinot Nero",
+  "cin": "Cinsault",
+  "herm": "Hermitage",
+  "plus": "Pinot + Hermitage",
+  "four": "4 piantine",
+  "forgot": "dimenticate",
+  "saved": "salvate",
+  "y1959": "1959",
+  "berries": "frutti di bosco",
+  "soft": "tannini morbidi",
+  "symbol": "l’uva simbolo del Sudafrica",
+  "end1": "Nato in un giardino,",
+  "end2": "salvato appena in tempo"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Il Pinotage è nato in un giardino, e per poco non è andato perso.",
+   "t": 0.35,
+   "d": 3.66
+  },
+  {
+   "i": 1,
+   "scene": "cross",
+   "text": "Nel 1925 il professor Abraham Perold, a Stellenbosch in Sudafrica, piantò i semi di un incrocio tra Pinot Nero e Cinsault.",
+   "t": 4.43,
+   "d": 7.593
+  },
+  {
+   "i": 2,
+   "scene": "name",
+   "text": "Allora lì il Cinsault si chiamava Hermitage: Pinot più Hermitage, Pinotage.",
+   "t": 12.443,
+   "d": 4.877
+  },
+  {
+   "i": 3,
+   "scene": "seeds",
+   "text": "Nacquero quattro piantine, nel suo giardino.",
+   "t": 17.74,
+   "d": 2.946
+  },
+  {
+   "i": 4,
+   "scene": "forgot",
+   "text": "Poi Perold cambiò lavoro, e le piantine furono dimenticate.",
+   "t": 21.106,
+   "d": 3.966
+  },
+  {
+   "i": 5,
+   "scene": "saved",
+   "text": "Le salvò un giovane docente, Charlie Niehaus, che le trapiantò in un vivaio.",
+   "t": 25.491,
+   "d": 4.666
+  },
+  {
+   "i": 6,
+   "scene": "first",
+   "text": "Il primo vino con il nome Pinotage in etichetta è del 1959.",
+   "t": 30.577,
+   "d": 4.343
+  },
+  {
+   "i": 7,
+   "scene": "taste",
+   "text": "Profuma di frutti di bosco, con tannini morbidi.",
+   "t": 35.341,
+   "d": 3.082
+  },
+  {
+   "i": 8,
+   "scene": "today",
+   "text": "Oggi è l’uva simbolo del Sudafrica.",
+   "t": 38.843,
+   "d": 2.152
+  },
+  {
+   "i": 9,
+   "scene": "pay",
+   "text": "Nato in un giardino, e salvato appena in tempo.",
+   "t": 41.414,
+   "d": 3.09
+  },
+  {
+   "i": 10,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 45.205,
+   "d": 0.902
+  },
+  {
+   "i": 11,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 47.006,
+   "d": 5.154
+  }
+ ],
+ "dur": 55.36,
+ "voiceEnd": 52.16
+}
