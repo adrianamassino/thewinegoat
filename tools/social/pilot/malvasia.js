@@ -47,7 +47,8 @@ function shDna(t) { bgPaper(t, .1); const kh = pop(t, S.dna + .05, .45); if (kh 
   [[200, 0], [440, 1], [680, 2], [920, 3]].forEach(([x, i]) => card(x - 20, 1040, 'Malvasia', pop(t, S.dna + .1 + i * .12, .45), t, COLS[i], i + 2));
   [320, 560, 800].forEach((x, i) => neq(x - 20, 1040, 34, pop(t, T.par - .5 + i * .1, .4))); tag(TX.dna, 540, 1330, pop(t, T.par - .35, .45), true, 44); }
 function shWhere(t) { const sg = (w) => `rgba(201,166,70,${.25 + .5 * seg(t, w - .4, w)})`;
-  const m = meMap(t, [490, 230, 1.35], BASE4({ ITA: sg(T.ita), ESP: sg(T.spa), HRV: sg(T.cro), GRC: sg(T.gre) }));   // closer, so the four countries read well if (!m) return; tag(TX.where, 540, 1470, pop(t, T.ita - .3, .45), true, 40); vignette(); }
+  const m = meMap(t, [490, 230, 1.35], BASE4({ ITA: sg(T.ita), ESP: sg(T.spa), HRV: sg(T.cro), GRC: sg(T.gre) }));   // closer, so the four countries read well
+  if (!m) return; tag(TX.where, 540, 1470, pop(t, T.ita - .3, .45), true, 40); vignette(); }
 function shNera(t) { bgPaper(t, .1); mbunch(330, 1000, 1.05, pop(t, S.nera + .05, .45), t, 4, COLS[0]); mbunch(760, 1000, 1.05, pop(t, T.ner - .5, .45), t, 3, COLS[4]);
   tag('bianca', 330, 1330, pop(t, T.bia - .3, .45), false, 38); tag(TX.nera, 760, 1330, pop(t, T.ner - .35, .45), true, 38); }
 function shStyles(t) { bgPaper(t, .12); glass(250, 1150, .8 * Math.min(1.05, pop(t, T.sec - .45, .45)), PALE[0], PALE[1], .5, t); glass(540, 1170, .7 * Math.min(1.05, pop(t, T.dol - .45, .45)), SWEET[0], SWEET[1], .45, t);
