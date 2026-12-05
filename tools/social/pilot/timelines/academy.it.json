@@ -63,39 +63,39 @@
   {
    "i": 6,
    "scene": "diploma",
-   "text": "Ti prepari al Diploma, il Level 4? Ci sono le risposte scritte di ogni unità.",
+   "text": "Ti prepari al Diploma? Nel Level 4 ci sono le risposte scritte di ogni unità.",
    "t": 25.596,
-   "d": 4.947
+   "d": 4.696
   },
   {
    "i": 7,
    "scene": "rule",
    "text": "La regola: porta ogni risposta almeno al 55%.",
-   "t": 30.963,
+   "t": 30.712,
    "d": 4.191
   },
   {
    "i": 8,
    "scene": "updated",
    "text": "Il materiale è aggiornato e segue gli argomenti dell’esame.",
-   "t": 35.573,
+   "t": 35.322,
    "d": 3.157
   },
   {
    "i": 9,
    "scene": "pay",
    "text": "Scrivi, correggi, migliora: è così che si arriva all’esame.",
-   "t": 39.15,
+   "t": 38.9,
    "d": 4.244
   },
   {
    "i": 10,
    "scene": "end",
    "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
-   "t": 44.294,
+   "t": 44.043,
    "d": 5.154
   }
  ],
- "dur": 52.65,
- "voiceEnd": 49.45
+ "dur": 52.4,
+ "voiceEnd": 49.2
 }

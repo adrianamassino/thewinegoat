@@ -39,7 +39,8 @@ function shApp(t) { if (!FR) FR = frames(); bgPaper(t, .2); if (!window.AK) retu
   if (hit && t >= S.points) AK.glow(t, g, T.ctr - .45, T.man - .25, [hit[0] - 8, rs(hit[1] - 10, 1060, 1880, S.points + .15, T.man + .1), 320, 40]);
   if (miss && t >= S.points) AK.glow(t, g, T.man - .35, S.model - .05, [miss[0] - 8, rs(miss[1] - 10, 1060, 1880, S.points + .15, T.man + .1), 320, 40]);
   const un = BX('d4_full', 'units'), ru = BX('d4_full', 'rule'); if (un && t >= S.diploma) AK.glow(t, g, T.dip - .2, S.rule, un); if (ru && t >= S.rule) AK.glow(t, g, T.reg - .2, T.p55 - .45, ru);
-  if (t >= T.p55 - .45 && t < S.updated) AK.glow(t, g, T.p55 - .1, S.updated, [28, 414, 111, 31]);
+  const bd = BX('d4_res', 'badge'), bb = bd ? [bd[0] - 6, bd[1] - 5, bd[2] + 12, bd[3] + 10] : [28, 414, 111, 31];   // the "below 55%" badge
+  if (t >= T.p55 - .45 && t < S.updated) AK.glow(t, g, T.p55 - .1, S.updated, bb);
   AK.stickers(t, [[S.l3 + .4, S.write, TX.l3], [S.write + .05, S.grade, TX.write], [S.grade + .05, S.points, TX.grade], [S.points + .05, S.model, TX.points], [S.model + .05, S.diploma, TX.model],
     [S.diploma + .05, S.rule, TX.diploma], [S.rule + .05, S.updated, TX.rule], [S.updated + .05, S.pay, TX.updated]]);
   if (t > S.l3) AK.plate(t, S.l3); }
