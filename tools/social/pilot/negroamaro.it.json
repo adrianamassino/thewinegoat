@@ -11,14 +11,14 @@
   "gre": "greco: nero",
   "color": "colore molto scuro",
   "where": "Puglia · Salento",
-  "hot": "estati lunghe e calde",
+  "hot": "estate lunga e calda",
   "taste": "pieno · tannico · prugna",
   "bitter": "a volte amarognolo",
   "rosato": "una lunga tradizione rosata",
   "salice": "Salice Salentino · rosso o rosato",
   "malv": "+ Malvasia nera",
   "end1": "Un nero del Salento,",
-  "end2": "anche in rosa"
+  "end2": "ma anche in rosa"
  },
  "lines": [
   {
@@ -39,7 +39,7 @@
   },
   {
    "scene": "hot",
-   "text": "Qui le estati sono lunghe e calde."
+   "text": "Qui l’estate è lunga e calda."
   },
   {
    "scene": "taste",
@@ -47,11 +47,11 @@
   },
   {
    "scene": "rosato",
-   "text": "Ma ha anche una lunga tradizione come rosato."
+   "text": "Ma vanta anche una lunga tradizione come rosato."
   },
   {
    "scene": "salice",
-   "text": "La sua denominazione più famosa è il Salice Salentino, rosso o rosato."
+   "text": "La sua denominazione più famosa è il Salice Salentino, rosso oppure rosato."
   },
   {
    "scene": "malv",
@@ -60,7 +60,7 @@
   },
   {
    "scene": "pay",
-   "text": "Un nero del Salento, che sa essere anche rosa."
+   "text": "Un nero del Salento, ma anche in rosa."
   },
   {
    "scene": "ask",
