@@ -1,0 +1,114 @@
+{
+ "topic": "pinot",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "pinot-nero-difficile",
+ "labels": {
+  "q1": "Il Pinot Nero",
+  "q2": "perché è così difficile?",
+  "thinskin": "buccia sottile",
+  "sick": "si ammala facilmente",
+  "rot": "marcisce",
+  "earlybud": "germoglia presto",
+  "frost": "gelate di primavera",
+  "early": "matura presto",
+  "cool": "clima fresco",
+  "hot": "troppo caldo",
+  "aromas": "profumi delicati",
+  "burgundy": "Borgogna",
+  "cotedor": "Côte d’Or",
+  "france": "Francia",
+  "dijon": "Dijon",
+  "beaune": "Beaune",
+  "climat": "climat",
+  "soils": "terreni diversi",
+  "pale": "chiaro, trasparente",
+  "tannin": "tannini",
+  "acidity": "acidità",
+  "strawberry": "fragola",
+  "raspberry": "lampone",
+  "cherry": "ciliegia",
+  "forest": "sottobosco",
+  "mushroom": "funghi",
+  "aged": "invecchiando",
+  "champagne": "Champagne",
+  "germany": "Germania",
+  "oregon": "Oregon",
+  "nz": "Nuova Zelanda",
+  "altoadige": "Alto Adige",
+  "noir": "Pinot Nero",
+  "gris": "Pinot Grigio",
+  "blanc": "Pinot Bianco",
+  "dna": "stesso DNA",
+  "mutation": "mutazioni di colore",
+  "pay1": "Difficile da coltivare,",
+  "pay2": "ma lascia il segno",
+  "comment": "Mandalo a quell’amico"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Perché il Pinot Nero fa impazzire chi lo coltiva?"
+  },
+  {
+   "scene": "hook",
+   "text": "Perché è uno dei vitigni più difficili al mondo."
+  },
+  {
+   "scene": "skin",
+   "text": "Ha la buccia sottile: si ammala facilmente e marcisce con poco."
+  },
+  {
+   "scene": "frost",
+   "text": "Germoglia presto, quindi teme le gelate di primavera, e matura presto."
+  },
+  {
+   "scene": "cool",
+   "text": "Ama i climi freschi: con troppo caldo perde i suoi profumi delicati."
+  },
+  {
+   "scene": "home",
+   "text": "La sua casa è la Borgogna, in Francia, soprattutto sulla Côte d’Or.",
+   "say": "La sua casa è la Borgogna, in Francia, soprattutto sulla <lang xml:lang=\"fr-FR\">Côte d’Or</lang>."
+  },
+  {
+   "scene": "climat",
+   "text": "Lì ogni piccola vigna ha un nome, il suo climat, e il terreno cambia da una vigna all’altra.",
+   "say": "Lì ogni piccola vigna ha un nome, il suo <lang xml:lang=\"fr-FR\">climat</lang>, e il terreno cambia da una vigna all’altra."
+  },
+  {
+   "scene": "style",
+   "text": "Nel bicchiere è chiaro e trasparente, con pochi tannini e tanta acidità."
+  },
+  {
+   "scene": "aroma",
+   "text": "Profuma di fragola, lampone e ciliegia; invecchiando, di sottobosco e funghi."
+  },
+  {
+   "scene": "world",
+   "text": "Oggi si coltiva anche in Champagne, in Germania, in Oregon, in Nuova Zelanda e in Alto Adige.",
+   "say": "Oggi si coltiva anche in <lang xml:lang=\"fr-FR\">Champagne</lang>, in Germania, in <lang xml:lang=\"en-US\">Oregon</lang>, in Nuova Zelanda e in Alto Adige."
+  },
+  {
+   "scene": "family",
+   "text": "E il Pinot Grigio e il Pinot Bianco? Sono sue mutazioni di colore, con lo stesso DNA."
+  },
+  {
+   "scene": "pay",
+   "text": "Difficile da coltivare, ma quando riesce lascia il segno."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "ask",
+   "text": "Mandalo all’amico che beve solo Pinot Nero."
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
