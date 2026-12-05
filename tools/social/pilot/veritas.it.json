@@ -1,0 +1,61 @@
+{
+ "topic": "veritas",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "veritas",
+ "labels": {
+  "a1": "In vino",
+  "a2": "veritas",
+  "greek": "Alceo · Grecia",
+  "latin": "Plinio il Vecchio · I secolo",
+  "persians": "Persiani: ubriachi, poi sobri",
+  "germans": "Germani: a banchetto",
+  "erasmus": "Erasmo · Adagia",
+  "end1": "Un proverbio",
+  "end2": "di più di duemila anni"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In vino veritas: nel vino c’è la verità.",
+   "say": "In vino vèritas: nel vino c’è la verità."
+  },
+  {
+   "scene": "greek",
+   "text": "L’idea è antichissima: il poeta greco Alceo scriveva già «vino, caro ragazzo, e verità»."
+  },
+  {
+   "scene": "latin",
+   "text": "Plinio il Vecchio, nel primo secolo, scrive che la verità ormai si attribuisce al vino."
+  },
+  {
+   "scene": "persians",
+   "text": "Erodoto racconta che i Persiani discutevano le cose importanti da ubriachi, e poi le riconsideravano da sobri."
+  },
+  {
+   "scene": "germans",
+   "text": "E Tacito dice che i Germani ne parlavano a banchetto, perché il vino non lascia nascondere i pensieri."
+  },
+  {
+   "scene": "erasmus",
+   "text": "Nel Cinquecento Erasmo da Rotterdam la mise nella sua raccolta di proverbi."
+  },
+  {
+   "scene": "today",
+   "text": "Oggi la usiamo per dire che, dopo un bicchiere, si dice quello che si pensa."
+  },
+  {
+   "scene": "pay",
+   "text": "Un proverbio di più di duemila anni."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

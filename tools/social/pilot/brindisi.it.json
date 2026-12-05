@@ -1,0 +1,70 @@
+{
+ "topic": "brindisi",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "brindisi",
+ "labels": {
+  "a1": "Cin cin:",
+  "a2": "da dove viene?",
+  "brindis": "brindis",
+  "german": "bring dir’s",
+  "meaning": "«te lo porgo»",
+  "qing": "qǐng qǐng",
+  "polite": "«prego, prego»",
+  "sailors": "marinai e mercanti",
+  "sound": "il suono dei calici",
+  "etiquette": "galateo: si alzano, non si toccano",
+  "end1": "Tedesco, spagnolo e cinese,",
+  "end2": "in un solo brindisi"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Perché per brindare diciamo cin cin?"
+  },
+  {
+   "scene": "word",
+   "text": "Partiamo dalla parola brindisi: viene dallo spagnolo brindis.",
+   "say": "Partiamo dalla parola brindisi: viene dallo spagnolo <lang xml:lang=\"es-ES\">brindis</lang>."
+  },
+  {
+   "scene": "german",
+   "text": "E prima ancora dal tedesco bring dir’s: «te lo porgo», cioè bevo alla tua salute.",
+   "say": "E prima ancora dal tedesco <lang xml:lang=\"de-DE\">bring dir’s</lang>: «te lo porgo», cioè bevo alla tua salute."
+  },
+  {
+   "scene": "soldiers",
+   "text": "Nel Rinascimento lo avrebbero diffuso i lanzichenecchi, i soldati tedeschi."
+  },
+  {
+   "scene": "cincin",
+   "text": "E cin cin? Probabilmente viene dal cinese qǐng qǐng, una formula di cortesia, come dire «prego, prego».",
+   "say": "E cin cin? Probabilmente viene dal cinese <lang xml:lang=\"zh-CN\">请请</lang>, una formula di cortesia, come dire «prego, prego»."
+  },
+  {
+   "scene": "sailors",
+   "text": "In Europa l’avrebbero portata marinai e mercanti che commerciavano con la Cina."
+  },
+  {
+   "scene": "sound",
+   "text": "E ci piace anche perché ricorda il suono dei bicchieri."
+  },
+  {
+   "scene": "etiquette",
+   "text": "Per il galateo più formale, però, i calici non si toccano: si alzano, guardandosi negli occhi."
+  },
+  {
+   "scene": "pay",
+   "text": "Tedesco, spagnolo e cinese, in un solo brindisi."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

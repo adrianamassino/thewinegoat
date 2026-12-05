@@ -1,0 +1,75 @@
+{
+ "topic": "gruner",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "gruner",
+ "labels": {
+  "a1": "Grüner Veltliner:",
+  "a2": "il bianco col pepe",
+  "third": "1 vigneto su 3",
+  "pepper": "pepe bianco",
+  "rot": "rotundone",
+  "syrah": "come nel Syrah",
+  "pfefferl": "Pfefferl",
+  "citrus": "lime · pompelmo",
+  "herbs": "erbe",
+  "acid": "acidità alta",
+  "dry": "secco",
+  "regions": "Weinviertel · Kamptal · Wachau",
+  "danube": "Danubio",
+  "schnitzel": "cotoletta alla viennese",
+  "end1": "Un bianco austriaco",
+  "end2": "con un pizzico di pepe"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In Austria un vigneto su tre è di una sola uva: il Grüner Veltliner.",
+   "say": "In Austria un vigneto su tre è di una sola uva: il <lang xml:lang=\"de-DE\">Grüner Veltliner</lang>."
+  },
+  {
+   "scene": "pepper",
+   "text": "Il suo segno particolare? Un pizzico di pepe bianco."
+  },
+  {
+   "scene": "rot",
+   "text": "Viene da una molecola, il rotundone: la stessa che dà il pepe al Syrah.",
+   "say": "Viene da una molecola, il rotundone: la stessa che dà il pepe al <lang xml:lang=\"fr-FR\">Syrah</lang>."
+  },
+  {
+   "scene": "pfefferl",
+   "text": "In Austria questo tocco piccante lo chiamano Pfefferl.",
+   "say": "In Austria questo tocco piccante lo chiamano <lang xml:lang=\"de-DE\">Pfefferl</lang>."
+  },
+  {
+   "scene": "aroma",
+   "text": "Poi agrumi, come lime e pompelmo, e note verdi di erbe."
+  },
+  {
+   "scene": "acid",
+   "text": "Ha un’acidità alta, e di solito è secco."
+  },
+  {
+   "scene": "regions",
+   "text": "Le zone più famose sono il Weinviertel, il Kamptal e la Wachau, sul Danubio.",
+   "say": "Le zone più famose sono il <lang xml:lang=\"de-DE\">Weinviertel</lang>, il <lang xml:lang=\"de-DE\">Kamptal</lang> e la <lang xml:lang=\"de-DE\">Wachau</lang>, sul Danubio."
+  },
+  {
+   "scene": "food",
+   "text": "E con una cotoletta alla viennese è un classico."
+  },
+  {
+   "scene": "pay",
+   "text": "Un bianco austriaco, con un pizzico di pepe."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

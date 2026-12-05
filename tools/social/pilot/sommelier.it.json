@@ -1,0 +1,66 @@
+{
+ "topic": "sommelier",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "sommelier",
+ "labels": {
+  "a1": "Sommelier:",
+  "a2": "prima del vino",
+  "middle": "Medioevo",
+  "soma": "somme = soma, il carico",
+  "court": "la corte",
+  "pantry": "provviste",
+  "wine": "solo il vino",
+  "tasks": "scegliere · conservare · servire · abbinare",
+  "tastevin": "tastevin",
+  "end1": "Da custode delle provviste",
+  "end2": "a custode del vino"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Il sommelier, all’inizio, non si occupava di vino.",
+   "say": "Il <lang xml:lang=\"fr-FR\">sommelier</lang>, all’inizio, non si occupava di vino."
+  },
+  {
+   "scene": "mules",
+   "text": "Nel Medioevo, in Francia, era l’addetto alle provviste che viaggiavano a dorso di mulo."
+  },
+  {
+   "scene": "word",
+   "text": "Il nome viene da somme, la soma: il carico degli animali da trasporto.",
+   "say": "Il nome viene da <lang xml:lang=\"fr-FR\">somme</lang>, la soma: il carico degli animali da trasporto."
+  },
+  {
+   "scene": "court",
+   "text": "Poi, nelle corti, diventò il responsabile delle provviste del signore."
+  },
+  {
+   "scene": "wine",
+   "text": "Con il tempo, il suo compito si restrinse al vino."
+  },
+  {
+   "scene": "today",
+   "text": "Oggi il sommelier sceglie i vini, li conserva, li serve alla giusta temperatura e consiglia gli abbinamenti.",
+   "say": "Oggi il <lang xml:lang=\"fr-FR\">sommelier</lang> sceglie i vini, li conserva, li serve alla giusta temperatura e consiglia gli abbinamenti."
+  },
+  {
+   "scene": "tastevin",
+   "text": "Alcuni portano ancora al collo il tastevin, la piccola tazza d’argento per assaggiare.",
+   "say": "Alcuni portano ancora al collo il <lang xml:lang=\"fr-FR\">tastevin</lang>, la piccola tazza d’argento per assaggiare."
+  },
+  {
+   "scene": "pay",
+   "text": "Da custode delle provviste a custode del vino."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

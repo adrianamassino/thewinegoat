@@ -1,0 +1,67 @@
+{
+ "topic": "estest",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "estest",
+ "labels": {
+  "a1": "Est! Est!! Est!!!",
+  "a2": "la leggenda",
+  "y1111": "1111",
+  "bishop": "un vescovo tedesco",
+  "servant": "il servo Martino",
+  "est": "Est = c’è",
+  "mtf": "Montefiascone",
+  "tomb": "San Flaviano",
+  "doc": "DOC · Lazio · lago di Bolsena",
+  "end1": "Tre punti esclamativi:",
+  "end2": "la recensione più famosa"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Un vino con tre punti esclamativi nel nome: Est! Est!! Est!!!"
+  },
+  {
+   "scene": "legend",
+   "text": "La leggenda racconta che nel 1111 un vescovo tedesco, Johannes Defuk, viaggiava verso Roma.",
+   "say": "La leggenda racconta che nel 1111 un vescovo tedesco, <lang xml:lang=\"de-DE\">Johannes Defuk</lang>, viaggiava verso Roma."
+  },
+  {
+   "scene": "servant",
+   "text": "Mandava avanti il suo servo, Martino, a cercare le locande con il vino buono."
+  },
+  {
+   "scene": "est",
+   "text": "Sulla porta delle migliori, Martino scriveva Est: in latino, «c’è»."
+  },
+  {
+   "scene": "mtf",
+   "text": "A Montefiascone il vino era così buono che scrisse: Est! Est!! Est!!!"
+  },
+  {
+   "scene": "stayed",
+   "text": "Il vescovo si fermò lì, e lì rimase fino alla fine dei suoi giorni."
+  },
+  {
+   "scene": "tomb",
+   "text": "Nella basilica di San Flaviano c’è ancora la sua tomba."
+  },
+  {
+   "scene": "doc",
+   "text": "Oggi Est! Est!! Est!!! di Montefiascone è una DOC del Lazio, vicino al lago di Bolsena."
+  },
+  {
+   "scene": "pay",
+   "text": "Tre punti esclamativi: forse la recensione più famosa del vino italiano."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
