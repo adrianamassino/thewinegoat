@@ -1,0 +1,57 @@
+{
+ "var": "SOAVEMAP",
+ "boxes": {
+  "vr": {
+   "lon": [
+    10.8,
+    11.6
+   ],
+   "lat": [
+    45.2,
+    45.75
+   ],
+   "w": 1000,
+   "tol": 0.0012,
+   "countries": [
+    "ITA"
+   ],
+   "regions": {
+    "ITA": [
+     "Veneto",
+     "Lombardia",
+     "Trentino-Alto Adige",
+     "Emilia-Romagna"
+    ]
+   },
+   "provinces": {
+    "ITA": [
+     "Verona",
+     "Vicenza"
+    ]
+   },
+   "lakes": "all",
+   "pts": {
+    "soave": [
+     11.249,
+     45.419
+    ],
+    "monteforte": [
+     11.284,
+     45.421
+    ],
+    "verona": [
+     10.992,
+     45.438
+    ],
+    "vicenza": [
+     11.546,
+     45.548
+    ],
+    "sanbonifacio": [
+     11.272,
+     45.396
+    ]
+   }
+  }
+ }
+}

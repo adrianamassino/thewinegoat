@@ -1,0 +1,61 @@
+{
+ "var": "TRENTOMAP",
+ "boxes": {
+  "tn": {
+   "lon": [
+    10.35,
+    11.95
+   ],
+   "lat": [
+    45.65,
+    46.55
+   ],
+   "w": 1000,
+   "tol": 0.0015,
+   "countries": [
+    "ITA",
+    "AUT",
+    "CHE"
+   ],
+   "regions": {
+    "ITA": [
+     "Trentino-Alto Adige",
+     "Veneto",
+     "Lombardia"
+    ]
+   },
+   "provinces": {
+    "ITA": [
+     "Trento"
+    ]
+   },
+   "lakes": "all",
+   "pts": {
+    "trento": [
+     11.121,
+     46.067
+    ],
+    "rovereto": [
+     11.04,
+     45.89
+    ],
+    "riva": [
+     10.841,
+     45.886
+    ],
+    "ledro": [
+     10.76,
+     45.876
+    ],
+    "bolzano": [
+     11.354,
+     46.498
+    ],
+    "verona": [
+     10.992,
+     45.438
+    ]
+   }
+  }
+ }
+}

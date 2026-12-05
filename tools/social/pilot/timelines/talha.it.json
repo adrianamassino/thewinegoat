@@ -1,0 +1,92 @@
+{
+ "id": "talha",
+ "lang": "it",
+ "topic": "talha",
+ "labels": {
+  "a1": "Vinho de Talha",
+  "a2": "il vino delle anfore",
+  "where": "Alentejo · Portogallo del sud",
+  "size": "fino a 2.000 litri",
+  "ferment": "fermentazione spontanea, con le bucce",
+  "martin": "fino a San Martino · 11 novembre",
+  "tap": "il tappo di sughero, vicino al fondo",
+  "old": "dall’epoca romana",
+  "end1": "Un vino",
+  "end2": "che aspetta San Martino"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In Portogallo c’è un vino che nasce in grandi anfore di terracotta: il vinho de talha.",
+   "t": 0.35,
+   "d": 4.822
+  },
+  {
+   "i": 1,
+   "scene": "where",
+   "text": "Si fa nell’Alentejo, nel sud del Paese.",
+   "t": 5.592,
+   "d": 2.863
+  },
+  {
+   "i": 2,
+   "scene": "size",
+   "text": "Le anfore, le talhas, possono contenere fino a duemila litri.",
+   "t": 8.875,
+   "d": 4.05
+  },
+  {
+   "i": 3,
+   "scene": "ferment",
+   "text": "Il mosto fermenta spontaneamente, insieme alle bucce.",
+   "t": 13.345,
+   "d": 3.543
+  },
+  {
+   "i": 4,
+   "scene": "martin",
+   "text": "E per tradizione il vino resta nell’anfora, con le bucce, fino a San Martino: l’11 novembre.",
+   "t": 17.308,
+   "d": 5.805
+  },
+  {
+   "i": 5,
+   "scene": "tap",
+   "text": "Solo allora si fora il tappo di sughero vicino al fondo, e si spilla il vino.",
+   "t": 23.533,
+   "d": 4.223
+  },
+  {
+   "i": 6,
+   "scene": "old",
+   "text": "E le talhas si usano probabilmente dall’epoca romana: da oltre duemila anni.",
+   "t": 28.176,
+   "d": 4.37
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Un vino che aspetta San Martino.",
+   "t": 32.966,
+   "d": 1.892
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 35.559,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 37.36,
+   "d": 5.154
+  }
+ ],
+ "dur": 45.71,
+ "voiceEnd": 42.51
+}

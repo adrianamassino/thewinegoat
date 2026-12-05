@@ -1,0 +1,100 @@
+{
+ "id": "soave",
+ "lang": "it",
+ "topic": "soave",
+ "labels": {
+  "a1": "Soave",
+  "a2": "il bianco col nome del suo paese",
+  "doc": "DOC 1968",
+  "grape": "Garganega: almeno il 70%",
+  "classico": "zona classica · 1927",
+  "y1931": "1931: Soave e Chianti",
+  "soils": "ovest calcare · est roccia vulcanica",
+  "sup": "Soave Superiore DOCG · 2002",
+  "recioto": "Recioto di Soave DOCG · 1998",
+  "end1": "Un bianco",
+  "end2": "con il nome del suo paese"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Nel Veneto c’è un bianco che si chiama come il paese da cui viene: il Soave.",
+   "t": 0.35,
+   "d": 4.273
+  },
+  {
+   "i": 1,
+   "scene": "doc",
+   "text": "È DOC dal 1968.",
+   "t": 5.043,
+   "d": 2.373
+  },
+  {
+   "i": 2,
+   "scene": "grape",
+   "text": "Almeno il 70% dell’uva deve essere Garganega.",
+   "t": 7.836,
+   "d": 3.267
+  },
+  {
+   "i": 3,
+   "scene": "classico",
+   "text": "La zona classica fu delimitata già nel 1927, sulle colline di Soave e Monteforte d’Alpone.",
+   "t": 11.523,
+   "d": 6.267
+  },
+  {
+   "i": 4,
+   "scene": "y1931",
+   "text": "E nel 1931 Soave e Chianti furono le prime zone riconosciute per decreto reale come terre di vini pregiati.",
+   "t": 18.21,
+   "d": 6.463
+  },
+  {
+   "i": 5,
+   "scene": "soils",
+   "text": "A ovest i suoli sono ricchi di calcare, a est di roccia vulcanica.",
+   "t": 25.094,
+   "d": 4.142
+  },
+  {
+   "i": 6,
+   "scene": "sup",
+   "text": "Il Soave Superiore è DOCG dalla vendemmia 2002.",
+   "t": 29.655,
+   "d": 3.448
+  },
+  {
+   "i": 7,
+   "scene": "recioto",
+   "text": "E il Recioto di Soave, dolce, è DOCG dal 1998.",
+   "t": 33.523,
+   "d": 5.248
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Un bianco con il nome del suo paese.",
+   "t": 39.191,
+   "d": 2.076
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 41.967,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 43.769,
+   "d": 5.154
+  }
+ ],
+ "dur": 52.12,
+ "voiceEnd": 48.92
+}

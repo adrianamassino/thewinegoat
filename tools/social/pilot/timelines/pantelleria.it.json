@@ -1,0 +1,100 @@
+{
+ "id": "pantelleria",
+ "lang": "it",
+ "topic": "pantelleria",
+ "labels": {
+  "a1": "Pantelleria",
+  "a2": "la vite ad alberello",
+  "bush": "vite ad alberello: bassa, a cespuglio",
+  "hollow": "una buca rimodellata di continuo",
+  "six": "6 rami a raggiera",
+  "unesco": "patrimonio immateriale · 2014",
+  "harvest": "vendemmia a mano · da fine luglio",
+  "family": "si tramanda in famiglia, in dialetto",
+  "grape": "Zibibbo",
+  "end1": "Una vite bassa,",
+  "end2": "un patrimonio grande"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "A Pantelleria la vite si coltiva in un modo che l’UNESCO ha reso patrimonio dell’umanità.",
+   "t": 0.35,
+   "d": 4.369
+  },
+  {
+   "i": 1,
+   "scene": "bush",
+   "text": "È la vite ad alberello: una pianta bassa, a forma di cespuglio.",
+   "t": 5.139,
+   "d": 4.253
+  },
+  {
+   "i": 2,
+   "scene": "hollow",
+   "text": "Si pianta in una buca nel terreno, che viene rimodellata di continuo.",
+   "t": 9.812,
+   "d": 4.038
+  },
+  {
+   "i": 3,
+   "scene": "six",
+   "text": "E il tronco si pota in modo che si apra in sei rami, a raggiera.",
+   "t": 14.27,
+   "d": 3.674
+  },
+  {
+   "i": 4,
+   "scene": "unesco",
+   "text": "Dal 2014 questa pratica è patrimonio immateriale dell’UNESCO.",
+   "t": 18.364,
+   "d": 4.024
+  },
+  {
+   "i": 5,
+   "scene": "harvest",
+   "text": "La vendemmia si fa a mano, e comincia alla fine di luglio.",
+   "t": 22.808,
+   "d": 3.234
+  },
+  {
+   "i": 6,
+   "scene": "family",
+   "text": "Il sapere si tramanda nelle famiglie, a voce, nel dialetto dell’isola.",
+   "t": 26.462,
+   "d": 4.325
+  },
+  {
+   "i": 7,
+   "scene": "grape",
+   "text": "E l’uva simbolo dell’isola è lo Zibibbo.",
+   "t": 31.207,
+   "d": 2.322
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Una vite bassa, un patrimonio grande.",
+   "t": 33.949,
+   "d": 2.717
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 37.366,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 39.168,
+   "d": 5.154
+  }
+ ],
+ "dur": 47.52,
+ "voiceEnd": 44.32
+}

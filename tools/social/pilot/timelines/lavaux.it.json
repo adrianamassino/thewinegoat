@@ -1,0 +1,92 @@
+{
+ "id": "lavaux",
+ "lang": "it",
+ "topic": "lavaux",
+ "labels": {
+  "a1": "Lavaux",
+  "a2": "le vigne a scalini sul lago",
+  "where": "Vaud · riva nord del lago di Ginevra",
+  "span": "da Losanna al castello di Chillon",
+  "area": "circa 830 ettari · 30 km",
+  "monks": "XI secolo: monaci benedettini e cistercensi",
+  "grape": "Chasselas",
+  "unesco": "patrimonio dell’umanità · 2007",
+  "end1": "Vigne a scalini",
+  "end2": "sul lago di Ginevra"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In Svizzera, sul lago di Ginevra, ci sono vigne a terrazze patrimonio dell’UNESCO: il Lavaux.",
+   "t": 0.35,
+   "d": 5.637
+  },
+  {
+   "i": 1,
+   "scene": "where",
+   "text": "Sono nel cantone di Vaud, sulla riva nord del lago, esposte a sud.",
+   "t": 6.407,
+   "d": 4.379
+  },
+  {
+   "i": 2,
+   "scene": "span",
+   "text": "Vanno dai dintorni di Losanna fino al castello di Chillon.",
+   "t": 11.207,
+   "d": 3.041
+  },
+  {
+   "i": 3,
+   "scene": "area",
+   "text": "Sono circa 830 ettari di terrazze, lungo una trentina di chilometri.",
+   "t": 14.668,
+   "d": 4.581
+  },
+  {
+   "i": 4,
+   "scene": "monks",
+   "text": "Le terrazze risalgono all’XI secolo, quando la zona era controllata da monasteri benedettini e cistercensi.",
+   "t": 19.669,
+   "d": 6.391
+  },
+  {
+   "i": 5,
+   "scene": "grape",
+   "text": "L’uva principale è lo Chasselas, un’uva bianca.",
+   "t": 26.48,
+   "d": 3.059
+  },
+  {
+   "i": 6,
+   "scene": "unesco",
+   "text": "E dal 2007 queste terrazze sono patrimonio dell’umanità.",
+   "t": 29.959,
+   "d": 3.439
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Vigne a scalini sul lago di Ginevra.",
+   "t": 33.817,
+   "d": 2.183
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 36.7,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 38.502,
+   "d": 5.154
+  }
+ ],
+ "dur": 46.86,
+ "voiceEnd": 43.66
+}

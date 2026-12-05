@@ -7,6 +7,7 @@ The JSON: {"var": "SANGIOVESEMAP", "boxes": {"<box>": {"lon": [w, e], "lat": [s,
   "regions": {"ITA": ["Toscana", ...]},            admin-1 'region' groups (Italy) or admin-1 names, keyed "ITA:Toscana"
   "provinces": {"ITA": ["Siena", ...]},             admin-1 units by name, keyed "ITA/Siena"
   "rivers": ["Arno", ...],                          river centre lines by name (joined from source to mouth)
+  "lakes": ["Lake Geneva", ...] or "all",           lakes by Natural Earth name (or every lake in the area), keyed "lake:<name>" (needs ne_10m_lakes, optionally ne_10m_lakes_europe)
   "polys": {"chianti": [[lon, lat], ...]},          hand-drawn areas (approximate zones)
   "pts": {"firenze": [lon, lat], ...},                points
   "land": true}}}                                   all the land as one path
@@ -81,6 +82,19 @@ for bn, b in CFG['boxes'].items():
         g = unary_union([shape(f['geometry']) for f in RIV if (f['properties'].get('name') or '') == rv])
         if g.is_empty: raise SystemExit(f'{bn}: no river {rv}')
         o['riv'][rv] = chain(B.line(g, tol * .4))
+    if b.get('lakes'):   # lakes from ne_10m_lakes + ne_10m_lakes_europe: a list of names, or "all" for every lake in the area
+        LK = load('ne_10m_lakes') + (load('ne_10m_lakes_europe') if os.path.exists(os.path.join(NE, 'ne_10m_lakes_europe.geojson')) else [])
+        want = b['lakes']
+        for i, f in enumerate(LK):
+            nm = f['properties'].get('name') or f'#{i}'
+            if want != 'all' and nm not in want: continue
+            g = shape(f['geometry']).buffer(0)
+            if not g.intersects(B.clip): continue
+            k = f'lake:{nm}'; p = B.path(g, tol * .5)
+            if p: o['p'][k] = o['p'].get(k, '') + p
+        if want != 'all':
+            for lk in want:
+                if f'lake:{lk}' not in o['p']: raise SystemExit(f'{bn}: no lake {lk}')
     for pn, pts in b.get('polys', {}).items(): o['p'][pn] = B.path(Polygon(pts).buffer(0), tol * .2)
     for pn, ll in b.get('pts', {}).items(): o['pt'][pn] = B.xy(*ll)
     out[bn] = o
