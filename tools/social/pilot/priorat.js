@@ -73,7 +73,8 @@ function shName(t) { sea(false); if (!PM) return; const M = PM.ct, [cx, cy, s] =
 function shLegend(t) { const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#1a1c34'); g.addColorStop(.6, '#3a3456'); g.addColorStop(1, '#5a4a52'); c.fillStyle = g; c.fillRect(0, 0, W, H);
   for (let i = 0; i < 40; i++) { c.fillStyle = `rgba(255,250,230,${.3 + .5 * Math.abs(Math.sin(t * 1.5 + i))})`; c.beginPath(); c.arc(rnd(i) * W, rnd(i + 9) * 900, 1.5 + rnd(i + 4) * 2.5, 0, 7); c.fill(); }
   c.fillStyle = '#2a2630'; c.beginPath(); c.moveTo(0, 1500); c.quadraticCurveTo(400, 1380, 1080, 1460); c.lineTo(1080, H); c.lineTo(0, H); c.fill();
-  pine(300, 1460, 1.05, pop(t, S.legend + .05, .45), '#2a4028'); ladder(300, 1060, 900, 300, io(seg(t, T.sca - .3, T.cie + .4)), t); tag(TX.legend, 540, 470, pop(t, T.dio - .5, .45), true, 40); }
+  c.save(); c.fillStyle = 'rgba(255,248,220,.95)'; c.shadowColor = 'rgba(255,240,200,.8)'; c.shadowBlur = 40; c.beginPath(); c.arc(840, 560, 70, 0, 7); c.fill(); c.restore();
+  pine(300, 1460, 1.25, pop(t, S.legend + .05, .45), '#2a4028'); ladder(300, 980, 900, 300, io(seg(t, S.legend + .2, T.cie + .4)), t); tag(TX.legend, 540, 470, pop(t, T.dio - .5, .45), true, 40); }
 function shSoil(t) { bgPaper(t, .1); sun(860, 520, 70, t); for (let i = 0; i < 4; i++) vineSmall(200 + i * 230, 900, t, pop(t, S.soil + .05 + i * .06, .45));
   slate(540, 900, 1080, 560, pop(t, S.soil + .05, .45), t, seg(t, T.rif - .3, T.cal)); tag(TX.soil, 540, 470, pop(t, T.lli - .35, .45), true, 40); tag(TX.heat, 540, 1400, pop(t, T.rif - .3, .45), false, 36); }
 function vineSmall(x, y, t, k, s = 1) { if (k <= 0) return; c.save(); c.translate(x, y); const z = s * Math.min(k, 1.05); c.scale(z, z); c.strokeStyle = '#5a3a22'; c.lineWidth = 9; c.lineCap = 'round'; c.beginPath(); c.moveTo(0, 0); c.quadraticCurveTo(8, -50, 0, -100); c.stroke();
@@ -84,7 +85,7 @@ function shSlope(t) { bgPaper(t, .08); steep(t, pop(t, S.slope + .05, .45), io(s
 function shYield(t) { bgPaper(t, .12); vineSmall(300, 1260, t, pop(t, S.yield + .05, .45), 2.4);
   const ka = seg(t, T.bas - .2, T.chi - .3); if (ka > 0) arrowLine(420, 1000, 420 + 200 * ka, 1000, 1, K.gold, 10); scale(780, 1120, 1.1, pop(t, T.bas - .3, .45), io(seg(t, T.chi - .4, T.chi + .3)) * .66);
   pbunch(780, 1000, .45, pop(t, T.chi - .5, .45), t, 3); tag(TX.yield, 540, 470, pop(t, T.chi - .3, .45), true, 40); }
-function shGrapes(t) { bgPaper(t, .1); const L = TX.grapes.split(' · '); card(300, 900, L[0], pop(t, T.gar - .4, .45), t, GAR); card(780, 900, L[1], pop(t, T.car - .4, .45), t, CAR);
+function shGrapes(t) { bgPaper(t, .1); const L = TX.grapes.split(' · '); card(300, 900, L[0], pop(t, S.grapes + .05, .45) * (1 + .06 * Math.sin(Math.PI * seg(t, T.gar - .3, T.gar + .3))), t, GAR); card(780, 900, L[1], pop(t, S.grapes + .15, .45) * (1 + .06 * Math.sin(Math.PI * seg(t, T.car - .3, T.car + .3))), t, CAR);
   glass(540, 1370, .6 * Math.min(1.05, pop(t, S.grapes + .05, .45)), INK[0], INK[1], .55, t); }
 function shDoca(t) { sea(false); if (!PM) return; const M = PM.es, s = 1.47, cx = 520, cy = 560;
   drawMap(M, s, cx, cy, [...['PRT', 'FRA', 'AND', 'MAR', 'DZA', 'ITA', 'CHE', 'GBR', 'MCO'].map((k) => [k, K.land2, '#b49a6c', 1.5]), ['ESP', K.land, '#8a6a3a', 2], ['ESP:Cataluña', 'rgba(140,42,79,.28)', K.wine, 2], ['ESP/La Rioja', `rgba(140,42,79,${.1 + .3 * seg(t, T.rio - .4, T.rio)})`, K.wine, 2]]);
