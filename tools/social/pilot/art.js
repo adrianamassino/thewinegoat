@@ -91,8 +91,9 @@ function hills(t, o = {}) {   // rolling vineyard hills in three layers, rows of
     const shape = () => { c.beginPath(); c.moveTo(-20, H); pts.forEach(([a, b]) => c.lineTo(a, b)); c.lineTo(W + 20, H); c.closePath(); };
     shape(); c.fillStyle = col; c.fill(); c.save(); shape(); c.clip(); c.strokeStyle = rowc; c.lineWidth = 3 + i * 1.6;
     for (let r = 0; r < 16; r++) { c.beginPath(); pts.forEach(([a, b], j) => { const yy = b + 18 + r * (22 + i * 11); j ? c.lineTo(a, yy) : c.moveTo(a, yy); }); c.stroke(); } c.restore(); }); }
-function fogBands(t, y0, y1, a) { if (a <= 0) return; c.save(); for (let i = 0; i < 9; i++) { const y = lerp(y0, y1, i / 8) + Math.sin(t * .4 + i) * 12, x = ((t * (16 + i * 5) + i * 260) % (W + 1000)) - 500;
-  const g = c.createRadialGradient(x, y, 20, x, y, 480); g.addColorStop(0, `rgba(255,255,255,${.6 * a})`); g.addColorStop(1, 'rgba(255,255,255,0)'); c.fillStyle = g; c.beginPath(); c.ellipse(x, y, 560, 95, 0, 0, 7); c.fill(); } c.restore(); }
+function fogBands(t, y0, y1, a) { if (a <= 0) return; c.save(); for (let i = 0; i < 10; i++) { const y = lerp(y0, y1, i / 9) + Math.sin(t * .4 + i) * 14, x = ((t * (16 + i * 5) + i * 260) % (W + 1100)) - 550;
+  c.save(); c.translate(x, y); c.scale(1, .2); const g = c.createRadialGradient(0, 0, 0, 0, 0, 560); g.addColorStop(0, `rgba(255,255,255,${.5 * a})`); g.addColorStop(.55, `rgba(255,255,255,${.25 * a})`); g.addColorStop(1, 'rgba(255,255,255,0)');
+  c.fillStyle = g; c.fillRect(-560, -560, 1120, 1120); c.restore(); } c.restore(); }
 function crown(x, y, s, k, t = 0) { if (k <= 0) return; c.save(); c.translate(x, y); const z = s * Math.min(k, 1.05); c.scale(z, z); c.rotate(Math.sin(t * 1.5) * .03); c.shadowColor = 'rgba(60,35,5,.5)'; c.shadowBlur = 26; c.shadowOffsetY = 8;
   const g = c.createLinearGradient(0, -150, 0, 100); g.addColorStop(0, '#f8e08a'); g.addColorStop(.6, '#dcab3c'); g.addColorStop(1, '#a8741c'); c.fillStyle = g;
   c.beginPath(); c.moveTo(-165, 80); c.lineTo(-175, -60); c.lineTo(-90, 5); c.lineTo(-85, -120); c.lineTo(0, -10); c.lineTo(0, -10); c.lineTo(85, -120); c.lineTo(90, 5); c.lineTo(175, -60); c.lineTo(165, 80); c.closePath(); c.fill();

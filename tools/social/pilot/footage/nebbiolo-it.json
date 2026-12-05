@@ -1,0 +1,30 @@
+{
+ "name": "nebbiolo-it",
+ "dur": 68.67,
+ "shots": [
+  {
+   "src": "pixabay",
+   "id": 59291,
+   "fx": 0.55,
+   "fy": 0.5,
+   "in": 1.0,
+   "note": "hills rising from a sea of fog at sunrise (4K)",
+   "at": 0,
+   "end": 5.77
+  },
+  {
+   "src": "pixabay",
+   "id": 164360,
+   "fx": 0.5,
+   "fy": 0.5,
+   "in": 6.0,
+   "note": "morning mist over green hills and a village (4K)",
+   "at": 51.3,
+   "end": 55.93
+  }
+ ],
+ "proxies": [
+  1.5,
+  52.8
+ ]
+}

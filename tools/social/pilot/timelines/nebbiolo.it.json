@@ -1,0 +1,158 @@
+{
+ "id": "nebbiolo",
+ "lang": "it",
+ "topic": "nebbiolo",
+ "labels": {
+  "t1": "Il re",
+  "t2": "dei vini",
+  "n1": "Nebbiolo",
+  "n2": "da «nebbia»",
+  "barolo": "Barolo",
+  "barbaresco": "Barbaresco",
+  "autumn": "nebbie d’autunno",
+  "langhe": "Langhe",
+  "harvest": "vendemmia",
+  "bloom": "pruina",
+  "veil": "velo bianco",
+  "early": "germoglia presto",
+  "late": "matura tardi",
+  "october": "ottobre",
+  "piemonte": "Piemonte",
+  "alba": "Alba",
+  "unesco": "Patrimonio UNESCO",
+  "spanna": "Spanna",
+  "chiav": "Chiavennasca",
+  "north": "Nord del Piemonte",
+  "valtellina": "Valtellina",
+  "nebbiolo": "Nebbiolo",
+  "pale": "chiaro, quasi trasparente",
+  "tannin": "tannini",
+  "acid": "acidità",
+  "high": "altissimi",
+  "rose": "rosa",
+  "cherry": "ciliegia",
+  "tar": "catrame",
+  "min3": "almeno 3 anni",
+  "decades": "decenni",
+  "end1": "Leggero agli occhi,",
+  "end2": "potente in bocca",
+  "comment": "Mandalo a quell’amico"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Il Barolo è chiamato il re dei vini.",
+   "t": 0.35,
+   "d": 2.101
+  },
+  {
+   "i": 1,
+   "scene": "hook",
+   "text": "Eppure la sua uva prende il nome dalla nebbia.",
+   "t": 2.651,
+   "d": 2.45
+  },
+  {
+   "i": 2,
+   "scene": "name",
+   "text": "Nebbiolo viene da nebbia: forse per le nebbie d’autunno sulle Langhe, quando si vendemmia.",
+   "t": 5.521,
+   "d": 5.029
+  },
+  {
+   "i": 3,
+   "scene": "bloom",
+   "text": "O forse per la pruina, il velo bianco che copre gli acini come una nebbiolina.",
+   "t": 10.971,
+   "d": 4.414
+  },
+  {
+   "i": 4,
+   "scene": "late",
+   "text": "Germoglia presto e matura tardi: si vendemmia spesso a ottobre, tra le ultime uve.",
+   "t": 15.805,
+   "d": 5.106
+  },
+  {
+   "i": 5,
+   "scene": "where",
+   "text": "La sua casa è il Piemonte: nelle Langhe, vicino ad Alba, nascono Barolo e Barbaresco.",
+   "t": 21.33,
+   "d": 5.733
+  },
+  {
+   "i": 6,
+   "scene": "unesco",
+   "text": "Colline così belle da essere patrimonio dell’UNESCO.",
+   "t": 27.483,
+   "d": 2.925
+  },
+  {
+   "i": 7,
+   "scene": "names",
+   "text": "Nel nord del Piemonte lo chiamano Spanna, e in Valtellina Chiavennasca.",
+   "t": 30.828,
+   "d": 4.165
+  },
+  {
+   "i": 8,
+   "scene": "color",
+   "text": "Nel bicchiere inganna: il colore è chiaro, quasi trasparente.",
+   "t": 35.413,
+   "d": 4.16
+  },
+  {
+   "i": 9,
+   "scene": "power",
+   "text": "Ma tannini e acidità sono altissimi.",
+   "t": 39.994,
+   "d": 2.402
+  },
+  {
+   "i": 10,
+   "scene": "aroma",
+   "text": "Profuma di rosa, di ciliegia e di catrame.",
+   "t": 42.816,
+   "d": 2.864
+  },
+  {
+   "i": 11,
+   "scene": "age",
+   "text": "Per questo il Barolo riposa almeno tre anni prima di uscire, e può vivere per decenni.",
+   "t": 46.1,
+   "d": 4.825
+  },
+  {
+   "i": 12,
+   "scene": "pay",
+   "text": "Leggero agli occhi, potente in bocca: è il Nebbiolo.",
+   "t": 51.346,
+   "d": 3.584
+  },
+  {
+   "i": 13,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 55.63,
+   "d": 0.902
+  },
+  {
+   "i": 14,
+   "scene": "ask",
+   "text": "Mandalo all’amico che sogna un viaggio nelle Langhe.",
+   "t": 56.731,
+   "d": 2.684
+  },
+  {
+   "i": 15,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 60.315,
+   "d": 5.154
+  }
+ ],
+ "dur": 68.67,
+ "voiceEnd": 65.47
+}
