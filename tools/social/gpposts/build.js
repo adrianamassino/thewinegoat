@@ -11,7 +11,7 @@ const ORDER = ['Malbec', 'Riesling', 'Sauvignon Blanc', 'Pinot Noir', 'Nebbiolo'
 /* account -> [language for texts, link, dictionary file] */
 const ACC = { main: ['en', 'thewinegoat.com', null], it: ['it', 'thewinegoat.com/it', null], fr: ['fr', 'thewinegoat.com/fr', null], es: ['es', 'thewinegoat.com/es', 'es'],
   ar: ['es-ar', 'thewinegoat.com/ar', 'es-ar'], pl: ['pl', 'thewinegoat.com/pl', 'pl'], br: ['pt-br', 'thewinegoat.com/pt-br', 'pt'], de: ['de', 'thewinegoat.com/de', 'de'] };
-const G = require('./grapes.js');
+const G = require('./grapes.js'), { TH, hero } = require('./theme.js'); let THCSS = '';
 /* labels per language. Informative only (owner, Dec 2026): no quiz, no guessing. Level badge on every post. */
 const L = {
  en: { k: 'Wine · Level 2 · Grape profile', b: 'Black grape', w: 'White grape', gl: 'In the glass', ar: 'Aromas', wh: 'Where it grows', fo: 'With food', nt: 'Good to know', sw: 'Swipe →', cta: 'Learn wine by playing, prepare WSET', st: 'New post', tag: '#wine #winelovers #grapes #wset #thewinegoat' },
@@ -47,22 +47,26 @@ h1{font:800 104px/1 Fr,Georgia,serif;margin:22px 0 46px;letter-spacing:-.01em}
 .row h3{margin:0 0 12px;font:800 30px/1 Dm;letter-spacing:.03em;color:#b8862b}.plum .row h3{color:#f3d58c}
 .row p{margin:0;font:500 46px/1.32 Dm}
 .cta2{margin-top:auto;background:#f3d58c;color:#3e0f22;border-radius:34px;padding:34px 40px;font:800 40px/1.25 Dm}.cta2 b{display:block;font:800 50px/1.2 Dm;margin-top:12px;color:#8c1d40}`;
-const page = (h, cls, H) => `<!doctype html><meta charset="utf8"><style>${CSS}</style><div class="s ${cls}" style="height:${H}px">${h}</div>`;
+const page = (h, cls, H) => `<!doctype html><meta charset="utf8"><style>${CSS}${THCSS}</style><div class="s ${cls}" style="height:${H}px">${h}</div>`;
 (async () => {
   const day = +(process.argv[2] || 0), out = path.resolve(process.argv[3] || '.'); fs.mkdirSync(out, { recursive: true });
   const name = ORDER[day % ORDER.length], g = G[name];
   const wm = 'file://' + path.join(ROOT, 'img/wordmark.webp'), wml = 'file://' + path.join(ROOT, 'img/wordmark-light.webp');
   const goat = 'file://' + path.join(ROOT, 'img/goat-cheers.webp');
   const b = await chromium.launch(), p = await b.newPage({ viewport: { width: 1080, height: 1350 } }), meta = {};
-  const gimg = 'file://' + path.join(ROOT, 'tools/social/assets/cutouts/grapes-' + (g.t === 'b' ? 'black' : 'white') + '.png');
-  const dark = g.t === 'b', c1 = dark ? 'plum' : 'cream', w1 = dark ? wml : wm;
+  /* own identity per grape (theme.js): its colours, its wine in the glass, its aroma icons, a layout that changes every day */
+  const t = TH[name], v = day % 3, dark = g.t === 'b', c1 = 'th1', w1 = t.dark ? wml : wm, ink = t.dark ? '#fff' : t.ink, deep = t.dark ? t.bg[1] : t.ink;
+  THCSS = `.th1{background:linear-gradient(160deg,${t.bg[0]},${t.bg[1]});color:${ink}}.th1 .k{color:${t.acc}}.th1 .chip{background:${t.acc};color:${t.dark ? '#1a0a10' : '#fff'}}.th1 .sw{color:${t.acc}}.th1 .big{color:${ink}}
+.th2{background:${t.dark ? '#f8efe1' : t.bg[0]};color:#2a1a10}.th2 h1{color:${deep}}.th2 .k{color:${t.dark ? t.bg[0] : t.acc}}.th2 .row h3{color:${t.dark ? t.bg[0] : t.acc}}.th2 .sw{color:${t.dark ? t.bg[0] : t.acc}}
+.th3{background:linear-gradient(200deg,${deep},#1a0a10);color:#fff}.th3 .k{color:${t.acc}}.th3 .row{background:rgba(255,255,255,.1);color:#fff;box-shadow:none}.th3 .row h3{color:${t.acc}}.th3 .cta2{background:${t.acc};color:#1a0a10}.th3 .cta2 b{color:#1a0a10}`;
+  const H1 = [`position:absolute;right:20px;bottom:40px`, `position:absolute;right:30px;top:330px`, `position:absolute;left:300px;bottom:30px`][v], TXW = [600, 560, 900][v];
   for (const [acc, [lang, link]] of Object.entries(ACC)) {
     const T = L[lang], X = g[lang], row = (h, t) => `<div class="row"><h3>${h}</h3><p>${t}</p></div>`;
     const slides = [
-      [`<img class="wm" src="${w1}"><p class="k">${T.k}</p><h1 style="font-size:${name.length > 14 ? 96 : 124}px">${name}</h1><span class="chip">${dark ? T.b : T.w}</span><p class="big" style="max-width:640px">${X.id}</p><p class="sw">${T.sw}</p><img src="${gimg}" style="position:absolute;right:-10px;bottom:40px;height:${dark ? 780 : 700}px">`, c1, 1350],
-      [`<img class="wm" src="${wm}"><p class="k">${T.k}</p><h1 style="font-size:96px;margin-bottom:44px">${name}</h1>${row(T.gl, X.glass)}${row(T.ar, X.arom)}<p class="sw">${T.sw}</p>`, 'cream', 1350],
-      [`<img class="wm" src="${wml}"><p class="k">${T.k}</p><h1 style="font-size:96px;margin-bottom:44px">${name}</h1>${row(T.wh, X.where)}${X.note ? row(T.nt, X.note) : row(T.fo, X.food)}<div class="cta2">${T.cta}<b>${link}</b></div>`, 'plum', 1350],
-      [`<img class="wm" src="${w1}" style="margin-top:110px"><p class="k">${T.st} · ${T.k}</p><h1 style="font-size:${name.length > 14 ? 110 : 140}px">${name}</h1><span class="chip">${dark ? T.b : T.w}</span><p class="big" style="font-size:64px">${X.id}</p><img src="${gimg}" style="align-self:center;height:620px;margin:40px 0 0"><div class="cta2" style="margin-bottom:110px">${T.cta}<b>${link}</b></div>`, c1, 1920]];
+      [`<img class="wm" src="${w1}"><p class="k">${T.k}</p><h1 style="font-size:${name.length > 14 ? 96 : 124}px">${name}</h1><span class="chip">${dark ? T.b : T.w}</span><p class="big" style="max-width:${TXW}px;${v === 1 ? 'margin-top:auto;margin-bottom:40px' : ''}">${X.id}</p>${v === 1 ? '' : `<p class="sw">${T.sw}</p>`}<div style="${H1}">${hero(name, v, false)}</div>${v === 1 ? `<p class="sw" style="margin-top:0">${T.sw}</p>` : ''}`, c1, 1350],
+      [`<img class="wm" src="${t.dark ? wm : wm}"><p class="k">${T.k}</p><h1 style="font-size:96px;margin-bottom:44px">${name}</h1>${row(T.gl, X.glass)}${row(T.ar, X.arom)}<p class="sw">${T.sw}</p>`, 'th2', 1350],
+      [`<img class="wm" src="${wml}"><p class="k">${T.k}</p><h1 style="font-size:96px;margin-bottom:44px">${name}</h1>${row(T.wh, X.where)}${X.note ? row(T.nt, X.note) : row(T.fo, X.food)}<div class="cta2">${T.cta}<b>${link}</b></div>`, 'th3', 1350],
+      [`<img class="wm" src="${w1}" style="margin-top:110px"><p class="k">${T.st} · ${T.k}</p><h1 style="font-size:${name.length > 14 ? 110 : 140}px">${name}</h1><span class="chip">${dark ? T.b : T.w}</span><p class="big" style="font-size:64px">${X.id}</p><div style="align-self:center;margin:30px 0 0;height:640px">${hero(name, (v + 1) % 3, true)}</div><div class="cta2" style="margin-bottom:110px">${T.cta}<b>${link}</b></div>`, c1, 1920]];
     const files = [];
     for (let i = 0; i < slides.length; i++) { const [h, cls, H] = slides[i]; await p.setViewportSize({ width: 1080, height: H }); const hf = path.join(out, '_slide.html'); fs.writeFileSync(hf, page(h, cls, H)); await p.goto('file://' + hf); await p.waitForTimeout(400);
       const f = path.join(out, `${acc}-${i < 3 ? 's' + (i + 1) : 'story'}.jpg`); await p.screenshot({ path: f, type: 'jpeg', quality: 90 }); files.push(f); }
