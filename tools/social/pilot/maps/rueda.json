@@ -1,0 +1,87 @@
+{
+ "var": "RUEDAMAP",
+ "boxes": {
+  "es": {
+   "lon": [
+    -9.6,
+    3.6
+   ],
+   "lat": [
+    35.8,
+    46.5
+   ],
+   "w": 1000,
+   "tol": 0.01,
+   "countries": [
+    "ESP",
+    "PRT",
+    "FRA"
+   ],
+   "regions": {},
+   "provinces": {
+    "ESP": [
+     "Valladolid"
+    ]
+   },
+   "rivers": [
+    "Duero"
+   ],
+   "pts": {
+    "rueda": [
+     -4.959,
+     41.413
+    ],
+    "madrid": [
+     -3.7038,
+     40.4168
+    ]
+   }
+  },
+  "ru": {
+   "lon": [
+    -5.6,
+    -4.3
+   ],
+   "lat": [
+    41.05,
+    41.75
+   ],
+   "w": 1000,
+   "tol": 0.0008,
+   "countries": [
+    "ESP"
+   ],
+   "regions": {},
+   "provinces": {
+    "ESP": [
+     "Valladolid",
+     "Segovia",
+     "Ávila",
+     "Zamora",
+     "Salamanca"
+    ]
+   },
+   "rivers": [
+    "Duero"
+   ],
+   "pts": {
+    "rueda": [
+     -4.959,
+     41.413
+    ],
+    "medina": [
+     -4.912,
+     41.312
+    ],
+    "valladolid": [
+     -4.7245,
+     41.6523
+    ],
+    "tordesillas": [
+     -5.0,
+     41.502
+    ]
+   }
+  }
+ }
+}

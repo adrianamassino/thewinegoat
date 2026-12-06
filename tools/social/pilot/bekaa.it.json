@@ -23,12 +23,12 @@
   },
   {
    "scene": "size",
-   "text": "È lunga circa 120 chilometri, e sta in media a 1.000 metri d’altezza.",
-   "say": "È lunga circa centoventi chilometri, e sta in media a mille metri d’altezza."
+   "text": "È lunga circa 120 chilometri, e in media sta a un chilometro d’altezza.",
+   "say": "È lunga circa centoventi chilometri, e in media sta a un chilometro d’altezza."
   },
   {
    "scene": "climate",
-   "text": "D’estate non piove quasi mai, e c’è sole quasi tutto l’anno."
+   "text": "D’estate non piove quasi mai, e il sole splende quasi tutto l’anno."
   },
   {
    "scene": "phoen",
@@ -36,8 +36,8 @@
   },
   {
    "scene": "bacchus",
-   "text": "E a Baalbek, nella valle, c’è un grande tempio romano detto di Bacco, con viti scolpite nella pietra.",
-   "say": "E a Baalbèk, nella valle, c’è un grande tempio romano detto di Bacco, con viti scolpite nella pietra."
+   "text": "E a Baalbek, nella valle, c’è un grande tempio romano detto di Bacco: sulla pietra sono scolpite delle viti.",
+   "say": "E a Baalbèk, nella valle, c’è un grande tempio romano detto di Bacco: sulla pietra sono scolpite delle viti."
   },
   {
    "scene": "jesuits",

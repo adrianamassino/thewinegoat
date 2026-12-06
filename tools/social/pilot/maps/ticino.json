@@ -1,0 +1,115 @@
+{
+ "var": "TICINOMAP",
+ "boxes": {
+  "ch": {
+   "lon": [
+    5.8,
+    10.6
+   ],
+   "lat": [
+    45.6,
+    47.9
+   ],
+   "w": 1000,
+   "tol": 0.003,
+   "countries": [
+    "CHE",
+    "ITA",
+    "FRA",
+    "DEU",
+    "AUT",
+    "LIE"
+   ],
+   "regions": {},
+   "provinces": {
+    "CHE": [
+     "Ticino"
+    ]
+   },
+   "rivers": [],
+   "lakes": "all",
+   "pts": {
+    "lugano": [
+     8.9511,
+     46.0037
+    ],
+    "bern": [
+     7.4474,
+     46.948
+    ],
+    "chc": [
+     8.2,
+     46.85
+    ],
+    "maggiore": [
+     8.66,
+     46.05
+    ],
+    "ceresio": [
+     9.0,
+     45.97
+    ],
+    "locarno": [
+     8.7943,
+     46.1709
+    ],
+    "tic": [
+     8.85,
+     46.35
+    ]
+   }
+  },
+  "ti": {
+   "lon": [
+    8.35,
+    9.25
+   ],
+   "lat": [
+    45.78,
+    46.55
+   ],
+   "w": 1000,
+   "tol": 0.0005,
+   "countries": [
+    "CHE",
+    "ITA"
+   ],
+   "regions": {},
+   "provinces": {
+    "CHE": [
+     "Ticino"
+    ]
+   },
+   "rivers": [
+    "Ticino"
+   ],
+   "lakes": "all",
+   "pts": {
+    "lugano": [
+     8.9511,
+     46.0037
+    ],
+    "locarno": [
+     8.7943,
+     46.1709
+    ],
+    "bellinzona": [
+     9.0244,
+     46.1946
+    ],
+    "mendrisio": [
+     8.9864,
+     45.8706
+    ],
+    "maggiore": [
+     8.66,
+     46.05
+    ],
+    "ceresio": [
+     9.0,
+     45.97
+    ]
+   }
+  }
+ }
+}

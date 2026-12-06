@@ -1,0 +1,136 @@
+{
+ "var": "FINGERLAKESMAP",
+ "boxes": {
+  "ny": {
+   "lon": [
+    -80.2,
+    -71.8
+   ],
+   "lat": [
+    40.4,
+    45.2
+   ],
+   "w": 1000,
+   "tol": 0.006,
+   "countries": [
+    "USA",
+    "CAN"
+   ],
+   "regions": {},
+   "provinces": {
+    "USA": [
+     "New York"
+    ]
+   },
+   "rivers": [],
+   "lakes": [
+    "Lake Ontario",
+    "Lake Erie",
+    "Seneca Lake",
+    "Cayuga Lake",
+    "Keuka Lake",
+    "Canandaigua Lake",
+    "Owasco Lake",
+    "Skaneateles Lake"
+   ],
+   "pts": {
+    "fl": [
+     -76.9,
+     42.7
+    ],
+    "nyc": [
+     -74.006,
+     40.7128
+    ],
+    "conesus": [
+     -77.72,
+     42.79
+    ],
+    "hemlock": [
+     -77.61,
+     42.72
+    ],
+    "canadice": [
+     -77.57,
+     42.735
+    ],
+    "honeoye": [
+     -77.51,
+     42.765
+    ],
+    "otisco": [
+     -76.27,
+     42.875
+    ],
+    "nys": [
+     -75.5,
+     42.9
+    ]
+   }
+  },
+  "fl": {
+   "lon": [
+    -77.95,
+    -76.05
+   ],
+   "lat": [
+    42.3,
+    43.0
+   ],
+   "w": 1000,
+   "tol": 0.0006,
+   "countries": [
+    "USA"
+   ],
+   "regions": {},
+   "provinces": {},
+   "rivers": [],
+   "lakes": [
+    "Seneca Lake",
+    "Cayuga Lake",
+    "Keuka Lake",
+    "Canandaigua Lake",
+    "Owasco Lake",
+    "Skaneateles Lake"
+   ],
+   "pts": {
+    "conesus": [
+     -77.72,
+     42.79
+    ],
+    "hemlock": [
+     -77.61,
+     42.72
+    ],
+    "canadice": [
+     -77.57,
+     42.735
+    ],
+    "honeoye": [
+     -77.51,
+     42.765
+    ],
+    "otisco": [
+     -76.27,
+     42.875
+    ],
+    "seneca": [
+     -76.92,
+     42.62
+    ],
+    "geneva": [
+     -76.98,
+     42.87
+    ],
+    "ithaca": [
+     -76.5,
+     42.44
+    ],
+    "cayuga": [
+     -76.68,
+     42.7
+    ]
+   }
+  }
+ }
+}
