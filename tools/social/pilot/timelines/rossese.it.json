@@ -1,0 +1,92 @@
+{
+ "id": "rossese",
+ "lang": "it",
+ "topic": "rossese",
+ "labels": {
+  "a1": "Rossese di Dolceacqua",
+  "a2": "il primo vino DOC della Liguria",
+  "where": "entroterra di Imperia · vicino alla Francia",
+  "doc": "1972: prima DOC della Liguria",
+  "terraces": "terrazze ripide · muretti a secco · tutto a mano",
+  "dna": "Rossese = Tibouren, per il DNA",
+  "crus": "33 sottozone in etichetta",
+  "monet": "1884: Monet dipinge il ponte di Dolceacqua",
+  "end1": "Il primo vino DOC",
+  "end2": "della Liguria"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In Liguria, a due passi dalla Francia, c’è un rosso con un primato: il Rossese di Dolceacqua.",
+   "t": 0.35,
+   "d": 5.93
+  },
+  {
+   "i": 1,
+   "scene": "where",
+   "text": "Nasce nell’entroterra di Imperia, intorno al borgo di Dolceacqua.",
+   "t": 6.7,
+   "d": 3.977
+  },
+  {
+   "i": 2,
+   "scene": "doc",
+   "text": "Nel 1972 è diventato la prima DOC della Liguria.",
+   "t": 11.098,
+   "d": 4.004
+  },
+  {
+   "i": 3,
+   "scene": "terraces",
+   "text": "Le vigne crescono su terrazze ripide, sostenute da muretti a secco, e si lavora tutto a mano.",
+   "t": 15.521,
+   "d": 5.62
+  },
+  {
+   "i": 4,
+   "scene": "dna",
+   "text": "L’uva è il Rossese: secondo il DNA, è la stessa del Tibouren, in Provenza.",
+   "t": 21.561,
+   "d": 5.581
+  },
+  {
+   "i": 5,
+   "scene": "crus",
+   "text": "E in etichetta può riportare il nome di una delle sue trentatré sottozone.",
+   "t": 27.562,
+   "d": 3.911
+  },
+  {
+   "i": 6,
+   "scene": "monet",
+   "text": "Nel 1884 anche Monet passò di qui, e dipinse il ponte medievale del borgo.",
+   "t": 31.893,
+   "d": 5.319
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Il primo vino DOC della Liguria.",
+   "t": 37.632,
+   "d": 2.128
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 40.46,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 42.262,
+   "d": 5.154
+  }
+ ],
+ "dur": 50.62,
+ "voiceEnd": 47.42
+}

@@ -1,0 +1,92 @@
+{
+ "id": "setubal",
+ "lang": "it",
+ "topic": "setubal",
+ "labels": {
+  "a1": "Moscatel de Setúbal",
+  "a2": "il dolce che riposa sulle bucce",
+  "where": "a sud di Lisbona · ai piedi della Serra da Arrábida",
+  "grape": "almeno 85% Moscatel",
+  "fortify": "acquavite: la fermentazione si ferma, lo zucchero resta",
+  "skins": "sulle bucce per 3 mesi o più",
+  "wood": "almeno 18 mesi in legno · alcuni fino a 20 anni",
+  "roxo": "Moscatel Roxo: buccia rosata, raro",
+  "end1": "Un vino dolce",
+  "end2": "che riposa sulle bucce"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In Portogallo, a sud di Lisbona, c’è un vino dolce che riposa sulle bucce per mesi: il Moscatel de Setúbal.",
+   "t": 0.35,
+   "d": 6.66
+  },
+  {
+   "i": 1,
+   "scene": "where",
+   "text": "Nasce intorno alla città di Setúbal, ai piedi della Serra da Arrábida.",
+   "t": 7.43,
+   "d": 3.978
+  },
+  {
+   "i": 2,
+   "scene": "grape",
+   "text": "Per portare questo nome deve avere almeno l’85% di uva Moscatel.",
+   "t": 11.827,
+   "d": 4.294
+  },
+  {
+   "i": 3,
+   "scene": "fortify",
+   "text": "Durante la fermentazione si aggiunge acquavite: la fermentazione si ferma, e lo zucchero resta nel vino.",
+   "t": 16.541,
+   "d": 6.205
+  },
+  {
+   "i": 4,
+   "scene": "skins",
+   "text": "Poi il vino resta sulle bucce per tre mesi o più, e ne assorbe i profumi.",
+   "t": 23.167,
+   "d": 4.139
+  },
+  {
+   "i": 5,
+   "scene": "wood",
+   "text": "Matura almeno 18 mesi in legno, e alcuni restano in botte anche vent’anni.",
+   "t": 27.726,
+   "d": 4.519
+  },
+  {
+   "i": 6,
+   "scene": "roxo",
+   "text": "Esiste anche una versione rara, dal Moscatel Roxo, un’uva dalla buccia rosata.",
+   "t": 32.664,
+   "d": 4.889
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Un vino dolce che riposa sulle bucce.",
+   "t": 37.973,
+   "d": 2.156
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 40.829,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 42.631,
+   "d": 5.154
+  }
+ ],
+ "dur": 50.98,
+ "voiceEnd": 47.78
+}

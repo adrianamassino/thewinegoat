@@ -1,0 +1,92 @@
+{
+ "id": "grignolino",
+ "lang": "it",
+ "topic": "grignolino",
+ "labels": {
+  "a1": "Grignolino",
+  "a2": "il rosso chiaro dai tanti vinaccioli",
+  "where": "colline del Monferrato · tra Asti e Casale",
+  "name": "«grignole»: i vinaccioli, nel dialetto di Asti",
+  "tannin": "colore chiaro · tannini decisi",
+  "acid": "acidità vivace",
+  "docs": "Grignolino d’Asti (1973) · del Monferrato Casalese (1974)",
+  "grape": "Grignolino almeno 90%",
+  "end1": "Chiaro nel colore,",
+  "end2": "deciso nel carattere"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In Piemonte c’è un rosso chiaro che sa sorprendere: il Grignolino.",
+   "t": 0.35,
+   "d": 3.816
+  },
+  {
+   "i": 1,
+   "scene": "where",
+   "text": "Nasce sulle colline del Monferrato, tra Asti e Casale.",
+   "t": 4.586,
+   "d": 3.506
+  },
+  {
+   "i": 2,
+   "scene": "name",
+   "text": "Il nome viene da «grignole», che nel dialetto di Asti indica i vinaccioli: e i suoi acini ne hanno tanti.",
+   "t": 8.513,
+   "d": 6.004
+  },
+  {
+   "i": 3,
+   "scene": "tannin",
+   "text": "Proprio dai vinaccioli arrivano tannini decisi, anche se il colore è chiaro.",
+   "t": 14.937,
+   "d": 4.177
+  },
+  {
+   "i": 4,
+   "scene": "acid",
+   "text": "E ha un’acidità vivace.",
+   "t": 19.534,
+   "d": 1.553
+  },
+  {
+   "i": 5,
+   "scene": "docs",
+   "text": "Ha due DOC: Grignolino d’Asti, dal 1973, e Grignolino del Monferrato Casalese, dal 1974.",
+   "t": 21.507,
+   "d": 8.979
+  },
+  {
+   "i": 6,
+   "scene": "grape",
+   "text": "In entrambe il Grignolino deve essere almeno il 90%.",
+   "t": 30.906,
+   "d": 3.488
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Chiaro nel colore, deciso nel carattere.",
+   "t": 34.813,
+   "d": 2.643
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 38.157,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 39.959,
+   "d": 5.154
+  }
+ ],
+ "dur": 48.31,
+ "voiceEnd": 45.11
+}

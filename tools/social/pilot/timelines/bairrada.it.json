@@ -1,0 +1,92 @@
+{
+ "id": "bairrada",
+ "lang": "it",
+ "topic": "bairrada",
+ "labels": {
+  "a1": "Bairrada",
+  "a2": "la terra dello spumante portoghese",
+  "where": "tra Aveiro e Coimbra · vicino all’Atlantico",
+  "share": "circa 2/3 dello spumante certificato del Portogallo",
+  "y1890": "1890: il primo spumante della Bairrada",
+  "baga": "Baga: buccia spessa · tannini e acidità",
+  "doc": "DOC dal 1979",
+  "leitao": "spumante e maialino arrosto: il leitão",
+  "end1": "Terra di Baga",
+  "end2": "e di bollicine"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In Portogallo c’è una regione dove nasce gran parte dello spumante del Paese: la Bairrada.",
+   "t": 0.35,
+   "d": 5.065
+  },
+  {
+   "i": 1,
+   "scene": "where",
+   "text": "Si trova tra Aveiro e Coimbra, vicino all’Atlantico.",
+   "t": 5.835,
+   "d": 3.358
+  },
+  {
+   "i": 2,
+   "scene": "share",
+   "text": "Qui si produce circa due terzi dello spumante certificato del Portogallo.",
+   "t": 9.612,
+   "d": 4.09
+  },
+  {
+   "i": 3,
+   "scene": "y1890",
+   "text": "Già nel 1890, in una scuola di viticoltura della zona, fu creato il primo spumante della Bairrada.",
+   "t": 14.122,
+   "d": 6.562
+  },
+  {
+   "i": 4,
+   "scene": "baga",
+   "text": "L’uva rossa tipica è la Baga: buccia spessa, tannini e acidità decisi.",
+   "t": 21.104,
+   "d": 4.883
+  },
+  {
+   "i": 5,
+   "scene": "doc",
+   "text": "È DOC dal 1979.",
+   "t": 26.407,
+   "d": 2.716
+  },
+  {
+   "i": 6,
+   "scene": "leitao",
+   "text": "E con lo spumante, qui si mangia il maialino arrosto: il leitão.",
+   "t": 29.543,
+   "d": 4.201
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Terra di Baga e di bollicine.",
+   "t": 34.164,
+   "d": 1.743
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 36.607,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 38.409,
+   "d": 5.154
+  }
+ ],
+ "dur": 46.76,
+ "voiceEnd": 43.56
+}

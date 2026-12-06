@@ -1,0 +1,100 @@
+{
+ "id": "carignano",
+ "lang": "it",
+ "topic": "carignano",
+ "labels": {
+  "a1": "Carignano del Sulcis",
+  "a2": "il rosso che cresce sulla sabbia",
+  "where": "Sardegna sud-occidentale · anche Sant’Antioco e San Pietro",
+  "sand": "suoli sabbiosi: la fillossera non sopravvive",
+  "franco": "viti mai innestate · alcune oltre 100 anni",
+  "alberello": "alberello: viti basse, come cespugli",
+  "superiore": "Superiore: solo da viti ad alberello",
+  "grape": "Carignano almeno 85%",
+  "doc": "DOC dal 1977",
+  "end1": "Un rosso",
+  "end2": "nato sulla sabbia"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Nel sud-ovest della Sardegna c’è un rosso che cresce sulla sabbia: il Carignano del Sulcis.",
+   "t": 0.35,
+   "d": 5.152
+  },
+  {
+   "i": 1,
+   "scene": "where",
+   "text": "La zona comprende anche due isole: Sant’Antioco e San Pietro.",
+   "t": 5.922,
+   "d": 3.816
+  },
+  {
+   "i": 2,
+   "scene": "sand",
+   "text": "Molti vigneti crescono su terreni sabbiosi, dove la fillossera non riesce a sopravvivere.",
+   "t": 10.158,
+   "d": 4.836
+  },
+  {
+   "i": 3,
+   "scene": "franco",
+   "text": "Così tante viti non sono mai state innestate, e alcune hanno più di cento anni.",
+   "t": 15.413,
+   "d": 4.603
+  },
+  {
+   "i": 4,
+   "scene": "alberello",
+   "text": "Spesso sono allevate ad alberello: viti basse, come piccoli cespugli.",
+   "t": 20.436,
+   "d": 4.555
+  },
+  {
+   "i": 5,
+   "scene": "superiore",
+   "text": "Per il Superiore, l’uva deve venire proprio da viti ad alberello.",
+   "t": 25.412,
+   "d": 3.742
+  },
+  {
+   "i": 6,
+   "scene": "grape",
+   "text": "Il Carignano deve essere almeno l’85%.",
+   "t": 29.574,
+   "d": 3.171
+  },
+  {
+   "i": 7,
+   "scene": "doc",
+   "text": "È DOC dal 1977.",
+   "t": 33.165,
+   "d": 2.853
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Un rosso nato sulla sabbia.",
+   "t": 36.438,
+   "d": 1.682
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 38.82,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 40.622,
+   "d": 5.154
+  }
+ ],
+ "dur": 48.98,
+ "voiceEnd": 45.78
+}

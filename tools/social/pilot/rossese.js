@@ -61,12 +61,12 @@ function plots(x0, y0, cols, rows, sz, gp, t, t0, dt) {   // 33 small sub-zones,
     c.fillStyle = 'rgba(60,90,30,.5)'; for (let d = 0; d < 3; d++) { c.beginPath(); c.arc(-sz * .25 + d * sz * .25, sz * .1 * (d % 2 ? 1 : -1), sz * .08, 0, 7); c.fill(); } c.restore(); } }
 function popGlass(x, y, s, k, cols, t) { if (k <= 0) return; c.save(); c.translate(x, y); const z = Math.min(k, 1.05); c.scale(z, z); glass(0, 0, s, cols[0], cols[1], .5, t); c.restore(); }
 /* ---------- shots ---------- */
-function shHook(t) { valley(t, false); popGlass(820, 1520, .7, pop(t, T.pri - .3, .45), RW, t); tag('Liguria', 540, 640, pop(t, T.lig - .1, .45), true, 36); title2(TX.a1, TX.a2, 360, pop(t, .15, .5), false, 90); }
-function shWhere(t) { sea(false); if (!RS) return; const M = RS.rs, [cx, cy, s] = camEase([[0, 500, 420, .95], [T.imp - .3, 430, 450, 1.45]], t), kp = io(seg(t, T.imp - .4, T.imp + .3));
+function shHook(t) { valley(t, false); tag('Liguria', 540, 640, pop(t, T.lig - .1, .45), true, 36); title2(TX.a1, TX.a2, 360, pop(t, .15, .5), false, 90); }
+function shWhere(t) { sea(false); if (!RS) return; const M = RS.rs, [cx, cy, s] = camEase([[0, 500, 420, .95], [T.imp - .3, 470, 450, 1.35]], t), kp = io(seg(t, T.imp - .4, T.imp + .3));
   drawMap(M, s, cx, cy, [['FRA', '#ddd0b0', '#8a6a3a', 2], ['MCO', '#ddd0b0', '#8a6a3a', 1], ['ITA', K.land2, '#8a6a3a', 2], ['ITA:Piemonte', '#e6dcc2', 'rgba(138,106,58,.6)', 2], ['ITA:Liguria', K.land, '#8a6a3a', 2.5],
     ['ITA/Imperia', `rgba(184,134,43,${.08 + .3 * kp})`, `rgba(122,83,32,${.3 + .5 * kp})`, 3]]);
   let [x, y] = atMap(150, 380, s, cx, cy); tag('Francia', x, y, pop(t, S.where + .05, .45), false, 34);
-  [x, y] = mapAt(M, 'imperia', s, cx, cy); disc(x, y, 10 * Math.min(1, pop(t, T.imp - .3, .45))); tag('Imperia', x, y + 56, pop(t, T.imp - .25, .45), false, 30);
+  [x, y] = mapAt(M, 'imperia', s, cx, cy); disc(x, y, 10 * Math.min(1, pop(t, T.imp - .3, .45))); tag('Imperia', x - 20, y + 56, pop(t, T.imp - .25, .45), false, 30);
   [x, y] = mapAt(M, 'dolceacqua', s, cx, cy); pin(x, y, pop(t, T.bor - .35, .45)); tag('Dolceacqua', x, y - 100, pop(t, T.bor - .25, .45), true, 36);
   tag(TX.where, 540, 1470, pop(t, T.do2 - .2, .45), true, 28); vignette(); }
 function shDoc(t) { bgPaper(t, .12); calendarPage(320, 760, .62, pop(t, S.doc + .05, .45), '1972', ''); medal(770, 760, .95, pop(t, T.pr2 - .35, .45), '1ª'); stamp('DOC', 540, 1180, pop(t, T.lg2 - .4, .4), -.1);
