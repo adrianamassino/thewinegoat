@@ -1,5 +1,5 @@
 {
- "note": "group 42 Italian scripts",
+ "note": "group 42 listen-back fixes",
  "clips": [
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -12,8 +12,8 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Le vigne sono circa cinquemilaseicento ettari, e quasi tutto il vino, il novantotto per cento, è <sub alias=\"di o ci\">DOC</sub>.",
-   "ssml": "Le vigne sono circa cinquemilaseicento ettari, e quasi tutto il vino, il novantotto per cento, è <sub alias=\"di o ci\">DOC</sub>."
+   "text": "Le vigne sono circa cinquemilaseicento ettari, e quasi tutto il vino, il novantotto per cento, è <sub alias=\"dòc\">DOC</sub>.",
+   "ssml": "Le vigne sono circa cinquemilaseicento ettari, e quasi tutto il vino, il novantotto per cento, è <sub alias=\"dòc\">DOC</sub>."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",

@@ -1,0 +1,73 @@
+{
+ "var": "HAWKESBAYMAP",
+ "boxes": {
+  "nz": {
+   "lon": [
+    164.0,
+    180.0
+   ],
+   "lat": [
+    -48.5,
+    -33.5
+   ],
+   "w": 1000,
+   "tol": 0.006,
+   "countries": [
+    "NZL"
+   ],
+   "regions": {},
+   "provinces": {
+    "NZL": [
+     "Hawke's Bay"
+    ]
+   },
+   "rivers": [],
+   "pts": {
+    "napier": [
+     176.912,
+     -39.4928
+    ],
+    "nic": [
+     175.6,
+     -38.6
+    ]
+   }
+  },
+  "hb": {
+   "lon": [
+    175.9,
+    177.9
+   ],
+   "lat": [
+    -40.4,
+    -38.9
+   ],
+   "w": 1000,
+   "tol": 0.0008,
+   "countries": [
+    "NZL"
+   ],
+   "regions": {},
+   "provinces": {
+    "NZL": [
+     "Hawke's Bay"
+    ]
+   },
+   "rivers": [],
+   "pts": {
+    "napier": [
+     176.912,
+     -39.4928
+    ],
+    "hastings": [
+     176.8418,
+     -39.6381
+    ],
+    "coast": [
+     177.1,
+     -39.55
+    ]
+   }
+  }
+ }
+}

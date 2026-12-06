@@ -1,0 +1,90 @@
+{
+ "var": "JUMILLAMAP",
+ "boxes": {
+  "es": {
+   "lon": [
+    -9.6,
+    3.6
+   ],
+   "lat": [
+    35.8,
+    46.5
+   ],
+   "w": 1000,
+   "tol": 0.01,
+   "countries": [
+    "ESP",
+    "PRT",
+    "FRA"
+   ],
+   "regions": {},
+   "provinces": {
+    "ESP": [
+     "Murcia",
+     "Albacete"
+    ]
+   },
+   "rivers": [],
+   "pts": {
+    "jumilla": [
+     -1.3253,
+     38.4792
+    ],
+    "madrid": [
+     -3.7038,
+     40.4168
+    ],
+    "murcia": [
+     -1.1307,
+     37.9922
+    ],
+    "albacete": [
+     -1.8585,
+     38.9943
+    ]
+   }
+  },
+  "ju": {
+   "lon": [
+    -2.6,
+    -0.4
+   ],
+   "lat": [
+    37.8,
+    39.3
+   ],
+   "w": 1000,
+   "tol": 0.0008,
+   "countries": [
+    "ESP"
+   ],
+   "regions": {},
+   "provinces": {
+    "ESP": [
+     "Murcia",
+     "Albacete",
+     "Alicante"
+    ]
+   },
+   "rivers": [],
+   "pts": {
+    "jumilla": [
+     -1.3253,
+     38.4792
+    ],
+    "murcia": [
+     -1.1307,
+     37.9922
+    ],
+    "albacete": [
+     -1.8585,
+     38.9943
+    ],
+    "hellin": [
+     -1.701,
+     38.51
+    ]
+   }
+  }
+ }
+}

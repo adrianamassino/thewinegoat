@@ -1,0 +1,96 @@
+{
+ "var": "VINHEDOSMAP",
+ "boxes": {
+  "br": {
+   "lon": [
+    -82.0,
+    -28.0
+   ],
+   "lat": [
+    -56.0,
+    14.0
+   ],
+   "w": 1000,
+   "tol": 0.03,
+   "countries": [
+    "BRA",
+    "ARG",
+    "URY",
+    "PRY",
+    "BOL",
+    "PER",
+    "COL",
+    "VEN",
+    "GUY",
+    "SUR",
+    "CHL",
+    "ECU",
+    "PAN",
+    "CRI",
+    "NIC"
+   ],
+   "regions": {},
+   "provinces": {
+    "BRA": [
+     "Rio Grande do Sul"
+    ]
+   },
+   "rivers": [],
+   "pts": {
+    "vale": [
+     -51.6,
+     -29.15
+    ],
+    "brc": [
+     -52.0,
+     -11.0
+    ],
+    "italy": [
+     -36.0,
+     0.0
+    ]
+   }
+  },
+  "rs": {
+   "lon": [
+    -53.2,
+    -49.8
+   ],
+   "lat": [
+    -30.6,
+    -28.0
+   ],
+   "w": 1000,
+   "tol": 0.001,
+   "countries": [
+    "BRA"
+   ],
+   "regions": {},
+   "provinces": {
+    "BRA": [
+     "Rio Grande do Sul",
+     "Santa Catarina"
+    ]
+   },
+   "rivers": [],
+   "pts": {
+    "vale": [
+     -51.6,
+     -29.15
+    ],
+    "bento": [
+     -51.5192,
+     -29.1714
+    ],
+    "poa": [
+     -51.2177,
+     -30.0346
+    ],
+    "caxias": [
+     -51.1794,
+     -29.1678
+    ]
+   }
+  }
+ }
+}
