@@ -5,38 +5,32 @@
  "id": "chianti",
  "labels": {
   "a1": "Chianti Classico",
-  "a2": "confini fissati dal 1716",
+  "a2": "suoli, livelli e UGA",
   "end1": "Galestro, alberese",
-  "end2": "e Sangiovese"
+  "end2": "e Gran Selezione"
  },
  "lines": [
   {
    "scene": "hook",
-   "text": "Nel 1716 il granduca di Toscana, Cosimo III, con un bando fissò i confini del Chianti: una delle prime zone del vino delimitate al mondo.",
-   "say": "Nel millesettecentosedici il granduca di Toscana, Còsimo terzo, con un bando fissò i confini del Chianti: una delle prime zone del vino delimitate al mondo."
+   "text": "Il Chianti Classico ha tre livelli di qualità, e al vertice c’è la Gran Selezione."
   },
   {
-   "scene": "today",
-   "text": "Oggi quella zona è il Chianti Classico: circa 70.000 ettari tra Firenze e Siena.",
-   "say": "Oggi quella zona è il Chianti Classico: circa settantamila ettari tra Firenze e Siena."
-  },
-  {
-   "scene": "sangiovese",
-   "text": "L’uva principale è il Sangiovese: almeno l’80% del vino.",
-   "say": "L’uva principale è il Sangiovese: almeno l’ottanta per cento del vino."
+   "scene": "where",
+   "text": "La zona è tra Firenze e Siena: un territorio di circa 70.000 ettari.",
+   "say": "La zona è tra Firenze e Siena: un territorio di circa settantamila ettari."
   },
   {
    "scene": "soils",
    "text": "I suoli tipici sono due: il galestro, che si sbriciola, e l’alberese, un calcare duro."
   },
   {
-   "scene": "levels",
-   "text": "Ci sono tre livelli: Annata, Riserva e Gran Selezione."
+   "scene": "aging",
+   "text": "L’Annata invecchia almeno 12 mesi, la Riserva almeno 24, la Gran Selezione almeno 30.",
+   "say": "L’Annata invecchia almeno dodici mesi, la Riserva almeno ventiquattro, la Gran Selezione almeno trenta."
   },
   {
-   "scene": "gransel",
-   "text": "La Gran Selezione invecchia almeno 30 mesi, e si fa solo con uve della tenuta.",
-   "say": "La Gran Selezione invecchia almeno trenta mesi, e si fa solo con uve della tenuta."
+   "scene": "estate",
+   "text": "E la Gran Selezione si fa solo con uve della propria tenuta."
   },
   {
    "scene": "uga",
@@ -45,7 +39,7 @@
   },
   {
    "scene": "pay",
-   "text": "Galestro, alberese e Sangiovese: questo è il Chianti Classico."
+   "text": "Galestro, alberese e Gran Selezione: questo è il Chianti Classico."
   },
   {
    "scene": "ask",
