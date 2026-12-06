@@ -1,0 +1,116 @@
+{
+ "var": "PROVENZAMAP",
+ "boxes": {
+  "fr": {
+   "lon": [
+    -6.0,
+    11.0
+   ],
+   "lat": [
+    40.0,
+    52.5
+   ],
+   "w": 1000,
+   "tol": 0.01,
+   "countries": [
+    "FRA"
+   ],
+   "regions": {},
+   "provinces": {
+    "FRA": [
+     "Var",
+     "Bouches-du-Rhône",
+     "Vaucluse",
+     "Alpes-Maritimes",
+     "Alpes-de-Haute-Provence"
+    ]
+   },
+   "rivers": [],
+   "land": true,
+   "pts": {
+    "frc": [
+     2.4,
+     46.8
+    ],
+    "prov": [
+     6.1,
+     43.7
+    ],
+    "marseille": [
+     5.37,
+     43.3
+    ]
+   }
+  },
+  "pv": {
+   "lon": [
+    3.6,
+    8.3
+   ],
+   "lat": [
+    41.2,
+    46.0
+   ],
+   "w": 1000,
+   "tol": 0.002,
+   "countries": [
+    "FRA",
+    "ITA",
+    "MCO"
+   ],
+   "regions": {},
+   "provinces": {
+    "FRA": [
+     "Var",
+     "Bouches-du-Rhône",
+     "Vaucluse",
+     "Alpes-Maritimes",
+     "Alpes-de-Haute-Provence"
+    ]
+   },
+   "rivers": [],
+   "pts": {
+    "marseille": [
+     5.37,
+     43.3
+    ],
+    "toulon": [
+     5.93,
+     43.12
+    ],
+    "nice": [
+     7.26,
+     43.7
+    ],
+    "aix": [
+     5.45,
+     43.53
+    ],
+    "bandol": [
+     5.75,
+     43.14
+    ],
+    "cdp": [
+     6.3,
+     43.42
+    ],
+    "north": [
+     5.3,
+     45.2
+    ],
+    "nmid": [
+     5.6,
+     44.4
+    ],
+    "sea": [
+     5.8,
+     42.6
+    ],
+    "mid": [
+     5.9,
+     43.6
+    ]
+   }
+  }
+ }
+}

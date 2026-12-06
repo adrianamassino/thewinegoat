@@ -1,0 +1,79 @@
+{
+ "id": "baden",
+ "lang": "it",
+ "topic": "baden",
+ "labels": {
+  "a1": "Baden",
+  "a2": "sole, vulcani e Pinot Nero",
+  "end1": "Sole, vulcani",
+  "end2": "e Pinot Nero"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In Germania c’è una regione del vino lunga circa 400 chilometri, dalla valle del Tauber fino al Lago di Costanza: il Baden.",
+   "t": 0.35,
+   "d": 7.396
+  },
+  {
+   "i": 1,
+   "scene": "zoneb",
+   "text": "È l’unica regione tedesca nella zona B del vino europeo: qui le uve devono arrivare più mature che nel resto della Germania.",
+   "t": 8.166,
+   "d": 6.886
+  },
+  {
+   "i": 2,
+   "scene": "size",
+   "text": "Con circa 15.000 ettari, è la terza regione del vino della Germania.",
+   "t": 15.472,
+   "d": 4.201
+  },
+  {
+   "i": 3,
+   "scene": "kaiserstuhl",
+   "text": "Il Kaiserstuhl, un vulcano spento, è la zona più calda della Germania.",
+   "t": 20.093,
+   "d": 4.319
+  },
+  {
+   "i": 4,
+   "scene": "pinot",
+   "text": "Qui c’è più Pinot Nero che in qualsiasi altra regione tedesca: quasi 4.800 ettari.",
+   "t": 24.832,
+   "d": 5.499
+  },
+  {
+   "i": 5,
+   "scene": "coops",
+   "text": "E circa l’85% del vino lo fanno un centinaio di cooperative.",
+   "t": 30.751,
+   "d": 4.072
+  },
+  {
+   "i": 6,
+   "scene": "pay",
+   "text": "Sole, vulcani e Pinot Nero: questo è il Baden.",
+   "t": 35.243,
+   "d": 3.595
+  },
+  {
+   "i": 7,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 39.538,
+   "d": 0.902
+  },
+  {
+   "i": 8,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 41.34,
+   "d": 5.154
+  }
+ ],
+ "dur": 49.69,
+ "voiceEnd": 46.49
+}

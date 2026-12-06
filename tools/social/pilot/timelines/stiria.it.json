@@ -1,0 +1,86 @@
+{
+ "id": "stiria",
+ "lang": "it",
+ "topic": "stiria",
+ "labels": {
+  "a1": "Stiria",
+  "a2": "il Sauvignon delle colline ripide",
+  "end1": "Colline ripide",
+  "end2": "e Sauvignon"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Nel sud dell’Austria, al confine con la Slovenia, c’è una zona del vino di colline ripidissime: la Stiria.",
+   "t": 0.35,
+   "d": 6.333
+  },
+  {
+   "i": 1,
+   "scene": "slopes",
+   "text": "Più del 70% delle vigne è su versanti con oltre il 26% di pendenza.",
+   "t": 7.103,
+   "d": 4.733
+  },
+  {
+   "i": 2,
+   "scene": "size",
+   "text": "In tutto sono circa 5.100 ettari, divisi in tre zone.",
+   "t": 12.256,
+   "d": 3.942
+  },
+  {
+   "i": 3,
+   "scene": "climate",
+   "text": "Qui arrivano sia l’influsso del Mediterraneo sia l’aria fresca delle Alpi.",
+   "t": 16.617,
+   "d": 3.89
+  },
+  {
+   "i": 4,
+   "scene": "sauvignon",
+   "text": "L’uva simbolo è il Sauvignon Blanc: nella Stiria del Sud è la più coltivata.",
+   "t": 20.928,
+   "d": 4.465
+  },
+  {
+   "i": 5,
+   "scene": "morillon",
+   "text": "Lo Chardonnay, qui, ha un altro nome: Morillon.",
+   "t": 25.812,
+   "d": 3.586
+  },
+  {
+   "i": 6,
+   "scene": "klapotetz",
+   "text": "Tra le vigne gira il Klapotetz: un mulinello a vento che fa rumore e spaventa gli uccelli.",
+   "t": 29.818,
+   "d": 5.2
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Colline ripide e Sauvignon: questa è la Stiria.",
+   "t": 35.439,
+   "d": 3.195
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 39.333,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 41.135,
+   "d": 5.154
+  }
+ ],
+ "dur": 49.49,
+ "voiceEnd": 46.29
+}

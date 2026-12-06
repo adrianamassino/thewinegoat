@@ -1,0 +1,106 @@
+{
+ "var": "BORGOGNAMAP",
+ "boxes": {
+  "fr": {
+   "lon": [
+    -6.0,
+    11.0
+   ],
+   "lat": [
+    40.0,
+    52.5
+   ],
+   "w": 1000,
+   "tol": 0.01,
+   "countries": [
+    "FRA"
+   ],
+   "regions": {},
+   "provinces": {
+    "FRA": [
+     "Côte-d'Or",
+     "Saône-et-Loire",
+     "Yonne"
+    ]
+   },
+   "rivers": [],
+   "land": true,
+   "pts": {
+    "frc": [
+     2.4,
+     46.8
+    ],
+    "dijon": [
+     5.041,
+     47.322
+    ],
+    "bourg": [
+     4.6,
+     47.2
+    ]
+   }
+  },
+  "bg": {
+   "lon": [
+    3.3,
+    6.3
+   ],
+   "lat": [
+    45.6,
+    48.6
+   ],
+   "w": 1000,
+   "tol": 0.002,
+   "countries": [
+    "FRA"
+   ],
+   "regions": {},
+   "provinces": {
+    "FRA": [
+     "Côte-d'Or",
+     "Saône-et-Loire",
+     "Yonne"
+    ]
+   },
+   "rivers": [],
+   "pts": {
+    "dijon": [
+     5.041,
+     47.322
+    ],
+    "gevrey": [
+     4.968,
+     47.226
+    ],
+    "nuits": [
+     4.95,
+     47.137
+    ],
+    "beaune": [
+     4.84,
+     47.025
+    ],
+    "meursault": [
+     4.77,
+     46.977
+    ],
+    "santenay": [
+     4.693,
+     46.91
+    ],
+    "cdn": [
+     4.95,
+     47.18
+    ],
+    "cdb": [
+     4.8,
+     46.98
+    ],
+    "mid": [
+     4.88,
+     47.11
+    ]
+   }
+  }
+ }
+}

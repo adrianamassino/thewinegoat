@@ -1,0 +1,86 @@
+{
+ "id": "corsica",
+ "lang": "it",
+ "topic": "corsica",
+ "labels": {
+  "a1": "Corsica",
+  "a2": "il vino dell’isola",
+  "end1": "Granito, sole",
+  "end2": "e rosato"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In Corsica le prime viti arrivarono già nel sesto secolo avanti Cristo.",
+   "t": 0.35,
+   "d": 3.815
+  },
+  {
+   "i": 1,
+   "scene": "size",
+   "text": "Oggi le vigne sono circa 6.000 ettari, con nove denominazioni.",
+   "t": 4.585,
+   "d": 3.986
+  },
+  {
+   "i": 2,
+   "scene": "patrimonio",
+   "text": "La prima, nel 1968, fu Patrimonio, sulla costa nord dell’isola.",
+   "t": 8.991,
+   "d": 5.505
+  },
+  {
+   "i": 3,
+   "scene": "rose",
+   "text": "Oggi il vino più prodotto è il rosato: circa il 70%.",
+   "t": 14.916,
+   "d": 4.155
+  },
+  {
+   "i": 4,
+   "scene": "grapes",
+   "text": "Le uve tipiche sono Niellucciu e Sciaccarellu per i rossi, Vermentinu per i bianchi.",
+   "t": 19.491,
+   "d": 4.66
+  },
+  {
+   "i": 5,
+   "scene": "soils",
+   "text": "A ovest domina il granito, a est lo scisto.",
+   "t": 24.571,
+   "d": 3.058
+  },
+  {
+   "i": 6,
+   "scene": "sun",
+   "text": "E ogni anno ci sono tra 2.500 e 2.900 ore di sole.",
+   "t": 28.049,
+   "d": 4.047
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Granito, sole e rosato: questa è la Corsica.",
+   "t": 32.516,
+   "d": 3.636
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 36.852,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 38.654,
+   "d": 5.154
+  }
+ ],
+ "dur": 47.01,
+ "voiceEnd": 43.81
+}

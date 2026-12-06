@@ -1,0 +1,86 @@
+{
+ "id": "constantia",
+ "lang": "it",
+ "topic": "constantia",
+ "labels": {
+  "a1": "Constantia",
+  "a2": "il vino di Napoleone",
+  "end1": "Un vino dolce",
+  "end2": "da imperatori"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Il vino che Napoleone si faceva spedire in esilio, a Sant’Elena? Veniva dal Sudafrica: era il Constantia.",
+   "t": 0.35,
+   "d": 7.139
+  },
+  {
+   "i": 1,
+   "scene": "y1685",
+   "text": "La tenuta nacque nel 1685 vicino a Città del Capo, voluta dal governatore della colonia.",
+   "t": 7.909,
+   "d": 5.986
+  },
+  {
+   "i": 2,
+   "scene": "sweet",
+   "text": "Era un vino dolce, non fortificato, fatto soprattutto con il Moscato.",
+   "t": 14.315,
+   "d": 4.493
+  },
+  {
+   "i": 3,
+   "scene": "kings",
+   "text": "Lo amavano re, regine e imperatori: Federico il Grande, la regina Vittoria, Napoleone.",
+   "t": 19.228,
+   "d": 6.208
+  },
+  {
+   "i": 4,
+   "scene": "austen",
+   "text": "E Jane Austen lo cita in «Ragione e sentimento», del 1811.",
+   "t": 25.856,
+   "d": 4.57
+  },
+  {
+   "i": 5,
+   "scene": "decline",
+   "text": "Alla fine dell’Ottocento, fillossera e oidio devastarono le vigne, e la produzione si fermò.",
+   "t": 30.846,
+   "d": 5.414
+  },
+  {
+   "i": 6,
+   "scene": "revival",
+   "text": "Il vino dolce di Constantia è tornato solo nel 1986.",
+   "t": 36.68,
+   "d": 3.946
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Un vino dolce da imperatori.",
+   "t": 41.046,
+   "d": 1.774
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 43.521,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 45.322,
+   "d": 5.154
+  }
+ ],
+ "dur": 53.68,
+ "voiceEnd": 50.48
+}

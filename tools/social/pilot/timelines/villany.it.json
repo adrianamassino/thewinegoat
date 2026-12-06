@@ -1,0 +1,86 @@
+{
+ "id": "villany",
+ "lang": "it",
+ "topic": "villany",
+ "labels": {
+  "a1": "Villány",
+  "a2": "il Cabernet Franc d’Ungheria",
+  "end1": "Colline calde",
+  "end2": "e Cabernet Franc"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Nel sud dell’Ungheria, vicino alla Croazia, c’è una zona famosa per il vino rosso: Villány.",
+   "t": 0.35,
+   "d": 5.924
+  },
+  {
+   "i": 1,
+   "scene": "hills",
+   "text": "Le vigne guardano a sud, sulle colline di Villány, lunghe circa 25 chilometri.",
+   "t": 6.694,
+   "d": 5.342
+  },
+  {
+   "i": 2,
+   "scene": "climate",
+   "text": "Il clima è continentale, ma qui si sente il Mediterraneo: è una delle zone più calde dell’Ungheria.",
+   "t": 12.457,
+   "d": 5.794
+  },
+  {
+   "i": 3,
+   "scene": "size",
+   "text": "Le vigne sono circa 2.400 ettari.",
+   "t": 18.67,
+   "d": 2.832
+  },
+  {
+   "i": 4,
+   "scene": "franc",
+   "text": "L’uva di punta è il Cabernet Franc: qui ha una denominazione tutta sua, il Villányi Franc.",
+   "t": 21.922,
+   "d": 5.503
+  },
+  {
+   "i": 5,
+   "scene": "rules",
+   "text": "Si fa solo con Cabernet Franc, e invecchia almeno un anno in legno.",
+   "t": 27.845,
+   "d": 3.849
+  },
+  {
+   "i": 6,
+   "scene": "super",
+   "text": "La versione Super Premium riposa un altro anno in bottiglia.",
+   "t": 32.114,
+   "d": 3.254
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Colline calde e Cabernet Franc: questa è Villány.",
+   "t": 35.788,
+   "d": 3.327
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 39.815,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 41.617,
+   "d": 5.154
+  }
+ ],
+ "dur": 49.97,
+ "voiceEnd": 46.77
+}
