@@ -1,0 +1,63 @@
+{
+ "topic": "rueda",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "rueda",
+ "labels": {
+  "a1": "Rueda",
+  "a2": "la terra del Verdejo",
+  "fair": "Quattrocento: la fiera di Medina del Campo",
+  "saved": "dopo la fillossera: il Verdejo salvato",
+  "do": "dal 1980 · Verdejo: oltre l’85% delle vigne",
+  "soils": "600-800 m · ciottoli del fiume",
+  "climate": "continentale · circa 2.600 ore di sole",
+  "end1": "Verdejo,",
+  "end2": "ciottoli e sole"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In Spagna, nella valle del Duero, c’è la casa di un’uva bianca famosa: il Verdejo. Siamo a Rueda.",
+   "say": "In Spagna, nella valle del <lang xml:lang=\"es-ES\">Duero</lang>, c’è la casa di un’uva bianca famosa: il <lang xml:lang=\"es-ES\">Verdejo</lang>. Siamo a <lang xml:lang=\"es-ES\">Rueda</lang>."
+  },
+  {
+   "scene": "fair",
+   "text": "Già nel Quattrocento i suoi vini si vendevano alla grande fiera di Medina del Campo.",
+   "say": "Già nel Quattrocento i suoi vini si vendevano alla grande fiera di <lang xml:lang=\"es-ES\">Medina del Campo</lang>."
+  },
+  {
+   "scene": "saved",
+   "text": "Dopo la fillossera, il Verdejo rischiò di sparire; poi è stato salvato e ripiantato.",
+   "say": "Dopo la fillossera, il <lang xml:lang=\"es-ES\">Verdejo</lang> rischiò di sparire; poi è stato salvato e ripiantato."
+  },
+  {
+   "scene": "do",
+   "text": "Dal 1980 Rueda è una denominazione d’origine, e oggi il Verdejo copre più dell’85% delle vigne.",
+   "say": "Dal millenovecentottanta <lang xml:lang=\"es-ES\">Rueda</lang> è una denominazione d’origine, e oggi il <lang xml:lang=\"es-ES\">Verdejo</lang> copre più dell’ottantacinque per cento delle vigne."
+  },
+  {
+   "scene": "soils",
+   "text": "Le vigne stanno tra 600 e 800 metri, su terreni pieni di ciottoli lasciati dal fiume.",
+   "say": "Le vigne stanno tra seicento e ottocento metri, su terreni pieni di ciottoli lasciati dal fiume."
+  },
+  {
+   "scene": "climate",
+   "text": "Il clima è continentale: estati calde e secche, inverni freddi, e circa 2.600 ore di sole l’anno.",
+   "say": "Il clima è continentale: estati calde e secche, inverni freddi, e circa duemilaseicento ore di sole l’anno."
+  },
+  {
+   "scene": "pay",
+   "text": "Verdejo, ciottoli e sole.",
+   "say": "<lang xml:lang=\"es-ES\">Verdejo</lang>, ciottoli e sole."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

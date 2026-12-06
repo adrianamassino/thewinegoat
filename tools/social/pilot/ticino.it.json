@@ -1,0 +1,69 @@
+{
+ "topic": "ticino",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "ticino",
+ "labels": {
+  "a1": "Ticino",
+  "a2": "il Merlot che parla italiano",
+  "y1906": "1906: il Merlot uva principale",
+  "share": "Merlot: circa il 70% delle vigne",
+  "area": "circa 1.200 ettari",
+  "rain": "1.500-2.200 mm l’anno · pochi giorni di pioggia",
+  "bianco": "Merlot bianco: uva rossa, senza bucce",
+  "bondola": "Bondola",
+  "end1": "Il Merlot",
+  "end2": "che parla italiano"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Nella Svizzera italiana, tra il Lago Maggiore e il Lago di Lugano, c’è una terra di Merlot: il Ticino.",
+   "say": "Nella Svizzera italiana, tra il Lago Maggiore e il Lago di Lugano, c’è una terra di <lang xml:lang=\"fr-FR\">Merlot</lang>: il Ticino."
+  },
+  {
+   "scene": "y1906",
+   "text": "Nel 1906, dopo la fillossera, il cantone scelse il Merlot come uva principale.",
+   "say": "Nel millenovecentosei, dopo la fillossera, il cantone scelse il <lang xml:lang=\"fr-FR\">Merlot</lang> come uva principale."
+  },
+  {
+   "scene": "share",
+   "text": "Oggi il Merlot copre circa il 70% delle vigne.",
+   "say": "Oggi il <lang xml:lang=\"fr-FR\">Merlot</lang> copre circa il settanta per cento delle vigne."
+  },
+  {
+   "scene": "area",
+   "text": "In tutto, le vigne sono circa 1.200 ettari.",
+   "say": "In tutto, le vigne sono circa milleduecento ettari."
+  },
+  {
+   "scene": "rain",
+   "text": "Piove molto, tra 1.500 e 2.200 millimetri l’anno, ma in pochi giorni: per il resto c’è tanto sole.",
+   "say": "Piove molto, tra millecinquecento e duemiladuecento millimetri l’anno, ma in pochi giorni: per il resto c’è tanto sole."
+  },
+  {
+   "scene": "bianco",
+   "text": "E c’è perfino il Merlot bianco: si fa con uva rossa, separando subito il succo dalle bucce.",
+   "say": "E c’è perfino il <lang xml:lang=\"fr-FR\">Merlot</lang> bianco: si fa con uva rossa, separando subito il succo dalle bucce."
+  },
+  {
+   "scene": "bondola",
+   "text": "Ma resiste anche un’uva antica del posto: la Bondola.",
+   "say": "Ma resiste anche un’uva antica del posto: la Bòndola."
+  },
+  {
+   "scene": "pay",
+   "text": "Il Merlot che parla italiano.",
+   "say": "Il <lang xml:lang=\"fr-FR\">Merlot</lang> che parla italiano."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

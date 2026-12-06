@@ -1,0 +1,66 @@
+{
+ "topic": "pico",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "pico",
+ "labels": {
+  "a1": "Pico",
+  "a2": "vigne tra muri di lava",
+  "unesco": "patrimonio dell’UNESCO dal 2004",
+  "currais": "currais: recinti contro vento e mare",
+  "basalt": "basalto: la pietra della lava",
+  "history": "fine del Quattrocento: i primi coloni",
+  "verdelho": "Verdelho",
+  "mountain": "il Pico: la montagna più alta del Portogallo",
+  "end1": "Vigne di lava,",
+  "end2": "in mezzo all’oceano"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In mezzo all’Atlantico, sull’isola di Pico, nelle Azzorre, le vigne crescono tra muri di pietra nera.",
+   "say": "In mezzo all’Atlantico, sull’isola di Pìco, nelle Azzorre, le vigne crescono tra muri di pietra nera."
+  },
+  {
+   "scene": "unesco",
+   "text": "Dal 2004 questo paesaggio è patrimonio dell’UNESCO.",
+   "say": "Dal duemilaquattro questo paesaggio è patrimonio dell’Unesco."
+  },
+  {
+   "scene": "currais",
+   "text": "Migliaia di piccoli recinti, i currais, proteggono le viti dal vento e dagli spruzzi del mare.",
+   "say": "Migliaia di piccoli recinti, i <lang xml:lang=\"pt-PT\">currais</lang>, proteggono le viti dal vento e dagli spruzzi del mare."
+  },
+  {
+   "scene": "basalt",
+   "text": "I muri sono fatti di basalto: la pietra nera della lava."
+  },
+  {
+   "scene": "history",
+   "text": "La vite arrivò qui alla fine del Quattrocento, con i primi coloni portoghesi."
+  },
+  {
+   "scene": "verdelho",
+   "text": "E nell’Ottocento il Verdelho di Pico era famoso anche fuori dall’isola.",
+   "say": "E nell’Ottocento il <lang xml:lang=\"pt-PT\">Verdelho</lang> di Pìco era famoso anche fuori dall’isola."
+  },
+  {
+   "scene": "mountain",
+   "text": "Sopra le vigne si alza il vulcano Pico: la montagna più alta del Portogallo.",
+   "say": "Sopra le vigne si alza il vulcano Pìco: la montagna più alta del Portogallo."
+  },
+  {
+   "scene": "pay",
+   "text": "Vigne di lava, in mezzo all’oceano."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

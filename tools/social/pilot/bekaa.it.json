@@ -1,0 +1,66 @@
+{
+ "topic": "bekaa",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "bekaa",
+ "labels": {
+  "a1": "Valle della Bekaa",
+  "a2": "il vino del Libano",
+  "size": "circa 120 km · in media 1.000 m",
+  "climate": "estate senza pioggia · sole quasi tutto l’anno",
+  "phoen": "i Fenici e il vino",
+  "bacchus": "Baalbek: il tempio detto di Bacco",
+  "jesuits": "1857: il Cinsault",
+  "grapes": "Cinsault · Cabernet Sauvignon · Obeidi · Merwah",
+  "end1": "Vino antico,",
+  "end2": "tra due montagne"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In Libano, tra due catene di montagne, c’è la valle dove nasce gran parte del vino del Paese: la Bekaa.",
+   "say": "In Libano, tra due catene di montagne, c’è la valle dove nasce gran parte del vino del Paese: la Bekàa."
+  },
+  {
+   "scene": "size",
+   "text": "È lunga circa 120 chilometri, e sta in media a 1.000 metri d’altezza.",
+   "say": "È lunga circa centoventi chilometri, e sta in media a mille metri d’altezza."
+  },
+  {
+   "scene": "climate",
+   "text": "D’estate non piove quasi mai, e c’è sole quasi tutto l’anno."
+  },
+  {
+   "scene": "phoen",
+   "text": "Già i Fenici portavano il vino in tutto il Mediterraneo."
+  },
+  {
+   "scene": "bacchus",
+   "text": "E a Baalbek, nella valle, c’è un grande tempio romano detto di Bacco, con viti scolpite nella pietra.",
+   "say": "E a Baalbèk, nella valle, c’è un grande tempio romano detto di Bacco, con viti scolpite nella pietra."
+  },
+  {
+   "scene": "jesuits",
+   "text": "Nel 1857 i gesuiti vi piantarono il Cinsault.",
+   "say": "Nel milleottocentocinquantasette i gesuiti vi piantarono il <lang xml:lang=\"fr-FR\">Cinsault</lang>."
+  },
+  {
+   "scene": "grapes",
+   "text": "Oggi accanto al Cinsault ci sono il Cabernet Sauvignon e uve bianche del posto, come l’Obeidi e il Merwah.",
+   "say": "Oggi accanto al <lang xml:lang=\"fr-FR\">Cinsault</lang> ci sono il <lang xml:lang=\"fr-FR\">Cabernet Sauvignon</lang> e uve bianche del posto, come l’Obèidi e il Mèrwah."
+  },
+  {
+   "scene": "pay",
+   "text": "Vino antico, tra due montagne."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
