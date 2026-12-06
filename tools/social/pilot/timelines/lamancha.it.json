@@ -1,0 +1,86 @@
+{
+ "id": "lamancha",
+ "lang": "it",
+ "topic": "lamancha",
+ "labels": {
+  "a1": "La Mancha",
+  "a2": "la zona del vino più grande del mondo",
+  "end1": "Mulini a vento",
+  "end2": "e mari di vigne"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "La zona del vino più grande del mondo è in Spagna, nella terra di Don Chisciotte: La Mancha.",
+   "t": 0.35,
+   "d": 5.217
+  },
+  {
+   "i": 1,
+   "scene": "size",
+   "text": "Solo la denominazione La Mancha supera i 150.000 ettari di vigne.",
+   "t": 5.987,
+   "d": 4.086
+  },
+  {
+   "i": 2,
+   "scene": "plateau",
+   "text": "Le vigne crescono su un altopiano, a circa 700 metri.",
+   "t": 10.492,
+   "d": 3.864
+  },
+  {
+   "i": 3,
+   "scene": "climate",
+   "text": "Il clima è estremo: d’estate si può arrivare a 45 gradi, d’inverno a −15.",
+   "t": 14.777,
+   "d": 5.829
+  },
+  {
+   "i": 4,
+   "scene": "dry",
+   "text": "Piove poco, da 300 a 400 millimetri l’anno, e il sole splende per circa 3.000 ore.",
+   "t": 21.026,
+   "d": 5.883
+  },
+  {
+   "i": 5,
+   "scene": "airen",
+   "text": "L’uva più diffusa è l’Airén, bianca e resistente alla siccità: un tempo era la più coltivata al mondo.",
+   "t": 27.329,
+   "d": 6.234
+  },
+  {
+   "i": 6,
+   "scene": "cencibel",
+   "text": "Tra i rossi c’è il Tempranillo, che qui chiamano Cencibel.",
+   "t": 33.983,
+   "d": 3.506
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Mulini a vento e mari di vigne: questa è La Mancha.",
+   "t": 37.91,
+   "d": 3.328
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 41.938,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 43.739,
+   "d": 5.154
+  }
+ ],
+ "dur": 52.09,
+ "voiceEnd": 48.89
+}

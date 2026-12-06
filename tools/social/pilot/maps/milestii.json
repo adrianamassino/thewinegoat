@@ -1,0 +1,67 @@
+{
+ "var": "MILESTIIMAP",
+ "boxes": {
+  "eu": {
+   "lon": [
+    -12,
+    42
+   ],
+   "lat": [
+    34,
+    62
+   ],
+   "w": 1000,
+   "tol": 0.05,
+   "land": true,
+   "countries": [
+    "MDA"
+   ],
+   "regions": {},
+   "provinces": {},
+   "rivers": [],
+   "pts": {
+    "mda": [
+     28.5,
+     47.2
+    ]
+   }
+  },
+  "md": {
+   "lon": [
+    26.0,
+    30.9
+   ],
+   "lat": [
+    45.0,
+    48.8
+   ],
+   "w": 1000,
+   "tol": 0.003,
+   "countries": [
+    "MDA",
+    "ROU",
+    "UKR"
+   ],
+   "regions": {},
+   "provinces": {},
+   "rivers": [
+    "Dniester",
+    "Prut"
+   ],
+   "pts": {
+    "chisinau": [
+     28.86,
+     47.01
+    ],
+    "milestii": [
+     28.82,
+     46.9
+    ],
+    "mdc": [
+     28.4,
+     47.6
+    ]
+   }
+  }
+ }
+}

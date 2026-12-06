@@ -1,0 +1,86 @@
+{
+ "id": "ahr",
+ "lang": "it",
+ "topic": "ahr",
+ "labels": {
+  "a1": "Ahr",
+  "a2": "il vino rosso del nord",
+  "end1": "Piccola, ripida",
+  "end2": "e rossa"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Una delle zone del vino più a nord della Germania è famosa per il vino rosso: è l’Ahr.",
+   "t": 0.35,
+   "d": 5.095
+  },
+  {
+   "i": 1,
+   "scene": "size",
+   "text": "È piccola: circa 535 ettari, lungo 24 chilometri del fiume Ahr, che scorre verso il Reno.",
+   "t": 5.865,
+   "d": 7.333
+  },
+  {
+   "i": 2,
+   "scene": "red",
+   "text": "Quasi quattro vigne su cinque sono a bacca rossa, e due terzi sono Pinot Nero.",
+   "t": 13.617,
+   "d": 4.63
+  },
+  {
+   "i": 3,
+   "scene": "slopes",
+   "text": "Le vigne salgono su versanti ripidissimi, con terrazze di ardesia.",
+   "t": 18.667,
+   "d": 4.196
+  },
+  {
+   "i": 4,
+   "scene": "greenhouse",
+   "text": "Nei punti più ripidi il clima è mite, quasi come in una serra.",
+   "t": 23.283,
+   "d": 3.714
+  },
+  {
+   "i": 5,
+   "scene": "flood",
+   "text": "Nell’estate del 2021 un’alluvione devastò la valle e molte cantine.",
+   "t": 27.417,
+   "d": 4.134
+  },
+  {
+   "i": 6,
+   "scene": "flutwein",
+   "text": "I vignaioli vendettero le bottiglie salvate dal fango, ancora sporche: raccolsero milioni per ricostruire.",
+   "t": 31.971,
+   "d": 6.306
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Piccola, ripida e rossa: questa è l’Ahr.",
+   "t": 38.697,
+   "d": 3.312
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 42.709,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 44.511,
+   "d": 5.154
+  }
+ ],
+ "dur": 52.87,
+ "voiceEnd": 49.67
+}

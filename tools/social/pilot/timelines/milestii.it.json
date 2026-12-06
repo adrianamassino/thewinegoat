@@ -1,0 +1,86 @@
+{
+ "id": "milestii",
+ "lang": "it",
+ "topic": "milestii",
+ "labels": {
+  "a1": "Mileștii Mici",
+  "a2": "il record sottoterra",
+  "end1": "Un milione e mezzo di bottiglie,",
+  "end2": "sottoterra"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "La più grande collezione di vino del mondo è sottoterra, in Moldavia.",
+   "t": 0.35,
+   "d": 4.086
+  },
+  {
+   "i": 1,
+   "scene": "name",
+   "text": "Si trova a Mileștii Mici, vicino alla capitale, Chișinău.",
+   "t": 4.856,
+   "d": 3.975
+  },
+  {
+   "i": 2,
+   "scene": "record",
+   "text": "Nel 2005 entrò nel Guinness dei primati: più di un milione e mezzo di bottiglie.",
+   "t": 9.252,
+   "d": 4.914
+  },
+  {
+   "i": 3,
+   "scene": "mine",
+   "text": "Le gallerie erano una vecchia cava di calcare.",
+   "t": 14.586,
+   "d": 2.588
+  },
+  {
+   "i": 4,
+   "scene": "tunnels",
+   "text": "In tutto sono circa 200 chilometri, e 55 sono usati per il vino.",
+   "t": 17.593,
+   "d": 4.75
+  },
+  {
+   "i": 5,
+   "scene": "cars",
+   "text": "Sono così lunghe che le visite si fanno in auto.",
+   "t": 22.763,
+   "d": 2.59
+  },
+  {
+   "i": 6,
+   "scene": "climate",
+   "text": "Lì sotto ci sono sempre 12-14 gradi e molta umidità: l’ideale per conservare il vino.",
+   "t": 25.774,
+   "d": 6.065
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Un milione e mezzo di bottiglie, sottoterra.",
+   "t": 32.259,
+   "d": 2.744
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 35.703,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 37.505,
+   "d": 5.154
+  }
+ ],
+ "dur": 45.86,
+ "voiceEnd": 42.66
+}

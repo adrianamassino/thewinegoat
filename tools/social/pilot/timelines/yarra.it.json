@@ -1,0 +1,86 @@
+{
+ "id": "yarra",
+ "lang": "it",
+ "topic": "yarra",
+ "labels": {
+  "a1": "Yarra Valley",
+  "a2": "il vino fresco di Victoria",
+  "end1": "Fresca, antica",
+  "end2": "e rinata"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Vicino a Melbourne, in Australia, c’è la zona del vino più antica dello stato di Victoria: la Yarra Valley.",
+   "t": 0.35,
+   "d": 6.338
+  },
+  {
+   "i": 1,
+   "scene": "y1838",
+   "text": "Le prime viti furono piantate nel 1838.",
+   "t": 7.108,
+   "d": 3.308
+  },
+  {
+   "i": 2,
+   "scene": "stop",
+   "text": "Ma all’inizio del Novecento la viticoltura si fermò del tutto.",
+   "t": 10.836,
+   "d": 3.342
+  },
+  {
+   "i": 3,
+   "scene": "revival",
+   "text": "Le vigne tornarono solo negli anni Sessanta.",
+   "t": 14.597,
+   "d": 2.65
+  },
+  {
+   "i": 4,
+   "scene": "climate",
+   "text": "Oggi è una delle zone del vino più fresche dell’Australia.",
+   "t": 17.668,
+   "d": 3.13
+  },
+  {
+   "i": 5,
+   "scene": "grapes",
+   "text": "Le uve principali sono il Pinot Nero e lo Chardonnay: insieme, più di due terzi delle vigne.",
+   "t": 21.218,
+   "d": 5.504
+  },
+  {
+   "i": 6,
+   "scene": "size",
+   "text": "Le vigne sono circa 2.800 ettari.",
+   "t": 27.142,
+   "d": 2.701
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Fresca, antica e rinata: questa è la Yarra Valley.",
+   "t": 30.263,
+   "d": 3.571
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 34.533,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 36.335,
+   "d": 5.154
+  }
+ ],
+ "dur": 44.69,
+ "voiceEnd": 41.49
+}

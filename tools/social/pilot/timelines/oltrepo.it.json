@@ -1,0 +1,79 @@
+{
+ "id": "oltrepo",
+ "lang": "it",
+ "topic": "oltrepo",
+ "labels": {
+  "a1": "Oltrepò Pavese",
+  "a2": "oltre il Po, il Pinot Nero",
+  "end1": "Oltre il Po,",
+  "end2": "un mare di Pinot Nero"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Il nome dice dove si trova: oltre il Po. È l’Oltrepò Pavese, in Lombardia.",
+   "t": 0.35,
+   "d": 5.517
+  },
+  {
+   "i": 1,
+   "scene": "hills",
+   "text": "Le vigne coprono le colline dell’Appennino, in provincia di Pavia: circa 11.500 ettari.",
+   "t": 6.287,
+   "d": 6.23
+  },
+  {
+   "i": 2,
+   "scene": "pinot",
+   "text": "Oggi l’uva più coltivata è il Pinot Nero: circa 2.900 ettari, quasi un quarto delle vigne.",
+   "t": 12.937,
+   "d": 6.196
+  },
+  {
+   "i": 3,
+   "scene": "croatina",
+   "text": "Ha appena superato la Croatina, l’uva della Bonarda.",
+   "t": 19.553,
+   "d": 3.075
+  },
+  {
+   "i": 4,
+   "scene": "barbera",
+   "text": "Al terzo posto c’è la Barbera.",
+   "t": 23.048,
+   "d": 1.845
+  },
+  {
+   "i": 5,
+   "scene": "classese",
+   "text": "Con il Pinot Nero si fanno spumanti metodo classico: dal 1984 hanno un nome, Classese, da «classico» e «pavese».",
+   "t": 25.313,
+   "d": 7.653
+  },
+  {
+   "i": 6,
+   "scene": "pay",
+   "text": "Oltre il Po, un mare di Pinot Nero.",
+   "t": 33.386,
+   "d": 2.536
+  },
+  {
+   "i": 7,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 36.621,
+   "d": 0.902
+  },
+  {
+   "i": 8,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 38.423,
+   "d": 5.154
+  }
+ ],
+ "dur": 46.78,
+ "voiceEnd": 43.58
+}
