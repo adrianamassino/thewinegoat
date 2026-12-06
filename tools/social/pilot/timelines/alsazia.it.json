@@ -1,0 +1,92 @@
+{
+ "id": "alsazia",
+ "lang": "it",
+ "topic": "alsazia",
+ "labels": {
+  "a1": "Alsazia",
+  "a2": "i bianchi tra i Vosgi e il Reno",
+  "vosges": "i Vosgi la riparano dalla pioggia",
+  "varietal": "nome dell’uva in etichetta = solo quell’uva",
+  "noble": "Riesling · Pinot Gris · Muscat · Gewurztraminer",
+  "grandcru": "51 Grand Cru",
+  "sweet": "Vendanges Tardives · Sélection de Grains Nobles",
+  "flute": "per legge: la flûte",
+  "end1": "I bianchi tra",
+  "end2": "i Vosgi e il Reno"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Tra i Vosgi e il Reno, al confine con la Germania, c’è una regione famosa per i suoi bianchi: l’Alsazia.",
+   "t": 0.35,
+   "d": 6.243
+  },
+  {
+   "i": 1,
+   "scene": "vosges",
+   "text": "Le vigne salgono sulle colline dei Vosgi, che le riparano dalla pioggia.",
+   "t": 7.013,
+   "d": 4.0
+  },
+  {
+   "i": 2,
+   "scene": "varietal",
+   "text": "Spesso in etichetta c’è il nome dell’uva: allora il vino è fatto solo con quell’uva.",
+   "t": 11.432,
+   "d": 4.696
+  },
+  {
+   "i": 3,
+   "scene": "noble",
+   "text": "Quattro uve sono considerate le più nobili: Riesling, Pinot Gris, Muscat e Gewurztraminer.",
+   "t": 16.548,
+   "d": 5.814
+  },
+  {
+   "i": 4,
+   "scene": "grandcru",
+   "text": "I vigneti migliori sono classificati Grand Cru: sono 51.",
+   "t": 22.783,
+   "d": 3.921
+  },
+  {
+   "i": 5,
+   "scene": "sweet",
+   "text": "Nelle annate giuste nascono vini da vendemmia tardiva, o da acini colpiti dalla muffa nobile.",
+   "t": 27.123,
+   "d": 5.245
+  },
+  {
+   "i": 6,
+   "scene": "flute",
+   "text": "E per i vini fermi la legge vuole una bottiglia alta e slanciata: la flûte.",
+   "t": 32.788,
+   "d": 4.403
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "I bianchi dell’Alsazia, tra i Vosgi e il Reno.",
+   "t": 37.611,
+   "d": 2.942
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 41.254,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 43.056,
+   "d": 5.154
+  }
+ ],
+ "dur": 51.41,
+ "voiceEnd": 48.21
+}

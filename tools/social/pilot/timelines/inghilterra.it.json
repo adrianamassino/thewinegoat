@@ -1,0 +1,92 @@
+{
+ "id": "inghilterra",
+ "lang": "it",
+ "topic": "inghilterra",
+ "labels": {
+  "a1": "Inghilterra",
+  "a2": "le bollicine del sud",
+  "chalk": "lo stesso gesso di Dover e della Champagne",
+  "climate": "clima fresco · tanta acidità",
+  "grapes": "Chardonnay · Pinot Noir · Pinot Meunier",
+  "method": "metodo classico: seconda fermentazione in bottiglia",
+  "house": "una casa dello Champagne ha piantato nel Kent",
+  "british": "English wine: uva inglese · British wine: concentrato importato",
+  "end1": "Bollicine inglesi",
+  "end2": "sul gesso"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Anche l’Inghilterra ha le sue bollicine: nascono soprattutto nel sud, come nel Sussex e nel Kent.",
+   "t": 0.35,
+   "d": 5.55
+  },
+  {
+   "i": 1,
+   "scene": "chalk",
+   "text": "Sotto molte vigne c’è il gesso: lo stesso delle bianche scogliere di Dover, e della Champagne.",
+   "t": 6.32,
+   "d": 5.321
+  },
+  {
+   "i": 2,
+   "scene": "climate",
+   "text": "Il clima è fresco: l’uva matura lentamente e conserva molta acidità.",
+   "t": 12.061,
+   "d": 4.314
+  },
+  {
+   "i": 3,
+   "scene": "grapes",
+   "text": "Le uve principali sono le stesse della Champagne: Chardonnay, Pinot Noir e Pinot Meunier.",
+   "t": 16.795,
+   "d": 5.299
+  },
+  {
+   "i": 4,
+   "scene": "method",
+   "text": "Le più pregiate si fanno con il metodo classico, con la seconda fermentazione in bottiglia.",
+   "t": 22.514,
+   "d": 4.948
+  },
+  {
+   "i": 5,
+   "scene": "house",
+   "text": "Perfino una casa dello Champagne ha piantato vigne nel Kent.",
+   "t": 27.882,
+   "d": 3.14
+  },
+  {
+   "i": 6,
+   "scene": "british",
+   "text": "Attenzione all’etichetta: l’English wine si fa con uva inglese; il British wine con concentrato d’uva importato.",
+   "t": 31.443,
+   "d": 6.646
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Bollicine inglesi, sul gesso.",
+   "t": 38.509,
+   "d": 2.329
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 41.538,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 43.34,
+   "d": 5.154
+  }
+ ],
+ "dur": 51.69,
+ "voiceEnd": 48.49
+}

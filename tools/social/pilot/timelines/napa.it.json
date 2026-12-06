@@ -1,0 +1,92 @@
+{
+ "id": "napa",
+ "lang": "it",
+ "topic": "napa",
+ "labels": {
+  "a1": "Napa Valley",
+  "a2": "la valle del Cabernet",
+  "size": "circa 50 km · 4% dell’uva da vino della California",
+  "climate": "clima mediterraneo secco: solo il 2% del mondo",
+  "fog": "d’estate la nebbia rinfresca le notti",
+  "preserve": "1968: la prima riserva agricola degli Stati Uniti",
+  "ava": "1981: la prima AVA della California",
+  "cab": "Cabernet Sauvignon: più di metà dei vigneti",
+  "end1": "La valle",
+  "end2": "del Cabernet"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In California c’è una valle famosa in tutto il mondo per i suoi vini: la Napa Valley.",
+   "t": 0.35,
+   "d": 4.553
+  },
+  {
+   "i": 1,
+   "scene": "size",
+   "text": "È lunga circa 50 chilometri, e dà solo il 4% dell’uva da vino della California.",
+   "t": 5.323,
+   "d": 5.143
+  },
+  {
+   "i": 2,
+   "scene": "climate",
+   "text": "Ha un clima mediterraneo secco: un clima che si trova solo nel 2% del mondo.",
+   "t": 10.886,
+   "d": 5.002
+  },
+  {
+   "i": 3,
+   "scene": "fog",
+   "text": "D’estate, di notte, la nebbia che arriva dalla baia rinfresca le vigne.",
+   "t": 16.308,
+   "d": 4.356
+  },
+  {
+   "i": 4,
+   "scene": "preserve",
+   "text": "Nel 1968 qui è nata la prima riserva agricola degli Stati Uniti, per proteggere i campi dal cemento.",
+   "t": 21.084,
+   "d": 6.349
+  },
+  {
+   "i": 5,
+   "scene": "ava",
+   "text": "E nel 1981 è diventata la prima zona vinicola ufficiale della California.",
+   "t": 27.853,
+   "d": 4.801
+  },
+  {
+   "i": 6,
+   "scene": "cab",
+   "text": "Oggi più della metà dei vigneti è Cabernet Sauvignon.",
+   "t": 33.074,
+   "d": 2.823
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "La Napa Valley, la valle del Cabernet.",
+   "t": 36.317,
+   "d": 2.507
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 39.524,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 41.326,
+   "d": 5.154
+  }
+ ],
+ "dur": 49.68,
+ "voiceEnd": 46.48
+}

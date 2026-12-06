@@ -1,0 +1,92 @@
+{
+ "id": "dao",
+ "lang": "it",
+ "topic": "dao",
+ "labels": {
+  "a1": "Dão",
+  "a2": "i vini del granito",
+  "y1908": "regione delimitata dal 1908",
+  "mountains": "Serra do Caramulo · Serra da Estrela · Serra da Nave",
+  "granite": "sabbia sopra la roccia di granito",
+  "climate": "inverni piovosi · estati lunghe, calde e asciutte",
+  "touriga": "Touriga Nacional: nata nel Dão",
+  "encruzado": "Encruzado",
+  "end1": "I vini del granito",
+  "end2": "nel centro del Portogallo"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Nel centro del Portogallo c’è un altopiano circondato dalle montagne: è la regione del Dão.",
+   "t": 0.35,
+   "d": 5.063
+  },
+  {
+   "i": 1,
+   "scene": "y1908",
+   "text": "È una delle regioni del vino delimitate più antiche del Portogallo: dal 1908.",
+   "t": 5.833,
+   "d": 5.164
+  },
+  {
+   "i": 2,
+   "scene": "mountains",
+   "text": "Montagne di granito la riparano su tre lati: la Serra do Caramulo, la Serra da Estrela e la Serra da Nave.",
+   "t": 11.418,
+   "d": 6.15
+  },
+  {
+   "i": 3,
+   "scene": "granite",
+   "text": "Le vigne crescono su terreni sabbiosi, sopra la roccia di granito.",
+   "t": 17.988,
+   "d": 3.833
+  },
+  {
+   "i": 4,
+   "scene": "climate",
+   "text": "D’inverno piove molto, e l’estate è lunga, calda e asciutta.",
+   "t": 22.241,
+   "d": 3.968
+  },
+  {
+   "i": 5,
+   "scene": "touriga",
+   "text": "Secondo gli studi sul DNA, la Touriga Nacional è nata proprio qui.",
+   "t": 26.629,
+   "d": 4.149
+  },
+  {
+   "i": 6,
+   "scene": "encruzado",
+   "text": "E tra le uve bianche, la più importante è l’Encruzado.",
+   "t": 31.198,
+   "d": 3.488
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "I vini del granito, nel centro del Portogallo.",
+   "t": 35.106,
+   "d": 3.01
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 38.816,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 40.618,
+   "d": 5.154
+  }
+ ],
+ "dur": 48.97,
+ "voiceEnd": 45.77
+}

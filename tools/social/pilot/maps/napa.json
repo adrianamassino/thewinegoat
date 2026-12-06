@@ -3,12 +3,12 @@
  "boxes": {
   "ca": {
    "lon": [
-    -124.6,
-    -113.9
+    -126.5,
+    -108.5
    ],
    "lat": [
-    32.3,
-    42.2
+    31.0,
+    43.5
    ],
    "w": 1000,
    "tol": 0.01,
@@ -22,7 +22,9 @@
      "California",
      "Oregon",
      "Nevada",
-     "Arizona"
+     "Arizona",
+     "Utah",
+     "Idaho"
     ]
    },
    "rivers": [],

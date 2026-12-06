@@ -1,0 +1,92 @@
+{
+ "id": "barbaresco",
+ "lang": "it",
+ "topic": "barbaresco",
+ "labels": {
+  "a1": "Barbaresco",
+  "a2": "l’altro grande Nebbiolo",
+  "comuni": "Barbaresco · Neive · Treiso · parte di Alba",
+  "tanaro": "colline sul fiume Tanaro",
+  "aging": "almeno 26 mesi · di cui 9 nel legno",
+  "riserva": "Riserva: almeno 50 mesi",
+  "mga": "66 menzioni geografiche aggiuntive",
+  "docg": "DOCG dal 1980",
+  "end1": "L’altro grande",
+  "end2": "Nebbiolo delle Langhe"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Vicino al Barolo c’è un altro grande rosso fatto solo con il Nebbiolo: il Barbaresco.",
+   "t": 0.35,
+   "d": 4.904
+  },
+  {
+   "i": 1,
+   "scene": "comuni",
+   "text": "Nasce in quattro comuni, tra cui Barbaresco, Neive e, in parte, Alba.",
+   "t": 5.674,
+   "d": 4.923
+  },
+  {
+   "i": 2,
+   "scene": "tanaro",
+   "text": "Le sue colline si affacciano sul fiume Tanaro.",
+   "t": 11.017,
+   "d": 2.604
+  },
+  {
+   "i": 3,
+   "scene": "aging",
+   "text": "Deve invecchiare almeno 26 mesi, di cui nove nel legno: un anno in meno del Barolo.",
+   "t": 14.041,
+   "d": 5.363
+  },
+  {
+   "i": 4,
+   "scene": "riserva",
+   "text": "Per la Riserva ne servono almeno 50.",
+   "t": 19.824,
+   "d": 2.446
+  },
+  {
+   "i": 5,
+   "scene": "mga",
+   "text": "E ci sono 66 menzioni geografiche aggiuntive: zone ufficiali che si possono scrivere in etichetta.",
+   "t": 22.691,
+   "d": 5.898
+  },
+  {
+   "i": 6,
+   "scene": "docg",
+   "text": "Dal 1980 è DOCG, tra le prime d’Italia.",
+   "t": 29.009,
+   "d": 3.843
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "L’altro grande Nebbiolo delle Langhe.",
+   "t": 33.272,
+   "d": 2.04
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 36.011,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 37.813,
+   "d": 5.154
+  }
+ ],
+ "dur": 46.17,
+ "voiceEnd": 42.97
+}
