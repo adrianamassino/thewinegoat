@@ -1,0 +1,60 @@
+{
+ "topic": "carso",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "carso",
+ "labels": {
+  "a1": "Carso",
+  "a2": "vino tra pietra e vento",
+  "end1": "Pietra, vento",
+  "end2": "e vino"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Sopra Trieste, al confine con la Slovenia, c’è un altopiano di calcare battuto dal vento: il Carso."
+  },
+  {
+   "scene": "doc",
+   "text": "La denominazione Carso è nata nel 1985, ed è piccolissima: appena 57 ettari di vigne.",
+   "say": "La denominazione Carso è nata nel millenovecentottantacinque, ed è piccolissima: appena cinquantasette ettari di vigne."
+  },
+  {
+   "scene": "rock",
+   "text": "Qui la roccia affiora ovunque: per preparare un ettaro di vigna può servire più di un mese, a spaccare la pietra."
+  },
+  {
+   "scene": "doline",
+   "text": "La terra rossa si raccoglie nelle doline, le conche del calcare, e si porta nelle vigne.",
+   "say": "La terra rossa si raccoglie nelle dolìne, le conche del calcare, e si porta nelle vigne."
+  },
+  {
+   "scene": "bora",
+   "text": "In primavera soffia la bora, che può rompere i tralci appena nati.",
+   "say": "In primavera soffia la bòra, che può rompere i tralci appena nati."
+  },
+  {
+   "scene": "grapes",
+   "text": "Le uve tipiche sono la Vitovska e la Malvasia tra i bianchi, e il Terrano tra i rossi.",
+   "say": "Le uve tipiche sono la Vitòvska e la Malvasìa tra i bianchi, e il Terràno tra i rossi."
+  },
+  {
+   "scene": "cellars",
+   "text": "E alcune cantine sono scavate nella roccia, fino a 25 metri di profondità.",
+   "say": "E alcune cantine sono scavate nella roccia, fino a venticinque metri di profondità."
+  },
+  {
+   "scene": "pay",
+   "text": "Pietra, vento e vino: questo è il Carso."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

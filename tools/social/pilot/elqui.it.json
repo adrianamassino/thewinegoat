@@ -1,0 +1,62 @@
+{
+ "topic": "elqui",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "elqui",
+ "labels": {
+  "a1": "Valle di Elqui",
+  "a2": "vigne alte sotto le stelle",
+  "end1": "Vigne alte,",
+  "end2": "sotto le stelle"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Nel nord del Cile, a 500 chilometri da Santiago, c’è una valle famosa per i suoi cieli stellati: la valle di Elqui.",
+   "say": "Nel nord del Cile, a cinquecento chilometri da Santiago, c’è una valle famosa per i suoi cieli stellati: la valle di <lang xml:lang=\"es-ES\">Elqui</lang>."
+  },
+  {
+   "scene": "stars",
+   "text": "È ai margini del deserto di Atacama: sulle montagne ci sono osservatori astronomici.",
+   "say": "È ai margini del deserto di <lang xml:lang=\"es-ES\">Atacama</lang>: sulle montagne ci sono osservatori astronomici."
+  },
+  {
+   "scene": "pisco",
+   "text": "Nel Novecento qui si coltivava soprattutto Moscato, per fare il pisco, un distillato.",
+   "say": "Nel Novecento qui si coltivava soprattutto Moscato, per fare il <lang xml:lang=\"es-ES\">pisco</lang>, un distillato."
+  },
+  {
+   "scene": "altitude",
+   "text": "Oggi ci sono anche vigne da vino, alcune a più di 2.000 metri.",
+   "say": "Oggi ci sono anche vigne da vino, alcune a più di duemila metri."
+  },
+  {
+   "scene": "rain",
+   "text": "Piove pochissimo, meno di 100 millimetri l’anno, e l’aria è pulitissima.",
+   "say": "Piove pochissimo, meno di cento millimetri l’anno, e l’aria è pulitissima."
+  },
+  {
+   "scene": "syrah",
+   "text": "Sui suoli sottili di granito, il Syrah si trova benissimo.",
+   "say": "Sui suoli sottili di granito, il <lang xml:lang=\"fr-FR\">Syrah</lang> si trova benissimo."
+  },
+  {
+   "scene": "size",
+   "text": "Le vigne di qualità sono circa 280 ettari.",
+   "say": "Le vigne di qualità sono circa duecentottanta ettari."
+  },
+  {
+   "scene": "pay",
+   "text": "Vigne alte, sotto le stelle."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

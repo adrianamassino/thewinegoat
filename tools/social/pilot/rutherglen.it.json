@@ -1,0 +1,61 @@
+{
+ "topic": "rutherglen",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "rutherglen",
+ "labels": {
+  "a1": "Rutherglen",
+  "a2": "il Muscat d’Australia",
+  "end1": "Dolce, scuro",
+  "end2": "e paziente"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In Australia, nello stato di Victoria, c’è un paese famoso per un vino dolce e scuro: Rutherglen.",
+   "say": "In Australia, nello stato di <lang xml:lang=\"en-GB\">Victoria</lang>, c’è un paese famoso per un vino dolce e scuro: <lang xml:lang=\"en-GB\">Rutherglen</lang>."
+  },
+  {
+   "scene": "muscat",
+   "text": "Qui si fa il Muscat di Rutherglen, con un Moscato dagli acini rossi che qui chiamano Brown Muscat.",
+   "say": "Qui si fa il <lang xml:lang=\"en-GB\">Muscat</lang> di <lang xml:lang=\"en-GB\">Rutherglen</lang>, con un Moscato dagli acini rossi che qui chiamano <lang xml:lang=\"en-GB\">Brown Muscat</lang>."
+  },
+  {
+   "scene": "raisin",
+   "text": "L’uva resta sulla vite finché non appassisce in parte."
+  },
+  {
+   "scene": "fortify",
+   "text": "Poi si aggiunge alcol di vino, che ferma la fermentazione: così resta molto zucchero."
+  },
+  {
+   "scene": "solera",
+   "text": "Invecchia per anni in botti di rovere, con un sistema simile a quello dello Sherry.",
+   "say": "Invecchia per anni in botti di rovere, con un sistema simile a quello dello <lang xml:lang=\"en-GB\">Sherry</lang>."
+  },
+  {
+   "scene": "classes",
+   "text": "Dal 1995 ha quattro livelli: Rutherglen, Classic, Grand e Rare, che in media ha più di vent’anni.",
+   "say": "Dal millenovecentonovantacinque ha quattro livelli: <lang xml:lang=\"en-GB\">Rutherglen, Classic, Grand</lang> e <lang xml:lang=\"en-GB\">Rare</lang>, che in media ha più di vent’anni."
+  },
+  {
+   "scene": "topaque",
+   "text": "E c’è anche il Topaque, fatto con la Muscadelle: un tempo si chiamava Tokay.",
+   "say": "E c’è anche il <lang xml:lang=\"en-GB\">Topaque</lang>, fatto con la <lang xml:lang=\"fr-FR\">Muscadelle</lang>: un tempo si chiamava <lang xml:lang=\"en-GB\">Tokay</lang>."
+  },
+  {
+   "scene": "pay",
+   "text": "Dolce, scuro e paziente: il Muscat di Rutherglen.",
+   "say": "Dolce, scuro e paziente: il <lang xml:lang=\"en-GB\">Muscat</lang> di <lang xml:lang=\"en-GB\">Rutherglen</lang>."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

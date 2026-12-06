@@ -1,0 +1,55 @@
+{
+ "topic": "lussemburgo",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "lussemburgo",
+ "labels": {
+  "a1": "Lussemburgo",
+  "a2": "piccolo Paese, grandi bianchi",
+  "end1": "Piccolo Paese,",
+  "end2": "grandi bianchi"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Anche il Lussemburgo fa vino: lungo la Mosella, al confine con la Germania."
+  },
+  {
+   "scene": "route",
+   "text": "Le vigne seguono il fiume per 42 chilometri, da Schengen, il paese degli accordi europei, fino a Wasserbillig.",
+   "say": "Le vigne seguono il fiume per quarantadue chilometri, da <lang xml:lang=\"de-DE\">Schengen</lang>, il paese degli accordi europei, fino a <lang xml:lang=\"de-DE\">Wasserbillig</lang>."
+  },
+  {
+   "scene": "size",
+   "text": "In tutto sono circa 1.200 ettari: un vigneto piccolissimo.",
+   "say": "In tutto sono circa milleduecento ettari: un vigneto piccolissimo."
+  },
+  {
+   "scene": "romans",
+   "text": "Qui la vite si coltiva da molto tempo: già i Romani facevano vino."
+  },
+  {
+   "scene": "whites",
+   "text": "Oggi si fanno soprattutto bianchi: Rivaner, Pinot Grigio, Auxerrois, Pinot Bianco e Riesling.",
+   "say": "Oggi si fanno soprattutto bianchi: <lang xml:lang=\"de-DE\">Rivaner</lang>, Pinot Grigio, <lang xml:lang=\"fr-FR\">Auxerrois</lang>, Pinot Bianco e <lang xml:lang=\"de-DE\">Riesling</lang>."
+  },
+  {
+   "scene": "cremant",
+   "text": "E dal 1991 c’è il Crémant de Luxembourg, lo spumante del Paese.",
+   "say": "E dal millenovecentonovantuno c’è il <lang xml:lang=\"fr-FR\">Crémant de Luxembourg</lang>, lo spumante del Paese."
+  },
+  {
+   "scene": "pay",
+   "text": "Piccolo Paese, grandi bianchi: questo è il Lussemburgo."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

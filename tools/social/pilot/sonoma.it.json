@@ -1,0 +1,63 @@
+{
+ "topic": "sonoma",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "sonoma",
+ "labels": {
+  "a1": "Sonoma",
+  "a2": "nebbia, oceano e tante uve",
+  "end1": "Nebbia, oceano",
+  "end2": "e tante uve diverse"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Accanto alla Napa Valley, in California, c’è una zona del vino ancora più grande: la contea di Sonoma.",
+   "say": "Accanto alla <lang xml:lang=\"en-US\">Napa Valley</lang>, in California, c’è una zona del vino ancora più grande: la contea di <lang xml:lang=\"en-US\">Sonoma</lang>."
+  },
+  {
+   "scene": "size",
+   "text": "Ha circa 24.000 ettari di vigne, divisi in 19 zone del vino.",
+   "say": "Ha circa ventiquattromila ettari di vigne, divisi in diciannove zone del vino."
+  },
+  {
+   "scene": "fog",
+   "text": "Dall’oceano entra la nebbia: tra il giorno e la notte la temperatura può cambiare di oltre 20 gradi.",
+   "say": "Dall’oceano entra la nebbia: tra il giorno e la notte la temperatura può cambiare di oltre venti gradi."
+  },
+  {
+   "scene": "russian",
+   "text": "Nella Russian River Valley il protagonista è il Pinot Nero.",
+   "say": "Nella <lang xml:lang=\"en-US\">Russian River Valley</lang> il protagonista è il Pinot Nero."
+  },
+  {
+   "scene": "drycreek",
+   "text": "Nella Dry Creek Valley, lo Zinfandel da vecchie vigne.",
+   "say": "Nella <lang xml:lang=\"en-US\">Dry Creek Valley</lang>, lo <lang xml:lang=\"en-US\">Zinfandel</lang> da vecchie vigne."
+  },
+  {
+   "scene": "alexander",
+   "text": "E nella Alexander Valley regna il Cabernet Sauvignon.",
+   "say": "E nella <lang xml:lang=\"en-US\">Alexander Valley</lang> regna il <lang xml:lang=\"fr-FR\">Cabernet Sauvignon</lang>."
+  },
+  {
+   "scene": "many",
+   "text": "In tutto si coltivano più di 60 varietà, in più di 425 cantine.",
+   "say": "In tutto si coltivano più di sessanta varietà, in più di quattrocentoventicinque cantine."
+  },
+  {
+   "scene": "pay",
+   "text": "Nebbia, oceano e tante uve diverse: questa è Sonoma.",
+   "say": "Nebbia, oceano e tante uve diverse: questa è <lang xml:lang=\"en-US\">Sonoma</lang>."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
