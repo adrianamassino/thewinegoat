@@ -1,0 +1,63 @@
+{
+ "topic": "jumilla",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "jumilla",
+ "labels": {
+  "a1": "Jumilla",
+  "a2": "la terra della Monastrell",
+  "end1": "Monastrell,",
+  "end2": "sole e altopiani"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Nel sud-est della Spagna, tra Murcia e Albacete, c’è la terra della Monastrell: Jumilla.",
+   "say": "Nel sud-est della Spagna, tra Mùrcia e <lang xml:lang=\"es-ES\">Albacete</lang>, c’è la terra della <lang xml:lang=\"es-ES\">Monastrell</lang>: <lang xml:lang=\"es-ES\">Jumilla</lang>."
+  },
+  {
+   "scene": "do",
+   "text": "È una denominazione d’origine dal 1966.",
+   "say": "È una denominazione d’origine dal millenovecentosessantasei."
+  },
+  {
+   "scene": "monastrell",
+   "text": "La Monastrell copre più dell’85% delle vigne.",
+   "say": "La <lang xml:lang=\"es-ES\">Monastrell</lang> copre più dell’ottantacinque per cento delle vigne."
+  },
+  {
+   "scene": "altitude",
+   "text": "Le vigne stanno tra 400 e 800 metri, e piove pochissimo: circa 300 millimetri l’anno.",
+   "say": "Le vigne stanno tra quattrocento e ottocento metri, e piove pochissimo: circa trecento millimetri l’anno."
+  },
+  {
+   "scene": "sun",
+   "text": "In compenso, il sole splende per più di 3.000 ore l’anno.",
+   "say": "In compenso, il sole splende per più di tremila ore l’anno."
+  },
+  {
+   "scene": "phyl",
+   "text": "La fillossera arrivò qui solo nel 1989: fino ad allora, le viti crescevano senza innesto.",
+   "say": "La fillossera arrivò qui solo nel millenovecentottantanove: fino ad allora, le viti crescevano senza innesto."
+  },
+  {
+   "scene": "drop",
+   "text": "In cinque anni, la produzione crollò del 60%.",
+   "say": "In cinque anni, la produzione crollò del sessanta per cento."
+  },
+  {
+   "scene": "pay",
+   "text": "Monastrell, sole e altopiani.",
+   "say": "<lang xml:lang=\"es-ES\">Monastrell</lang>, sole e altopiani."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

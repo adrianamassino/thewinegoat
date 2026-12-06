@@ -1,0 +1,59 @@
+{
+ "topic": "tasmania",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "tasmania",
+ "labels": {
+  "a1": "Tasmania",
+  "a2": "l’isola delle bollicine",
+  "end1": "Un’isola fresca,",
+  "end2": "una terra di bollicine"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "A sud dell’Australia, al di là del mare, c’è un’isola fresca e ventosa: la Tasmania."
+  },
+  {
+   "scene": "south",
+   "text": "È la zona del vino più a sud di tutta l’Australia."
+  },
+  {
+   "scene": "climate",
+   "text": "Il clima è fresco e marittimo: da ovest soffiano i venti dell’Oceano Australe."
+  },
+  {
+   "scene": "cuttings",
+   "text": "Fu tra le prime regioni australiane a piantare viti: da qui partirono le talee per i primi vigneti di Victoria e dell’Australia Meridionale.",
+   "say": "Fu tra le prime regioni australiane a piantare viti: da qui partirono le talee per i primi vigneti di <lang xml:lang=\"en-GB\">Victoria</lang> e dell’Australia Meridionale."
+  },
+  {
+   "scene": "size",
+   "text": "Oggi le sue vigne sono circa 2.100 ettari.",
+   "say": "Oggi le sue vigne sono circa duemilacento ettari."
+  },
+  {
+   "scene": "pinot",
+   "text": "L’uva più coltivata è il Pinot Nero, seguita dallo Chardonnay.",
+   "say": "L’uva più coltivata è il Pinot Nero, seguita dallo <lang xml:lang=\"fr-FR\">Chardonnay</lang>."
+  },
+  {
+   "scene": "bubbles",
+   "text": "E il clima fresco la rende una terra di bollicine: più del 40% del suo vino è spumante.",
+   "say": "E il clima fresco la rende una terra di bollicine: più del quaranta per cento del suo vino è spumante."
+  },
+  {
+   "scene": "pay",
+   "text": "Un’isola fresca, una terra di bollicine."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

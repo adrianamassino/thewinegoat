@@ -1,0 +1,57 @@
+{
+ "topic": "vinhedos",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "vinhedos",
+ "labels": {
+  "a1": "Vale dos Vinhedos",
+  "a2": "il vino del Brasile",
+  "end1": "Merlot e bollicine,",
+  "end2": "con radici italiane"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Nel sud del Brasile, tra le colline della Serra Gaúcha, c’è la valle che ha fatto la storia del vino brasiliano: la Vale dos Vinhedos.",
+   "say": "Nel sud del Brasile, tra le colline della <lang xml:lang=\"pt-BR\">Serra Gaúcha</lang>, c’è la valle che ha fatto la storia del vino brasiliano: la <lang xml:lang=\"pt-BR\">Vale dos Vinhedos</lang>."
+  },
+  {
+   "scene": "italians",
+   "text": "Dal 1875 qui arrivarono immigrati italiani, dal Veneto e dal Trentino, e cominciarono a fare vino.",
+   "say": "Dal milleottocentosettantacinque qui arrivarono immigrati italiani, dal Veneto e dal Trentino, e cominciarono a fare vino."
+  },
+  {
+   "scene": "ip",
+   "text": "Nel 2002 è diventata la prima indicazione geografica del Brasile.",
+   "say": "Nel duemiladue è diventata la prima indicazione geografica del Brasile."
+  },
+  {
+   "scene": "do",
+   "text": "E nel 2012, la prima denominazione d’origine del Paese.",
+   "say": "E nel duemiladodici, la prima denominazione d’origine del Paese."
+  },
+  {
+   "scene": "grapes",
+   "text": "Per i rossi l’uva simbolo è il Merlot; per i bianchi, lo Chardonnay.",
+   "say": "Per i rossi l’uva simbolo è il <lang xml:lang=\"fr-FR\">Merlot</lang>; per i bianchi, lo <lang xml:lang=\"fr-FR\">Chardonnay</lang>."
+  },
+  {
+   "scene": "bubbles",
+   "text": "E qui nascono anche spumanti fatti con il metodo classico."
+  },
+  {
+   "scene": "pay",
+   "text": "Merlot e bollicine, con radici italiane.",
+   "say": "<lang xml:lang=\"fr-FR\">Merlot</lang> e bollicine, con radici italiane."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

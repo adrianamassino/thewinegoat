@@ -1,0 +1,59 @@
+{
+ "topic": "hawkesbay",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "hawkesbay",
+ "labels": {
+  "a1": "Hawke’s Bay",
+  "a2": "sole e grandi rossi",
+  "end1": "Sole, ghiaia",
+  "end2": "e grandi rossi"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Sulla costa est della Nuova Zelanda, nell’Isola del Nord, c’è una zona di sole e di grandi rossi: Hawke’s Bay.",
+   "say": "Sulla costa est della Nuova Zelanda, nell’Isola del Nord, c’è una zona di sole e di grandi rossi: <lang xml:lang=\"en-GB\">Hawke’s Bay</lang>."
+  },
+  {
+   "scene": "y1851",
+   "text": "Qui le prime viti furono piantate nel 1851, da missionari maristi.",
+   "say": "Qui le prime viti furono piantate nel milleottocentocinquantuno, da missionari maristi."
+  },
+  {
+   "scene": "second",
+   "text": "Oggi è la seconda zona del vino della Nuova Zelanda per grandezza."
+  },
+  {
+   "scene": "sun",
+   "text": "Il clima è temperato, con tanto sole."
+  },
+  {
+   "scene": "soils",
+   "text": "Vicino alla costa e lungo i fiumi ci sono terreni di ghiaia e di sassi, che drenano bene."
+  },
+  {
+   "scene": "reds",
+   "text": "È famosa per i rossi con le uve di Bordeaux, come Merlot e Cabernet, e per il Syrah.",
+   "say": "È famosa per i rossi con le uve di <lang xml:lang=\"fr-FR\">Bordeaux</lang>, come <lang xml:lang=\"fr-FR\">Merlot</lang> e <lang xml:lang=\"fr-FR\">Cabernet</lang>, e per il <lang xml:lang=\"fr-FR\">Syrah</lang>."
+  },
+  {
+   "scene": "chard",
+   "text": "E tra i bianchi, per lo Chardonnay.",
+   "say": "E tra i bianchi, per lo <lang xml:lang=\"fr-FR\">Chardonnay</lang>."
+  },
+  {
+   "scene": "pay",
+   "text": "Sole, ghiaia e grandi rossi."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

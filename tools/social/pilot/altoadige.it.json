@@ -1,0 +1,61 @@
+{
+ "topic": "altoadige",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "altoadige",
+ "labels": {
+  "a1": "Alto Adige",
+  "a2": "vino di montagna in due lingue",
+  "end1": "Vino di montagna,",
+  "end2": "in due lingue"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Tra le Alpi, al confine con l’Austria, c’è una delle zone del vino più a nord d’Italia: l’Alto Adige."
+  },
+  {
+   "scene": "lang",
+   "text": "Qui si parla italiano e tedesco: in tedesco si chiama Südtirol.",
+   "say": "Qui si parla italiano e tedesco: in tedesco si chiama <lang xml:lang=\"de-DE\">Südtirol</lang>."
+  },
+  {
+   "scene": "size",
+   "text": "Le vigne sono circa 5.600 ettari, e quasi tutto il vino, il 98%, è DOC.",
+   "say": "Le vigne sono circa cinquemilaseicento ettari, e quasi tutto il vino, il novantotto per cento, è <sub alias=\"di o ci\">DOC</sub>."
+  },
+  {
+   "scene": "altitude",
+   "text": "Salgono da 200 metri fino a circa un chilometro d’altezza.",
+   "say": "Salgono da duecento metri fino a circa un chilometro d’altezza."
+  },
+  {
+   "scene": "sun",
+   "text": "Le Alpi la proteggono dai venti freddi del nord, e ci sono circa 300 giorni di sole l’anno.",
+   "say": "Le Alpi la proteggono dai venti freddi del nord, e ci sono circa trecento giorni di sole l’anno."
+  },
+  {
+   "scene": "white",
+   "text": "Il 64% del vino è bianco.",
+   "say": "Il sessantaquattro per cento del vino è bianco."
+  },
+  {
+   "scene": "reds",
+   "text": "E tra i rossi tipici ci sono la Schiava e il Lagrein.",
+   "say": "E tra i rossi tipici ci sono la Schiava e il Lagrèin."
+  },
+  {
+   "scene": "pay",
+   "text": "Vino di montagna, in due lingue."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
