@@ -1,0 +1,93 @@
+{
+ "id": "ischia",
+ "lang": "it",
+ "topic": "ischia",
+ "labels": {
+  "a1": "Ischia",
+  "a2": "il vino della Coppa di Nestore",
+  "end1": "Greci, vulcano",
+  "end2": "e terrazze"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "A Ischia è stata trovata una coppa con una delle più antiche iscrizioni greche: e parla di vino.",
+   "t": 0.35,
+   "d": 5.271
+  },
+  {
+   "i": 1,
+   "scene": "nestor",
+   "text": "È la Coppa di Nestore: ha più di 2.700 anni, e lega il vino all’amore.",
+   "t": 6.041,
+   "d": 5.085
+  },
+  {
+   "i": 2,
+   "scene": "greeks",
+   "text": "Le viti, qui, le portarono i Greci dell’Eubea, nell’VIII secolo avanti Cristo.",
+   "t": 11.545,
+   "d": 5.25
+  },
+  {
+   "i": 3,
+   "scene": "doc",
+   "text": "Nel 1966 Ischia fu tra le prime DOC d’Italia.",
+   "t": 17.216,
+   "d": 3.579
+  },
+  {
+   "i": 4,
+   "scene": "grapes",
+   "text": "Le uve bianche principali sono la Biancolella e la Forastera; tra le rosse c’è il Piedirosso, qui chiamato Per’ e Palummo.",
+   "t": 21.215,
+   "d": 7.0
+  },
+  {
+   "i": 5,
+   "scene": "terraces",
+   "text": "Le vigne salgono su terrazze ripide, e si vendemmia a mano.",
+   "t": 28.635,
+   "d": 3.599
+  },
+  {
+   "i": 6,
+   "scene": "rail",
+   "text": "In alcune vigne, per portare giù l’uva, ci sono piccole monorotaie.",
+   "t": 32.653,
+   "d": 4.38
+  },
+  {
+   "i": 7,
+   "scene": "tuff",
+   "text": "E il monte Epomeo, al centro dell’isola, è fatto di tufo verde vulcanico.",
+   "t": 37.453,
+   "d": 4.786
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Greci, vulcano e terrazze: questa è Ischia.",
+   "t": 42.659,
+   "d": 3.468
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 46.826,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 48.628,
+   "d": 5.154
+  }
+ ],
+ "dur": 56.98,
+ "voiceEnd": 53.78
+}

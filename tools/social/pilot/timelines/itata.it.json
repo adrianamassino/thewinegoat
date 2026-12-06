@@ -1,0 +1,86 @@
+{
+ "id": "itata",
+ "lang": "it",
+ "topic": "itata",
+ "labels": {
+  "a1": "Itata",
+  "a2": "le viti antiche del Cile",
+  "end1": "Viti antiche,",
+  "end2": "pioggia e granito"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Nel sud del Cile c’è una delle zone del vino più antiche del Paese: la valle dell’Itata.",
+   "t": 0.35,
+   "d": 4.992
+  },
+  {
+   "i": 1,
+   "scene": "history",
+   "text": "Qui le prime viti arrivarono nel Cinquecento, con gli spagnoli.",
+   "t": 5.762,
+   "d": 3.561
+  },
+  {
+   "i": 2,
+   "scene": "pais",
+   "text": "L’uva rossa più diffusa è il País: la stessa che in California si chiamava Mission.",
+   "t": 9.743,
+   "d": 5.036
+  },
+  {
+   "i": 3,
+   "scene": "others",
+   "text": "Tra i bianchi c’è soprattutto il Moscatel de Alejandría, e tra i rossi anche molto Cinsault.",
+   "t": 15.199,
+   "d": 5.051
+  },
+  {
+   "i": 4,
+   "scene": "dry",
+   "text": "Le vigne non si irrigano: basta la pioggia.",
+   "t": 20.67,
+   "d": 2.709
+  },
+  {
+   "i": 5,
+   "scene": "old",
+   "text": "Molte viti sono ad alberello e hanno più di cent’anni; alcune, più di duecento.",
+   "t": 23.799,
+   "d": 4.929
+  },
+  {
+   "i": 6,
+   "scene": "granite",
+   "text": "I suoli sono soprattutto di granito, e l’oceano Pacifico è vicino.",
+   "t": 29.148,
+   "d": 4.01
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Viti antiche, pioggia e granito: questa è l’Itata.",
+   "t": 33.579,
+   "d": 3.868
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 38.147,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 39.949,
+   "d": 5.154
+  }
+ ],
+ "dur": 48.3,
+ "voiceEnd": 45.1
+}

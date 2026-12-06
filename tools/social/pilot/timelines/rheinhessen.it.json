@@ -1,0 +1,86 @@
+{
+ "id": "rheinhessen",
+ "lang": "it",
+ "topic": "rheinhessen",
+ "labels": {
+  "a1": "Rheinhessen",
+  "a2": "la terra delle mille colline",
+  "end1": "Colline, Romani",
+  "end2": "e Silvaner"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "La regione del vino più grande della Germania è il Rheinhessen: circa 27.600 ettari.",
+   "t": 0.35,
+   "d": 5.563
+  },
+  {
+   "i": 1,
+   "scene": "hills",
+   "text": "La chiamano la terra delle mille colline.",
+   "t": 6.333,
+   "d": 2.215
+  },
+  {
+   "i": 2,
+   "scene": "romans",
+   "text": "Qui le viti le coltivavano già i Romani.",
+   "t": 8.968,
+   "d": 2.268
+  },
+  {
+   "i": 3,
+   "scene": "glock",
+   "text": "A Nierstein c’è il Glöck, un vigneto citato già nel 742: il documento più antico su un vigneto tedesco.",
+   "t": 11.656,
+   "d": 6.914
+  },
+  {
+   "i": 4,
+   "scene": "wall",
+   "text": "Ancora oggi è circondato da un muro di pietra.",
+   "t": 18.99,
+   "d": 2.573
+  },
+  {
+   "i": 5,
+   "scene": "red",
+   "text": "Lungo il Reno, a Nierstein, la terra è rossa: un’argilla con ardesia e sabbia.",
+   "t": 21.983,
+   "d": 5.358
+  },
+  {
+   "i": 6,
+   "scene": "grapes",
+   "text": "Qui cresce più di un terzo del Müller Thurgau tedesco, e oltre il 40% del Silvaner.",
+   "t": 27.761,
+   "d": 5.286
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Colline, Romani e Silvaner: questo è il Rheinhessen.",
+   "t": 33.467,
+   "d": 3.686
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 37.854,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 39.656,
+   "d": 5.154
+  }
+ ],
+ "dur": 48.01,
+ "voiceEnd": 44.81
+}

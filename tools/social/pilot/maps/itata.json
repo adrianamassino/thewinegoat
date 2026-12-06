@@ -1,0 +1,47 @@
+{
+ "var": "ITATAMAP",
+ "boxes": {
+  "cl": {
+   "lon": [
+    -78.0,
+    -64.0
+   ],
+   "lat": [
+    -46.5,
+    -25.5
+   ],
+   "w": 1000,
+   "tol": 0.01,
+   "countries": [
+    "CHL",
+    "ARG"
+   ],
+   "regions": {},
+   "provinces": {
+    "CHL": [
+     "Ñuble"
+    ]
+   },
+   "rivers": [],
+   "land": true,
+   "pts": {
+    "itata": [
+     -72.55,
+     -36.55
+    ],
+    "santiago": [
+     -70.65,
+     -33.45
+    ],
+    "pacific": [
+     -75.2,
+     -36.3
+    ],
+    "cam": [
+     -71.6,
+     -36.0
+    ]
+   }
+  }
+ }
+}

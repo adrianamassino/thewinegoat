@@ -1,0 +1,72 @@
+{
+ "var": "TEXASMAP",
+ "boxes": {
+  "tx": {
+   "lon": [
+    -110.0,
+    -88.0
+   ],
+   "lat": [
+    17.0,
+    45.0
+   ],
+   "w": 1000,
+   "tol": 0.01,
+   "countries": [
+    "USA",
+    "MEX"
+   ],
+   "regions": {},
+   "provinces": {
+    "USA": [
+     "Texas"
+    ]
+   },
+   "rivers": [],
+   "land": true,
+   "pts": {
+    "denison": [
+     -96.537,
+     33.755
+    ],
+    "txc": [
+     -99.3,
+     31.3
+    ],
+    "cam": [
+     -99.0,
+     31.6
+    ]
+   }
+  },
+  "fr": {
+   "lon": [
+    -6.0,
+    10.0
+   ],
+   "lat": [
+    38.0,
+    55.0
+   ],
+   "w": 1000,
+   "tol": 0.01,
+   "countries": [
+    "FRA"
+   ],
+   "regions": {},
+   "provinces": {},
+   "rivers": [],
+   "land": true,
+   "pts": {
+    "cognac": [
+     -0.329,
+     45.696
+    ],
+    "frc": [
+     2.4,
+     46.6
+    ]
+   }
+  }
+ }
+}

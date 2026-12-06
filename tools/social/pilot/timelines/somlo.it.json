@@ -1,0 +1,86 @@
+{
+ "id": "somlo",
+ "lang": "it",
+ "topic": "somlo",
+ "labels": {
+  "a1": "Somló",
+  "a2": "il vino delle notti di nozze",
+  "end1": "Lava, castello",
+  "end2": "e coda di pecora"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "La regione del vino più piccola dell’Ungheria è una sola collina vulcanica: il Somló.",
+   "t": 0.35,
+   "d": 5.004
+  },
+  {
+   "i": 1,
+   "scene": "basalt",
+   "text": "Le vigne crescono sul basalto, nato da antiche colate di lava.",
+   "t": 5.774,
+   "d": 3.682
+  },
+  {
+   "i": 2,
+   "scene": "castle",
+   "text": "In cima ci sono le rovine di un castello medievale.",
+   "t": 9.876,
+   "d": 2.841
+  },
+  {
+   "i": 3,
+   "scene": "juhfark",
+   "text": "L’uva simbolo è il Juhfark: vuol dire «coda di pecora», per la forma dei grappoli.",
+   "t": 13.137,
+   "d": 4.862
+  },
+  {
+   "i": 4,
+   "scene": "whites",
+   "text": "È una terra di bianchi: qui crescono anche Furmint, Hárslevelű e Olaszrizling.",
+   "t": 18.419,
+   "d": 5.308
+  },
+  {
+   "i": 5,
+   "scene": "legend",
+   "text": "Si racconta che gli Asburgo lo bevessero la prima notte di nozze.",
+   "t": 24.147,
+   "d": 3.157
+  },
+  {
+   "i": 6,
+   "scene": "nick",
+   "text": "Per questo lo chiamano «il vino delle notti di nozze».",
+   "t": 27.725,
+   "d": 2.583
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Lava, castello e coda di pecora: questo è il Somló.",
+   "t": 30.728,
+   "d": 4.005
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 35.433,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 37.235,
+   "d": 5.154
+  }
+ ],
+ "dur": 45.59,
+ "voiceEnd": 42.39
+}
