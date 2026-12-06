@@ -14,7 +14,7 @@ const T = {
   bia: wordT(LI('arneis'), 'bianca', .35), qua: wordT(LI('arneis'), 'quattrocento', .95),
   set: wordT(LI('lost'), 'settanta', .3), die: wordT(LI('lost'), 'dieci', .75), ett: wordT(LI('lost'), 'ettari', .95),
   neb: wordT(LI('birds'), 'nebbiolo', .45), ucc: wordT(LI('birds'), 'uccelli', .7), ros: wordT(LI('birds'), 'rossa', .95),
-  docg: wordT(LI('docg'), 'docg', .3), y04: wordT(LI('docg'), '2004', .4), arn2: wordT(LI('docg'), 'larneis', .7), neb2: wordT(LI('docg'), 'nebbiolo', .95),
+  docg: wordT(LI('docg'), 'docg', .3), y04: wordT(LI('docg'), '2004', .4), arn2: wordT(LI('docg'), 'larneis', .7), ros2: wordT(LI('docg'), 'rosso', .8), neb2: wordT(LI('docg'), 'nebbiolo', .95),
   p2: wordT(LI('pay'), 'arneis', .9),
 };
 const ARN = ['#e6e29a', '#aaa848'], NEB = ['#8e5c88', '#40193a'], WHITE = ['#f2eeb0', '#d6ce78'], RED = ['#b0444e', '#62182a'];
@@ -59,7 +59,7 @@ function shBirds(t) { bgPaper(t, .12); for (let i = 0; i < 3; i++) vineRow(200 +
   const kb = io(seg(t, T.ucc - .6, T.ucc + .8)); if (kb > 0) for (let i = 0; i < 5; i++) { const tx = 370 + (i % 2) * 340, x = lerp(100 + i * 200, tx + (i - 2) * 20, kb), y = lerp(420 + (i % 3) * 40, 930 + (i % 3) * 20, kb); bird(x, y, .9, t, i); }
   tag('Nebbiolo', 200, 1250, pop(t, T.neb - .3, .45), true, 30); tag('Arneis', 370, 1330, pop(t, T.neb - .1, .45), true, 30); tag(TX.birds, 540, 1440, pop(t, T.ros - .3, .45), true, 26); }
 function shDocg(t) { bgPaper(t, .12); calendarPage(540, 520, .5, pop(t, S.docg + .05, .45), '2004', ''); stamp('DOCG', 540, 870, pop(t, T.docg - .2, .4), -.08);
-  popGlass(360, 1050, .7, pop(t, T.arn2 - .3, .45), WHITE, t); popGlass(720, 1050, .7, pop(t, T.neb2 - .3, .45), RED, t); tag('Arneis', 360, 1290, pop(t, T.arn2 - .2, .45), true, 32); tag('Nebbiolo', 720, 1290, pop(t, T.neb2 - .2, .45), true, 32); }
+  popGlass(360, 1050, .7, pop(t, T.arn2 - .3, .45), WHITE, t); popGlass(720, 1050, .7, pop(t, T.ros2 - .3, .45), RED, t); tag('Arneis', 360, 1290, pop(t, T.arn2 - .2, .45), true, 32); tag('Nebbiolo', 720, 1290, pop(t, T.neb2 - .2, .45), true, 32); }
 function shPay(t) { twoBanks(t, { dark: true }); for (let i = 0; i < 22; i++) sparkle(80 + rnd(i) * 920, 700 + rnd(i + 3) * 720, .4 + .4 * Math.sin(t * 2 + i), 6, 16); glass(820, 1240, .78, WHITE[0], WHITE[1], .5, t);
   payTitle(TX.end1, TX.end2, t, S.pay - .1, T.p2 - .5); }
 SH = [[0, shHook, 0, 1], [S.sand - .05, shSand, 0, 1], [S.rocche - .05, shRocche, 0, 1], [S.arneis - .05, shArneis, 0, 1], [S.lost - .05, shLost, 0, 1], [S.birds - .05, shBirds, 0, 1],
