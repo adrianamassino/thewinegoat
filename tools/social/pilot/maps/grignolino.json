@@ -1,0 +1,50 @@
+{
+ "var": "GRIGNOLINOMAP",
+ "boxes": {
+  "gr": {
+   "lon": [
+    7.75,
+    8.85
+   ],
+   "lat": [
+    44.55,
+    45.3
+   ],
+   "w": 1000,
+   "tol": 0.0008,
+   "countries": [
+    "ITA"
+   ],
+   "regions": {
+    "ITA": [
+     "Piemonte",
+     "Lombardia",
+     "Liguria"
+    ]
+   },
+   "provinces": {
+    "ITA": [
+     "Asti",
+     "Alessandria",
+     "Torino",
+     "Cuneo",
+     "Vercelli"
+    ]
+   },
+   "rivers": [
+    "Po",
+    "Tanaro"
+   ],
+   "pts": {
+    "asti": [
+     8.206,
+     44.9
+    ],
+    "casale": [
+     8.452,
+     45.134
+    ]
+   }
+  }
+ }
+}

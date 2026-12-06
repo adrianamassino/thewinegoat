@@ -1,0 +1,50 @@
+{
+ "var": "ROSSESEMAP",
+ "boxes": {
+  "rs": {
+   "lon": [
+    7.25,
+    8.25
+   ],
+   "lat": [
+    43.6,
+    44.2
+   ],
+   "w": 1000,
+   "tol": 0.0008,
+   "countries": [
+    "ITA",
+    "FRA",
+    "MCO"
+   ],
+   "regions": {
+    "ITA": [
+     "Liguria",
+     "Piemonte"
+    ]
+   },
+   "provinces": {
+    "ITA": [
+     "Imperia",
+     "Savona",
+     "Cuneo"
+    ]
+   },
+   "rivers": [],
+   "pts": {
+    "dolceacqua": [
+     7.623,
+     43.85
+    ],
+    "ventimiglia": [
+     7.608,
+     43.791
+    ],
+    "imperia": [
+     8.027,
+     43.889
+    ]
+   }
+  }
+ }
+}

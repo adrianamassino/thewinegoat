@@ -1,0 +1,47 @@
+{
+ "var": "BAIRRADAMAP",
+ "boxes": {
+  "ba": {
+   "lon": [
+    -9.05,
+    -7.85
+   ],
+   "lat": [
+    39.95,
+    40.9
+   ],
+   "w": 1000,
+   "tol": 0.0008,
+   "countries": [
+    "PRT",
+    "ESP"
+   ],
+   "regions": {},
+   "provinces": {
+    "PRT": [
+     "Aveiro",
+     "Coimbra",
+     "Viseu",
+     "Leiria"
+    ]
+   },
+   "rivers": [
+    "Mondego"
+   ],
+   "pts": {
+    "aveiro": [
+     -8.653,
+     40.641
+    ],
+    "coimbra": [
+     -8.429,
+     40.203
+    ],
+    "anadia": [
+     -8.435,
+     40.437
+    ]
+   }
+  }
+ }
+}

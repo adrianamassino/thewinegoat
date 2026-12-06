@@ -1,0 +1,51 @@
+{
+ "var": "CARIGNANOMAP",
+ "boxes": {
+  "cs": {
+   "lon": [
+    7.95,
+    9.95
+   ],
+   "lat": [
+    38.75,
+    41.35
+   ],
+   "w": 1000,
+   "tol": 0.0008,
+   "countries": [
+    "ITA"
+   ],
+   "regions": {
+    "ITA": [
+     "Sardegna"
+    ]
+   },
+   "provinces": {
+    "ITA": [
+     "Carbonia-Iglesias",
+     "Cagliari",
+     "Medio Campidano"
+    ]
+   },
+   "rivers": [],
+   "pts": {
+    "santantioco": [
+     8.454,
+     39.066
+    ],
+    "carloforte": [
+     8.309,
+     39.145
+    ],
+    "carbonia": [
+     8.522,
+     39.167
+    ],
+    "cagliari": [
+     9.11,
+     39.223
+    ]
+   }
+  }
+ }
+}

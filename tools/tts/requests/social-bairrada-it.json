@@ -1,5 +1,5 @@
 {
- "note": "Reel bairrada (it), group 34",
+ "note": "Reel bairrada (it), group 34, fix",
  "clips": [
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -17,8 +17,8 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Già nel 1890, in una scuola di viticoltura della zona, nacque il primo spumante della <lang xml:lang=\"pt-PT\">Bairrada</lang>.",
-   "ssml": "Già nel 1890, in una scuola di viticoltura della zona, nacque il primo spumante della <lang xml:lang=\"pt-PT\">Bairrada</lang>."
+   "text": "Già nel 1890, in una scuola di viticoltura della zona, fu creato il primo spumante della <lang xml:lang=\"pt-PT\">Bairrada</lang>.",
+   "ssml": "Già nel 1890, in una scuola di viticoltura della zona, fu creato il primo spumante della <lang xml:lang=\"pt-PT\">Bairrada</lang>."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
