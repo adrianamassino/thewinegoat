@@ -27,7 +27,7 @@
   },
   {
    "scene": "climate",
-   "text": "Il clima unisce l’influsso del Mediterraneo e l’aria fresca delle Alpi."
+   "text": "Qui arrivano sia l’influsso del Mediterraneo sia l’aria fresca delle Alpi."
   },
   {
    "scene": "sauvignon",
@@ -36,8 +36,8 @@
   },
   {
    "scene": "morillon",
-   "text": "E lo Chardonnay qui ha un altro nome: Morillon.",
-   "say": "E lo <lang xml:lang=\"fr-FR\">Chardonnay</lang> qui ha un altro nome: <lang xml:lang=\"fr-FR\">Morillon</lang>."
+   "text": "Lo Chardonnay, qui, ha un altro nome: Morillon.",
+   "say": "Lo <lang xml:lang=\"fr-FR\">Chardonnay</lang>, qui, ha un altro nome: <lang xml:lang=\"fr-FR\">Morillon</lang>."
   },
   {
    "scene": "klapotetz",
