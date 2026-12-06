@@ -1,0 +1,53 @@
+{
+ "var": "RIBEIRAMAP",
+ "boxes": {
+  "rb": {
+   "lon": [
+    -8.4,
+    -6.9
+   ],
+   "lat": [
+    42.15,
+    43.1
+   ],
+   "w": 1000,
+   "tol": 0.0008,
+   "countries": [
+    "ESP",
+    "PRT"
+   ],
+   "regions": {
+    "ESP": [
+     "Galicia",
+     "Castilla y León"
+    ]
+   },
+   "provinces": {
+    "ESP": [
+     "Lugo",
+     "Orense",
+     "Pontevedra",
+     "León"
+    ]
+   },
+   "rivers": [
+    "Minho",
+    "Sil"
+   ],
+   "pts": {
+    "lugo": [
+     -7.556,
+     43.012
+    ],
+    "ourense": [
+     -7.864,
+     42.336
+    ],
+    "monforte": [
+     -7.514,
+     42.521
+    ]
+   }
+  }
+ }
+}

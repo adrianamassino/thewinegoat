@@ -1,0 +1,50 @@
+{
+ "var": "SERRAPETRONAMAP",
+ "boxes": {
+  "sp": {
+   "lon": [
+    12.6,
+    13.9
+   ],
+   "lat": [
+    42.75,
+    43.65
+   ],
+   "w": 1000,
+   "tol": 0.0008,
+   "countries": [
+    "ITA"
+   ],
+   "regions": {
+    "ITA": [
+     "Marche",
+     "Umbria",
+     "Abruzzo"
+    ]
+   },
+   "provinces": {
+    "ITA": [
+     "Macerata"
+    ]
+   },
+   "pts": {
+    "serrapetrona": [
+     13.188,
+     43.176
+    ],
+    "macerata": [
+     13.452,
+     43.3
+    ],
+    "belforte": [
+     13.24,
+     43.165
+    ],
+    "sanseverino": [
+     13.177,
+     43.229
+    ]
+   }
+  }
+ }
+}

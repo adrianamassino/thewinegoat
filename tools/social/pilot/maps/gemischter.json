@@ -1,0 +1,35 @@
+{
+ "var": "GEMISCHTERMAP",
+ "boxes": {
+  "gs": {
+   "lon": [
+    16.1,
+    16.65
+   ],
+   "lat": [
+    48.08,
+    48.36
+   ],
+   "w": 1000,
+   "tol": 0.0004,
+   "countries": [
+    "AUT"
+   ],
+   "provinces": {
+    "AUT": [
+     "Wien",
+     "Niederösterreich"
+    ]
+   },
+   "rivers": [
+    "Donau"
+   ],
+   "pts": {
+    "wien": [
+     16.373,
+     48.208
+    ]
+   }
+  }
+ }
+}

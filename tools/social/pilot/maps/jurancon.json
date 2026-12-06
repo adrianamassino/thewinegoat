@@ -1,0 +1,45 @@
+{
+ "var": "JURANCONMAP",
+ "boxes": {
+  "ju": {
+   "lon": [
+    -1.1,
+    0.2
+   ],
+   "lat": [
+    42.75,
+    43.55
+   ],
+   "w": 1000,
+   "tol": 0.0008,
+   "countries": [
+    "FRA",
+    "ESP"
+   ],
+   "regions": {
+    "FRA": [
+     "Nouvelle-Aquitaine",
+     "Occitanie"
+    ]
+   },
+   "provinces": {
+    "FRA": [
+     "Pyrénées-Atlantiques",
+     "Hautes-Pyrénées",
+     "Landes",
+     "Gers"
+    ]
+   },
+   "pts": {
+    "pau": [
+     -0.37,
+     43.295
+    ],
+    "monein": [
+     -0.576,
+     43.324
+    ]
+   }
+  }
+ }
+}

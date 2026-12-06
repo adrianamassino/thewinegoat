@@ -1,0 +1,53 @@
+{
+ "var": "SCHIOPPETTINOMAP",
+ "boxes": {
+  "sc": {
+   "lon": [
+    13.0,
+    13.9
+   ],
+   "lat": [
+    45.75,
+    46.35
+   ],
+   "w": 1000,
+   "tol": 0.0008,
+   "countries": [
+    "ITA",
+    "SVN"
+   ],
+   "regions": {
+    "ITA": [
+     "Friuli-Venezia Giulia",
+     "Veneto"
+    ]
+   },
+   "provinces": {
+    "ITA": [
+     "Udine",
+     "Gorizia",
+     "Trieste",
+     "Pordenone"
+    ]
+   },
+   "pts": {
+    "prepotto": [
+     13.478,
+     46.044
+    ],
+    "cividale": [
+     13.432,
+     46.093
+    ],
+    "udine": [
+     13.235,
+     46.064
+    ],
+    "gorizia": [
+     13.616,
+     45.941
+    ]
+   }
+  }
+ }
+}
