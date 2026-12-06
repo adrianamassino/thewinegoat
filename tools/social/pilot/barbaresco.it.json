@@ -1,0 +1,67 @@
+{
+ "topic": "barbaresco",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "barbaresco",
+ "labels": {
+  "a1": "Barbaresco",
+  "a2": "l’altro grande Nebbiolo",
+  "comuni": "Barbaresco · Neive · Treiso · parte di Alba",
+  "tanaro": "colline sul fiume Tanaro",
+  "aging": "almeno 26 mesi · di cui 9 in legno",
+  "riserva": "Riserva: almeno 50 mesi",
+  "mga": "66 menzioni geografiche aggiuntive",
+  "docg": "DOCG dal 1980",
+  "end1": "L’altro grande",
+  "end2": "Nebbiolo delle Langhe"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Vicino al Barolo c’è un altro grande rosso fatto solo con il Nebbiolo: il Barbaresco."
+  },
+  {
+   "scene": "comuni",
+   "text": "Nasce in quattro comuni: Barbaresco, Neive, Treiso e una parte di Alba.",
+   "say": "Nasce in quattro comuni: Barbaresco, <sub alias=\"Nèive\">Neive</sub>, <sub alias=\"Trèiso\">Treiso</sub> e una parte di Alba."
+  },
+  {
+   "scene": "tanaro",
+   "text": "Le sue colline si affacciano sul fiume Tanaro.",
+   "say": "Le sue colline si affacciano sul fiume Tànaro."
+  },
+  {
+   "scene": "aging",
+   "text": "Deve invecchiare almeno 26 mesi, di cui nove in legno: un anno in meno del Barolo.",
+   "say": "Deve invecchiare almeno ventisei mesi, di cui nove in legno: un anno in meno del Barolo."
+  },
+  {
+   "scene": "riserva",
+   "text": "Per la Riserva ne servono almeno 50.",
+   "say": "Per la Riserva ne servono almeno cinquanta."
+  },
+  {
+   "scene": "mga",
+   "text": "E ci sono 66 menzioni geografiche aggiuntive: zone ufficiali che si possono scrivere in etichetta.",
+   "say": "E ci sono sessantasei menzioni geografiche aggiuntive: zone ufficiali che si possono scrivere in etichetta."
+  },
+  {
+   "scene": "docg",
+   "text": "Dal 1980 è DOCG, tra le prime d’Italia.",
+   "say": "Dal 1980 è <sub alias=\"di o ci gi\">DOCG</sub>, tra le prime d’Italia."
+  },
+  {
+   "scene": "pay",
+   "text": "L’altro grande Nebbiolo delle Langhe."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

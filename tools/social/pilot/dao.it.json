@@ -1,0 +1,65 @@
+{
+ "topic": "dao",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "dao",
+ "labels": {
+  "a1": "Dão",
+  "a2": "i vini del granito",
+  "y1908": "regione delimitata dal 1908",
+  "mountains": "Serra do Caramulo · Serra da Estrela · Serra da Nave",
+  "granite": "sabbia sopra la roccia di granito",
+  "climate": "inverni piovosi · estati lunghe, calde e asciutte",
+  "touriga": "Touriga Nacional: nata nel Dão",
+  "encruzado": "Encruzado",
+  "end1": "I vini del granito",
+  "end2": "nel centro del Portogallo"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Nel centro del Portogallo c’è un altopiano circondato dalle montagne: è la regione del Dão.",
+   "say": "Nel centro del Portogallo c’è un altopiano circondato dalle montagne: è la regione del <lang xml:lang=\"pt-PT\">Dão</lang>."
+  },
+  {
+   "scene": "y1908",
+   "text": "È una delle regioni del vino delimitate più antiche del Portogallo: dal 1908."
+  },
+  {
+   "scene": "mountains",
+   "text": "Montagne di granito la riparano su tre lati: la Serra do Caramulo, la Serra da Estrela e la Serra da Nave.",
+   "say": "Montagne di granito la riparano su tre lati: la <lang xml:lang=\"pt-PT\">Serra do Caramulo</lang>, la <lang xml:lang=\"pt-PT\">Serra da Estrela</lang> e la <lang xml:lang=\"pt-PT\">Serra da Nave</lang>."
+  },
+  {
+   "scene": "granite",
+   "text": "Le vigne crescono su terreni sabbiosi, sopra la roccia di granito."
+  },
+  {
+   "scene": "climate",
+   "text": "Gli inverni sono piovosi; le estati lunghe, calde e asciutte."
+  },
+  {
+   "scene": "touriga",
+   "text": "Secondo gli studi sul DNA, la Touriga Nacional è nata proprio qui.",
+   "say": "Secondo gli studi sul DNA, la <lang xml:lang=\"pt-PT\">Touriga Nacional</lang> è nata proprio qui."
+  },
+  {
+   "scene": "encruzado",
+   "text": "E tra le uve bianche, la più importante è l’Encruzado.",
+   "say": "E tra le uve bianche, la più importante è l’<lang xml:lang=\"pt-PT\">Encruzado</lang>."
+  },
+  {
+   "scene": "pay",
+   "text": "I vini del granito, nel centro del Portogallo."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "topic": "alsazia",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "alsazia",
+ "labels": {
+  "a1": "Alsazia",
+  "a2": "i bianchi tra i Vosgi e il Reno",
+  "vosges": "i Vosgi la riparano dalla pioggia",
+  "varietal": "nome dell’uva in etichetta = solo quell’uva",
+  "noble": "Riesling · Pinot Gris · Muscat · Gewurztraminer",
+  "grandcru": "51 Grand Cru",
+  "sweet": "Vendanges Tardives · Sélection de Grains Nobles",
+  "flute": "per legge: la flûte",
+  "end1": "I bianchi tra",
+  "end2": "i Vosgi e il Reno"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Tra i Vosgi e il Reno, al confine con la Germania, c’è una regione famosa per i suoi bianchi: l’Alsazia."
+  },
+  {
+   "scene": "vosges",
+   "text": "Le vigne salgono sulle colline dei Vosgi, che le riparano dalla pioggia."
+  },
+  {
+   "scene": "varietal",
+   "text": "Spesso in etichetta c’è il nome dell’uva: allora il vino è fatto solo con quell’uva."
+  },
+  {
+   "scene": "noble",
+   "text": "Quattro uve sono considerate le più nobili: Riesling, Pinot Gris, Muscat e Gewurztraminer.",
+   "say": "Quattro uve sono considerate le più nobili: <lang xml:lang=\"de-DE\">Riesling</lang>, <lang xml:lang=\"fr-FR\">Pinot Gris</lang>, <lang xml:lang=\"fr-FR\">Muscat</lang> e <lang xml:lang=\"de-DE\">Gewürztraminer</lang>."
+  },
+  {
+   "scene": "grandcru",
+   "text": "I vigneti migliori sono classificati Grand Cru: sono 51.",
+   "say": "I vigneti migliori sono classificati <lang xml:lang=\"fr-FR\">Grand Cru</lang>: sono cinquantuno."
+  },
+  {
+   "scene": "sweet",
+   "text": "Nelle annate giuste nascono vini da vendemmia tardiva, o da acini colpiti dalla muffa nobile."
+  },
+  {
+   "scene": "flute",
+   "text": "E per i vini fermi la legge vuole una bottiglia alta e slanciata: la flûte.",
+   "say": "E per i vini fermi la legge vuole una bottiglia alta e slanciata: la <lang xml:lang=\"fr-FR\">flûte</lang>."
+  },
+  {
+   "scene": "pay",
+   "text": "I bianchi dell’Alsazia, tra i Vosgi e il Reno."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

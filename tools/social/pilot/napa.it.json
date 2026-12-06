@@ -1,0 +1,67 @@
+{
+ "topic": "napa",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "napa",
+ "labels": {
+  "a1": "Napa Valley",
+  "a2": "la valle del Cabernet",
+  "size": "circa 50 km · 4% dell’uva da vino della California",
+  "climate": "clima mediterraneo secco: solo il 2% del mondo",
+  "fog": "d’estate la nebbia rinfresca le notti",
+  "preserve": "1968: la prima riserva agricola degli Stati Uniti",
+  "ava": "1981: la prima AVA della California",
+  "cab": "Cabernet Sauvignon: più di metà dei vigneti",
+  "end1": "La valle",
+  "end2": "del Cabernet"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In California c’è una delle valli del vino più famose al mondo: la Napa Valley.",
+   "say": "In California c’è una delle valli del vino più famose al mondo: la <lang xml:lang=\"en-US\">Napa Valley</lang>."
+  },
+  {
+   "scene": "size",
+   "text": "È lunga circa 50 chilometri, e dà solo il 4% dell’uva da vino della California.",
+   "say": "È lunga circa cinquanta chilometri, e dà solo il quattro per cento dell’uva da vino della California."
+  },
+  {
+   "scene": "climate",
+   "text": "Ha un clima mediterraneo secco: un clima che si trova solo nel 2% del mondo.",
+   "say": "Ha un clima mediterraneo secco: un clima che si trova solo nel due per cento del mondo."
+  },
+  {
+   "scene": "fog",
+   "text": "D’estate, di notte, la nebbia che arriva dalla baia rinfresca le vigne."
+  },
+  {
+   "scene": "preserve",
+   "text": "Nel 1968 qui è nata la prima riserva agricola degli Stati Uniti, per proteggere i campi dal cemento."
+  },
+  {
+   "scene": "ava",
+   "text": "E nel 1981 è diventata la prima zona vinicola ufficiale della California: la prima AVA.",
+   "say": "E nel 1981 è diventata la prima zona vinicola ufficiale della California: la prima <sub alias=\"a vu a\">AVA</sub>."
+  },
+  {
+   "scene": "cab",
+   "text": "Oggi più della metà dei vigneti è Cabernet Sauvignon.",
+   "say": "Oggi più della metà dei vigneti è <lang xml:lang=\"fr-FR\">Cabernet Sauvignon</lang>."
+  },
+  {
+   "scene": "pay",
+   "text": "La Napa Valley, la valle del Cabernet.",
+   "say": "La <lang xml:lang=\"en-US\">Napa Valley</lang>, la valle del <lang xml:lang=\"fr-FR\">Cabernet</lang>."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
