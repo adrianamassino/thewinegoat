@@ -1,0 +1,58 @@
+{
+ "topic": "casablanca",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "casablanca",
+ "labels": {
+  "a1": "Casablanca",
+  "a2": "i bianchi freschi del Cile",
+  "end1": "Nebbia al mattino,",
+  "end2": "sole a mezzogiorno"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Casablanca? Non quella del Marocco: in Cile, tra Santiago e il Pacifico, c’è una valle del vino con lo stesso nome."
+  },
+  {
+   "scene": "y1982",
+   "text": "Le prime vigne sono del 1982: è considerata la prima valle del vino cilena dal clima fresco.",
+   "say": "Le prime vigne sono del millenovecentottantadue: è considerata la prima valle del vino cilena dal clima fresco."
+  },
+  {
+   "scene": "humboldt",
+   "text": "Il fresco arriva dal mare: è la corrente di Humboldt, fredda, che sale dall’Antartide.",
+   "say": "Il fresco arriva dal mare: è la corrente di <lang xml:lang=\"de-DE\">Humboldt</lang>, fredda, che sale dall’Antartide."
+  },
+  {
+   "scene": "fog",
+   "text": "Così le mattine sono fresche e nebbiose; poi la nebbia si alza, e arriva il sole."
+  },
+  {
+   "scene": "whites",
+   "text": "Qui nascono soprattutto bianchi, come il Sauvignon Blanc e lo Chardonnay, ma anche un rosso: il Pinot Nero.",
+   "say": "Qui nascono soprattutto bianchi, come il <lang xml:lang=\"fr-FR\">Sauvignon blanc</lang> e lo <lang xml:lang=\"fr-FR\">Chardonnay</lang>, ma anche un rosso: il Pinot Nero."
+  },
+  {
+   "scene": "frost",
+   "text": "Il pericolo più grande è il gelo di primavera, che danneggia i germogli."
+  },
+  {
+   "scene": "water",
+   "text": "E l’acqua? La neve delle Ande non arriva fin qui: si usano i pozzi."
+  },
+  {
+   "scene": "pay",
+   "text": "Nebbia al mattino, sole a mezzogiorno: questa è Casablanca."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

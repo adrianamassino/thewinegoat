@@ -1,0 +1,62 @@
+{
+ "topic": "pfalz",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "pfalz",
+ "labels": {
+  "a1": "Pfalz",
+  "a2": "la regione del Riesling",
+  "end1": "Riesling, sole",
+  "end2": "e vino rosso"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Dove si coltiva più Riesling al mondo? In Germania, nel Palatinato: la Pfalz.",
+   "say": "Dove si coltiva più <lang xml:lang=\"de-DE\">Riesling</lang> al mondo? In Germania, nel Palatinato: la <lang xml:lang=\"de-DE\">Pfalz</lang>."
+  },
+  {
+   "scene": "where",
+   "text": "È nel sud-ovest del Paese, tra il Reno e le montagne, al confine con l’Alsazia."
+  },
+  {
+   "scene": "size",
+   "text": "È la seconda regione del vino tedesca, dopo l’Assia Renana: circa 23.600 ettari.",
+   "say": "È la seconda regione del vino tedesca, dopo l’Assia Renana: circa ventitremilaseicento ettari."
+  },
+  {
+   "scene": "shield",
+   "text": "Le montagne della Haardt la riparano dal maltempo atlantico: è tra le zone più calde e asciutte della Germania.",
+   "say": "Le montagne della <lang xml:lang=\"de-DE\">Haardt</lang> la riparano dal maltempo atlantico: è tra le zone più calde e asciutte della Germania."
+  },
+  {
+   "scene": "road",
+   "text": "La attraversa la Strada del Vino Tedesca: circa 85 chilometri di paesi e vigneti.",
+   "say": "La attraversa la Strada del Vino Tedesca: circa ottantacinque chilometri di paesi e vigneti."
+  },
+  {
+   "scene": "riesling",
+   "text": "L’uva numero uno è il Riesling: circa 6.000 ettari, un quarto delle vigne.",
+   "say": "L’uva numero uno è il <lang xml:lang=\"de-DE\">Riesling</lang>: circa seimila ettari, un quarto delle vigne."
+  },
+  {
+   "scene": "reds",
+   "text": "Ma è anche la più grande regione di vino rosso della Germania: il rosso più coltivato è il Dornfelder.",
+   "say": "Ma è anche la più grande regione di vino rosso della Germania: il rosso più coltivato è il <lang xml:lang=\"de-DE\">Dornfelder</lang>."
+  },
+  {
+   "scene": "pay",
+   "text": "Riesling, sole e vino rosso: questa è la Pfalz.",
+   "say": "<lang xml:lang=\"de-DE\">Riesling</lang>, sole e vino rosso: questa è la <lang xml:lang=\"de-DE\">Pfalz</lang>."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "topic": "linguadoca",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "linguadoca",
+ "labels": {
+  "a1": "Linguadoca",
+  "a2": "il vigneto più grande di Francia",
+  "end1": "Sole, vento",
+  "end2": "e garrigue"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Il vigneto più grande di Francia non è Bordeaux: è la Linguadoca, sul Mediterraneo.",
+   "say": "Il vigneto più grande di Francia non è <lang xml:lang=\"fr-FR\">Bordeaux</lang>: è la Linguadoca, sul Mediterraneo."
+  },
+  {
+   "scene": "greeks",
+   "text": "Le prime vigne le piantarono i Greci, vicino a Narbona, nel quinto secolo avanti Cristo."
+  },
+  {
+   "scene": "climate",
+   "text": "Le estati sono calde e secche, e la tramontana, un vento da nord-ovest, asciuga ancora di più le vigne."
+  },
+  {
+   "scene": "garrigue",
+   "text": "Intorno alle vigne cresce la garrigue, una macchia di timo e rosmarino: un profumo che si ritrova anche nei vini.",
+   "say": "Intorno alle vigne cresce la <lang xml:lang=\"fr-FR\">garrigue</lang>, una macchia di timo e rosmarino: un profumo che si ritrova anche nei vini."
+  },
+  {
+   "scene": "grapes",
+   "text": "Le uve rosse sono quelle del Sud: Grenache, Syrah, Carignan, Mourvèdre e Cinsault.",
+   "say": "Le uve rosse sono quelle del Sud: <lang xml:lang=\"fr-FR\">Grenache</lang>, <lang xml:lang=\"fr-FR\">Syrah</lang>, <lang xml:lang=\"fr-FR\">Carignan</lang>, <lang xml:lang=\"fr-FR\">Mourvèdre</lang> e <lang xml:lang=\"fr-FR\">Cinsault</lang>."
+  },
+  {
+   "scene": "lake",
+   "text": "Per decenni ha prodotto più vino del necessario: era la prima fonte del «lago di vino» europeo. Poi ha puntato sulla qualità."
+  },
+  {
+   "scene": "limoux",
+   "text": "E a Limoux, secondo documenti del 1531, si faceva già un vino spumante: forse il più antico del mondo.",
+   "say": "E a <lang xml:lang=\"fr-FR\">Limoux</lang>, secondo documenti del millecinquecentotrentuno, si faceva già un vino spumante: forse il più antico del mondo."
+  },
+  {
+   "scene": "pay",
+   "text": "Sole, vento e garrigue: questa è la Linguadoca.",
+   "say": "Sole, vento e <lang xml:lang=\"fr-FR\">garrigue</lang>: questa è la Linguadoca."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
