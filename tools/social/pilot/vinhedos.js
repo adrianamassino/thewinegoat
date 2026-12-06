@@ -55,7 +55,7 @@ function shDo(t) { bgPaper(t, .12); calendarPage(540, 450, .55, pop(t, S.do + .0
   tag('la prima denominazione d’origine del Brasile', 540, 1080, pop(t, T.den + .1, .45), true, 28); }
 function shGrapes(t) { bgPaper(t, .12); grapes(320, 760, 1.15 * Math.min(1.05, pop(t, S.grapes + .1, .45)), MER, -.03, 3); tag('rossi: Merlot', 320, 1030, pop(t, T.mer - .2, .45), true, 36);
   grapes(780, 760, 1.15 * Math.min(1.05, pop(t, T.bia - .3, .45)), CH, .03, 4); tag('bianchi: Chardonnay', 780, 1030, pop(t, T.cha - .3, .45), true, 34); }
-function shBubbles(t) { bgPaper(t, .12); flute(380, 860, 1.25, pop(t, S.bubbles + .05, .45), t); bottleB(760, 860, 1.25, pop(t, T.met - .5, .45), { glass: '#2f3a24', capsule: '#c9a43c', label: '#f6ecd4', band: '#b8862b' });
+function shBubbles(t) { bgPaper(t, .12); flute(380, 860, 1.25, pop(t, S.bubbles + .05, .45), t); bottleB(760, 860, 1.25, pop(t, S.bubbles + .15, .45), { glass: '#2f3a24', capsule: '#c9a43c', label: '#f6ecd4', band: '#b8862b' });
   tag('spumanti', 380, 1180, pop(t, T.spu - .2, .45), true, 40); tag('metodo classico', 760, 1180, pop(t, T.met - .2, .45), false, 34); }
 function shPay(t) { hillsNight(t); for (let i = 0; i < 22; i++) sparkle(80 + rnd(i) * 920, 700 + rnd(i + 3) * 720, .4 + .4 * Math.sin(t * 2 + i), 6, 16); flute(860, 1230, .7, 1, t); glass(700, 1250, .7, RED[0], RED[1], .5, t);
   payTitle(TX.end1, TX.end2, t, S.pay - .1, T.p2 - .5); }

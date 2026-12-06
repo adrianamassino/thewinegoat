@@ -56,7 +56,7 @@ function shSoils(t) { const g = c.createLinearGradient(0, 0, 0, H); g.addColorSt
 function shReds(t) { bgPaper(t, .12); tag('uve di Bordeaux', 380, 420, pop(t, T.bdx - .2, .45), true, 36); grapes(240, 700, .9 * Math.min(1.05, pop(t, T.mer - .35, .45)), MER, -.04, 2); tag('Merlot', 240, 900, pop(t, T.mer - .25, .45), true, 32);
   grapes(520, 700, .9 * Math.min(1.05, pop(t, T.cab - .35, .45)), CAB, .02, 3); tag('Cabernet', 520, 900, pop(t, T.cab - .25, .45), true, 32);
   grapes(840, 760, 1.05 * Math.min(1.05, pop(t, T.syr - .35, .45)), SYR, .04, 4); tag('Syrah', 840, 990, pop(t, T.syr - .25, .45), true, 36);
-  const kg = pop(t, S.reds + .05, .45); if (kg > 0) { c.save(); c.translate(540, 1250); const z = Math.min(kg, 1.05); c.scale(z, z); glass(0, 0, .6, RED[0], RED[1], .55, t); c.restore(); } }
+  const kg = pop(t, S.reds + .05, .45), u = io(seg(t, T.mer - .75, T.mer - .25)); if (kg > 0) { c.save(); c.translate(540, lerp(800, 1250, u)); const z = Math.min(kg, 1.05) * lerp(1.15, .6, u); c.scale(z, z); glass(0, 0, 1, RED[0], RED[1], .55, t); c.restore(); } }
 function shChard(t) { bgPaper(t, .12); grapes(400, 760, 1.2 * Math.min(1.05, pop(t, S.chard + .05, .45)), CH, -.03, 5); tag('Chardonnay', 400, 1030, pop(t, T.cha - .3, .45), true, 42);
   const kg = pop(t, S.chard + .2, .45); if (kg > 0) { c.save(); c.translate(790, 860); const z = Math.min(kg, 1.05); c.scale(z, z); glass(0, 0, .72, WHITE[0], WHITE[1], .5, t); c.restore(); } tag('tra i bianchi', 790, 1100, pop(t, S.chard + .1, .45), false, 32); }
 function shPay(t) { nightBay(t); for (let i = 0; i < 22; i++) sparkle(80 + rnd(i) * 920, 700 + rnd(i + 3) * 720, .4 + .4 * Math.sin(t * 2 + i), 6, 16); glass(820, 1250, .8, RED[0], RED[1], .5, t); payTitle(TX.end1, TX.end2, t, S.pay - .1, T.p2 - .5); }

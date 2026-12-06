@@ -71,7 +71,9 @@ function shSun(t) { shield(t, io(seg(t, T.ven - .3, T.nor2 + .2)), pop(t, T.g300
   tag('≈ 300 giorni di sole', 540, 1300, pop(t, T.g300 - .2, .45), true, 38); }
 function shWhite(t) { bgPaper(t, .12); pie(380, 820, 190, .64 * io(seg(t, S.white + .1, T.p64 + .1)), pop(t, S.white + .05, .45), '#d9b44a'); tag('64% bianco', 380, 1080, pop(t, T.p64 - .1, .45), true, 36);
   const kg = pop(t, T.bia - .3, .45); if (kg > 0) { c.save(); c.translate(800, 860); const z = Math.min(kg, 1.05); c.scale(z, z); glass(0, 0, .7, WHITE[0], WHITE[1], .5, t); c.restore(); } }
-function shReds(t) { bgPaper(t, .12); tag('rossi tipici', 540, 420, pop(t, S.reds + .08, .45), true, 36); grapes(320, 780, 1.05 * Math.min(1.05, pop(t, T.sch - .4, .45)), SCH, -.03, 2); tag('Schiava', 320, 1030, pop(t, T.sch - .3, .45), true, 38);
+function shReds(t) { bgPaper(t, .12); tag('rossi tipici', 540, 420, pop(t, S.reds + .08, .45), true, 36);
+  { const kg = pop(t, S.reds + .05, .45), u = io(seg(t, T.sch - .7, T.sch - .2)); if (kg > 0) { c.save(); c.translate(540, lerp(800, 1250, u)); const z = Math.min(kg, 1.05) * lerp(1.15, .62, u); c.scale(z, z); glass(0, 0, 1, RED[0], RED[1], .55, t); c.restore(); } }
+  grapes(320, 780, 1.05 * Math.min(1.05, pop(t, T.sch - .4, .45)), SCH, -.03, 2); tag('Schiava', 320, 1030, pop(t, T.sch - .3, .45), true, 38);
   grapes(780, 780, 1.05 * Math.min(1.05, pop(t, T.lag - .4, .45)), LAG, .03, 5); tag('Lagrein', 780, 1030, pop(t, T.lag - .3, .45), true, 38); }
 function shPay(t) { nightAlps(t); for (let i = 0; i < 22; i++) sparkle(80 + rnd(i) * 920, 700 + rnd(i + 3) * 720, .4 + .4 * Math.sin(t * 2 + i), 6, 16); glass(860, 1250, .7, WHITE[0], WHITE[1], .5, t); glass(690, 1260, .7, RED[0], RED[1], .5, t);
   payTitle(TX.end1, TX.end2, t, S.pay - .1, T.p2 - .5); }
