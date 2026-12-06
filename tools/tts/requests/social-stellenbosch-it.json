@@ -1,5 +1,5 @@
 {
- "note": "reel stellenbosch (it)",
+ "note": "group 40 listen-back fixes",
  "clips": [
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -17,17 +17,16 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Molte vigne salgono sui pendii delle montagne, come il <lang xml:lang=\"en-GB\">Simonsberg</lang>.",
-   "ssml": "Molte vigne salgono sui pendii delle montagne, come il <lang xml:lang=\"en-GB\">Simonsberg</lang>."
+   "text": "Molte vigne salgono sui pendii delle montagne, come il Simonsberg."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "E da <lang xml:lang=\"en-GB\">False Bay</lang>, la baia a sud, arriva una brezza che rinfresca le estati.",
-   "ssml": "E da <lang xml:lang=\"en-GB\">False Bay</lang>, la baia a sud, arriva una brezza che rinfresca le estati."
+   "text": "E d’estate, da <lang xml:lang=\"en-GB\">False Bay</lang>, a sud, arriva una brezza fresca dal mare.",
+   "ssml": "E d’estate, da <lang xml:lang=\"en-GB\">False Bay</lang>, a sud, arriva una brezza fresca dal mare."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Tra i suoli ci sono granito, argilla e scisto."
+   "text": "Tra i suoli ci sono granito, scisto e argilla."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -36,8 +35,8 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Montagne, mare e <lang xml:lang=\"fr-FR\">Cabernet</lang>.",
-   "ssml": "Montagne, mare e <lang xml:lang=\"fr-FR\">Cabernet</lang>."
+   "text": "Montagne, mare, e <lang xml:lang=\"fr-FR\">Cabernet</lang>.",
+   "ssml": "Montagne, mare, e <lang xml:lang=\"fr-FR\">Cabernet</lang>."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",

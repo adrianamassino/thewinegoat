@@ -10,7 +10,7 @@
   "size": "circa 11.500 ettari · oltre il 13% del Sudafrica",
   "mountains": "i pendii del Simonsberg",
   "bay": "False Bay: brezza d’estate",
-  "soils": "granito · argilla · scisto",
+  "soils": "granito · scisto · argilla",
   "cab": "Cabernet Sauvignon",
   "end1": "Montagne, mare",
   "end2": "e Cabernet"
@@ -33,17 +33,16 @@
   },
   {
    "scene": "mountains",
-   "text": "Molte vigne salgono sui pendii delle montagne, come il Simonsberg.",
-   "say": "Molte vigne salgono sui pendii delle montagne, come il <lang xml:lang=\"en-GB\">Simonsberg</lang>."
+   "text": "Molte vigne salgono sui pendii delle montagne, come il Simonsberg."
   },
   {
    "scene": "bay",
-   "text": "E da False Bay, la baia a sud, arriva una brezza che rinfresca le estati.",
-   "say": "E da <lang xml:lang=\"en-GB\">False Bay</lang>, la baia a sud, arriva una brezza che rinfresca le estati."
+   "text": "E d’estate, da False Bay, a sud, arriva una brezza fresca dal mare.",
+   "say": "E d’estate, da <lang xml:lang=\"en-GB\">False Bay</lang>, a sud, arriva una brezza fresca dal mare."
   },
   {
    "scene": "soils",
-   "text": "Tra i suoli ci sono granito, argilla e scisto."
+   "text": "Tra i suoli ci sono granito, scisto e argilla."
   },
   {
    "scene": "cab",
@@ -53,7 +52,7 @@
   {
    "scene": "pay",
    "text": "Montagne, mare e Cabernet.",
-   "say": "Montagne, mare e <lang xml:lang=\"fr-FR\">Cabernet</lang>."
+   "say": "Montagne, mare, e <lang xml:lang=\"fr-FR\">Cabernet</lang>."
   },
   {
    "scene": "ask",

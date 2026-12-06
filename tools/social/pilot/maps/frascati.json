@@ -1,0 +1,48 @@
+{
+ "var": "FRASCATIMAP",
+ "boxes": {
+  "fr": {
+   "lon": [
+    12.2,
+    12.95
+   ],
+   "lat": [
+    41.62,
+    42.02
+   ],
+   "w": 1000,
+   "tol": 0.0005,
+   "countries": [
+    "ITA"
+   ],
+   "regions": {},
+   "provinces": {
+    "ITA": [
+     "Roma",
+     "Latina"
+    ]
+   },
+   "rivers": [
+    "Tevere"
+   ],
+   "pts": {
+    "roma": [
+     12.4964,
+     41.9028
+    ],
+    "frascati": [
+     12.6806,
+     41.8086
+    ],
+    "albano": [
+     12.665,
+     41.748
+    ],
+    "nemi": [
+     12.705,
+     41.713
+    ]
+   }
+  }
+ }
+}

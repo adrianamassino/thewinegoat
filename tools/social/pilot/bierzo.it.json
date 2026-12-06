@@ -6,10 +6,10 @@
  "labels": {
   "a1": "Bierzo",
   "a2": "la Mencía tra le montagne",
-  "mencia": "Mencía: circa il 70% dell’uva",
+  "mencia": "Mencía: oltre due terzi dell’uva",
   "godello": "Godello",
   "camino": "il Cammino di Santiago · i monasteri",
-  "ancient": "2.000 anni fa: Plinio il Vecchio e Strabone",
+  "ancient": "2.000 anni fa: Strabone e Plinio il Vecchio",
   "soils": "ardesia · quarzite · argilla",
   "classif": "dal 2019: villaggio e singolo vigneto in etichetta",
   "end1": "Mencía, ardesia",
@@ -23,8 +23,8 @@
   },
   {
    "scene": "mencia",
-   "text": "Qui regna la Mencía: circa il 70% dell’uva.",
-   "say": "Qui regna la <lang xml:lang=\"es-ES\">Mencía</lang>: circa il settanta per cento dell’uva."
+   "text": "Qui regna la Mencía: più di due terzi dell’uva.",
+   "say": "Qui regna la <lang xml:lang=\"es-ES\">Mencía</lang>: più di due terzi dell’uva."
   },
   {
    "scene": "godello",
@@ -33,11 +33,11 @@
   },
   {
    "scene": "camino",
-   "text": "La attraversa il Cammino di Santiago, e i monasteri medievali lungo la strada hanno diffuso la vite."
+   "text": "Qui passa il Cammino di Santiago, e nel Medioevo i monasteri hanno diffuso le vigne."
   },
   {
    "scene": "ancient",
-   "text": "Già duemila anni fa ne scrivevano Plinio il Vecchio e Strabone."
+   "text": "Già duemila anni fa ne scrivevano Strabone e Plinio il Vecchio."
   },
   {
    "scene": "soils",

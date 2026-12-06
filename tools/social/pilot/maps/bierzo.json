@@ -1,0 +1,122 @@
+{
+ "var": "BIERZOMAP",
+ "boxes": {
+  "es": {
+   "lon": [
+    -9.6,
+    3.6
+   ],
+   "lat": [
+    35.8,
+    44.0
+   ],
+   "w": 1000,
+   "tol": 0.01,
+   "countries": [
+    "ESP",
+    "PRT",
+    "FRA"
+   ],
+   "regions": {},
+   "provinces": {
+    "ESP": [
+     "León",
+     "Lugo",
+     "Orense",
+     "Pontevedra",
+     "La Coruña"
+    ]
+   },
+   "rivers": [],
+   "pts": {
+    "ponferrada": [
+     -6.5981,
+     42.5499
+    ],
+    "santiago": [
+     -8.5448,
+     42.8782
+    ],
+    "madrid": [
+     -3.7038,
+     40.4168
+    ],
+    "sjpp": [
+     -1.235,
+     43.163
+    ],
+    "pamplona": [
+     -1.6432,
+     42.8125
+    ],
+    "logrono": [
+     -2.4449,
+     42.4627
+    ],
+    "burgos": [
+     -3.6969,
+     42.3439
+    ],
+    "leon": [
+     -5.5671,
+     42.5987
+    ],
+    "astorga": [
+     -6.0563,
+     42.4589
+    ],
+    "villafranca": [
+     -6.8106,
+     42.6058
+    ],
+    "cebreiro": [
+     -7.0434,
+     42.7078
+    ],
+    "sarria": [
+     -7.4141,
+     42.7808
+    ]
+   }
+  },
+  "bz": {
+   "lon": [
+    -7.3,
+    -6.1
+   ],
+   "lat": [
+    42.3,
+    42.9
+   ],
+   "w": 1000,
+   "tol": 0.0008,
+   "countries": [
+    "ESP"
+   ],
+   "regions": {},
+   "provinces": {
+    "ESP": [
+     "León",
+     "Lugo",
+     "Orense",
+     "Asturias"
+    ]
+   },
+   "rivers": [],
+   "pts": {
+    "ponferrada": [
+     -6.5981,
+     42.5499
+    ],
+    "villafranca": [
+     -6.8106,
+     42.6058
+    ],
+    "cacabelos": [
+     -6.7275,
+     42.6
+    ]
+   }
+  }
+ }
+}

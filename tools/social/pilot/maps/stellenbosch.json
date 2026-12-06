@@ -1,0 +1,83 @@
+{
+ "var": "STELLENBOSCHMAP",
+ "boxes": {
+  "za": {
+   "lon": [
+    15.5,
+    33.5
+   ],
+   "lat": [
+    -35.2,
+    -21.8
+   ],
+   "w": 1000,
+   "tol": 0.01,
+   "countries": [
+    "ZAF",
+    "NAM",
+    "BWA",
+    "ZWE",
+    "MOZ",
+    "LSO",
+    "SWZ"
+   ],
+   "regions": {},
+   "provinces": {
+    "ZAF": [
+     "Western Cape"
+    ]
+   },
+   "rivers": [],
+   "pts": {
+    "stellenbosch": [
+     18.8602,
+     -33.9321
+    ],
+    "capetown": [
+     18.4241,
+     -33.9249
+    ]
+   }
+  },
+  "st": {
+   "lon": [
+    18.25,
+    19.25
+   ],
+   "lat": [
+    -34.4,
+    -33.65
+   ],
+   "w": 1000,
+   "tol": 0.0006,
+   "countries": [
+    "ZAF"
+   ],
+   "regions": {},
+   "provinces": {},
+   "rivers": [],
+   "pts": {
+    "stellenbosch": [
+     18.8602,
+     -33.9321
+    ],
+    "capetown": [
+     18.4241,
+     -33.9249
+    ],
+    "constantia": [
+     18.4269,
+     -34.0186
+    ],
+    "simonsberg": [
+     18.93,
+     -33.85
+    ],
+    "falsebay": [
+     18.72,
+     -34.2
+    ]
+   }
+  }
+ }
+}

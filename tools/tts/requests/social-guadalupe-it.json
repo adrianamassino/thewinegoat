@@ -1,5 +1,5 @@
 {
- "note": "reel guadalupe (it)",
+ "note": "group 40 listen-back fixes",
  "clips": [
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -25,8 +25,8 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Dominano le uve di <lang xml:lang=\"fr-FR\">Bordeaux</lang>, ma si coltivano anche Nebbiolo e <lang xml:lang=\"es-ES\">Tempranillo</lang>.",
-   "ssml": "Dominano le uve di <lang xml:lang=\"fr-FR\">Bordeaux</lang>, ma si coltivano anche Nebbiolo e <lang xml:lang=\"es-ES\">Tempranillo</lang>."
+   "text": "Dominano le uve di <lang xml:lang=\"fr-FR\">Bordeaux</lang>, ma si coltivano anche il Nebbiolo e il <lang xml:lang=\"es-ES\">Tempranillo</lang>.",
+   "ssml": "Dominano le uve di <lang xml:lang=\"fr-FR\">Bordeaux</lang>, ma si coltivano anche il Nebbiolo e il <lang xml:lang=\"es-ES\">Tempranillo</lang>."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",

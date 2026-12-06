@@ -1,0 +1,73 @@
+{
+ "var": "NEMEAMAP",
+ "boxes": {
+  "gr": {
+   "lon": [
+    19.5,
+    28.5
+   ],
+   "lat": [
+    34.7,
+    41.9
+   ],
+   "w": 1000,
+   "tol": 0.006,
+   "countries": [
+    "GRC",
+    "ALB",
+    "MKD",
+    "BGR",
+    "TUR"
+   ],
+   "regions": {},
+   "provinces": {
+    "GRC": [
+     "Peloponnisos"
+    ]
+   },
+   "rivers": [],
+   "pts": {
+    "nemea": [
+     22.66,
+     37.82
+    ],
+    "athens": [
+     23.7275,
+     37.9838
+    ]
+   }
+  },
+  "nm": {
+   "lon": [
+    22.25,
+    23.15
+   ],
+   "lat": [
+    37.55,
+    38.1
+   ],
+   "w": 1000,
+   "tol": 0.0006,
+   "countries": [
+    "GRC"
+   ],
+   "regions": {},
+   "provinces": {
+    "GRC": [
+     "Peloponnisos"
+    ]
+   },
+   "rivers": [],
+   "pts": {
+    "nemea": [
+     22.66,
+     37.82
+    ],
+    "corinth": [
+     22.93,
+     37.94
+    ]
+   }
+  }
+ }
+}
