@@ -127,7 +127,7 @@ function snowflake(x, y, r, a = 1, col = '#fff') { c.save(); c.translate(x, y); 
   c.restore(); }
 function sun(x, y, r, t) { c.save(); c.translate(x, y); c.fillStyle = K.sun; c.beginPath(); c.arc(0, 0, r, 0, 7); c.fill(); c.strokeStyle = K.sun; c.lineWidth = 6; c.lineCap = 'round';
   for (let i = 0; i < 10; i++) { const an = i / 10 * 7 + t * .4; c.beginPath(); c.moveTo(Math.cos(an) * (r + 10), Math.sin(an) * (r + 10)); c.lineTo(Math.cos(an) * (r + 26), Math.sin(an) * (r + 26)); c.stroke(); } c.restore(); }
-function moon(x, y, r) { c.save(); c.translate(x, y); c.fillStyle = '#f1e7c4'; c.beginPath(); c.arc(0, 0, r, 0, 7); c.fill(); c.globalCompositeOperation = 'destination-out'; c.beginPath(); c.arc(r * .45, -r * .3, r * .85, 0, 7); c.fill(); c.restore(); }
+function moon(x, y, r) { c.save(); c.translate(x, y); c.beginPath(); c.arc(0, 0, r, 0, 7); c.clip(); c.beginPath(); c.arc(0, 0, r, 0, Math.PI * 2, false); c.moveTo(r * 1.3, -r * .3); c.arc(r * .45, -r * .3, r * .85, 0, Math.PI * 2, true); c.fillStyle = '#f1e7c4'; c.fill('nonzero'); c.restore(); }   // a crescent, cut without erasing what lies behind it
 function cloud(x, y, s, t) { c.save(); c.translate(x, y); c.scale(s, s); c.fillStyle = '#9aa7b0';
   [[-40, 0, 34], [0, -18, 42], [42, 0, 32], [10, 10, 34]].forEach(([a, b, r]) => { c.beginPath(); c.arc(a, b, r, 0, 7); c.fill(); });
   c.strokeStyle = '#5f86a8'; c.lineWidth = 6; c.lineCap = 'round'; for (let i = 0; i < 4; i++) { const yy = 46 + ((t * 120 + i * 22) % 50); c.beginPath(); c.moveTo(-36 + i * 24, yy); c.lineTo(-44 + i * 24, yy + 16); c.stroke(); } c.restore(); }

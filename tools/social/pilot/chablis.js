@@ -21,6 +21,7 @@ const T = {
 };
 const CHD = ['#e8e48e', '#b8b04a'], WHITE = ['#f0ecb0', '#d8d07a'];
 /* ---------- drawings ---------- */
+function crescent(x, y, r, bg) { c.save(); c.fillStyle = '#f1e7c4'; c.beginPath(); c.arc(x, y, r, 0, 7); c.fill(); c.fillStyle = bg; c.beginPath(); c.arc(x + r * .45, y - r * .3, r * .85, 0, 7); c.fill(); c.restore(); }
 function fadeB(y0, y1) { const g = c.createLinearGradient(0, y0, 0, y1); g.addColorStop(0, 'rgba(246,236,212,0)'); g.addColorStop(1, K.paper); c.fillStyle = g; c.fillRect(0, y0, W, H - y0); }
 function fossilOyster(x, y, s, rot, a) {   // a small fossil oyster: a curved, ridged shell like a comma
   if (a <= 0) return; c.save(); c.globalAlpha = a; c.translate(x, y); c.rotate(rot); c.scale(s, s); c.fillStyle = '#f8f2e0'; c.strokeStyle = 'rgba(120,100,70,.55)'; c.lineWidth = 3;
