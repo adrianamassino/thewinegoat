@@ -1,0 +1,92 @@
+{
+ "id": "fingerlakes",
+ "lang": "it",
+ "topic": "fingerlakes",
+ "labels": {
+  "a1": "Finger Lakes",
+  "a2": "il Riesling dei laghi",
+  "glacier": "scavati dai ghiacciai · fondo sotto il livello del mare",
+  "effect": "vicino ai laghi: da 5 a 8 °C in più",
+  "seneca": "Seneca: il più profondo",
+  "history": "anni ’50: «le viti europee non resistono»",
+  "riesling": "Riesling",
+  "ava": "dal 1982: zona viticola riconosciuta",
+  "end1": "Laghi profondi,",
+  "end2": "Riesling freschi"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Nello stato di New York ci sono undici laghi lunghi e stretti, come dita: i Finger Lakes.",
+   "t": 0.35,
+   "d": 5.317
+  },
+  {
+   "i": 1,
+   "scene": "glacier",
+   "text": "Li hanno scavati i ghiacciai, e sono così profondi che il fondo scende sotto il livello del mare.",
+   "t": 6.087,
+   "d": 4.989
+  },
+  {
+   "i": 2,
+   "scene": "effect",
+   "text": "L’acqua accumula calore: vicino alle rive le vigne possono stare da cinque a otto gradi più al caldo.",
+   "t": 11.496,
+   "d": 5.49
+  },
+  {
+   "i": 3,
+   "scene": "seneca",
+   "text": "Il lago Seneca, il più profondo, ghiaccia solo di rado.",
+   "t": 17.406,
+   "d": 3.626
+  },
+  {
+   "i": 4,
+   "scene": "history",
+   "text": "Fino agli anni Cinquanta si pensava che le viti europee non potessero resistere a questo freddo.",
+   "t": 21.452,
+   "d": 4.766
+  },
+  {
+   "i": 5,
+   "scene": "riesling",
+   "text": "Oggi la loro uva più famosa è il Riesling.",
+   "t": 26.639,
+   "d": 2.536
+  },
+  {
+   "i": 6,
+   "scene": "ava",
+   "text": "E dal 1982 sono una zona viticola americana riconosciuta.",
+   "t": 29.595,
+   "d": 4.196
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Laghi profondi, Riesling freschi.",
+   "t": 34.211,
+   "d": 2.484
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 37.395,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 39.196,
+   "d": 5.154
+  }
+ ],
+ "dur": 47.55,
+ "voiceEnd": 44.35
+}

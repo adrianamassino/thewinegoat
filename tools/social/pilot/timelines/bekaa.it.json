@@ -1,0 +1,92 @@
+{
+ "id": "bekaa",
+ "lang": "it",
+ "topic": "bekaa",
+ "labels": {
+  "a1": "Valle della Bekaa",
+  "a2": "il vino del Libano",
+  "size": "circa 120 km · in media 1.000 m",
+  "climate": "estate senza pioggia · sole quasi tutto l’anno",
+  "phoen": "i Fenici e il vino",
+  "bacchus": "Baalbek: il tempio detto di Bacco",
+  "jesuits": "1857: il Cinsault",
+  "grapes": "Cinsault · Cabernet Sauvignon · Obeidi · Merwah",
+  "end1": "Vino antico,",
+  "end2": "tra due montagne"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In Libano, tra due catene di montagne, c’è la valle dove nasce gran parte del vino del Paese: la Bekaa.",
+   "t": 0.35,
+   "d": 6.155
+  },
+  {
+   "i": 1,
+   "scene": "size",
+   "text": "È lunga circa 120 chilometri, e in media sta a un chilometro d’altezza.",
+   "t": 6.925,
+   "d": 4.411
+  },
+  {
+   "i": 2,
+   "scene": "climate",
+   "text": "D’estate non piove quasi mai, e il sole splende quasi tutto l’anno.",
+   "t": 11.756,
+   "d": 3.951
+  },
+  {
+   "i": 3,
+   "scene": "phoen",
+   "text": "Già i Fenici portavano il vino in tutto il Mediterraneo.",
+   "t": 16.127,
+   "d": 3.103
+  },
+  {
+   "i": 4,
+   "scene": "bacchus",
+   "text": "E a Baalbek, nella valle, c’è un grande tempio romano detto di Bacco: sulla pietra sono scolpite delle viti.",
+   "t": 19.65,
+   "d": 6.371
+  },
+  {
+   "i": 5,
+   "scene": "jesuits",
+   "text": "Nel 1857 i gesuiti vi piantarono il Cinsault.",
+   "t": 26.442,
+   "d": 3.732
+  },
+  {
+   "i": 6,
+   "scene": "grapes",
+   "text": "Oggi accanto al Cinsault ci sono il Cabernet Sauvignon e uve bianche del posto, come l’Obeidi e il Merwah.",
+   "t": 30.594,
+   "d": 5.747
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Vino antico, tra due montagne.",
+   "t": 36.76,
+   "d": 2.407
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 39.867,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 41.669,
+   "d": 5.154
+  }
+ ],
+ "dur": 50.02,
+ "voiceEnd": 46.82
+}

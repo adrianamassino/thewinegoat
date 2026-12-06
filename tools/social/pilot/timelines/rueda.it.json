@@ -1,0 +1,84 @@
+{
+ "id": "rueda",
+ "lang": "it",
+ "topic": "rueda",
+ "labels": {
+  "a1": "Rueda",
+  "a2": "la terra del Verdejo",
+  "fair": "Quattrocento: la fiera di Medina del Campo",
+  "saved": "dopo la fillossera: il Verdejo salvato",
+  "do": "dal 1980 · Verdejo: oltre l’85% delle vigne",
+  "soils": "600-800 m · ciottoli del fiume",
+  "climate": "continentale · circa 2.600 ore di sole",
+  "end1": "Verdejo,",
+  "end2": "ciottoli e sole"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In Spagna, nella valle del Duero, c’è la casa di un’uva bianca famosa: il Verdejo. Siamo a Rueda.",
+   "t": 0.35,
+   "d": 6.502
+  },
+  {
+   "i": 1,
+   "scene": "fair",
+   "text": "Già nel Quattrocento i suoi vini si vendevano alla grande fiera di Medina del Campo.",
+   "t": 7.272,
+   "d": 4.157
+  },
+  {
+   "i": 2,
+   "scene": "saved",
+   "text": "Dopo la fillossera, il Verdejo rischiò di sparire; poi è stato salvato e ripiantato.",
+   "t": 11.849,
+   "d": 5.213
+  },
+  {
+   "i": 3,
+   "scene": "do",
+   "text": "Dal 1980 Rueda è una denominazione d’origine, e oggi il Verdejo copre più dell’85% delle vigne.",
+   "t": 17.481,
+   "d": 7.029
+  },
+  {
+   "i": 4,
+   "scene": "soils",
+   "text": "Le vigne stanno tra 600 e 800 metri, su terreni pieni di ciottoli lasciati dal fiume.",
+   "t": 24.93,
+   "d": 5.302
+  },
+  {
+   "i": 5,
+   "scene": "climate",
+   "text": "Il clima è continentale: d’estate fa caldo e secco, d’inverno fa freddo, e ci sono circa 2.600 ore di sole l’anno.",
+   "t": 30.652,
+   "d": 7.383
+  },
+  {
+   "i": 6,
+   "scene": "pay",
+   "text": "Verdejo, ciottoli e sole.",
+   "t": 38.456,
+   "d": 2.12
+  },
+  {
+   "i": 7,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 41.275,
+   "d": 0.902
+  },
+  {
+   "i": 8,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 43.077,
+   "d": 5.154
+  }
+ ],
+ "dur": 51.43,
+ "voiceEnd": 48.23
+}

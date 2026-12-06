@@ -1,0 +1,92 @@
+{
+ "id": "ticino",
+ "lang": "it",
+ "topic": "ticino",
+ "labels": {
+  "a1": "Ticino",
+  "a2": "il Merlot che parla italiano",
+  "y1906": "1906: il Merlot uva principale",
+  "share": "Merlot: circa il 70% delle vigne",
+  "area": "circa 1.200 ettari",
+  "rain": "1.500-2.200 mm l’anno · pochi giorni di pioggia",
+  "bianco": "Merlot bianco: uva rossa, senza bucce",
+  "bondola": "Bondola",
+  "end1": "Il Merlot",
+  "end2": "che parla italiano"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Nella Svizzera italiana, tra il Lago Maggiore e il Lago di Lugano, c’è una terra di Merlot: il Ticino.",
+   "t": 0.35,
+   "d": 6.16
+  },
+  {
+   "i": 1,
+   "scene": "y1906",
+   "text": "Nel 1906, dopo la fillossera, il cantone scelse il Merlot come uva principale.",
+   "t": 6.93,
+   "d": 5.582
+  },
+  {
+   "i": 2,
+   "scene": "share",
+   "text": "Oggi il Merlot copre circa il 70% delle vigne.",
+   "t": 12.932,
+   "d": 3.275
+  },
+  {
+   "i": 3,
+   "scene": "area",
+   "text": "In tutto, le vigne sono circa 1.200 ettari.",
+   "t": 16.627,
+   "d": 3.44
+  },
+  {
+   "i": 4,
+   "scene": "rain",
+   "text": "Piove molto, tra 1.500 e 2.200 millimetri l’anno, ma in pochi giorni: per il resto c’è tanto sole.",
+   "t": 20.488,
+   "d": 6.934
+  },
+  {
+   "i": 5,
+   "scene": "bianco",
+   "text": "E c’è perfino il Merlot bianco: si fa con uva rossa, separando subito il succo dalle bucce.",
+   "t": 27.842,
+   "d": 5.398
+  },
+  {
+   "i": 6,
+   "scene": "bondola",
+   "text": "Ma resiste anche un’uva antica del posto: la Bondola.",
+   "t": 33.661,
+   "d": 3.309
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Il Merlot che parla italiano.",
+   "t": 37.39,
+   "d": 1.717
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 39.807,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 41.608,
+   "d": 5.154
+  }
+ ],
+ "dur": 49.96,
+ "voiceEnd": 46.76
+}

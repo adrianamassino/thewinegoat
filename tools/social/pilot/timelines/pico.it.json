@@ -1,0 +1,92 @@
+{
+ "id": "pico",
+ "lang": "it",
+ "topic": "pico",
+ "labels": {
+  "a1": "Pico",
+  "a2": "vigne tra muri di lava",
+  "unesco": "patrimonio dell’UNESCO dal 2004",
+  "currais": "currais: recinti contro vento e mare",
+  "basalt": "basalto: la pietra della lava",
+  "history": "fine del Quattrocento: i primi coloni",
+  "verdelho": "Verdelho",
+  "mountain": "il Pico: la montagna più alta del Portogallo",
+  "end1": "Vigne di lava,",
+  "end2": "in mezzo all’oceano"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In mezzo all’Atlantico, sull’isola di Pico, nelle Azzorre, le vigne crescono tra muri di pietra nera.",
+   "t": 0.35,
+   "d": 5.994
+  },
+  {
+   "i": 1,
+   "scene": "unesco",
+   "text": "Dal 2004 questo paesaggio è patrimonio dell’UNESCO.",
+   "t": 6.764,
+   "d": 3.319
+  },
+  {
+   "i": 2,
+   "scene": "currais",
+   "text": "Migliaia di piccoli recinti, i currais, proteggono le viti dal vento e dagli spruzzi del mare.",
+   "t": 10.503,
+   "d": 5.548
+  },
+  {
+   "i": 3,
+   "scene": "basalt",
+   "text": "I muri sono fatti di basalto: la pietra nera della lava.",
+   "t": 16.471,
+   "d": 3.359
+  },
+  {
+   "i": 4,
+   "scene": "history",
+   "text": "La vite arrivò qui alla fine del Quattrocento, con i primi coloni portoghesi.",
+   "t": 20.249,
+   "d": 4.313
+  },
+  {
+   "i": 5,
+   "scene": "verdelho",
+   "text": "E nell’Ottocento il Verdelho di Pico era famoso anche fuori dall’isola.",
+   "t": 24.982,
+   "d": 3.629
+  },
+  {
+   "i": 6,
+   "scene": "mountain",
+   "text": "Sopra le vigne si alza il vulcano Pico: la montagna più alta del Portogallo.",
+   "t": 29.032,
+   "d": 4.666
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Vigne di lava, in mezzo all’oceano.",
+   "t": 34.117,
+   "d": 2.603
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 37.42,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 39.222,
+   "d": 5.154
+  }
+ ],
+ "dur": 47.58,
+ "voiceEnd": 44.38
+}
