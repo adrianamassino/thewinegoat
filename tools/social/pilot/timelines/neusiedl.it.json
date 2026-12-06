@@ -1,0 +1,92 @@
+{
+ "id": "neusiedl",
+ "lang": "it",
+ "topic": "neusiedl",
+ "labels": {
+  "a1": "Lago di Neusiedl",
+  "a2": "il lago basso dei vini dolci",
+  "size": "oltre 300 km² · profondo al massimo 1,8 m",
+  "border": "Austria e Ungheria · UNESCO dal 2001",
+  "climate": "clima pannonico: estati calde e secche, autunni miti",
+  "mist": "nebbie d’autunno → muffa nobile",
+  "sweet": "Ruster Ausbruch: la prima DAC solo per vini dolci",
+  "zweigelt": "Zweigelt",
+  "end1": "Un lago basso,",
+  "end2": "e vini nati dalla nebbia"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Al confine tra Austria e Ungheria c’è un grande lago della steppa, circondato dalle vigne: il lago di Neusiedl.",
+   "t": 0.35,
+   "d": 6.253
+  },
+  {
+   "i": 1,
+   "scene": "size",
+   "text": "È grande più di 300 chilometri quadrati, ma è profondo al massimo un metro e ottanta.",
+   "t": 7.023,
+   "d": 4.841
+  },
+  {
+   "i": 2,
+   "scene": "border",
+   "text": "Una parte del lago è in Ungheria, e dal 2001 il paesaggio è patrimonio dell’UNESCO.",
+   "t": 12.285,
+   "d": 5.219
+  },
+  {
+   "i": 3,
+   "scene": "climate",
+   "text": "Il clima è pannonico: d’estate fa caldo e secco, e l’autunno è mite.",
+   "t": 17.924,
+   "d": 4.646
+  },
+  {
+   "i": 4,
+   "scene": "mist",
+   "text": "In autunno, sul lago si formano nebbie che favoriscono la muffa nobile.",
+   "t": 22.99,
+   "d": 4.21
+  },
+  {
+   "i": 5,
+   "scene": "sweet",
+   "text": "Così nascono vini dolci come il Ruster Ausbruch: la prima denominazione austriaca dedicata solo ai vini dolci.",
+   "t": 27.62,
+   "d": 6.386
+  },
+  {
+   "i": 6,
+   "scene": "zweigelt",
+   "text": "E il rosso simbolo della zona è lo Zweigelt.",
+   "t": 34.426,
+   "d": 2.559
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Un lago basso, e vini nati dalla nebbia.",
+   "t": 37.405,
+   "d": 2.719
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 40.824,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 42.626,
+   "d": 5.154
+  }
+ ],
+ "dur": 50.98,
+ "voiceEnd": 47.78
+}

@@ -1,0 +1,92 @@
+{
+ "id": "roero",
+ "lang": "it",
+ "topic": "roero",
+ "labels": {
+  "a1": "Roero",
+  "a2": "la terra dell’Arneis",
+  "sand": "suoli sabbiosi · un antico mare",
+  "rocche": "le rocche: ripide scarpate",
+  "arneis": "Arneis: qui almeno dal Quattrocento",
+  "lost": "anni Settanta: poco più di 10 ettari",
+  "birds": "accanto al Nebbiolo, per gli uccelli (si racconta)",
+  "docg": "DOCG dal 2004 · Arneis e rosso da Nebbiolo",
+  "end1": "Sabbia, rocche",
+  "end2": "e Arneis"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Di fronte alle Langhe, dall’altra parte del Tanaro, c’è il Roero: la terra dell’Arneis.",
+   "t": 0.35,
+   "d": 5.301
+  },
+  {
+   "i": 1,
+   "scene": "sand",
+   "text": "I suoli sono sabbiosi: qui, milioni di anni fa, c’era il mare.",
+   "t": 6.071,
+   "d": 4.513
+  },
+  {
+   "i": 2,
+   "scene": "rocche",
+   "text": "E le colline sono tagliate da ripide scarpate: le rocche.",
+   "t": 11.004,
+   "d": 3.549
+  },
+  {
+   "i": 3,
+   "scene": "arneis",
+   "text": "L’Arneis è un’uva bianca antica: qui si coltiva almeno dal Quattrocento.",
+   "t": 14.974,
+   "d": 4.449
+  },
+  {
+   "i": 4,
+   "scene": "lost",
+   "text": "Ma negli anni Settanta ne restavano poco più di dieci ettari.",
+   "t": 19.843,
+   "d": 3.278
+  },
+  {
+   "i": 5,
+   "scene": "birds",
+   "text": "Si racconta che un tempo la piantassero accanto al Nebbiolo, per attirare gli uccelli e salvare l’uva rossa.",
+   "t": 23.54,
+   "d": 5.492
+  },
+  {
+   "i": 6,
+   "scene": "docg",
+   "text": "Oggi il Roero è DOCG, dal 2004: per l’Arneis e per il rosso, fatto con il Nebbiolo.",
+   "t": 29.453,
+   "d": 6.81
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Sabbia, rocche e Arneis.",
+   "t": 36.683,
+   "d": 1.995
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 39.377,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 41.179,
+   "d": 5.154
+  }
+ ],
+ "dur": 49.53,
+ "voiceEnd": 46.33
+}

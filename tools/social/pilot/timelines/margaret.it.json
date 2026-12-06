@@ -1,0 +1,92 @@
+{
+ "id": "margaret",
+ "lang": "it",
+ "topic": "margaret",
+ "labels": {
+  "a1": "Margaret River",
+  "a2": "Cabernet e Chardonnay sull’Oceano Indiano",
+  "maritime": "la più marittima delle grandi zone australiane",
+  "rain": "piogge d’inverno · estati secche",
+  "first": "1967: il primo vigneto commerciale moderno",
+  "small": "circa 2% dell’uva · oltre 20% dei vini di qualità",
+  "size": "circa 5.800 ettari",
+  "grapes": "Cabernet Sauvignon · Chardonnay",
+  "end1": "Cabernet e Chardonnay",
+  "end2": "sull’Oceano Indiano"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Nel sud-ovest dell’Australia, affacciata sull’Oceano Indiano, c’è una zona del vino famosa: Margaret River.",
+   "t": 0.35,
+   "d": 6.619
+  },
+  {
+   "i": 1,
+   "scene": "maritime",
+   "text": "Tra le grandi zone del vino dell’Australia, è quella più influenzata dal mare.",
+   "t": 7.389,
+   "d": 4.306
+  },
+  {
+   "i": 2,
+   "scene": "rain",
+   "text": "Piove soprattutto d’inverno, mentre l’estate è secca.",
+   "t": 12.116,
+   "d": 3.246
+  },
+  {
+   "i": 3,
+   "scene": "first",
+   "text": "Il primo vigneto commerciale moderno fu piantato nel 1967, con Cabernet Sauvignon e Malbec: quelle viti ci sono ancora.",
+   "t": 15.782,
+   "d": 7.939
+  },
+  {
+   "i": 4,
+   "scene": "size",
+   "text": "Oggi le vigne coprono circa 5.800 ettari.",
+   "t": 24.141,
+   "d": 3.243
+  },
+  {
+   "i": 5,
+   "scene": "small",
+   "text": "Dà solo il 2% dell’uva australiana, ma oltre il 20% del mercato dei vini di qualità.",
+   "t": 27.804,
+   "d": 5.546
+  },
+  {
+   "i": 6,
+   "scene": "grapes",
+   "text": "Ed è famosa soprattutto per il Cabernet Sauvignon e lo Chardonnay.",
+   "t": 33.769,
+   "d": 3.222
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Cabernet e Chardonnay, sull’Oceano Indiano.",
+   "t": 37.411,
+   "d": 2.877
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 40.988,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 42.79,
+   "d": 5.154
+  }
+ ],
+ "dur": 51.14,
+ "voiceEnd": 47.94
+}
