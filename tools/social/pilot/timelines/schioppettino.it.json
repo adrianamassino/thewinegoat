@@ -1,0 +1,100 @@
+{
+ "id": "schioppettino",
+ "lang": "it",
+ "topic": "schioppettino",
+ "labels": {
+  "a1": "Schioppettino",
+  "a2": "il rosso salvato per un soffio",
+  "name": "«schioppo»: il colpo di fucile",
+  "old": "1282: già servito a un matrimonio",
+  "crisi": "dopo la fillossera: uve francesi",
+  "poche": "anni Sessanta: meno di 100 viti",
+  "rinascita": "1978: si torna a piantarlo · provincia di Udine",
+  "prepotto": "Prepotto · sottozona dal 2008",
+  "pepe": "una nota tipica: il pepe",
+  "end1": "Un rosso",
+  "end2": "salvato per un soffio"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In Friuli, al confine con la Slovenia, c’è un rosso dal nome curioso: lo Schioppettino.",
+   "t": 0.35,
+   "d": 5.516
+  },
+  {
+   "i": 1,
+   "scene": "name",
+   "text": "Il nome ricorda lo «schioppo», il colpo di fucile: forse per gli acini croccanti, o per il vino che un tempo faceva saltare i tappi.",
+   "t": 6.286,
+   "d": 7.564
+  },
+  {
+   "i": 2,
+   "scene": "old",
+   "text": "Un documento del 1282 lo cita già, servito a un matrimonio.",
+   "t": 14.271,
+   "d": 4.513
+  },
+  {
+   "i": 3,
+   "scene": "crisi",
+   "text": "Dopo la fillossera, al suo posto si piantarono uve francesi, e lo Schioppettino quasi scomparve.",
+   "t": 19.203,
+   "d": 5.866
+  },
+  {
+   "i": 4,
+   "scene": "poche",
+   "text": "Negli anni Sessanta ne restavano meno di cento viti.",
+   "t": 25.49,
+   "d": 2.891
+  },
+  {
+   "i": 5,
+   "scene": "rinascita",
+   "text": "Poi, nel 1978, un decreto europeo ne incoraggiò di nuovo la coltivazione in provincia di Udine.",
+   "t": 28.801,
+   "d": 6.475
+  },
+  {
+   "i": 6,
+   "scene": "prepotto",
+   "text": "Oggi Prepotto ha anche una sua sottozona, dal 2008.",
+   "t": 35.696,
+   "d": 3.564
+  },
+  {
+   "i": 7,
+   "scene": "pepe",
+   "text": "E nel bicchiere ha una nota tipica: il pepe.",
+   "t": 39.68,
+   "d": 2.878
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Un rosso salvato per un soffio.",
+   "t": 42.978,
+   "d": 1.836
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 45.513,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 47.315,
+   "d": 5.154
+  }
+ ],
+ "dur": 55.67,
+ "voiceEnd": 52.47
+}

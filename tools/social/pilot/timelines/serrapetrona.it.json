@@ -1,0 +1,100 @@
+{
+ "id": "serrapetrona",
+ "lang": "it",
+ "topic": "serrapetrona",
+ "labels": {
+  "a1": "Vernaccia di Serrapetrona",
+  "a2": "lo spumante rosso che fermenta tre volte",
+  "where": "Marche · provincia di Macerata",
+  "grape": "Vernaccia Nera: almeno 85%",
+  "f1": "1ª fermentazione: l’uva fresca",
+  "f2": "2ª: almeno il 40% dell’uva, appassita",
+  "f3": "3ª: in autoclave, le bollicine",
+  "styles": "secca · dolce",
+  "docg": "DOCG dal 2004",
+  "end1": "Un rosso",
+  "end2": "che fermenta tre volte"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Nelle Marche c’è uno spumante rosso che fermenta tre volte: la Vernaccia di Serrapetrona.",
+   "t": 0.35,
+   "d": 5.039
+  },
+  {
+   "i": 1,
+   "scene": "where",
+   "text": "Si fa a Serrapetrona e in parte di due comuni vicini, in provincia di Macerata.",
+   "t": 5.809,
+   "d": 4.802
+  },
+  {
+   "i": 2,
+   "scene": "grape",
+   "text": "L’uva è la Vernaccia Nera, almeno l’85%.",
+   "t": 11.031,
+   "d": 3.73
+  },
+  {
+   "i": 3,
+   "scene": "f1",
+   "text": "La prima fermentazione parte dall’uva fresca, vendemmiata in autunno.",
+   "t": 15.181,
+   "d": 4.126
+  },
+  {
+   "i": 4,
+   "scene": "f2",
+   "text": "Almeno il 40% dell’uva, invece, appassisce fino a gennaio, e poi si aggiunge al vino: è la seconda fermentazione.",
+   "t": 19.727,
+   "d": 7.825
+  },
+  {
+   "i": 5,
+   "scene": "f3",
+   "text": "La terza avviene in autoclave, e fa nascere le bollicine.",
+   "t": 27.972,
+   "d": 3.565
+  },
+  {
+   "i": 6,
+   "scene": "styles",
+   "text": "Può essere secca o dolce.",
+   "t": 31.957,
+   "d": 1.611
+  },
+  {
+   "i": 7,
+   "scene": "docg",
+   "text": "È DOCG dal 2004.",
+   "t": 33.988,
+   "d": 2.119
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Un rosso che fermenta tre volte.",
+   "t": 36.527,
+   "d": 1.985
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 39.212,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 41.014,
+   "d": 5.154
+  }
+ ],
+ "dur": 49.37,
+ "voiceEnd": 46.17
+}

@@ -1,0 +1,93 @@
+{
+ "id": "gemischter",
+ "lang": "it",
+ "topic": "gemischter",
+ "labels": {
+  "a1": "Wiener Gemischter Satz",
+  "a2": "il vino del vigneto misto di Vienna",
+  "city": "vigne dentro la città",
+  "name": "più o meno: «impianto misto»",
+  "rule1": "almeno 3 varietà bianche nello stesso vigneto",
+  "rule2": "vendemmiate e pressate insieme",
+  "rule3": "la prima al massimo 50% · la terza almeno 10%",
+  "dry": "secco · senza legno in evidenza",
+  "dac": "DAC dall’annata 2013",
+  "end1": "Tante uve,",
+  "end2": "un solo vino"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "A Vienna ci sono vigne dentro la città, e il loro vino più tipico si chiama Gemischter Satz.",
+   "t": 0.35,
+   "d": 5.013
+  },
+  {
+   "i": 1,
+   "scene": "name",
+   "text": "Il nome vuol dire, più o meno, «impianto misto».",
+   "t": 5.783,
+   "d": 3.253
+  },
+  {
+   "i": 2,
+   "scene": "rule1",
+   "text": "Nello stesso vigneto devono crescere insieme almeno tre varietà bianche.",
+   "t": 9.456,
+   "d": 3.982
+  },
+  {
+   "i": 3,
+   "scene": "rule2",
+   "text": "Si vendemmiano e si pressano tutte insieme.",
+   "t": 13.857,
+   "d": 2.46
+  },
+  {
+   "i": 4,
+   "scene": "rule3",
+   "text": "Nessuna può superare il 50%, e la terza deve arrivare almeno al 10%.",
+   "t": 16.737,
+   "d": 4.986
+  },
+  {
+   "i": 5,
+   "scene": "dry",
+   "text": "Nella versione base è un bianco secco, senza note di legno evidenti.",
+   "t": 22.143,
+   "d": 4.137
+  },
+  {
+   "i": 6,
+   "scene": "dac",
+   "text": "Ed è diventato DAC con l’annata 2013.",
+   "t": 26.7,
+   "d": 2.884
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Tante uve, un solo vino.",
+   "t": 30.003,
+   "d": 2.112
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 32.816,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 34.618,
+   "d": 5.154
+  }
+ ],
+ "dur": 42.97,
+ "voiceEnd": 39.77
+}

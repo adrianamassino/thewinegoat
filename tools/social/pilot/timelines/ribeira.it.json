@@ -1,0 +1,100 @@
+{
+ "id": "ribeira",
+ "lang": "it",
+ "topic": "ribeira",
+ "labels": {
+  "a1": "Ribeira Sacra",
+  "a2": "le vigne nei canyon della Galizia",
+  "where": "Galizia · province di Lugo e Ourense",
+  "canyons": "i canyon del Miño e del Sil",
+  "socalcos": "terrazze strette: i socalcos",
+  "slope": "pendenze fino a quasi il 100% · tutto a mano",
+  "grape": "Mencía",
+  "name": "i monasteri lungo il Sil, secondo la tradizione",
+  "do": "DO dal 1996",
+  "end1": "Un rosso",
+  "end2": "nato nei canyon"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Nel nord-ovest della Spagna ci sono vigne aggrappate ai canyon: è la Ribeira Sacra.",
+   "t": 0.35,
+   "d": 5.0
+  },
+  {
+   "i": 1,
+   "scene": "where",
+   "text": "Siamo in Galizia, tra le province di Lugo e Ourense.",
+   "t": 5.77,
+   "d": 3.232
+  },
+  {
+   "i": 2,
+   "scene": "canyons",
+   "text": "Le vigne scendono lungo i canyon dei fiumi Miño e Sil.",
+   "t": 9.422,
+   "d": 3.16
+  },
+  {
+   "i": 3,
+   "scene": "socalcos",
+   "text": "Crescono su terrazze strette, che qui si chiamano socalcos.",
+   "t": 13.003,
+   "d": 3.499
+  },
+  {
+   "i": 4,
+   "scene": "slope",
+   "text": "In alcuni punti la pendenza arriva quasi al 100%, e tutto si fa a mano.",
+   "t": 16.922,
+   "d": 4.73
+  },
+  {
+   "i": 5,
+   "scene": "grape",
+   "text": "L’uva rossa principale è la Mencía.",
+   "t": 22.072,
+   "d": 2.093
+  },
+  {
+   "i": 6,
+   "scene": "name",
+   "text": "Il nome viene da un antico documento, e secondo la tradizione ricorda i monasteri lungo il Sil.",
+   "t": 24.585,
+   "d": 5.353
+  },
+  {
+   "i": 7,
+   "scene": "do",
+   "text": "È DO dal 1996.",
+   "t": 30.358,
+   "d": 2.421
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Un rosso nato nei canyon.",
+   "t": 33.199,
+   "d": 1.712
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 35.611,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 37.413,
+   "d": 5.154
+  }
+ ],
+ "dur": 45.77,
+ "voiceEnd": 42.57
+}

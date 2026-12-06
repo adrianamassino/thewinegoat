@@ -1,0 +1,100 @@
+{
+ "id": "jurancon",
+ "lang": "it",
+ "topic": "jurancon",
+ "labels": {
+  "a1": "Jurançon",
+  "a2": "il bianco dolce dei Pirenei",
+  "where": "a sud di Pau · sud-ovest della Francia",
+  "grapes": "Petit Manseng e Gros Manseng: almeno la metà",
+  "passerillage": "l’uva appassisce sulla pianta",
+  "late": "vendemmia fino a novembre o dicembre",
+  "high": "viti alte fino a 2 metri: contro le gelate",
+  "legend": "1553: il battesimo di Enrico IV, si racconta",
+  "aoc": "AOC dal 1936",
+  "end1": "Un bianco dolce",
+  "end2": "appassito sulla vite"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Ai piedi dei Pirenei c’è un bianco dolce fatto con uve appassite sulla pianta: il Jurançon.",
+   "t": 0.35,
+   "d": 5.278
+  },
+  {
+   "i": 1,
+   "scene": "where",
+   "text": "Le vigne sono a sud della città di Pau, nel sud-ovest della Francia.",
+   "t": 6.048,
+   "d": 3.956
+  },
+  {
+   "i": 2,
+   "scene": "grapes",
+   "text": "Le uve principali sono Petit Manseng e Gros Manseng: almeno la metà.",
+   "t": 10.424,
+   "d": 4.31
+  },
+  {
+   "i": 3,
+   "scene": "passerillage",
+   "text": "Per i vini dolci l’uva resta sulla pianta e appassisce, senza muffa nobile.",
+   "t": 15.154,
+   "d": 4.279
+  },
+  {
+   "i": 4,
+   "scene": "late",
+   "text": "Il Petit Manseng si può vendemmiare fino a fine novembre, o anche a dicembre.",
+   "t": 19.853,
+   "d": 4.316
+  },
+  {
+   "i": 5,
+   "scene": "high",
+   "text": "Le viti sono alte fino a due metri, per sfuggire alle gelate del terreno.",
+   "t": 24.589,
+   "d": 4.11
+  },
+  {
+   "i": 6,
+   "scene": "legend",
+   "text": "E si racconta che nel 1553 il Jurançon fu usato al battesimo del futuro re Enrico IV.",
+   "t": 29.119,
+   "d": 5.902
+  },
+  {
+   "i": 7,
+   "scene": "aoc",
+   "text": "La denominazione è nata nel 1936.",
+   "t": 35.442,
+   "d": 3.149
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Un bianco dolce, appassito sulla vite.",
+   "t": 39.01,
+   "d": 2.806
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 42.516,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 44.318,
+   "d": 5.154
+  }
+ ],
+ "dur": 52.67,
+ "voiceEnd": 49.47
+}
