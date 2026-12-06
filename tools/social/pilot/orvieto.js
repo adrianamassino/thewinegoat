@@ -20,7 +20,7 @@ const T = {
   y71: wordT(LI('doc'), '1971', .35), um2: wordT(LI('doc'), 'umbria', .7), laz: wordT(LI('doc'), 'lazio', .9),
   p2: wordT(LI('pay'), 'città', .9),
 };
-const GRE = ['#e8e49a', '#aaa44c'], PRO = ['#e2e6b0', '#9aa456'], TUF = ['#d4ac6a', '#b48a4c', '#946c36'];
+const GRE = ['#dcd880', '#8a8a2c'], PRO = ['#d4dc94', '#7a8a3a'], TUF = ['#d4ac6a', '#b48a4c', '#946c36'];
 /* ---------- drawings ---------- */
 function fadeB(y0, y1) { const g = c.createLinearGradient(0, y0, 0, y1); g.addColorStop(0, 'rgba(246,236,212,0)'); g.addColorStop(1, K.paper); c.fillStyle = g; c.fillRect(0, y0, W, H - y0); }
 function cliff(x0, x1, top, base, k, t, o = {}) {   // the tuff cliff: steep walls, a flat top with a town of generic houses and towers; o.caves 0..1 opens arches in the walls
@@ -69,8 +69,8 @@ function shFreddo(t) { const g = c.createRadialGradient(540, 820, 100, 540, 820,
 function shDolce(t) { bgPaper(t, .1); const L = TX.dolce.split(' · '); glass(300, 940, .82 * Math.min(1.05, pop(t, S.dolce + .05, .45)), '#e8c060', '#c08a2a', .5, t); c.save(); c.globalAlpha = Math.min(1, pop(t, T.dol - .3, .45)); cubes(300, 1260, .8, 3); c.restore();
   tag(L[0], 300, 1380, pop(t, T.dol - .2, .45), true, 34); glass(780, 940, .82 * Math.min(1.05, pop(t, T.ogg - .3, .45)), '#f2f0c8', '#dcd898', .5, t); tag(L[1], 780, 1380, pop(t, T.sec - .4, .45), true, 30); }
 function shUve(t) { bgPaper(t, .1); grapes(300, 720, .8 * Math.min(1.05, pop(t, S.uve + .05, .45)), GRE, Math.sin(t) * .03, 2); tag('Grechetto', 300, 1000, pop(t, T.gre - .2, .45), true, 40);
-  grapes(780, 720, .8 * Math.min(1.05, pop(t, T.pro - .5, .45)), PRO, -Math.sin(t) * .03, 5); tag('Procanico', 780, 1000, pop(t, T.pro - .2, .45), true, 40); tag('Trebbiano Toscano', 780, 1080, pop(t, T.tre - .2, .45), false, 28);
-  meterH(140, 1250, 800, .6 * io(seg(t, T.tre, T.p60 + .4)), pop(t, T.tre - .2, .45), K.gold, [[.6, '60%']]); tag(TX.uve, 540, 1460, pop(t, T.p60, .45), true, 30); }
+  grapes(780, 720, .8 * Math.min(1.05, pop(t, S.uve + .2, .45)), PRO, -Math.sin(t) * .03, 5); tag('Procanico', 780, 1000, pop(t, T.pro - .2, .45), true, 40); tag('Trebbiano Toscano', 780, 1080, pop(t, T.tre - .2, .45), false, 28);
+  meterH(140, 1250, 800, .6 * io(seg(t, T.tre, T.p60 + .4)), pop(t, S.uve + .1, .45), K.gold, [[.6, '60%']]); tag(TX.uve, 540, 1460, pop(t, T.p60, .45), true, 30); }
 function shMuffa(t) { bgPaper(t, .1); noble(540, 800, 1.1, pop(t, S.muffa + .05, .45), t); magnifier(760, 660, 110, pop(t, T.muf - .3, .45)); tag(TX.muffa, 540, 1300, pop(t, T.muf - .2, .45), true, 40); }
 function shDoc(t) { sea(false); if (!OV) return; const M = OV.ov, [cx, cy, s] = camEase([[0, 480, 470, .95], [S.doc + .3, 470, 450, 1.15]], t);
   const lakes = Object.keys(M.P).filter((k) => k.startsWith('lake:')).map((k) => [k, '#b8d2de', '#7fa6b8', 1.5]);
