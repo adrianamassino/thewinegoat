@@ -1,10 +1,10 @@
 {
- "note": "reel napa (it) fixes",
+ "note": "reel napa (it) hook",
  "clips": [
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "In California c’è una delle valli del vino più famose al mondo: la <lang xml:lang=\"en-US\">Napa Valley</lang>.",
-   "ssml": "In California c’è una delle valli del vino più famose al mondo: la <lang xml:lang=\"en-US\">Napa Valley</lang>."
+   "text": "In California c’è una valle famosa in tutto il mondo per i suoi vini: la <lang xml:lang=\"en-US\">Napa Valley</lang>.",
+   "ssml": "In California c’è una valle famosa in tutto il mondo per i suoi vini: la <lang xml:lang=\"en-US\">Napa Valley</lang>."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",

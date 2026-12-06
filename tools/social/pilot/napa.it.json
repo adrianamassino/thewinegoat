@@ -18,8 +18,8 @@
  "lines": [
   {
    "scene": "hook",
-   "text": "In California c’è una delle valli del vino più famose al mondo: la Napa Valley.",
-   "say": "In California c’è una delle valli del vino più famose al mondo: la <lang xml:lang=\"en-US\">Napa Valley</lang>."
+   "text": "In California c’è una valle famosa in tutto il mondo per i suoi vini: la Napa Valley.",
+   "say": "In California c’è una valle famosa in tutto il mondo per i suoi vini: la <lang xml:lang=\"en-US\">Napa Valley</lang>."
   },
   {
    "scene": "size",
