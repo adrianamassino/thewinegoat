@@ -85,8 +85,9 @@ function shSoil(t) { soil(t, pop(t, S.soil + .05, .45), 0); fadeB(1400, 1520); c
 function shWater(t) { const kw = io(seg(t, S.water + .1, T.umi + .4)); soil(t, 1, kw); fadeB(1400, 1520); cloud(300, 220, 1.3, t); cloud(800, 260, 1.1, t + .5);
   for (let i = 0; i < 10; i++) { const x = 140 + i * 90, u = ((t - S.water) * .9 + rnd(i)) % 1; tear(x, lerp(330, 760, u), .55, Math.min(1, (1 - u) * 3)); }
   tag(TX.water, 540, 1440, pop(t, T.tra - .2, .45), true, 36); }
-function shStyles(t) { bgPaper(t, .1); flute(320, 1000, 1.25, pop(t, S.styles + .05, .45), t, '#f2e2a0'); tag('spumante', 320, 1330, pop(t, T.spu - .3, .45), true, 38);
-  glass(770, 1050, .75 * Math.min(1.05, pop(t, T.liq - .6, .45)), '#d0882e', '#8a3a12', .45, t); tag('liquoroso', 770, 1330, pop(t, T.liq - .3, .45), true, 38); }
+function shStyles(t) { bgPaper(t, .1); const ks = pop(t, S.styles + .05, .45); if (ks > 0) { c.save(); c.globalAlpha = Math.min(1, ks); c.fillStyle = 'rgba(184,134,43,.16)'; c.beginPath(); c.arc(320, 900, 250, 0, 7); c.fill(); c.beginPath(); c.arc(770, 900, 250, 0, 7); c.fill(); c.restore(); }
+  flute(320, 1000, 1.25, ks, t, '#f0d878'); tag('spumante', 320, 1330, pop(t, T.spu - .3, .45), true, 38);
+  glass(770, 1050, .75 * Math.min(1.05, pop(t, S.styles + .2, .45)), '#d0882e', '#8a3a12', .45, t); tag('liquoroso', 770, 1330, pop(t, T.liq - .3, .45), true, 38); }
 function shPay(t) { vesuvius(t, { dark: true }); for (let i = 0; i < 22; i++) sparkle(80 + rnd(i) * 920, 760 + rnd(i + 3) * 860, .4 + .4 * Math.sin(t * 2 + i), 6, 16);
   const g = c.createRadialGradient(723, 640, 10, 723, 640, 260); g.addColorStop(0, 'rgba(240,140,60,.35)'); g.addColorStop(1, 'rgba(240,140,60,0)'); c.fillStyle = g; c.fillRect(400, 380, 650, 520);
   glass(780, 1280, .8, '#a83a4a', '#5a1424', .5, t); payTitle(TX.end1, TX.end2, t, S.pay - .1, T.p2 - .5); }
