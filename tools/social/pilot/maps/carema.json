@@ -1,0 +1,57 @@
+{
+ "var": "CAREMAMAP",
+ "boxes": {
+  "cr": {
+   "lon": [
+    7.25,
+    8.35
+   ],
+   "lat": [
+    45.0,
+    45.95
+   ],
+   "w": 1000,
+   "tol": 0.001,
+   "countries": [
+    "ITA",
+    "CHE",
+    "FRA"
+   ],
+   "regions": {
+    "ITA": [
+     "Piemonte",
+     "Valle d'Aosta",
+     "Lombardia"
+    ]
+   },
+   "provinces": {
+    "ITA": [
+     "Torino",
+     "Aoste"
+    ]
+   },
+   "rivers": [
+    "Dora Baltea"
+   ],
+   "lakes": "all",
+   "pts": {
+    "carema": [
+     7.813,
+     45.583
+    ],
+    "ivrea": [
+     7.876,
+     45.467
+    ],
+    "aosta": [
+     7.315,
+     45.737
+    ],
+    "torino": [
+     7.686,
+     45.07
+    ]
+   }
+  }
+ }
+}

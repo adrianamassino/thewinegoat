@@ -1,0 +1,50 @@
+{
+ "var": "LACRYMAMAP",
+ "boxes": {
+  "vs": {
+   "lon": [
+    14.0,
+    14.8
+   ],
+   "lat": [
+    40.5,
+    41.05
+   ],
+   "w": 1000,
+   "tol": 0.0008,
+   "countries": [
+    "ITA"
+   ],
+   "regions": {
+    "ITA": [
+     "Campania"
+    ]
+   },
+   "provinces": {
+    "ITA": [
+     "Napoli",
+     "Caserta",
+     "Salerno"
+    ]
+   },
+   "pts": {
+    "vesuvio": [
+     14.426,
+     40.821
+    ],
+    "napoli": [
+     14.268,
+     40.852
+    ],
+    "pompei": [
+     14.485,
+     40.749
+    ],
+    "ercolano": [
+     14.35,
+     40.806
+    ]
+   }
+  }
+ }
+}

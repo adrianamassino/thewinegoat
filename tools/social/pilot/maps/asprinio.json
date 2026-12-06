@@ -1,0 +1,51 @@
+{
+ "var": "ASPRINIOMAP",
+ "boxes": {
+  "av": {
+   "lon": [
+    13.8,
+    14.75
+   ],
+   "lat": [
+    40.55,
+    41.35
+   ],
+   "w": 1000,
+   "tol": 0.001,
+   "countries": [
+    "ITA"
+   ],
+   "regions": {
+    "ITA": [
+     "Campania",
+     "Lazio",
+     "Molise"
+    ]
+   },
+   "provinces": {
+    "ITA": [
+     "Caserta",
+     "Napoli"
+    ]
+   },
+   "pts": {
+    "aversa": [
+     14.207,
+     40.973
+    ],
+    "napoli": [
+     14.268,
+     40.852
+    ],
+    "caserta": [
+     14.333,
+     41.074
+    ],
+    "giugliano": [
+     14.195,
+     40.928
+    ]
+   }
+  }
+ }
+}

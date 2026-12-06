@@ -1,0 +1,45 @@
+{
+ "var": "ORISTANOMAP",
+ "boxes": {
+  "or": {
+   "lon": [
+    8.0,
+    9.9
+   ],
+   "lat": [
+    38.8,
+    41.3
+   ],
+   "w": 1000,
+   "tol": 0.002,
+   "countries": [
+    "ITA",
+    "FRA"
+   ],
+   "regions": {
+    "ITA": [
+     "Sardegna"
+    ]
+   },
+   "provinces": {
+    "ITA": [
+     "Oristrano"
+    ]
+   },
+   "pts": {
+    "oristano": [
+     8.592,
+     39.903
+    ],
+    "cagliari": [
+     9.11,
+     39.224
+    ],
+    "sassari": [
+     8.556,
+     40.727
+    ]
+   }
+  }
+ }
+}

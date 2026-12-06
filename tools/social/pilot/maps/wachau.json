@@ -1,0 +1,48 @@
+{
+ "var": "WACHAUMAP",
+ "boxes": {
+  "wa": {
+   "lon": [
+    15.0,
+    16.0
+   ],
+   "lat": [
+    48.0,
+    48.65
+   ],
+   "w": 1000,
+   "tol": 0.0008,
+   "countries": [
+    "AUT",
+    "CZE"
+   ],
+   "provinces": {
+    "AUT": [
+     "Niederösterreich",
+     "Wien"
+    ]
+   },
+   "rivers": [
+    "Donau"
+   ],
+   "pts": {
+    "melk": [
+     15.333,
+     48.227
+    ],
+    "krems": [
+     15.597,
+     48.41
+    ],
+    "spitz": [
+     15.414,
+     48.365
+    ],
+    "durnstein": [
+     15.52,
+     48.395
+    ]
+   }
+  }
+ }
+}
