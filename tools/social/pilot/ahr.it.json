@@ -13,12 +13,12 @@
   {
    "scene": "hook",
    "text": "Una delle zone del vino più a nord della Germania è famosa per il vino rosso: è l’Ahr.",
-   "say": "Una delle zone del vino più a nord della Germania è famosa per il vino rosso: è l’<lang xml:lang=\"de-DE\">Ahr</lang>."
+   "say": "Una delle zone del vino più a nord della Germania è famosa per il vino rosso: è l’Ar."
   },
   {
    "scene": "size",
    "text": "È piccola: circa 535 ettari, lungo 24 chilometri del fiume Ahr, che scorre verso il Reno.",
-   "say": "È piccola: circa cinquecentotrentacinque ettari, lungo ventiquattro chilometri del fiume <lang xml:lang=\"de-DE\">Ahr</lang>, che scorre verso il Reno."
+   "say": "È piccola: circa cinquecentotrentacinque ettari, lungo ventiquattro chilometri del fiume Ar, che scorre verso il Reno."
   },
   {
    "scene": "red",
@@ -26,7 +26,7 @@
   },
   {
    "scene": "slopes",
-   "text": "Le vigne salgono su pendii ripidissimi e terrazze di ardesia."
+   "text": "Le vigne salgono su versanti ripidissimi, con terrazze di ardesia."
   },
   {
    "scene": "greenhouse",
@@ -34,8 +34,8 @@
   },
   {
    "scene": "flood",
-   "text": "Nel luglio 2021 un’alluvione devastò la valle e molte cantine.",
-   "say": "Nel luglio duemilaventuno un’alluvione devastò la valle e molte cantine."
+   "text": "Nell’estate del 2021 un’alluvione devastò la valle e molte cantine.",
+   "say": "Nell’estate del duemilaventuno un’alluvione devastò la valle e molte cantine."
   },
   {
    "scene": "flutwein",
@@ -44,7 +44,7 @@
   {
    "scene": "pay",
    "text": "Piccola, ripida e rossa: questa è l’Ahr.",
-   "say": "Piccola, ripida e rossa: questa è l’<lang xml:lang=\"de-DE\">Ahr</lang>."
+   "say": "Piccola, ripida e rossa: questa è l’Ar."
   },
   {
    "scene": "ask",
