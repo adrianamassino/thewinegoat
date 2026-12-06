@@ -1,0 +1,79 @@
+{
+ "id": "lussemburgo",
+ "lang": "it",
+ "topic": "lussemburgo",
+ "labels": {
+  "a1": "Lussemburgo",
+  "a2": "piccolo Paese, grandi bianchi",
+  "end1": "Piccolo Paese,",
+  "end2": "grandi bianchi"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Anche il Lussemburgo fa vino: lungo la Mosella, al confine con la Germania.",
+   "t": 0.35,
+   "d": 4.448
+  },
+  {
+   "i": 1,
+   "scene": "route",
+   "text": "Le vigne seguono il fiume per 42 chilometri, da Schengen, il paese degli accordi europei, fino a Wasserbillig.",
+   "t": 5.218,
+   "d": 6.943
+  },
+  {
+   "i": 2,
+   "scene": "size",
+   "text": "In tutto sono circa 1.200 ettari: un vigneto piccolissimo.",
+   "t": 12.581,
+   "d": 4.302
+  },
+  {
+   "i": 3,
+   "scene": "romans",
+   "text": "Qui l’uva si coltiva da molto tempo: già i Romani facevano vino.",
+   "t": 17.303,
+   "d": 3.909
+  },
+  {
+   "i": 4,
+   "scene": "whites",
+   "text": "Oggi si fanno soprattutto bianchi: Rivaner, Pinot Grigio, Auxerrois, Pinot Bianco e Riesling.",
+   "t": 21.632,
+   "d": 6.501
+  },
+  {
+   "i": 5,
+   "scene": "cremant",
+   "text": "E dal 1991 c’è il Crémant de Luxembourg, lo spumante del Paese.",
+   "t": 28.553,
+   "d": 4.607
+  },
+  {
+   "i": 6,
+   "scene": "pay",
+   "text": "Piccolo Paese, grandi bianchi: questo è il Lussemburgo.",
+   "t": 33.58,
+   "d": 3.693
+  },
+  {
+   "i": 7,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 37.974,
+   "d": 0.902
+  },
+  {
+   "i": 8,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 39.776,
+   "d": 5.154
+  }
+ ],
+ "dur": 48.13,
+ "voiceEnd": 44.93
+}

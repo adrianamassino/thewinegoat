@@ -1,0 +1,86 @@
+{
+ "id": "elqui",
+ "lang": "it",
+ "topic": "elqui",
+ "labels": {
+  "a1": "Valle di Elqui",
+  "a2": "vigne alte sotto le stelle",
+  "end1": "Vigne alte,",
+  "end2": "sotto le stelle"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Nel nord del Cile, a 500 chilometri da Santiago, c’è una valle famosa per i suoi cieli stellati: la valle di Elqui.",
+   "t": 0.35,
+   "d": 7.208
+  },
+  {
+   "i": 1,
+   "scene": "stars",
+   "text": "È ai margini del deserto di Atacama: sulle montagne ci sono osservatori astronomici.",
+   "t": 7.978,
+   "d": 4.803
+  },
+  {
+   "i": 2,
+   "scene": "pisco",
+   "text": "Nel Novecento qui si coltivava soprattutto Moscato, per fare il pisco, un distillato.",
+   "t": 13.2,
+   "d": 5.205
+  },
+  {
+   "i": 3,
+   "scene": "altitude",
+   "text": "Oggi ci sono anche vigne da vino, alcune a più di 2.000 metri.",
+   "t": 18.825,
+   "d": 3.919
+  },
+  {
+   "i": 4,
+   "scene": "rain",
+   "text": "Piove pochissimo, meno di 100 millimetri l’anno, e l’aria è pulitissima.",
+   "t": 23.164,
+   "d": 4.586
+  },
+  {
+   "i": 5,
+   "scene": "syrah",
+   "text": "Sui suoli sottili di granito, il Syrah si trova benissimo.",
+   "t": 28.17,
+   "d": 3.561
+  },
+  {
+   "i": 6,
+   "scene": "size",
+   "text": "Le vigne di qualità sono circa 280 ettari.",
+   "t": 32.152,
+   "d": 2.999
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Vigne alte, sotto le stelle.",
+   "t": 35.571,
+   "d": 2.119
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 38.39,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 40.192,
+   "d": 5.154
+  }
+ ],
+ "dur": 48.55,
+ "voiceEnd": 45.35
+}

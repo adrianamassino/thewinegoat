@@ -1,0 +1,97 @@
+{
+ "var": "RUTHERGLENMAP",
+ "boxes": {
+  "au": {
+   "lon": [
+    108.0,
+    158.0
+   ],
+   "lat": [
+    -48.0,
+    -6.0
+   ],
+   "w": 1000,
+   "tol": 0.03,
+   "countries": [
+    "AUS",
+    "PNG",
+    "IDN"
+   ],
+   "regions": {},
+   "provinces": {
+    "AUS": [
+     "Victoria",
+     "New South Wales"
+    ]
+   },
+   "rivers": [
+    "Murray"
+   ],
+   "pts": {
+    "rut": [
+     146.46,
+     -36.05
+    ],
+    "melbourne": [
+     144.963,
+     -37.814
+    ],
+    "auc": [
+     134.0,
+     -25.0
+    ],
+    "vic": [
+     144.0,
+     -36.9
+    ]
+   }
+  },
+  "vc": {
+   "lon": [
+    140.5,
+    150.5
+   ],
+   "lat": [
+    -39.6,
+    -33.4
+   ],
+   "w": 1000,
+   "tol": 0.003,
+   "countries": [
+    "AUS"
+   ],
+   "regions": {},
+   "provinces": {
+    "AUS": [
+     "Victoria",
+     "New South Wales"
+    ]
+   },
+   "rivers": [
+    "Murray"
+   ],
+   "pts": {
+    "rut": [
+     146.46,
+     -36.05
+    ],
+    "melbourne": [
+     144.963,
+     -37.814
+    ],
+    "vic": [
+     144.0,
+     -36.9
+    ],
+    "nsw": [
+     146.5,
+     -34.3
+    ],
+    "murray": [
+     145.0,
+     -35.6
+    ]
+   }
+  }
+ }
+}

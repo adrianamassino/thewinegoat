@@ -1,0 +1,86 @@
+{
+ "id": "carso",
+ "lang": "it",
+ "topic": "carso",
+ "labels": {
+  "a1": "Carso",
+  "a2": "vino tra pietra e vento",
+  "end1": "Pietra, vento",
+  "end2": "e vino"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Sopra Trieste, al confine con la Slovenia, c’è un altopiano di calcare battuto dal vento: il Carso.",
+   "t": 0.35,
+   "d": 6.278
+  },
+  {
+   "i": 1,
+   "scene": "doc",
+   "text": "La denominazione Carso è nata nel 1985, ed è piccolissima: appena 57 ettari di vigne.",
+   "t": 7.048,
+   "d": 7.22
+  },
+  {
+   "i": 2,
+   "scene": "rock",
+   "text": "Qui la roccia affiora ovunque: per preparare un ettaro di vigna può servire più di un mese, a spaccare la pietra.",
+   "t": 14.688,
+   "d": 6.182
+  },
+  {
+   "i": 3,
+   "scene": "doline",
+   "text": "La terra rossa si raccoglie nelle doline, le conche del calcare, e si porta nelle vigne.",
+   "t": 21.29,
+   "d": 5.035
+  },
+  {
+   "i": 4,
+   "scene": "bora",
+   "text": "In primavera soffia la bora, che può rompere i tralci appena nati.",
+   "t": 26.745,
+   "d": 3.631
+  },
+  {
+   "i": 5,
+   "scene": "grapes",
+   "text": "Le uve tipiche sono la Vitovska e la Malvasia tra i bianchi, e il Terrano tra i rossi.",
+   "t": 30.796,
+   "d": 4.858
+  },
+  {
+   "i": 6,
+   "scene": "cellars",
+   "text": "E alcune cantine sono scavate nella roccia, fino a 25 metri di profondità.",
+   "t": 36.074,
+   "d": 4.624
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Pietra, vento e vino: questo è il Carso.",
+   "t": 41.118,
+   "d": 3.105
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 44.923,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 46.725,
+   "d": 5.154
+  }
+ ],
+ "dur": 55.08,
+ "voiceEnd": 51.88
+}

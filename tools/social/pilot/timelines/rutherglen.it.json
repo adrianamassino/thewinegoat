@@ -1,0 +1,86 @@
+{
+ "id": "rutherglen",
+ "lang": "it",
+ "topic": "rutherglen",
+ "labels": {
+  "a1": "Rutherglen",
+  "a2": "il Muscat d’Australia",
+  "end1": "Dolce, scuro",
+  "end2": "e paziente"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In Australia, nello stato di Victoria, c’è un paese famoso per un vino dolce e scuro: Rutherglen.",
+   "t": 0.35,
+   "d": 5.949
+  },
+  {
+   "i": 1,
+   "scene": "muscat",
+   "text": "Qui si fa il Muscat di Rutherglen, con un Moscato dagli acini rossi che qui chiamano Brown Muscat.",
+   "t": 6.719,
+   "d": 5.29
+  },
+  {
+   "i": 2,
+   "scene": "raisin",
+   "text": "L’uva resta sulla vite finché non appassisce in parte.",
+   "t": 12.429,
+   "d": 2.891
+  },
+  {
+   "i": 3,
+   "scene": "fortify",
+   "text": "Poi si aggiunge alcol di vino, che ferma la fermentazione: così resta molto zucchero.",
+   "t": 15.74,
+   "d": 5.205
+  },
+  {
+   "i": 4,
+   "scene": "solera",
+   "text": "Invecchia per anni in botti di rovere, con un sistema simile a quello dello Sherry.",
+   "t": 21.366,
+   "d": 4.328
+  },
+  {
+   "i": 5,
+   "scene": "classes",
+   "text": "Dal 1995 ha quattro livelli: Rutherglen, Classic, Grand e Rare, che in media ha più di vent’anni.",
+   "t": 26.114,
+   "d": 7.227
+  },
+  {
+   "i": 6,
+   "scene": "topaque",
+   "text": "E c’è anche il Topaque, fatto con la Muscadelle: un tempo si chiamava Tokay.",
+   "t": 33.761,
+   "d": 4.73
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Dolce, scuro e paziente: il Muscat di Rutherglen.",
+   "t": 38.911,
+   "d": 3.751
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 43.362,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 45.163,
+   "d": 5.154
+  }
+ ],
+ "dur": 53.52,
+ "voiceEnd": 50.32
+}
