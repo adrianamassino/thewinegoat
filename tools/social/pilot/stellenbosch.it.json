@@ -1,0 +1,68 @@
+{
+ "topic": "stellenbosch",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "stellenbosch",
+ "labels": {
+  "a1": "Stellenbosch",
+  "a2": "montagne, mare e Cabernet",
+  "founded": "1679 · la seconda zona più antica, dopo Constantia",
+  "size": "circa 11.500 ettari · oltre il 13% del Sudafrica",
+  "mountains": "i pendii del Simonsberg",
+  "bay": "False Bay: brezza d’estate",
+  "soils": "granito · argilla · scisto",
+  "cab": "Cabernet Sauvignon",
+  "end1": "Montagne, mare",
+  "end2": "e Cabernet"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In Sudafrica, non lontano da Città del Capo, c’è una delle zone del vino più importanti del Paese: Stellenbosch.",
+   "say": "In Sudafrica, non lontano da Città del Capo, c’è una delle zone del vino più importanti del Paese: <lang xml:lang=\"en-GB\">Stellenbosch</lang>."
+  },
+  {
+   "scene": "founded",
+   "text": "La città fu fondata nel 1679, ed è la seconda zona del vino più antica del Sudafrica, dopo Constantia.",
+   "say": "La città fu fondata nel 1679, ed è la seconda zona del vino più antica del Sudafrica, dopo <lang xml:lang=\"en-GB\">Constantia</lang>."
+  },
+  {
+   "scene": "size",
+   "text": "Ha circa 11.500 ettari di vigne: più del 13% del vigneto sudafricano.",
+   "say": "Ha circa undicimilacinquecento ettari di vigne: più del tredici per cento del vigneto sudafricano."
+  },
+  {
+   "scene": "mountains",
+   "text": "Molte vigne salgono sui pendii delle montagne, come il Simonsberg.",
+   "say": "Molte vigne salgono sui pendii delle montagne, come il <lang xml:lang=\"en-GB\">Simonsberg</lang>."
+  },
+  {
+   "scene": "bay",
+   "text": "E da False Bay, la baia a sud, arriva una brezza che rinfresca le estati.",
+   "say": "E da <lang xml:lang=\"en-GB\">False Bay</lang>, la baia a sud, arriva una brezza che rinfresca le estati."
+  },
+  {
+   "scene": "soils",
+   "text": "Tra i suoli ci sono granito, argilla e scisto."
+  },
+  {
+   "scene": "cab",
+   "text": "E la sua uva simbolo è il Cabernet Sauvignon.",
+   "say": "E la sua uva simbolo è il <lang xml:lang=\"fr-FR\">Cabernet Sauvignon</lang>."
+  },
+  {
+   "scene": "pay",
+   "text": "Montagne, mare e Cabernet.",
+   "say": "Montagne, mare e <lang xml:lang=\"fr-FR\">Cabernet</lang>."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "topic": "guadalupe",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "guadalupe",
+ "labels": {
+  "a1": "Valle de Guadalupe",
+  "a2": "il vino del Messico",
+  "share": "si stima: la maggior parte del vino messicano",
+  "where": "Bassa California · Ensenada · vicino al confine",
+  "climate": "mediterraneo · brezze del Pacifico · nebbia del mattino",
+  "rain": "circa 250 mm l’anno, quasi solo d’inverno",
+  "grapes": "uve di Bordeaux · Nebbiolo · Tempranillo",
+  "boom": "cantine: 6 nel 1999 · oltre 150 oggi",
+  "end1": "Il vino del Messico,",
+  "end2": "vicino al Pacifico"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In Messico c’è una valle diventata il cuore del vino del Paese: la Valle de Guadalupe.",
+   "say": "In Messico c’è una valle diventata il cuore del vino del Paese: la <lang xml:lang=\"es-ES\">Valle de Guadalupe</lang>."
+  },
+  {
+   "scene": "share",
+   "text": "Si stima che da qui venga la maggior parte del vino messicano."
+  },
+  {
+   "scene": "where",
+   "text": "Siamo in Bassa California, nel comune di Ensenada, poco a sud del confine con gli Stati Uniti.",
+   "say": "Siamo in Bassa California, nel comune di <lang xml:lang=\"es-ES\">Ensenada</lang>, poco a sud del confine con gli Stati Uniti."
+  },
+  {
+   "scene": "climate",
+   "text": "Il clima è mediterraneo: le brezze del Pacifico e la nebbia del mattino rinfrescano le vigne."
+  },
+  {
+   "scene": "rain",
+   "text": "Piove pochissimo: circa 250 millimetri l’anno, quasi solo d’inverno.",
+   "say": "Piove pochissimo: circa duecentocinquanta millimetri l’anno, quasi solo d’inverno."
+  },
+  {
+   "scene": "grapes",
+   "text": "Dominano le uve di Bordeaux, ma si coltivano anche Nebbiolo e Tempranillo.",
+   "say": "Dominano le uve di <lang xml:lang=\"fr-FR\">Bordeaux</lang>, ma si coltivano anche Nebbiolo e <lang xml:lang=\"es-ES\">Tempranillo</lang>."
+  },
+  {
+   "scene": "boom",
+   "text": "Nel 1999 le cantine erano sei; oggi sono più di centocinquanta."
+  },
+  {
+   "scene": "pay",
+   "text": "Il vino del Messico, vicino al Pacifico."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

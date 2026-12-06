@@ -1,0 +1,66 @@
+{
+ "topic": "nemea",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "nemea",
+ "labels": {
+  "a1": "Nemea",
+  "a2": "il sangue di Ercole",
+  "legend": "il leone di Nemea: la prima delle dodici fatiche",
+  "blood": "«sangue di Ercole» (tradizione locale)",
+  "grape": "100% Agiorgitiko",
+  "size": "circa 3.000 ettari · 17 villaggi",
+  "altitude": "da 230 a 850 m · tre fasce",
+  "pdo": "denominazione protetta dal 1971",
+  "end1": "Il sangue di Ercole,",
+  "end2": "nel Peloponneso"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Nel Peloponneso, in Grecia, c’è la più grande zona di vino rosso del Paese: Nemea.",
+   "say": "Nel Peloponneso, in Grecia, c’è la più grande zona di vino rosso del Paese: Nemèa."
+  },
+  {
+   "scene": "legend",
+   "text": "Secondo il mito, qui Ercole affrontò il leone di Nemea: la prima delle sue dodici fatiche.",
+   "say": "Secondo il mito, qui Ercole affrontò il leone di Nemèa: la prima delle sue dodici fatiche."
+  },
+  {
+   "scene": "blood",
+   "text": "E per la tradizione locale, il suo rosso scuro è il «sangue di Ercole»."
+  },
+  {
+   "scene": "grape",
+   "text": "Si fa solo con un’uva greca: l’Agiorgitiko.",
+   "say": "Si fa solo con un’uva greca: l’<lang xml:lang=\"el-GR\">Αγιωργίτικο</lang>."
+  },
+  {
+   "scene": "size",
+   "text": "La zona copre circa 3.000 ettari, in diciassette villaggi.",
+   "say": "La zona copre circa tremila ettari, in diciassette villaggi."
+  },
+  {
+   "scene": "altitude",
+   "text": "Le vigne vanno da 230 a 850 metri, in tre fasce di altitudine.",
+   "say": "Le vigne vanno da duecentotrenta a ottocentocinquanta metri, in tre fasce di altitudine."
+  },
+  {
+   "scene": "pdo",
+   "text": "Ed è una denominazione protetta dal 1971."
+  },
+  {
+   "scene": "pay",
+   "text": "Il sangue di Ercole, nel Peloponneso."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

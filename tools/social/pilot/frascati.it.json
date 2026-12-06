@@ -1,0 +1,65 @@
+{
+ "topic": "frascati",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "frascati",
+ "labels": {
+  "a1": "Frascati",
+  "a2": "il bianco dei Castelli Romani",
+  "where": "circa 25 km a sud-est di Roma",
+  "volcanic": "suoli vulcanici · i Colli Albani",
+  "doc": "1966: tra le prime DOC d’Italia",
+  "grapes": "Malvasia: almeno il 70%",
+  "docg": "dal 2011: Frascati Superiore e Cannellino DOCG",
+  "history": "le ville dei Romani · i papi",
+  "end1": "Il bianco",
+  "end2": "dei Castelli Romani"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Alle porte di Roma, sui Colli Albani, c’è un bianco con una lunga storia: il Frascati."
+  },
+  {
+   "scene": "where",
+   "text": "Siamo a circa 25 chilometri a sud-est di Roma.",
+   "say": "Siamo a circa venticinque chilometri a sud-est di Roma."
+  },
+  {
+   "scene": "volcanic",
+   "text": "Le vigne crescono su suoli vulcanici, lasciati da un antico vulcano."
+  },
+  {
+   "scene": "history",
+   "text": "Qui avevano le loro ville gli antichi Romani, e più tardi i papi."
+  },
+  {
+   "scene": "doc",
+   "text": "Nel 1966 il Frascati è stato tra le prime DOC d’Italia.",
+   "say": "Nel 1966 il Frascati è stato tra le prime <sub alias=\"di o ci\">DOC</sub> d’Italia."
+  },
+  {
+   "scene": "grapes",
+   "text": "Almeno il 70% dell’uva è Malvasia.",
+   "say": "Almeno il settanta per cento dell’uva è Malvasìa."
+  },
+  {
+   "scene": "docg",
+   "text": "E dal 2011 ci sono due DOCG: il Frascati Superiore e il Cannellino di Frascati.",
+   "say": "E dal 2011 ci sono due <sub alias=\"di o ci gi\">DOCG</sub>: il Frascati Superiore e il Cannellino di Frascati."
+  },
+  {
+   "scene": "pay",
+   "text": "Il bianco dei Castelli Romani."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

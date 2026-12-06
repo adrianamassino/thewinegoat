@@ -1,0 +1,65 @@
+{
+ "topic": "bierzo",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "bierzo",
+ "labels": {
+  "a1": "Bierzo",
+  "a2": "la Mencía tra le montagne",
+  "mencia": "Mencía: circa il 70% dell’uva",
+  "godello": "Godello",
+  "camino": "il Cammino di Santiago · i monasteri",
+  "ancient": "2.000 anni fa: Plinio il Vecchio e Strabone",
+  "soils": "ardesia · quarzite · argilla",
+  "classif": "dal 2019: villaggio e singolo vigneto in etichetta",
+  "end1": "Mencía, ardesia",
+  "end2": "e montagne"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Nel nord-ovest della Spagna, accanto alla Galizia, c’è una conca circondata dalle montagne: il Bierzo.",
+   "say": "Nel nord-ovest della Spagna, accanto alla Galizia, c’è una conca circondata dalle montagne: il <lang xml:lang=\"es-ES\">Bierzo</lang>."
+  },
+  {
+   "scene": "mencia",
+   "text": "Qui regna la Mencía: circa il 70% dell’uva.",
+   "say": "Qui regna la <lang xml:lang=\"es-ES\">Mencía</lang>: circa il settanta per cento dell’uva."
+  },
+  {
+   "scene": "godello",
+   "text": "E tra i bianchi, il più importante è il Godello.",
+   "say": "E tra i bianchi, il più importante è il <lang xml:lang=\"es-ES\">Godello</lang>."
+  },
+  {
+   "scene": "camino",
+   "text": "La attraversa il Cammino di Santiago, e i monasteri medievali lungo la strada hanno diffuso la vite."
+  },
+  {
+   "scene": "ancient",
+   "text": "Già duemila anni fa ne scrivevano Plinio il Vecchio e Strabone."
+  },
+  {
+   "scene": "soils",
+   "text": "I suoli mescolano ardesia, quarzite e argilla."
+  },
+  {
+   "scene": "classif",
+   "text": "E dal 2019 in etichetta si può indicare il villaggio, o perfino il singolo vigneto."
+  },
+  {
+   "scene": "pay",
+   "text": "Mencía, ardesia e montagne.",
+   "say": "<lang xml:lang=\"es-ES\">Mencía</lang>, ardesia e montagne."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
