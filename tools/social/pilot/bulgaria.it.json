@@ -5,20 +5,18 @@
  "id": "bulgaria",
  "labels": {
   "a1": "Bulgaria",
-  "a2": "dal vino dei Traci al Mavrud",
+  "a2": "il Mavrud e le uve di Melnik",
   "end1": "Uve antiche",
   "end2": "e uve nuove"
  },
  "lines": [
   {
    "scene": "hook",
-   "text": "In Bulgaria il vino si fa da migliaia di anni: già i Traci lo consideravano sacro.",
-   "say": "In Bulgaria il vino si fa da migliaia di anni: già i Tràci lo consideravano sacro."
+   "text": "In Bulgaria il vino si fa da migliaia di anni, e nell’antichità era considerato sacro."
   },
   {
    "scene": "zones",
-   "text": "Oggi le zone del vino a indicazione geografica sono due: la pianura del Danubio, a nord, e la pianura della Tracia, a sud.",
-   "say": "Oggi le zone del vino a indicazione geografica sono due: la pianura del Danubio, a nord, e la pianura della Tràcia, a sud."
+   "text": "Oggi le zone del vino a indicazione geografica sono due: la pianura del Danubio, a nord, e la pianura a sud dei monti Balcani."
   },
   {
    "scene": "mavrud",
