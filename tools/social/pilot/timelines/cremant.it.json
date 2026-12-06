@@ -1,0 +1,92 @@
+{
+ "id": "cremant",
+ "lang": "it",
+ "topic": "cremant",
+ "labels": {
+  "a1": "Crémant",
+  "a2": "le bollicine francesi oltre lo Champagne",
+  "method": "metodo tradizionale: seconda fermentazione in bottiglia",
+  "where": "8 denominazioni in Francia",
+  "harvest": "vendemmia a mano · grappoli interi",
+  "press": "150 kg d’uva → al massimo 100 litri",
+  "lees": "almeno 9 mesi sui lieviti",
+  "lux": "anche in Lussemburgo",
+  "end1": "Bollicine francesi,",
+  "end2": "oltre lo Champagne"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In Francia non c’è solo lo Champagne: ci sono anche i Crémant.",
+   "t": 0.35,
+   "d": 3.329
+  },
+  {
+   "i": 1,
+   "scene": "method",
+   "text": "Si fanno con il metodo tradizionale: la seconda fermentazione avviene in bottiglia.",
+   "t": 4.099,
+   "d": 4.795
+  },
+  {
+   "i": 2,
+   "scene": "where",
+   "text": "Le denominazioni francesi sono otto: Alsazia, Borgogna, Loira, Jura, Savoia, Limoux, Die e Bordeaux.",
+   "t": 9.315,
+   "d": 8.372
+  },
+  {
+   "i": 3,
+   "scene": "harvest",
+   "text": "L’uva si raccoglie a mano, e i grappoli si pressano interi.",
+   "t": 18.107,
+   "d": 3.453
+  },
+  {
+   "i": 4,
+   "scene": "press",
+   "text": "Da 150 chili d’uva si ottengono al massimo 100 litri di mosto.",
+   "t": 21.98,
+   "d": 3.906
+  },
+  {
+   "i": 5,
+   "scene": "lees",
+   "text": "Poi il vino resta sui lieviti almeno nove mesi.",
+   "t": 26.306,
+   "d": 2.653
+  },
+  {
+   "i": 6,
+   "scene": "lux",
+   "text": "E il nome Crémant si usa anche in Lussemburgo.",
+   "t": 29.38,
+   "d": 2.484
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Bollicine francesi, oltre lo Champagne.",
+   "t": 32.284,
+   "d": 2.87
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 35.854,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 37.656,
+   "d": 5.154
+  }
+ ],
+ "dur": 46.01,
+ "voiceEnd": 42.81
+}

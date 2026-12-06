@@ -1,0 +1,92 @@
+{
+ "id": "sancerre",
+ "lang": "it",
+ "topic": "sancerre",
+ "labels": {
+  "a1": "Sancerre",
+  "a2": "il borgo dei tre suoli",
+  "where": "Loira centrale · riva sinistra del fiume",
+  "grape": "bianco: Sauvignon Blanc",
+  "red": "rossi e rosati: Pinot Noir",
+  "soils": "terres blanches · caillottes · silex",
+  "share": "circa 40% · 40% · 20%",
+  "aoc": "bianco AOC dal 1936 · rossi e rosati dal 1959",
+  "end1": "Un borgo,",
+  "end2": "tre suoli"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Sulla Loira c’è un borgo in cima a una collina che ha dato il nome a un bianco famoso: Sancerre.",
+   "t": 0.35,
+   "d": 5.226
+  },
+  {
+   "i": 1,
+   "scene": "where",
+   "text": "Siamo nella Loira centrale, sulla riva sinistra del fiume.",
+   "t": 5.996,
+   "d": 3.441
+  },
+  {
+   "i": 2,
+   "scene": "grape",
+   "text": "Il bianco si fa con Sauvignon Blanc.",
+   "t": 9.857,
+   "d": 1.971
+  },
+  {
+   "i": 3,
+   "scene": "red",
+   "text": "Ma ci sono anche rossi e rosati, da Pinot Noir.",
+   "t": 12.248,
+   "d": 3.094
+  },
+  {
+   "i": 4,
+   "scene": "soils",
+   "text": "I suoli sono di tre tipi: terres blanches, caillottes e silex.",
+   "t": 15.761,
+   "d": 3.605
+  },
+  {
+   "i": 5,
+   "scene": "share",
+   "text": "I primi due coprono circa il 40% ciascuno; il silex, circa il 20%.",
+   "t": 19.786,
+   "d": 5.789
+  },
+  {
+   "i": 6,
+   "scene": "aoc",
+   "text": "Il bianco è AOC dal 1936; rossi e rosati dal 1959.",
+   "t": 25.996,
+   "d": 6.305
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Un borgo, tre suoli.",
+   "t": 32.721,
+   "d": 1.765
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 35.186,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 36.988,
+   "d": 5.154
+  }
+ ],
+ "dur": 45.34,
+ "voiceEnd": 42.14
+}

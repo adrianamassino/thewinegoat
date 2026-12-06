@@ -1,0 +1,92 @@
+{
+ "id": "barolo",
+ "lang": "it",
+ "topic": "barolo",
+ "labels": {
+  "a1": "Barolo",
+  "a2": "il re dei vini, il vino dei re",
+  "where": "Langhe · 11 comuni in provincia di Cuneo",
+  "grape": "solo Nebbiolo",
+  "soil": "colline di marne",
+  "ageing": "almeno 38 mesi, di cui 18 in legno",
+  "riserva": "Riserva: almeno 62 mesi",
+  "docg": "1980: tra le prime DOCG d’Italia",
+  "end1": "Il re dei vini,",
+  "end2": "dalle Langhe"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Nelle Langhe c’è un rosso che chiamano spesso «il re dei vini, il vino dei re»: il Barolo.",
+   "t": 0.35,
+   "d": 5.126
+  },
+  {
+   "i": 1,
+   "scene": "where",
+   "text": "Si fa in undici comuni delle Langhe, in provincia di Cuneo.",
+   "t": 5.896,
+   "d": 3.624
+  },
+  {
+   "i": 2,
+   "scene": "grape",
+   "text": "Si fa solo con Nebbiolo.",
+   "t": 9.94,
+   "d": 1.517
+  },
+  {
+   "i": 3,
+   "scene": "soil",
+   "text": "Sulle sue colline prevalgono le marne.",
+   "t": 11.877,
+   "d": 2.255
+  },
+  {
+   "i": 4,
+   "scene": "ageing",
+   "text": "Deve maturare almeno 38 mesi, di cui 18 in legno.",
+   "t": 14.552,
+   "d": 3.734
+  },
+  {
+   "i": 5,
+   "scene": "riserva",
+   "text": "Per la Riserva ne servono almeno 62.",
+   "t": 18.706,
+   "d": 2.564
+  },
+  {
+   "i": 6,
+   "scene": "docg",
+   "text": "Nel 1980 è stato tra le prime DOCG d’Italia.",
+   "t": 21.69,
+   "d": 3.747
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Il re dei vini, dalle Langhe.",
+   "t": 25.857,
+   "d": 2.08
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 28.637,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 30.439,
+   "d": 5.154
+  }
+ ],
+ "dur": 38.79,
+ "voiceEnd": 35.59
+}

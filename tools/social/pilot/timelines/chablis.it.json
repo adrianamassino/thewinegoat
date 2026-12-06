@@ -1,0 +1,100 @@
+{
+ "id": "chablis",
+ "lang": "it",
+ "topic": "chablis",
+ "labels": {
+  "a1": "Chablis",
+  "a2": "il bianco nato da un antico mare",
+  "where": "nord-ovest della Borgogna · intorno al villaggio di Chablis",
+  "grape": "solo Chardonnay",
+  "soil": "marne del Kimmeridgiano · fossili di piccole ostriche",
+  "levels": "Petit Chablis · Chablis · Premier Cru · Grand Cru",
+  "grandcru": "7 Grand Cru, su un’unica collina",
+  "frost": "gelate di primavera",
+  "oak": "legno: poco, più spesso nei Premier e Grand Cru",
+  "end1": "Un bianco",
+  "end2": "nato dal mare"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In Borgogna c’è un bianco che cresce su un antico fondale marino: lo Chablis.",
+   "t": 0.35,
+   "d": 4.354
+  },
+  {
+   "i": 1,
+   "scene": "where",
+   "text": "Siamo nell’angolo nord-occidentale della Borgogna, intorno al villaggio di Chablis.",
+   "t": 5.124,
+   "d": 4.497
+  },
+  {
+   "i": 2,
+   "scene": "grape",
+   "text": "Si fa solo con Chardonnay.",
+   "t": 10.041,
+   "d": 1.488
+  },
+  {
+   "i": 3,
+   "scene": "soil",
+   "text": "I suoli sono marne del Kimmeridgiano, piene di fossili di piccole ostriche.",
+   "t": 11.949,
+   "d": 4.29
+  },
+  {
+   "i": 4,
+   "scene": "levels",
+   "text": "Ci sono quattro livelli: Petit Chablis, Chablis, Premier Cru e Grand Cru.",
+   "t": 16.659,
+   "d": 4.686
+  },
+  {
+   "i": 5,
+   "scene": "grandcru",
+   "text": "I Grand Cru sono sette, tutti su un’unica collina, sulla riva destra del fiume Serein.",
+   "t": 21.765,
+   "d": 5.015
+  },
+  {
+   "i": 6,
+   "scene": "frost",
+   "text": "In primavera le gelate possono danneggiare gravemente le viti.",
+   "t": 27.201,
+   "d": 3.305
+  },
+  {
+   "i": 7,
+   "scene": "oak",
+   "text": "Il legno si usa poco: più spesso nei Premier e nei Grand Cru.",
+   "t": 30.926,
+   "d": 3.831
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Un bianco nato dal mare.",
+   "t": 35.177,
+   "d": 1.596
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 37.472,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 39.274,
+   "d": 5.154
+  }
+ ],
+ "dur": 47.63,
+ "voiceEnd": 44.43
+}
