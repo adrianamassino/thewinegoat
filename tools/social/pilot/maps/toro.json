@@ -1,0 +1,77 @@
+{
+ "var": "TOROMAP",
+ "boxes": {
+  "es": {
+   "lon": [
+    -9.6,
+    3.6
+   ],
+   "lat": [
+    35.8,
+    44.0
+   ],
+   "w": 1000,
+   "tol": 0.01,
+   "countries": [
+    "ESP",
+    "PRT",
+    "FRA"
+   ],
+   "regions": {},
+   "provinces": {
+    "ESP": [
+     "Zamora"
+    ]
+   },
+   "rivers": [
+    "Duero"
+   ],
+   "pts": {
+    "toro": [
+     -5.3967,
+     41.5212
+    ],
+    "madrid": [
+     -3.7038,
+     40.4168
+    ]
+   }
+  },
+  "to": {
+   "lon": [
+    -6.1,
+    -4.7
+   ],
+   "lat": [
+    41.2,
+    41.85
+   ],
+   "w": 1000,
+   "tol": 0.0008,
+   "countries": [
+    "ESP"
+   ],
+   "regions": {},
+   "provinces": {
+    "ESP": [
+     "Zamora",
+     "Valladolid",
+     "Salamanca"
+    ]
+   },
+   "rivers": [
+    "Duero"
+   ],
+   "pts": {
+    "toro": [
+     -5.3967,
+     41.5212
+    ],
+    "zamora": [
+     -5.7446,
+     41.5033
+    ]
+   }
+  }
+ }
+}

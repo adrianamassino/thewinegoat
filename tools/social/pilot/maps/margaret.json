@@ -1,0 +1,73 @@
+{
+ "var": "MARGARETMAP",
+ "boxes": {
+  "au": {
+   "lon": [
+    111.5,
+    155.5
+   ],
+   "lat": [
+    -44.5,
+    -9.5
+   ],
+   "w": 1000,
+   "tol": 0.02,
+   "countries": [
+    "AUS"
+   ],
+   "regions": {},
+   "provinces": {
+    "AUS": [
+     "Western Australia"
+    ]
+   },
+   "rivers": [],
+   "pts": {
+    "margaret": [
+     115.0752,
+     -33.955
+    ],
+    "perth": [
+     115.8575,
+     -31.9505
+    ],
+    "sydney": [
+     151.2093,
+     -33.8688
+    ]
+   }
+  },
+  "mr": {
+   "lon": [
+    114.6,
+    115.9
+   ],
+   "lat": [
+    -34.5,
+    -33.3
+   ],
+   "w": 1000,
+   "tol": 0.0006,
+   "countries": [
+    "AUS"
+   ],
+   "regions": {},
+   "provinces": {},
+   "rivers": [],
+   "pts": {
+    "margaret": [
+     115.0752,
+     -33.955
+    ],
+    "leeuwin": [
+     115.1364,
+     -34.3742
+    ],
+    "busselton": [
+     115.3436,
+     -33.6555
+    ]
+   }
+  }
+ }
+}

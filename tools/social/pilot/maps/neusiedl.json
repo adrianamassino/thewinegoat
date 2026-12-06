@@ -1,0 +1,50 @@
+{
+ "var": "NEUSIEDLMAP",
+ "boxes": {
+  "nl": {
+   "lon": [
+    16.35,
+    17.25
+   ],
+   "lat": [
+    47.55,
+    48.05
+   ],
+   "w": 1000,
+   "tol": 0.0005,
+   "countries": [
+    "AUT",
+    "HUN"
+   ],
+   "regions": {},
+   "provinces": {
+    "AUT": [
+     "Burgenland",
+     "Niederösterreich"
+    ]
+   },
+   "rivers": [],
+   "lakes": [
+    "Neusiedlersee"
+   ],
+   "pts": {
+    "rust": [
+     16.6717,
+     47.8017
+    ],
+    "neusiedl": [
+     16.8436,
+     47.9486
+    ],
+    "illmitz": [
+     16.8008,
+     47.7597
+    ],
+    "vienna": [
+     16.3738,
+     48.2082
+    ]
+   }
+  }
+ }
+}
