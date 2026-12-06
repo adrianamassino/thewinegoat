@@ -1,5 +1,5 @@
 {
- "note": "group 32: jurancon",
+ "note": "Jurançon: Pau line reworded, Manseng spelled for the French voice",
  "clips": [
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -8,13 +8,13 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Le vigne sono a sud di <lang xml:lang=\"fr-FR\">Pau</lang>, nel sud-ovest della Francia.",
-   "ssml": "Le vigne sono a sud di <lang xml:lang=\"fr-FR\">Pau</lang>, nel sud-ovest della Francia."
+   "text": "Le vigne sono a sud della città di <lang xml:lang=\"fr-FR\">Pau</lang>, nel sud-ovest della Francia.",
+   "ssml": "Le vigne sono a sud della città di <lang xml:lang=\"fr-FR\">Pau</lang>, nel sud-ovest della Francia."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Le uve principali sono <lang xml:lang=\"fr-FR\">Petit Manseng</lang> e <lang xml:lang=\"fr-FR\">Gros Manseng</lang>: almeno la metà.",
-   "ssml": "Le uve principali sono <lang xml:lang=\"fr-FR\">Petit Manseng</lang> e <lang xml:lang=\"fr-FR\">Gros Manseng</lang>: almeno la metà."
+   "text": "Le uve principali sono <lang xml:lang=\"fr-FR\">Petit Manseing</lang> e <lang xml:lang=\"fr-FR\">Gros Manseing</lang>: almeno la metà.",
+   "ssml": "Le uve principali sono <lang xml:lang=\"fr-FR\">Petit Manseing</lang> e <lang xml:lang=\"fr-FR\">Gros Manseing</lang>: almeno la metà."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -22,8 +22,8 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Il <lang xml:lang=\"fr-FR\">Petit Manseng</lang> si può vendemmiare fino a fine novembre, o anche a dicembre.",
-   "ssml": "Il <lang xml:lang=\"fr-FR\">Petit Manseng</lang> si può vendemmiare fino a fine novembre, o anche a dicembre."
+   "text": "Il <lang xml:lang=\"fr-FR\">Petit Manseing</lang> si può vendemmiare fino a fine novembre, o anche a dicembre.",
+   "ssml": "Il <lang xml:lang=\"fr-FR\">Petit Manseing</lang> si può vendemmiare fino a fine novembre, o anche a dicembre."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",

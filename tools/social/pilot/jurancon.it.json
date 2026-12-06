@@ -24,13 +24,13 @@
   },
   {
    "scene": "where",
-   "text": "Le vigne sono a sud di Pau, nel sud-ovest della Francia.",
-   "say": "Le vigne sono a sud di <lang xml:lang=\"fr-FR\">Pau</lang>, nel sud-ovest della Francia."
+   "text": "Le vigne sono a sud della città di Pau, nel sud-ovest della Francia.",
+   "say": "Le vigne sono a sud della città di <lang xml:lang=\"fr-FR\">Pau</lang>, nel sud-ovest della Francia."
   },
   {
    "scene": "grapes",
    "text": "Le uve principali sono Petit Manseng e Gros Manseng: almeno la metà.",
-   "say": "Le uve principali sono <lang xml:lang=\"fr-FR\">Petit Manseng</lang> e <lang xml:lang=\"fr-FR\">Gros Manseng</lang>: almeno la metà."
+   "say": "Le uve principali sono <lang xml:lang=\"fr-FR\">Petit Manseing</lang> e <lang xml:lang=\"fr-FR\">Gros Manseing</lang>: almeno la metà."
   },
   {
    "scene": "passerillage",
@@ -39,7 +39,7 @@
   {
    "scene": "late",
    "text": "Il Petit Manseng si può vendemmiare fino a fine novembre, o anche a dicembre.",
-   "say": "Il <lang xml:lang=\"fr-FR\">Petit Manseng</lang> si può vendemmiare fino a fine novembre, o anche a dicembre."
+   "say": "Il <lang xml:lang=\"fr-FR\">Petit Manseing</lang> si può vendemmiare fino a fine novembre, o anche a dicembre."
   },
   {
    "scene": "high",
