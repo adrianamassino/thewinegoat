@@ -1,0 +1,49 @@
+{
+ "var": "WILLAMETTEMAP",
+ "boxes": {
+  "wl": {
+   "lon": [
+    -124.7,
+    -121.3
+   ],
+   "lat": [
+    43.5,
+    46.5
+   ],
+   "w": 1000,
+   "tol": 0.002,
+   "countries": [
+    "USA"
+   ],
+   "regions": {},
+   "provinces": {
+    "USA": [
+     "Oregon",
+     "Washington"
+    ]
+   },
+   "rivers": [
+    "Willamette",
+    "Columbia"
+   ],
+   "pts": {
+    "portland": [
+     -122.68,
+     45.52
+    ],
+    "salem": [
+     -123.03,
+     44.94
+    ],
+    "eugene": [
+     -123.09,
+     44.05
+    ],
+    "dundee": [
+     -123.01,
+     45.28
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "var": "HUNTERMAP",
+ "boxes": {
+  "hv": {
+   "lon": [
+    148.4,
+    154.0
+   ],
+   "lat": [
+    -35.2,
+    -30.6
+   ],
+   "w": 1000,
+   "tol": 0.003,
+   "countries": [
+    "AUS"
+   ],
+   "regions": {},
+   "provinces": {
+    "AUS": [
+     "New South Wales"
+    ]
+   },
+   "rivers": [],
+   "pts": {
+    "pokolbin": [
+     151.29,
+     -32.8
+    ],
+    "sydney": [
+     151.21,
+     -33.87
+    ],
+    "newcastle": [
+     151.78,
+     -32.93
+    ]
+   }
+  }
+ }
+}

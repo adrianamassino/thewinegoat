@@ -1,0 +1,48 @@
+{
+ "var": "MARLBOROUGHMAP",
+ "boxes": {
+  "mb": {
+   "lon": [
+    166.0,
+    179.0
+   ],
+   "lat": [
+    -47.6,
+    -34.2
+   ],
+   "w": 1000,
+   "tol": 0.006,
+   "countries": [
+    "NZL"
+   ],
+   "regions": {},
+   "provinces": {
+    "NZL": [
+     "Marlborough District",
+     "Canterbury",
+     "Tasman District",
+     "Nelson City",
+     "West Coast",
+     "Wellington"
+    ]
+   },
+   "rivers": [
+    "Wairau"
+   ],
+   "pts": {
+    "blenheim": [
+     173.95,
+     -41.51
+    ],
+    "wellington": [
+     174.78,
+     -41.29
+    ],
+    "awatere": [
+     174.05,
+     -41.65
+    ]
+   }
+  }
+ }
+}

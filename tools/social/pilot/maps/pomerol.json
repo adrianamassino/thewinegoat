@@ -1,0 +1,49 @@
+{
+ "var": "POMEROLMAP",
+ "boxes": {
+  "pm": {
+   "lon": [
+    -1.25,
+    0.55
+   ],
+   "lat": [
+    44.45,
+    45.4
+   ],
+   "w": 1000,
+   "tol": 0.0008,
+   "countries": [
+    "FRA"
+   ],
+   "regions": {},
+   "provinces": {
+    "FRA": [
+     "Gironde",
+     "Dordogne"
+    ]
+   },
+   "rivers": [
+    "Dordogne",
+    "Garonne"
+   ],
+   "pts": {
+    "pomerol": [
+     -0.205,
+     44.931
+    ],
+    "libourne": [
+     -0.243,
+     44.915
+    ],
+    "saintemilion": [
+     -0.155,
+     44.894
+    ],
+    "bordeaux": [
+     -0.579,
+     44.838
+    ]
+   }
+  }
+ }
+}

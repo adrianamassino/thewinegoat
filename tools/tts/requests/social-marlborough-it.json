@@ -1,5 +1,5 @@
 {
- "note": "Reel marlborough (it), group 36",
+ "note": "Reel marlborough (it), group 36, fix",
  "clips": [
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -24,8 +24,7 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Le due valli principali sono la <lang xml:lang=\"en-GB\">Wairau</lang> e la <lang xml:lang=\"en-GB\">Awatere</lang>.",
-   "ssml": "Le due valli principali sono la <lang xml:lang=\"en-GB\">Wairau</lang> e la <lang xml:lang=\"en-GB\">Awatere</lang>."
+   "text": "Le due valli principali sono la Wàirau e la Àwatere."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",

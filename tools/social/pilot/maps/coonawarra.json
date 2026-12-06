@@ -1,0 +1,44 @@
+{
+ "var": "COONAWARRAMAP",
+ "boxes": {
+  "cw": {
+   "lon": [
+    136.0,
+    142.6
+   ],
+   "lat": [
+    -38.8,
+    -33.6
+   ],
+   "w": 1000,
+   "tol": 0.004,
+   "countries": [
+    "AUS"
+   ],
+   "regions": {},
+   "provinces": {
+    "AUS": [
+     "South Australia",
+     "Victoria"
+    ]
+   },
+   "rivers": [
+    "Murray"
+   ],
+   "pts": {
+    "coonawarra": [
+     140.83,
+     -37.29
+    ],
+    "adelaide": [
+     138.6,
+     -34.93
+    ],
+    "mtgambier": [
+     140.78,
+     -37.83
+    ]
+   }
+  }
+ }
+}
