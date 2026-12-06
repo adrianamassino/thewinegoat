@@ -68,8 +68,8 @@ function shPinot(t) { bgPaper(t, .12); grapes(340, 840, 1.1 * Math.min(1.05, pop
   tag('Pinot Nero', 340, 1080, pop(t, T.pin - .2, .45), true, 40); tag('Spätburgunder', 780, 1220, pop(t, T.spb - .4, .45), true, 40); }
 function shAbbey(t) { riverSlopes(t, { forest: true }); abbey(560, 860, 1.05, pop(t, T.abb - .4, .5), false); tag('abbazia cistercense', 540, 1010, pop(t, T.cis - .2, .45), true, 36); tag('medievale', 540, 520, pop(t, T.con - .4, .45), false, 32);
   fadeB(1380, 1500); tag(TX.abbey, 540, 1460, pop(t, T.ge2 - .2, .45), true, 30); }
-function shSpatlese(t) { bgPaper(t, .12); calendarPage(270, 560, .45, pop(t, T.y75 - .4, .45), '1775', ''); sealedLetter(780, 560, .9, pop(t, S.spatlese + .05, .45), t);
-  grapes(540, 980, 1.05 * Math.min(1.05, pop(t, T.ven2 - .5, .45)), ['#e2c25a', '#a07a28'], .04, 9); tag('Spätlese = vendemmia tardiva', 540, 1240, pop(t, T.sl - .3, .45), true, 32);
+function shSpatlese(t) { bgPaper(t, .12); calendarPage(270, 560, .45, pop(t, Math.min(T.y75 - .4, S.spatlese + .15), .45), '1775', ''); sealedLetter(780, 560, .9, pop(t, S.spatlese + .05, .45), t);
+  grapes(540, 980, 1.05 * Math.min(1.05, pop(t, Math.min(T.ven2 - .5, S.spatlese + .3), .45)), ['#e2c25a', '#a07a28'], .04, 9); tag('Spätlese = vendemmia tardiva', 540, 1240, pop(t, T.sl - .3, .45), true, 32);
   tag(TX.spatlese, 540, 1440, pop(t, T.sl, .45), true, 26); }
 function shPay(t) { riverSlopes(t, { dark: true, forest: true }); for (let i = 0; i < 22; i++) sparkle(80 + rnd(i) * 920, 700 + rnd(i + 3) * 720, .4 + .4 * Math.sin(t * 2 + i), 6, 16); glass(780, 1130, .8, WHITE[0], WHITE[1], .5, t);
   payTitle(TX.end1, TX.end2, t, S.pay - .1, T.p2 - .5); }
