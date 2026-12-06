@@ -1,0 +1,100 @@
+{
+ "id": "pomerol",
+ "lang": "it",
+ "topic": "pomerol",
+ "labels": {
+  "a1": "Pomerol",
+  "a2": "il grande rosso senza classifica",
+  "where": "riva destra · accanto a Libourne e Saint-Émilion",
+  "size": "circa 800 ettari",
+  "merlot": "Merlot: circa l’80% delle viti",
+  "cabfranc": "il resto: soprattutto Cabernet Franc",
+  "soil": "argilla e ghiaia su «crasse de fer»",
+  "noclass": "nessuna classificazione ufficiale",
+  "aoc": "AOC dal 1936",
+  "end1": "Un grande rosso,",
+  "end2": "senza classifica"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "A Bordeaux c’è una piccola denominazione di rossi famosissimi, ma senza classifica: Pomerol.",
+   "t": 0.35,
+   "d": 5.77
+  },
+  {
+   "i": 1,
+   "scene": "where",
+   "text": "Siamo sulla riva destra, accanto a Libourne e a Saint-Émilion.",
+   "t": 6.54,
+   "d": 3.462
+  },
+  {
+   "i": 2,
+   "scene": "size",
+   "text": "È piccola: circa ottocento ettari.",
+   "t": 10.422,
+   "d": 2.611
+  },
+  {
+   "i": 3,
+   "scene": "merlot",
+   "text": "Qui domina il Merlot: circa l’80% delle viti.",
+   "t": 13.453,
+   "d": 3.562
+  },
+  {
+   "i": 4,
+   "scene": "cabfranc",
+   "text": "Il resto è soprattutto Cabernet Franc.",
+   "t": 17.435,
+   "d": 2.165
+  },
+  {
+   "i": 5,
+   "scene": "soil",
+   "text": "I suoli sono di argilla e ghiaia, sopra uno strato ricco di ferro detto «crasse de fer».",
+   "t": 20.02,
+   "d": 4.598
+  },
+  {
+   "i": 6,
+   "scene": "noclass",
+   "text": "A differenza di Saint-Émilion, Pomerol non ha mai avuto una classificazione ufficiale.",
+   "t": 25.038,
+   "d": 4.871
+  },
+  {
+   "i": 7,
+   "scene": "aoc",
+   "text": "È AOC dal 1936.",
+   "t": 30.329,
+   "d": 2.443
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Un grande rosso, senza classifica.",
+   "t": 33.192,
+   "d": 2.504
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 36.396,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 38.198,
+   "d": 5.154
+  }
+ ],
+ "dur": 46.55,
+ "voiceEnd": 43.35
+}

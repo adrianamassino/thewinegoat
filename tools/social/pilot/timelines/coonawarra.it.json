@@ -1,0 +1,92 @@
+{
+ "id": "coonawarra",
+ "lang": "it",
+ "topic": "coonawarra",
+ "labels": {
+  "a1": "Coonawarra",
+  "a2": "la striscia di terra rossa",
+  "where": "Australia Meridionale · non lontano dall’oceano",
+  "strip": "circa 27 km × 2 km",
+  "soil": "argilla rossa (ossidi di ferro) su calcare",
+  "water": "sotto il calcare: una falda d’acqua pura",
+  "climate": "clima fresco · notti fredde",
+  "cab": "Cabernet Sauvignon",
+  "end1": "Una striscia",
+  "end2": "di terra rossa"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In Australia c’è una striscia di terra rossa famosa per il suo Cabernet: Coonawarra.",
+   "t": 0.35,
+   "d": 4.649
+  },
+  {
+   "i": 1,
+   "scene": "where",
+   "text": "Siamo nell’Australia Meridionale, non lontano dall’oceano.",
+   "t": 5.419,
+   "d": 3.513
+  },
+  {
+   "i": 2,
+   "scene": "strip",
+   "text": "La terra rossa forma una fascia lunga circa 27 chilometri e larga circa due.",
+   "t": 9.351,
+   "d": 4.588
+  },
+  {
+   "i": 3,
+   "scene": "soil",
+   "text": "È uno strato sottile di argilla, rossa per gli ossidi di ferro, sopra un banco di calcare.",
+   "t": 14.359,
+   "d": 5.126
+  },
+  {
+   "i": 4,
+   "scene": "water",
+   "text": "E sotto il calcare c’è una falda d’acqua pura.",
+   "t": 19.905,
+   "d": 2.346
+  },
+  {
+   "i": 5,
+   "scene": "climate",
+   "text": "Grazie all’oceano vicino, il clima è fresco, con notti fredde.",
+   "t": 22.672,
+   "d": 4.13
+  },
+  {
+   "i": 6,
+   "scene": "cab",
+   "text": "È uno dei luoghi più freschi d’Australia dove matura il Cabernet Sauvignon.",
+   "t": 27.222,
+   "d": 3.746
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Una striscia di terra rossa.",
+   "t": 31.388,
+   "d": 1.666
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 33.754,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 35.556,
+   "d": 5.154
+  }
+ ],
+ "dur": 43.91,
+ "voiceEnd": 40.71
+}

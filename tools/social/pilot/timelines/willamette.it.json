@@ -1,0 +1,92 @@
+{
+ "id": "willamette",
+ "lang": "it",
+ "topic": "willamette",
+ "labels": {
+  "a1": "Willamette Valley",
+  "a2": "il Pinot Noir dell’Oregon",
+  "parallel": "45° parallelo nord",
+  "y1965": "1965: il primo Pinot Noir",
+  "climate": "clima fresco · l’aria del Pacifico",
+  "soils": "Jory (vulcanico) · Willakenzie (marino)",
+  "share": "Pinot Noir: circa 3/4 dei vigneti",
+  "paris": "1979: a Parigi, un Pinot dell’Oregon tra i primi",
+  "end1": "Il Pinot Noir",
+  "end2": "dell’Oregon"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Negli Stati Uniti c’è una valle diventata famosa per il Pinot Noir: la Willamette Valley, in Oregon.",
+   "t": 0.35,
+   "d": 5.742
+  },
+  {
+   "i": 1,
+   "scene": "parallel",
+   "text": "Si trova intorno al 45° parallelo nord.",
+   "t": 6.512,
+   "d": 3.135
+  },
+  {
+   "i": 2,
+   "scene": "y1965",
+   "text": "Il primo Pinot Noir qui è stato piantato nel 1965.",
+   "t": 10.066,
+   "d": 4.008
+  },
+  {
+   "i": 3,
+   "scene": "climate",
+   "text": "Il clima è fresco: l’aria del Pacifico rinfresca i pomeriggi d’estate e conserva l’acidità.",
+   "t": 14.494,
+   "d": 5.301
+  },
+  {
+   "i": 4,
+   "scene": "soils",
+   "text": "Tra i suoli ci sono il Jory, vulcanico, e il Willakenzie, di origine marina.",
+   "t": 20.215,
+   "d": 5.173
+  },
+  {
+   "i": 5,
+   "scene": "share",
+   "text": "Oggi il Pinot Noir è circa tre quarti dei vigneti della valle.",
+   "t": 25.808,
+   "d": 3.438
+  },
+  {
+   "i": 6,
+   "scene": "paris",
+   "text": "E nel 1979, in una degustazione a Parigi, un Pinot Noir dell’Oregon finì tra i primi.",
+   "t": 29.665,
+   "d": 6.127
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Il Pinot Noir dell’Oregon.",
+   "t": 36.213,
+   "d": 1.76
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 38.673,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 40.475,
+   "d": 5.154
+  }
+ ],
+ "dur": 48.83,
+ "voiceEnd": 45.63
+}

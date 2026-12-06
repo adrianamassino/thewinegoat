@@ -1,0 +1,92 @@
+{
+ "id": "hunter",
+ "lang": "it",
+ "topic": "hunter",
+ "labels": {
+  "a1": "Hunter Valley Semillon",
+  "a2": "il bianco che cambia con il tempo",
+  "where": "Nuovo Galles del Sud · Australia",
+  "climate": "caldo e umido · temporali d’estate",
+  "early": "vendemmia precoce · alcol circa 10–11%",
+  "oak": "niente legno nuovo · niente malolattica",
+  "young": "da giovane: agrumi e acidità alta",
+  "aged": "dopo 5–10 anni: note tostate e di miele",
+  "end1": "Un bianco",
+  "end2": "che cambia con il tempo"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In Australia c’è un bianco leggero che col tempo cambia completamente: il Semillon della Hunter Valley.",
+   "t": 0.35,
+   "d": 5.391
+  },
+  {
+   "i": 1,
+   "scene": "where",
+   "text": "Siamo nel Nuovo Galles del Sud.",
+   "t": 6.161,
+   "d": 1.938
+  },
+  {
+   "i": 2,
+   "scene": "climate",
+   "text": "Il clima è caldo e umido, con temporali estivi.",
+   "t": 8.518,
+   "d": 3.317
+  },
+  {
+   "i": 3,
+   "scene": "early",
+   "text": "Per evitare le piogge, l’uva si vendemmia presto: il vino ha solo dieci, undici gradi.",
+   "t": 12.255,
+   "d": 5.281
+  },
+  {
+   "i": 4,
+   "scene": "oak",
+   "text": "Non si usa legno nuovo, e la fermentazione malolattica non si fa.",
+   "t": 17.956,
+   "d": 4.02
+  },
+  {
+   "i": 5,
+   "scene": "young",
+   "text": "Da giovane sa di agrumi, con un’acidità molto alta.",
+   "t": 22.397,
+   "d": 3.371
+  },
+  {
+   "i": 6,
+   "scene": "aged",
+   "text": "Dopo cinque, dieci anni arrivano note tostate e di miele.",
+   "t": 26.188,
+   "d": 3.767
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Un bianco che cambia con il tempo.",
+   "t": 30.375,
+   "d": 1.985
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 33.06,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 34.862,
+   "d": 5.154
+  }
+ ],
+ "dur": 43.22,
+ "voiceEnd": 40.02
+}
