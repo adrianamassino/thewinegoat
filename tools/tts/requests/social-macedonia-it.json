@@ -1,5 +1,5 @@
 {
- "note": "Reel macedonia (it), gruppo 49",
+ "note": "Reel macedonia (it), gruppo 49: correzioni di pronuncia",
  "clips": [
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -17,7 +17,8 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Quasi nove vigne su dieci sono nella valle del fiume Vàrdar."
+   "text": "Quasi nove vigne su dieci sono nella valle del fiume <lang xml:lang=\"bg-BG\">Вардар</lang>.",
+   "ssml": "Quasi nove vigne su dieci sono nella valle del fiume <lang xml:lang=\"bg-BG\">Вардар</lang>."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -38,7 +39,8 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Sole, Vàrdar e stallone nero: questa è la Macedonia del Nord."
+   "text": "Sole, <lang xml:lang=\"bg-BG\">Вардар</lang> e stallone nero: questa è la Macedonia del Nord.",
+   "ssml": "Sole, <lang xml:lang=\"bg-BG\">Вардар</lang> e stallone nero: questa è la Macedonia del Nord."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",

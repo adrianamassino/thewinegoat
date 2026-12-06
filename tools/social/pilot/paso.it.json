@@ -12,8 +12,8 @@
  "lines": [
   {
    "scene": "hook",
-   "text": "Nel 1990 a Paso Robles, in California, c’erano meno di 20 cantine. Oggi sono più di 200.",
-   "say": "Nel millenovecentonovanta a <lang xml:lang=\"en-US\">Paso Robles</lang>, in California, c’erano meno di venti cantine. Oggi sono più di duecento."
+   "text": "A Paso Robles, in California, nel 1990 c’erano meno di 20 cantine. Oggi sono più di 200.",
+   "say": "A <lang xml:lang=\"en-US\">Paso Robles</lang>, in California, nel millenovecentonovanta c’erano meno di venti cantine. Oggi sono più di duecento."
   },
   {
    "scene": "mission",
