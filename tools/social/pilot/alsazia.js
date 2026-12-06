@@ -78,7 +78,7 @@ function shGrandcru(t) { sea(false); if (!AS) return; const M = AS.as, cx = 420,
   drawMap(M, s, cx, cy, [['DEU', K.land2, '#8a6a3a', 2], ['FRA', K.land, '#8a6a3a', 2.5], ['FRA/Bas-Rhin', 'rgba(184,134,43,.12)', 'rgba(122,83,32,.4)', 2], ['FRA/Haute-Rhin', 'rgba(184,134,43,.12)', 'rgba(122,83,32,.4)', 2],
     ['vigne', `rgba(110,140,60,${.35 + .4 * io(seg(t, S.grandcru + .05, S.grandcru + .6))})`, '#557a30', 2]]);
   c.save(); cam(cx, cy, s); riverLine(M.riv.Rhin || [], 1, s, 6); riverLine(M.riv.Rhine || [], 1, s, 6); c.restore();
-  const n = Math.round(51 * io(seg(t, T.gc - .6, T.n51 + .3))); GC.slice(0, n).forEach(([mx, my]) => { const [x, y] = atMap(mx, my, s, cx, cy); disc(x, y, 8, { bg: K.gold, ring: K.foam }); });
+  const n = Math.round(51 * io(seg(t, T.gc - .6, T.n51 - .25))); GC.slice(0, n).forEach(([mx, my]) => { const [x, y] = atMap(mx, my, s, cx, cy); disc(x, y, 8, { bg: K.gold, ring: K.foam }); });
   const kn = pop(t, T.gc - .6, .45); if (kn > 0) { c.save(); c.translate(840, 380); const z = Math.min(kn, 1.05); c.scale(z, z); disc(0, 0, 110); txt(String(n), 0, 14, 80, { serif: true, w: 800, col: K.wine }); txt('Grand Cru', 0, 58, 22, { w: 800, col: K.bronze }); c.restore(); }
   let [x, y] = mapAt(M, 'colmar', s, cx, cy); disc(x, y, 8); tag('Colmar', x + 90, y + 10, pop(t, S.grandcru + .2, .45), false, 26); tag(TX.grandcru, 540, 1470, pop(t, T.n51, .45), true, 34); vignette(); }
 function shSweet(t) { const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#f2e0bc'); g.addColorStop(1, '#ead2a0'); c.fillStyle = g; c.fillRect(0, 0, W, H);
