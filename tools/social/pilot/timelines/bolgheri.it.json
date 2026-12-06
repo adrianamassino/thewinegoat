@@ -1,0 +1,92 @@
+{
+ "id": "bolgheri",
+ "lang": "it",
+ "topic": "bolgheri",
+ "labels": {
+  "a1": "Bolgheri",
+  "a2": "le uve di Bordeaux sulla costa toscana",
+  "where": "Castagneto Carducci · provincia di Livorno",
+  "cypress": "il viale dei cipressi · Giosuè Carducci",
+  "super": "anni Settanta: i Supertuscan",
+  "doc": "DOC 1983 (bianchi e rosati) · rossi dal 1994",
+  "grapes": "Cabernet Sauvignon · Merlot · Cabernet Franc",
+  "wind": "il vento del mare",
+  "end1": "Uve di Bordeaux",
+  "end2": "sulla costa toscana"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Sulla costa della Toscana c’è una piccola zona diventata famosa per i rossi fatti con uve di Bordeaux: Bolgheri.",
+   "t": 0.35,
+   "d": 5.824
+  },
+  {
+   "i": 1,
+   "scene": "where",
+   "text": "Bolgheri è una frazione di Castagneto Carducci, in provincia di Livorno.",
+   "t": 6.594,
+   "d": 4.294
+  },
+  {
+   "i": 2,
+   "scene": "cypress",
+   "text": "Ci si arriva lungo un viale di cipressi, reso celebre da una poesia di Giosuè Carducci.",
+   "t": 11.308,
+   "d": 4.896
+  },
+  {
+   "i": 3,
+   "scene": "super",
+   "text": "Dagli anni Settanta qui nacquero vini da tavola di grande qualità: li chiamarono Supertuscan.",
+   "t": 16.624,
+   "d": 5.371
+  },
+  {
+   "i": 4,
+   "scene": "doc",
+   "text": "La DOC arrivò nel 1983, ma solo per bianchi e rosati: i rossi entrarono nel 1994.",
+   "t": 22.415,
+   "d": 7.792
+  },
+  {
+   "i": 5,
+   "scene": "grapes",
+   "text": "Per i rossi si usano soprattutto Cabernet Sauvignon, Merlot e Cabernet Franc.",
+   "t": 30.627,
+   "d": 4.288
+  },
+  {
+   "i": 6,
+   "scene": "wind",
+   "text": "E il mare è vicino: il vento rinfresca le vigne per gran parte dell’anno.",
+   "t": 35.335,
+   "d": 4.265
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Uve di Bordeaux, sulla costa toscana.",
+   "t": 40.02,
+   "d": 2.431
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 43.151,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 44.953,
+   "d": 5.154
+  }
+ ],
+ "dur": 53.31,
+ "voiceEnd": 50.11
+}

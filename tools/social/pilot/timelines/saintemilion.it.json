@@ -1,0 +1,92 @@
+{
+ "id": "saintemilion",
+ "lang": "it",
+ "topic": "saintemilion",
+ "labels": {
+  "a1": "Saint-Émilion",
+  "a2": "il borgo di pietra del Merlot",
+  "unesco": "1999: primo vigneto patrimonio UNESCO",
+  "church": "chiesa scavata nel calcare · XII secolo",
+  "soils": "calcare · argilla · sabbia · ghiaia",
+  "grapes": "Merlot, con Cabernet Franc o Cabernet Sauvignon",
+  "size": "circa 5.400 ettari",
+  "class": "classificazione dal 1955 · rivista ogni 10 anni circa",
+  "end1": "Un borgo di pietra",
+  "end2": "tra le vigne di Merlot"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Nella regione di Bordeaux, sulla riva destra della Dordogna, c’è un borgo di pietra famoso per i suoi rossi: Saint-Émilion.",
+   "t": 0.35,
+   "d": 6.66
+  },
+  {
+   "i": 1,
+   "scene": "unesco",
+   "text": "Nel 1999 è stato il primo vigneto iscritto nel patrimonio mondiale dell’UNESCO, come paesaggio culturale.",
+   "t": 7.43,
+   "d": 6.775
+  },
+  {
+   "i": 2,
+   "scene": "church",
+   "text": "Nel borgo c’è una chiesa scavata nel calcare all’inizio del XII secolo: è la più grande chiesa sotterranea d’Europa.",
+   "t": 14.625,
+   "d": 6.656
+  },
+  {
+   "i": 3,
+   "scene": "soils",
+   "text": "I suoli sono vari: calcare, argilla, sabbia e ghiaia.",
+   "t": 21.701,
+   "d": 4.286
+  },
+  {
+   "i": 4,
+   "scene": "grapes",
+   "text": "Nei vini domina il Merlot, con il Cabernet Franc o il Cabernet Sauvignon.",
+   "t": 26.408,
+   "d": 4.324
+  },
+  {
+   "i": 5,
+   "scene": "size",
+   "text": "Le sue due denominazioni coprono circa 5.400 ettari.",
+   "t": 31.151,
+   "d": 4.066
+  },
+  {
+   "i": 6,
+   "scene": "class",
+   "text": "E la sua classificazione, nata nel 1955, viene rivista circa ogni dieci anni.",
+   "t": 35.637,
+   "d": 6.138
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Un borgo di pietra, tra le vigne di Merlot.",
+   "t": 42.195,
+   "d": 2.571
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 45.466,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 47.268,
+   "d": 5.154
+  }
+ ],
+ "dur": 55.62,
+ "voiceEnd": 52.42
+}

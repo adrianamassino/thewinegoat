@@ -1,0 +1,92 @@
+{
+ "id": "rheingau",
+ "lang": "it",
+ "topic": "rheingau",
+ "labels": {
+  "a1": "Rheingau",
+  "a2": "dove il Reno gira a ovest",
+  "slopes": "circa 30 km di vigne rivolte a sud",
+  "taunus": "il Taunus ripara dai venti freddi",
+  "riesling": "Riesling: circa 3/4 dei vigneti",
+  "pinot": "Spätburgunder = Pinot Nero",
+  "abbey": "un’abbazia cistercense medievale",
+  "spatlese": "1775: la Spätlese, secondo la tradizione",
+  "end1": "Dove il Reno",
+  "end2": "gira a ovest"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In Germania c’è un tratto in cui il Reno smette di scorrere verso nord e gira a ovest: è il Rheingau.",
+   "t": 0.35,
+   "d": 5.56
+  },
+  {
+   "i": 1,
+   "scene": "slopes",
+   "text": "Per circa trenta chilometri, le vigne guardano a sud, verso il fiume.",
+   "t": 6.33,
+   "d": 4.369
+  },
+  {
+   "i": 2,
+   "scene": "taunus",
+   "text": "Alle spalle, le colline boscose del Taunus le riparano dai venti freddi.",
+   "t": 11.12,
+   "d": 4.242
+  },
+  {
+   "i": 3,
+   "scene": "riesling",
+   "text": "Circa tre quarti dei vigneti sono Riesling.",
+   "t": 15.782,
+   "d": 2.469
+  },
+  {
+   "i": 4,
+   "scene": "pinot",
+   "text": "E c’è anche il Pinot Nero, che qui chiamano Spätburgunder.",
+   "t": 18.671,
+   "d": 3.378
+  },
+  {
+   "i": 5,
+   "scene": "abbey",
+   "text": "Qui sorge un’antica abbazia cistercense, tra i complessi monastici medievali meglio conservati della Germania.",
+   "t": 22.47,
+   "d": 6.128
+  },
+  {
+   "i": 6,
+   "scene": "spatlese",
+   "text": "E secondo la tradizione, proprio qui, nel 1775, si scoprì il valore della vendemmia tardiva: la Spätlese.",
+   "t": 29.018,
+   "d": 7.96
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Dove il Reno gira a ovest.",
+   "t": 37.399,
+   "d": 1.781
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 39.879,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 41.681,
+   "d": 5.154
+  }
+ ],
+ "dur": 50.04,
+ "voiceEnd": 46.84
+}

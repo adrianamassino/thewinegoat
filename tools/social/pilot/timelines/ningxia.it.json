@@ -1,0 +1,92 @@
+{
+ "id": "ningxia",
+ "lang": "it",
+ "topic": "ningxia",
+ "labels": {
+  "a1": "Ningxia",
+  "a2": "le viti sepolte d’inverno",
+  "where": "monti Helan · Fiume Giallo",
+  "high": "circa 1.200 m · circa 200 mm di pioggia l’anno",
+  "cold": "a volte sotto i −25 °C",
+  "bury": "viti piegate e coperte di terra",
+  "grapes": "soprattutto uve rosse",
+  "award": "2011: un trofeo internazionale a Londra",
+  "end1": "Viti sepolte",
+  "end2": "per superare l’inverno"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In Cina c’è una regione del vino dove ogni inverno le viti vengono sepolte: il Ningxia.",
+   "t": 0.35,
+   "d": 5.053
+  },
+  {
+   "i": 1,
+   "scene": "where",
+   "text": "Le vigne crescono ai piedi dei monti Helan, vicino al Fiume Giallo.",
+   "t": 5.823,
+   "d": 4.005
+  },
+  {
+   "i": 2,
+   "scene": "high",
+   "text": "Sono a circa 1.200 metri, e piove pochissimo: circa 200 millimetri l’anno.",
+   "t": 10.248,
+   "d": 5.598
+  },
+  {
+   "i": 3,
+   "scene": "cold",
+   "text": "Gli inverni sono gelidi: a volte si scende sotto i meno venticinque gradi.",
+   "t": 16.266,
+   "d": 4.334
+  },
+  {
+   "i": 4,
+   "scene": "bury",
+   "text": "Così, prima dell’inverno, le viti si piegano e si coprono di terra.",
+   "t": 21.02,
+   "d": 4.377
+  },
+  {
+   "i": 5,
+   "scene": "grapes",
+   "text": "Si coltivano soprattutto uve rosse, come il Cabernet Sauvignon.",
+   "t": 25.816,
+   "d": 3.742
+  },
+  {
+   "i": 6,
+   "scene": "award",
+   "text": "E nel 2011, un rosso del Ningxia ha vinto un importante trofeo internazionale, a Londra.",
+   "t": 29.979,
+   "d": 5.856
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Viti sepolte, per superare l’inverno.",
+   "t": 36.254,
+   "d": 2.627
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 39.582,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 41.383,
+   "d": 5.154
+  }
+ ],
+ "dur": 49.74,
+ "voiceEnd": 46.54
+}
