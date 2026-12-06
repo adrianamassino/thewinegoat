@@ -1,0 +1,43 @@
+{
+ "var": "FONDILLONMAP",
+ "boxes": {
+  "fd": {
+   "lon": [
+    -1.5,
+    0.1
+   ],
+   "lat": [
+    37.9,
+    38.9
+   ],
+   "w": 1000,
+   "tol": 0.0008,
+   "countries": [
+    "ESP"
+   ],
+   "regions": {
+    "ESP": [
+     "Valenciana",
+     "Murcia"
+    ]
+   },
+   "provinces": {
+    "ESP": [
+     "Alicante",
+     "Murcia",
+     "Valencia",
+     "Albacete"
+    ]
+   },
+   "rivers": [
+    "Segura"
+   ],
+   "pts": {
+    "alicante": [
+     -0.481,
+     38.345
+    ]
+   }
+  }
+ }
+}

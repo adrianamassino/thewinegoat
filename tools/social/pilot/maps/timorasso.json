@@ -1,0 +1,45 @@
+{
+ "var": "TIMORASSOMAP",
+ "boxes": {
+  "tm": {
+   "lon": [
+    8.5,
+    9.4
+   ],
+   "lat": [
+    44.55,
+    45.15
+   ],
+   "w": 1000,
+   "tol": 0.0008,
+   "countries": [
+    "ITA"
+   ],
+   "regions": {
+    "ITA": [
+     "Piemonte",
+     "Lombardia",
+     "Liguria",
+     "Emilia-Romagna"
+    ]
+   },
+   "provinces": {
+    "ITA": [
+     "Alessandria",
+     "Pavia",
+     "Piacenza",
+     "Genova"
+    ]
+   },
+   "rivers": [
+    "Po"
+   ],
+   "pts": {
+    "tortona": [
+     8.866,
+     44.895
+    ]
+   }
+  }
+ }
+}

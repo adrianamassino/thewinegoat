@@ -1,0 +1,48 @@
+{
+ "var": "GATTINARAMAP",
+ "boxes": {
+  "ga": {
+   "lon": [
+    7.9,
+    8.8
+   ],
+   "lat": [
+    45.25,
+    45.85
+   ],
+   "w": 1000,
+   "tol": 0.0008,
+   "countries": [
+    "ITA",
+    "CHE"
+   ],
+   "regions": {
+    "ITA": [
+     "Piemonte",
+     "Lombardia"
+    ]
+   },
+   "provinces": {
+    "ITA": [
+     "Vercelli",
+     "Novara",
+     "Biella"
+    ]
+   },
+   "pts": {
+    "gattinara": [
+     8.367,
+     45.617
+    ],
+    "vercelli": [
+     8.423,
+     45.324
+    ],
+    "novara": [
+     8.62,
+     45.446
+    ]
+   }
+  }
+ }
+}

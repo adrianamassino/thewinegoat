@@ -1,0 +1,48 @@
+{
+ "var": "DINGACMAP",
+ "boxes": {
+  "dg": {
+   "lon": [
+    16.7,
+    18.2
+   ],
+   "lat": [
+    42.55,
+    43.25
+   ],
+   "w": 1000,
+   "tol": 0.0006,
+   "countries": [
+    "HRV",
+    "BIH",
+    "MNE"
+   ],
+   "provinces": {
+    "HRV": [
+     "Dubrovacko-Neretvanska"
+    ]
+   },
+   "rivers": [
+    "Neretva"
+   ],
+   "pts": {
+    "dingac": [
+     17.333,
+     42.935
+    ],
+    "ston": [
+     17.698,
+     42.838
+    ],
+    "orebic": [
+     17.176,
+     42.976
+    ],
+    "dubrovnik": [
+     18.094,
+     42.65
+    ]
+   }
+  }
+ }
+}
