@@ -1,0 +1,92 @@
+{
+ "id": "fondillon",
+ "lang": "it",
+ "topic": "fondillon",
+ "labels": {
+  "a1": "Fondillón",
+  "a2": "il vino che aspetta dieci anni",
+  "grape": "Monastrell, vendemmiato molto maturo",
+  "nofort": "gradazione alta · senza alcol aggiunto",
+  "style": "stile ossidativo, «rancio» · di solito semidolce",
+  "solera": "una sola annata, o una solera",
+  "barrel": "almeno 10 anni in botte",
+  "pair": "formaggi erborinati · cioccolato",
+  "end1": "Un vino",
+  "end2": "che sa aspettare"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Ad Alicante, in Spagna, c’è un rosso che invecchia almeno dieci anni in botte: il Fondillón.",
+   "t": 0.35,
+   "d": 5.88
+  },
+  {
+   "i": 1,
+   "scene": "grape",
+   "text": "Si fa con il Monastrell, vendemmiato molto maturo.",
+   "t": 6.65,
+   "d": 3.227
+  },
+  {
+   "i": 2,
+   "scene": "nofort",
+   "text": "Arriva a una gradazione simile a quella dei vini fortificati, ma senza aggiunta di alcol.",
+   "t": 10.298,
+   "d": 4.971
+  },
+  {
+   "i": 3,
+   "scene": "style",
+   "text": "Ha uno stile ossidativo, detto rancio, ed è di solito semidolce.",
+   "t": 15.689,
+   "d": 4.356
+  },
+  {
+   "i": 4,
+   "scene": "barrel",
+   "text": "Matura in botte per almeno dieci anni.",
+   "t": 20.464,
+   "d": 2.248
+  },
+  {
+   "i": 5,
+   "scene": "solera",
+   "text": "Può venire da una sola annata, oppure da una solera.",
+   "t": 23.132,
+   "d": 3.143
+  },
+  {
+   "i": 6,
+   "scene": "pair",
+   "text": "Si abbina a formaggi erborinati e cioccolato.",
+   "t": 26.695,
+   "d": 2.545
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Un vino che sa aspettare.",
+   "t": 29.66,
+   "d": 1.54
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 31.901,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 33.702,
+   "d": 5.154
+  }
+ ],
+ "dur": 42.06,
+ "voiceEnd": 38.86
+}

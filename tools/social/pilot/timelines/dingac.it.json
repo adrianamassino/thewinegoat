@@ -1,0 +1,100 @@
+{
+ "id": "dingac",
+ "lang": "it",
+ "topic": "dingac",
+ "labels": {
+  "a1": "Dingač",
+  "a2": "il vino che ha il suo tunnel",
+  "where": "Dalmazia · penisola di Pelješac",
+  "slopes": "vigne ripide sul mare, verso sud",
+  "grape": "Plavac Mali",
+  "before": "prima: a dorso d’asino, più di un’ora",
+  "tunnel": "1975: un tunnel di 400 metri",
+  "km": "da 20 km a 4",
+  "protect": "1964: protetto come «vino famoso»",
+  "end1": "Un rosso",
+  "end2": "che ha il suo tunnel"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In Croazia c’è un vino così prezioso che, per raggiungere le sue vigne, è stato scavato un tunnel: il Dingač.",
+   "t": 0.35,
+   "d": 6.583
+  },
+  {
+   "i": 1,
+   "scene": "where",
+   "text": "Siamo in Dalmazia, sulla penisola di Pelješac.",
+   "t": 7.353,
+   "d": 3.223
+  },
+  {
+   "i": 2,
+   "scene": "slopes",
+   "text": "Le vigne scendono ripide verso il mare, esposte a sud.",
+   "t": 10.996,
+   "d": 3.742
+  },
+  {
+   "i": 3,
+   "scene": "grape",
+   "text": "L’uva è il Plavac Mali, il rosso tipico della Dalmazia.",
+   "t": 15.157,
+   "d": 3.667
+  },
+  {
+   "i": 4,
+   "scene": "before",
+   "text": "Prima l’uva viaggiava a dorso d’asino e di mulo, su sentieri stretti, per più di un’ora.",
+   "t": 19.245,
+   "d": 5.006
+  },
+  {
+   "i": 5,
+   "scene": "tunnel",
+   "text": "Nel 1975 i viticoltori fecero scavare un tunnel di 400 metri sotto la collina.",
+   "t": 24.67,
+   "d": 5.743
+  },
+  {
+   "i": 6,
+   "scene": "km",
+   "text": "Il percorso passò da 20 chilometri a 4.",
+   "t": 30.833,
+   "d": 2.71
+  },
+  {
+   "i": 7,
+   "scene": "protect",
+   "text": "E già nel 1964 il Dingač era stato protetto a livello internazionale come «vino famoso».",
+   "t": 33.963,
+   "d": 5.614
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Un rosso che ha il suo tunnel.",
+   "t": 39.997,
+   "d": 1.71
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 42.407,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 44.209,
+   "d": 5.154
+  }
+ ],
+ "dur": 52.56,
+ "voiceEnd": 49.36
+}

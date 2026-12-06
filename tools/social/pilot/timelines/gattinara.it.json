@@ -1,0 +1,100 @@
+{
+ "id": "gattinara",
+ "lang": "it",
+ "topic": "gattinara",
+ "labels": {
+  "a1": "Gattinara",
+  "a2": "il Nebbiolo nato da antichi vulcani",
+  "where": "un solo comune · provincia di Vercelli · lungo il Sesia",
+  "spanna": "Nebbiolo = Spanna · almeno 90%",
+  "soil": "porfidi vulcanici · circa 250 milioni di anni",
+  "acid": "suoli sabbiosi e acidi",
+  "ageing": "35 mesi, 24 in legno · Riserva: 47",
+  "docg": "DOCG dal 1990",
+  "size": "circa 100 ettari",
+  "end1": "Un Nebbiolo",
+  "end2": "nato da un vulcano"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Nell’Alto Piemonte c’è un Nebbiolo che cresce su antiche rocce vulcaniche: il Gattinara.",
+   "t": 0.35,
+   "d": 4.877
+  },
+  {
+   "i": 1,
+   "scene": "where",
+   "text": "Si fa in un solo comune, Gattinara, in provincia di Vercelli, lungo il fiume Sesia.",
+   "t": 5.647,
+   "d": 5.308
+  },
+  {
+   "i": 2,
+   "scene": "spanna",
+   "text": "Qui il Nebbiolo si chiama Spanna, e deve essere almeno il 90%.",
+   "t": 11.375,
+   "d": 4.283
+  },
+  {
+   "i": 3,
+   "scene": "soil",
+   "text": "I suoli vengono da antichi vulcani: porfidi di circa 250 milioni di anni.",
+   "t": 16.077,
+   "d": 5.109
+  },
+  {
+   "i": 4,
+   "scene": "acid",
+   "text": "Si sbriciolano in terre sabbiose e acide, che drenano bene.",
+   "t": 21.606,
+   "d": 3.688
+  },
+  {
+   "i": 5,
+   "scene": "ageing",
+   "text": "Matura almeno 35 mesi, di cui 24 in legno; la Riserva almeno 47.",
+   "t": 25.714,
+   "d": 5.642
+  },
+  {
+   "i": 6,
+   "scene": "docg",
+   "text": "È DOCG dal 1990.",
+   "t": 31.776,
+   "d": 2.754
+  },
+  {
+   "i": 7,
+   "scene": "size",
+   "text": "E le sue vigne sono circa 100 ettari.",
+   "t": 34.95,
+   "d": 2.326
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Un Nebbiolo nato da un vulcano.",
+   "t": 37.696,
+   "d": 1.799
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 40.195,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 41.997,
+   "d": 5.154
+  }
+ ],
+ "dur": 50.35,
+ "voiceEnd": 47.15
+}

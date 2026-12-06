@@ -1,0 +1,92 @@
+{
+ "id": "vinpaille",
+ "lang": "it",
+ "topic": "vinpaille",
+ "labels": {
+  "a1": "Vin de paille",
+  "a2": "il vino dolce nato sulla paglia",
+  "name": "«vino di paglia»",
+  "grapes": "Chardonnay · Savagnin · Poulsard",
+  "drying": "almeno 6 settimane: paglia, graticci o appesa",
+  "yield": "100 kg d’uva → 15–18 litri di mosto",
+  "sugar": "almeno 14 gradi",
+  "ageing": "almeno 18 mesi in legno",
+  "end1": "Un vino dolce",
+  "end2": "nato sulla paglia"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Nel Jura, in Francia, c’è un vino dolce che nasce dall’uva appassita sulla paglia: il vin de paille.",
+   "t": 0.35,
+   "d": 6.001
+  },
+  {
+   "i": 1,
+   "scene": "name",
+   "text": "Vin de paille vuol dire proprio «vino di paglia».",
+   "t": 6.771,
+   "d": 2.345
+  },
+  {
+   "i": 2,
+   "scene": "grapes",
+   "text": "Si fa con Chardonnay, Savagnin e Poulsard.",
+   "t": 9.536,
+   "d": 2.904
+  },
+  {
+   "i": 3,
+   "scene": "drying",
+   "text": "L’uva appassisce per almeno sei settimane, su letti di paglia, su graticci o appesa.",
+   "t": 12.86,
+   "d": 5.144
+  },
+  {
+   "i": 4,
+   "scene": "yield",
+   "text": "Da 100 chili d’uva escono appena 15–18 litri di mosto.",
+   "t": 18.424,
+   "d": 4.183
+  },
+  {
+   "i": 5,
+   "scene": "sugar",
+   "text": "Il mosto è ricchissimo di zucchero, e il vino arriva ad almeno 14 gradi.",
+   "t": 23.027,
+   "d": 4.518
+  },
+  {
+   "i": 6,
+   "scene": "ageing",
+   "text": "Poi matura a lungo, con almeno 18 mesi in legno.",
+   "t": 27.965,
+   "d": 3.34
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Un vino dolce nato sulla paglia.",
+   "t": 31.725,
+   "d": 1.982
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 34.407,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 36.209,
+   "d": 5.154
+  }
+ ],
+ "dur": 44.56,
+ "voiceEnd": 41.36
+}

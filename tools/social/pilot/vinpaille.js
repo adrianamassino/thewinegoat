@@ -50,7 +50,7 @@ function shDrying(t) { bgPaper(t, .12); const dry = io(seg(t, S.drying + .2, T.a
   const kc = pop(t, T.sei - .2, .45); if (kc > 0) { c.save(); c.globalAlpha = Math.min(1, kc); disc(540, 560, 130); txt('6+', 540, 545, 90, { serif: true, w: 800, col: K.wine }); txt('settimane', 540, 610, 28, { w: 800, col: K.bronze }); c.restore(); } }
 function shYield(t) { bgPaper(t, .12); crate(300, 960, 1.0, pop(t, S.yield + .05, .45), '100 kg'); arrowLine(520, 960, 640, 960, io(seg(t, T.l15 - .6, T.l15 - .1)));
   jug(800, 920, .95, pop(t, T.l15 - .3, .45), .35 * io(seg(t, T.l15 - .2, T.mos)), '15–18 litri'); }
-function shSugar(t) { bgPaper(t, .12); shrivel(300, 760, .8, CHA, 1, 0); c.save(); c.globalAlpha = Math.min(1, pop(t, T.zuc - .3, .45)); cubes(760, 780, 1.3, 5); c.restore();
+function shSugar(t) { bgPaper(t, .12); shrivel(300, 760, .8, CHA, 1, 0); c.save(); c.globalAlpha = Math.min(1, pop(t, Math.min(T.zuc - .3, S.sugar + .25), .45)); cubes(760, 780, 1.3, 5); c.restore();
   meterH(140, 1220, 800, 14 / 18 * io(seg(t, T.zuc, T.g14 + .3)), pop(t, S.sugar + .1, .45), '#d89a3a', [[14 / 18, '14°']]); tag('almeno 14 gradi', 540, 1400, pop(t, T.g14 - .2, .45), true, 36); }
 function shAgeing(t) { bgPaper(t, .12); barrelS(540, 760, 1.1, pop(t, S.ageing + .05, .45)); meterH(140, 1180, 800, .75 * io(seg(t, T.lun, T.m18 + .4)), pop(t, S.ageing + .15, .45), '#9a6a3a', [[.75, '18 mesi']]);
   tag(TX.ageing, 540, 1400, pop(t, T.leg - .3, .45), true, 36); }

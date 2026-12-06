@@ -49,13 +49,15 @@ function shSlopes(t) { const g = c.createLinearGradient(0, 0, 0, 1000); g.addCol
   fadeB(1440, 1540); tag('mare', 900, 1300, pop(t, T.mar - .3, .45), false, 34); const ks = pop(t, T.sud - .4, .45); if (ks > 0) { c.save(); c.globalAlpha = Math.min(1, ks); disc(860, 620, 70); txt('S', 860, 626, 60, { serif: true, w: 800, col: K.wine }); c.restore(); }
   tag(TX.slopes, 540, 1470, pop(t, T.sud - .2, .45), true, 32); }
 function shGrape(t) { bgPaper(t, .1); grapes(540, 820, 1.05 * Math.min(1.05, pop(t, S.grape + .05, .45)), PLA, Math.sin(t) * .03, 6); tag('Plavac Mali', 540, 1180, pop(t, T.pla - .3, .45), true, 50); tag('Dalmazia', 540, 1290, pop(t, T.da2 - .3, .45), false, 34); }
-function shBefore(t) { bgPaper(t, .12); const k = pop(t, S.before + .05, .45); if (k > 0) { c.save(); c.globalAlpha = Math.min(1, k); c.fillStyle = '#d8c8a4'; c.beginPath(); c.moveTo(-20, 1300); c.quadraticCurveTo(540, 500, 1100, 1300); c.closePath(); c.fill(); c.restore(); }
+function dotRows(y0, y1, n) { c.strokeStyle = 'rgba(93,125,56,.55)'; c.lineWidth = 9; c.lineCap = 'round'; c.setLineDash([2, 22]); for (let i = 0; i < n; i++) { const y = lerp(y0, y1, i / (n - 1)); c.beginPath(); c.moveTo(-20, y); c.lineTo(1100, y + 10); c.stroke(); } c.setLineDash([]); }
+function shBefore(t) { bgPaper(t, .12); const k = pop(t, S.before + .05, .45); if (k > 0) { c.save(); c.globalAlpha = Math.min(1, k); c.fillStyle = '#c9b386'; c.beginPath(); c.moveTo(-20, 1300); c.quadraticCurveTo(540, 500, 1100, 1300); c.closePath(); c.fill(); c.clip(); dotRows(820, 1280, 9); c.restore(); }
   const path = [[80, 1260], [260, 1080], [180, 1000], [420, 860], [340, 780], [600, 720], [700, 820], [860, 1000], [1000, 1220]]; route(path, k, '#a0805a', 10, [16, 12]);
   const u = io(seg(t, S.before + .3, T.ora + .5)), p = along(path, u); donkey(p.x, p.y - 70, .6, pop(t, T.asi - .4, .45), t);
   const kc = pop(t, T.ora - .4, .45); if (kc > 0) { c.save(); c.globalAlpha = Math.min(1, kc); disc(860, 500, 110); txt('1 h+', 860, 508, 64, { serif: true, w: 800, col: K.wine }); c.restore(); }
   tag(TX.before, 540, 1440, pop(t, T.sen, .45), true, 30); }
 function shTunnel(t) { hillTunnel(t, 1, io(seg(t, S.tunnel + .2, T.m400 + .5))); calendarPage(860, 420, .45, pop(t, T.y75 - .3, .45), '1975', ''); tag('400 m', 485, 1060, pop(t, T.m400 - .2, .45), true, 40); fadeB(1440, 1540); }
-function shKm(t) { bgPaper(t, .12); const A = [140, 1180], B = [940, 1180]; c.save(); c.globalAlpha = Math.min(1, pop(t, S.km + .05, .45)); disc(A[0], A[1], 30); disc(B[0], B[1], 30); c.restore();
+function shKm(t) { bgPaper(t, .12); const kh = pop(t, S.km + .05, .45); if (kh > 0) { c.save(); c.globalAlpha = Math.min(1, kh); c.fillStyle = '#c9b386'; c.beginPath(); c.moveTo(-20, 1300); c.quadraticCurveTo(540, 200, 1100, 1300); c.closePath(); c.fill(); c.clip(); dotRows(780, 1280, 10); c.restore(); }
+  const A = [140, 1180], B = [940, 1180]; c.save(); c.globalAlpha = Math.min(1, pop(t, S.km + .05, .45)); disc(A[0], A[1], 30); disc(B[0], B[1], 30); c.restore();
   route([A, [100, 900], [300, 560], [700, 520], [980, 820], B], io(seg(t, S.km + .1, T.k20 + .3)), '#a0805a', 12, [18, 12]); tag('20 km', 540, 470, pop(t, T.k20 - .2, .45), false, 40);
   route([A, B], io(seg(t, T.k4 - .3, T.k4 + .3)), K.wine, 16); tag('4 km', 540, 1260, pop(t, T.k4 - .2, .45), true, 44); }
 function shProtect(t) { bgPaper(t, .14); calendarPage(300, 700, .55, pop(t, S.protect + .05, .45), '1964', ''); laurel(760, 760, .7, pop(t, T.pro - .4, .45));
