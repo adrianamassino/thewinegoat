@@ -1,0 +1,79 @@
+{
+ "var": "MCLARENMAP",
+ "boxes": {
+  "au": {
+   "lon": [
+    112.0,
+    155.0
+   ],
+   "lat": [
+    -44.5,
+    -9.5
+   ],
+   "w": 1000,
+   "tol": 0.03,
+   "countries": [
+    "AUS"
+   ],
+   "regions": {},
+   "provinces": {
+    "AUS": [
+     "South Australia"
+    ]
+   },
+   "rivers": [],
+   "land": true,
+   "pts": {
+    "adelaide": [
+     138.601,
+     -34.929
+    ],
+    "mclaren": [
+     138.543,
+     -35.219
+    ],
+    "auc": [
+     134.0,
+     -25.5
+    ]
+   }
+  },
+  "sa": {
+   "lon": [
+    137.55,
+    139.45
+   ],
+   "lat": [
+    -35.95,
+    -34.45
+   ],
+   "w": 1000,
+   "tol": 0.002,
+   "countries": [
+    "AUS"
+   ],
+   "regions": {},
+   "provinces": {},
+   "rivers": [],
+   "land": true,
+   "pts": {
+    "adelaide": [
+     138.601,
+     -34.929
+    ],
+    "mclaren": [
+     138.543,
+     -35.219
+    ],
+    "sea": [
+     138.15,
+     -35.05
+    ],
+    "hills": [
+     138.8,
+     -35.1
+    ]
+   }
+  }
+ }
+}

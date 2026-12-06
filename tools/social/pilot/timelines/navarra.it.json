@@ -1,0 +1,86 @@
+{
+ "id": "navarra",
+ "lang": "it",
+ "topic": "navarra",
+ "labels": {
+  "a1": "Navarra",
+  "a2": "dai pellegrini al Tempranillo",
+  "end1": "Pellegrini, rosati",
+  "end2": "e Tempranillo"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Già nel XII secolo, le guide per i pellegrini diretti a Santiago consigliavano il vino della Navarra.",
+   "t": 0.35,
+   "d": 5.816
+  },
+  {
+   "i": 1,
+   "scene": "phyllo",
+   "text": "Nel 1892 arrivò la fillossera: distrusse circa il 98% dei 50.000 ettari di vigna.",
+   "t": 6.586,
+   "d": 6.607
+  },
+  {
+   "i": 2,
+   "scene": "rules",
+   "text": "Le prime regole della denominazione d’origine risalgono al 1933.",
+   "t": 13.612,
+   "d": 4.279
+  },
+  {
+   "i": 3,
+   "scene": "zones",
+   "text": "Oggi le vigne coprono circa 10.800 ettari, divisi in cinque zone.",
+   "t": 18.311,
+   "d": 4.715
+  },
+  {
+   "i": 4,
+   "scene": "climate",
+   "text": "A nord, tra le montagne, arriva l’influsso dell’Atlantico; a sud, la Ribera Baja è una pianura secca e sabbiosa.",
+   "t": 23.446,
+   "d": 7.396
+  },
+  {
+   "i": 5,
+   "scene": "rosado",
+   "text": "Un tempo la Navarra era famosa soprattutto per i rosati, fatti con la Garnacha.",
+   "t": 31.262,
+   "d": 4.604
+  },
+  {
+   "i": 6,
+   "scene": "podium",
+   "text": "Oggi però il Tempranillo ha superato la Garnacha, e al terzo posto c’è il Cabernet Sauvignon.",
+   "t": 36.286,
+   "d": 5.128
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Pellegrini, rosati e Tempranillo: questa è la Navarra.",
+   "t": 41.834,
+   "d": 3.83
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 46.364,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 48.166,
+   "d": 5.154
+  }
+ ],
+ "dur": 56.52,
+ "voiceEnd": 53.32
+}

@@ -1,0 +1,93 @@
+{
+ "id": "paso",
+ "lang": "it",
+ "topic": "paso",
+ "labels": {
+  "a1": "Paso Robles",
+  "a2": "la California del calcare",
+  "end1": "Missionari, un pianista",
+  "end2": "e il calcare"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "A Paso Robles, in California, nel 1990 c’erano meno di 20 cantine. Oggi sono più di 200.",
+   "t": 0.35,
+   "d": 7.372
+  },
+  {
+   "i": 1,
+   "scene": "mission",
+   "text": "Le prime viti le piantarono i missionari spagnoli della missione di San Miguel.",
+   "t": 8.142,
+   "d": 4.063
+  },
+  {
+   "i": 2,
+   "scene": "piano",
+   "text": "All’inizio del Novecento il pianista polacco Paderewski, che fu anche primo ministro, piantò Zinfandel nel suo ranch.",
+   "t": 12.626,
+   "d": 6.487
+  },
+  {
+   "i": 3,
+   "scene": "ava",
+   "text": "La denominazione è nata nel 1983, e nel 2014 è stata divisa in undici distretti.",
+   "t": 19.533,
+   "d": 6.426
+  },
+  {
+   "i": 4,
+   "scene": "swing",
+   "text": "Tra il giorno e la notte, la temperatura può scendere di quasi 30 gradi.",
+   "t": 26.379,
+   "d": 4.193
+  },
+  {
+   "i": 5,
+   "scene": "gap",
+   "text": "L’aria fresca e la nebbia del Pacifico entrano da un varco tra le montagne: il Templeton Gap.",
+   "t": 30.992,
+   "d": 5.38
+  },
+  {
+   "i": 6,
+   "scene": "soils",
+   "text": "E molti suoli sono calcarei: antichi fondali marini, pieni di fossili.",
+   "t": 36.792,
+   "d": 4.615
+  },
+  {
+   "i": 7,
+   "scene": "grapes",
+   "text": "Oggi qui si coltivano più di sessanta varietà d’uva, dal Cabernet Sauvignon alla Syrah.",
+   "t": 41.827,
+   "d": 4.938
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Missionari, un pianista e il calcare: questa è Paso Robles.",
+   "t": 47.185,
+   "d": 4.288
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 52.173,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 53.974,
+   "d": 5.154
+  }
+ ],
+ "dur": 62.33,
+ "voiceEnd": 59.13
+}

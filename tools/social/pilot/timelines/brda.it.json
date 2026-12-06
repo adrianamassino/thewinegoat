@@ -1,0 +1,93 @@
+{
+ "id": "brda",
+ "lang": "it",
+ "topic": "brda",
+ "labels": {
+  "a1": "Collio e Brda",
+  "a2": "le colline divise in due",
+  "end1": "Un confine, due nomi",
+  "end2": "una sola terra di vino"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Le stesse colline hanno due nomi: in Italia Collio, in Slovenia Brda.",
+   "t": 0.35,
+   "d": 4.774
+  },
+  {
+   "i": 1,
+   "scene": "meaning",
+   "text": "E tutti e due vogliono dire la stessa cosa: «colline».",
+   "t": 5.544,
+   "d": 3.1
+  },
+  {
+   "i": 2,
+   "scene": "border",
+   "text": "Dopo la Seconda guerra mondiale un confine le ha divise: oggi circa il 60% del territorio è in Slovenia.",
+   "t": 9.063,
+   "d": 6.46
+  },
+  {
+   "i": 3,
+   "scene": "ponca",
+   "text": "Il suolo alterna strati di marna e arenaria: in friulano si chiama ponca, in sloveno opoka.",
+   "t": 15.943,
+   "d": 6.002
+  },
+  {
+   "i": 4,
+   "scene": "sea",
+   "text": "Si è formato decine di milioni di anni fa, sul fondo di un mare poco profondo.",
+   "t": 22.365,
+   "d": 4.505
+  },
+  {
+   "i": 5,
+   "scene": "terraces",
+   "text": "I pendii sono ripidi: per questo, da secoli, molte vigne crescono su terrazze.",
+   "t": 27.29,
+   "d": 5.307
+  },
+  {
+   "i": 6,
+   "scene": "climate",
+   "text": "A nord le Alpi Giulie riparano dal vento freddo; da sud arriva l’aria mite dell’Adriatico.",
+   "t": 33.018,
+   "d": 5.194
+  },
+  {
+   "i": 7,
+   "scene": "whites",
+   "text": "Qui nascono soprattutto vini bianchi, come la Ribolla Gialla, il Friulano e la Malvasia.",
+   "t": 38.632,
+   "d": 5.458
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Un confine, due nomi, una sola terra di vino.",
+   "t": 44.51,
+   "d": 3.461
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 48.671,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 50.473,
+   "d": 5.154
+  }
+ ],
+ "dur": 58.83,
+ "voiceEnd": 55.63
+}

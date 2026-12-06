@@ -1,0 +1,86 @@
+{
+ "id": "mclaren",
+ "lang": "it",
+ "topic": "mclaren",
+ "labels": {
+  "a1": "McLaren Vale",
+  "a2": "rocce di 550 milioni di anni",
+  "end1": "Mare, sole",
+  "end2": "e rocce antichissime"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "A sud di Adelaide, tra le colline e il mare, c’è McLaren Vale: le prime viti, si pensa, sono del 1838.",
+   "t": 0.35,
+   "d": 7.695
+  },
+  {
+   "i": 1,
+   "scene": "geo",
+   "text": "Qui ci sono più di quaranta geologie diverse, con rocce che vanno da 15.000 a oltre 550 milioni di anni.",
+   "t": 8.465,
+   "d": 6.715
+  },
+  {
+   "i": 2,
+   "scene": "map",
+   "text": "Nel 2010 è stata pubblicata una mappa geologica della zona del vino.",
+   "t": 15.6,
+   "d": 4.109
+  },
+  {
+   "i": 3,
+   "scene": "climate",
+   "text": "Il clima è mediterraneo: estati calde e inverni miti; il mare e le colline rinfrescano.",
+   "t": 20.129,
+   "d": 5.946
+  },
+  {
+   "i": 4,
+   "scene": "reds",
+   "text": "Circa il 90% dell’uva è rossa, e più della metà è Shiraz.",
+   "t": 26.495,
+   "d": 4.301
+  },
+  {
+   "i": 5,
+   "scene": "old",
+   "text": "E alcune viti, come certe Grenache, hanno più di cent’anni.",
+   "t": 31.216,
+   "d": 3.887
+  },
+  {
+   "i": 6,
+   "scene": "organic",
+   "text": "Ed è la zona d’Australia con più vigneti biologici e biodinamici certificati: circa il 38%.",
+   "t": 35.523,
+   "d": 6.172
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Mare, sole e rocce antichissime: questa è McLaren Vale.",
+   "t": 42.115,
+   "d": 4.11
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 46.925,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 48.727,
+   "d": 5.154
+  }
+ ],
+ "dur": 57.08,
+ "voiceEnd": 53.88
+}

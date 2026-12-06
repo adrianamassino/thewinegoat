@@ -1,0 +1,93 @@
+{
+ "id": "macedonia",
+ "lang": "it",
+ "topic": "macedonia",
+ "labels": {
+  "a1": "Macedonia del Nord",
+  "a2": "la terra dello stallone nero",
+  "end1": "Sole, Vardar",
+  "end2": "e stallone nero"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In Macedonia del Nord c’è un’uva rossa il cui nome significa «stallone nero»: il Vranec.",
+   "t": 0.35,
+   "d": 5.309
+  },
+  {
+   "i": 1,
+   "scene": "where",
+   "text": "Si pensa che venga dal Montenegro, ma oggi è qui che se ne coltiva di più: circa 11.000 ettari.",
+   "t": 6.079,
+   "d": 5.669
+  },
+  {
+   "i": 2,
+   "scene": "parent",
+   "text": "E il DNA dice che uno dei suoi genitori è il Kratošija: lo stesso vitigno del Primitivo.",
+   "t": 12.168,
+   "d": 5.202
+  },
+  {
+   "i": 3,
+   "scene": "vardar",
+   "text": "Quasi nove vigne su dieci sono nella valle del fiume Vardar.",
+   "t": 17.79,
+   "d": 3.111
+  },
+  {
+   "i": 4,
+   "scene": "heat",
+   "text": "Qui c’è il clima più caldo e secco dei Balcani: d’estate si superano i 40 gradi.",
+   "t": 21.321,
+   "d": 4.861
+  },
+  {
+   "i": 5,
+   "scene": "night",
+   "text": "Ma di notte la temperatura può scendere di 15 o 20 gradi.",
+   "t": 26.601,
+   "d": 3.527
+  },
+  {
+   "i": 6,
+   "scene": "ottoman",
+   "text": "Per cinque secoli, sotto gli Ottomani, il vino fu ostacolato.",
+   "t": 30.548,
+   "d": 3.974
+  },
+  {
+   "i": 7,
+   "scene": "stanusina",
+   "text": "E l’unica uva davvero autoctona ancora coltivata per il vino è la Stanušina: circa 290 ettari.",
+   "t": 34.941,
+   "d": 6.159
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Sole, Vardar e stallone nero: questa è la Macedonia del Nord.",
+   "t": 41.521,
+   "d": 4.126
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 46.347,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 48.149,
+   "d": 5.154
+  }
+ ],
+ "dur": 56.5,
+ "voiceEnd": 53.3
+}

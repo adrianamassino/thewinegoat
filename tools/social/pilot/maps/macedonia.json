@@ -1,0 +1,99 @@
+{
+ "var": "MACEDONIAMAP",
+ "boxes": {
+  "bk": {
+   "lon": [
+    10.0,
+    32.0
+   ],
+   "lat": [
+    30.0,
+    50.5
+   ],
+   "w": 1000,
+   "tol": 0.01,
+   "countries": [
+    "MKD",
+    "MNE",
+    "SRB",
+    "KOS",
+    "ALB",
+    "GRC",
+    "BGR",
+    "BIH",
+    "HRV",
+    "ROU",
+    "TUR",
+    "ITA",
+    "HUN",
+    "SVN"
+   ],
+   "regions": {},
+   "provinces": {},
+   "rivers": [],
+   "land": true,
+   "pts": {
+    "mkd": [
+     21.7,
+     41.6
+    ],
+    "mne": [
+     19.3,
+     42.75
+    ],
+    "cam0": [
+     21.16,
+     42.22
+    ]
+   }
+  },
+  "mk": {
+   "lon": [
+    20.25,
+    23.25
+   ],
+   "lat": [
+    39.6,
+    42.7
+   ],
+   "w": 1000,
+   "tol": 0.002,
+   "countries": [
+    "MKD",
+    "ALB",
+    "GRC",
+    "BGR",
+    "SRB",
+    "KOS"
+   ],
+   "regions": {},
+   "provinces": {},
+   "rivers": [
+    "Treska"
+   ],
+   "land": true,
+   "pts": {
+    "skopje": [
+     21.425,
+     41.998
+    ],
+    "veles": [
+     21.775,
+     41.716
+    ],
+    "kavadarci": [
+     22.012,
+     41.433
+    ],
+    "gevgelija": [
+     22.503,
+     41.139
+    ],
+    "mid": [
+     21.75,
+     41.6
+    ]
+   }
+  }
+ }
+}
