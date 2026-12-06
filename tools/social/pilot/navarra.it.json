@@ -1,0 +1,63 @@
+{
+ "topic": "navarra",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "navarra",
+ "labels": {
+  "a1": "Navarra",
+  "a2": "dai pellegrini al Tempranillo",
+  "end1": "Pellegrini, rosati",
+  "end2": "e Tempranillo"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Già nel XII secolo, le guide per i pellegrini diretti a Santiago consigliavano il vino della Navarra.",
+   "say": "Già nel dodicesimo secolo, le guide per i pellegrini diretti a <lang xml:lang=\"es-ES\">Santiago</lang> consigliavano il vino della Navarra."
+  },
+  {
+   "scene": "phyllo",
+   "text": "Nel 1892 arrivò la fillossera: distrusse circa il 98% dei 50.000 ettari di vigna.",
+   "say": "Nel milleottocentonovantadue arrivò la fillossera: distrusse circa il novantotto per cento dei cinquantamila ettari di vigna."
+  },
+  {
+   "scene": "rules",
+   "text": "Le prime regole della denominazione d’origine risalgono al 1933.",
+   "say": "Le prime regole della denominazione d’origine risalgono al millenovecentotrentatré."
+  },
+  {
+   "scene": "zones",
+   "text": "Oggi le vigne coprono circa 10.800 ettari, divisi in cinque zone.",
+   "say": "Oggi le vigne coprono circa diecimilaottocento ettari, divisi in cinque zone."
+  },
+  {
+   "scene": "climate",
+   "text": "A nord, tra le montagne, arriva l’influsso dell’Atlantico; a sud, la Ribera Baja è una pianura secca e sabbiosa.",
+   "say": "A nord, tra le montagne, arriva l’influsso dell’Atlantico; a sud, la <lang xml:lang=\"es-ES\">Ribera Baja</lang> è una pianura secca e sabbiosa."
+  },
+  {
+   "scene": "rosado",
+   "text": "Un tempo la Navarra era famosa soprattutto per i rosati, fatti con la Garnacha.",
+   "say": "Un tempo la Navarra era famosa soprattutto per i rosati, fatti con la <lang xml:lang=\"es-ES\">Garnacha</lang>."
+  },
+  {
+   "scene": "podium",
+   "text": "Oggi però il Tempranillo ha superato la Garnacha, e al terzo posto c’è il Cabernet Sauvignon.",
+   "say": "Oggi però il <lang xml:lang=\"es-ES\">Tempranillo</lang> ha superato la <lang xml:lang=\"es-ES\">Garnacha</lang>, e al terzo posto c’è il <lang xml:lang=\"fr-FR\">Cabernet Sauvignon</lang>."
+  },
+  {
+   "scene": "pay",
+   "text": "Pellegrini, rosati e Tempranillo: questa è la Navarra.",
+   "say": "Pellegrini, rosati e <lang xml:lang=\"es-ES\">Tempranillo</lang>: questa è la Navarra."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

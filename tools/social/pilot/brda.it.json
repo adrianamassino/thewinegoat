@@ -1,0 +1,63 @@
+{
+ "topic": "brda",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "brda",
+ "labels": {
+  "a1": "Collio e Brda",
+  "a2": "le colline divise in due",
+  "end1": "Un confine, due nomi",
+  "end2": "una sola terra di vino"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Le stesse colline hanno due nomi: in Italia Collio, in Slovenia Brda.",
+   "say": "Le stesse colline hanno due nomi: in Italia Collio, in Slovenia <lang xml:lang=\"sl-SI\">Brda</lang>."
+  },
+  {
+   "scene": "meaning",
+   "text": "E tutti e due vogliono dire la stessa cosa: «colline»."
+  },
+  {
+   "scene": "border",
+   "text": "Dopo la Seconda guerra mondiale un confine le ha divise: oggi circa il 60% del territorio è in Slovenia.",
+   "say": "Dopo la Seconda guerra mondiale un confine le ha divise: oggi circa il sessanta per cento del territorio è in Slovenia."
+  },
+  {
+   "scene": "ponca",
+   "text": "Il suolo alterna strati di marna e arenaria: in friulano si chiama ponca, in sloveno opoka.",
+   "say": "Il suolo alterna strati di marna e arenaria: in friulano si chiama ponca, in sloveno <lang xml:lang=\"sl-SI\">opoka</lang>."
+  },
+  {
+   "scene": "sea",
+   "text": "Si è formato decine di milioni di anni fa, sul fondo di un mare poco profondo."
+  },
+  {
+   "scene": "terraces",
+   "text": "I pendii sono ripidi: per questo, da secoli, molte vigne crescono su terrazze."
+  },
+  {
+   "scene": "climate",
+   "text": "A nord le Alpi Giulie riparano dal vento freddo; da sud arriva l’aria mite dell’Adriatico."
+  },
+  {
+   "scene": "whites",
+   "text": "Qui nascono soprattutto vini bianchi, come la Ribolla Gialla, il Friulano e la Malvasia.",
+   "say": "Qui nascono soprattutto vini bianchi, come la Ribolla Gialla, il Friulano e la Malvasìa."
+  },
+  {
+   "scene": "pay",
+   "text": "Un confine, due nomi, una sola terra di vino."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

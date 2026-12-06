@@ -1,0 +1,62 @@
+{
+ "topic": "mclaren",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "mclaren",
+ "labels": {
+  "a1": "McLaren Vale",
+  "a2": "rocce di 550 milioni di anni",
+  "end1": "Mare, sole",
+  "end2": "e rocce antichissime"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "A sud di Adelaide, tra le colline e il mare, c’è McLaren Vale: le prime viti, si pensa, sono del 1838.",
+   "say": "A sud di Adelaide, tra le colline e il mare, c’è <lang xml:lang=\"en-AU\">McLaren Vale</lang>: le prime viti, si pensa, sono del milleottocentotrentotto."
+  },
+  {
+   "scene": "geo",
+   "text": "Qui ci sono più di quaranta geologie diverse, con rocce che vanno da 15.000 a oltre 550 milioni di anni.",
+   "say": "Qui ci sono più di quaranta geologie diverse, con rocce che vanno da quindicimila a oltre cinquecentocinquanta milioni di anni."
+  },
+  {
+   "scene": "map",
+   "text": "Nel 2010 è stata pubblicata una mappa geologica della zona del vino.",
+   "say": "Nel duemiladieci è stata pubblicata una mappa geologica della zona del vino."
+  },
+  {
+   "scene": "climate",
+   "text": "Il clima è mediterraneo, con estati calde e inverni miti; il mare e le colline rinfrescano."
+  },
+  {
+   "scene": "reds",
+   "text": "Circa il 90% dell’uva è rossa, e più della metà è Shiraz.",
+   "say": "Circa il novanta per cento dell’uva è rossa, e più della metà è <lang xml:lang=\"en-GB\">Shiraz</lang>."
+  },
+  {
+   "scene": "old",
+   "text": "E alcune viti, come certe Grenache, hanno più di cent’anni.",
+   "say": "E alcune viti, come certe <lang xml:lang=\"fr-FR\">Grenache</lang>, hanno più di cent’anni."
+  },
+  {
+   "scene": "organic",
+   "text": "Ed è la zona d’Australia con più vigneti biologici e biodinamici certificati: circa il 38%.",
+   "say": "Ed è la zona d’Australia con più vigneti biologici e biodinamici certificati: circa il trentotto per cento."
+  },
+  {
+   "scene": "pay",
+   "text": "Mare, sole e rocce antichissime: questa è McLaren Vale.",
+   "say": "Mare, sole e rocce antichissime: questa è <lang xml:lang=\"en-AU\">McLaren Vale</lang>."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "topic": "paso",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "paso",
+ "labels": {
+  "a1": "Paso Robles",
+  "a2": "la California del calcare",
+  "end1": "Missionari, un pianista",
+  "end2": "e il calcare"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Nel 1990 a Paso Robles, in California, c’erano meno di 20 cantine. Oggi sono più di 200.",
+   "say": "Nel millenovecentonovanta a <lang xml:lang=\"en-US\">Paso Robles</lang>, in California, c’erano meno di venti cantine. Oggi sono più di duecento."
+  },
+  {
+   "scene": "mission",
+   "text": "Le prime viti le piantarono i missionari spagnoli della missione di San Miguel.",
+   "say": "Le prime viti le piantarono i missionari spagnoli della missione di <lang xml:lang=\"es-ES\">San Miguel</lang>."
+  },
+  {
+   "scene": "piano",
+   "text": "All’inizio del Novecento il pianista polacco Paderewski, che fu anche primo ministro, piantò Zinfandel nel suo ranch.",
+   "say": "All’inizio del Novecento il pianista polacco <lang xml:lang=\"pl-PL\">Paderewski</lang>, che fu anche primo ministro, piantò <lang xml:lang=\"en-US\">Zinfandel</lang> nel suo ranch."
+  },
+  {
+   "scene": "ava",
+   "text": "La denominazione è nata nel 1983, e nel 2014 è stata divisa in undici distretti.",
+   "say": "La denominazione è nata nel millenovecentoottantatré, e nel duemilaquattordici è stata divisa in undici distretti."
+  },
+  {
+   "scene": "swing",
+   "text": "Tra il giorno e la notte, la temperatura può scendere di quasi 30 gradi.",
+   "say": "Tra il giorno e la notte, la temperatura può scendere di quasi trenta gradi."
+  },
+  {
+   "scene": "gap",
+   "text": "L’aria fresca e la nebbia del Pacifico entrano da un varco tra le montagne: il Templeton Gap.",
+   "say": "L’aria fresca e la nebbia del Pacifico entrano da un varco tra le montagne: il <lang xml:lang=\"en-US\">Templeton Gap</lang>."
+  },
+  {
+   "scene": "soils",
+   "text": "E molti suoli sono calcarei: antichi fondali marini, pieni di fossili."
+  },
+  {
+   "scene": "grapes",
+   "text": "Oggi qui si coltivano più di sessanta varietà d’uva, dal Cabernet Sauvignon alla Syrah.",
+   "say": "Oggi qui si coltivano più di sessanta varietà d’uva, dal <lang xml:lang=\"fr-FR\">Cabernet Sauvignon</lang> alla <lang xml:lang=\"fr-FR\">Syrah</lang>."
+  },
+  {
+   "scene": "pay",
+   "text": "Missionari, un pianista e il calcare: questa è Paso Robles.",
+   "say": "Missionari, un pianista e il calcare: questa è <lang xml:lang=\"en-US\">Paso Robles</lang>."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

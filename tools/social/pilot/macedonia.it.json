@@ -1,0 +1,67 @@
+{
+ "topic": "macedonia",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "macedonia",
+ "labels": {
+  "a1": "Macedonia del Nord",
+  "a2": "la terra dello stallone nero",
+  "end1": "Sole, Vardar",
+  "end2": "e stallone nero"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In Macedonia del Nord c’è un’uva rossa il cui nome significa «stallone nero»: il Vranec.",
+   "say": "In Macedonia del Nord c’è un’uva rossa il cui nome significa «stallone nero»: il <lang xml:lang=\"bg-BG\">Вранец</lang>."
+  },
+  {
+   "scene": "where",
+   "text": "Si pensa che venga dal Montenegro, ma oggi è qui che se ne coltiva di più: circa 11.000 ettari.",
+   "say": "Si pensa che venga dal Montenegro, ma oggi è qui che se ne coltiva di più: circa undicimila ettari."
+  },
+  {
+   "scene": "parent",
+   "text": "E il DNA dice che uno dei suoi genitori è il Kratošija: lo stesso vitigno del Primitivo.",
+   "say": "E il DNA dice che uno dei suoi genitori è il <lang xml:lang=\"bg-BG\">Кратошия</lang>: lo stesso vitigno del Primitivo."
+  },
+  {
+   "scene": "vardar",
+   "text": "Quasi nove vigne su dieci sono nella valle del fiume Vardar.",
+   "say": "Quasi nove vigne su dieci sono nella valle del fiume Vàrdar."
+  },
+  {
+   "scene": "heat",
+   "text": "Qui c’è il clima più caldo e secco dei Balcani: d’estate si superano i 40 gradi.",
+   "say": "Qui c’è il clima più caldo e secco dei Balcani: d’estate si superano i quaranta gradi."
+  },
+  {
+   "scene": "night",
+   "text": "Ma di notte la temperatura può scendere di 15 o 20 gradi.",
+   "say": "Ma di notte la temperatura può scendere di quindici o venti gradi."
+  },
+  {
+   "scene": "ottoman",
+   "text": "Per cinque secoli, sotto gli Ottomani, il vino fu ostacolato."
+  },
+  {
+   "scene": "stanusina",
+   "text": "E l’unica uva davvero autoctona ancora coltivata per il vino è la Stanušina: circa 290 ettari.",
+   "say": "E l’unica uva davvero autoctona ancora coltivata per il vino è la <lang xml:lang=\"bg-BG\">Станушина</lang>: circa duecentonovanta ettari."
+  },
+  {
+   "scene": "pay",
+   "text": "Sole, Vardar e stallone nero: questa è la Macedonia del Nord.",
+   "say": "Sole, Vàrdar e stallone nero: questa è la Macedonia del Nord."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
