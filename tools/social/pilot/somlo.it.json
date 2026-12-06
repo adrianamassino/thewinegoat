@@ -1,0 +1,59 @@
+{
+ "topic": "somlo",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "somlo",
+ "labels": {
+  "a1": "Somló",
+  "a2": "il vino delle notti di nozze",
+  "end1": "Lava, castello",
+  "end2": "e coda di pecora"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "La regione del vino più piccola dell’Ungheria è una sola collina vulcanica: il Somló.",
+   "say": "La regione del vino più piccola dell’Ungheria è una sola collina vulcanica: il <lang xml:lang=\"hu-HU\">Somló</lang>."
+  },
+  {
+   "scene": "basalt",
+   "text": "Le vigne crescono sul basalto, nato da antiche colate di lava."
+  },
+  {
+   "scene": "castle",
+   "text": "In cima ci sono le rovine di un castello medievale."
+  },
+  {
+   "scene": "juhfark",
+   "text": "L’uva simbolo è il Juhfark: vuol dire «coda di pecora», per la forma dei grappoli.",
+   "say": "L’uva simbolo è il <lang xml:lang=\"hu-HU\">Juhfark</lang>: vuol dire «coda di pecora», per la forma dei grappoli."
+  },
+  {
+   "scene": "whites",
+   "text": "È una terra di bianchi: qui crescono anche Furmint, Hárslevelű e Olaszrizling.",
+   "say": "È una terra di bianchi: qui crescono anche <lang xml:lang=\"hu-HU\">Furmint</lang>, <lang xml:lang=\"hu-HU\">Hárslevelű</lang> e <lang xml:lang=\"hu-HU\">Olaszrizling</lang>."
+  },
+  {
+   "scene": "legend",
+   "text": "Si racconta che gli Asburgo lo bevessero la prima notte di nozze."
+  },
+  {
+   "scene": "nick",
+   "text": "Per questo lo chiamano «il vino delle notti di nozze»."
+  },
+  {
+   "scene": "pay",
+   "text": "Lava, castello e coda di pecora: questo è il Somló.",
+   "say": "Lava, castello e coda di pecora: questo è il <lang xml:lang=\"hu-HU\">Somló</lang>."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

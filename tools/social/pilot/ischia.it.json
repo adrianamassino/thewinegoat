@@ -1,0 +1,66 @@
+{
+ "topic": "ischia",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "ischia",
+ "labels": {
+  "a1": "Ischia",
+  "a2": "il vino della Coppa di Nestore",
+  "end1": "Greci, vulcano",
+  "end2": "e terrazze"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "A Ischia è stata trovata una coppa con una delle più antiche iscrizioni greche: e parla di vino.",
+   "say": "A Ìschia è stata trovata una coppa con una delle più antiche iscrizioni greche: e parla di vino."
+  },
+  {
+   "scene": "nestor",
+   "text": "È la Coppa di Nestore: ha più di 2.700 anni, e lega il vino all’amore.",
+   "say": "È la Coppa di Nèstore: ha più di duemilasettecento anni, e lega il vino all’amore."
+  },
+  {
+   "scene": "greeks",
+   "text": "Le viti, qui, le portarono i Greci dell’Eubea, nell’VIII secolo avanti Cristo.",
+   "say": "Le viti, qui, le portarono i Greci dell’Eubèa, nell’ottavo secolo avanti Cristo."
+  },
+  {
+   "scene": "doc",
+   "text": "Nel 1966 Ischia fu tra le prime DOC d’Italia.",
+   "say": "Nel millenovecentosessantasei Ìschia fu tra le prime DOC d’Italia."
+  },
+  {
+   "scene": "grapes",
+   "text": "Le uve bianche principali sono la Biancolella e la Forastera; tra le rosse c’è il Piedirosso, qui chiamato Per’ e Palummo.",
+   "say": "Le uve bianche principali sono la Biancolèlla e la Forastèra; tra le rosse c’è il Piedirósso, qui chiamato Pèr e Palùmmo."
+  },
+  {
+   "scene": "terraces",
+   "text": "Le vigne salgono su terrazze ripide, e si vendemmia a mano."
+  },
+  {
+   "scene": "rail",
+   "text": "In alcune vigne, per portare giù l’uva, ci sono piccole monorotaie."
+  },
+  {
+   "scene": "tuff",
+   "text": "E il monte Epomeo, al centro dell’isola, è fatto di tufo verde vulcanico.",
+   "say": "E il monte Epomèo, al centro dell’isola, è fatto di tufo verde vulcanico."
+  },
+  {
+   "scene": "pay",
+   "text": "Greci, vulcano e terrazze: questa è Ischia.",
+   "say": "Greci, vulcano e terrazze: questa è Ìschia."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

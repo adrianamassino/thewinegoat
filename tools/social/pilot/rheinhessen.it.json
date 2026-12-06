@@ -1,0 +1,60 @@
+{
+ "topic": "rheinhessen",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "rheinhessen",
+ "labels": {
+  "a1": "Rheinhessen",
+  "a2": "la terra delle mille colline",
+  "end1": "Colline, Romani",
+  "end2": "e Silvaner"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "La regione del vino più grande della Germania è il Rheinhessen: circa 27.600 ettari.",
+   "say": "La regione del vino più grande della Germania è il <lang xml:lang=\"de-DE\">Rheinhessen</lang>: circa ventisettemilaseicento ettari."
+  },
+  {
+   "scene": "hills",
+   "text": "La chiamano la terra delle mille colline."
+  },
+  {
+   "scene": "romans",
+   "text": "Qui le viti le coltivavano già i Romani."
+  },
+  {
+   "scene": "glock",
+   "text": "A Nierstein c’è il Glöck, un vigneto citato già nel 742: il documento più antico su un vigneto tedesco.",
+   "say": "A <lang xml:lang=\"de-DE\">Nierstein</lang> c’è il <lang xml:lang=\"de-DE\">Glöck</lang>, un vigneto citato già nel settecentoquarantadue: il documento più antico su un vigneto tedesco."
+  },
+  {
+   "scene": "wall",
+   "text": "Ancora oggi è circondato da un muro di pietra."
+  },
+  {
+   "scene": "red",
+   "text": "Lungo il Reno, a Nierstein, la terra è rossa: un’argilla con ardesia e sabbia.",
+   "say": "Lungo il Reno, a <lang xml:lang=\"de-DE\">Nierstein</lang>, la terra è rossa: un’argilla con ardesia e sabbia."
+  },
+  {
+   "scene": "grapes",
+   "text": "Qui cresce più di un terzo del Müller Thurgau tedesco, e oltre il 40% del Silvaner.",
+   "say": "Qui cresce più di un terzo del <lang xml:lang=\"de-DE\">Müller Thurgau</lang> tedesco, e oltre il quaranta per cento del <lang xml:lang=\"de-DE\">Silvaner</lang>."
+  },
+  {
+   "scene": "pay",
+   "text": "Colline, Romani e Silvaner: questo è il Rheinhessen.",
+   "say": "Colline, Romani e <lang xml:lang=\"de-DE\">Silvaner</lang>: questo è il <lang xml:lang=\"de-DE\">Rheinhessen</lang>."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

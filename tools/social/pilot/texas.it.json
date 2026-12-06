@@ -1,0 +1,56 @@
+{
+ "topic": "texas",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "texas",
+ "labels": {
+  "a1": "Texas",
+  "a2": "le radici che aiutarono la Francia",
+  "end1": "Radici texane,",
+  "end2": "vigne francesi"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Un esperto di viti del Texas ha aiutato a salvare i vigneti francesi."
+  },
+  {
+   "scene": "who",
+   "text": "Si chiamava Thomas Volney Munson, e dal 1876 visse a Denison, in Texas.",
+   "say": "Si chiamava <lang xml:lang=\"en-US\">Thomas Volney Munson</lang>, e dal milleottocentosettantasei visse a <lang xml:lang=\"en-US\">Denison</lang>, in Texas."
+  },
+  {
+   "scene": "wild",
+   "text": "Girava l’America in cerca di viti selvatiche, e creò circa 300 nuove varietà.",
+   "say": "Girava l’America in cerca di viti selvatiche, e creò circa trecento nuove varietà."
+  },
+  {
+   "scene": "phyllo",
+   "text": "Quando la fillossera devastò l’Europa, i suoi portinnesti resistenti aiutarono i vigneti francesi a riprendersi."
+  },
+  {
+   "scene": "honor",
+   "text": "Nel 1888 la Francia lo nominò Cavaliere del Merito Agricolo: il secondo americano, dopo Thomas Edison.",
+   "say": "Nel milleottocentottantotto la Francia lo nominò Cavaliere del Merito Agricolo: il secondo americano, dopo <lang xml:lang=\"en-US\">Thomas Edison</lang>."
+  },
+  {
+   "scene": "sister",
+   "text": "E ancora oggi Denison è gemellata con Cognac.",
+   "say": "E ancora oggi <lang xml:lang=\"en-US\">Denison</lang> è gemellata con <lang xml:lang=\"fr-FR\">Cognac</lang>."
+  },
+  {
+   "scene": "pay",
+   "text": "Radici texane, vigne francesi: questa è la storia di Munson.",
+   "say": "Radici texane, vigne francesi: questa è la storia di <lang xml:lang=\"en-US\">Munson</lang>."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

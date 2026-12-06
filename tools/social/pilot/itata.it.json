@@ -1,0 +1,59 @@
+{
+ "topic": "itata",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "itata",
+ "labels": {
+  "a1": "Itata",
+  "a2": "le viti antiche del Cile",
+  "end1": "Viti antiche,",
+  "end2": "pioggia e granito"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Nel sud del Cile c’è una delle zone del vino più antiche del Paese: la valle dell’Itata.",
+   "say": "Nel sud del Cile c’è una delle zone del vino più antiche del Paese: la valle dell’<lang xml:lang=\"es-ES\">Itata</lang>."
+  },
+  {
+   "scene": "history",
+   "text": "Qui le prime viti arrivarono nel Cinquecento, con gli spagnoli."
+  },
+  {
+   "scene": "pais",
+   "text": "L’uva rossa più diffusa è il País: la stessa che in California si chiamava Mission.",
+   "say": "L’uva rossa più diffusa è il <lang xml:lang=\"es-ES\">País</lang>: la stessa che in California si chiamava <lang xml:lang=\"en-US\">Mission</lang>."
+  },
+  {
+   "scene": "others",
+   "text": "Tra i bianchi c’è soprattutto il Moscatel de Alejandría, e tra i rossi anche molto Cinsault.",
+   "say": "Tra i bianchi c’è soprattutto il <lang xml:lang=\"es-ES\">Moscatel de Alejandría</lang>, e tra i rossi anche molto <lang xml:lang=\"fr-FR\">Cinsault</lang>."
+  },
+  {
+   "scene": "dry",
+   "text": "Le vigne non si irrigano: basta la pioggia."
+  },
+  {
+   "scene": "old",
+   "text": "Molte viti sono ad alberello e hanno più di cent’anni; alcune, più di duecento."
+  },
+  {
+   "scene": "granite",
+   "text": "I suoli sono soprattutto di granito, e l’oceano Pacifico è vicino."
+  },
+  {
+   "scene": "pay",
+   "text": "Viti antiche, pioggia e granito: questa è l’Itata.",
+   "say": "Viti antiche, pioggia e granito: questa è l’<lang xml:lang=\"es-ES\">Itata</lang>."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
