@@ -1,0 +1,79 @@
+{
+ "id": "provenza",
+ "lang": "it",
+ "topic": "provenza",
+ "labels": {
+  "a1": "Provenza",
+  "a2": "la patria del rosato",
+  "end1": "Sole, vento",
+  "end2": "e rosato"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "La Provenza è la patria del rosato: è circa il 90% del suo vino.",
+   "t": 0.35,
+   "d": 4.468
+  },
+  {
+   "i": 1,
+   "scene": "greeks",
+   "text": "Qui le prime viti arrivarono con i Greci, che verso il 600 avanti Cristo fondarono Marsiglia.",
+   "t": 5.238,
+   "d": 5.168
+  },
+  {
+   "i": 2,
+   "scene": "size",
+   "text": "La denominazione più grande, la Côtes de Provence, ha più di 20.000 ettari.",
+   "t": 10.826,
+   "d": 4.725
+  },
+  {
+   "i": 3,
+   "scene": "mistral",
+   "text": "Il mistral, un vento forte da nord, asciuga l’aria e protegge le vigne dalle malattie.",
+   "t": 15.97,
+   "d": 5.081
+  },
+  {
+   "i": 4,
+   "scene": "press",
+   "text": "Il colore è chiarissimo: le uve rosse si pressano subito dopo la vendemmia, con pochissimo contatto con le bucce.",
+   "t": 21.472,
+   "d": 6.377
+  },
+  {
+   "i": 5,
+   "scene": "grapes",
+   "text": "Le uve sono Grenache, Cinsault, Syrah, Mourvèdre e la locale Tibouren.",
+   "t": 28.269,
+   "d": 5.117
+  },
+  {
+   "i": 6,
+   "scene": "pay",
+   "text": "Sole, vento e rosato: ecco la Provenza.",
+   "t": 33.806,
+   "d": 3.16
+  },
+  {
+   "i": 7,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 37.666,
+   "d": 0.902
+  },
+  {
+   "i": 8,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 39.467,
+   "d": 5.154
+  }
+ ],
+ "dur": 47.82,
+ "voiceEnd": 44.62
+}

@@ -1,0 +1,79 @@
+{
+ "id": "washington",
+ "lang": "it",
+ "topic": "washington",
+ "labels": {
+  "a1": "Washington",
+  "a2": "il vino del Nord-Ovest",
+  "end1": "Poca pioggia,",
+  "end2": "tanto sole"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Dopo la California, la regione del vino più grande degli Stati Uniti è lo Stato di Washington.",
+   "t": 0.35,
+   "d": 4.972
+  },
+  {
+   "i": 1,
+   "scene": "rain",
+   "text": "Le montagne fermano le piogge del Pacifico: nella Columbia Valley cadono appena 150-200 millimetri d’acqua l’anno.",
+   "t": 5.742,
+   "d": 7.36
+  },
+  {
+   "i": 2,
+   "scene": "floods",
+   "text": "I suoli, di sabbia e limo, nascono dai depositi di enormi alluvioni dell’era glaciale, tra 15.000 e 13.000 anni fa.",
+   "t": 13.522,
+   "d": 7.466
+  },
+  {
+   "i": 3,
+   "scene": "light",
+   "text": "D’estate ci sono fino a 17 ore di luce al giorno, e tra giorno e notte possono esserci anche più di 20 gradi di differenza.",
+   "t": 21.408,
+   "d": 6.841
+  },
+  {
+   "i": 4,
+   "scene": "grapes",
+   "text": "Le uve principali sono Cabernet Sauvignon, Chardonnay, Merlot, Riesling e Syrah.",
+   "t": 28.669,
+   "d": 5.415
+  },
+  {
+   "i": 5,
+   "scene": "wineries",
+   "text": "Le cantine sono più di mille, e nove su dieci sono piccole aziende di famiglia.",
+   "t": 34.504,
+   "d": 4.461
+  },
+  {
+   "i": 6,
+   "scene": "pay",
+   "text": "Poca pioggia, tanto sole: questo è lo Stato di Washington.",
+   "t": 39.384,
+   "d": 3.75
+  },
+  {
+   "i": 7,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 43.834,
+   "d": 0.902
+  },
+  {
+   "i": 8,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 45.636,
+   "d": 5.154
+  }
+ ],
+ "dur": 53.99,
+ "voiceEnd": 50.79
+}

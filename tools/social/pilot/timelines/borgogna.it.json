@@ -1,0 +1,79 @@
+{
+ "id": "borgogna",
+ "lang": "it",
+ "topic": "borgogna",
+ "labels": {
+  "a1": "Borgogna",
+  "a2": "la terra dei climats",
+  "end1": "Piccole parcelle,",
+  "end2": "grandi vini"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "La Borgogna ha una striscia di vigne lunga circa 60 chilometri: parte da Digione e scende verso sud.",
+   "t": 0.35,
+   "d": 5.986
+  },
+  {
+   "i": 1,
+   "scene": "climats",
+   "text": "È divisa in 1.247 «climats»: parcelle precise, ognuna con il suo suolo e la sua esposizione.",
+   "t": 6.756,
+   "d": 6.694
+  },
+  {
+   "i": 2,
+   "scene": "unesco",
+   "text": "Dal 2015, i climats sono patrimonio mondiale dell’UNESCO.",
+   "t": 13.87,
+   "d": 4.146
+  },
+  {
+   "i": 3,
+   "scene": "monks",
+   "text": "Dopo l’epoca romana, le vigne passarono ai monaci cistercensi e benedettini, e più tardi ai signori della Borgogna.",
+   "t": 18.436,
+   "d": 6.736
+  },
+  {
+   "i": 4,
+   "scene": "grapes",
+   "text": "Le uve principali sono due: lo Chardonnay per i bianchi e il Pinot Nero per i rossi.",
+   "t": 25.592,
+   "d": 4.633
+  },
+  {
+   "i": 5,
+   "scene": "numbers",
+   "text": "In tutta la Borgogna ci sono 84 denominazioni, e 33 Grand Cru.",
+   "t": 30.645,
+   "d": 4.677
+  },
+  {
+   "i": 6,
+   "scene": "pay",
+   "text": "Piccole parcelle, grandi vini: questa è la Borgogna.",
+   "t": 35.742,
+   "d": 3.566
+  },
+  {
+   "i": 7,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 40.008,
+   "d": 0.902
+  },
+  {
+   "i": 8,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 41.809,
+   "d": 5.154
+  }
+ ],
+ "dur": 50.16,
+ "voiceEnd": 46.96
+}

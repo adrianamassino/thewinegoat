@@ -1,0 +1,86 @@
+{
+ "id": "chianti",
+ "lang": "it",
+ "topic": "chianti",
+ "labels": {
+  "a1": "Chianti Classico",
+  "a2": "confini fissati dal 1716",
+  "end1": "Galestro, alberese",
+  "end2": "e Sangiovese"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Nel 1716 il granduca di Toscana, Cosimo III, con un bando fissò i confini del Chianti: una delle prime zone del vino delimitate al mondo.",
+   "t": 0.35,
+   "d": 9.074
+  },
+  {
+   "i": 1,
+   "scene": "today",
+   "text": "Oggi quella zona è il Chianti Classico: circa 70.000 ettari tra Firenze e Siena.",
+   "t": 9.844,
+   "d": 4.964
+  },
+  {
+   "i": 2,
+   "scene": "sangiovese",
+   "text": "L’uva principale è il Sangiovese: almeno l’80% del vino.",
+   "t": 15.228,
+   "d": 4.174
+  },
+  {
+   "i": 3,
+   "scene": "soils",
+   "text": "I suoli tipici sono due: il galestro, che si sbriciola, e l’alberese, un calcare duro.",
+   "t": 19.822,
+   "d": 5.925
+  },
+  {
+   "i": 4,
+   "scene": "levels",
+   "text": "Ci sono tre livelli: Annata, Riserva e Gran Selezione.",
+   "t": 26.166,
+   "d": 3.879
+  },
+  {
+   "i": 5,
+   "scene": "gransel",
+   "text": "La Gran Selezione invecchia almeno 30 mesi, e si fa solo con uve della tenuta.",
+   "t": 30.465,
+   "d": 4.535
+  },
+  {
+   "i": 6,
+   "scene": "uga",
+   "text": "Sulla sua etichetta può comparire una delle 11 «unità geografiche aggiuntive», come Panzano o Lamole.",
+   "t": 35.42,
+   "d": 6.156
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Galestro, alberese e Sangiovese: questo è il Chianti Classico.",
+   "t": 41.997,
+   "d": 4.334
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 47.031,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 48.833,
+   "d": 5.154
+  }
+ ],
+ "dur": 57.19,
+ "voiceEnd": 53.99
+}

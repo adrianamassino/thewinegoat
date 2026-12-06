@@ -1,0 +1,72 @@
+{
+ "id": "tarija",
+ "lang": "it",
+ "topic": "tarija",
+ "labels": {
+  "a1": "Tarija",
+  "a2": "vigne d’alta quota in Bolivia",
+  "end1": "Alta quota",
+  "end2": "e sole forte"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In Bolivia, nella valle di Tarija, le vigne crescono tra 1.600 e 2.150 metri di quota.",
+   "t": 0.35,
+   "d": 6.339
+  },
+  {
+   "i": 1,
+   "scene": "share",
+   "text": "È il cuore del vino boliviano: qui si trova circa l’80% del settore.",
+   "t": 7.109,
+   "d": 4.528
+  },
+  {
+   "i": 2,
+   "scene": "history",
+   "text": "Le prime viti arrivarono con gli spagnoli; a Tarija, secondo la tradizione, le piantarono i frati francescani.",
+   "t": 12.057,
+   "d": 6.73
+  },
+  {
+   "i": 3,
+   "scene": "sun",
+   "text": "In alta quota il sole è fortissimo: per questo qui va bene il Tannat, un’uva dalla buccia spessa.",
+   "t": 19.207,
+   "d": 5.548
+  },
+  {
+   "i": 4,
+   "scene": "singani",
+   "text": "E con il Moscato d’Alessandria si fa il singani, il distillato nazionale della Bolivia.",
+   "t": 25.175,
+   "d": 4.836
+  },
+  {
+   "i": 5,
+   "scene": "pay",
+   "text": "Alta quota e sole forte: questa è Tarija.",
+   "t": 30.431,
+   "d": 2.941
+  },
+  {
+   "i": 6,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 34.071,
+   "d": 0.902
+  },
+  {
+   "i": 7,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 35.873,
+   "d": 5.154
+  }
+ ],
+ "dur": 44.23,
+ "voiceEnd": 41.03
+}
