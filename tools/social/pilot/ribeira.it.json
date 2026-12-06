@@ -1,0 +1,74 @@
+{
+ "topic": "ribeira",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "ribeira",
+ "labels": {
+  "a1": "Ribeira Sacra",
+  "a2": "le vigne nei canyon della Galizia",
+  "where": "Galizia · province di Lugo e Ourense",
+  "canyons": "i canyon del Miño e del Sil",
+  "socalcos": "terrazze strette: i socalcos",
+  "slope": "pendenze fino a quasi il 100% · tutto a mano",
+  "grape": "Mencía",
+  "name": "i monasteri lungo il Sil, secondo la tradizione",
+  "do": "DO dal 1996",
+  "end1": "Un rosso",
+  "end2": "nato nei canyon"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Nel nord-ovest della Spagna ci sono vigne aggrappate ai canyon: è la Ribeira Sacra.",
+   "say": "Nel nord-ovest della Spagna ci sono vigne aggrappate ai canyon: è la <lang xml:lang=\"es-ES\">Ribeira Sacra</lang>."
+  },
+  {
+   "scene": "where",
+   "text": "Siamo in Galizia, tra le province di Lugo e Ourense.",
+   "say": "Siamo in Galizia, tra le province di Lugo e <lang xml:lang=\"es-ES\">Ourense</lang>."
+  },
+  {
+   "scene": "canyons",
+   "text": "Le vigne scendono lungo i canyon dei fiumi Miño e Sil.",
+   "say": "Le vigne scendono lungo i canyon dei fiumi <lang xml:lang=\"es-ES\">Miño</lang> e <lang xml:lang=\"es-ES\">Sil</lang>."
+  },
+  {
+   "scene": "socalcos",
+   "text": "Crescono su terrazze strette, che qui si chiamano socalcos.",
+   "say": "Crescono su terrazze strette, che qui si chiamano <lang xml:lang=\"es-ES\">socalcos</lang>."
+  },
+  {
+   "scene": "slope",
+   "text": "In alcuni punti la pendenza arriva quasi al 100%, e tutto si fa a mano.",
+   "say": "In alcuni punti la pendenza arriva quasi al cento per cento, e tutto si fa a mano."
+  },
+  {
+   "scene": "grape",
+   "text": "L’uva rossa principale è la Mencía.",
+   "say": "L’uva rossa principale è la <lang xml:lang=\"es-ES\">Mencía</lang>."
+  },
+  {
+   "scene": "name",
+   "text": "Il nome viene da un antico documento, e secondo la tradizione ricorda i monasteri lungo il Sil.",
+   "say": "Il nome viene da un antico documento, e secondo la tradizione ricorda i monasteri lungo il <lang xml:lang=\"es-ES\">Sil</lang>."
+  },
+  {
+   "scene": "do",
+   "text": "È DO dal 1996.",
+   "say": "È <sub alias=\"di o\">DO</sub> dal 1996."
+  },
+  {
+   "scene": "pay",
+   "text": "Un rosso nato nei canyon."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

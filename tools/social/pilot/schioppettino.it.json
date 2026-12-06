@@ -1,0 +1,67 @@
+{
+ "topic": "schioppettino",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "schioppettino",
+ "labels": {
+  "a1": "Schioppettino",
+  "a2": "il rosso salvato per un soffio",
+  "name": "«schioppo»: il colpo di fucile",
+  "old": "1282: già servito a un matrimonio",
+  "crisi": "dopo la fillossera: uve francesi",
+  "poche": "anni Sessanta: meno di 100 viti",
+  "rinascita": "1978: si torna a piantarlo · provincia di Udine",
+  "prepotto": "Prepotto · sottozona dal 2008",
+  "pepe": "una nota tipica: il pepe",
+  "end1": "Un rosso",
+  "end2": "salvato per un soffio"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In Friuli, al confine con la Slovenia, c’è un rosso dal nome curioso: lo Schioppettino."
+  },
+  {
+   "scene": "name",
+   "text": "Il nome ricorda lo «schioppo», il colpo di fucile: forse per gli acini croccanti, o per il vino che un tempo faceva saltare i tappi."
+  },
+  {
+   "scene": "old",
+   "text": "Un documento del 1282 lo cita già, servito a un matrimonio."
+  },
+  {
+   "scene": "crisi",
+   "text": "Dopo la fillossera, al suo posto si piantarono uve francesi, e lo Schioppettino quasi scomparve."
+  },
+  {
+   "scene": "poche",
+   "text": "Negli anni Sessanta ne restavano meno di cento viti."
+  },
+  {
+   "scene": "rinascita",
+   "text": "Poi, nel 1978, un decreto europeo ne incoraggiò di nuovo la coltivazione in provincia di Udine.",
+   "say": "Poi, nel 1978, un decreto europeo ne incoraggiò di nuovo la coltivazione in provincia di Ùdine."
+  },
+  {
+   "scene": "prepotto",
+   "text": "Oggi Prepotto ha anche una sua sottozona, dal 2008."
+  },
+  {
+   "scene": "pepe",
+   "text": "E nel bicchiere ha una nota tipica: il pepe."
+  },
+  {
+   "scene": "pay",
+   "text": "Un rosso salvato per un soffio."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

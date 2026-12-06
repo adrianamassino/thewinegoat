@@ -1,0 +1,69 @@
+{
+ "topic": "serrapetrona",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "serrapetrona",
+ "labels": {
+  "a1": "Vernaccia di Serrapetrona",
+  "a2": "lo spumante rosso che fermenta tre volte",
+  "where": "Marche · provincia di Macerata",
+  "grape": "Vernaccia Nera: almeno 85%",
+  "f1": "1ª fermentazione: l’uva fresca",
+  "f2": "2ª: almeno il 40% dell’uva, appassita",
+  "f3": "3ª: in autoclave, le bollicine",
+  "styles": "secca · dolce",
+  "docg": "DOCG dal 2004",
+  "end1": "Un rosso",
+  "end2": "che fermenta tre volte"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Nelle Marche c’è uno spumante rosso che fermenta tre volte: la Vernaccia di Serrapetrona."
+  },
+  {
+   "scene": "where",
+   "text": "Si fa a Serrapetrona e in parte di due comuni vicini, in provincia di Macerata."
+  },
+  {
+   "scene": "grape",
+   "text": "L’uva è la Vernaccia Nera, almeno l’85%.",
+   "say": "L’uva è la Vernaccia Nera, almeno l’ottantacinque per cento."
+  },
+  {
+   "scene": "f1",
+   "text": "La prima fermentazione parte dall’uva fresca, vendemmiata in autunno."
+  },
+  {
+   "scene": "f2",
+   "text": "Almeno il 40% dell’uva, invece, appassisce fino a gennaio, e poi si aggiunge al vino: è la seconda fermentazione.",
+   "say": "Almeno il quaranta per cento dell’uva, invece, appassisce fino a gennaio, e poi si aggiunge al vino: è la seconda fermentazione."
+  },
+  {
+   "scene": "f3",
+   "text": "La terza avviene in autoclave, e fa nascere le bollicine."
+  },
+  {
+   "scene": "styles",
+   "text": "Può essere secca o dolce."
+  },
+  {
+   "scene": "docg",
+   "text": "È DOCG dal 2004.",
+   "say": "È <sub alias=\"di o ci gi\">DOCG</sub> dal 2004."
+  },
+  {
+   "scene": "pay",
+   "text": "Un rosso che fermenta tre volte."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "topic": "jurancon",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "jurancon",
+ "labels": {
+  "a1": "Jurançon",
+  "a2": "il bianco dolce dei Pirenei",
+  "where": "a sud di Pau · sud-ovest della Francia",
+  "grapes": "Petit Manseng e Gros Manseng: almeno la metà",
+  "passerillage": "l’uva appassisce sulla pianta",
+  "late": "vendemmia fino a novembre o dicembre",
+  "high": "viti alte fino a 2 metri: contro le gelate",
+  "legend": "1553: il battesimo di Enrico IV, si racconta",
+  "aoc": "AOC dal 1936",
+  "end1": "Un bianco dolce",
+  "end2": "appassito sulla vite"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Ai piedi dei Pirenei c’è un bianco dolce fatto con uve appassite sulla pianta: il Jurançon.",
+   "say": "Ai piedi dei Pirenei c’è un bianco dolce fatto con uve appassite sulla pianta: il <lang xml:lang=\"fr-FR\">Jurançon</lang>."
+  },
+  {
+   "scene": "where",
+   "text": "Le vigne sono a sud di Pau, nel sud-ovest della Francia.",
+   "say": "Le vigne sono a sud di <lang xml:lang=\"fr-FR\">Pau</lang>, nel sud-ovest della Francia."
+  },
+  {
+   "scene": "grapes",
+   "text": "Le uve principali sono Petit Manseng e Gros Manseng: almeno la metà.",
+   "say": "Le uve principali sono <lang xml:lang=\"fr-FR\">Petit Manseng</lang> e <lang xml:lang=\"fr-FR\">Gros Manseng</lang>: almeno la metà."
+  },
+  {
+   "scene": "passerillage",
+   "text": "Per i vini dolci l’uva resta sulla pianta e appassisce, senza muffa nobile."
+  },
+  {
+   "scene": "late",
+   "text": "Il Petit Manseng si può vendemmiare fino a fine novembre, o anche a dicembre.",
+   "say": "Il <lang xml:lang=\"fr-FR\">Petit Manseng</lang> si può vendemmiare fino a fine novembre, o anche a dicembre."
+  },
+  {
+   "scene": "high",
+   "text": "Le viti sono alte fino a due metri, per sfuggire alle gelate del terreno."
+  },
+  {
+   "scene": "legend",
+   "text": "E si racconta che nel 1553 il Jurançon fu usato al battesimo del futuro re Enrico IV.",
+   "say": "E si racconta che nel 1553 il <lang xml:lang=\"fr-FR\">Jurançon</lang> fu usato al battesimo del futuro re Enrico quarto."
+  },
+  {
+   "scene": "aoc",
+   "text": "La denominazione è nata nel 1936."
+  },
+  {
+   "scene": "pay",
+   "text": "Un bianco dolce, appassito sulla vite."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

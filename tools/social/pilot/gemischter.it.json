@@ -1,0 +1,65 @@
+{
+ "topic": "gemischter",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "gemischter",
+ "labels": {
+  "a1": "Wiener Gemischter Satz",
+  "a2": "il vino del vigneto misto di Vienna",
+  "city": "vigne dentro la città",
+  "name": "più o meno: «impianto misto»",
+  "rule1": "almeno 3 varietà bianche nello stesso vigneto",
+  "rule2": "vendemmiate e pressate insieme",
+  "rule3": "la prima al massimo 50% · la terza almeno 10%",
+  "dry": "secco · senza legno in evidenza",
+  "dac": "DAC dall’annata 2013",
+  "end1": "Tante uve,",
+  "end2": "un solo vino"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "A Vienna ci sono vigne dentro la città, e il loro vino più tipico si chiama Gemischter Satz.",
+   "say": "A Vienna ci sono vigne dentro la città, e il loro vino più tipico si chiama <lang xml:lang=\"de-DE\">Gemischter Satz</lang>."
+  },
+  {
+   "scene": "name",
+   "text": "Il nome vuol dire, più o meno, «impianto misto»."
+  },
+  {
+   "scene": "rule1",
+   "text": "Nello stesso vigneto devono crescere insieme almeno tre varietà bianche."
+  },
+  {
+   "scene": "rule2",
+   "text": "Si vendemmiano e si pressano tutte insieme."
+  },
+  {
+   "scene": "rule3",
+   "text": "Nessuna può superare il 50%, e la terza deve arrivare almeno al 10%.",
+   "say": "Nessuna può superare il cinquanta per cento, e la terza deve arrivare almeno al dieci."
+  },
+  {
+   "scene": "dry",
+   "text": "Nella versione base è un bianco secco, senza note di legno evidenti."
+  },
+  {
+   "scene": "dac",
+   "text": "Ed è diventato DAC con l’annata 2013.",
+   "say": "Ed è diventato <sub alias=\"di a ci\">DAC</sub> con l’annata 2013."
+  },
+  {
+   "scene": "pay",
+   "text": "Tante uve, un solo vino."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
