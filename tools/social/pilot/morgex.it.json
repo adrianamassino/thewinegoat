@@ -1,0 +1,71 @@
+{
+ "topic": "morgex",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "morgex",
+ "labels": {
+  "a1": "Blanc de Morgex et de La Salle",
+  "a2": "le vigne ai piedi del Monte Bianco",
+  "where": "Valle d’Aosta · Morgex e La Salle",
+  "alt": "fino a 1.200 metri",
+  "grape": "Prié Blanc: un bianco della valle",
+  "franco": "a piede franco: senza innesto",
+  "pergola": "pergole basse: di notte, il calore del terreno",
+  "styles": "bianco fermo · spumante",
+  "serve": "giovane e fresco: 8–10 gradi",
+  "end1": "Un bianco",
+  "end2": "ai piedi del Monte Bianco"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Ai piedi del Monte Bianco ci sono alcune delle vigne più alte d’Europa: quelle del Blanc de Morgex et de La Salle.",
+   "say": "Ai piedi del Monte Bianco ci sono alcune delle vigne più alte d’Europa: quelle del <lang xml:lang=\"fr-FR\">Blanc de Morgé et de La Salle</lang>."
+  },
+  {
+   "scene": "where",
+   "text": "Siamo in Valle d’Aosta, nei comuni di Morgex e La Salle.",
+   "say": "Siamo in Valle d’Aosta, nei comuni di <lang xml:lang=\"fr-FR\">Morgé</lang> e <lang xml:lang=\"fr-FR\">La Salle</lang>."
+  },
+  {
+   "scene": "alt",
+   "text": "Qui la vite arriva fino a 1.200 metri di altitudine.",
+   "say": "Qui la vite arriva fino a milleduecento metri di altitudine."
+  },
+  {
+   "scene": "grape",
+   "text": "L’uva è il Prié Blanc, un vitigno bianco autoctono della valle.",
+   "say": "L’uva è il <lang xml:lang=\"fr-FR\">Prié Blanc</lang>, un vitigno bianco autoctono della valle."
+  },
+  {
+   "scene": "franco",
+   "text": "Le viti sono a piede franco, cioè senza innesto: con il freddo e l’altitudine, la fillossera non riesce a fare danni."
+  },
+  {
+   "scene": "pergola",
+   "text": "Crescono su pergole basse, che di notte sfruttano il calore accumulato dal terreno durante il giorno."
+  },
+  {
+   "scene": "styles",
+   "text": "Se ne fa un bianco fermo, e anche uno spumante."
+  },
+  {
+   "scene": "serve",
+   "text": "Si beve giovane e fresco, tra 8 e 10 gradi.",
+   "say": "Si beve giovane e fresco, tra otto e dieci gradi."
+  },
+  {
+   "scene": "pay",
+   "text": "Un bianco nato ai piedi del Monte Bianco."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

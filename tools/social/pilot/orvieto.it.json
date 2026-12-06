@@ -1,0 +1,69 @@
+{
+ "topic": "orvieto",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "orvieto",
+ "labels": {
+  "a1": "Orvieto",
+  "a2": "il vino nato nelle grotte",
+  "rupe": "una rupe di tufo vulcanico · circa 300 metri",
+  "grotte": "oltre 1.200 cavità: soprattutto cantine",
+  "freddo": "al fresco la fermentazione si fermava",
+  "dolce": "un tempo dolce · oggi soprattutto secco",
+  "uve": "Grechetto e Procanico: almeno il 60%",
+  "muffa": "anche con la muffa nobile",
+  "doc": "DOC dal 1971 · Umbria e Lazio",
+  "end1": "Un vino",
+  "end2": "nato sotto la città"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In Umbria c’è una città costruita su una rupe di tufo, con un vino nato nelle grotte: l’Orvieto."
+  },
+  {
+   "scene": "rupe",
+   "text": "La rupe è di tufo vulcanico, e la città sta a circa 300 metri.",
+   "say": "La rupe è di tufo vulcanico, e la città sta a circa trecento metri."
+  },
+  {
+   "scene": "grotte",
+   "text": "Sotto Orvieto ci sono più di 1.200 cavità scavate dall’uomo, e la maggior parte sono cantine.",
+   "say": "Sotto Orvieto ci sono più di milleduecento cavità scavate dall’uomo, e la maggior parte sono cantine."
+  },
+  {
+   "scene": "freddo",
+   "text": "Al fresco delle grotte la fermentazione si fermava prima della fine, e nel vino restava un po’ di zucchero."
+  },
+  {
+   "scene": "dolce",
+   "text": "Per questo la tradizione era un vino dolce; oggi il più diffuso è il secco."
+  },
+  {
+   "scene": "uve",
+   "text": "Le uve principali sono Grechetto e Procanico, cioè Trebbiano Toscano: insieme almeno il 60%.",
+   "say": "Le uve principali sono Grechetto e Procànico, cioè Trebbiano Toscano: insieme almeno il sessanta per cento."
+  },
+  {
+   "scene": "muffa",
+   "text": "C’è anche una versione con la muffa nobile."
+  },
+  {
+   "scene": "doc",
+   "text": "È DOC dal 1971, tra Umbria e Lazio."
+  },
+  {
+   "scene": "pay",
+   "text": "Un vino nato sotto la città."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

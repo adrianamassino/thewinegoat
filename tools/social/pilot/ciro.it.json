@@ -1,0 +1,70 @@
+{
+ "topic": "ciro",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "ciro",
+ "labels": {
+  "a1": "Cirò",
+  "a2": "il rosso della costa ionica",
+  "where": "provincia di Crotone · Cirò e Cirò Marina",
+  "grape": "rosso: Gaglioppo, almeno 80%",
+  "bianco": "bianco: Greco Bianco",
+  "doc": "1969: la prima DOC della Calabria",
+  "docg": "2025: Cirò Classico, la prima DOCG calabrese",
+  "classico": "Gaglioppo almeno 90% · 3 anni, 6 mesi in legno",
+  "legend": "ai vincitori delle Olimpiadi, si racconta",
+  "end1": "Un rosso",
+  "end2": "dalle radici antiche"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In Calabria, sulla costa dello Ionio, c’è un rosso dalle radici antiche: il Cirò.",
+   "say": "In Calabria, sulla costa dello Iònio, c’è un rosso dalle radici antiche: il Cirò."
+  },
+  {
+   "scene": "where",
+   "text": "Si fa in provincia di Crotone, intorno a Cirò e Cirò Marina."
+  },
+  {
+   "scene": "grape",
+   "text": "Il rosso nasce dal Gaglioppo: nella DOC almeno l’80%.",
+   "say": "Il rosso nasce dal Gaglioppo: nella DOC almeno l’ottanta per cento."
+  },
+  {
+   "scene": "bianco",
+   "text": "Per il bianco, invece, si usa il Greco Bianco."
+  },
+  {
+   "scene": "doc",
+   "text": "Nel 1969 è diventato la prima DOC della Calabria."
+  },
+  {
+   "scene": "docg",
+   "text": "E dal 2025 il Cirò Classico è la prima DOCG della regione.",
+   "say": "E dal 2025 il Cirò Classico è la prima <sub alias=\"di o ci gi\">DOCG</sub> della regione."
+  },
+  {
+   "scene": "classico",
+   "text": "Qui il Gaglioppo è almeno il 90%, e il vino matura almeno tre anni, di cui sei mesi in legno.",
+   "say": "Qui il Gaglioppo è almeno il novanta per cento, e il vino matura almeno tre anni, di cui sei mesi in legno."
+  },
+  {
+   "scene": "legend",
+   "text": "Si racconta che già nell’antichità il vino di queste terre fosse offerto ai vincitori delle Olimpiadi."
+  },
+  {
+   "scene": "pay",
+   "text": "Un rosso dalle radici antiche."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

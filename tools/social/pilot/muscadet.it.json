@@ -1,0 +1,66 @@
+{
+ "topic": "muscadet",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "muscadet",
+ "labels": {
+  "a1": "Muscadet",
+  "a2": "il bianco che riposa sui lieviti",
+  "grape": "Melon de Bourgogne",
+  "moscato": "non è Moscato",
+  "surlie": "sur lie: sulle fecce fini fino al 1° marzo",
+  "round": "più rotondo · a volte un po’ frizzante",
+  "alcohol": "al massimo 12 gradi",
+  "crus": "7 cru comunali · Sèvre et Maine",
+  "end1": "Un bianco",
+  "end2": "che riposa sulle sue fecce"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Vicino a Nantes, dove la Loira corre verso l’Atlantico, c’è un bianco che riposa sui suoi lieviti: il Muscadet.",
+   "say": "Vicino a <lang xml:lang=\"fr-FR\">Nantes</lang>, dove la Lòira corre verso l’Atlantico, c’è un bianco che riposa sui suoi lieviti: il <lang xml:lang=\"fr-FR\">Muscadet</lang>."
+  },
+  {
+   "scene": "grape",
+   "text": "Si fa con il Melon de Bourgogne.",
+   "say": "Si fa con il <lang xml:lang=\"fr-FR\">Melon de Bourgogne</lang>."
+  },
+  {
+   "scene": "moscato",
+   "text": "Nonostante il nome, non ha niente a che fare con il Moscato."
+  },
+  {
+   "scene": "surlie",
+   "text": "Le versioni «sur lie» restano sulle fecce fini almeno fino al primo marzo dopo la vendemmia.",
+   "say": "Le versioni <lang xml:lang=\"fr-FR\">sur lie</lang> restano sulle fecce fini almeno fino al primo marzo dopo la vendemmia."
+  },
+  {
+   "scene": "round",
+   "text": "Così il vino diventa più rotondo, e a volte ha una leggera frizzantezza."
+  },
+  {
+   "scene": "alcohol",
+   "text": "Ed è un bianco leggero: non può superare i 12 gradi.",
+   "say": "Ed è un bianco leggero: non può superare i dodici gradi."
+  },
+  {
+   "scene": "crus",
+   "text": "Nel Muscadet Sèvre et Maine ci sono anche sette cru comunali, come Clisson e Le Pallet.",
+   "say": "Nel <lang xml:lang=\"fr-FR\">Muscadet Sèvre et Maine</lang> ci sono anche sette <lang xml:lang=\"fr-FR\">cru</lang> comunali, come <lang xml:lang=\"fr-FR\">Clisson</lang> e <lang xml:lang=\"fr-FR\">Le Pallet</lang>."
+  },
+  {
+   "scene": "pay",
+   "text": "Un bianco che riposa sulle sue fecce."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

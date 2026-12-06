@@ -1,0 +1,70 @@
+{
+ "topic": "banyuls",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "banyuls",
+ "labels": {
+  "a1": "Banyuls",
+  "a2": "il vino dolce che matura al sole",
+  "terraces": "terrazze di scisto · Pirenei e Mediterraneo",
+  "walls": "muretti a secco · canali per i temporali",
+  "grape": "Grenache: almeno 50% · Grand Cru 75%",
+  "mutage": "si aggiunge alcol: i lieviti si fermano",
+  "sugar": "resta lo zucchero · 15–20 gradi",
+  "sun": "in botte, o al sole nel vetro",
+  "aoc": "AOC dal 1936 · Grand Cru: 30 mesi",
+  "end1": "Un vino dolce",
+  "end2": "che matura al sole"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "All’estremo sud della Francia, a un passo dalla Spagna, c’è un vino dolce che può invecchiare al sole: il Banyuls.",
+   "say": "All’estremo sud della Francia, a un passo dalla Spagna, c’è un vino dolce che può invecchiare al sole: il <lang xml:lang=\"fr-FR\">Banyuls</lang>."
+  },
+  {
+   "scene": "terraces",
+   "text": "Le vigne stanno su terrazze di scisto, tra i Pirenei e il Mediterraneo."
+  },
+  {
+   "scene": "walls",
+   "text": "Le terrazze sono sorrette da muretti a secco, con canali per l’acqua dei temporali."
+  },
+  {
+   "scene": "grape",
+   "text": "L’uva principale è il Grenache: almeno il 50%, e nel Grand Cru il 75%.",
+   "say": "L’uva principale è il <lang xml:lang=\"fr-FR\">Grenache</lang>: almeno il cinquanta per cento, e nel <lang xml:lang=\"fr-FR\">Grand Cru</lang> il settantacinque."
+  },
+  {
+   "scene": "mutage",
+   "text": "È un vino dolce naturale: durante la fermentazione si aggiunge alcol, e i lieviti si fermano."
+  },
+  {
+   "scene": "sugar",
+   "text": "Così nel vino resta lo zucchero dell’uva, e l’alcol arriva tra 15 e 20 gradi.",
+   "say": "Così nel vino resta lo zucchero dell’uva, e l’alcol arriva tra quindici e venti gradi."
+  },
+  {
+   "scene": "sun",
+   "text": "Poi matura in botte, oppure all’aperto, in recipienti di vetro esposti al sole."
+  },
+  {
+   "scene": "aoc",
+   "text": "È AOC dal 1936, e il Grand Cru matura almeno 30 mesi.",
+   "say": "È <sub alias=\"a o ci\">AOC</sub> dal 1936, e il <lang xml:lang=\"fr-FR\">Grand Cru</lang> matura almeno trenta mesi."
+  },
+  {
+   "scene": "pay",
+   "text": "Un vino dolce che matura al sole."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
