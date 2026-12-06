@@ -1,0 +1,55 @@
+{
+ "topic": "oltrepo",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "oltrepo",
+ "labels": {
+  "a1": "Oltrepò Pavese",
+  "a2": "oltre il Po, il Pinot Nero",
+  "end1": "Oltre il Po,",
+  "end2": "un mare di Pinot Nero"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Il nome dice dove si trova: oltre il Po. È l’Oltrepò Pavese, in Lombardia."
+  },
+  {
+   "scene": "hills",
+   "text": "Le vigne coprono le colline dell’Appennino, in provincia di Pavia: circa 11.500 ettari.",
+   "say": "Le vigne coprono le colline dell’Appennino, in provincia di Pavia: circa undicimilacinquecento ettari."
+  },
+  {
+   "scene": "pinot",
+   "text": "Oggi l’uva più coltivata è il Pinot Nero: circa 2.900 ettari, quasi un quarto delle vigne.",
+   "say": "Oggi l’uva più coltivata è il Pinot Nero: circa duemilanovecento ettari, quasi un quarto delle vigne."
+  },
+  {
+   "scene": "croatina",
+   "text": "Ha appena superato la Croatina, l’uva della Bonarda.",
+   "say": "Ha appena superato la Croatìna, l’uva della Bonarda."
+  },
+  {
+   "scene": "barbera",
+   "text": "Al terzo posto c’è la Barbera."
+  },
+  {
+   "scene": "classese",
+   "text": "Con il Pinot Nero si fanno spumanti metodo classico: dal 1984 hanno un nome, Classese, da «classico» e «pavese».",
+   "say": "Con il Pinot Nero si fanno spumanti metodo classico: dal millenovecentottantaquattro hanno un nome, Classése, da «classico» e «pavese»."
+  },
+  {
+   "scene": "pay",
+   "text": "Oltre il Po, un mare di Pinot Nero."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

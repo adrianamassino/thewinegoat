@@ -1,0 +1,59 @@
+{
+ "topic": "ahr",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "ahr",
+ "labels": {
+  "a1": "Ahr",
+  "a2": "il vino rosso del nord",
+  "end1": "Piccola, ripida",
+  "end2": "e rossa"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Una delle zone del vino più a nord della Germania è famosa per il vino rosso: è l’Ahr.",
+   "say": "Una delle zone del vino più a nord della Germania è famosa per il vino rosso: è l’<lang xml:lang=\"de-DE\">Ahr</lang>."
+  },
+  {
+   "scene": "size",
+   "text": "È piccola: circa 535 ettari, lungo 24 chilometri del fiume Ahr, che scorre verso il Reno.",
+   "say": "È piccola: circa cinquecentotrentacinque ettari, lungo ventiquattro chilometri del fiume <lang xml:lang=\"de-DE\">Ahr</lang>, che scorre verso il Reno."
+  },
+  {
+   "scene": "red",
+   "text": "Quasi quattro vigne su cinque sono a bacca rossa, e due terzi sono Pinot Nero."
+  },
+  {
+   "scene": "slopes",
+   "text": "Le vigne salgono su pendii ripidissimi e terrazze di ardesia."
+  },
+  {
+   "scene": "greenhouse",
+   "text": "Nei punti più ripidi il clima è mite, quasi come in una serra."
+  },
+  {
+   "scene": "flood",
+   "text": "Nel luglio 2021 un’alluvione devastò la valle e molte cantine.",
+   "say": "Nel luglio duemilaventuno un’alluvione devastò la valle e molte cantine."
+  },
+  {
+   "scene": "flutwein",
+   "text": "I vignaioli vendettero le bottiglie salvate dal fango, ancora sporche: raccolsero milioni per ricostruire."
+  },
+  {
+   "scene": "pay",
+   "text": "Piccola, ripida e rossa: questa è l’Ahr.",
+   "say": "Piccola, ripida e rossa: questa è l’<lang xml:lang=\"de-DE\">Ahr</lang>."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

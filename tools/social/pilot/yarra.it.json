@@ -1,0 +1,60 @@
+{
+ "topic": "yarra",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "yarra",
+ "labels": {
+  "a1": "Yarra Valley",
+  "a2": "il vino fresco di Victoria",
+  "end1": "Fresca, antica",
+  "end2": "e rinata"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Vicino a Melbourne, in Australia, c’è la zona del vino più antica dello stato di Victoria: la Yarra Valley.",
+   "say": "Vicino a <lang xml:lang=\"en-GB\">Melbourne</lang>, in Australia, c’è la zona del vino più antica dello stato di <lang xml:lang=\"en-GB\">Victoria</lang>: la <lang xml:lang=\"en-GB\">Yarra Valley</lang>."
+  },
+  {
+   "scene": "y1838",
+   "text": "Le prime viti furono piantate nel 1838.",
+   "say": "Le prime viti furono piantate nel milleottocentotrentotto."
+  },
+  {
+   "scene": "stop",
+   "text": "Ma all’inizio del Novecento la viticoltura si fermò del tutto."
+  },
+  {
+   "scene": "revival",
+   "text": "Le vigne tornarono solo negli anni Sessanta."
+  },
+  {
+   "scene": "climate",
+   "text": "Oggi è una delle zone del vino più fresche dell’Australia."
+  },
+  {
+   "scene": "grapes",
+   "text": "Le uve principali sono il Pinot Nero e lo Chardonnay: insieme, più di due terzi delle vigne.",
+   "say": "Le uve principali sono il Pinot Nero e lo <lang xml:lang=\"fr-FR\">Chardonnay</lang>: insieme, più di due terzi delle vigne."
+  },
+  {
+   "scene": "size",
+   "text": "Le vigne sono circa 2.800 ettari.",
+   "say": "Le vigne sono circa duemilaottocento ettari."
+  },
+  {
+   "scene": "pay",
+   "text": "Fresca, antica e rinata: questa è la Yarra Valley.",
+   "say": "Fresca, antica e rinata: questa è la <lang xml:lang=\"en-GB\">Yarra Valley</lang>."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

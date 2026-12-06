@@ -1,0 +1,63 @@
+{
+ "topic": "lamancha",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "lamancha",
+ "labels": {
+  "a1": "La Mancha",
+  "a2": "la zona del vino più grande del mondo",
+  "end1": "Mulini a vento",
+  "end2": "e mari di vigne"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "La zona del vino più grande del mondo è in Spagna, nella terra di Don Chisciotte: La Mancha.",
+   "say": "La zona del vino più grande del mondo è in Spagna, nella terra di Don Chisciotte: <lang xml:lang=\"es-ES\">La Mancha</lang>."
+  },
+  {
+   "scene": "size",
+   "text": "Solo la denominazione La Mancha supera i 150.000 ettari di vigne.",
+   "say": "Solo la denominazione <lang xml:lang=\"es-ES\">La Mancha</lang> supera i centocinquantamila ettari di vigne."
+  },
+  {
+   "scene": "plateau",
+   "text": "Le vigne crescono su un altopiano, a circa 700 metri.",
+   "say": "Le vigne crescono su un altopiano, a circa settecento metri."
+  },
+  {
+   "scene": "climate",
+   "text": "Il clima è estremo: d’estate si può arrivare a 45 gradi, d’inverno a −15.",
+   "say": "Il clima è estremo: d’estate si può arrivare a quarantacinque gradi, d’inverno a meno quindici."
+  },
+  {
+   "scene": "dry",
+   "text": "Piove poco, da 300 a 400 millimetri l’anno, e il sole splende per circa 3.000 ore.",
+   "say": "Piove poco, da trecento a quattrocento millimetri l’anno, e il sole splende per circa tremila ore."
+  },
+  {
+   "scene": "airen",
+   "text": "L’uva più diffusa è l’Airén, bianca e resistente alla siccità: un tempo era la più coltivata al mondo.",
+   "say": "L’uva più diffusa è l’<lang xml:lang=\"es-ES\">Airén</lang>, bianca e resistente alla siccità: un tempo era la più coltivata al mondo."
+  },
+  {
+   "scene": "cencibel",
+   "text": "Tra i rossi c’è il Tempranillo, che qui chiamano Cencibel.",
+   "say": "Tra i rossi c’è il <lang xml:lang=\"es-ES\">Tempranillo</lang>, che qui chiamano <lang xml:lang=\"es-ES\">Cencibel</lang>."
+  },
+  {
+   "scene": "pay",
+   "text": "Mulini a vento e mari di vigne: questa è La Mancha.",
+   "say": "Mulini a vento e mari di vigne: questa è <lang xml:lang=\"es-ES\">La Mancha</lang>."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

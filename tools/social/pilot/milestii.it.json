@@ -1,0 +1,59 @@
+{
+ "topic": "milestii",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "milestii",
+ "labels": {
+  "a1": "Mileștii Mici",
+  "a2": "il record sottoterra",
+  "end1": "Un milione e mezzo di bottiglie,",
+  "end2": "sottoterra"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "La più grande collezione di vino del mondo è sottoterra, in Moldavia."
+  },
+  {
+   "scene": "name",
+   "text": "Si trova a Mileștii Mici, vicino alla capitale, Chișinău.",
+   "say": "Si trova a <lang xml:lang=\"ro-RO\">Mileștii Mici</lang>, vicino alla capitale, <lang xml:lang=\"ro-RO\">Chișinău</lang>."
+  },
+  {
+   "scene": "record",
+   "text": "Nel 2005 entrò nel Guinness dei primati: più di un milione e mezzo di bottiglie.",
+   "say": "Nel duemilacinque entrò nel <lang xml:lang=\"en-GB\">Guinness</lang> dei primati: più di un milione e mezzo di bottiglie."
+  },
+  {
+   "scene": "mine",
+   "text": "Le gallerie erano una vecchia cava di calcare."
+  },
+  {
+   "scene": "tunnels",
+   "text": "In tutto sono circa 200 chilometri, e 55 sono usati per il vino.",
+   "say": "In tutto sono circa duecento chilometri, e cinquantacinque sono usati per il vino."
+  },
+  {
+   "scene": "cars",
+   "text": "Sono così lunghe che le visite si fanno in auto."
+  },
+  {
+   "scene": "climate",
+   "text": "Lì sotto ci sono sempre 12-14 gradi e molta umidità: l’ideale per conservare il vino.",
+   "say": "Lì sotto ci sono sempre dai dodici ai quattordici gradi e molta umidità: l’ideale per conservare il vino."
+  },
+  {
+   "scene": "pay",
+   "text": "Un milione e mezzo di bottiglie, sottoterra."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
