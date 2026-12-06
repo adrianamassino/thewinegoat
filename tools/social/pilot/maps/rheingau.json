@@ -1,0 +1,58 @@
+{
+ "var": "RHEINGAUMAP",
+ "boxes": {
+  "rg": {
+   "lon": [
+    7.7,
+    8.45
+   ],
+   "lat": [
+    49.86,
+    50.17
+   ],
+   "w": 1000,
+   "tol": 0.0003,
+   "countries": [
+    "DEU"
+   ],
+   "regions": {},
+   "provinces": {
+    "DEU": [
+     "Hessen",
+     "Rheinland-Pfalz"
+    ]
+   },
+   "rivers": [
+    "Rhein",
+    "Rhine",
+    "Main"
+   ],
+   "pts": {
+    "wiesbaden": [
+     8.2398,
+     50.0782
+    ],
+    "mainz": [
+     8.2473,
+     49.9929
+    ],
+    "ruedesheim": [
+     7.9286,
+     49.9786
+    ],
+    "eltville": [
+     8.1192,
+     50.0286
+    ],
+    "abbey": [
+     8.0469,
+     50.0436
+    ],
+    "lorch": [
+     7.8064,
+     50.0425
+    ]
+   }
+  }
+ }
+}

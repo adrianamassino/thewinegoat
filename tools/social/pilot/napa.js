@@ -62,7 +62,7 @@ function shSize(t) { sea(false); if (!NV) return; const M = NV.nv, cx = 500, cy 
 function shClimate(t) { dryHills(t); sun(860, 430, 80, t); globe(330, 520, 150, pop(t, T.p2c - .6, .45), .02 * io(seg(t, T.p2c - .4, T.p2c + .4)), t); const kp = pop(t, T.p2c - .3, .45);
   if (kp > 0) { c.save(); c.globalAlpha = Math.min(1, kp); txt('2%', 330, 740, 50, { serif: true, w: 800, col: K.wine }); c.restore(); } tag('mediterraneo secco', 600, 920, pop(t, T.sec - .3, .45), true, 36);
   fadeB(1380, 1500); tag(TX.climate, 540, 1460, pop(t, T.mo2, .45), true, 28); }
-function shFog(t) { nightValley(t, .9 * io(seg(t, T.neb - .5, T.neb + 1.2))); moon(820, 420, 70); thermoM(200, 560, .6, pop(t, T.rin - .4, .45), .7 - .4 * io(seg(t, T.rin - .3, T.rin + .5)), '#6aa8e0');
+function shFog(t) { nightValley(t, .25 + .65 * io(seg(t, S.fog + .05, T.neb + .8))); moon(820, 420, 70); thermoM(200, 560, .6, pop(t, S.fog + .1, .45), .7 - .4 * io(seg(t, T.rin - .3, T.rin + .5)), '#6aa8e0');
   tag('nebbia', 540, 1180, pop(t, T.neb - .2, .45), true, 40); tag('dalla baia', 540, 1290, pop(t, T.bai - .3, .45), false, 32); tag(TX.fog, 540, 1440, pop(t, T.vig - .2, .45), true, 30); }
 function shPreserve(t) { bgPaper(t, .12); calendarPage(540, 520, .5, pop(t, S.preserve + .05, .45), '1968', ''); fieldGrid(150, 760, 5, 3, 120, T.ris - .4, t);
   const kf = pop(t, T.ris - .2, .45); if (kf > 0) { c.save(); c.globalAlpha = Math.min(1, kf); c.strokeStyle = K.gold; c.lineWidth = 8; c.setLineDash([22, 14]); rr(126, 736, 698, 438, 26); c.stroke(); c.restore(); }

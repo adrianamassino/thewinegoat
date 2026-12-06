@@ -1,0 +1,86 @@
+{
+ "var": "NINGXIAMAP",
+ "boxes": {
+  "cn": {
+   "lon": [
+    73,
+    135
+   ],
+   "lat": [
+    17,
+    54
+   ],
+   "w": 1000,
+   "tol": 0.02,
+   "countries": [
+    "CHN",
+    "MNG"
+   ],
+   "regions": {},
+   "provinces": {
+    "CHN": [
+     "Ningxia"
+    ]
+   },
+   "rivers": [
+    "Huang"
+   ],
+   "land": true,
+   "pts": {
+    "yinchuan": [
+     106.2309,
+     38.4872
+    ],
+    "beijing": [
+     116.4074,
+     39.9042
+    ]
+   }
+  },
+  "nx": {
+   "lon": [
+    104.8,
+    107.2
+   ],
+   "lat": [
+    37.3,
+    39.5
+   ],
+   "w": 1000,
+   "tol": 0.001,
+   "countries": [
+    "CHN"
+   ],
+   "regions": {},
+   "provinces": {
+    "CHN": [
+     "Ningxia",
+     "Inner Mongol",
+     "Gansu",
+     "Shaanxi"
+    ]
+   },
+   "rivers": [
+    "Huang"
+   ],
+   "pts": {
+    "yinchuan": [
+     106.2309,
+     38.4872
+    ],
+    "h1": [
+     105.8,
+     38.35
+    ],
+    "h2": [
+     106.0,
+     38.8
+    ],
+    "h3": [
+     106.25,
+     39.2
+    ]
+   }
+  }
+ }
+}

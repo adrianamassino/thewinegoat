@@ -1,0 +1,45 @@
+{
+ "var": "SAINTEMILIONMAP",
+ "boxes": {
+  "se": {
+   "lon": [
+    -0.75,
+    0.05
+   ],
+   "lat": [
+    44.6,
+    45.15
+   ],
+   "w": 1000,
+   "tol": 0.0005,
+   "countries": [
+    "FRA"
+   ],
+   "regions": {},
+   "provinces": {
+    "FRA": [
+     "Gironde",
+     "Dordogne"
+    ]
+   },
+   "rivers": [
+    "Dordogne",
+    "Garonne"
+   ],
+   "pts": {
+    "bordeaux": [
+     -0.5792,
+     44.8378
+    ],
+    "libourne": [
+     -0.2416,
+     44.9152
+    ],
+    "saintemilion": [
+     -0.1556,
+     44.8939
+    ]
+   }
+  }
+ }
+}

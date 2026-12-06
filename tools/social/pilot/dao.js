@@ -66,8 +66,8 @@ function shClimate(t) { const g = c.createLinearGradient(0, 0, W, 0); g.addColor
     thermoM(810, 900, .7, ks, .2 + .65 * io(seg(t, T.cal - .4, T.cal + .3)), '#d0302a'); }
   tag('inverno · pioggia', 270, 960, pop(t, T.pio - .2, .45), true, 30); tag('estate · calda e asciutta', 810, 1180, pop(t, T.asc - .4, .45), true, 26);
   fadeB(1360, 1500); tag(TX.climate, 540, 1460, pop(t, T.asc, .45), true, 26); }
-function shTouriga(t) { bgPaper(t, .12); const kd = pop(t, S.touriga + .05, .45); if (kd > 0) { c.save(); c.globalAlpha = Math.min(1, kd); helix(260, 560, 1.6, t); c.restore(); }
-  grapes(620, 820, 1.25 * Math.min(1.05, pop(t, T.tou - .5, .45)), TOUR, -.04, 7); tag('Touriga Nacional', 620, 1090, pop(t, T.tou - .1, .45), true, 40);
+function shTouriga(t) { bgPaper(t, .12); const kd = pop(t, S.touriga + .05, .45); if (kd > 0) { c.save(); c.globalAlpha = Math.min(1, kd); helix(250, 600, 2.4, t); c.restore(); }
+  grapes(620, 820, 1.25 * Math.min(1.05, pop(t, S.touriga + .1, .45)), TOUR, -.04, 7); tag('Touriga Nacional', 620, 1090, pop(t, T.tou - .1, .45), true, 40);
   pin(860, 600, pop(t, T.qui - .5, .45)); tag('Dão', 860, 650, pop(t, T.qui - .4, .45), false, 32); tag(TX.touriga, 540, 1450, pop(t, T.qui, .45), true, 30); }
 function shEncruzado(t) { bgPaper(t, .12); grapes(340, 840, 1.15 * Math.min(1.05, pop(t, S.encruzado + .05, .45)), ENCR, .05, 8); popGlass(780, 880, .9, pop(t, T.bia, .45), WHITE, t);
   medal(780, 520, .7, pop(t, T.imp - .2, .45), '1ª'); tag('Encruzado', 340, 1090, pop(t, T.enc - .4, .45), true, 40); }

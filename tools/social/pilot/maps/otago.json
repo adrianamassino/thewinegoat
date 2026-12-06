@@ -1,0 +1,86 @@
+{
+ "var": "OTAGOMAP",
+ "boxes": {
+  "nz": {
+   "lon": [
+    166.0,
+    174.6
+   ],
+   "lat": [
+    -47.4,
+    -40.3
+   ],
+   "w": 1000,
+   "tol": 0.003,
+   "countries": [
+    "NZL"
+   ],
+   "regions": {},
+   "provinces": {
+    "NZL": [
+     "Otago"
+    ]
+   },
+   "rivers": [],
+   "pts": {
+    "queenstown": [
+     168.6626,
+     -45.0312
+    ],
+    "dunedin": [
+     170.5036,
+     -45.8788
+    ]
+   }
+  },
+  "co": {
+   "lon": [
+    168.5,
+    169.75
+   ],
+   "lat": [
+    -45.45,
+    -44.55
+   ],
+   "w": 1000,
+   "tol": 0.0005,
+   "countries": [
+    "NZL"
+   ],
+   "regions": {},
+   "provinces": {
+    "NZL": [
+     "Otago"
+    ]
+   },
+   "rivers": [
+    "Clutha",
+    "Kawarau"
+   ],
+   "lakes": [
+    "Lake Wakatipu",
+    "Lake Wanaka",
+    "Lake Hawea",
+    "Lake Dunstan"
+   ],
+   "pts": {
+    "queenstown": [
+     168.6626,
+     -45.0312
+    ],
+    "cromwell": [
+     169.1956,
+     -45.0383
+    ],
+    "alexandra": [
+     169.3794,
+     -45.249
+    ],
+    "wanaka": [
+     169.1321,
+     -44.7031
+    ]
+   }
+  }
+ }
+}

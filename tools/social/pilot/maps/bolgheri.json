@@ -1,0 +1,44 @@
+{
+ "var": "BOLGHERIMAP",
+ "boxes": {
+  "bg": {
+   "lon": [
+    10.15,
+    10.95
+   ],
+   "lat": [
+    42.95,
+    43.62
+   ],
+   "w": 1000,
+   "tol": 0.0005,
+   "countries": [
+    "ITA"
+   ],
+   "regions": {},
+   "provinces": {
+    "ITA": [
+     "Livorno",
+     "Pisa",
+     "Grosseto",
+     "Siena"
+    ]
+   },
+   "rivers": [],
+   "pts": {
+    "livorno": [
+     10.3106,
+     43.5485
+    ],
+    "bolgheri": [
+     10.6142,
+     43.2333
+    ],
+    "castagneto": [
+     10.6097,
+     43.1606
+    ]
+   }
+  }
+ }
+}

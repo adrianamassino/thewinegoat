@@ -1,5 +1,5 @@
 {
- "note": "reel ningxia (it)",
+ "note": "reel ningxia (it) fix",
  "clips": [
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -30,8 +30,8 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "E nel 2011 un rosso del <lang xml:lang=\"zh-CN\">宁夏</lang> vinse un importante trofeo internazionale, a Londra.",
-   "ssml": "E nel 2011 un rosso del <lang xml:lang=\"zh-CN\">宁夏</lang> vinse un importante trofeo internazionale, a Londra."
+   "text": "E nel 2011, un rosso del <lang xml:lang=\"zh-CN\">宁夏</lang> vinse un importante trofeo internazionale, a Londra.",
+   "ssml": "E nel 2011, un rosso del <lang xml:lang=\"zh-CN\">宁夏</lang> vinse un importante trofeo internazionale, a Londra."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
