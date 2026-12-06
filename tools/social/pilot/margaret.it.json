@@ -1,0 +1,67 @@
+{
+ "topic": "margaret",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "margaret",
+ "labels": {
+  "a1": "Margaret River",
+  "a2": "Cabernet e Chardonnay sull’Oceano Indiano",
+  "maritime": "la più marittima delle grandi zone australiane",
+  "rain": "piogge d’inverno · estati secche",
+  "first": "1967: il primo vigneto commerciale moderno",
+  "small": "circa 2% dell’uva · oltre 20% dei vini di qualità",
+  "size": "circa 5.800 ettari",
+  "grapes": "Cabernet Sauvignon · Chardonnay",
+  "end1": "Cabernet e Chardonnay",
+  "end2": "sull’Oceano Indiano"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Nel sud-ovest dell’Australia, affacciata sull’Oceano Indiano, c’è una zona del vino famosa: Margaret River.",
+   "say": "Nel sud-ovest dell’Australia, affacciata sull’Oceano Indiano, c’è una zona del vino famosa: <lang xml:lang=\"en-GB\">Margaret River</lang>."
+  },
+  {
+   "scene": "maritime",
+   "text": "Tra le grandi zone del vino australiane, è quella più influenzata dal mare."
+  },
+  {
+   "scene": "rain",
+   "text": "Piove soprattutto d’inverno, e le estati sono secche."
+  },
+  {
+   "scene": "first",
+   "text": "Il primo vigneto commerciale moderno fu piantato nel 1967, con Cabernet Sauvignon e Malbec: quelle viti ci sono ancora.",
+   "say": "Il primo vigneto commerciale moderno fu piantato nel 1967, con <lang xml:lang=\"fr-FR\">Cabernet Sauvignon</lang> e <lang xml:lang=\"fr-FR\">Malbec</lang>: quelle viti ci sono ancora."
+  },
+  {
+   "scene": "size",
+   "text": "Oggi le vigne coprono circa 5.800 ettari.",
+   "say": "Oggi le vigne coprono circa cinquemilaottocento ettari."
+  },
+  {
+   "scene": "small",
+   "text": "Dà solo il 2% dell’uva australiana, ma oltre il 20% del mercato dei vini di qualità.",
+   "say": "Dà solo il due per cento dell’uva australiana, ma oltre il venti per cento del mercato dei vini di qualità."
+  },
+  {
+   "scene": "grapes",
+   "text": "Ed è famosa soprattutto per il Cabernet Sauvignon e lo Chardonnay.",
+   "say": "Ed è famosa soprattutto per il <lang xml:lang=\"fr-FR\">Cabernet Sauvignon</lang> e lo <lang xml:lang=\"fr-FR\">Chardonnay</lang>."
+  },
+  {
+   "scene": "pay",
+   "text": "Cabernet e Chardonnay, sull’Oceano Indiano.",
+   "say": "<lang xml:lang=\"fr-FR\">Cabernet</lang> e <lang xml:lang=\"fr-FR\">Chardonnay</lang>, sull’Oceano Indiano."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

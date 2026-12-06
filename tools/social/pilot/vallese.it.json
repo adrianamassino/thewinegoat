@@ -1,0 +1,67 @@
+{
+ "topic": "vallese",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "vallese",
+ "labels": {
+  "a1": "Vallese",
+  "a2": "le vigne di montagna lungo il Rodano",
+  "size": "circa 5.200 ettari · circa 1/3 del vino svizzero",
+  "valley": "oltre 100 km · da Briga al Lago di Ginevra",
+  "climate": "alpino ma secco e soleggiato · il favonio",
+  "grapes": "Pinot Nero · Fendant (Chasselas) · Gamay",
+  "native": "Petite Arvine · Cornalin",
+  "high": "Visperterminen: vigne fino a circa 1.100 m",
+  "end1": "Vigne di montagna",
+  "end2": "lungo il Rodano"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In Svizzera, lungo il Rodano, c’è la più grande regione del vino del Paese: il Vallese.",
+   "say": "In Svizzera, lungo il Ròdano, c’è la più grande regione del vino del Paese: il Vallese."
+  },
+  {
+   "scene": "size",
+   "text": "Ha circa 5.200 ettari di vigne, e dà circa un terzo del vino svizzero.",
+   "say": "Ha circa cinquemiladuecento ettari di vigne, e dà circa un terzo del vino svizzero."
+  },
+  {
+   "scene": "valley",
+   "text": "Le vigne seguono la valle per più di cento chilometri, da Briga fino al Lago di Ginevra."
+  },
+  {
+   "scene": "climate",
+   "text": "Il clima è alpino, ma secco e soleggiato: e il favonio, un vento caldo, asciuga l’aria."
+  },
+  {
+   "scene": "grapes",
+   "text": "L’uva più coltivata è il Pinot Nero; poi lo Chasselas, che qui si chiama Fendant, e il Gamay.",
+   "say": "L’uva più coltivata è il Pinot Nero; poi lo <lang xml:lang=\"fr-FR\">Chasselas</lang>, che qui si chiama <lang xml:lang=\"fr-FR\">Fendant</lang>, e il <lang xml:lang=\"fr-FR\">Gamay</lang>."
+  },
+  {
+   "scene": "native",
+   "text": "E ci sono uve antiche del posto, come la Petite Arvine e il Cornalin.",
+   "say": "E ci sono uve antiche del posto, come la <lang xml:lang=\"fr-FR\">Petite Arvine</lang> e il <lang xml:lang=\"fr-FR\">Cornalin</lang>."
+  },
+  {
+   "scene": "high",
+   "text": "A Visperterminen le vigne salgono fino a circa 1.100 metri: tra le più alte d’Europa.",
+   "say": "A <lang xml:lang=\"de-DE\">Visperterminen</lang> le vigne salgono fino a circa millecento metri: tra le più alte d’Europa."
+  },
+  {
+   "scene": "pay",
+   "text": "Vigne di montagna, lungo il Rodano.",
+   "say": "Vigne di montagna, lungo il Ròdano."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

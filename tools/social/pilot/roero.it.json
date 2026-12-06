@@ -1,0 +1,65 @@
+{
+ "topic": "roero",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "roero",
+ "labels": {
+  "a1": "Roero",
+  "a2": "la terra dell’Arneis",
+  "sand": "suoli sabbiosi · un antico mare",
+  "rocche": "le rocche: ripide scarpate",
+  "arneis": "Arneis: qui almeno dal Quattrocento",
+  "lost": "anni Settanta: poco più di 10 ettari",
+  "birds": "accanto al Nebbiolo, per gli uccelli (si racconta)",
+  "docg": "DOCG dal 2004 · Arneis e rosso da Nebbiolo",
+  "end1": "Sabbia, rocche",
+  "end2": "e Arneis"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Di fronte alle Langhe, dall’altra parte del Tanaro, c’è il Roero: la terra dell’Arneis.",
+   "say": "Di fronte alle Langhe, dall’altra parte del Tànaro, c’è il Ròero: la terra dell’Arnèis."
+  },
+  {
+   "scene": "sand",
+   "text": "I suoli sono sabbiosi: qui, milioni di anni fa, c’era il mare."
+  },
+  {
+   "scene": "rocche",
+   "text": "E le colline sono tagliate da ripide scarpate: le rocche."
+  },
+  {
+   "scene": "arneis",
+   "text": "L’Arneis è un’uva bianca antica: qui si coltiva almeno dal Quattrocento.",
+   "say": "L’Arnèis è un’uva bianca antica: qui si coltiva almeno dal Quattrocento."
+  },
+  {
+   "scene": "lost",
+   "text": "Ma negli anni Settanta ne restavano poco più di dieci ettari."
+  },
+  {
+   "scene": "birds",
+   "text": "Si racconta che un tempo la piantassero accanto al Nebbiolo, per attirare gli uccelli e salvare l’uva rossa."
+  },
+  {
+   "scene": "docg",
+   "text": "Oggi il Roero è DOCG, dal 2004: per l’Arneis e per il rosso da Nebbiolo.",
+   "say": "Oggi il Ròero è <sub alias=\"di o ci gi\">DOCG</sub>, dal 2004: per l’Arnèis e per il rosso da Nebbiolo."
+  },
+  {
+   "scene": "pay",
+   "text": "Sabbia, rocche e Arneis.",
+   "say": "Sabbia, rocche e Arnèis."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

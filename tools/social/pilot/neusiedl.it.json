@@ -1,0 +1,65 @@
+{
+ "topic": "neusiedl",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "neusiedl",
+ "labels": {
+  "a1": "Lago di Neusiedl",
+  "a2": "il lago basso dei vini dolci",
+  "size": "oltre 300 km² · profondo al massimo 1,8 m",
+  "border": "Austria e Ungheria · UNESCO dal 2001",
+  "climate": "clima pannonico: estati calde e secche, autunni miti",
+  "mist": "nebbie d’autunno → muffa nobile",
+  "sweet": "Ruster Ausbruch: la prima DAC solo per vini dolci",
+  "zweigelt": "Zweigelt",
+  "end1": "Un lago basso,",
+  "end2": "e vini nati dalla nebbia"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Al confine tra Austria e Ungheria c’è un grande lago della steppa, circondato dalle vigne: il lago di Neusiedl.",
+   "say": "Al confine tra Austria e Ungheria c’è un grande lago della steppa, circondato dalle vigne: il lago di <lang xml:lang=\"de-DE\">Neusiedl</lang>."
+  },
+  {
+   "scene": "size",
+   "text": "È grande più di 300 chilometri quadrati, ma è profondo al massimo un metro e ottanta.",
+   "say": "È grande più di trecento chilometri quadrati, ma è profondo al massimo un metro e ottanta."
+  },
+  {
+   "scene": "border",
+   "text": "Una parte del lago è in Ungheria, e dal 2001 il paesaggio è patrimonio dell’UNESCO."
+  },
+  {
+   "scene": "climate",
+   "text": "Il clima è pannonico: estati calde e secche, autunni miti."
+  },
+  {
+   "scene": "mist",
+   "text": "In autunno, sul lago si formano nebbie che favoriscono la muffa nobile."
+  },
+  {
+   "scene": "sweet",
+   "text": "Così nascono vini dolci come il Ruster Ausbruch: la prima DAC austriaca dedicata solo ai vini dolci.",
+   "say": "Così nascono vini dolci come il <lang xml:lang=\"de-DE\">Ruster Ausbruch</lang>: la prima <sub alias=\"di a ci\">DAC</sub> austriaca dedicata solo ai vini dolci."
+  },
+  {
+   "scene": "zweigelt",
+   "text": "E il rosso simbolo della zona è lo Zweigelt.",
+   "say": "E il rosso simbolo della zona è lo <lang xml:lang=\"de-DE\">Zweigelt</lang>."
+  },
+  {
+   "scene": "pay",
+   "text": "Un lago basso, e vini nati dalla nebbia."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

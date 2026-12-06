@@ -1,0 +1,66 @@
+{
+ "topic": "toro",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "toro",
+ "labels": {
+  "a1": "Toro",
+  "a2": "le viti antiche del Duero",
+  "grape": "Tinta de Toro = una forma locale del Tempranillo",
+  "sand": "sabbia: niente fillossera · viti su radici proprie",
+  "old": "più di metà dei vigneti: oltre 40 anni",
+  "altitude": "vigne tra 620 e 840 m",
+  "climate": "da −11 °C a 37 °C · poca pioggia",
+  "do": "DO dal 1987",
+  "end1": "Viti antiche",
+  "end2": "sulla sabbia del Duero"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In Spagna, lungo il fiume Duero, c’è una zona di rossi potenti e di viti antichissime: Toro.",
+   "say": "In Spagna, lungo il fiume <lang xml:lang=\"es-ES\">Duero</lang>, c’è una zona di rossi potenti e di viti antichissime: <lang xml:lang=\"es-ES\">Toro</lang>."
+  },
+  {
+   "scene": "grape",
+   "text": "L’uva principale è la Tinta de Toro: una forma locale del Tempranillo.",
+   "say": "L’uva principale è la <lang xml:lang=\"es-ES\">Tinta de Toro</lang>: una forma locale del <lang xml:lang=\"es-ES\">Tempranillo</lang>."
+  },
+  {
+   "scene": "sand",
+   "text": "I terreni sabbiosi hanno fermato la fillossera: molte viti crescono ancora sulle proprie radici, senza innesto."
+  },
+  {
+   "scene": "old",
+   "text": "Più della metà dei vigneti ha oltre quarant’anni."
+  },
+  {
+   "scene": "altitude",
+   "text": "Le vigne sono tra 620 e 840 metri d’altezza.",
+   "say": "Le vigne sono tra seicentoventi e ottocentoquaranta metri d’altezza."
+  },
+  {
+   "scene": "climate",
+   "text": "Il clima è continentale ed estremo: da meno undici a trentasette gradi, e piove poco."
+  },
+  {
+   "scene": "do",
+   "text": "La DO è nata nel 1987.",
+   "say": "La <sub alias=\"di o\">DO</sub> è nata nel 1987."
+  },
+  {
+   "scene": "pay",
+   "text": "Viti antiche, sulla sabbia del Duero.",
+   "say": "Viti antiche, sulla sabbia del <lang xml:lang=\"es-ES\">Duero</lang>."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
