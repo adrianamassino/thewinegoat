@@ -1,0 +1,72 @@
+{
+ "topic": "gattinara",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "gattinara",
+ "labels": {
+  "a1": "Gattinara",
+  "a2": "il Nebbiolo nato da antichi vulcani",
+  "where": "un solo comune · provincia di Vercelli · lungo il Sesia",
+  "spanna": "Nebbiolo = Spanna · almeno 90%",
+  "soil": "porfidi vulcanici · circa 250 milioni di anni",
+  "acid": "suoli sabbiosi e acidi",
+  "ageing": "35 mesi, 24 in legno · Riserva: 47",
+  "docg": "DOCG dal 1990",
+  "size": "circa 100 ettari",
+  "end1": "Un Nebbiolo",
+  "end2": "nato da un vulcano"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Nell’Alto Piemonte c’è un Nebbiolo che cresce su antiche rocce vulcaniche: il Gattinara."
+  },
+  {
+   "scene": "where",
+   "text": "Si fa in un solo comune, Gattinara, in provincia di Vercelli, lungo il fiume Sesia.",
+   "say": "Si fa in un solo comune, Gattinara, in provincia di Vercelli, lungo il fiume Sèsia."
+  },
+  {
+   "scene": "spanna",
+   "text": "Qui il Nebbiolo si chiama Spanna, e deve essere almeno il 90%.",
+   "say": "Qui il Nebbiolo si chiama Spanna, e deve essere almeno il novanta per cento."
+  },
+  {
+   "scene": "soil",
+   "text": "I suoli vengono da antichi vulcani: porfidi di circa 250 milioni di anni.",
+   "say": "I suoli vengono da antichi vulcani: pòrfidi di circa duecentocinquanta milioni di anni."
+  },
+  {
+   "scene": "acid",
+   "text": "Si sbriciolano in terre sabbiose e acide, che drenano bene."
+  },
+  {
+   "scene": "ageing",
+   "text": "Matura almeno 35 mesi, di cui 24 in legno; la Riserva almeno 47.",
+   "say": "Matura almeno trentacinque mesi, di cui ventiquattro in legno; la Riserva almeno quarantasette."
+  },
+  {
+   "scene": "docg",
+   "text": "È DOCG dal 1990.",
+   "say": "È <sub alias=\"di o ci gi\">DOCG</sub> dal 1990."
+  },
+  {
+   "scene": "size",
+   "text": "E le sue vigne sono circa 100 ettari.",
+   "say": "E le sue vigne sono circa cento ettari."
+  },
+  {
+   "scene": "pay",
+   "text": "Un Nebbiolo nato da un vulcano."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

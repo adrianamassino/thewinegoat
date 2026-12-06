@@ -1,0 +1,65 @@
+{
+ "topic": "fondillon",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "fondillon",
+ "labels": {
+  "a1": "Fondillón",
+  "a2": "il vino che aspetta dieci anni",
+  "grape": "Monastrell, vendemmiato molto maturo",
+  "nofort": "gradazione alta · senza alcol aggiunto",
+  "style": "stile ossidativo, «rancio» · di solito semidolce",
+  "solera": "una sola annata, o una solera",
+  "barrel": "almeno 10 anni in botte",
+  "pair": "formaggi erborinati · cioccolato",
+  "end1": "Un vino",
+  "end2": "che sa aspettare"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Ad Alicante, in Spagna, c’è un rosso che invecchia almeno dieci anni in botte: il Fondillón.",
+   "say": "Ad Alicante, in Spagna, c’è un rosso che invecchia almeno dieci anni in botte: il <lang xml:lang=\"es-ES\">Fondillón</lang>."
+  },
+  {
+   "scene": "grape",
+   "text": "Si fa con il Monastrell, vendemmiato molto maturo.",
+   "say": "Si fa con il <lang xml:lang=\"es-ES\">Monastrell</lang>, vendemmiato molto maturo."
+  },
+  {
+   "scene": "nofort",
+   "text": "Arriva a una gradazione simile a quella dei vini fortificati, ma senza aggiunta di alcol."
+  },
+  {
+   "scene": "style",
+   "text": "Ha uno stile ossidativo, detto rancio, ed è di solito semidolce.",
+   "say": "Ha uno stile ossidativo, detto <lang xml:lang=\"es-ES\">rancio</lang>, ed è di solito semidolce."
+  },
+  {
+   "scene": "barrel",
+   "text": "Matura in botte per almeno dieci anni."
+  },
+  {
+   "scene": "solera",
+   "text": "Può venire da una sola annata, oppure da una solera.",
+   "say": "Può venire da una sola annata, oppure da una <lang xml:lang=\"es-ES\">solera</lang>."
+  },
+  {
+   "scene": "pair",
+   "text": "Si abbina a formaggi erborinati e cioccolato."
+  },
+  {
+   "scene": "pay",
+   "text": "Un vino che sa aspettare."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "topic": "vinpaille",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "vinpaille",
+ "labels": {
+  "a1": "Vin de paille",
+  "a2": "il vino dolce nato sulla paglia",
+  "name": "«vino di paglia»",
+  "grapes": "Chardonnay · Savagnin · Poulsard",
+  "drying": "almeno 6 settimane: paglia, graticci o appesa",
+  "yield": "100 kg d’uva → 15–18 litri di mosto",
+  "sugar": "almeno 14 gradi",
+  "ageing": "almeno 18 mesi in legno",
+  "end1": "Un vino dolce",
+  "end2": "nato sulla paglia"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Nel Jura, in Francia, c’è un vino dolce che nasce dall’uva appassita sulla paglia: il vin de paille.",
+   "say": "Nel <lang xml:lang=\"fr-FR\">Jura</lang>, in Francia, c’è un vino dolce che nasce dall’uva appassita sulla paglia: il <lang xml:lang=\"fr-FR\">vin de paille</lang>."
+  },
+  {
+   "scene": "name",
+   "text": "Vin de paille vuol dire proprio «vino di paglia».",
+   "say": "<lang xml:lang=\"fr-FR\">vin de paille</lang> vuol dire proprio vino di paglia."
+  },
+  {
+   "scene": "grapes",
+   "text": "Si fa con Chardonnay, Savagnin e Poulsard.",
+   "say": "Si fa con <lang xml:lang=\"fr-FR\">Chardonnay</lang>, <lang xml:lang=\"fr-FR\">Savagnin</lang> e <lang xml:lang=\"fr-FR\">Poulsard</lang>."
+  },
+  {
+   "scene": "drying",
+   "text": "L’uva appassisce per almeno sei settimane, su letti di paglia, su graticci o appesa."
+  },
+  {
+   "scene": "yield",
+   "text": "Da 100 chili d’uva escono appena 15–18 litri di mosto.",
+   "say": "Da cento chili d’uva escono appena quindici, diciotto litri di mosto."
+  },
+  {
+   "scene": "sugar",
+   "text": "Il mosto è ricchissimo di zucchero, e il vino arriva ad almeno 14 gradi.",
+   "say": "Il mosto è ricchissimo di zucchero, e il vino arriva ad almeno quattordici gradi."
+  },
+  {
+   "scene": "ageing",
+   "text": "Poi matura a lungo, con almeno 18 mesi in legno.",
+   "say": "Poi matura a lungo, con almeno diciotto mesi in legno."
+  },
+  {
+   "scene": "pay",
+   "text": "Un vino dolce nato sulla paglia."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

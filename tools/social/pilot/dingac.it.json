@@ -1,0 +1,72 @@
+{
+ "topic": "dingac",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "dingac",
+ "labels": {
+  "a1": "Dingač",
+  "a2": "il vino che ha il suo tunnel",
+  "where": "Dalmazia · penisola di Pelješac",
+  "slopes": "vigne ripide sul mare, verso sud",
+  "grape": "Plavac Mali",
+  "before": "prima: a dorso d’asino, più di un’ora",
+  "tunnel": "1975: un tunnel di 400 metri",
+  "km": "da 20 km a 4",
+  "protect": "1964: protetto come «vino famoso»",
+  "end1": "Un rosso",
+  "end2": "che ha il suo tunnel"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In Croazia c’è un vino così prezioso che, per raggiungere le sue vigne, è stato scavato un tunnel: il Dingač.",
+   "say": "In Croazia c’è un vino così prezioso che, per raggiungere le sue vigne, è stato scavato un tunnel: il <lang xml:lang=\"hr-HR\">Dingač</lang>."
+  },
+  {
+   "scene": "where",
+   "text": "Siamo in Dalmazia, sulla penisola di Pelješac.",
+   "say": "Siamo in Dalmàzia, sulla penisola di <lang xml:lang=\"hr-HR\">Pelješac</lang>."
+  },
+  {
+   "scene": "slopes",
+   "text": "Le vigne scendono ripide verso il mare, esposte a sud."
+  },
+  {
+   "scene": "grape",
+   "text": "L’uva è il Plavac Mali, il rosso tipico della Dalmazia.",
+   "say": "L’uva è il <lang xml:lang=\"hr-HR\">Plavac Mali</lang>, il rosso tipico della Dalmàzia."
+  },
+  {
+   "scene": "before",
+   "text": "Prima l’uva viaggiava a dorso d’asino e di mulo, su sentieri stretti, per più di un’ora."
+  },
+  {
+   "scene": "tunnel",
+   "text": "Nel 1975 i viticoltori fecero scavare un tunnel di 400 metri sotto la collina.",
+   "say": "Nel 1975 i viticoltori fecero scavare un tunnel di quattrocento metri sotto la collina."
+  },
+  {
+   "scene": "km",
+   "text": "Il percorso passò da 20 chilometri a 4.",
+   "say": "Il percorso passò da venti chilometri a quattro."
+  },
+  {
+   "scene": "protect",
+   "text": "E già nel 1964 il Dingač era stato protetto a livello internazionale come «vino famoso».",
+   "say": "E già nel 1964 il <lang xml:lang=\"hr-HR\">Dingač</lang> era stato protetto a livello internazionale come vino famoso."
+  },
+  {
+   "scene": "pay",
+   "text": "Un rosso che ha il suo tunnel."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

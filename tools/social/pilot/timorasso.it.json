@@ -1,0 +1,61 @@
+{
+ "topic": "timorasso",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "timorasso",
+ "labels": {
+  "a1": "Timorasso",
+  "a2": "il bianco tornato quasi dal nulla",
+  "where": "Colli Tortonesi · intorno a Tortona",
+  "crisis": "anni Ottanta: quasi scomparso",
+  "y2000": "2000: solo 3–4 ettari",
+  "today": "oggi: diverse centinaia di ettari",
+  "derthona": "Derthona: l’antico nome di Tortona",
+  "style": "acidità vivace · lunga vita",
+  "end1": "Un bianco",
+  "end2": "tornato quasi dal nulla"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Nel sud-est del Piemonte c’è un bianco tornato quasi dal nulla: il Timorasso."
+  },
+  {
+   "scene": "where",
+   "text": "Cresce sui Colli Tortonesi, intorno a Tortona."
+  },
+  {
+   "scene": "crisis",
+   "text": "Negli anni Ottanta era quasi scomparso."
+  },
+  {
+   "scene": "y2000",
+   "text": "Nel 2000 se ne coltivavano solo tre o quattro ettari."
+  },
+  {
+   "scene": "today",
+   "text": "Oggi i suoi vigneti sono diverse centinaia di ettari."
+  },
+  {
+   "scene": "derthona",
+   "text": "In etichetta lo trovi spesso come Derthona, l’antico nome di Tortona."
+  },
+  {
+   "scene": "style",
+   "text": "È un bianco dall’acidità vivace, che può invecchiare a lungo."
+  },
+  {
+   "scene": "pay",
+   "text": "Un bianco tornato quasi dal nulla."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
