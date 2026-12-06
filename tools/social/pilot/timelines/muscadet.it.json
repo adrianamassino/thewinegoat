@@ -1,0 +1,92 @@
+{
+ "id": "muscadet",
+ "lang": "it",
+ "topic": "muscadet",
+ "labels": {
+  "a1": "Muscadet",
+  "a2": "il bianco che riposa sui lieviti",
+  "grape": "Melon de Bourgogne",
+  "moscato": "non è Moscato",
+  "surlie": "sur lie: sulle fecce fini fino al 1° marzo",
+  "round": "più rotondo · a volte un po’ frizzante",
+  "alcohol": "al massimo 12 gradi",
+  "crus": "7 cru comunali · Sèvre et Maine",
+  "end1": "Un bianco",
+  "end2": "che riposa sulle sue fecce"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Vicino a Nantes, dove la Loira corre verso l’Atlantico, c’è un bianco che riposa sui suoi lieviti: il Muscadet.",
+   "t": 0.35,
+   "d": 6.563
+  },
+  {
+   "i": 1,
+   "scene": "grape",
+   "text": "Si fa con il Melon de Bourgogne.",
+   "t": 7.333,
+   "d": 1.845
+  },
+  {
+   "i": 2,
+   "scene": "moscato",
+   "text": "Nonostante il nome, non ha niente a che fare con il Moscato.",
+   "t": 9.598,
+   "d": 3.414
+  },
+  {
+   "i": 3,
+   "scene": "surlie",
+   "text": "Le versioni «sur lie» restano sulle fecce fini almeno fino al primo marzo dopo la vendemmia.",
+   "t": 13.432,
+   "d": 4.569
+  },
+  {
+   "i": 4,
+   "scene": "round",
+   "text": "Così il vino diventa più rotondo, e a volte ha una leggera frizzantezza.",
+   "t": 18.421,
+   "d": 4.413
+  },
+  {
+   "i": 5,
+   "scene": "alcohol",
+   "text": "Ed è un bianco leggero: non può superare i 12 gradi.",
+   "t": 23.254,
+   "d": 3.354
+  },
+  {
+   "i": 6,
+   "scene": "crus",
+   "text": "Nel Muscadet Sèvre et Maine ci sono anche sette cru comunali, come Clisson e Le Pallet.",
+   "t": 27.028,
+   "d": 5.014
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Un bianco che riposa sulle sue fecce.",
+   "t": 32.463,
+   "d": 2.128
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 35.291,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 37.092,
+   "d": 5.154
+  }
+ ],
+ "dur": 45.45,
+ "voiceEnd": 42.25
+}

@@ -1,0 +1,100 @@
+{
+ "id": "morgex",
+ "lang": "it",
+ "topic": "morgex",
+ "labels": {
+  "a1": "Blanc de Morgex et de La Salle",
+  "a2": "le vigne ai piedi del Monte Bianco",
+  "where": "Valle d’Aosta · Morgex e La Salle",
+  "alt": "fino a 1.200 metri",
+  "grape": "Prié Blanc: un bianco della valle",
+  "franco": "a piede franco: senza innesto",
+  "pergola": "pergole basse: di notte, il calore del terreno",
+  "styles": "bianco fermo · spumante",
+  "serve": "giovane e fresco: 8–10 gradi",
+  "end1": "Un bianco",
+  "end2": "ai piedi del Monte Bianco"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Ai piedi del Monte Bianco ci sono alcune delle vigne più alte d’Europa: quelle del Blanc de Morgex et de La Salle.",
+   "t": 0.35,
+   "d": 5.993
+  },
+  {
+   "i": 1,
+   "scene": "where",
+   "text": "Siamo in Valle d’Aosta, nei comuni di Morgex e La Salle.",
+   "t": 6.763,
+   "d": 3.299
+  },
+  {
+   "i": 2,
+   "scene": "alt",
+   "text": "Qui la vite arriva fino a 1.200 metri di altitudine.",
+   "t": 10.482,
+   "d": 3.278
+  },
+  {
+   "i": 3,
+   "scene": "grape",
+   "text": "L’uva è il Prié Blanc, un vitigno bianco autoctono della valle.",
+   "t": 14.18,
+   "d": 3.909
+  },
+  {
+   "i": 4,
+   "scene": "franco",
+   "text": "Le viti sono a piede franco, cioè senza innesto: con il freddo e l’altitudine, la fillossera non riesce a fare danni.",
+   "t": 18.51,
+   "d": 6.813
+  },
+  {
+   "i": 5,
+   "scene": "pergola",
+   "text": "Crescono su pergole basse, che di notte sfruttano il calore accumulato dal terreno durante il giorno.",
+   "t": 25.742,
+   "d": 5.42
+  },
+  {
+   "i": 6,
+   "scene": "styles",
+   "text": "Se ne fa un bianco fermo, e anche uno spumante.",
+   "t": 31.582,
+   "d": 3.119
+  },
+  {
+   "i": 7,
+   "scene": "serve",
+   "text": "Si beve giovane e fresco, tra 8 e 10 gradi.",
+   "t": 35.122,
+   "d": 3.219
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Un bianco nato ai piedi del Monte Bianco.",
+   "t": 38.76,
+   "d": 2.371
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 41.831,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 43.633,
+   "d": 5.154
+  }
+ ],
+ "dur": 51.99,
+ "voiceEnd": 48.79
+}

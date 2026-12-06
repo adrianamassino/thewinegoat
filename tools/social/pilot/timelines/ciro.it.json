@@ -1,0 +1,100 @@
+{
+ "id": "ciro",
+ "lang": "it",
+ "topic": "ciro",
+ "labels": {
+  "a1": "Cirò",
+  "a2": "il rosso della costa ionica",
+  "where": "provincia di Crotone · Cirò e Cirò Marina",
+  "grape": "rosso: Gaglioppo, almeno 80%",
+  "bianco": "bianco: Greco Bianco",
+  "doc": "1969: la prima DOC della Calabria",
+  "docg": "2025: Cirò Classico, la prima DOCG calabrese",
+  "classico": "Gaglioppo almeno 90% · 3 anni, 6 mesi in legno",
+  "legend": "ai vincitori delle Olimpiadi, si racconta",
+  "end1": "Un rosso",
+  "end2": "dalle radici antiche"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In Calabria, sulla costa dello Ionio, c’è un rosso dalle radici antiche: il Cirò.",
+   "t": 0.35,
+   "d": 5.293
+  },
+  {
+   "i": 1,
+   "scene": "where",
+   "text": "Si fa in provincia di Crotone, intorno a Cirò e Cirò Marina.",
+   "t": 6.063,
+   "d": 3.776
+  },
+  {
+   "i": 2,
+   "scene": "grape",
+   "text": "Il rosso nasce dal Gaglioppo: nella DOC almeno l’80%.",
+   "t": 10.259,
+   "d": 3.959
+  },
+  {
+   "i": 3,
+   "scene": "bianco",
+   "text": "Per il bianco, invece, si usa il Greco Bianco.",
+   "t": 14.638,
+   "d": 3.482
+  },
+  {
+   "i": 4,
+   "scene": "doc",
+   "text": "Nel 1969 è diventato la prima DOC della Calabria.",
+   "t": 18.539,
+   "d": 3.757
+  },
+  {
+   "i": 5,
+   "scene": "docg",
+   "text": "E dal 2025 il Cirò Classico è la prima DOCG della regione.",
+   "t": 22.716,
+   "d": 4.276
+  },
+  {
+   "i": 6,
+   "scene": "classico",
+   "text": "Qui il Gaglioppo è almeno il 90%, e il vino matura almeno tre anni, di cui sei mesi in legno.",
+   "t": 27.412,
+   "d": 6.3
+  },
+  {
+   "i": 7,
+   "scene": "legend",
+   "text": "Si racconta che già nell’antichità il vino di queste terre fosse offerto ai vincitori delle Olimpiadi.",
+   "t": 34.132,
+   "d": 5.12
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Un rosso dalle radici antiche.",
+   "t": 39.672,
+   "d": 1.785
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 42.157,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 43.959,
+   "d": 5.154
+  }
+ ],
+ "dur": 52.31,
+ "voiceEnd": 49.11
+}

@@ -1,0 +1,92 @@
+{
+ "id": "banyuls",
+ "lang": "it",
+ "topic": "banyuls",
+ "labels": {
+  "a1": "Banyuls",
+  "a2": "il vino dolce che matura al sole",
+  "terraces": "terrazze di scisto · Pirenei e Mediterraneo",
+  "grape": "Grenache: almeno 50% · Grand Cru 75%",
+  "mutage": "si aggiunge alcol: i lieviti si fermano",
+  "sugar": "resta lo zucchero · 15–20 gradi",
+  "sun": "in botte, o al sole nel vetro",
+  "aoc": "AOC dal 1936 · Grand Cru: 30 mesi",
+  "end1": "Un vino dolce",
+  "end2": "che matura al sole"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "All’estremo sud della Francia, a un passo dalla Spagna, c’è un vino dolce che può invecchiare al sole: il Banyuls.",
+   "t": 0.35,
+   "d": 6.637
+  },
+  {
+   "i": 1,
+   "scene": "terraces",
+   "text": "Le vigne stanno su terrazze di scisto, tra i Pirenei e il Mediterraneo.",
+   "t": 7.407,
+   "d": 4.22
+  },
+  {
+   "i": 2,
+   "scene": "grape",
+   "text": "L’uva principale è il Grenache: almeno il 50%, e nel Grand Cru il 75%.",
+   "t": 12.047,
+   "d": 5.714
+  },
+  {
+   "i": 3,
+   "scene": "mutage",
+   "text": "È un vino dolce naturale: durante la fermentazione si aggiunge alcol, e i lieviti si fermano.",
+   "t": 18.182,
+   "d": 5.723
+  },
+  {
+   "i": 4,
+   "scene": "sugar",
+   "text": "Così nel vino resta lo zucchero dell’uva, e l’alcol arriva tra 15 e 20 gradi.",
+   "t": 24.324,
+   "d": 4.726
+  },
+  {
+   "i": 5,
+   "scene": "sun",
+   "text": "Poi matura in botte, oppure all’aperto, in recipienti di vetro esposti al sole.",
+   "t": 29.471,
+   "d": 5.004
+  },
+  {
+   "i": 6,
+   "scene": "aoc",
+   "text": "È AOC dal 1936, e il Grand Cru matura almeno 30 mesi.",
+   "t": 34.895,
+   "d": 4.959
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Un vino dolce che matura al sole.",
+   "t": 40.274,
+   "d": 1.97
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 42.944,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 44.746,
+   "d": 5.154
+  }
+ ],
+ "dur": 53.1,
+ "voiceEnd": 49.9
+}
