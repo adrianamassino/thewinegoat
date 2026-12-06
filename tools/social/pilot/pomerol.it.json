@@ -1,0 +1,73 @@
+{
+ "topic": "pomerol",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "pomerol",
+ "labels": {
+  "a1": "Pomerol",
+  "a2": "il grande rosso senza classifica",
+  "where": "riva destra · accanto a Libourne e Saint-Émilion",
+  "size": "circa 800 ettari",
+  "merlot": "Merlot: circa l’80% delle viti",
+  "cabfranc": "il resto: soprattutto Cabernet Franc",
+  "soil": "argilla e ghiaia su «crasse de fer»",
+  "noclass": "nessuna classificazione ufficiale",
+  "aoc": "AOC dal 1936",
+  "end1": "Un grande rosso,",
+  "end2": "senza classifica"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "A Bordeaux c’è una piccola denominazione di rossi famosissimi, ma senza classifica: Pomerol.",
+   "say": "A <lang xml:lang=\"fr-FR\">Bordeaux</lang> c’è una piccola denominazione di rossi famosissimi, ma senza classifica: <lang xml:lang=\"fr-FR\">Pomerol</lang>."
+  },
+  {
+   "scene": "where",
+   "text": "Siamo sulla riva destra, accanto a Libourne e a Saint-Émilion.",
+   "say": "Siamo sulla riva destra, accanto a <lang xml:lang=\"fr-FR\">Libourne</lang> e a <lang xml:lang=\"fr-FR\">Saint-Émilion</lang>."
+  },
+  {
+   "scene": "size",
+   "text": "È piccola: circa ottocento ettari."
+  },
+  {
+   "scene": "merlot",
+   "text": "Qui domina il Merlot: circa l’80% delle viti.",
+   "say": "Qui domina il <lang xml:lang=\"fr-FR\">Merlot</lang>: circa l’ottanta per cento delle viti."
+  },
+  {
+   "scene": "cabfranc",
+   "text": "Il resto è soprattutto Cabernet Franc.",
+   "say": "Il resto è soprattutto <lang xml:lang=\"fr-FR\">Cabernet Franc</lang>."
+  },
+  {
+   "scene": "soil",
+   "text": "I suoli sono di argilla e ghiaia, sopra uno strato ricco di ferro detto «crasse de fer».",
+   "say": "I suoli sono di argilla e ghiaia, sopra uno strato ricco di ferro detto <lang xml:lang=\"fr-FR\">crasse de fer</lang>."
+  },
+  {
+   "scene": "noclass",
+   "text": "A differenza di Saint-Émilion, Pomerol non ha mai avuto una classificazione ufficiale.",
+   "say": "A differenza di <lang xml:lang=\"fr-FR\">Saint-Émilion</lang>, <lang xml:lang=\"fr-FR\">Pomerol</lang> non ha mai avuto una classificazione ufficiale."
+  },
+  {
+   "scene": "aoc",
+   "text": "È AOC dal 1936.",
+   "say": "È <sub alias=\"a o ci\">AOC</sub> dal 1936."
+  },
+  {
+   "scene": "pay",
+   "text": "Un grande rosso, senza classifica."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

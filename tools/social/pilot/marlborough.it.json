@@ -1,0 +1,65 @@
+{
+ "topic": "marlborough",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "marlborough",
+ "labels": {
+  "a1": "Marlborough",
+  "a2": "il Sauvignon Blanc della Nuova Zelanda",
+  "where": "nord-est dell’Isola del Sud",
+  "y1973": "1973: le prime vigne commerciali",
+  "share": "circa il 70% dei vigneti del Paese",
+  "sun": "giornate di sole · notti fresche",
+  "valleys": "valli Wairau e Awatere",
+  "sauv": "la varietà più piantata: Sauvignon Blanc",
+  "end1": "Sole di giorno,",
+  "end2": "fresco di notte"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In Nuova Zelanda c’è una regione che ha reso famoso il suo Sauvignon Blanc: Marlborough.",
+   "say": "In Nuova Zelanda c’è una regione che ha reso famoso il suo <lang xml:lang=\"fr-FR\">Sauvignon Blanc</lang>: <lang xml:lang=\"en-GB\">Marlborough</lang>."
+  },
+  {
+   "scene": "where",
+   "text": "Si trova all’estremità nord-orientale dell’Isola del Sud."
+  },
+  {
+   "scene": "y1973",
+   "text": "Le prime vigne commerciali sono state piantate solo nel 1973."
+  },
+  {
+   "scene": "share",
+   "text": "Oggi qui c’è circa il 70% dei vigneti del Paese.",
+   "say": "Oggi qui c’è circa il settanta per cento dei vigneti del Paese."
+  },
+  {
+   "scene": "sun",
+   "text": "Le giornate sono soleggiate, e di notte la temperatura scende molto: così l’uva conserva l’acidità."
+  },
+  {
+   "scene": "valleys",
+   "text": "Le due valli principali sono la Wairau e la Awatere.",
+   "say": "Le due valli principali sono la <lang xml:lang=\"en-GB\">Wairau</lang> e la <lang xml:lang=\"en-GB\">Awatere</lang>."
+  },
+  {
+   "scene": "sauv",
+   "text": "E la varietà più piantata è proprio il Sauvignon Blanc.",
+   "say": "E la varietà più piantata è proprio il <lang xml:lang=\"fr-FR\">Sauvignon Blanc</lang>."
+  },
+  {
+   "scene": "pay",
+   "text": "Sole di giorno, fresco di notte."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

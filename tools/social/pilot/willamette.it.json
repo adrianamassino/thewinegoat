@@ -1,0 +1,68 @@
+{
+ "topic": "willamette",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "willamette",
+ "labels": {
+  "a1": "Willamette Valley",
+  "a2": "il Pinot Noir dell’Oregon",
+  "parallel": "45° parallelo nord",
+  "y1965": "1965: il primo Pinot Noir",
+  "climate": "clima fresco · l’aria del Pacifico",
+  "soils": "Jory (vulcanico) · Willakenzie (marino)",
+  "share": "Pinot Noir: circa 3/4 dei vigneti",
+  "paris": "1979: a Parigi, un Pinot dell’Oregon tra i primi",
+  "end1": "Il Pinot Noir",
+  "end2": "dell’Oregon"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Negli Stati Uniti c’è una valle diventata famosa per il Pinot Noir: la Willamette Valley, in Oregon.",
+   "say": "Negli Stati Uniti c’è una valle diventata famosa per il <lang xml:lang=\"fr-FR\">Pinot Noir</lang>: la <lang xml:lang=\"en-US\">Willamette Valley</lang>, in <lang xml:lang=\"en-US\">Oregon</lang>."
+  },
+  {
+   "scene": "parallel",
+   "text": "Si trova intorno al 45° parallelo nord.",
+   "say": "Si trova intorno al quarantacinquesimo parallelo nord."
+  },
+  {
+   "scene": "y1965",
+   "text": "Il primo Pinot Noir qui è stato piantato nel 1965.",
+   "say": "Il primo <lang xml:lang=\"fr-FR\">Pinot Noir</lang> qui è stato piantato nel 1965."
+  },
+  {
+   "scene": "climate",
+   "text": "Il clima è fresco: l’aria del Pacifico rinfresca i pomeriggi d’estate e conserva l’acidità."
+  },
+  {
+   "scene": "soils",
+   "text": "Tra i suoli ci sono il Jory, vulcanico, e il Willakenzie, di origine marina.",
+   "say": "Tra i suoli ci sono il <lang xml:lang=\"en-US\">Jory</lang>, vulcanico, e il <lang xml:lang=\"en-US\">Willakenzie</lang>, di origine marina."
+  },
+  {
+   "scene": "share",
+   "text": "Oggi il Pinot Noir è circa tre quarti dei vigneti della valle.",
+   "say": "Oggi il <lang xml:lang=\"fr-FR\">Pinot Noir</lang> è circa tre quarti dei vigneti della valle."
+  },
+  {
+   "scene": "paris",
+   "text": "E nel 1979, in una degustazione a Parigi, un Pinot Noir dell’Oregon finì tra i primi.",
+   "say": "E nel 1979, in una degustazione a Parigi, un <lang xml:lang=\"fr-FR\">Pinot Noir</lang> dell’<lang xml:lang=\"en-US\">Oregon</lang> finì tra i primi."
+  },
+  {
+   "scene": "pay",
+   "text": "Il Pinot Noir dell’Oregon.",
+   "say": "Il <lang xml:lang=\"fr-FR\">Pinot Noir</lang> dell’<lang xml:lang=\"en-US\">Oregon</lang>."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

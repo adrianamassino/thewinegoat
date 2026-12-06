@@ -1,0 +1,64 @@
+{
+ "topic": "coonawarra",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "coonawarra",
+ "labels": {
+  "a1": "Coonawarra",
+  "a2": "la striscia di terra rossa",
+  "where": "Australia Meridionale · vicino all’Oceano Australe",
+  "strip": "circa 27 km × 2 km",
+  "soil": "argilla rossa (ossidi di ferro) su calcare",
+  "water": "sotto il calcare: una falda d’acqua pura",
+  "climate": "clima fresco · notti fredde",
+  "cab": "Cabernet Sauvignon",
+  "end1": "Una striscia",
+  "end2": "di terra rossa"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In Australia c’è una striscia di terra rossa famosa per il suo Cabernet: Coonawarra.",
+   "say": "In Australia c’è una striscia di terra rossa famosa per il suo Cabernet: <lang xml:lang=\"en-GB\">Coonawarra</lang>."
+  },
+  {
+   "scene": "where",
+   "text": "Siamo nell’Australia Meridionale, non lontano dall’Oceano Australe."
+  },
+  {
+   "scene": "strip",
+   "text": "La terra rossa forma una fascia lunga circa 27 chilometri e larga circa due.",
+   "say": "La terra rossa forma una fascia lunga circa ventisette chilometri e larga circa due."
+  },
+  {
+   "scene": "soil",
+   "text": "È uno strato sottile di argilla, rossa per gli ossidi di ferro, sopra un banco di calcare."
+  },
+  {
+   "scene": "water",
+   "text": "E sotto il calcare c’è una falda d’acqua pura."
+  },
+  {
+   "scene": "climate",
+   "text": "Grazie all’oceano vicino, il clima è fresco, con notti fredde."
+  },
+  {
+   "scene": "cab",
+   "text": "È uno dei luoghi più freschi d’Australia dove matura il Cabernet Sauvignon.",
+   "say": "È uno dei luoghi più freschi d’Australia dove matura il <lang xml:lang=\"fr-FR\">Cabernet Sauvignon</lang>."
+  },
+  {
+   "scene": "pay",
+   "text": "Una striscia di terra rossa."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
