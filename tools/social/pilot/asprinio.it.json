@@ -1,0 +1,75 @@
+{
+ "topic": "asprinio",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "asprinio",
+ "labels": {
+  "a1": "Asprinio di Aversa",
+  "a2": "la vendemmia a dieci metri",
+  "tree": "viti sui pioppi, da un albero all’altro",
+  "height": "oltre 10 metri",
+  "name": "l’alberata",
+  "ladder": "lo scalillo: una scala lunga e leggera",
+  "basket": "la fescina: base a punta",
+  "etruschi": "una tradizione etrusca, si dice",
+  "area": "anni Sessanta: 16.000 ettari · oggi meno di 200",
+  "doc": "DOC Aversa · 1993",
+  "end1": "Un vino",
+  "end2": "che si vendemmia in alto"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In Campania c’è un vino che si vendemmia a dieci metri d’altezza: l’Asprinio di Aversa.",
+   "say": "In Campània c’è un vino che si vendemmia a dieci metri d’altezza: l’Asprinio di Aversa."
+  },
+  {
+   "scene": "tree",
+   "text": "Le viti si arrampicano sui pioppi, e passano da un albero all’altro."
+  },
+  {
+   "scene": "height",
+   "text": "Così le piante possono superare i dieci metri."
+  },
+  {
+   "scene": "name",
+   "text": "Questo modo di coltivare si chiama alberata."
+  },
+  {
+   "scene": "ladder",
+   "text": "La vendemmia si fa solo con lo scalillo, una scala lunga e leggera.",
+   "say": "La vendemmia si fa solo con lo scalìllo, una scala lunga e leggera."
+  },
+  {
+   "scene": "basket",
+   "text": "E l’uva finisce nella fescina, un cesto con la base a punta.",
+   "say": "E l’uva finisce nella fescìna, un cesto con la base a punta."
+  },
+  {
+   "scene": "etruschi",
+   "text": "Secondo la tradizione, sposare le viti ai pioppi è un’usanza che risale agli Etruschi."
+  },
+  {
+   "scene": "area",
+   "text": "Negli anni Sessanta le alberate coprivano circa 16.000 ettari; oggi meno di 200.",
+   "say": "Negli anni Sessanta le alberate coprivano circa sedicimila ettari; oggi meno di duecento."
+  },
+  {
+   "scene": "doc",
+   "text": "La DOC Aversa è nata nel 1993."
+  },
+  {
+   "scene": "pay",
+   "text": "Un vino che si vendemmia in alto."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

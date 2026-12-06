@@ -1,0 +1,73 @@
+{
+ "topic": "lacryma",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "lacryma",
+ "labels": {
+  "a1": "Lacryma Christi",
+  "a2": "il vino del Vesuvio",
+  "name": "«lacrime di Cristo» · una leggenda",
+  "doc": "DOC Vesuvio · 1983",
+  "rosso": "rosso: Piedirosso almeno 50%",
+  "bianco": "bianco: Caprettone o Coda di Volpe almeno 45%",
+  "alcohol": "almeno 12 gradi",
+  "soil": "sabbia vulcanica · pomici · lapilli",
+  "water": "suoli che trattengono l’umidità",
+  "styles": "anche spumante e liquoroso",
+  "end1": "Un vino",
+  "end2": "nato dal vulcano"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Sulle pendici del Vesuvio c’è un vino con un nome sacro: il Lacryma Christi.",
+   "say": "Sulle pendici del Vesuvio c’è un vino con un nome sacro: il <sub alias=\"Làcrima Cristi\">Lacryma Christi</sub>."
+  },
+  {
+   "scene": "name",
+   "text": "Il nome vuol dire «lacrime di Cristo»: secondo una leggenda, le viti nacquero dove caddero le sue lacrime."
+  },
+  {
+   "scene": "doc",
+   "text": "Fa parte della DOC Vesuvio, nata nel 1983."
+  },
+  {
+   "scene": "rosso",
+   "text": "Il rosso è almeno per metà Piedirosso."
+  },
+  {
+   "scene": "bianco",
+   "text": "Il bianco è almeno al 45% Caprettone o Coda di Volpe."
+  },
+  {
+   "scene": "alcohol",
+   "text": "E deve avere almeno 12 gradi, più del semplice Vesuvio."
+  },
+  {
+   "scene": "soil",
+   "text": "Le vigne crescono su sabbia vulcanica, pomici e lapilli.",
+   "say": "Le vigne crescono su sabbia vulcanica, pòmici e lapilli."
+  },
+  {
+   "scene": "water",
+   "text": "Sono suoli che trattengono l’umidità."
+  },
+  {
+   "scene": "styles",
+   "text": "E c’è anche in versione spumante e liquorosa."
+  },
+  {
+   "scene": "pay",
+   "text": "Un vino nato dal vulcano."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

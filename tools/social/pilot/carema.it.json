@@ -1,0 +1,74 @@
+{
+ "topic": "carema",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "carema",
+ "labels": {
+  "a1": "Carema",
+  "a2": "il Nebbiolo sulle colonne di pietra",
+  "where": "provincia di Torino · confine con la Valle d’Aosta",
+  "terraces": "terrazze tra 300 e 600 metri",
+  "pilun": "pergole su colonne di pietra: i pilun",
+  "heat": "di giorno la pietra si scalda, di notte rende il calore",
+  "grape": "Nebbiolo: almeno l’85%",
+  "ageing": "2 anni, 1 in botte · Riserva: 3 anni",
+  "doc": "DOC dal 1967",
+  "size": "circa 18 ettari",
+  "end1": "Un Nebbiolo",
+  "end2": "cresciuto sulla pietra"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Ai piedi delle Alpi c’è un Nebbiolo che cresce su colonne di pietra: il Carema.",
+   "say": "Ai piedi delle Alpi c’è un Nebbiolo che cresce su colonne di pietra: il Carèma."
+  },
+  {
+   "scene": "where",
+   "text": "Si fa a Carema, in provincia di Torino, al confine con la Valle d’Aosta.",
+   "say": "Si fa a Carèma, in provincia di Torino, al confine con la Valle d’Aosta."
+  },
+  {
+   "scene": "terraces",
+   "text": "Le vigne stanno su terrazze ripide, tra i 300 e i 600 metri."
+  },
+  {
+   "scene": "pilun",
+   "text": "Le viti crescono su pergole sorrette da colonne di pietra, chiamate pilun.",
+   "say": "Le viti crescono su pergole sorrette da colonne di pietra, chiamate <sub alias=\"pilùn\">pilun</sub>."
+  },
+  {
+   "scene": "heat",
+   "text": "Di giorno la pietra si scalda al sole, e di notte restituisce il calore."
+  },
+  {
+   "scene": "grape",
+   "text": "Il vino è almeno all’85% Nebbiolo."
+  },
+  {
+   "scene": "ageing",
+   "text": "Matura almeno due anni, di cui uno in botte; la Riserva almeno tre."
+  },
+  {
+   "scene": "doc",
+   "text": "È DOC dal 1967."
+  },
+  {
+   "scene": "size",
+   "text": "E le sue vigne, in tutto, sono circa 18 ettari."
+  },
+  {
+   "scene": "pay",
+   "text": "Un Nebbiolo cresciuto sulla pietra."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

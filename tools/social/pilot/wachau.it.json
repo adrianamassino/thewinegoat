@@ -1,0 +1,73 @@
+{
+ "topic": "wachau",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "wachau",
+ "labels": {
+  "a1": "Wachau",
+  "a2": "tre nomi per i bianchi del Danubio",
+  "three": "Steinfeder · Federspiel · Smaragd",
+  "stein": "Steinfeder: fino a 11,5 gradi · un’erba delle terrazze",
+  "feder": "Federspiel: fino a 12,5 · il richiamo del falco",
+  "smaragd": "Smaragd: almeno 12,5 · la lucertola smeraldo",
+  "dry": "tutti secchi, senza legno",
+  "grapes": "Grüner Veltliner · Riesling",
+  "unesco": "patrimonio dell’umanità · 2000",
+  "end1": "Tre nomi,",
+  "end2": "tre stili di bianco"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In Austria, lungo il Danubio, i bianchi della Wachau hanno nomi presi dalla natura.",
+   "say": "In Austria, lungo il Danubio, i bianchi della <lang xml:lang=\"de-DE\">Wachau</lang> hanno nomi presi dalla natura."
+  },
+  {
+   "scene": "three",
+   "text": "Sono tre categorie: Steinfeder, Federspiel e Smaragd.",
+   "say": "Sono tre categorie: <lang xml:lang=\"de-DE\">Steinfeder</lang>, <lang xml:lang=\"de-DE\">Federspiel</lang> e <lang xml:lang=\"de-DE\">Smaragd</lang>."
+  },
+  {
+   "scene": "stein",
+   "text": "Lo Steinfeder ha al massimo 11,5 gradi, e prende il nome da un’erba delle terrazze.",
+   "say": "Lo <lang xml:lang=\"de-DE\">Steinfeder</lang> ha al massimo undici gradi e mezzo, e prende il nome da un’erba delle terrazze."
+  },
+  {
+   "scene": "feder",
+   "text": "Il Federspiel arriva a 12,5: il nome viene dalla falconeria, era il richiamo per far tornare il falco.",
+   "say": "Il <lang xml:lang=\"de-DE\">Federspiel</lang> arriva a dodici e mezzo: il nome viene dalla falconeria, era il richiamo per far tornare il falco."
+  },
+  {
+   "scene": "smaragd",
+   "text": "Lo Smaragd ha almeno 12,5 gradi, e si chiama come la lucertola verde smeraldo.",
+   "say": "Lo <lang xml:lang=\"de-DE\">Smaragd</lang> ha almeno dodici gradi e mezzo, e si chiama come la lucertola verde smeraldo."
+  },
+  {
+   "scene": "dry",
+   "text": "Sono tutti vini secchi, senza note di legno."
+  },
+  {
+   "scene": "grapes",
+   "text": "Le uve più famose sono Grüner Veltliner e Riesling.",
+   "say": "Le uve più famose sono <lang xml:lang=\"de-DE\">Grüner Veltliner</lang> e <lang xml:lang=\"de-DE\">Riesling</lang>."
+  },
+  {
+   "scene": "unesco",
+   "text": "E dal 2000 il paesaggio della Wachau è patrimonio dell’umanità.",
+   "say": "E dal 2000 il paesaggio della <lang xml:lang=\"de-DE\">Wachau</lang> è patrimonio dell’umanità."
+  },
+  {
+   "scene": "pay",
+   "text": "Tre nomi, tre stili di bianco."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
