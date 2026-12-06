@@ -1,0 +1,56 @@
+{
+ "topic": "romania",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "romania",
+ "labels": {
+  "a1": "Romania",
+  "a2": "il gigante del vino dell’Est",
+  "end1": "Carpazi, Mar Nero",
+  "end2": "e Fetească"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "La Romania ha circa 187.000 ettari di vigne: uno dei vigneti più grandi d’Europa.",
+   "say": "La Romania ha circa centottantasettemila ettari di vigne: uno dei vigneti più grandi d’Europa."
+  },
+  {
+   "scene": "greeks",
+   "text": "Già nel sesto secolo avanti Cristo i Greci coltivavano la vite in Dobrugia, sul Mar Nero."
+  },
+  {
+   "scene": "climate",
+   "text": "I Carpazi la riparano dall’aria fredda del nord, e il Mar Nero addolcisce il sud-est."
+  },
+  {
+   "scene": "neagra",
+   "text": "L’uva rossa più famosa è la Fetească Neagră.",
+   "say": "L’uva rossa più famosa è la <lang xml:lang=\"ro-RO\">Fetească Neagră</lang>."
+  },
+  {
+   "scene": "whites",
+   "text": "E tra i bianchi ci sono la Fetească Albă e la Fetească Regală.",
+   "say": "E tra i bianchi ci sono la <lang xml:lang=\"ro-RO\">Fetească Albă</lang> e la <lang xml:lang=\"ro-RO\">Fetească Regală</lang>."
+  },
+  {
+   "scene": "cotnari",
+   "text": "A Cotnari, con la Grasă, si fa un vino dolce da muffa nobile, famoso nelle corti europee già nel Cinquecento.",
+   "say": "A <lang xml:lang=\"ro-RO\">Cotnari</lang>, con la <lang xml:lang=\"ro-RO\">Grasă</lang>, si fa un vino dolce da muffa nobile, famoso nelle corti europee già nel Cinquecento."
+  },
+  {
+   "scene": "pay",
+   "text": "Carpazi, Mar Nero e Fetească: questa è la Romania.",
+   "say": "Carpazi, Mar Nero e <lang xml:lang=\"ro-RO\">Fetească</lang>: questa è la Romania."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

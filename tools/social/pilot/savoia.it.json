@@ -1,0 +1,61 @@
+{
+ "topic": "savoia",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "savoia",
+ "labels": {
+  "a1": "Savoia",
+  "a2": "vigne sulla frana del 1248",
+  "end1": "Montagne, pietre",
+  "end2": "e vini bianchi"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Nel novembre del 1248, in Savoia, una parte del Mont Granier crollò a valle e distrusse cinque villaggi.",
+   "say": "Nel novembre del milleduecentoquarantotto, in Savoia, una parte del <lang xml:lang=\"fr-FR\">Mont Granier</lang> crollò a valle e distrusse cinque villaggi."
+  },
+  {
+   "scene": "vines",
+   "text": "Oggi, su quei detriti, crescono le vigne di Apremont.",
+   "say": "Oggi, su quei detriti, crescono le vigne di <lang xml:lang=\"fr-FR\">Apremont</lang>."
+  },
+  {
+   "scene": "jacquere",
+   "text": "L’uva più coltivata della Savoia è la Jacquère: circa il 40% delle vigne.",
+   "say": "L’uva più coltivata della Savoia è la <lang xml:lang=\"fr-FR\">Jacquère</lang>: circa il quaranta per cento delle vigne."
+  },
+  {
+   "scene": "size",
+   "text": "In tutto le vigne sono circa 2.000 ettari, e circa il 70% del vino è bianco.",
+   "say": "In tutto le vigne sono circa duemila ettari, e circa il settanta per cento del vino è bianco."
+  },
+  {
+   "scene": "local",
+   "text": "Altre uve locali sono l’Altesse, per i bianchi, e la Mondeuse, per i rossi.",
+   "say": "Altre uve locali sono l’<lang xml:lang=\"fr-FR\">Altesse</lang>, per i bianchi, e la <lang xml:lang=\"fr-FR\">Mondeuse</lang>, per i rossi."
+  },
+  {
+   "scene": "bergeron",
+   "text": "E a Chignin la Roussanne si chiama Bergeron.",
+   "say": "E a <lang xml:lang=\"fr-FR\">Chignin</lang> la <lang xml:lang=\"fr-FR\">Roussanne</lang> si chiama <lang xml:lang=\"fr-FR\">Bergeron</lang>."
+  },
+  {
+   "scene": "soils",
+   "text": "I suoli sono soprattutto detriti calcarei e morene dei ghiacciai."
+  },
+  {
+   "scene": "pay",
+   "text": "Montagne, pietre e vini bianchi: questa è la Savoia."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

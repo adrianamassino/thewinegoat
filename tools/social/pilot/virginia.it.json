@@ -1,0 +1,52 @@
+{
+ "topic": "virginia",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "virginia",
+ "labels": {
+  "a1": "Virginia",
+  "a2": "il sogno di Jefferson",
+  "end1": "Il sogno di Jefferson",
+  "end2": "è diventato realtà"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Nel 1619, in Virginia, una legge obbligava ogni colono a piantare almeno dieci viti.",
+   "say": "Nel milleseicentodiciannove, in Virginia, una legge obbligava ogni colono a piantare almeno dieci viti."
+  },
+  {
+   "scene": "jefferson",
+   "text": "Thomas Jefferson ci provò più volte nella sua tenuta di Monticello, ma non riuscì mai a fare una bottiglia di vino.",
+   "say": "<lang xml:lang=\"en-US\">Thomas Jefferson</lang> ci provò più volte nella sua tenuta di <lang xml:lang=\"en-US\">Monticello</lang>, ma non riuscì mai a fare una bottiglia di vino."
+  },
+  {
+   "scene": "norton",
+   "text": "Intorno al 1817, qui comparve il Norton, un’uva americana.",
+   "say": "Intorno al milleottocentodiciassette, qui comparve il <lang xml:lang=\"en-US\">Norton</lang>, un’uva americana."
+  },
+  {
+   "scene": "viognier",
+   "text": "Dal 2011 l’uva simbolo ufficiale della Virginia è il Viognier.",
+   "say": "Dal duemilaundici l’uva simbolo ufficiale della Virginia è il <lang xml:lang=\"fr-FR\">Viognier</lang>."
+  },
+  {
+   "scene": "today",
+   "text": "Oggi la Virginia ha centinaia di cantine."
+  },
+  {
+   "scene": "pay",
+   "text": "Il sogno di Jefferson è diventato realtà: questa è la Virginia.",
+   "say": "Il sogno di <lang xml:lang=\"en-US\">Jefferson</lang> è diventato realtà: questa è la Virginia."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

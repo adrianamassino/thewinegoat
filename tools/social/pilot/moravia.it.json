@@ -1,0 +1,57 @@
+{
+ "topic": "moravia",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "moravia",
+ "labels": {
+  "a1": "Moravia",
+  "a2": "il vino della Repubblica Ceca",
+  "end1": "Bianchi profumati",
+  "end2": "e uve tutte sue"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Quasi tutto il vino della Repubblica Ceca nasce in Moravia: qui c’è circa il 96% delle vigne.",
+   "say": "Quasi tutto il vino della Repubblica Ceca nasce in Moravia: qui c’è circa il novantasei per cento delle vigne."
+  },
+  {
+   "scene": "size",
+   "text": "Sono circa 16.000 ettari, divisi in quattro sottozone.",
+   "say": "Sono circa sedicimila ettari, divisi in quattro sottozone."
+  },
+  {
+   "scene": "zones",
+   "text": "Prendono il nome da Znojmo, Mikulov, Velké Pavlovice e Slovácko.",
+   "say": "Prendono il nome da <lang xml:lang=\"cs-CZ\">Znojmo</lang>, <lang xml:lang=\"cs-CZ\">Mikulov</lang>, <lang xml:lang=\"cs-CZ\">Velké Pavlovice</lang> e <lang xml:lang=\"cs-CZ\">Slovácko</lang>."
+  },
+  {
+   "scene": "whites",
+   "text": "Tra le uve più coltivate ci sono il Grüner Veltliner, il Müller Thurgau e il Riesling.",
+   "say": "Tra le uve più coltivate ci sono il <lang xml:lang=\"de-DE\">Grüner Veltliner</lang>, il <lang xml:lang=\"de-DE\">Müller Thurgau</lang> e il <lang xml:lang=\"de-DE\">Riesling</lang>."
+  },
+  {
+   "scene": "reds",
+   "text": "Tra i rossi, il Blaufränkisch, il Pinot Nero e il Saint Laurent.",
+   "say": "Tra i rossi, il <lang xml:lang=\"de-DE\">Blaufränkisch</lang>, il Pinot Nero e il <lang xml:lang=\"fr-FR\">Saint Laurent</lang>."
+  },
+  {
+   "scene": "palava",
+   "text": "E qui è nato il Pálava: un incrocio del 1953 tra Gewürztraminer e Müller Thurgau.",
+   "say": "E qui è nato il <lang xml:lang=\"cs-CZ\">Pálava</lang>: un incrocio del millenovecentocinquantatré tra <lang xml:lang=\"de-DE\">Gewürztraminer</lang> e <lang xml:lang=\"de-DE\">Müller Thurgau</lang>."
+  },
+  {
+   "scene": "pay",
+   "text": "Bianchi profumati e uve tutte sue: questa è la Moravia."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
