@@ -1,0 +1,54 @@
+{
+ "var": "VILLANYMAP",
+ "boxes": {
+  "hu": {
+   "lon": [
+    9.0,
+    28.0
+   ],
+   "lat": [
+    40.5,
+    52.5
+   ],
+   "w": 1000,
+   "tol": 0.01,
+   "countries": [
+    "HUN",
+    "HRV",
+    "SRB",
+    "ROU",
+    "SVK",
+    "AUT",
+    "SVN",
+    "BIH",
+    "UKR"
+   ],
+   "regions": {},
+   "provinces": {},
+   "rivers": [
+    "Danube",
+    "Donau",
+    "Drau"
+   ],
+   "land": true,
+   "pts": {
+    "villany": [
+     18.45,
+     45.87
+    ],
+    "hun": [
+     19.6,
+     47.3
+    ],
+    "hrv": [
+     16.6,
+     45.55
+    ],
+    "bud": [
+     19.04,
+     47.5
+    ]
+   }
+  }
+ }
+}

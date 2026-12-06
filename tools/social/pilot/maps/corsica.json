@@ -1,0 +1,106 @@
+{
+ "var": "CORSICAMAP",
+ "boxes": {
+  "med": {
+   "lon": [
+    0.0,
+    18.0
+   ],
+   "lat": [
+    34.5,
+    48.5
+   ],
+   "w": 1000,
+   "tol": 0.01,
+   "countries": [
+    "FRA",
+    "ITA"
+   ],
+   "regions": {},
+   "provinces": {
+    "FRA": [
+     "Haute-Corse",
+     "Corse-du-Sud"
+    ]
+   },
+   "rivers": [],
+   "land": true,
+   "pts": {
+    "corse": [
+     9.1,
+     42.15
+    ],
+    "fra": [
+     4.5,
+     45.3
+    ],
+    "ita": [
+     12.6,
+     42.9
+    ]
+   }
+  },
+  "co": {
+   "lon": [
+    7.2,
+    10.9
+   ],
+   "lat": [
+    40.2,
+    43.4
+   ],
+   "w": 1000,
+   "tol": 0.002,
+   "countries": [
+    "FRA",
+    "ITA"
+   ],
+   "regions": {},
+   "provinces": {
+    "FRA": [
+     "Haute-Corse",
+     "Corse-du-Sud"
+    ]
+   },
+   "rivers": [],
+   "pts": {
+    "patrimonio": [
+     9.365,
+     42.7
+    ],
+    "ajaccio": [
+     8.74,
+     41.92
+    ],
+    "bastia": [
+     9.45,
+     42.7
+    ],
+    "corte": [
+     9.15,
+     42.31
+    ],
+    "west": [
+     8.85,
+     42.2
+    ],
+    "east": [
+     9.42,
+     42.25
+    ],
+    "g0": [
+     9.02,
+     42.78
+    ],
+    "g1": [
+     9.42,
+     41.8
+    ],
+    "isl": [
+     9.05,
+     42.2
+    ]
+   }
+  }
+ }
+}
