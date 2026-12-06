@@ -1,0 +1,66 @@
+{
+ "topic": "cremant",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "cremant",
+ "labels": {
+  "a1": "Crémant",
+  "a2": "le bollicine francesi oltre lo Champagne",
+  "method": "metodo tradizionale: seconda fermentazione in bottiglia",
+  "where": "8 denominazioni in Francia",
+  "harvest": "vendemmia a mano · grappoli interi",
+  "press": "150 kg d’uva → al massimo 100 litri",
+  "lees": "almeno 9 mesi sui lieviti",
+  "lux": "anche in Lussemburgo",
+  "end1": "Bollicine francesi,",
+  "end2": "oltre lo Champagne"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In Francia non c’è solo lo Champagne: ci sono anche i Crémant.",
+   "say": "In Francia non c’è solo lo <lang xml:lang=\"fr-FR\">Champagne</lang>: ci sono anche i <lang xml:lang=\"fr-FR\">Crémant</lang>."
+  },
+  {
+   "scene": "method",
+   "text": "Si fanno con il metodo tradizionale: la seconda fermentazione avviene in bottiglia."
+  },
+  {
+   "scene": "where",
+   "text": "Le denominazioni francesi sono otto: Alsazia, Borgogna, Loira, Jura, Savoia, Limoux, Die e Bordeaux.",
+   "say": "Le denominazioni francesi sono otto: Alsazia, Borgogna, Lòira, <lang xml:lang=\"fr-FR\">Jura</lang>, Savoia, <lang xml:lang=\"fr-FR\">Limoux</lang>, <lang xml:lang=\"fr-FR\">Die</lang> e <lang xml:lang=\"fr-FR\">Bordeaux</lang>."
+  },
+  {
+   "scene": "harvest",
+   "text": "L’uva si vendemmia a mano, e i grappoli si pressano interi."
+  },
+  {
+   "scene": "press",
+   "text": "Da 150 chili d’uva si ottengono al massimo 100 litri di mosto.",
+   "say": "Da centocinquanta chili d’uva si ottengono al massimo cento litri di mosto."
+  },
+  {
+   "scene": "lees",
+   "text": "Poi il vino resta sui lieviti almeno nove mesi."
+  },
+  {
+   "scene": "lux",
+   "text": "E il nome Crémant si usa anche in Lussemburgo.",
+   "say": "E il nome <lang xml:lang=\"fr-FR\">Crémant</lang> si usa anche in Lussemburgo."
+  },
+  {
+   "scene": "pay",
+   "text": "Bollicine francesi, oltre lo Champagne.",
+   "say": "Bollicine francesi, oltre lo <lang xml:lang=\"fr-FR\">Champagne</lang>."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

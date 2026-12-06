@@ -1,0 +1,64 @@
+{
+ "topic": "barolo",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "barolo",
+ "labels": {
+  "a1": "Barolo",
+  "a2": "il re dei vini, il vino dei re",
+  "where": "Langhe · 11 comuni in provincia di Cuneo",
+  "grape": "solo Nebbiolo",
+  "soil": "colline di marne",
+  "ageing": "almeno 38 mesi, di cui 18 in legno",
+  "riserva": "Riserva: almeno 62 mesi",
+  "docg": "1980: tra le prime DOCG d’Italia",
+  "end1": "Il re dei vini,",
+  "end2": "dalle Langhe"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Nelle Langhe c’è un rosso che molti chiamano «il re dei vini, il vino dei re»: il Barolo."
+  },
+  {
+   "scene": "where",
+   "text": "Si fa in undici comuni delle Langhe, in provincia di Cuneo."
+  },
+  {
+   "scene": "grape",
+   "text": "Si fa solo con Nebbiolo."
+  },
+  {
+   "scene": "soil",
+   "text": "Sulle sue colline prevalgono le marne."
+  },
+  {
+   "scene": "ageing",
+   "text": "Deve maturare almeno 38 mesi, di cui 18 in legno.",
+   "say": "Deve maturare almeno trentotto mesi, di cui diciotto in legno."
+  },
+  {
+   "scene": "riserva",
+   "text": "Per la Riserva ne servono almeno 62.",
+   "say": "Per la Riserva ne servono almeno sessantadue."
+  },
+  {
+   "scene": "docg",
+   "text": "Nel 1980 è stato tra le prime DOCG d’Italia.",
+   "say": "Nel 1980 è stato tra le prime <sub alias=\"di o ci gi\">DOCG</sub> d’Italia."
+  },
+  {
+   "scene": "pay",
+   "text": "Il re dei vini, dalle Langhe."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

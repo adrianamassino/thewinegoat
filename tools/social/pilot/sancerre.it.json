@@ -1,0 +1,68 @@
+{
+ "topic": "sancerre",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "sancerre",
+ "labels": {
+  "a1": "Sancerre",
+  "a2": "il borgo dei tre suoli",
+  "where": "Loira centrale · riva sinistra del fiume",
+  "grape": "bianco: Sauvignon Blanc",
+  "red": "rossi e rosati: Pinot Noir",
+  "soils": "terres blanches · caillottes · silex",
+  "share": "circa 40% · 40% · 20%",
+  "aoc": "bianco AOC dal 1936 · rossi e rosati dal 1959",
+  "end1": "Un borgo,",
+  "end2": "tre suoli"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Sulla Loira c’è un borgo in cima a una collina che ha dato il nome a un bianco famoso: Sancerre.",
+   "say": "Sulla Lòira c’è un borgo in cima a una collina che ha dato il nome a un bianco famoso: <lang xml:lang=\"fr-FR\">Sancerre</lang>."
+  },
+  {
+   "scene": "where",
+   "text": "Siamo nella Loira centrale, sulla riva sinistra del fiume.",
+   "say": "Siamo nella Lòira centrale, sulla riva sinistra del fiume."
+  },
+  {
+   "scene": "grape",
+   "text": "Il bianco si fa con Sauvignon Blanc.",
+   "say": "Il bianco si fa con <lang xml:lang=\"fr-FR\">Sauvignon Blanc</lang>."
+  },
+  {
+   "scene": "red",
+   "text": "Ma ci sono anche rossi e rosati, da Pinot Noir.",
+   "say": "Ma ci sono anche rossi e rosati, da <lang xml:lang=\"fr-FR\">Pinot Noir</lang>."
+  },
+  {
+   "scene": "soils",
+   "text": "I suoli sono di tre tipi: terres blanches, caillottes e silex.",
+   "say": "I suoli sono di tre tipi: <lang xml:lang=\"fr-FR\">terres blanches</lang>, <lang xml:lang=\"fr-FR\">caillottes</lang> e <lang xml:lang=\"fr-FR\">silex</lang>."
+  },
+  {
+   "scene": "share",
+   "text": "I primi due coprono circa il 40% ciascuno; il silex, circa il 20%.",
+   "say": "I primi due coprono circa il quaranta per cento ciascuno; il <lang xml:lang=\"fr-FR\">silex</lang>, circa il venti per cento."
+  },
+  {
+   "scene": "aoc",
+   "text": "Il bianco è AOC dal 1936; rossi e rosati dal 1959.",
+   "say": "Il bianco è <sub alias=\"a o ci\">AOC</sub> dal 1936; rossi e rosati dal 1959."
+  },
+  {
+   "scene": "pay",
+   "text": "Un borgo, tre suoli."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

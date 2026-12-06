@@ -1,0 +1,73 @@
+{
+ "topic": "chablis",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "chablis",
+ "labels": {
+  "a1": "Chablis",
+  "a2": "il bianco nato da un antico mare",
+  "where": "nord-ovest della Borgogna · intorno al villaggio di Chablis",
+  "grape": "solo Chardonnay",
+  "soil": "marne del Kimmeridgiano · fossili di piccole ostriche",
+  "levels": "Petit Chablis · Chablis · Premier Cru · Grand Cru",
+  "grandcru": "7 Grand Cru, su un’unica collina",
+  "frost": "gelate di primavera",
+  "oak": "legno: poco, più spesso nei Premier e Grand Cru",
+  "end1": "Un bianco",
+  "end2": "nato dal mare"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In Borgogna c’è un bianco che cresce su un antico fondale marino: lo Chablis.",
+   "say": "In Borgogna c’è un bianco che cresce su un antico fondale marino: lo <lang xml:lang=\"fr-FR\">Chablis</lang>."
+  },
+  {
+   "scene": "where",
+   "text": "Siamo nell’angolo nord-occidentale della Borgogna, intorno al villaggio di Chablis.",
+   "say": "Siamo nell’angolo nord-occidentale della Borgogna, intorno al villaggio di <lang xml:lang=\"fr-FR\">Chablis</lang>."
+  },
+  {
+   "scene": "grape",
+   "text": "Si fa solo con Chardonnay.",
+   "say": "Si fa solo con <lang xml:lang=\"fr-FR\">Chardonnay</lang>."
+  },
+  {
+   "scene": "soil",
+   "text": "I suoli sono marne del Kimmeridgiano, piene di fossili di piccole ostriche.",
+   "say": "I suoli sono marne del Kimmeridgiàno, piene di fòssili di piccole òstriche."
+  },
+  {
+   "scene": "levels",
+   "text": "Ci sono quattro livelli: Petit Chablis, Chablis, Premier Cru e Grand Cru.",
+   "say": "Ci sono quattro livelli: <lang xml:lang=\"fr-FR\">Petit Chablis</lang>, <lang xml:lang=\"fr-FR\">Chablis</lang>, <lang xml:lang=\"fr-FR\">Premier Cru</lang> e <lang xml:lang=\"fr-FR\">Grand Cru</lang>."
+  },
+  {
+   "scene": "grandcru",
+   "text": "I Grand Cru sono sette, tutti su un’unica collina, sulla riva destra del fiume Serein.",
+   "say": "I <lang xml:lang=\"fr-FR\">Grand Cru</lang> sono sette, tutti su un’unica collina, sulla riva destra del fiume <lang xml:lang=\"fr-FR\">Serein</lang>."
+  },
+  {
+   "scene": "frost",
+   "text": "In primavera le gelate possono danneggiare gravemente le viti."
+  },
+  {
+   "scene": "oak",
+   "text": "Il legno si usa poco: più spesso nei Premier e nei Grand Cru.",
+   "say": "Il legno si usa poco: più spesso nei <lang xml:lang=\"fr-FR\">Premier Cru</lang> e nei <lang xml:lang=\"fr-FR\">Grand Cru</lang>."
+  },
+  {
+   "scene": "pay",
+   "text": "Un bianco nato dal mare."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

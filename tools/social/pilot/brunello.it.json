@@ -1,0 +1,62 @@
+{
+ "topic": "brunello",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "brunello",
+ "labels": {
+  "a1": "Brunello di Montalcino",
+  "a2": "il Sangiovese che aspetta",
+  "where": "solo nel comune di Montalcino · provincia di Siena",
+  "grape": "Sangiovese, qui chiamato Brunello",
+  "wood": "almeno 2 anni in legno",
+  "release": "in vendita dal 1° gennaio del 5° anno dopo la vendemmia",
+  "riserva": "Riserva: un anno in più",
+  "docg": "DOCG dal 1980",
+  "end1": "Montalcino:",
+  "end2": "il Sangiovese che aspetta"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In Toscana c’è un rosso che deve aspettare più di quattro anni prima di essere venduto: il Brunello di Montalcino."
+  },
+  {
+   "scene": "where",
+   "text": "Si fa solo nel comune di Montalcino, in provincia di Siena."
+  },
+  {
+   "scene": "grape",
+   "text": "È fatto solo con Sangiovese, che qui si chiama Brunello."
+  },
+  {
+   "scene": "wood",
+   "text": "Deve passare almeno due anni in legno."
+  },
+  {
+   "scene": "release",
+   "text": "E può uscire solo dal primo gennaio del quinto anno dopo la vendemmia."
+  },
+  {
+   "scene": "riserva",
+   "text": "La Riserva aspetta un anno in più."
+  },
+  {
+   "scene": "docg",
+   "text": "È DOCG dal 1980.",
+   "say": "È <sub alias=\"di o ci gi\">DOCG</sub> dal 1980."
+  },
+  {
+   "scene": "pay",
+   "text": "Montalcino: il Sangiovese che aspetta."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
