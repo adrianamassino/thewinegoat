@@ -1,5 +1,5 @@
 {
- "note": "Reel savoia (it), group 48",
+ "note": "Reel savoia (it), group 48, reworded lines",
  "clips": [
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -27,8 +27,8 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "E a <lang xml:lang=\"fr-FR\">Chignin</lang> la <lang xml:lang=\"fr-FR\">Roussanne</lang> si chiama <lang xml:lang=\"fr-FR\">Bergeron</lang>.",
-   "ssml": "E a <lang xml:lang=\"fr-FR\">Chignin</lang> la <lang xml:lang=\"fr-FR\">Roussanne</lang> si chiama <lang xml:lang=\"fr-FR\">Bergeron</lang>."
+   "text": "E qui la <lang xml:lang=\"fr-FR\">Roussanne</lang> si chiama <lang xml:lang=\"fr-FR\">Bergeron</lang>.",
+   "ssml": "E qui la <lang xml:lang=\"fr-FR\">Roussanne</lang> si chiama <lang xml:lang=\"fr-FR\">Bergeron</lang>."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",

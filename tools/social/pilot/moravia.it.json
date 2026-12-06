@@ -17,8 +17,8 @@
   },
   {
    "scene": "size",
-   "text": "Sono circa 16.000 ettari, divisi in quattro sottozone.",
-   "say": "Sono circa sedicimila ettari, divisi in quattro sottozone."
+   "text": "Sono circa 16.000 ettari, divisi in quattro sottoregioni.",
+   "say": "Sono circa sedicimila ettari, divisi in quattro sottoregioni."
   },
   {
    "scene": "zones",
@@ -27,8 +27,8 @@
   },
   {
    "scene": "whites",
-   "text": "Tra le uve più coltivate ci sono il Grüner Veltliner, il Müller Thurgau e il Riesling.",
-   "say": "Tra le uve più coltivate ci sono il <lang xml:lang=\"de-DE\">Grüner Veltliner</lang>, il <lang xml:lang=\"de-DE\">Müller Thurgau</lang> e il <lang xml:lang=\"de-DE\">Riesling</lang>."
+   "text": "Tra le uve più coltivate ci sono il Grüner Veltliner, il Riesling e il Müller Thurgau.",
+   "say": "Tra le uve più coltivate ci sono il <lang xml:lang=\"de-DE\">Grüner Veltliner</lang>, il <lang xml:lang=\"de-DE\">Riesling</lang> e il <lang xml:lang=\"de-DE\">Müller Thurgau</lang>."
   },
   {
    "scene": "reds",

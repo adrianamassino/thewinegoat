@@ -12,31 +12,33 @@
  "lines": [
   {
    "scene": "hook",
-   "text": "In Bulgaria il vino si fa da migliaia di anni: già i Traci lo consideravano sacro."
+   "text": "In Bulgaria il vino si fa da migliaia di anni: già i Traci lo consideravano sacro.",
+   "say": "In Bulgaria il vino si fa da migliaia di anni: già i Tràci lo consideravano sacro."
   },
   {
    "scene": "zones",
-   "text": "Oggi le zone del vino a indicazione geografica sono due: la pianura del Danubio, a nord, e la pianura della Tracia, a sud."
+   "text": "Oggi le zone del vino a indicazione geografica sono due: la pianura del Danubio, a nord, e la pianura della Tracia, a sud.",
+   "say": "Oggi le zone del vino a indicazione geografica sono due: la pianura del Danubio, a nord, e la pianura della Tràcia, a sud."
   },
   {
    "scene": "mavrud",
    "text": "Un’uva rossa tipica è il Mavrud, coltivato soprattutto intorno ad Asenovgrad.",
-   "say": "Un’uva rossa tipica è il <lang xml:lang=\"bg-BG\">Mavrud</lang>, coltivato soprattutto intorno ad <lang xml:lang=\"bg-BG\">Asenovgrad</lang>."
+   "say": "Un’uva rossa tipica è il <lang xml:lang=\"bg-BG\">Мавруд</lang>, coltivato soprattutto intorno ad <lang xml:lang=\"bg-BG\">Асеновград</lang>."
   },
   {
    "scene": "melnik",
    "text": "Nel sud-ovest, a Melnik, la città più piccola del Paese, cresce la Shiroka Melnishka Loza.",
-   "say": "Nel sud-ovest, a <lang xml:lang=\"bg-BG\">Melnik</lang>, la città più piccola del Paese, cresce la <lang xml:lang=\"bg-BG\">Shiroka Melnishka Loza</lang>."
+   "say": "Nel sud-ovest, a <lang xml:lang=\"bg-BG\">Мелник</lang>, la città più piccola del Paese, cresce la <lang xml:lang=\"bg-BG\">Широка мелнишка лоза</lang>."
   },
   {
    "scene": "m55",
    "text": "E da quest’uva, nel 1963, è nato il Melnik 55.",
-   "say": "E da quest’uva, nel millenovecentosessantatré, è nato il <lang xml:lang=\"bg-BG\">Melnik</lang> cinquantacinque."
+   "say": "E da quest’uva, nel millenovecentosessantatré, è nato il <lang xml:lang=\"bg-BG\">Мелник</lang> cinquantacinque."
   },
   {
    "scene": "rubin",
    "text": "Il Rubin, invece, è un incrocio del 1944 tra Syrah e Nebbiolo.",
-   "say": "Il <lang xml:lang=\"bg-BG\">Rubin</lang>, invece, è un incrocio del millenovecentoquarantaquattro tra <lang xml:lang=\"fr-FR\">Syrah</lang> e Nebbiolo."
+   "say": "Il <lang xml:lang=\"bg-BG\">Рубин</lang>, invece, è un incrocio del millenovecentoquarantaquattro tra <lang xml:lang=\"fr-FR\">Syrah</lang> e Nebbiolo."
   },
   {
    "scene": "pay",

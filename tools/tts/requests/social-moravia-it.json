@@ -1,5 +1,5 @@
 {
- "note": "Reel moravia (it), group 48",
+ "note": "Reel moravia (it), group 48, reworded lines",
  "clips": [
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -7,7 +7,7 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Sono circa sedicimila ettari, divisi in quattro sottozone."
+   "text": "Sono circa sedicimila ettari, divisi in quattro sottoregioni."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -16,8 +16,8 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Tra le uve più coltivate ci sono il <lang xml:lang=\"de-DE\">Grüner Veltliner</lang>, il <lang xml:lang=\"de-DE\">Müller Thurgau</lang> e il <lang xml:lang=\"de-DE\">Riesling</lang>.",
-   "ssml": "Tra le uve più coltivate ci sono il <lang xml:lang=\"de-DE\">Grüner Veltliner</lang>, il <lang xml:lang=\"de-DE\">Müller Thurgau</lang> e il <lang xml:lang=\"de-DE\">Riesling</lang>."
+   "text": "Tra le uve più coltivate ci sono il <lang xml:lang=\"de-DE\">Grüner Veltliner</lang>, il <lang xml:lang=\"de-DE\">Riesling</lang> e il <lang xml:lang=\"de-DE\">Müller Thurgau</lang>.",
+   "ssml": "Tra le uve più coltivate ci sono il <lang xml:lang=\"de-DE\">Grüner Veltliner</lang>, il <lang xml:lang=\"de-DE\">Riesling</lang> e il <lang xml:lang=\"de-DE\">Müller Thurgau</lang>."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
