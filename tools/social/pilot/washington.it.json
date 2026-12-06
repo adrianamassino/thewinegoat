@@ -1,0 +1,57 @@
+{
+ "topic": "washington",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "washington",
+ "labels": {
+  "a1": "Washington",
+  "a2": "il vino del Nord-Ovest",
+  "end1": "Poca pioggia,",
+  "end2": "tanto sole"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Dopo la California, la regione del vino più grande degli Stati Uniti è lo Stato di Washington.",
+   "say": "Dopo la California, la regione del vino più grande degli Stati Uniti è lo Stato di <lang xml:lang=\"en-US\">Washington</lang>."
+  },
+  {
+   "scene": "rain",
+   "text": "Le montagne fermano le piogge del Pacifico: nella Columbia Valley cadono appena 150-200 millimetri d’acqua l’anno.",
+   "say": "Le montagne fermano le piogge del Pacifico: nella <lang xml:lang=\"en-US\">Columbia Valley</lang> cadono appena centocinquanta, duecento millimetri d’acqua l’anno."
+  },
+  {
+   "scene": "floods",
+   "text": "I suoli, di sabbia e limo, nascono dai depositi di enormi alluvioni dell’era glaciale, tra 15.000 e 13.000 anni fa.",
+   "say": "I suoli, di sabbia e limo, nascono dai depositi di enormi alluvioni dell’era glaciale, tra quindicimila e tredicimila anni fa."
+  },
+  {
+   "scene": "light",
+   "text": "D’estate ci sono fino a 17 ore di luce al giorno, e tra giorno e notte possono esserci anche più di 20 gradi di differenza.",
+   "say": "D’estate ci sono fino a diciassette ore di luce al giorno, e tra giorno e notte possono esserci anche più di venti gradi di differenza."
+  },
+  {
+   "scene": "grapes",
+   "text": "Le uve principali sono Cabernet Sauvignon, Chardonnay, Merlot, Riesling e Syrah.",
+   "say": "Le uve principali sono <lang xml:lang=\"fr-FR\">Cabernet Sauvignon</lang>, <lang xml:lang=\"fr-FR\">Chardonnay</lang>, <lang xml:lang=\"fr-FR\">Merlot</lang>, <lang xml:lang=\"de-DE\">Riesling</lang> e <lang xml:lang=\"fr-FR\">Syrah</lang>."
+  },
+  {
+   "scene": "wineries",
+   "text": "Le cantine sono più di mille, e nove su dieci sono piccole aziende di famiglia."
+  },
+  {
+   "scene": "pay",
+   "text": "Poca pioggia, tanto sole: questo è lo Stato di Washington.",
+   "say": "Poca pioggia, tanto sole: questo è lo Stato di <lang xml:lang=\"en-US\">Washington</lang>."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

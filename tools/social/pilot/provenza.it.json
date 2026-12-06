@@ -1,0 +1,56 @@
+{
+ "topic": "provenza",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "provenza",
+ "labels": {
+  "a1": "Provenza",
+  "a2": "la patria del rosato",
+  "end1": "Sole, vento",
+  "end2": "e rosato"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "La Provenza è la patria del rosato: è circa il 90% del suo vino.",
+   "say": "La Provenza è la patria del rosato: è circa il novanta per cento del suo vino."
+  },
+  {
+   "scene": "greeks",
+   "text": "Qui la vite arrivò con i Greci, che verso il 600 avanti Cristo fondarono Marsiglia.",
+   "say": "Qui la vite arrivò con i Greci, che verso il seicento avanti Cristo fondarono Marsiglia."
+  },
+  {
+   "scene": "size",
+   "text": "La denominazione più grande, la Côtes de Provence, ha più di 20.000 ettari.",
+   "say": "La denominazione più grande, la <lang xml:lang=\"fr-FR\">Côtes de Provence</lang>, ha più di ventimila ettari."
+  },
+  {
+   "scene": "mistral",
+   "text": "Il mistral, un vento forte da nord, asciuga l’aria e protegge le vigne dalle malattie.",
+   "say": "Il <lang xml:lang=\"fr-FR\">mistral</lang>, un vento forte da nord, asciuga l’aria e protegge le vigne dalle malattie."
+  },
+  {
+   "scene": "press",
+   "text": "Il colore è chiarissimo: le uve rosse si pressano subito dopo la vendemmia, con pochissimo contatto con le bucce."
+  },
+  {
+   "scene": "grapes",
+   "text": "Le uve sono Grenache, Cinsault, Syrah, Mourvèdre e la locale Tibouren.",
+   "say": "Le uve sono <lang xml:lang=\"fr-FR\">Grenache</lang>, <lang xml:lang=\"fr-FR\">Cinsault</lang>, <lang xml:lang=\"fr-FR\">Syrah</lang>, <lang xml:lang=\"fr-FR\">Mourvèdre</lang> e la locale <lang xml:lang=\"fr-FR\">Tibouren</lang>."
+  },
+  {
+   "scene": "pay",
+   "text": "Sole, vento e rosato: questa è la Provenza."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "topic": "tarija",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "tarija",
+ "labels": {
+  "a1": "Tarija",
+  "a2": "vigne d’alta quota in Bolivia",
+  "end1": "Alta quota",
+  "end2": "e sole forte"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In Bolivia, nella valle di Tarija, le vigne crescono tra 1.600 e 2.150 metri di quota.",
+   "say": "In Bolivia, nella valle di <lang xml:lang=\"es-ES\">Tarija</lang>, le vigne crescono tra milleseicento e duemilacentocinquanta metri di quota."
+  },
+  {
+   "scene": "share",
+   "text": "È il cuore del vino boliviano: qui si trova circa l’80% del settore.",
+   "say": "È il cuore del vino boliviano: qui si trova circa l’ottanta per cento del settore."
+  },
+  {
+   "scene": "history",
+   "text": "La vite arrivò con gli spagnoli; a Tarija, secondo la tradizione, la piantarono i frati francescani.",
+   "say": "La vite arrivò con gli spagnoli; a <lang xml:lang=\"es-ES\">Tarija</lang>, secondo la tradizione, la piantarono i frati francescani."
+  },
+  {
+   "scene": "sun",
+   "text": "In alta quota il sole è fortissimo: per questo qui va bene il Tannat, un’uva dalla buccia spessa.",
+   "say": "In alta quota il sole è fortissimo: per questo qui va bene il <lang xml:lang=\"fr-FR\">Tannat</lang>, un’uva dalla buccia spessa."
+  },
+  {
+   "scene": "singani",
+   "text": "E con il Moscato d’Alessandria si fa il singani, il distillato nazionale della Bolivia.",
+   "say": "E con il Moscato d’Alessandria si fa il <lang xml:lang=\"es-ES\">singani</lang>, il distillato nazionale della Bolivia."
+  },
+  {
+   "scene": "pay",
+   "text": "Alta quota e sole forte: questa è Tarija.",
+   "say": "Alta quota e sole forte: questa è <lang xml:lang=\"es-ES\">Tarija</lang>."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

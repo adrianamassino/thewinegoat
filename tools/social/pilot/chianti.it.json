@@ -1,0 +1,60 @@
+{
+ "topic": "chianti",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "chianti",
+ "labels": {
+  "a1": "Chianti Classico",
+  "a2": "confini fissati dal 1716",
+  "end1": "Galestro, alberese",
+  "end2": "e Sangiovese"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Nel 1716 il granduca di Toscana Cosimo III fissò per legge i confini del Chianti: una delle prime zone del vino delimitate al mondo.",
+   "say": "Nel millesettecentosedici il granduca di Toscana Còsimo terzo fissò per legge i confini del Chianti: una delle prime zone del vino delimitate al mondo."
+  },
+  {
+   "scene": "today",
+   "text": "Oggi quella zona è il Chianti Classico: circa 70.000 ettari tra Firenze e Siena.",
+   "say": "Oggi quella zona è il Chianti Classico: circa settantamila ettari tra Firenze e Siena."
+  },
+  {
+   "scene": "sangiovese",
+   "text": "L’uva principale è il Sangiovese: almeno l’80% del vino.",
+   "say": "L’uva principale è il Sangiovese: almeno l’ottanta per cento del vino."
+  },
+  {
+   "scene": "soils",
+   "text": "I suoli tipici sono due: il galestro, che si sbriciola, e l’alberese, un calcare duro."
+  },
+  {
+   "scene": "levels",
+   "text": "Ci sono tre livelli: Annata, Riserva e Gran Selezione."
+  },
+  {
+   "scene": "gransel",
+   "text": "La Gran Selezione invecchia almeno 30 mesi, e si fa solo con uve della tenuta.",
+   "say": "La Gran Selezione invecchia almeno trenta mesi, e si fa solo con uve della tenuta."
+  },
+  {
+   "scene": "uga",
+   "text": "Sulla sua etichetta può comparire una delle 11 «unità geografiche aggiuntive», come Panzano o Lamole.",
+   "say": "Sulla sua etichetta può comparire una delle undici «unità geografiche aggiuntive», come Panzano o Làmole."
+  },
+  {
+   "scene": "pay",
+   "text": "Galestro, alberese e Sangiovese: questo è il Chianti Classico."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "topic": "borgogna",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "borgogna",
+ "labels": {
+  "a1": "Borgogna",
+  "a2": "la terra dei climats",
+  "end1": "Piccole parcelle,",
+  "end2": "grandi vini"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In Borgogna, da Digione verso sud, corre una striscia di vigne lunga circa 60 chilometri.",
+   "say": "In Borgogna, da Digione verso sud, corre una striscia di vigne lunga circa sessanta chilometri."
+  },
+  {
+   "scene": "climats",
+   "text": "È divisa in 1.247 «climats»: parcelle precise, ognuna con il suo suolo e la sua esposizione.",
+   "say": "È divisa in milleduecentoquarantasette <lang xml:lang=\"fr-FR\">climats</lang>: parcelle precise, ognuna con il suo suolo e la sua esposizione."
+  },
+  {
+   "scene": "unesco",
+   "text": "Dal 2015, i climats sono patrimonio mondiale dell’UNESCO.",
+   "say": "Dal duemilaquindici, i <lang xml:lang=\"fr-FR\">climats</lang> sono patrimonio mondiale dell’UNESCO."
+  },
+  {
+   "scene": "monks",
+   "text": "Dopo l’epoca romana, le vigne passarono ai monaci cistercensi e benedettini, e poi ai duchi di Borgogna."
+  },
+  {
+   "scene": "grapes",
+   "text": "Le uve principali sono due: lo Chardonnay per i bianchi e il Pinot Nero per i rossi.",
+   "say": "Le uve principali sono due: lo <lang xml:lang=\"fr-FR\">Chardonnay</lang> per i bianchi e il Pinot Nero per i rossi."
+  },
+  {
+   "scene": "numbers",
+   "text": "In tutta la Borgogna ci sono 84 denominazioni, e 33 Grand Cru.",
+   "say": "In tutta la Borgogna ci sono ottantaquattro denominazioni, e trentatré <lang xml:lang=\"fr-FR\">Grands Crus</lang>."
+  },
+  {
+   "scene": "pay",
+   "text": "Piccole parcelle, grandi vini: questa è la Borgogna."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
