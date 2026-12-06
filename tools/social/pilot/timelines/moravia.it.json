@@ -1,0 +1,79 @@
+{
+ "id": "moravia",
+ "lang": "it",
+ "topic": "moravia",
+ "labels": {
+  "a1": "Moravia",
+  "a2": "il vino della Repubblica Ceca",
+  "end1": "Bianchi profumati",
+  "end2": "e uve tutte sue"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Quasi tutto il vino della Repubblica Ceca nasce in Moravia: qui c’è circa il 96% delle vigne.",
+   "t": 0.35,
+   "d": 5.83
+  },
+  {
+   "i": 1,
+   "scene": "size",
+   "text": "Sono circa 16.000 ettari, divisi in quattro sottoregioni.",
+   "t": 6.6,
+   "d": 3.822
+  },
+  {
+   "i": 2,
+   "scene": "zones",
+   "text": "Prendono il nome da Znojmo, Mikulov, Velké Pavlovice e Slovácko.",
+   "t": 10.841,
+   "d": 4.491
+  },
+  {
+   "i": 3,
+   "scene": "whites",
+   "text": "Tra le uve più coltivate ci sono il Grüner Veltliner, il Riesling e il Müller Thurgau.",
+   "t": 15.752,
+   "d": 4.831
+  },
+  {
+   "i": 4,
+   "scene": "reds",
+   "text": "Tra i rossi, il Blaufränkisch, il Pinot Nero e il Saint Laurent.",
+   "t": 21.003,
+   "d": 4.054
+  },
+  {
+   "i": 5,
+   "scene": "palava",
+   "text": "E qui è nato il Pálava: un incrocio del 1953 tra Gewürztraminer e Müller Thurgau.",
+   "t": 25.477,
+   "d": 6.072
+  },
+  {
+   "i": 6,
+   "scene": "pay",
+   "text": "Bianchi profumati e uve tutte sue: questa è la Moravia.",
+   "t": 31.969,
+   "d": 3.596
+  },
+  {
+   "i": 7,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 36.265,
+   "d": 0.902
+  },
+  {
+   "i": 8,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 38.067,
+   "d": 5.154
+  }
+ ],
+ "dur": 46.42,
+ "voiceEnd": 43.22
+}

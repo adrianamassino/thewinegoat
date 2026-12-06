@@ -1,0 +1,109 @@
+{
+ "var": "MORAVIAMAP",
+ "boxes": {
+  "eu": {
+   "lon": [
+    7.0,
+    27.0
+   ],
+   "lat": [
+    43.0,
+    56.0
+   ],
+   "w": 1000,
+   "tol": 0.01,
+   "countries": [
+    "CZE",
+    "AUT",
+    "SVK",
+    "DEU",
+    "POL",
+    "HUN"
+   ],
+   "regions": {},
+   "provinces": {
+    "CZE": [
+     "Jihomoravský",
+     "Zlínský"
+    ]
+   },
+   "rivers": [],
+   "land": true,
+   "pts": {
+    "cze": [
+     15.3,
+     49.8
+    ],
+    "mor": [
+     16.9,
+     49.05
+    ],
+    "prague": [
+     14.42,
+     50.08
+    ]
+   }
+  },
+  "mv": {
+   "lon": [
+    15.0,
+    18.6
+   ],
+   "lat": [
+    47.4,
+    50.6
+   ],
+   "w": 1000,
+   "tol": 0.002,
+   "countries": [
+    "CZE",
+    "AUT",
+    "SVK"
+   ],
+   "regions": {},
+   "provinces": {
+    "CZE": [
+     "Jihomoravský",
+     "Zlínský",
+     "Vysočina",
+     "Olomoucký"
+    ]
+   },
+   "rivers": [
+    "Dyje",
+    "Morava",
+    "Svratka"
+   ],
+   "pts": {
+    "znojmo": [
+     16.049,
+     48.856
+    ],
+    "mikulov": [
+     16.638,
+     48.806
+    ],
+    "pavlovice": [
+     16.816,
+     48.905
+    ],
+    "slovacko": [
+     17.46,
+     49.07
+    ],
+    "brno": [
+     16.61,
+     49.2
+    ],
+    "mid": [
+     16.75,
+     49.0
+    ],
+    "aut": [
+     16.3,
+     48.35
+    ]
+   }
+  }
+ }
+}

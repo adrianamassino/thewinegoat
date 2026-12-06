@@ -1,0 +1,90 @@
+{
+ "var": "VIRGINIAMAP",
+ "boxes": {
+  "us": {
+   "lon": [
+    -100.0,
+    -62.0
+   ],
+   "lat": [
+    22.0,
+    52.0
+   ],
+   "w": 1000,
+   "tol": 0.01,
+   "countries": [
+    "USA",
+    "CAN"
+   ],
+   "regions": {},
+   "provinces": {
+    "USA": [
+     "Virginia"
+    ]
+   },
+   "rivers": [],
+   "land": true,
+   "pts": {
+    "va": [
+     -78.8,
+     37.6
+    ],
+    "usc": [
+     -82.0,
+     38.5
+    ]
+   }
+  },
+  "va": {
+   "lon": [
+    -84.5,
+    -74.0
+   ],
+   "lat": [
+    33.0,
+    43.0
+   ],
+   "w": 1000,
+   "tol": 0.002,
+   "countries": [
+    "USA"
+   ],
+   "regions": {},
+   "provinces": {
+    "USA": [
+     "Virginia",
+     "West Virginia",
+     "Maryland",
+     "North Carolina",
+     "Kentucky",
+     "Tennessee",
+     "Delaware",
+     "Pennsylvania"
+    ]
+   },
+   "rivers": [],
+   "pts": {
+    "monti": [
+     -78.45,
+     38.01
+    ],
+    "james": [
+     -76.78,
+     37.21
+    ],
+    "rich": [
+     -77.44,
+     37.54
+    ],
+    "vac": [
+     -78.8,
+     37.6
+    ],
+    "atl": [
+     -75.3,
+     36.6
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "id": "savoia",
+ "lang": "it",
+ "topic": "savoia",
+ "labels": {
+  "a1": "Savoia",
+  "a2": "vigne sulla frana del 1248",
+  "end1": "Montagne, pietre",
+  "end2": "e vini bianchi"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Nel novembre del 1248, in Savoia, una parte del Mont Granier crollò a valle e distrusse cinque villaggi.",
+   "t": 0.35,
+   "d": 6.895
+  },
+  {
+   "i": 1,
+   "scene": "vines",
+   "text": "Oggi, su quei detriti, crescono le vigne di Apremont.",
+   "t": 7.665,
+   "d": 3.446
+  },
+  {
+   "i": 2,
+   "scene": "jacquere",
+   "text": "L’uva più coltivata della Savoia è la Jacquère: circa il 40% delle vigne.",
+   "t": 11.531,
+   "d": 4.782
+  },
+  {
+   "i": 3,
+   "scene": "size",
+   "text": "In tutto le vigne sono circa 2.000 ettari, e circa il 70% del vino è bianco.",
+   "t": 16.733,
+   "d": 5.094
+  },
+  {
+   "i": 4,
+   "scene": "local",
+   "text": "Altre uve locali sono l’Altesse, per i bianchi, e la Mondeuse, per i rossi.",
+   "t": 22.247,
+   "d": 4.863
+  },
+  {
+   "i": 5,
+   "scene": "bergeron",
+   "text": "E qui la Roussanne si chiama Bergeron.",
+   "t": 27.53,
+   "d": 2.054
+  },
+  {
+   "i": 6,
+   "scene": "soils",
+   "text": "I suoli sono soprattutto detriti calcarei e morene dei ghiacciai.",
+   "t": 30.004,
+   "d": 3.633
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Montagne, pietre e vini bianchi: questa è la Savoia.",
+   "t": 34.058,
+   "d": 3.917
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 38.675,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 40.477,
+   "d": 5.154
+  }
+ ],
+ "dur": 48.83,
+ "voiceEnd": 45.63
+}

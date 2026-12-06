@@ -1,0 +1,79 @@
+{
+ "id": "bulgaria",
+ "lang": "it",
+ "topic": "bulgaria",
+ "labels": {
+  "a1": "Bulgaria",
+  "a2": "il Mavrud e le uve di Melnik",
+  "end1": "Uve antiche",
+  "end2": "e uve nuove"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In Bulgaria il vino si fa da migliaia di anni, e nell’antichità era considerato sacro.",
+   "t": 0.35,
+   "d": 4.972
+  },
+  {
+   "i": 1,
+   "scene": "zones",
+   "text": "Oggi le zone del vino con indicazione geografica sono due: la pianura del Danubio, a nord, e la pianura a sud dei monti Balcani.",
+   "t": 5.742,
+   "d": 7.871
+  },
+  {
+   "i": 2,
+   "scene": "mavrud",
+   "text": "Un’uva rossa tipica è il Mavrud, coltivato soprattutto intorno ad Asenovgrad.",
+   "t": 14.033,
+   "d": 5.082
+  },
+  {
+   "i": 3,
+   "scene": "melnik",
+   "text": "Nel sud-ovest, a Melnik, la città più piccola del Paese, cresce la Shiroka Melnishka Loza.",
+   "t": 19.535,
+   "d": 5.752
+  },
+  {
+   "i": 4,
+   "scene": "m55",
+   "text": "E da quest’uva, nel 1963, è nato il Melnik 55.",
+   "t": 25.707,
+   "d": 5.165
+  },
+  {
+   "i": 5,
+   "scene": "rubin",
+   "text": "Il Rubin, invece, è un incrocio del 1944 tra Syrah e Nebbiolo.",
+   "t": 31.292,
+   "d": 5.251
+  },
+  {
+   "i": 6,
+   "scene": "pay",
+   "text": "Uve antiche e uve nuove: questa è la Bulgaria.",
+   "t": 36.963,
+   "d": 3.191
+  },
+  {
+   "i": 7,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 40.853,
+   "d": 0.902
+  },
+  {
+   "i": 8,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 42.655,
+   "d": 5.154
+  }
+ ],
+ "dur": 51.01,
+ "voiceEnd": 47.81
+}

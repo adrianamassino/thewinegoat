@@ -1,0 +1,79 @@
+{
+ "id": "romania",
+ "lang": "it",
+ "topic": "romania",
+ "labels": {
+  "a1": "Romania",
+  "a2": "il gigante del vino dell’Est",
+  "end1": "Carpazi, Mar Nero",
+  "end2": "e Fetească"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "La Romania ha circa 187.000 ettari di vigne: uno dei vigneti più grandi d’Europa.",
+   "t": 0.35,
+   "d": 5.339
+  },
+  {
+   "i": 1,
+   "scene": "greeks",
+   "text": "Già nel sesto secolo avanti Cristo i Greci coltivavano viti in Dobrugia, sul Mar Nero.",
+   "t": 6.109,
+   "d": 4.793
+  },
+  {
+   "i": 2,
+   "scene": "climate",
+   "text": "I Carpazi la riparano dall’aria fredda del nord, e il Mar Nero addolcisce il sud-est.",
+   "t": 11.322,
+   "d": 4.844
+  },
+  {
+   "i": 3,
+   "scene": "neagra",
+   "text": "L’uva rossa più famosa è la Fetească Neagră.",
+   "t": 16.586,
+   "d": 2.576
+  },
+  {
+   "i": 4,
+   "scene": "whites",
+   "text": "Tra le uve bianche ci sono la Fetească Albă e la Fetească Regală.",
+   "t": 19.582,
+   "d": 3.576
+  },
+  {
+   "i": 5,
+   "scene": "cotnari",
+   "text": "A Cotnari, con la Grasă, si fa un vino dolce da muffa nobile, famoso nelle corti europee già nel Cinquecento.",
+   "t": 23.578,
+   "d": 6.768
+  },
+  {
+   "i": 6,
+   "scene": "pay",
+   "text": "Carpazi, Mar Nero e Fetească: questa è la Romania.",
+   "t": 30.766,
+   "d": 3.967
+  },
+  {
+   "i": 7,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 35.433,
+   "d": 0.902
+  },
+  {
+   "i": 8,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 37.235,
+   "d": 5.154
+  }
+ ],
+ "dur": 45.59,
+ "voiceEnd": 42.39
+}

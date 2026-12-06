@@ -1,0 +1,103 @@
+{
+ "var": "SAVOIAMAP",
+ "boxes": {
+  "fr": {
+   "lon": [
+    -6.0,
+    11.0
+   ],
+   "lat": [
+    40.0,
+    52.5
+   ],
+   "w": 1000,
+   "tol": 0.01,
+   "countries": [
+    "FRA"
+   ],
+   "regions": {},
+   "provinces": {
+    "FRA": [
+     "Savoie",
+     "Haute-Savoie"
+    ]
+   },
+   "rivers": [],
+   "land": true,
+   "lakes": [
+    "Lake Geneva",
+    "Lac du Bourget",
+    "Lac d' Annecy"
+   ],
+   "pts": {
+    "frc": [
+     2.4,
+     46.8
+    ],
+    "sav": [
+     6.4,
+     45.7
+    ]
+   }
+  },
+  "sv": {
+   "lon": [
+    5.0,
+    7.6
+   ],
+   "lat": [
+    44.4,
+    47.2
+   ],
+   "w": 1000,
+   "tol": 0.002,
+   "countries": [
+    "FRA",
+    "CHE",
+    "ITA"
+   ],
+   "regions": {},
+   "provinces": {
+    "FRA": [
+     "Savoie",
+     "Haute-Savoie",
+     "Isère"
+    ]
+   },
+   "rivers": [
+    "Rhône"
+   ],
+   "lakes": [
+    "Lake Geneva",
+    "Lac du Bourget",
+    "Lac d' Annecy"
+   ],
+   "pts": {
+    "granier": [
+     5.937,
+     45.461
+    ],
+    "apremont": [
+     5.943,
+     45.497
+    ],
+    "chambery": [
+     5.917,
+     45.566
+    ],
+    "chignin": [
+     6.012,
+     45.523
+    ],
+    "mid": [
+     6.05,
+     45.62
+    ],
+    "ita": [
+     7.2,
+     45.2
+    ]
+   }
+  }
+ }
+}
