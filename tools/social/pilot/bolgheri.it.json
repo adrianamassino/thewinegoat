@@ -1,0 +1,67 @@
+{
+ "topic": "bolgheri",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "bolgheri",
+ "labels": {
+  "a1": "Bolgheri",
+  "a2": "le uve di Bordeaux sulla costa toscana",
+  "where": "Castagneto Carducci · provincia di Livorno",
+  "cypress": "il viale dei cipressi · Giosuè Carducci",
+  "super": "anni Settanta: i Supertuscan",
+  "doc": "DOC 1983 (bianchi e rosati) · rossi dal 1994",
+  "grapes": "Cabernet Sauvignon · Merlot · Cabernet Franc",
+  "wind": "il vento del mare",
+  "end1": "Uve di Bordeaux",
+  "end2": "sulla costa toscana"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Sulla costa della Toscana c’è una piccola zona diventata famosa per i rossi fatti con uve di Bordeaux: Bolgheri.",
+   "say": "Sulla costa della Toscana c’è una piccola zona diventata famosa per i rossi fatti con uve di <lang xml:lang=\"fr-FR\">Bordeaux</lang>: Bòlgheri."
+  },
+  {
+   "scene": "where",
+   "text": "Bolgheri è una frazione di Castagneto Carducci, in provincia di Livorno.",
+   "say": "Bòlgheri è una frazione di Castagneto Carducci, in provincia di Livorno."
+  },
+  {
+   "scene": "cypress",
+   "text": "Ci si arriva lungo un viale di cipressi, reso celebre da una poesia di Giosuè Carducci."
+  },
+  {
+   "scene": "super",
+   "text": "Dagli anni Settanta qui nacquero vini da tavola di grande qualità: li chiamarono Supertuscan.",
+   "say": "Dagli anni Settanta qui nacquero vini da tavola di grande qualità: li chiamarono <lang xml:lang=\"en-US\">Super Tuscan</lang>."
+  },
+  {
+   "scene": "doc",
+   "text": "La DOC arrivò nel 1983, ma solo per bianchi e rosati: i rossi entrarono nel 1994.",
+   "say": "La <sub alias=\"di o ci\">DOC</sub> arrivò nel 1983, ma solo per bianchi e rosati: i rossi entrarono nel 1994."
+  },
+  {
+   "scene": "grapes",
+   "text": "Nei rossi si usano soprattutto Cabernet Sauvignon, Merlot e Cabernet Franc.",
+   "say": "Nei rossi si usano soprattutto <lang xml:lang=\"fr-FR\">Cabernet Sauvignon</lang>, <lang xml:lang=\"fr-FR\">Merlot</lang> e <lang xml:lang=\"fr-FR\">Cabernet Franc</lang>."
+  },
+  {
+   "scene": "wind",
+   "text": "E il mare è vicino: il vento rinfresca le vigne per gran parte dell’anno."
+  },
+  {
+   "scene": "pay",
+   "text": "Uve di Bordeaux, sulla costa toscana.",
+   "say": "Uve di <lang xml:lang=\"fr-FR\">Bordeaux</lang>, sulla costa toscana."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

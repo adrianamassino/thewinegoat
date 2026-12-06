@@ -1,0 +1,66 @@
+{
+ "topic": "ningxia",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "ningxia",
+ "labels": {
+  "a1": "Ningxia",
+  "a2": "le viti sepolte d’inverno",
+  "where": "monti Helan · Fiume Giallo",
+  "high": "circa 1.200 m · circa 200 mm di pioggia l’anno",
+  "cold": "a volte sotto i −25 °C",
+  "bury": "viti piegate e coperte di terra",
+  "grapes": "soprattutto uve rosse",
+  "award": "2011: un trofeo internazionale a Londra",
+  "end1": "Viti sepolte",
+  "end2": "per superare l’inverno"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In Cina c’è una regione del vino dove ogni inverno le viti vengono sepolte: il Ningxia.",
+   "say": "In Cina c’è una regione del vino dove ogni inverno le viti vengono sepolte: il <lang xml:lang=\"zh-CN\">宁夏</lang>."
+  },
+  {
+   "scene": "where",
+   "text": "Le vigne crescono ai piedi dei monti Helan, vicino al Fiume Giallo.",
+   "say": "Le vigne crescono ai piedi dei monti <lang xml:lang=\"zh-CN\">贺兰</lang>, vicino al Fiume Giallo."
+  },
+  {
+   "scene": "high",
+   "text": "Sono a circa 1.200 metri, e piove pochissimo: circa 200 millimetri l’anno.",
+   "say": "Sono a circa milleduecento metri, e piove pochissimo: circa duecento millimetri l’anno."
+  },
+  {
+   "scene": "cold",
+   "text": "Gli inverni sono gelidi: a volte si scende sotto i meno venticinque gradi."
+  },
+  {
+   "scene": "bury",
+   "text": "Così, prima dell’inverno, le viti si piegano e si coprono di terra."
+  },
+  {
+   "scene": "grapes",
+   "text": "Si coltivano soprattutto uve rosse, come il Cabernet Sauvignon.",
+   "say": "Si coltivano soprattutto uve rosse, come il <lang xml:lang=\"fr-FR\">Cabernet Sauvignon</lang>."
+  },
+  {
+   "scene": "award",
+   "text": "E nel 2011 un rosso del Ningxia vinse un importante trofeo internazionale, a Londra.",
+   "say": "E nel 2011 un rosso del <lang xml:lang=\"zh-CN\">宁夏</lang> vinse un importante trofeo internazionale, a Londra."
+  },
+  {
+   "scene": "pay",
+   "text": "Viti sepolte, per superare l’inverno."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

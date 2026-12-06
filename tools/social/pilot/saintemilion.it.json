@@ -1,0 +1,66 @@
+{
+ "topic": "saintemilion",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "saintemilion",
+ "labels": {
+  "a1": "Saint-Émilion",
+  "a2": "il borgo di pietra del Merlot",
+  "unesco": "1999: primo vigneto patrimonio UNESCO",
+  "church": "chiesa scavata nel calcare · XII secolo",
+  "soils": "calcare · argilla · sabbia · ghiaia",
+  "grapes": "Merlot, con Cabernet Franc o Cabernet Sauvignon",
+  "size": "circa 5.400 ettari",
+  "class": "classificazione dal 1955 · rivista ogni 10 anni circa",
+  "end1": "Un borgo di pietra",
+  "end2": "tra le vigne di Merlot"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Nella regione di Bordeaux, sulla riva destra della Dordogna, c’è un borgo di pietra famoso per i suoi rossi: Saint-Émilion.",
+   "say": "Nella regione di <lang xml:lang=\"fr-FR\">Bordeaux</lang>, sulla riva destra della Dordogna, c’è un borgo di pietra famoso per i suoi rossi: <lang xml:lang=\"fr-FR\">Saint-Émilion</lang>."
+  },
+  {
+   "scene": "unesco",
+   "text": "Nel 1999 è stato il primo vigneto iscritto nel patrimonio mondiale dell’UNESCO, come paesaggio culturale."
+  },
+  {
+   "scene": "church",
+   "text": "Nel borgo c’è una chiesa scavata nel calcare all’inizio del XII secolo: è la più grande chiesa sotterranea d’Europa.",
+   "say": "Nel borgo c’è una chiesa scavata nel calcare all’inizio del dodicesimo secolo: è la più grande chiesa sotterranea d’Europa."
+  },
+  {
+   "scene": "soils",
+   "text": "I suoli sono vari: calcare, argilla, sabbia e ghiaia."
+  },
+  {
+   "scene": "grapes",
+   "text": "Nei vini domina il Merlot, con il Cabernet Franc o il Cabernet Sauvignon.",
+   "say": "Nei vini domina il <lang xml:lang=\"fr-FR\">Merlot</lang>, con il <lang xml:lang=\"fr-FR\">Cabernet Franc</lang> o il <lang xml:lang=\"fr-FR\">Cabernet Sauvignon</lang>."
+  },
+  {
+   "scene": "size",
+   "text": "Le sue due denominazioni coprono circa 5.400 ettari.",
+   "say": "Le sue due denominazioni coprono circa cinquemilaquattrocento ettari."
+  },
+  {
+   "scene": "class",
+   "text": "E la sua classificazione, nata nel 1955, viene rivista circa ogni dieci anni."
+  },
+  {
+   "scene": "pay",
+   "text": "Un borgo di pietra, tra le vigne di Merlot.",
+   "say": "Un borgo di pietra, tra le vigne di <lang xml:lang=\"fr-FR\">Merlot</lang>."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

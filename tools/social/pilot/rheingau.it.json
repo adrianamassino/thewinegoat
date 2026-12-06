@@ -1,0 +1,66 @@
+{
+ "topic": "rheingau",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "rheingau",
+ "labels": {
+  "a1": "Rheingau",
+  "a2": "dove il Reno gira a ovest",
+  "slopes": "circa 30 km di vigne rivolte a sud",
+  "taunus": "il Taunus ripara dai venti freddi",
+  "riesling": "Riesling: circa 3/4 dei vigneti",
+  "pinot": "Spätburgunder = Pinot Nero",
+  "abbey": "un’abbazia cistercense medievale",
+  "spatlese": "1775: la Spätlese, secondo la tradizione",
+  "end1": "Dove il Reno",
+  "end2": "gira a ovest"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In Germania c’è un tratto in cui il Reno smette di scorrere verso nord e gira a ovest: è il Rheingau.",
+   "say": "In Germania c’è un tratto in cui il Reno smette di scorrere verso nord e gira a ovest: è il <lang xml:lang=\"de-DE\">Rheingau</lang>."
+  },
+  {
+   "scene": "slopes",
+   "text": "Per circa trenta chilometri, le vigne guardano a sud, verso il fiume."
+  },
+  {
+   "scene": "taunus",
+   "text": "Alle spalle, le colline boscose del Taunus le riparano dai venti freddi.",
+   "say": "Alle spalle, le colline boscose del <lang xml:lang=\"de-DE\">Taunus</lang> le riparano dai venti freddi."
+  },
+  {
+   "scene": "riesling",
+   "text": "Circa tre quarti dei vigneti sono Riesling.",
+   "say": "Circa tre quarti dei vigneti sono <lang xml:lang=\"de-DE\">Riesling</lang>."
+  },
+  {
+   "scene": "pinot",
+   "text": "E c’è anche il Pinot Nero, che qui chiamano Spätburgunder.",
+   "say": "E c’è anche il Pinot Nero, che qui chiamano <lang xml:lang=\"de-DE\">Spätburgunder</lang>."
+  },
+  {
+   "scene": "abbey",
+   "text": "Qui sorge un’antica abbazia cistercense, tra i complessi monastici medievali meglio conservati della Germania."
+  },
+  {
+   "scene": "spatlese",
+   "text": "E secondo la tradizione, proprio qui, nel 1775, si scoprì il valore della vendemmia tardiva: la Spätlese.",
+   "say": "E secondo la tradizione, proprio qui, nel 1775, si scoprì il valore della vendemmia tardiva: la <lang xml:lang=\"de-DE\">Spätlese</lang>."
+  },
+  {
+   "scene": "pay",
+   "text": "Dove il Reno gira a ovest."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
