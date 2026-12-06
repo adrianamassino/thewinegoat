@@ -1,0 +1,62 @@
+{
+ "topic": "corsica",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "corsica",
+ "labels": {
+  "a1": "Corsica",
+  "a2": "il vino dell’isola",
+  "end1": "Granito, sole",
+  "end2": "e rosato"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In Corsica la vite arrivò già nel sesto secolo avanti Cristo.",
+   "say": "In Còrsica la vite arrivò già nel sesto secolo avanti Cristo."
+  },
+  {
+   "scene": "size",
+   "text": "Oggi le vigne sono circa 6.000 ettari, con nove denominazioni.",
+   "say": "Oggi le vigne sono circa seimila ettari, con nove denominazioni."
+  },
+  {
+   "scene": "patrimonio",
+   "text": "La prima, nel 1968, fu Patrimonio, sulla costa nord dell’isola.",
+   "say": "La prima, nel millenovecentosessantotto, fu Patrimònio, sulla costa nord dell’isola."
+  },
+  {
+   "scene": "rose",
+   "text": "Oggi il vino più prodotto è il rosato: circa il 70%.",
+   "say": "Oggi il vino più prodotto è il rosato: circa il settanta per cento."
+  },
+  {
+   "scene": "grapes",
+   "text": "Le uve tipiche sono Niellucciu e Sciaccarellu per i rossi, Vermentinu per i bianchi.",
+   "say": "Le uve tipiche sono Niellùcciu e Sciaccarèllu per i rossi, Vermentìnu per i bianchi."
+  },
+  {
+   "scene": "soils",
+   "text": "A ovest domina il granito, a est lo scisto."
+  },
+  {
+   "scene": "sun",
+   "text": "E il sole splende tra 2.500 e 2.900 ore l’anno.",
+   "say": "E il sole splende tra duemilacinquecento e duemilanovecento ore l’anno."
+  },
+  {
+   "scene": "pay",
+   "text": "Granito, sole e rosato: questa è la Corsica.",
+   "say": "Granito, sole e rosato: questa è la Còrsica."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

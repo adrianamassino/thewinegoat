@@ -1,0 +1,62 @@
+{
+ "topic": "villany",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "villany",
+ "labels": {
+  "a1": "Villány",
+  "a2": "il Cabernet Franc d’Ungheria",
+  "end1": "Colline calde",
+  "end2": "e Cabernet Franc"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Nel sud dell’Ungheria, vicino alla Croazia, c’è una zona famosa per il vino rosso: Villány.",
+   "say": "Nel sud dell’Ungheria, vicino alla Croazia, c’è una zona famosa per il vino rosso: <lang xml:lang=\"hu-HU\">Villány</lang>."
+  },
+  {
+   "scene": "hills",
+   "text": "Le vigne guardano a sud, sulle colline di Villány, lunghe circa 25 chilometri.",
+   "say": "Le vigne guardano a sud, sulle colline di <lang xml:lang=\"hu-HU\">Villány</lang>, lunghe circa venticinque chilometri."
+  },
+  {
+   "scene": "climate",
+   "text": "Il clima è continentale, con influssi mediterranei: è una delle zone più calde dell’Ungheria."
+  },
+  {
+   "scene": "size",
+   "text": "Le vigne sono circa 2.400 ettari.",
+   "say": "Le vigne sono circa duemilaquattrocento ettari."
+  },
+  {
+   "scene": "franc",
+   "text": "L’uva di punta è il Cabernet Franc: qui ha una denominazione tutta sua, il Villányi Franc.",
+   "say": "L’uva di punta è il <lang xml:lang=\"fr-FR\">Cabernet franc</lang>: qui ha una denominazione tutta sua, il <lang xml:lang=\"hu-HU\">Villányi</lang> <lang xml:lang=\"fr-FR\">Franc</lang>."
+  },
+  {
+   "scene": "rules",
+   "text": "Si fa solo con Cabernet Franc, e invecchia almeno un anno in legno.",
+   "say": "Si fa solo con <lang xml:lang=\"fr-FR\">Cabernet franc</lang>, e invecchia almeno un anno in legno."
+  },
+  {
+   "scene": "super",
+   "text": "La versione Super Premium riposa un altro anno in bottiglia.",
+   "say": "La versione <lang xml:lang=\"en-GB\">Super Premium</lang> riposa un altro anno in bottiglia."
+  },
+  {
+   "scene": "pay",
+   "text": "Colline calde e Cabernet Franc: questa è Villány.",
+   "say": "Colline calde e <lang xml:lang=\"fr-FR\">Cabernet franc</lang>: questa è <lang xml:lang=\"hu-HU\">Villány</lang>."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "topic": "baden",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "baden",
+ "labels": {
+  "a1": "Baden",
+  "a2": "sole, vulcani e Pinot Nero",
+  "end1": "Sole, vulcani",
+  "end2": "e Pinot Nero"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In Germania c’è una regione del vino lunga circa 400 chilometri, dalla valle del Tauber fino al Lago di Costanza: il Baden.",
+   "say": "In Germania c’è una regione del vino lunga circa quattrocento chilometri, dalla valle del <lang xml:lang=\"de-DE\">Tauber</lang> fino al Lago di Costanza: il <lang xml:lang=\"de-DE\">Baden</lang>."
+  },
+  {
+   "scene": "zoneb",
+   "text": "È l’unica regione tedesca nella zona B del vino europeo: qui le uve devono arrivare più mature che nel resto della Germania.",
+   "say": "È l’unica regione tedesca nella zona «bi» del vino europeo: qui le uve devono arrivare più mature che nel resto della Germania."
+  },
+  {
+   "scene": "size",
+   "text": "Con circa 15.000 ettari, è la terza regione del vino della Germania.",
+   "say": "Con circa quindicimila ettari, è la terza regione del vino della Germania."
+  },
+  {
+   "scene": "kaiserstuhl",
+   "text": "Il Kaiserstuhl, un vulcano spento, è la zona più calda della Germania.",
+   "say": "Il <lang xml:lang=\"de-DE\">Kaiserstuhl</lang>, un vulcano spento, è la zona più calda della Germania."
+  },
+  {
+   "scene": "pinot",
+   "text": "Qui c’è più Pinot Nero che in qualsiasi altra regione tedesca: quasi 4.800 ettari.",
+   "say": "Qui c’è più Pinot Nero che in qualsiasi altra regione tedesca: quasi quattromilaottocento ettari."
+  },
+  {
+   "scene": "coops",
+   "text": "E circa l’85% del vino lo fanno un centinaio di cooperative.",
+   "say": "E circa l’ottantacinque per cento del vino lo fanno un centinaio di cooperative."
+  },
+  {
+   "scene": "pay",
+   "text": "Sole, vulcani e Pinot Nero: questo è il Baden.",
+   "say": "Sole, vulcani e Pinot Nero: questo è il <lang xml:lang=\"de-DE\">Baden</lang>."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

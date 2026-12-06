@@ -1,0 +1,60 @@
+{
+ "topic": "constantia",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "constantia",
+ "labels": {
+  "a1": "Constantia",
+  "a2": "il vino di Napoleone",
+  "end1": "Un vino dolce",
+  "end2": "da imperatori"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Il vino che Napoleone si faceva spedire in esilio, a Sant’Elena? Veniva dal Sudafrica: era il Constantia.",
+   "say": "Il vino che Napoleone si faceva spedire in esilio, a Sant’Elena? Veniva dal Sudafrica: era il <lang xml:lang=\"en-GB\">Constantia</lang>."
+  },
+  {
+   "scene": "y1685",
+   "text": "La tenuta nacque nel 1685 vicino a Città del Capo, voluta dal governatore della colonia.",
+   "say": "La tenuta nacque nel milleseicentottantacinque vicino a Città del Capo, voluta dal governatore della colonia."
+  },
+  {
+   "scene": "sweet",
+   "text": "Era un vino dolce, non fortificato, fatto soprattutto con il Moscato."
+  },
+  {
+   "scene": "kings",
+   "text": "Lo amavano re e imperatori: Federico il Grande, la regina Vittoria, Napoleone."
+  },
+  {
+   "scene": "austen",
+   "text": "E Jane Austen lo cita in «Ragione e sentimento», del 1811.",
+   "say": "E <lang xml:lang=\"en-GB\">Jane Austen</lang> lo cita in «Ragione e sentimento», del milleottocentoundici."
+  },
+  {
+   "scene": "decline",
+   "text": "Alla fine dell’Ottocento, fillossera e oidio distrussero le vigne, e la produzione si fermò.",
+   "say": "Alla fine dell’Ottocento, fillossera e oìdio distrussero le vigne, e la produzione si fermò."
+  },
+  {
+   "scene": "revival",
+   "text": "Il vino dolce di Constantia è tornato solo nel 1986.",
+   "say": "Il vino dolce di <lang xml:lang=\"en-GB\">Constantia</lang> è tornato solo nel millenovecentottantasei."
+  },
+  {
+   "scene": "pay",
+   "text": "Un vino dolce da imperatori."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
