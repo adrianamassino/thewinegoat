@@ -4,83 +4,76 @@
  "topic": "chianti",
  "labels": {
   "a1": "Chianti Classico",
-  "a2": "confini fissati dal 1716",
+  "a2": "suoli, livelli e UGA",
   "end1": "Galestro, alberese",
-  "end2": "e Sangiovese"
+  "end2": "e Gran Selezione"
  },
  "anchors": {},
  "lines": [
   {
    "i": 0,
    "scene": "hook",
-   "text": "Nel 1716 il granduca di Toscana, Cosimo III, con un bando fissò i confini del Chianti: una delle prime zone del vino delimitate al mondo.",
+   "text": "Il Chianti Classico ha tre livelli di qualità, e al vertice c’è la Gran Selezione.",
    "t": 0.35,
-   "d": 9.074
+   "d": 4.48
   },
   {
    "i": 1,
-   "scene": "today",
-   "text": "Oggi quella zona è il Chianti Classico: circa 70.000 ettari tra Firenze e Siena.",
-   "t": 9.844,
-   "d": 4.964
+   "scene": "where",
+   "text": "La zona è tra Firenze e Siena: un territorio di circa 70.000 ettari.",
+   "t": 5.25,
+   "d": 4.603
   },
   {
    "i": 2,
-   "scene": "sangiovese",
-   "text": "L’uva principale è il Sangiovese: almeno l’80% del vino.",
-   "t": 15.228,
-   "d": 4.174
-  },
-  {
-   "i": 3,
    "scene": "soils",
    "text": "I suoli tipici sono due: il galestro, che si sbriciola, e l’alberese, un calcare duro.",
-   "t": 19.822,
+   "t": 10.273,
    "d": 5.925
   },
   {
+   "i": 3,
+   "scene": "aging",
+   "text": "L’Annata invecchia almeno 12 mesi, la Riserva almeno 24, la Gran Selezione almeno 30.",
+   "t": 16.618,
+   "d": 6.038
+  },
+  {
    "i": 4,
-   "scene": "levels",
-   "text": "Ci sono tre livelli: Annata, Riserva e Gran Selezione.",
-   "t": 26.166,
-   "d": 3.879
+   "scene": "estate",
+   "text": "E la Gran Selezione si fa solo con uve della propria tenuta.",
+   "t": 23.075,
+   "d": 3.134
   },
   {
    "i": 5,
-   "scene": "gransel",
-   "text": "La Gran Selezione invecchia almeno 30 mesi, e si fa solo con uve della tenuta.",
-   "t": 30.465,
-   "d": 4.535
-  },
-  {
-   "i": 6,
    "scene": "uga",
    "text": "Sulla sua etichetta può comparire una delle 11 «unità geografiche aggiuntive», come Panzano o Lamole.",
-   "t": 35.42,
+   "t": 26.63,
    "d": 6.156
   },
   {
-   "i": 7,
+   "i": 6,
    "scene": "pay",
-   "text": "Galestro, alberese e Sangiovese: questo è il Chianti Classico.",
-   "t": 41.997,
-   "d": 4.334
+   "text": "Galestro, alberese e Gran Selezione: questo è il Chianti Classico.",
+   "t": 33.206,
+   "d": 4.69
   },
   {
-   "i": 8,
+   "i": 7,
    "scene": "ask",
    "text": "Lo sapevi?",
-   "t": 47.031,
+   "t": 38.596,
    "d": 0.902
   },
   {
-   "i": 9,
+   "i": 8,
    "scene": "end",
    "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
-   "t": 48.833,
+   "t": 40.398,
    "d": 5.154
   }
  ],
- "dur": 57.19,
- "voiceEnd": 53.99
+ "dur": 48.75,
+ "voiceEnd": 45.55
 }
