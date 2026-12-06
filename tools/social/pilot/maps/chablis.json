@@ -1,0 +1,49 @@
+{
+ "var": "CHABLISMAP",
+ "boxes": {
+  "cb": {
+   "lon": [
+    2.7,
+    5.7
+   ],
+   "lat": [
+    46.1,
+    48.45
+   ],
+   "w": 1000,
+   "tol": 0.001,
+   "countries": [
+    "FRA"
+   ],
+   "regions": {},
+   "provinces": {
+    "FRA": [
+     "Yonne",
+     "Côte-d'Or",
+     "Saône-et-Loire",
+     "Nièvre",
+     "Aube",
+     "Loiret"
+    ]
+   },
+   "rivers": [
+    "Yonne",
+    "Loire"
+   ],
+   "pts": {
+    "chablis": [
+     3.799,
+     47.814
+    ],
+    "auxerre": [
+     3.567,
+     47.798
+    ],
+    "dijon": [
+     5.041,
+     47.322
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "var": "BRUNELLOMAP",
+ "boxes": {
+  "bm": {
+   "lon": [
+    10.75,
+    12.05
+   ],
+   "lat": [
+    42.65,
+    43.5
+   ],
+   "w": 1000,
+   "tol": 0.0008,
+   "countries": [
+    "ITA"
+   ],
+   "regions": {
+    "ITA": [
+     "Toscana"
+    ]
+   },
+   "provinces": {
+    "ITA": [
+     "Siena",
+     "Grosseto",
+     "Arezzo"
+    ]
+   },
+   "rivers": [],
+   "pts": {
+    "montalcino": [
+     11.489,
+     43.058
+    ],
+    "siena": [
+     11.331,
+     43.318
+    ]
+   }
+  }
+ }
+}

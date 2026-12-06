@@ -1,0 +1,48 @@
+{
+ "var": "SANCERREMAP",
+ "boxes": {
+  "sc2": {
+   "lon": [
+    0.3,
+    3.5
+   ],
+   "lat": [
+    46.85,
+    48.1
+   ],
+   "w": 1000,
+   "tol": 0.001,
+   "countries": [
+    "FRA"
+   ],
+   "regions": {},
+   "provinces": {
+    "FRA": [
+     "Cher",
+     "Loiret",
+     "Nièvre",
+     "Loir-et-Cher",
+     "Indre",
+     "Indre-et-Loire"
+    ]
+   },
+   "rivers": [
+    "Loire"
+   ],
+   "pts": {
+    "sancerre": [
+     2.837,
+     47.331
+    ],
+    "orleans": [
+     1.909,
+     47.903
+    ],
+    "tours": [
+     0.688,
+     47.394
+    ]
+   }
+  }
+ }
+}
