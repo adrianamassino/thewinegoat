@@ -1,0 +1,61 @@
+{
+ "var": "INGHILTERRAMAP",
+ "boxes": {
+  "en": {
+   "lon": [
+    -2.4,
+    5.0
+   ],
+   "lat": [
+    48.7,
+    51.95
+   ],
+   "w": 1000,
+   "tol": 0.002,
+   "countries": [
+    "GBR",
+    "FRA",
+    "BEL"
+   ],
+   "regions": {},
+   "provinces": {
+    "GBR": [
+     "Kent",
+     "Medway",
+     "East Sussex",
+     "West Sussex",
+     "Brighton and Hove",
+     "Hampshire"
+    ],
+    "FRA": [
+     "Marne"
+    ]
+   },
+   "rivers": [
+    "Thames"
+   ],
+   "pts": {
+    "dover": [
+     1.3134,
+     51.1279
+    ],
+    "london": [
+     -0.1276,
+     51.5072
+    ],
+    "reims": [
+     4.0317,
+     49.2583
+    ],
+    "epernay": [
+     3.9545,
+     49.0402
+    ],
+    "calais": [
+     1.8587,
+     50.9513
+    ]
+   }
+  }
+ }
+}

@@ -11,15 +11,15 @@
   "grapes": "Chardonnay · Pinot Noir · Pinot Meunier",
   "method": "metodo classico: seconda fermentazione in bottiglia",
   "house": "una casa dello Champagne ha piantato nel Kent",
-  "british": "English wine: uva inglese · British wine: mosto importato",
+  "british": "English wine: uva inglese · British wine: concentrato importato",
   "end1": "Bollicine inglesi",
   "end2": "sul gesso"
  },
  "lines": [
   {
    "scene": "hook",
-   "text": "Anche l’Inghilterra ha le sue bollicine: nascono soprattutto nel sud, come nel Sussex e il Kent.",
-   "say": "Anche l’Inghilterra ha le sue bollicine: nascono soprattutto nel sud, come nel <lang xml:lang=\"en-GB\">Sussex</lang> e il <lang xml:lang=\"en-GB\">Kent</lang>."
+   "text": "Anche l’Inghilterra ha le sue bollicine: nascono soprattutto nel sud, come nel Sussex e nel Kent.",
+   "say": "Anche l’Inghilterra ha le sue bollicine: nascono soprattutto nel sud, come nel <lang xml:lang=\"en-GB\">Sussex</lang> e nel <lang xml:lang=\"en-GB\">Kent</lang>."
   },
   {
    "scene": "chalk",
@@ -46,8 +46,8 @@
   },
   {
    "scene": "british",
-   "text": "Attenzione all’etichetta: l’English wine si fa con uva inglese; il British wine con mosto concentrato importato.",
-   "say": "Attenzione all’etichetta: l’<lang xml:lang=\"en-GB\">English wine</lang> si fa con uva inglese; il <lang xml:lang=\"en-GB\">British wine</lang> con mosto concentrato importato."
+   "text": "Attenzione all’etichetta: l’English wine si fa con uva inglese; il British wine con concentrato d’uva importato.",
+   "say": "Attenzione all’etichetta: l’<lang xml:lang=\"en-GB\">English wine</lang> si fa con uva inglese; il <lang xml:lang=\"en-GB\">British wine</lang> con concentrato d’uva importato."
   },
   {
    "scene": "pay",

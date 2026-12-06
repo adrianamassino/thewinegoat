@@ -1,10 +1,10 @@
 {
- "note": "reel inghilterra (it)",
+ "note": "reel inghilterra (it) fixes",
  "clips": [
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Anche l’Inghilterra ha le sue bollicine: nascono soprattutto nel sud, come nel <lang xml:lang=\"en-GB\">Sussex</lang> e il <lang xml:lang=\"en-GB\">Kent</lang>.",
-   "ssml": "Anche l’Inghilterra ha le sue bollicine: nascono soprattutto nel sud, come nel <lang xml:lang=\"en-GB\">Sussex</lang> e il <lang xml:lang=\"en-GB\">Kent</lang>."
+   "text": "Anche l’Inghilterra ha le sue bollicine: nascono soprattutto nel sud, come nel <lang xml:lang=\"en-GB\">Sussex</lang> e nel <lang xml:lang=\"en-GB\">Kent</lang>.",
+   "ssml": "Anche l’Inghilterra ha le sue bollicine: nascono soprattutto nel sud, come nel <lang xml:lang=\"en-GB\">Sussex</lang> e nel <lang xml:lang=\"en-GB\">Kent</lang>."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
@@ -31,8 +31,8 @@
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",
-   "text": "Attenzione all’etichetta: l’<lang xml:lang=\"en-GB\">English wine</lang> si fa con uva inglese; il <lang xml:lang=\"en-GB\">British wine</lang> con mosto concentrato importato.",
-   "ssml": "Attenzione all’etichetta: l’<lang xml:lang=\"en-GB\">English wine</lang> si fa con uva inglese; il <lang xml:lang=\"en-GB\">British wine</lang> con mosto concentrato importato."
+   "text": "Attenzione all’etichetta: l’<lang xml:lang=\"en-GB\">English wine</lang> si fa con uva inglese; il <lang xml:lang=\"en-GB\">British wine</lang> con concentrato d’uva importato.",
+   "ssml": "Attenzione all’etichetta: l’<lang xml:lang=\"en-GB\">English wine</lang> si fa con uva inglese; il <lang xml:lang=\"en-GB\">British wine</lang> con concentrato d’uva importato."
   },
   {
    "voice": "it-IT-IsabellaMultilingualNeural",

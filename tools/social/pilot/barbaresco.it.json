@@ -8,7 +8,7 @@
   "a2": "l’altro grande Nebbiolo",
   "comuni": "Barbaresco · Neive · Treiso · parte di Alba",
   "tanaro": "colline sul fiume Tanaro",
-  "aging": "almeno 26 mesi · di cui 9 in legno",
+  "aging": "almeno 26 mesi · di cui 9 nel legno",
   "riserva": "Riserva: almeno 50 mesi",
   "mga": "66 menzioni geografiche aggiuntive",
   "docg": "DOCG dal 1980",
@@ -18,12 +18,13 @@
  "lines": [
   {
    "scene": "hook",
-   "text": "Vicino al Barolo c’è un altro grande rosso fatto solo con il Nebbiolo: il Barbaresco."
+   "text": "Vicino al Barolo c’è un altro grande rosso fatto solo con il Nebbiolo: il Barbaresco.",
+   "say": "Vicino al Barolo c’è un altro grande rosso fatto solo con il Nebbiolo: il Barbarésco."
   },
   {
    "scene": "comuni",
-   "text": "Nasce in quattro comuni: Barbaresco, Neive, Treiso e una parte di Alba.",
-   "say": "Nasce in quattro comuni: Barbaresco, <sub alias=\"Nèive\">Neive</sub>, <sub alias=\"Trèiso\">Treiso</sub> e una parte di Alba."
+   "text": "Nasce in quattro comuni, tra cui Barbaresco, Neive e, in parte, Alba.",
+   "say": "Nasce in quattro comuni, tra cui Barbarésco, <sub alias=\"Nèive\">Neive</sub> e, in parte, Alba."
   },
   {
    "scene": "tanaro",
@@ -32,8 +33,8 @@
   },
   {
    "scene": "aging",
-   "text": "Deve invecchiare almeno 26 mesi, di cui nove in legno: un anno in meno del Barolo.",
-   "say": "Deve invecchiare almeno ventisei mesi, di cui nove in legno: un anno in meno del Barolo."
+   "text": "Deve invecchiare almeno 26 mesi, di cui nove nel legno: un anno in meno del Barolo.",
+   "say": "Deve invecchiare almeno ventisei mesi, di cui nove nel legno: un anno in meno del Barolo."
   },
   {
    "scene": "riserva",
