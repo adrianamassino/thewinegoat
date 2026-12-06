@@ -60,7 +60,7 @@ function shDocg(t) { bgPaper(t, .12); bottleB(340, 1000, 1.45, pop(t, S.docg + .
   const kb = pop(t, S.docg + .05, .45); if (kb > 0) { c.save(); c.translate(340, 1000); const z = 1.45 * Math.min(kb, 1.05); c.scale(z, z); txt('Vernaccia', 0, 40, 21, { serif: true, w: 800, col: K.ink }); txt('Serrapetrona', 0, 72, 16, { serif: true, w: 800, col: K.ink }); c.restore(); }
   calendarPage(780, 760, .6, pop(t, T.y04 - .5, .45), '2004', ''); stamp('DOCG', 780, 1160, pop(t, T.y04 - .2, .4), -.1); }
 function shPay(t) { const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#1c1420'); g.addColorStop(1, '#3a1a2a'); c.fillStyle = g; c.fillRect(0, 0, W, H);
-  for (let i = 0; i < 22; i++) sparkle(80 + rnd(i) * 920, 760 + rnd(i + 3) * 860, .4 + .4 * Math.sin(t * 2 + i), 6, 16); redFlute(540, 1330, 1.3, 1, t);
+  for (let i = 0; i < 22; i++) sparkle(80 + rnd(i) * 920, 760 + rnd(i + 3) * 860, .4 + .4 * Math.sin(t * 2 + i), 6, 16); redFlute(540, 1240, 1.0, 1, t);
   for (let i = 0; i < 3; i++) { c.save(); c.globalAlpha = .9; disc(300 + i * 240, 900, 40, { bg: K.wine, ring: K.goldL }); txt(String(i + 1), 300 + i * 240, 904, 40, { serif: true, w: 800, col: K.foam }); c.restore(); }
   payTitle(TX.end1, TX.end2, t, S.pay - .1, T.p2 - .5); }
 function meterH(x, y, w, v, k, col, ticks) { if (k <= 0) return; c.save(); c.globalAlpha = Math.min(1, k); c.fillStyle = 'rgba(122,83,32,.15)'; rr(x, y - 34, w, 68, 34); c.fill(); c.fillStyle = col; rr(x, y - 34, Math.max(68, w * v), 68, 34); c.fill();

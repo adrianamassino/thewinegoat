@@ -70,6 +70,6 @@ function shDo(t) { bgPaper(t, .12); bottleB(340, 1000, 1.45, pop(t, S.do + .05, 
   const kb = pop(t, S.do + .05, .45); if (kb > 0) { c.save(); c.translate(340, 1000); const z = 1.45 * Math.min(kb, 1.05); c.scale(z, z); txt('Ribeira', 0, 40, 22, { serif: true, w: 800, col: K.ink }); txt('Sacra', 0, 72, 22, { serif: true, w: 800, col: K.ink }); c.restore(); }
   calendarPage(780, 760, .6, pop(t, T.y96 - .5, .45), '1996', ''); stamp('DO', 780, 1160, pop(t, T.y96 - .2, .4), -.1); }
 function shPay(t) { canyon(0, 0, W, H, 1, t, { dark: true }); for (let i = 0; i < 22; i++) sparkle(80 + rnd(i) * 920, 760 + rnd(i + 3) * 860, .4 + .4 * Math.sin(t * 2 + i), 6, 16);
-  glass(760, 1300, .8, '#8a2a4a', '#3a0a1e', .5, t); payTitle(TX.end1, TX.end2, t, S.pay - .1, T.p2 - .5); }
+  glass(760, 1240, .8, '#8a2a4a', '#3a0a1e', .5, t); payTitle(TX.end1, TX.end2, t, S.pay - .1, T.p2 - .5); }
 SH = [[0, shHook, 0, 1], [S.where - .05, shWhere, 0, 0], [S.canyons - .05, shCanyons, 0, 1], [S.socalcos - .05, shSocalcos, 0, 1], [S.slope - .05, shSlope, 0, 1], [S.grape - .05, shGrape, 0, 1],
   [S.name - .05, shName, 0, 1], [S.do - .05, shDo, 0, 1], [S.pay - .05, shPay, 1, 0], [S.ask, shAsk, 0, 1], [S.end, shEnd, 0, 1]].filter((s) => s[0] < BIG / 2);
