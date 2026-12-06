@@ -1,0 +1,100 @@
+{
+ "id": "wachau",
+ "lang": "it",
+ "topic": "wachau",
+ "labels": {
+  "a1": "Wachau",
+  "a2": "tre nomi per i bianchi del Danubio",
+  "three": "Steinfeder · Federspiel · Smaragd",
+  "stein": "Steinfeder: fino a 11,5 gradi · un’erba delle terrazze",
+  "feder": "Federspiel: fino a 12,5 · il richiamo del falco",
+  "smaragd": "Smaragd: almeno 12,5 · la lucertola smeraldo",
+  "dry": "tutti secchi, senza legno",
+  "grapes": "Grüner Veltliner · Riesling",
+  "unesco": "patrimonio dell’umanità · 2000",
+  "end1": "Tre nomi,",
+  "end2": "tre stili di bianco"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In Austria, lungo il Danubio, i bianchi della Wachau hanno nomi presi dalla natura.",
+   "t": 0.35,
+   "d": 4.788
+  },
+  {
+   "i": 1,
+   "scene": "three",
+   "text": "Sono tre categorie: Steinfeder, Federspiel e Smaragd.",
+   "t": 5.558,
+   "d": 3.923
+  },
+  {
+   "i": 2,
+   "scene": "stein",
+   "text": "Lo Steinfeder ha al massimo 11,5 gradi, e prende il nome da un’erba delle terrazze.",
+   "t": 9.902,
+   "d": 5.007
+  },
+  {
+   "i": 3,
+   "scene": "feder",
+   "text": "Il Federspiel arriva a 12,5: il nome viene dalla falconeria, era il richiamo per far tornare il falco.",
+   "t": 15.329,
+   "d": 6.561
+  },
+  {
+   "i": 4,
+   "scene": "smaragd",
+   "text": "Lo Smaragd ha almeno 12,5 gradi, e si chiama come la lucertola verde smeraldo.",
+   "t": 22.31,
+   "d": 5.07
+  },
+  {
+   "i": 5,
+   "scene": "dry",
+   "text": "Sono tutti vini secchi, senza note di legno.",
+   "t": 27.8,
+   "d": 2.947
+  },
+  {
+   "i": 6,
+   "scene": "grapes",
+   "text": "Le uve più famose sono Grüner Veltliner e Riesling.",
+   "t": 31.166,
+   "d": 3.122
+  },
+  {
+   "i": 7,
+   "scene": "unesco",
+   "text": "E dal 2000 il paesaggio della Wachau è patrimonio dell’umanità.",
+   "t": 34.708,
+   "d": 3.403
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Tre nomi, tre stili di bianco.",
+   "t": 38.532,
+   "d": 2.251
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 41.483,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 43.284,
+   "d": 5.154
+  }
+ ],
+ "dur": 51.64,
+ "voiceEnd": 48.44
+}

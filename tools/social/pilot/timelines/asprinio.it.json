@@ -1,0 +1,108 @@
+{
+ "id": "asprinio",
+ "lang": "it",
+ "topic": "asprinio",
+ "labels": {
+  "a1": "Asprinio di Aversa",
+  "a2": "la vendemmia a dieci metri",
+  "tree": "viti sui pioppi, da un albero all’altro",
+  "height": "oltre 10 metri",
+  "name": "l’alberata",
+  "ladder": "lo scalillo: una scala lunga e leggera",
+  "basket": "la fescina: base a punta",
+  "etruschi": "una tradizione etrusca, si dice",
+  "area": "anni Sessanta: 16.000 ettari · oggi meno di 200",
+  "doc": "DOC Aversa · 1993",
+  "end1": "Un vino",
+  "end2": "che si vendemmia in alto"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In Campania c’è un vino che si vendemmia a dieci metri d’altezza: l’Asprinio di Aversa.",
+   "t": 0.35,
+   "d": 4.823
+  },
+  {
+   "i": 1,
+   "scene": "tree",
+   "text": "Le viti si arrampicano sui pioppi, e passano da un albero all’altro.",
+   "t": 5.593,
+   "d": 4.116
+  },
+  {
+   "i": 2,
+   "scene": "height",
+   "text": "Così le piante possono superare i dieci metri.",
+   "t": 10.13,
+   "d": 2.56
+  },
+  {
+   "i": 3,
+   "scene": "name",
+   "text": "Questo modo di coltivare si chiama alberata.",
+   "t": 13.109,
+   "d": 2.342
+  },
+  {
+   "i": 4,
+   "scene": "ladder",
+   "text": "La vendemmia si fa solo con lo scalillo, una scala lunga e leggera.",
+   "t": 15.871,
+   "d": 3.981
+  },
+  {
+   "i": 5,
+   "scene": "basket",
+   "text": "E l’uva finisce nella fescina, un cesto con la base a punta.",
+   "t": 20.272,
+   "d": 3.608
+  },
+  {
+   "i": 6,
+   "scene": "etruschi",
+   "text": "Secondo la tradizione, sposare le viti ai pioppi è un’usanza che risale agli Etruschi.",
+   "t": 24.299,
+   "d": 4.886
+  },
+  {
+   "i": 7,
+   "scene": "area",
+   "text": "Negli anni Sessanta le alberate coprivano circa 16.000 ettari; oggi meno di 200.",
+   "t": 29.605,
+   "d": 5.422
+  },
+  {
+   "i": 8,
+   "scene": "doc",
+   "text": "La DOC Aversa è nata nel 1993.",
+   "t": 35.447,
+   "d": 3.074
+  },
+  {
+   "i": 9,
+   "scene": "pay",
+   "text": "Un vino che si vendemmia in alto.",
+   "t": 38.941,
+   "d": 1.946
+  },
+  {
+   "i": 10,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 41.587,
+   "d": 0.902
+  },
+  {
+   "i": 11,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 43.389,
+   "d": 5.154
+  }
+ ],
+ "dur": 51.74,
+ "voiceEnd": 48.54
+}

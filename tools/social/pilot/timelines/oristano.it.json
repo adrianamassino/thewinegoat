@@ -1,0 +1,100 @@
+{
+ "id": "oristano",
+ "lang": "it",
+ "topic": "oristano",
+ "labels": {
+  "a1": "Vernaccia di Oristano",
+  "a2": "il vino sotto il velo",
+  "doc": "1971: la prima DOC della Sardegna",
+  "grape": "solo uva Vernaccia · valle del Tirso",
+  "barrels": "botti di rovere o castagno, non del tutto piene",
+  "flor": "il flor: un velo di lieviti",
+  "sherry": "come uno Sherry Fino, ma di solito non fortificato",
+  "ageing": "Superiore: 3 anni · Riserva: 4 anni",
+  "zone": "20 comuni · provincia di Oristano",
+  "end1": "Un vino",
+  "end2": "che cresce sotto un velo"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In Sardegna c’è un vino che invecchia sotto un velo di lieviti: la Vernaccia di Oristano.",
+   "t": 0.35,
+   "d": 4.717
+  },
+  {
+   "i": 1,
+   "scene": "doc",
+   "text": "Nel 1971 è stata la prima DOC della Sardegna.",
+   "t": 5.487,
+   "d": 3.548
+  },
+  {
+   "i": 2,
+   "scene": "grape",
+   "text": "Si fa solo con uva Vernaccia, nella bassa valle del Tirso.",
+   "t": 9.455,
+   "d": 3.325
+  },
+  {
+   "i": 3,
+   "scene": "barrels",
+   "text": "Il vino matura in botti di rovere o di castagno, lasciate non del tutto piene.",
+   "t": 13.2,
+   "d": 4.491
+  },
+  {
+   "i": 4,
+   "scene": "flor",
+   "text": "In superficie si forma da sola una pellicola di lieviti: il flor.",
+   "t": 18.111,
+   "d": 4.114
+  },
+  {
+   "i": 5,
+   "scene": "sherry",
+   "text": "È un affinamento simile a quello dello Sherry Fino, ma di solito il vino non viene fortificato.",
+   "t": 22.645,
+   "d": 4.994
+  },
+  {
+   "i": 6,
+   "scene": "ageing",
+   "text": "Il Superiore matura almeno tre anni, la Riserva almeno quattro.",
+   "t": 28.059,
+   "d": 3.815
+  },
+  {
+   "i": 7,
+   "scene": "zone",
+   "text": "La zona comprende venti comuni della provincia di Oristano.",
+   "t": 32.294,
+   "d": 3.306
+  },
+  {
+   "i": 8,
+   "scene": "pay",
+   "text": "Un vino che cresce sotto un velo.",
+   "t": 36.02,
+   "d": 1.882
+  },
+  {
+   "i": 9,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 38.602,
+   "d": 0.902
+  },
+  {
+   "i": 10,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 40.404,
+   "d": 5.154
+  }
+ ],
+ "dur": 48.76,
+ "voiceEnd": 45.56
+}

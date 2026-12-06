@@ -1,0 +1,108 @@
+{
+ "id": "lacryma",
+ "lang": "it",
+ "topic": "lacryma",
+ "labels": {
+  "a1": "Lacryma Christi",
+  "a2": "il vino del Vesuvio",
+  "name": "«lacrime di Cristo» · una leggenda",
+  "doc": "DOC Vesuvio · 1983",
+  "rosso": "rosso: Piedirosso almeno 50%",
+  "bianco": "bianco: Caprettone o Coda di Volpe almeno 45%",
+  "alcohol": "almeno 12 gradi",
+  "soil": "sabbia vulcanica · pomici · lapilli",
+  "water": "suoli che trattengono l’umidità",
+  "styles": "anche spumante e liquoroso",
+  "end1": "Un vino",
+  "end2": "nato dal vulcano"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Sulle pendici del Vesuvio c’è un vino con un nome sacro: il Lacryma Christi.",
+   "t": 0.35,
+   "d": 4.308
+  },
+  {
+   "i": 1,
+   "scene": "name",
+   "text": "Il nome vuol dire «lacrime di Cristo»: secondo una leggenda, le viti nacquero dove caddero le sue lacrime.",
+   "t": 5.078,
+   "d": 6.065
+  },
+  {
+   "i": 2,
+   "scene": "doc",
+   "text": "Fa parte della DOC Vesuvio, nata nel 1983.",
+   "t": 11.563,
+   "d": 3.803
+  },
+  {
+   "i": 3,
+   "scene": "rosso",
+   "text": "Il rosso è almeno per metà Piedirosso.",
+   "t": 15.785,
+   "d": 2.309
+  },
+  {
+   "i": 4,
+   "scene": "bianco",
+   "text": "Il bianco è almeno al 45% Caprettone o Coda di Volpe.",
+   "t": 18.515,
+   "d": 4.14
+  },
+  {
+   "i": 5,
+   "scene": "alcohol",
+   "text": "E deve avere almeno 12 gradi, più del semplice Vesuvio.",
+   "t": 23.075,
+   "d": 3.568
+  },
+  {
+   "i": 6,
+   "scene": "soil",
+   "text": "Le vigne crescono su sabbia vulcanica, pomici e lapilli.",
+   "t": 27.063,
+   "d": 3.71
+  },
+  {
+   "i": 7,
+   "scene": "water",
+   "text": "Sono suoli che trattengono l’umidità.",
+   "t": 31.193,
+   "d": 2.158
+  },
+  {
+   "i": 8,
+   "scene": "styles",
+   "text": "E c’è anche in versione spumante e liquorosa.",
+   "t": 33.771,
+   "d": 2.425
+  },
+  {
+   "i": 9,
+   "scene": "pay",
+   "text": "Un vino nato dal vulcano.",
+   "t": 36.616,
+   "d": 1.583
+  },
+  {
+   "i": 10,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 38.9,
+   "d": 0.902
+  },
+  {
+   "i": 11,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 40.702,
+   "d": 5.154
+  }
+ ],
+ "dur": 49.06,
+ "voiceEnd": 45.86
+}
