@@ -1,0 +1,86 @@
+{
+ "id": "tasmania",
+ "lang": "it",
+ "topic": "tasmania",
+ "labels": {
+  "a1": "Tasmania",
+  "a2": "l’isola delle bollicine",
+  "end1": "Un’isola fresca,",
+  "end2": "una terra di bollicine"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "A sud dell’Australia, al di là del mare, c’è un’isola fresca e ventosa: la Tasmania.",
+   "t": 0.35,
+   "d": 5.325
+  },
+  {
+   "i": 1,
+   "scene": "south",
+   "text": "È la zona del vino più a sud di tutta l’Australia.",
+   "t": 6.095,
+   "d": 2.803
+  },
+  {
+   "i": 2,
+   "scene": "climate",
+   "text": "Il clima è fresco e marittimo: da ovest soffiano i venti dell’Oceano Antartico.",
+   "t": 9.318,
+   "d": 4.844
+  },
+  {
+   "i": 3,
+   "scene": "cuttings",
+   "text": "Fu tra le prime regioni australiane a piantare viti: da qui partirono le talee per i primi vigneti di Victoria e dell’Australia Meridionale.",
+   "t": 14.582,
+   "d": 7.451
+  },
+  {
+   "i": 4,
+   "scene": "size",
+   "text": "Oggi le sue vigne sono circa 2.100 ettari.",
+   "t": 22.453,
+   "d": 2.899
+  },
+  {
+   "i": 5,
+   "scene": "pinot",
+   "text": "L’uva più coltivata è il Pinot Nero, seguita dallo Chardonnay.",
+   "t": 25.772,
+   "d": 3.704
+  },
+  {
+   "i": 6,
+   "scene": "bubbles",
+   "text": "E il clima fresco la rende una terra di bollicine: più del 40% del suo vino è spumante.",
+   "t": 29.896,
+   "d": 5.376
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Un’isola fresca, una terra di bollicine.",
+   "t": 35.691,
+   "d": 2.886
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 39.278,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 41.08,
+   "d": 5.154
+  }
+ ],
+ "dur": 49.43,
+ "voiceEnd": 46.23
+}

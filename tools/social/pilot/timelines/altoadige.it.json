@@ -1,0 +1,86 @@
+{
+ "id": "altoadige",
+ "lang": "it",
+ "topic": "altoadige",
+ "labels": {
+  "a1": "Alto Adige",
+  "a2": "vino di montagna in due lingue",
+  "end1": "Vino di montagna,",
+  "end2": "in due lingue"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Tra le Alpi, al confine con l’Austria, c’è una delle zone del vino più a nord d’Italia: l’Alto Adige.",
+   "t": 0.35,
+   "d": 6.244
+  },
+  {
+   "i": 1,
+   "scene": "lang",
+   "text": "Qui si parla italiano e tedesco: in tedesco si chiama Südtirol.",
+   "t": 7.014,
+   "d": 4.249
+  },
+  {
+   "i": 2,
+   "scene": "size",
+   "text": "Le vigne sono circa 5.600 ettari, e quasi tutto il vino, il 98%, è DOC.",
+   "t": 11.683,
+   "d": 6.451
+  },
+  {
+   "i": 3,
+   "scene": "altitude",
+   "text": "Salgono da 200 metri fino a circa un chilometro d’altezza.",
+   "t": 18.554,
+   "d": 3.427
+  },
+  {
+   "i": 4,
+   "scene": "sun",
+   "text": "Le Alpi la proteggono dai venti freddi del nord, e ci sono circa 300 giorni di sole l’anno.",
+   "t": 22.401,
+   "d": 5.262
+  },
+  {
+   "i": 5,
+   "scene": "white",
+   "text": "Il 64% del vino è bianco.",
+   "t": 28.083,
+   "d": 2.665
+  },
+  {
+   "i": 6,
+   "scene": "reds",
+   "text": "E tra i rossi tipici ci sono la Schiava e il Lagrein.",
+   "t": 31.168,
+   "d": 2.848
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Vino di montagna, in due lingue.",
+   "t": 34.435,
+   "d": 2.336
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 37.471,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 39.273,
+   "d": 5.154
+  }
+ ],
+ "dur": 47.63,
+ "voiceEnd": 44.43
+}

@@ -1,0 +1,79 @@
+{
+ "id": "vinhedos",
+ "lang": "it",
+ "topic": "vinhedos",
+ "labels": {
+  "a1": "Vale dos Vinhedos",
+  "a2": "il vino del Brasile",
+  "end1": "Merlot e bollicine,",
+  "end2": "con radici italiane"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Nel sud del Brasile, tra le colline della Serra Gaúcha, c’è la valle che ha fatto la storia del vino brasiliano: la Vale dos Vinhedos.",
+   "t": 0.35,
+   "d": 7.524
+  },
+  {
+   "i": 1,
+   "scene": "italians",
+   "text": "Dal 1875 qui arrivarono immigrati italiani, dal Veneto e dal Trentino, e cominciarono a fare vino.",
+   "t": 8.294,
+   "d": 7.05
+  },
+  {
+   "i": 2,
+   "scene": "ip",
+   "text": "Nel 2002 è diventata la prima indicazione geografica del Brasile.",
+   "t": 15.764,
+   "d": 3.891
+  },
+  {
+   "i": 3,
+   "scene": "do",
+   "text": "E nel 2012, la prima denominazione d’origine del Paese.",
+   "t": 20.075,
+   "d": 3.973
+  },
+  {
+   "i": 4,
+   "scene": "grapes",
+   "text": "Per i rossi l’uva simbolo è il Merlot; per i bianchi, lo Chardonnay.",
+   "t": 24.468,
+   "d": 4.15
+  },
+  {
+   "i": 5,
+   "scene": "bubbles",
+   "text": "E qui nascono anche spumanti fatti con il metodo classico.",
+   "t": 29.038,
+   "d": 3.206
+  },
+  {
+   "i": 6,
+   "scene": "pay",
+   "text": "Merlot e bollicine, con radici italiane.",
+   "t": 32.664,
+   "d": 2.876
+  },
+  {
+   "i": 7,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 36.24,
+   "d": 0.902
+  },
+  {
+   "i": 8,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 38.042,
+   "d": 5.154
+  }
+ ],
+ "dur": 46.4,
+ "voiceEnd": 43.2
+}

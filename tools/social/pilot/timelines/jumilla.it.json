@@ -1,0 +1,86 @@
+{
+ "id": "jumilla",
+ "lang": "it",
+ "topic": "jumilla",
+ "labels": {
+  "a1": "Jumilla",
+  "a2": "la terra della Monastrell",
+  "end1": "Monastrell,",
+  "end2": "sole e altopiani"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Nel sud-est della Spagna, tra Murcia e Albacete, c’è la terra della Monastrell: Jumilla.",
+   "t": 0.35,
+   "d": 5.549
+  },
+  {
+   "i": 1,
+   "scene": "do",
+   "text": "È una denominazione d’origine dal 1966.",
+   "t": 6.319,
+   "d": 3.497
+  },
+  {
+   "i": 2,
+   "scene": "monastrell",
+   "text": "La Monastrell copre più dell’85% delle vigne.",
+   "t": 10.237,
+   "d": 3.376
+  },
+  {
+   "i": 3,
+   "scene": "altitude",
+   "text": "Le vigne stanno tra 400 e 800 metri, e piove pochissimo: circa 300 millimetri l’anno.",
+   "t": 14.033,
+   "d": 6.288
+  },
+  {
+   "i": 4,
+   "scene": "sun",
+   "text": "In compenso, il sole splende per più di 3.000 ore l’anno.",
+   "t": 20.741,
+   "d": 3.703
+  },
+  {
+   "i": 5,
+   "scene": "phyl",
+   "text": "La fillossera arrivò qui solo nel 1989: fino ad allora, le viti crescevano senza innesto.",
+   "t": 24.864,
+   "d": 6.376
+  },
+  {
+   "i": 6,
+   "scene": "drop",
+   "text": "In cinque anni, la produzione crollò del 60%.",
+   "t": 31.661,
+   "d": 3.781
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Monastrell, sole e altopiani.",
+   "t": 35.862,
+   "d": 2.369
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 38.931,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 40.733,
+   "d": 5.154
+  }
+ ],
+ "dur": 49.09,
+ "voiceEnd": 45.89
+}

@@ -1,0 +1,86 @@
+{
+ "id": "hawkesbay",
+ "lang": "it",
+ "topic": "hawkesbay",
+ "labels": {
+  "a1": "Hawke’s Bay",
+  "a2": "sole e grandi rossi",
+  "end1": "Sole, ghiaia",
+  "end2": "e grandi rossi"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Sulla costa est della Nuova Zelanda, nell’Isola del Nord, c’è una zona di sole e di grandi rossi: Hawke’s Bay.",
+   "t": 0.35,
+   "d": 6.479
+  },
+  {
+   "i": 1,
+   "scene": "y1851",
+   "text": "Qui le prime viti furono piantate nel 1851, da missionari maristi.",
+   "t": 7.249,
+   "d": 4.898
+  },
+  {
+   "i": 2,
+   "scene": "second",
+   "text": "Oggi è la seconda zona del vino della Nuova Zelanda per grandezza.",
+   "t": 12.567,
+   "d": 3.536
+  },
+  {
+   "i": 3,
+   "scene": "sun",
+   "text": "Il clima è temperato, con tanto sole.",
+   "t": 16.522,
+   "d": 2.631
+  },
+  {
+   "i": 4,
+   "scene": "soils",
+   "text": "Vicino alla costa e lungo i fiumi ci sono terreni di ghiaia e di sassi, che drenano bene.",
+   "t": 19.574,
+   "d": 4.992
+  },
+  {
+   "i": 5,
+   "scene": "reds",
+   "text": "È famosa per i rossi con le uve di Bordeaux, come Merlot e Cabernet, e per il Syrah.",
+   "t": 24.985,
+   "d": 4.892
+  },
+  {
+   "i": 6,
+   "scene": "chard",
+   "text": "E tra i bianchi, per lo Chardonnay.",
+   "t": 30.297,
+   "d": 2.175
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Sole, ghiaia e grandi rossi.",
+   "t": 32.893,
+   "d": 2.378
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 35.971,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 37.773,
+   "d": 5.154
+  }
+ ],
+ "dur": 46.13,
+ "voiceEnd": 42.93
+}
