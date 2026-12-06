@@ -1,0 +1,79 @@
+{
+ "id": "okanagan",
+ "lang": "it",
+ "topic": "okanagan",
+ "labels": {
+  "a1": "Okanagan",
+  "a2": "il vino tra lago e montagne",
+  "end1": "Sole d’estate,",
+  "end2": "gelo d’inverno"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Nell’ovest del Canada c’è una valle del vino che segue un lago lungo 135 chilometri: l’Okanagan.",
+   "t": 0.35,
+   "d": 6.21
+  },
+  {
+   "i": 1,
+   "scene": "latitude",
+   "text": "È alla stessa latitudine della Champagne, tra il 49° e il 50° parallelo nord.",
+   "t": 6.98,
+   "d": 5.394
+  },
+  {
+   "i": 2,
+   "scene": "hot",
+   "text": "Ma nel sud della valle l’estate è calda e secca: spesso si superano i 30 gradi, e in un anno piovono meno di 250 millimetri.",
+   "t": 12.794,
+   "d": 7.977
+  },
+  {
+   "i": 3,
+   "scene": "y1859",
+   "text": "Le prime viti furono piantate nel 1859, in una missione cattolica: servivano per il vino della Messa.",
+   "t": 21.191,
+   "d": 6.94
+  },
+  {
+   "i": 4,
+   "scene": "freeze",
+   "text": "Gli inverni, però, possono essere durissimi: nel gennaio 2024 il gelo, sotto i −20 gradi, ha distrutto quasi tutto il raccolto.",
+   "t": 28.552,
+   "d": 8.852
+  },
+  {
+   "i": 5,
+   "scene": "grapes",
+   "text": "Oggi le uve più coltivate sono il Pinot Nero, il Merlot e lo Chardonnay.",
+   "t": 37.824,
+   "d": 4.236
+  },
+  {
+   "i": 6,
+   "scene": "pay",
+   "text": "Sole d’estate, gelo d’inverno: questo è l’Okanagan.",
+   "t": 42.48,
+   "d": 3.703
+  },
+  {
+   "i": 7,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 46.883,
+   "d": 0.902
+  },
+  {
+   "i": 8,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 48.685,
+   "d": 5.154
+  }
+ ],
+ "dur": 57.04,
+ "voiceEnd": 53.84
+}

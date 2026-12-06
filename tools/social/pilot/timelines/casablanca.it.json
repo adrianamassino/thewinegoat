@@ -1,0 +1,86 @@
+{
+ "id": "casablanca",
+ "lang": "it",
+ "topic": "casablanca",
+ "labels": {
+  "a1": "Casablanca",
+  "a2": "i bianchi freschi del Cile",
+  "end1": "Nebbia al mattino,",
+  "end2": "sole a mezzogiorno"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Casablanca? Non quella del Marocco: in Cile, tra Santiago e il Pacifico, c’è una valle del vino con lo stesso nome.",
+   "t": 0.35,
+   "d": 7.283
+  },
+  {
+   "i": 1,
+   "scene": "y1982",
+   "text": "Le prime vigne sono del 1982: è considerata la prima valle del Cile a clima fresco.",
+   "t": 8.053,
+   "d": 5.778
+  },
+  {
+   "i": 2,
+   "scene": "humboldt",
+   "text": "Il fresco arriva dal mare: è la corrente di Humboldt, fredda, che sale dall’Antartide.",
+   "t": 14.251,
+   "d": 5.529
+  },
+  {
+   "i": 3,
+   "scene": "fog",
+   "text": "Così le mattine sono fresche e nebbiose; poi la nebbia si alza, e arriva il sole.",
+   "t": 20.2,
+   "d": 5.099
+  },
+  {
+   "i": 4,
+   "scene": "whites",
+   "text": "Qui nascono soprattutto bianchi, come il Sauvignon Blanc e lo Chardonnay, ma anche un rosso: il Pinot Nero.",
+   "t": 25.718,
+   "d": 6.279
+  },
+  {
+   "i": 5,
+   "scene": "frost",
+   "text": "Il pericolo più grande è il gelo di primavera, che danneggia i germogli.",
+   "t": 32.417,
+   "d": 4.093
+  },
+  {
+   "i": 6,
+   "scene": "water",
+   "text": "E l’acqua? La neve delle Ande non arriva fin qui: si usano i pozzi.",
+   "t": 36.93,
+   "d": 4.346
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Nebbia al mattino, sole a mezzogiorno: questa è Casablanca.",
+   "t": 41.696,
+   "d": 4.114
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 46.509,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 48.311,
+   "d": 5.154
+  }
+ ],
+ "dur": 56.67,
+ "voiceEnd": 53.47
+}

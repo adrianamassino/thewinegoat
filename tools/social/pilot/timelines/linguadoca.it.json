@@ -1,0 +1,86 @@
+{
+ "id": "linguadoca",
+ "lang": "it",
+ "topic": "linguadoca",
+ "labels": {
+  "a1": "Linguadoca",
+  "a2": "il vigneto più grande di Francia",
+  "end1": "Sole, vento",
+  "end2": "e garrigue"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Il vigneto più grande di Francia non è Bordeaux: è la Linguadoca, sul Mediterraneo.",
+   "t": 0.35,
+   "d": 4.871
+  },
+  {
+   "i": 1,
+   "scene": "greeks",
+   "text": "Le prime vigne le piantarono i Greci, vicino a Narbona, nel quinto secolo avanti Cristo.",
+   "t": 5.641,
+   "d": 5.217
+  },
+  {
+   "i": 2,
+   "scene": "climate",
+   "text": "D’estate fa caldo e secco, e la tramontana, un vento da nord-ovest, asciuga ancora di più le vigne.",
+   "t": 11.278,
+   "d": 6.05
+  },
+  {
+   "i": 3,
+   "scene": "garrigue",
+   "text": "Intorno alle vigne cresce la garrigue, una macchia di timo e rosmarino: un profumo che si ritrova anche nei vini.",
+   "t": 17.748,
+   "d": 6.278
+  },
+  {
+   "i": 4,
+   "scene": "grapes",
+   "text": "Le uve rosse sono quelle del Sud: Grenache, Syrah, Carignan, Mourvèdre e Cinsault.",
+   "t": 24.446,
+   "d": 5.827
+  },
+  {
+   "i": 5,
+   "scene": "lake",
+   "text": "Per decenni ha prodotto più vino del necessario: era la prima fonte del «lago di vino» europeo. Poi ha puntato sulla qualità.",
+   "t": 30.693,
+   "d": 7.078
+  },
+  {
+   "i": 6,
+   "scene": "limoux",
+   "text": "E a Limoux, secondo documenti del 1531, si faceva già un vino spumante: forse il più antico del mondo.",
+   "t": 38.191,
+   "d": 7.332
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Sole, vento e garrigue: questa è la Linguadoca.",
+   "t": 45.943,
+   "d": 3.5
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 50.143,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 51.945,
+   "d": 5.154
+  }
+ ],
+ "dur": 60.3,
+ "voiceEnd": 57.1
+}

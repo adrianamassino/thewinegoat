@@ -1,0 +1,131 @@
+{
+ "var": "LINGUADOCAMAP",
+ "boxes": {
+  "fr": {
+   "lon": [
+    -5.8,
+    10.2
+   ],
+   "lat": [
+    40.6,
+    51.6
+   ],
+   "w": 1000,
+   "tol": 0.01,
+   "countries": [
+    "FRA",
+    "ESP",
+    "AND",
+    "ITA",
+    "CHE",
+    "DEU",
+    "BEL",
+    "LUX",
+    "GBR",
+    "PRT",
+    "MCO"
+   ],
+   "regions": {},
+   "provinces": {
+    "FRA": [
+     "Gard",
+     "Hérault",
+     "Aude",
+     "Gironde"
+    ]
+   },
+   "rivers": [],
+   "pts": {
+    "bordeaux": [
+     -0.5792,
+     44.8378
+    ],
+    "lingc": [
+     3.4,
+     43.55
+    ],
+    "frc": [
+     2.4,
+     47.0
+    ],
+    "med": [
+     5.0,
+     42.3
+    ],
+    "narbonne": [
+     3.0039,
+     43.1843
+    ]
+   }
+  },
+  "lr": {
+   "lon": [
+    1.3,
+    5.2
+   ],
+   "lat": [
+    42.2,
+    44.5
+   ],
+   "w": 1000,
+   "tol": 0.002,
+   "countries": [
+    "FRA",
+    "ESP",
+    "AND"
+   ],
+   "regions": {},
+   "provinces": {
+    "FRA": [
+     "Gard",
+     "Hérault",
+     "Aude",
+     "Pyrénées-Orientales"
+    ]
+   },
+   "rivers": [],
+   "pts": {
+    "narbonne": [
+     3.0039,
+     43.1843
+    ],
+    "montpellier": [
+     3.8767,
+     43.6108
+    ],
+    "limoux": [
+     2.2183,
+     43.0546
+    ],
+    "carcassonne": [
+     2.3522,
+     43.213
+    ],
+    "nimes": [
+     4.3601,
+     43.8367
+    ],
+    "beziers": [
+     3.215,
+     43.3442
+    ],
+    "perpignan": [
+     2.8948,
+     42.6887
+    ],
+    "med": [
+     4.1,
+     42.85
+    ],
+    "nw": [
+     1.8,
+     44.2
+    ],
+    "sea0": [
+     3.6,
+     42.6
+    ]
+   }
+  }
+ }
+}

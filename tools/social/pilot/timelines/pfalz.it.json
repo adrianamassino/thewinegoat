@@ -1,0 +1,86 @@
+{
+ "id": "pfalz",
+ "lang": "it",
+ "topic": "pfalz",
+ "labels": {
+  "a1": "Pfalz",
+  "a2": "la regione del Riesling",
+  "end1": "Riesling, sole",
+  "end2": "e vino rosso"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Dove si coltiva più Riesling al mondo? In Germania, nel Palatinato: la Pfalz.",
+   "t": 0.35,
+   "d": 5.562
+  },
+  {
+   "i": 1,
+   "scene": "where",
+   "text": "È nel sud-ovest del Paese, tra il Reno e le montagne, al confine con l’Alsazia.",
+   "t": 6.332,
+   "d": 4.882
+  },
+  {
+   "i": 2,
+   "scene": "size",
+   "text": "È la seconda regione del vino tedesca, dopo l’Assia Renana: circa 23.600 ettari.",
+   "t": 11.634,
+   "d": 5.49
+  },
+  {
+   "i": 3,
+   "scene": "shield",
+   "text": "Le montagne della Haardt la riparano dal maltempo atlantico: è tra le zone più calde e asciutte della Germania.",
+   "t": 17.544,
+   "d": 5.98
+  },
+  {
+   "i": 4,
+   "scene": "road",
+   "text": "La attraversa la Strada del Vino Tedesca: circa 85 chilometri di paesi e vigneti.",
+   "t": 23.944,
+   "d": 5.125
+  },
+  {
+   "i": 5,
+   "scene": "riesling",
+   "text": "L’uva numero uno è il Riesling: circa 6.000 ettari, un quarto delle vigne.",
+   "t": 29.489,
+   "d": 4.941
+  },
+  {
+   "i": 6,
+   "scene": "reds",
+   "text": "Ma è anche la più grande regione di vino rosso della Germania: il rosso più coltivato è il Dornfelder.",
+   "t": 34.85,
+   "d": 5.417
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Riesling, sole e vino rosso: questa è la Pfalz.",
+   "t": 40.687,
+   "d": 3.49
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 44.877,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 46.678,
+   "d": 5.154
+  }
+ ],
+ "dur": 55.03,
+ "voiceEnd": 51.83
+}
