@@ -1,0 +1,47 @@
+{
+ "var": "ORVIETOMAP",
+ "boxes": {
+  "ov": {
+   "lon": [
+    11.6,
+    12.7
+   ],
+   "lat": [
+    42.3,
+    43.05
+   ],
+   "w": 1000,
+   "tol": 0.0008,
+   "countries": [
+    "ITA"
+   ],
+   "regions": {
+    "ITA": [
+     "Umbria",
+     "Lazio",
+     "Toscana"
+    ]
+   },
+   "provinces": {
+    "ITA": [
+     "Terni",
+     "Viterbo",
+     "Perugia"
+    ]
+   },
+   "rivers": [
+    "Tevere"
+   ],
+   "lakes": [
+    "Lago di Bolsena",
+    "Trasimeno"
+   ],
+   "pts": {
+    "orvieto": [
+     12.111,
+     42.718
+    ]
+   }
+  }
+ }
+}

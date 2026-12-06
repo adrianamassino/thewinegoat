@@ -1,0 +1,47 @@
+{
+ "var": "CIROMAP",
+ "boxes": {
+  "ci": {
+   "lon": [
+    16.3,
+    17.4
+   ],
+   "lat": [
+    38.7,
+    39.8
+   ],
+   "w": 1000,
+   "tol": 0.0008,
+   "countries": [
+    "ITA"
+   ],
+   "regions": {
+    "ITA": [
+     "Calabria",
+     "Basilicata"
+    ]
+   },
+   "provinces": {
+    "ITA": [
+     "Crotone",
+     "Cosenza",
+     "Catanzaro"
+    ]
+   },
+   "pts": {
+    "ciro": [
+     17.065,
+     39.383
+    ],
+    "ciromarina": [
+     17.128,
+     39.372
+    ],
+    "crotone": [
+     17.125,
+     39.081
+    ]
+   }
+  }
+ }
+}

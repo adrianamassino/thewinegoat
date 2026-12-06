@@ -1,0 +1,54 @@
+{
+ "var": "MUSCADETMAP",
+ "boxes": {
+  "mu": {
+   "lon": [
+    -2.7,
+    -0.7
+   ],
+   "lat": [
+    46.75,
+    47.6
+   ],
+   "w": 1000,
+   "tol": 0.0008,
+   "countries": [
+    "FRA"
+   ],
+   "regions": {
+    "FRA": [
+     "Pays de la Loire",
+     "Bretagne"
+    ]
+   },
+   "provinces": {
+    "FRA": [
+     "Loire-Atlantique",
+     "Maine-et-Loire",
+     "Vendée"
+    ]
+   },
+   "rivers": [
+    "Loire"
+   ],
+   "pts": {
+    "nantes": [
+     -1.553,
+     47.218
+    ],
+    "clisson": [
+     -1.282,
+     47.087
+    ],
+    "lepallet": [
+     -1.336,
+     47.14
+    ],
+    "saintnazaire": [
+     -2.214,
+     47.274
+    ]
+   }
+  }
+ }
+}

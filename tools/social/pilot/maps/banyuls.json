@@ -1,0 +1,59 @@
+{
+ "var": "BANYULSMAP",
+ "boxes": {
+  "by": {
+   "lon": [
+    2.7,
+    3.35
+   ],
+   "lat": [
+    42.3,
+    42.78
+   ],
+   "w": 1000,
+   "tol": 0.0006,
+   "countries": [
+    "FRA",
+    "ESP"
+   ],
+   "regions": {
+    "FRA": [
+     "Occitanie"
+    ],
+    "ESP": [
+     "Cataluña"
+    ]
+   },
+   "provinces": {
+    "FRA": [
+     "Pyrénées-Orientales"
+    ],
+    "ESP": [
+     "Gerona"
+    ]
+   },
+   "pts": {
+    "banyuls": [
+     3.129,
+     42.483
+    ],
+    "collioure": [
+     3.083,
+     42.526
+    ],
+    "portvendres": [
+     3.106,
+     42.517
+    ],
+    "cerbere": [
+     3.165,
+     42.442
+    ],
+    "perpignan": [
+     2.895,
+     42.699
+    ]
+   }
+  }
+ }
+}

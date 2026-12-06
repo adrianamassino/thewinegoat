@@ -1,0 +1,65 @@
+{
+ "var": "MORGEXMAP",
+ "boxes": {
+  "mg": {
+   "lon": [
+    6.75,
+    7.45
+   ],
+   "lat": [
+    45.55,
+    46.0
+   ],
+   "w": 1000,
+   "tol": 0.0008,
+   "countries": [
+    "ITA",
+    "FRA",
+    "CHE"
+   ],
+   "regions": {
+    "ITA": [
+     "Valle d'Aosta",
+     "Piemonte"
+    ]
+   },
+   "provinces": {
+    "ITA": [
+     "Aoste"
+    ],
+    "FRA": [
+     "Haute-Savoie",
+     "Savoie"
+    ],
+    "CHE": [
+     "Valais"
+    ]
+   },
+   "rivers": [
+    "Dora Baltea"
+   ],
+   "pts": {
+    "morgex": [
+     7.042,
+     45.757
+    ],
+    "lasalle": [
+     7.071,
+     45.749
+    ],
+    "montebianco": [
+     6.865,
+     45.833
+    ],
+    "aosta": [
+     7.315,
+     45.737
+    ],
+    "courmayeur": [
+     6.97,
+     45.792
+    ]
+   }
+  }
+ }
+}
