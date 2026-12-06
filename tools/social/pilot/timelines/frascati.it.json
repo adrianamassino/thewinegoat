@@ -1,0 +1,92 @@
+{
+ "id": "frascati",
+ "lang": "it",
+ "topic": "frascati",
+ "labels": {
+  "a1": "Frascati",
+  "a2": "il bianco dei Castelli Romani",
+  "where": "circa 20 km a sud-est di Roma",
+  "volcanic": "suoli vulcanici",
+  "doc": "1966: tra le prime DOC d’Italia",
+  "grapes": "Malvasia: almeno il 70%",
+  "docg": "dal 2011: Frascati Superiore e Cannellino DOCG",
+  "history": "le ville dei Romani · i papi",
+  "end1": "Il bianco",
+  "end2": "dei Castelli Romani"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Alle porte di Roma, tra i Castelli Romani, c’è un bianco con una lunga storia: il Frascati.",
+   "t": 0.35,
+   "d": 5.731
+  },
+  {
+   "i": 1,
+   "scene": "where",
+   "text": "Siamo a circa 20 chilometri a sud-est di Roma.",
+   "t": 6.501,
+   "d": 2.846
+  },
+  {
+   "i": 2,
+   "scene": "volcanic",
+   "text": "Le vigne crescono su suoli lasciati da un antico vulcano.",
+   "t": 9.766,
+   "d": 3.181
+  },
+  {
+   "i": 3,
+   "scene": "history",
+   "text": "Qui avevano le loro ville gli antichi Romani, e più tardi anche i papi.",
+   "t": 13.367,
+   "d": 3.958
+  },
+  {
+   "i": 4,
+   "scene": "doc",
+   "text": "Nel 1966 il Frascati è stato tra le prime DOC d’Italia.",
+   "t": 17.745,
+   "d": 4.242
+  },
+  {
+   "i": 5,
+   "scene": "grapes",
+   "text": "Almeno il 70% dell’uva è Malvasia.",
+   "t": 22.407,
+   "d": 2.834
+  },
+  {
+   "i": 6,
+   "scene": "docg",
+   "text": "E dal 2011 ci sono due DOCG: il Frascati Superiore e il Cannellino di Frascati.",
+   "t": 25.66,
+   "d": 5.887
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Il bianco dei Castelli Romani.",
+   "t": 31.968,
+   "d": 1.876
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 34.544,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 36.346,
+   "d": 5.154
+  }
+ ],
+ "dur": 44.7,
+ "voiceEnd": 41.5
+}

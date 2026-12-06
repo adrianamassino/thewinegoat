@@ -1,0 +1,92 @@
+{
+ "id": "guadalupe",
+ "lang": "it",
+ "topic": "guadalupe",
+ "labels": {
+  "a1": "Valle de Guadalupe",
+  "a2": "il vino del Messico",
+  "share": "si stima: la maggior parte del vino messicano",
+  "where": "Bassa California · Ensenada · vicino al confine",
+  "climate": "mediterraneo · brezze del Pacifico · nebbia del mattino",
+  "rain": "circa 250 mm l’anno, quasi solo d’inverno",
+  "grapes": "uve di Bordeaux · Nebbiolo · Tempranillo",
+  "boom": "cantine: 6 nel 1999 · oltre 150 oggi",
+  "end1": "Il vino del Messico,",
+  "end2": "vicino al Pacifico"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In Messico c’è una valle diventata il cuore del vino del Paese: la Valle de Guadalupe.",
+   "t": 0.35,
+   "d": 4.79
+  },
+  {
+   "i": 1,
+   "scene": "share",
+   "text": "Si stima che da qui venga la maggior parte del vino messicano.",
+   "t": 5.56,
+   "d": 3.146
+  },
+  {
+   "i": 2,
+   "scene": "where",
+   "text": "Siamo in Bassa California, nel comune di Ensenada, poco a sud del confine con gli Stati Uniti.",
+   "t": 9.126,
+   "d": 5.347
+  },
+  {
+   "i": 3,
+   "scene": "climate",
+   "text": "Il clima è mediterraneo: le brezze del Pacifico e la nebbia del mattino rinfrescano le vigne.",
+   "t": 14.893,
+   "d": 5.34
+  },
+  {
+   "i": 4,
+   "scene": "rain",
+   "text": "Piove pochissimo: circa 250 millimetri l’anno, quasi solo d’inverno.",
+   "t": 20.653,
+   "d": 5.138
+  },
+  {
+   "i": 5,
+   "scene": "grapes",
+   "text": "Dominano le uve di Bordeaux, ma si coltivano anche il Nebbiolo e il Tempranillo.",
+   "t": 26.211,
+   "d": 4.412
+  },
+  {
+   "i": 6,
+   "scene": "boom",
+   "text": "Nel 1999 le cantine erano sei; oggi sono più di centocinquanta.",
+   "t": 31.042,
+   "d": 5.201
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Il vino del Messico, vicino al Pacifico.",
+   "t": 36.663,
+   "d": 2.772
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 40.135,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 41.937,
+   "d": 5.154
+  }
+ ],
+ "dur": 50.29,
+ "voiceEnd": 47.09
+}

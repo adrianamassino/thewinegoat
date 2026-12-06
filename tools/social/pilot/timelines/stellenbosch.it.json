@@ -1,0 +1,92 @@
+{
+ "id": "stellenbosch",
+ "lang": "it",
+ "topic": "stellenbosch",
+ "labels": {
+  "a1": "Stellenbosch",
+  "a2": "montagne, mare e Cabernet",
+  "founded": "1679 · la seconda zona più antica, dopo Constantia",
+  "size": "circa 11.500 ettari · oltre il 13% del Sudafrica",
+  "mountains": "i pendii del Simonsberg",
+  "bay": "False Bay: brezza d’estate",
+  "soils": "granito · scisto · argilla",
+  "cab": "Cabernet Sauvignon",
+  "end1": "Montagne, mare",
+  "end2": "e Cabernet"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In Sudafrica, non lontano da Città del Capo, c’è una delle zone del vino più importanti del Paese: Stellenbosch.",
+   "t": 0.35,
+   "d": 6.691
+  },
+  {
+   "i": 1,
+   "scene": "founded",
+   "text": "La città fu fondata nel 1679, ed è la seconda zona del vino più antica del Sudafrica, dopo Constantia.",
+   "t": 7.461,
+   "d": 7.194
+  },
+  {
+   "i": 2,
+   "scene": "size",
+   "text": "Ha circa 11.500 ettari di vigne: più del 13% del vigneto sudafricano.",
+   "t": 15.074,
+   "d": 5.443
+  },
+  {
+   "i": 3,
+   "scene": "mountains",
+   "text": "Molte vigne salgono sui pendii delle montagne, come il Simonsberg.",
+   "t": 20.938,
+   "d": 4.044
+  },
+  {
+   "i": 4,
+   "scene": "bay",
+   "text": "E d’estate, da False Bay, a sud, arriva una brezza fresca dal mare.",
+   "t": 25.402,
+   "d": 4.827
+  },
+  {
+   "i": 5,
+   "scene": "soils",
+   "text": "Tra i suoli ci sono granito, scisto e argilla.",
+   "t": 30.649,
+   "d": 3.062
+  },
+  {
+   "i": 6,
+   "scene": "cab",
+   "text": "E la sua uva simbolo è il Cabernet Sauvignon.",
+   "t": 34.131,
+   "d": 2.52
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Montagne, mare e Cabernet.",
+   "t": 37.071,
+   "d": 2.658
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 40.429,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 42.231,
+   "d": 5.154
+  }
+ ],
+ "dur": 50.58,
+ "voiceEnd": 47.38
+}

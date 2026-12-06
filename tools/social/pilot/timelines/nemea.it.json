@@ -1,0 +1,92 @@
+{
+ "id": "nemea",
+ "lang": "it",
+ "topic": "nemea",
+ "labels": {
+  "a1": "Nemea",
+  "a2": "il sangue di Ercole",
+  "legend": "il leone di Nemea: la prima delle dodici fatiche",
+  "blood": "«sangue di Ercole» (tradizione locale)",
+  "grape": "100% Agiorgitiko",
+  "size": "circa 3.000 ettari · 17 villaggi",
+  "altitude": "da 230 a 850 m · tre fasce",
+  "pdo": "denominazione protetta dal 1971",
+  "end1": "Il sangue di Ercole,",
+  "end2": "nel Peloponneso"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Nel Peloponneso, in Grecia, c’è la più grande zona di vino rosso del Paese: Nemea.",
+   "t": 0.35,
+   "d": 5.463
+  },
+  {
+   "i": 1,
+   "scene": "legend",
+   "text": "Secondo il mito, qui Ercole affrontò il leone di Nemea: la prima delle sue dodici fatiche.",
+   "t": 6.233,
+   "d": 5.571
+  },
+  {
+   "i": 2,
+   "scene": "blood",
+   "text": "E per la tradizione locale, questo rosso scuro è il «sangue di Ercole».",
+   "t": 12.224,
+   "d": 3.968
+  },
+  {
+   "i": 3,
+   "scene": "grape",
+   "text": "Il Nemea si fa solo con un vitigno greco: l’Agiorgitiko.",
+   "t": 16.612,
+   "d": 3.771
+  },
+  {
+   "i": 4,
+   "scene": "size",
+   "text": "La zona copre circa 3.000 ettari, in diciassette villaggi.",
+   "t": 20.803,
+   "d": 3.741
+  },
+  {
+   "i": 5,
+   "scene": "altitude",
+   "text": "Le vigne vanno da 230 a 850 metri, in tre fasce di altitudine.",
+   "t": 24.965,
+   "d": 5.057
+  },
+  {
+   "i": 6,
+   "scene": "pdo",
+   "text": "Ed è una denominazione protetta dal 1971.",
+   "t": 30.442,
+   "d": 3.525
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "Il sangue di Ercole, nel Peloponneso.",
+   "t": 34.387,
+   "d": 2.566
+  },
+  {
+   "i": 8,
+   "scene": "ask",
+   "text": "Lo sapevi?",
+   "t": 37.653,
+   "d": 0.902
+  },
+  {
+   "i": 9,
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "t": 39.455,
+   "d": 5.154
+  }
+ ],
+ "dur": 47.81,
+ "voiceEnd": 44.61
+}
