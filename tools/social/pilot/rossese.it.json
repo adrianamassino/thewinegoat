@@ -1,0 +1,66 @@
+{
+ "topic": "rossese",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "rossese",
+ "labels": {
+  "a1": "Rossese di Dolceacqua",
+  "a2": "il primo vino DOC della Liguria",
+  "where": "entroterra di Imperia · vicino alla Francia",
+  "doc": "1972: prima DOC della Liguria",
+  "terraces": "terrazze ripide · muretti a secco · tutto a mano",
+  "dna": "Rossese = Tibouren, per il DNA",
+  "crus": "33 sottozone in etichetta",
+  "monet": "1884: Monet dipinge il ponte di Dolceacqua",
+  "end1": "Il primo vino DOC",
+  "end2": "della Liguria"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In Liguria, a due passi dalla Francia, c’è un rosso con un primato: il Rossese di Dolceacqua."
+  },
+  {
+   "scene": "where",
+   "text": "Nasce nell’entroterra di Imperia, intorno al borgo di Dolceacqua.",
+   "say": "Nasce nell’entroterra di Impèria, intorno al borgo di Dolceacqua."
+  },
+  {
+   "scene": "doc",
+   "text": "Nel 1972 è diventato la prima DOC della Liguria.",
+   "say": "Nel 1972 è diventato la prima <sub alias=\"di o ci\">DOC</sub> della Liguria."
+  },
+  {
+   "scene": "terraces",
+   "text": "Le vigne crescono su terrazze ripide, sostenute da muretti a secco, e si lavora tutto a mano."
+  },
+  {
+   "scene": "dna",
+   "text": "L’uva è il Rossese: secondo il DNA, è la stessa del Tibouren, in Provenza.",
+   "say": "L’uva è il Rossese: secondo il <sub alias=\"di enne a\">DNA</sub>, è la stessa del <lang xml:lang=\"fr-FR\">Tibouren</lang>, in Provenza."
+  },
+  {
+   "scene": "crus",
+   "text": "E in etichetta può riportare il nome di una delle sue trentatré sottozone."
+  },
+  {
+   "scene": "monet",
+   "text": "Nel 1884 anche Monet passò di qui, e dipinse il ponte medievale del borgo.",
+   "say": "Nel 1884 anche <lang xml:lang=\"fr-FR\">Monet</lang> passò di qui, e dipinse il ponte medievale del borgo."
+  },
+  {
+   "scene": "pay",
+   "text": "Il primo vino DOC della Liguria.",
+   "say": "Il primo vino <sub alias=\"di o ci\">DOC</sub> della Liguria."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "topic": "carignano",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "carignano",
+ "labels": {
+  "a1": "Carignano del Sulcis",
+  "a2": "il rosso che cresce sulla sabbia",
+  "where": "Sardegna sud-occidentale · anche Sant’Antioco e San Pietro",
+  "sand": "suoli sabbiosi: la fillossera non sopravvive",
+  "franco": "viti mai innestate · alcune oltre 100 anni",
+  "alberello": "alberello: viti basse, come cespugli",
+  "superiore": "Superiore: solo da viti ad alberello",
+  "grape": "Carignano almeno 85%",
+  "doc": "DOC dal 1977",
+  "end1": "Un rosso",
+  "end2": "nato sulla sabbia"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Nel sud-ovest della Sardegna c’è un rosso che cresce sulla sabbia: il Carignano del Sulcis.",
+   "say": "Nel sud-ovest della Sardegna c’è un rosso che cresce sulla sabbia: il Carignano del Sùlcis."
+  },
+  {
+   "scene": "where",
+   "text": "La zona comprende anche due isole: Sant’Antioco e San Pietro.",
+   "say": "La zona comprende anche due isole: Sant’Antìoco e San Pietro."
+  },
+  {
+   "scene": "sand",
+   "text": "Molti vigneti sono su suoli sabbiosi, dove la fillossera non riesce a sopravvivere."
+  },
+  {
+   "scene": "franco",
+   "text": "Così tante viti non sono mai state innestate, e alcune hanno più di cento anni."
+  },
+  {
+   "scene": "alberello",
+   "text": "Spesso sono allevate ad alberello: viti basse, come piccoli cespugli."
+  },
+  {
+   "scene": "superiore",
+   "text": "Per il Superiore, l’uva deve venire proprio da viti ad alberello."
+  },
+  {
+   "scene": "grape",
+   "text": "Il Carignano deve essere almeno l’85%.",
+   "say": "Il Carignano deve essere almeno l’ottantacinque per cento."
+  },
+  {
+   "scene": "doc",
+   "text": "È DOC dal 1977.",
+   "say": "È <sub alias=\"di o ci\">DOC</sub> dal 1977."
+  },
+  {
+   "scene": "pay",
+   "text": "Un rosso nato sulla sabbia."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

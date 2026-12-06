@@ -1,0 +1,64 @@
+{
+ "topic": "grignolino",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "grignolino",
+ "labels": {
+  "a1": "Grignolino",
+  "a2": "il rosso chiaro dai tanti vinaccioli",
+  "where": "colline del Monferrato · tra Asti e Casale",
+  "name": "«grignole»: i vinaccioli, nel dialetto di Asti",
+  "tannin": "colore chiaro · tannini decisi",
+  "acid": "acidità vivace",
+  "docs": "Grignolino d’Asti (1973) · del Monferrato Casalese (1974)",
+  "grape": "Grignolino almeno 90%",
+  "end1": "Chiaro nel colore,",
+  "end2": "deciso nel carattere"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In Piemonte c’è un rosso chiaro che sa sorprendere: il Grignolino."
+  },
+  {
+   "scene": "where",
+   "text": "Nasce sulle colline del Monferrato, tra Asti e Casale."
+  },
+  {
+   "scene": "name",
+   "text": "Il nome viene da «grignole», che nel dialetto di Asti indica i vinaccioli: e i suoi acini ne hanno tanti.",
+   "say": "Il nome viene da grignòle, che nel dialetto di Asti indica i vinaccioli: e i suoi acini ne hanno tanti."
+  },
+  {
+   "scene": "tannin",
+   "text": "Proprio dai vinaccioli arrivano tannini decisi, anche se il colore è chiaro."
+  },
+  {
+   "scene": "acid",
+   "text": "E ha un’acidità vivace."
+  },
+  {
+   "scene": "docs",
+   "text": "Ha due DOC: Grignolino d’Asti, dal 1973, e Grignolino del Monferrato Casalese, dal 1974.",
+   "say": "Ha due <sub alias=\"di o ci\">DOC</sub>: Grignolino d’Asti, dal 1973, e Grignolino del Monferrato Casalese, dal 1974."
+  },
+  {
+   "scene": "grape",
+   "text": "In entrambe il Grignolino deve essere almeno il 90%.",
+   "say": "In entrambe il Grignolino deve essere almeno il novanta per cento."
+  },
+  {
+   "scene": "pay",
+   "text": "Chiaro nel colore, deciso nel carattere."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "topic": "bairrada",
+ "lang": "it",
+ "voice": "it-IT-IsabellaMultilingualNeural",
+ "id": "bairrada",
+ "labels": {
+  "a1": "Bairrada",
+  "a2": "la terra dello spumante portoghese",
+  "where": "tra Aveiro e Coimbra · vicino all’Atlantico",
+  "share": "circa 2/3 dello spumante certificato del Portogallo",
+  "y1890": "1890: il primo spumante della Bairrada",
+  "baga": "Baga: buccia spessa · tannini e acidità",
+  "doc": "DOC dal 1979",
+  "leitao": "spumante e maialino arrosto: il leitão",
+  "end1": "Terra di Baga",
+  "end2": "e di bollicine"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In Portogallo c’è una regione dove nasce gran parte dello spumante del Paese: la Bairrada.",
+   "say": "In Portogallo c’è una regione dove nasce gran parte dello spumante del Paese: la <lang xml:lang=\"pt-PT\">Bairrada</lang>."
+  },
+  {
+   "scene": "where",
+   "text": "Si trova tra Aveiro e Coimbra, vicino all’Atlantico.",
+   "say": "Si trova tra <lang xml:lang=\"pt-PT\">Aveiro</lang> e Coìmbra, vicino all’Atlantico."
+  },
+  {
+   "scene": "share",
+   "text": "Qui si produce circa due terzi dello spumante certificato del Portogallo."
+  },
+  {
+   "scene": "y1890",
+   "text": "Già nel 1890, in una scuola di viticoltura della zona, nacque il primo spumante della Bairrada.",
+   "say": "Già nel 1890, in una scuola di viticoltura della zona, nacque il primo spumante della <lang xml:lang=\"pt-PT\">Bairrada</lang>."
+  },
+  {
+   "scene": "baga",
+   "text": "L’uva rossa tipica è la Baga: buccia spessa, tannini e acidità decisi.",
+   "say": "L’uva rossa tipica è la <lang xml:lang=\"pt-PT\">Baga</lang>: buccia spessa, tannini e acidità decisi."
+  },
+  {
+   "scene": "doc",
+   "text": "È DOC dal 1979.",
+   "say": "È <sub alias=\"di o ci\">DOC</sub> dal 1979."
+  },
+  {
+   "scene": "leitao",
+   "text": "E con lo spumante, qui si mangia il maialino arrosto: il leitão.",
+   "say": "E con lo spumante, qui si mangia il maialino arrosto: il <lang xml:lang=\"pt-PT\">leitão</lang>."
+  },
+  {
+   "scene": "pay",
+   "text": "Terra di Baga e di bollicine.",
+   "say": "Terra di <lang xml:lang=\"pt-PT\">Baga</lang> e di bollicine."
+  },
+  {
+   "scene": "ask",
+   "text": "Lo sapevi?"
+  },
+  {
+   "scene": "end",
+   "text": "Su The Wine Goat ti alleni per l’esame WSET, oppure scopri il vino giocando.",
+   "say": "Su The Wine Goat ti alleni per l’esame <sub alias=\"dabliu ess i ti\">WSET</sub>, oppure scopri il vino giocando."
+  }
+ ]
+}
