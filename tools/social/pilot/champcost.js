@@ -656,7 +656,7 @@ function shGas(t) { bgChamp(t, 0); const a = S.gas, li = LI('gas'), ct = wordT(l
 const SH = [[0, shHook, 1, 0], [LN('hook', 1).t - .02, shTower, 1, 0], [S.terroir - .05, shTerroir, 1, 0], [T.soil, shSoil, 0, 1], [S.eng - .05, shChalk, 0, 1], [S.hand, shHand, 1, 1], [S.juice - .05, shJuice, 1, 0],
   [S.how - .05, shHow, 0, 1], [S.bottle, shBottle, 0, 1], [S.wait, shWait, 1, 1], [S.cellar, shCellar, 1, 1], [S.riddle, shRiddle1, 1, 1], [T.dep, shRiddle2, 0, 1], [S.disg, shDisg, 0, 1],
   [S.list, shList, 0, 1], [S.classic, shClassic, 0, 1], [S.transfer, shTransfer, 0, 1], [S.charmat, shAutoclave, 0, 1], [S.asti, shAsti, 0, 1], [S.ancestral, shAncestral, 0, 1], [S.gas, shGas, 0, 1],
-  [S.pay - .05, shPay, 0, 0], [S.ask, shAsk, 0, 1], [S.end, shEnd, 0, 1]].filter((s) => s[0] < BIG / 2);
+  [S.pay - .05, shPay, TL.id === 'bollicine-metodi' ? 1 : 0, 0]   /* the methods reel ends on a night shot (fireworks): light captions and logo there */, [S.ask, shAsk, 0, 1], [S.end, shEnd, 0, 1]].filter((s) => s[0] < BIG / 2);
 const XF = .24, OFF = document.createElement('canvas'), OFF2 = document.createElement('canvas'); OFF.width = OFF2.width = W; OFF.height = OFF2.height = H;
 const oc = OFF.getContext('2d'), oc2 = OFF2.getContext('2d');
 function drawShots(t) { let i = 0; SH.forEach((s, j) => { if (t >= s[0]) i = j; });
