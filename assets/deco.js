@@ -26,13 +26,24 @@
       return "site";
     }
     var S = src();
-    function send(ev, extra) {
+    /* where this visitor first came from (kept 30 days on the device, no identifier): recorded with the sign-up,
+       which happens in the app after internal navigation and would otherwise always read "internal" or "direct" */
+    var FT = null;
+    try {
+      FT = JSON.parse(localStorage.getItem("twg-ft") || "null");
+      if (!FT || !FT.s || !(Date.now() - FT.t < 2592e6)) FT = null;
+      if (S !== "internal" && (!FT || (FT.s === "direct" && S !== "direct"))) {
+        FT = { s: S, t: Date.now(), k: app ? "app" : /^\/([a-z]{2}(-[a-z]{2,4})?\/)?$/.test(location.pathname) ? "home" : "guide" };
+        localStorage.setItem("twg-ft", JSON.stringify(FT));
+      }
+    } catch (e) { FT = null; }
+    function send(ev, extra, from) {
       if (!live || bot) return;
       var p = location.pathname.replace(/index\.html$/, "");
       if (!/^\/[A-Za-z0-9\/_.%-]{0,200}$/.test(p)) return;
       try {
         fetch(U, { method: "POST", keepalive: true, headers: { "Content-Type": "application/json", apikey: K, Authorization: "Bearer " + K },
-          body: JSON.stringify({ p_ev: ev, p_lang: lang(), p_path: p, p_src: S, p_entry: ev === "view" && S !== "internal", p_extra: extra ? String(extra).toLowerCase().slice(0, 24) : null }) }).catch(function () {});
+          body: JSON.stringify({ p_ev: ev, p_lang: lang(), p_path: p, p_src: from || S, p_entry: ev === "view" && S !== "internal", p_extra: extra ? String(extra).toLowerCase().slice(0, 24) : null }) }).catch(function () {});
       } catch (e) {}
     }
     window.twgTrack = send;
@@ -42,6 +53,11 @@
       var ch = e.target && e.target.closest && e.target.closest('a[href*="go=lvquick"]');   // the "Take the Challenge" buttons
       if (ch) { var m = /[#&]lvl=([1234]|s[12])/.exec(ch.getAttribute("href") || ""); send("challenge", m ? "l" + m[1] : "any"); }
     }, true);
+    /* the quick test inside the guides (assets/gq.js) */
+    if (!app && document.querySelector && !/[?&]noquiz/.test(location.search)) {
+      var gqLoad = function () { if (!document.querySelector("article.seo-a, article.lvpage")) return; var sc = document.createElement("script"); sc.src = "/assets/gq.js?v=1"; sc.defer = true; document.head.appendChild(sc); };
+      if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", gqLoad); else gqLoad();
+    }
     if (app) {
       var n = 0, iv = setInterval(function () {
         var A = window.twgAccount; if (++n > 60) clearInterval(iv);
@@ -52,7 +68,9 @@
             if (evt !== "SIGNED_IN" || !s || !s.user) return;
             var k = "twg-st-su", t = Date.parse(s.user.created_at);
             if (localStorage.getItem(k) === s.user.id || !(Date.now() - t < 3600000)) return;
-            localStorage.setItem(k, s.user.id); send("signup");
+            localStorage.setItem(k, s.user.id);
+            var gq = false; try { var hr = JSON.parse(localStorage.getItem("twg-hq-result") || "null"); gq = !!(hr && hr.mode === "guide" && Date.now() - hr.ts < 864e5); } catch (e2) {}
+            send("signup", gq ? "via_quiz" : FT ? "via_" + FT.k : null, FT ? FT.s : null);
           } catch (e) {}
         });
       }, 500);
