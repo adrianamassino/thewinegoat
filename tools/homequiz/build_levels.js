@@ -151,4 +151,4 @@ function main() {
   for (const s of Object.keys(sum)) console.log(s.padEnd(6) + HOME.map(l => String(sum[s][l]).padStart(7)).join(""));
   for (const s of Object.keys(P)) { const c = {}; P[s].out.forEach(x => c[x.g] = (c[x.g] || 0) + 1); console.log(`  ${s}: ` + Object.entries(c).map(([k, v]) => k + " " + v).join(" · ") + ` · ${new Set(P[s].out.map(x => x.b.c)).size} chapters`); }
 }
-main();
+if (require.main === module) main(); else module.exports = { SRC, maps, inLang, tx, HOME, pick, share };

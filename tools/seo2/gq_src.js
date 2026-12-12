@@ -8,7 +8,7 @@
   "use strict";
   if (window.__twgGQ) return; window.__twgGQ = 1;
   var T = /*__T__*/{};
-  var art = document.querySelector("article.seo-a:not(.pcred), article.seo.lvpage"); if (!art) return;
+  var art = document.querySelector("article.seo-a:not(.pcred), article.seo.lvpage"); if (!art || art.hasAttribute("data-noquiz")) return;
   var hl = (document.documentElement.getAttribute("lang") || "en").toLowerCase();
   var LANG = ({ "pt-pt": "pt", "es-419": "es-ar", "zh-cn": "zh-hans", "zh-tw": "zh-hant", nb: "no", "nb-no": "no" })[hl] || hl;
   if (!T[LANG]) LANG = T[LANG.split("-")[0]] ? LANG.split("-")[0] : "en";
