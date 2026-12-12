@@ -1,0 +1,92 @@
+#!/usr/bin/env python3
+"""Daily Instagram reel for thewinegoat.it (owner, Dec 2026: "mostly reels, far more reels than posts").
+
+The ~260 Italian lesson reels of tools/social/pilot are rendered silent on GitHub (branches reel-renders-<id>-it).
+This script takes the next one not yet published, mixes the recorded Azure voice (repo clips) with original music,
+and writes the final MP4 + caption + a contact sheet for the visual check:
+
+  python3 tools/social/publish/daily_reel.py build <YYYY-MM-DD> [--id <id>]   -> social/instagram/video/<date>/<id>-it.mp4 (+ .txt)
+  python3 tools/social/publish/daily_reel.py mark <id> <media_id> <music>       -> records it in ig-ledger.json after publishing
+  python3 tools/social/publish/daily_reel.py status                             -> how many are left
+
+The MP4 must be served from thewinegoat.com (GitHub Pages, video/mp4): commit + push, wait for the Pages deploy,
+then publish with Windsor create_video_post. Instagram rejected the 28 MB files on 7 Dec; these are 6-9 MB.
+"""
+import json, os, subprocess, sys, tempfile
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', '..'))
+PILOT = os.path.join(ROOT, 'tools/social/pilot')
+LEDGER = os.path.join(ROOT, 'tools/social/publish/ig-ledger.json')
+ORDER = os.path.join(ROOT, 'tools/social/publish/it-reel-order.txt')
+# promos, and topics already published on thewinegoat.it in another video (Brut/Extra Dry, Champagne price)
+SKIP = {'academy', 'gplay', 'champcost', 'champcost-a', 'champcost-b', 'dosaggio', 'bollicine-metodi', 'champagne-perche'}
+LATE = ['rosato', 'lacrime']   # close to reels already published (rosé, tears): keep for the end
+MUSIC = ['folk', 'bossa', 'lofi', 'ukulele', 'cinematic', 'swing', 'pop', 'funk', 'house', 'synthwave']
+
+
+def sh(*a, **k):
+    return subprocess.run(a, check=True, capture_output=True, text=True, cwd=ROOT, **k).stdout
+
+
+def ledger():
+    try:
+        return json.load(open(LEDGER))
+    except FileNotFoundError:
+        return {'it': {}, 'music': []}
+
+
+def queue(L):
+    ids = [l.strip() for l in open(ORDER) if l.strip()]
+    ids = [i for i in ids if i not in SKIP and i not in LATE] + LATE
+    return [i for i in ids if i not in L['it'] and os.path.exists(f'{PILOT}/{i}.it.json')]
+
+
+def build(date, want=None):
+    L = ledger(); q = queue(L)
+    for rid in ([want] if want else q):
+        out_dir = os.path.join(ROOT, 'social/instagram/video', date); os.makedirs(out_dir, exist_ok=True)
+        wd = tempfile.mkdtemp(prefix=f'reel-{rid}-')
+        try:
+            subprocess.run(['git', 'fetch', '-q', '--depth', '1', 'origin', f'reel-renders-{rid}-it'], check=True, cwd=ROOT, timeout=180)
+            with open(f'{wd}/video.mp4', 'wb') as f:
+                f.write(subprocess.run(['git', 'show', f'FETCH_HEAD:{rid}-it.mp4'], check=True, capture_output=True, cwd=ROOT).stdout)
+        except Exception as e:
+            print(f'skip {rid}: no render ({e})', file=sys.stderr); continue
+        sh('python3', f'{PILOT}/timeline.py', f'{PILOT}/{rid}.it.json', wd)
+        a, b = json.load(open(f'{wd}/timeline.json')), json.load(open(f'{PILOT}/timelines/{rid}.it.json'))
+        drift = max(abs(x['t'] - y['t']) for x, y in zip(a['lines'], b['lines'])) if len(a['lines']) == len(b['lines']) else 99
+        if drift > 0.05 or abs(a['dur'] - b['dur']) > 0.05:
+            print(f'skip {rid}: voice does not match the render (drift {drift})', file=sys.stderr); continue
+        style = next(m for m in MUSIC if m not in L['music'][-3:])
+        mp4 = f'{out_dir}/{rid}-it.mp4'
+        print(sh('python3', f'{PILOT}/audio.py', wd, style, mp4).strip().split('\n')[-1])
+        cap = f'{out_dir}/{rid}-it.txt'
+        sh('python3', f'{PILOT}/captions.py', 'it', cap, rid)
+        txt = open(cap).read().replace('#wine #wset #thewinegoat', '#vino #wine #imparailvino #wset #thewinegoat')
+        open(cap, 'w').write(txt)
+        dur = a['dur']; ts = [round(dur * k / 9, 1) for k in range(1, 9)]
+        sheet = f'{wd}/sheet.jpg'
+        for i, t in enumerate(ts):
+            subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(t), '-i', mp4, '-frames:v', '1', '-vf', 'scale=270:480', f'{wd}/f{i}.jpg'], check=True)
+        subprocess.run(['ffmpeg', '-v', 'error', '-y'] + sum([['-i', f'{wd}/f{i}.jpg'] for i in range(8)], []) +
+                       ['-filter_complex', 'hstack=inputs=8', sheet], check=True)
+        print(json.dumps({'id': rid, 'mp4': os.path.relpath(mp4, ROOT), 'caption': os.path.relpath(cap, ROOT), 'music': style,
+                          'mb': round(os.path.getsize(mp4) / 2**20, 1), 'dur': dur, 'contact_sheet': sheet,
+                          'url': f'https://thewinegoat.com/{os.path.relpath(mp4, ROOT)}', 'left_after_this': len(q) - 1}, ensure_ascii=False))
+        return
+    sys.exit('no reel left to build')
+
+
+def mark(rid, media_id, music):
+    L = ledger(); L['it'][rid] = media_id; L['music'].append(music)
+    json.dump(L, open(LEDGER, 'w'), ensure_ascii=False, indent=1); print('marked', rid, media_id, music)
+
+
+if __name__ == '__main__':
+    cmd = sys.argv[1] if len(sys.argv) > 1 else 'status'
+    if cmd == 'build':
+        build(sys.argv[2], sys.argv[sys.argv.index('--id') + 1] if '--id' in sys.argv else None)
+    elif cmd == 'mark':
+        mark(sys.argv[2], sys.argv[3], sys.argv[4])
+    else:
+        L = ledger(); print(len(L['it']), 'published,', len(queue(L)), 'left; next:', queue(L)[:5])

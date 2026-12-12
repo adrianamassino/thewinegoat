@@ -8,5 +8,6 @@ short = topic.startswith('short.')
 body = [l for l, x in zip(L, s['lines']) if x['scene'] not in (('hook', 'a', 'ask', 'end') if short else ('hook', 'ask', 'end'))]
 ask = [l for l, x in zip(L, s['lines']) if x['scene'] == 'ask']; end = [l for l, x in zip(L, s['lines']) if x['scene'] == 'end']
 tags = '#wine #winetips #winelovers #sommelier #wset #thewinegoat' if short else {'champagne': '#champagne #wine #sparklingwine #wset #winelovers #thewinegoat', 'barrel': '#wine #oak #barrel #winemaking #wset #winelovers #thewinegoat'}.get(topic, '#wine #wset #thewinegoat')
-txt = f"{L[0]} {L[1]}\n\n" + '\n'.join('• ' + b for b in body) + f"\n\n{' '.join(ask)}\n\n{' '.join(end)}\n👉 {lab['url']}\n\n{tags}\n"
+hook = [l for l, x in zip(L, s['lines']) if x['scene'] == 'hook'] or L[:1]
+txt = ' '.join(hook) + "\n\n" + '\n'.join('• ' + b for b in body) + f"\n\n{' '.join(ask)}\n\n{' '.join(end)}\n👉 {lab['url']}\n\n{tags}\n"
 open(out, 'w').write(txt); print(len(txt), 'chars')
