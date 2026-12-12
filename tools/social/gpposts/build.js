@@ -101,7 +101,7 @@ const page = (h, cls, H) => `<!doctype html><meta charset="utf8"><style>${CSS}${
     const files = [];
     for (let i = 0; i < slides.length; i++) { const [h, cls, H] = slides[i]; await p.setViewportSize({ width: 1080, height: H }); const hf = path.join(out, '_slide.html'); fs.writeFileSync(hf, page(h, cls, H)); await p.goto('file://' + hf); await p.waitForTimeout(400);
       const f = path.join(out, `${acc}-${i < 3 ? 's' + (i + 1) : 'story'}.jpg`); await p.screenshot({ path: f, type: 'jpeg', quality: 90 }); files.push(f); }
-    const caption = `🍇 ${name} — ${T.k}\n\n${X.id}\n\n${T.gl}: ${X.glass}\n${T.ar}: ${X.arom}\n${T.wh}: ${X.where}\n${T.fo}: ${X.food}${X.note ? `\n${T.nt}: ${X.note}` : ''}\n\n${T.cta} 👉 ${link}${cred ? `\n\n📷 ${ph[1] ? ph[1] + ' — ' : ''}${cred}` : ''}\n\n${T.tag}`;
+    const caption = `🍇 ${name} — ${T.k}\n\n${X.id}\n\n${T.gl}: ${X.glass}\n${T.ar}: ${X.arom}\n${T.wh}: ${X.where}\n${T.fo}: ${X.food}${X.note ? `\n${T.nt}: ${X.note}` : ''}\n\n${T.cta} 👉 ${link}${cred ? `\n\n📷 ${ph[1] ? ph[1] + ' — ' : ''}${cred.replace(/^Photo: /, '').replace(/, via /, ' · ').replace(/, (CC[^,]*)/, ' · $1')}` : ''}\n\n${T.tag}`;
     meta[acc] = { lang, link, grape: name, caption, files };
   }
   try{ fs.unlinkSync(path.join(out, '_slide.html')); }catch(e){}
