@@ -20,6 +20,7 @@ LEDGER = os.path.join(ROOT, 'tools/social/publish/ig-ledger.json')
 ORDER = os.path.join(ROOT, 'tools/social/publish/it-reel-order.txt')
 # promos, and topics already published on thewinegoat.it in another video (Brut/Extra Dry, Champagne price)
 SKIP = {'academy', 'gplay', 'champcost', 'champcost-a', 'champcost-b', 'dosaggio', 'bollicine-metodi', 'champagne-perche'}
+HOLD = {'acidita', 'ahr'}   # held back 13 Dec: acidità subtitle over the glass foot (closing scene); ahr Rhine line across the logo (maps). Re-render before publishing
 LATE = ['rosato', 'lacrime']   # close to reels already published (rosé, tears): keep for the end
 MUSIC = ['folk', 'bossa', 'lofi', 'ukulele', 'cinematic', 'swing', 'pop', 'funk', 'house', 'synthwave']
 
@@ -37,7 +38,7 @@ def ledger():
 
 def queue(L):
     ids = [l.strip() for l in open(ORDER) if l.strip()]
-    ids = [i for i in ids if i not in SKIP and i not in LATE] + LATE
+    ids = [i for i in ids if i not in SKIP and i not in HOLD and i not in LATE] + LATE
     return [i for i in ids if i not in L['it'] and os.path.exists(f'{PILOT}/{i}.it.json')]
 
 
