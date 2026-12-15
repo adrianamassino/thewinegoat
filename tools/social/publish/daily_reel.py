@@ -20,7 +20,20 @@ LEDGER = os.path.join(ROOT, 'tools/social/publish/ig-ledger.json')
 ORDER = os.path.join(ROOT, 'tools/social/publish/it-reel-order.txt')
 # promos, and topics already published on thewinegoat.it in another video (Brut/Extra Dry, Champagne price)
 SKIP = {'academy', 'gplay', 'champcost', 'champcost-a', 'champcost-b', 'dosaggio', 'bollicine-metodi', 'champagne-perche'}
-HOLD = {'acidita', 'ahr'}   # held back 13 Dec: acidità subtitle over the glass foot (closing scene); ahr Rhine line across the logo (maps). Re-render before publishing
+HOLD = {   # defects seen in the visual check: re-render (or re-encode) before publishing
+    'acidita',     # 13 Dec: subtitle over the glass foot (closing scene)
+    'ahr',         # 13 Dec: Rhine line across the logo (maps)
+    'alsazia',     # 15 Dec: "Germania" label cut off during the zoom; Switzerland drawn as sea (Grand Cru map)
+    'altoadige',   # 15 Dec: wind arrows across the logo
+    'amarone',     # 15 Dec: file 15.5 MB (limit ~12), tasting label touches the glass
+    'ambiente',    # 15 Dec: label over the glass foot (22 degrees); closing title across the arch
+    'annata',      # 15 Dec: title touches the logo; subtitle over the flute foot (blend scene)
+    'areni',       # 15 Dec: land south of Armenia drawn as sea; empty subtitle box
+    'assyrtiko',   # 15 Dec: file 18.4 MB (limit ~12)
+    'bairrada',    # 15 Dec: coastline across the logo; "Atlantico" label at the screen edge
+    'banyuls',     # 15 Dec: border line across the logo
+    'barbaresco',  # 15 Dec: "Barolo" label cut off at the left edge (map)
+}
 LATE = ['rosato', 'lacrime']   # close to reels already published (rosé, tears): keep for the end
 MUSIC = ['folk', 'bossa', 'lofi', 'ukulele', 'cinematic', 'swing', 'pop', 'funk', 'house', 'synthwave']
 
