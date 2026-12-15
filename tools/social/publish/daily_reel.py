@@ -33,6 +33,24 @@ HOLD = {   # defects seen in the visual check: re-render (or re-encode) before p
     'bairrada',    # 15 Dec: coastline across the logo; "Atlantico" label at the screen edge
     'banyuls',     # 15 Dec: border line across the logo
     'barbaresco',  # 15 Dec: "Barolo" label cut off at the left edge (map)
+    'barbera',     # 15 Dec: border lines across the logo (maps)
+    'barolo',      # 15 Dec: river line runs through the subtitle and label (map)
+    'barossa',     # 15 Dec: "metà Ottocento" label over the sun; last vine cut off at the right edge
+    'beaujolais',  # 15 Dec: file 16.2 MB (limit ~12)
+    'bekaa',       # 15 Dec: subtitle hard to read on the dark sea
+    'bicchiere',   # 15 Dec: subtitle over the glass foot and stem
+    'bierzo',      # 15 Dec: map data ends with a straight edge under the title
+    'bikaver',     # 15 Dec: subtitle over the glass foot
+    'biodinamica', # 15 Dec: label over the sun; the sprayer points at the horn, not at the leaves
+    'bocksbeutel', # 15 Dec: coastline across the logo (map)
+    'brachetto',   # 15 Dec: border lines across the logo (map)
+    'caudalie',    # 15 Dec: scale numbers 0 and 12 spill over the round icon (length)
+    'cibo',        # 15 Dec: subtitle over the glass stem (closing scene)
+    'cork',        # 15 Dec: file 12.3 MB (limit ~12)
+    'corpo',       # 15 Dec: cream glass drawn without its right side
+    'decantare',   # 15 Dec: wine pours out of the bottom of the bottle
+    'formati',     # 15 Dec: label covers the top of the big bottle (oxygen scene)
+    'luce',        # 15 Dec: sun and rays across the logo
 }
 LATE = ['rosato', 'lacrime']   # close to reels already published (rosé, tears): keep for the end
 MUSIC = ['folk', 'bossa', 'lofi', 'ukulele', 'cinematic', 'swing', 'pop', 'funk', 'house', 'synthwave']
