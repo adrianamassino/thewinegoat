@@ -51,6 +51,22 @@ HOLD = {   # defects seen in the visual check: re-render (or re-encode) before p
     'decantare',   # 15 Dec: wine pours out of the bottom of the bottle
     'formati',     # 15 Dec: label covers the top of the big bottle (oxygen scene)
     'luce',        # 15 Dec: sun and rays across the logo
+    'brindisi',    # 19 Dec: gold sparkles over the subtitle (closing scene); tiny illegible "brindis" label
+    'brunello',    # 19 Dec: province border across the logo (map)
+    'butter',      # 19 Dec: file 16.1 MB (limit ~12)
+    'cabernet',    # 19 Dec: file 19.8 MB (limit ~12)
+    'cabfranc',    # 19 Dec: gold sparkles over the subtitle (closing scene); "climi freschi" label over the cloud
+    'cannonau',    # 19 Dec: gold sparkles over the subtitle (closing scene)
+    'chardonnay',  # 19 Dec: file 13.0 MB (limit ~12); coastline across the logo (map)
+    'fillossera',  # 19 Dec: file 14.4 MB; dark subtitles unreadable on the soil (roots, grafting); map lines across the logo
+    'etna',        # 19 Dec: file 16.0 MB (limit ~12)
+    'gallonero',   # 19 Dec: file 16.6 MB (limit ~12)
+    'gewurz',      # 19 Dec: file 21.6 MB (limit ~12)
+    'icewine',     # 19 Dec: file 22.7 MB (limit ~12)
+    'chateauneuf', # 19 Dec: pale subtitle unreadable on the light day sky (galets scene); closing subtitle touches the hill
+    'grappoli',    # 19 Dec: label covers the glass foot ("più di 100 acini")
+    'bolgheri',    # 19 Dec: coastline and border lines across the logo (map)
+    'invaiatura',  # 19 Dec: gold sparkles drawn over the subtitle ("che", closing scene)
 }
 LATE = ['rosato', 'lacrime']   # close to reels already published (rosé, tears): keep for the end
 MUSIC = ['folk', 'bossa', 'lofi', 'ukulele', 'cinematic', 'swing', 'pop', 'funk', 'house', 'synthwave']
