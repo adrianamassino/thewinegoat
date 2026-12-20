@@ -15,7 +15,7 @@
     }
     function src() {
       var r = ""; try { r = new URL(document.referrer).hostname.toLowerCase(); } catch (e) {}
-      if (!r) return /[?&]utm_source=(ig|instagram)/i.test(location.search) ? "instagram" : "direct";
+      if (!r) return /[?&]utm_source=(ig|instagram)/i.test(location.search) ? "instagram" : /[?&]utm_source=challenge/.test(location.search) ? "social" : "direct";
       if (r === h || /(^|\.)thewinegoat\.com$/.test(r)) return "internal";
       if (/(^|\.)google\./.test(r)) return "google";
       if (/(^|\.)bing\.com$/.test(r)) return "bing";
