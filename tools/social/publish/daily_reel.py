@@ -67,6 +67,25 @@ HOLD = {   # defects seen in the visual check: re-render (or re-encode) before p
     'grappoli',    # 19 Dec: label covers the glass foot ("più di 100 acini")
     'bolgheri',    # 19 Dec: coastline and border lines across the logo (map)
     'invaiatura',  # 19 Dec: gold sparkles drawn over the subtitle ("che", closing scene)
+    'carema',      # 20 Dec: border lines across the logo (map); gold sparkles over the subtitle (closing scene)
+    'carignano',   # 20 Dec: Sardinia coastline across the logo (map)
+    'carmenere',   # 20 Dec: file 27.1 MB (limit ~12)
+    'carmignano',  # 20 Dec: map lines across the logo; gold sparkles over the subtitle (closing scene)
+    'carso',       # 20 Dec: Karst coastline across the logo (map)
+    'casablanca',  # 20 Dec: Humboldt arrow drawn through the subtitle; map labels over 'Cile' in the title
+    'classificazione',# 20 Dec: gold sparkles over the subtitle (closing scene)
+    'clima',       # 20 Dec: closing subtitle over the glass stems
+    'cava',        # 20 Dec: gold sparkles over the subtitle (closing scene)
+    'chenin',      # 20 Dec: gold sparkles over the subtitle (closing scene)
+    'chiaretto',   # 20 Dec: gold sparkles over the subtitle (closing scene)
+    'cinqueterre', # 20 Dec: gold sparkles over the subtitle (closing scene)
+    'ciro',        # 20 Dec: gold sparkles over the subtitle (closing scene)
+    'cognac',      # 20 Dec: gold sparkles over the subtitle (closing scene)
+    'colares',     # 20 Dec: gold sparkles over the subtitle (closing scene)
+    'commandaria', # 20 Dec: gold sparkles over the subtitle (closing scene)
+    'cerasuolo',   # 20 Dec: gold sparkles over the subtitle (closing scene)
+    'cesanese',    # 20 Dec: gold sparkles over the subtitle (closing scene)
+    'chablis',     # 20 Dec: river line through the subtitles; map data ends with a straight edge under the subtitle (map)
 }
 LATE = ['rosato', 'lacrime']   # close to reels already published (rosé, tears): keep for the end
 MUSIC = ['folk', 'bossa', 'lofi', 'ukulele', 'cinematic', 'swing', 'pop', 'funk', 'house', 'synthwave']
