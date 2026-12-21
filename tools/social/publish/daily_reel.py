@@ -86,6 +86,20 @@ HOLD = {   # defects seen in the visual check: re-render (or re-encode) before p
     'cerasuolo',   # 20 Dec: gold sparkles over the subtitle (closing scene)
     'cesanese',    # 20 Dec: gold sparkles over the subtitle (closing scene)
     'chablis',     # 20 Dec: river line through the subtitles; map data ends with a straight edge under the subtitle (map)
+    'coonawarra',  # 21 Dec: coastline across the logo (map); duplicate tiny "Cabernet Sauvignon" label
+    'cremant',     # 21 Dec: map data ends with a straight edge under the subtitle; tiny illegible labels ("al massimo", "lieviti")
+    'dao',         # 21 Dec: Portugal map cut with a straight edge (title scene); empty label box over the mountain
+    'dingac',      # 21 Dec: Dalmatian coastline across the logo (map)
+    'dolcetto',    # 21 Dec: "dalle colline?" label overlapping another label; map borders across the logo
+    'durello',     # 21 Dec: gold sparkles touching the subtitle (closing scene)
+    'elqui',       # 21 Dec: Chile map across the logo and title
+    'erbaluce',    # 21 Dec: map border across the logo
+    'estest',      # 21 Dec: gold sparkles over the subtitle and title (closing scene); tiny illegible bottle label
+    'falanghina',  # 21 Dec: map lines across the logo; tiny illegible "Campi Flegrei" label
+    'fiano',       # 21 Dec: Campania map lines across the logo
+    'fingerlakes', # 21 Dec: map lines across the logo and title
+    'frascati',    # 21 Dec: Tiber line across the title (map)
+    'friulano',    # 21 Dec: map borders across the logo; gold sparkles at the closing subtitle
 }
 LATE = ['rosato', 'lacrime']   # close to reels already published (rosé, tears): keep for the end
 MUSIC = ['folk', 'bossa', 'lofi', 'ukulele', 'cinematic', 'swing', 'pop', 'funk', 'house', 'synthwave']
