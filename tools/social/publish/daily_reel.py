@@ -100,6 +100,10 @@ HOLD = {   # defects seen in the visual check: re-render (or re-encode) before p
     'fingerlakes', # 21 Dec: map lines across the logo and title
     'frascati',    # 21 Dec: Tiber line across the title (map)
     'friulano',    # 21 Dec: map borders across the logo; gold sparkles at the closing subtitle
+    'fondillon',   # 21 Dec: Spanish coastline across the title and logo (map); tiny illegible labels
+    'gavi',        # 21 Dec: map borders across the logo
+    'greco',       # 21 Dec: gold sparkles and roots at the closing subtitle
+    'grignolino',  # 21 Dec: river/border lines across the logo (map)
 }
 LATE = ['rosato', 'lacrime']   # close to reels already published (rosé, tears): keep for the end
 MUSIC = ['folk', 'bossa', 'lofi', 'ukulele', 'cinematic', 'swing', 'pop', 'funk', 'house', 'synthwave']
