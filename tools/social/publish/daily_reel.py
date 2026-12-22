@@ -104,6 +104,10 @@ HOLD = {   # defects seen in the visual check: re-render (or re-encode) before p
     'gavi',        # 21 Dec: map borders across the logo
     'greco',       # 21 Dec: gold sparkles and roots at the closing subtitle
     'grignolino',  # 21 Dec: river/border lines across the logo (map)
+    'franciacorta', # 22 Dec: gold sparkles over the closing subtitles
+    'friularo',    # 22 Dec: gold sparkles over the closing subtitle; map behind the logo
+    'grillo',      # 22 Dec: fact error: says Marsala role ended with phylloxera (~1880), but it was widely replanted after it (1897)
+    'gattinara',   # 22 Dec: gold sparkles over the closing subtitle; map behind the logo
 }
 LATE = ['rosato', 'lacrime']   # close to reels already published (rosé, tears): keep for the end
 MUSIC = ['folk', 'bossa', 'lofi', 'ukulele', 'cinematic', 'swing', 'pop', 'funk', 'house', 'synthwave']
