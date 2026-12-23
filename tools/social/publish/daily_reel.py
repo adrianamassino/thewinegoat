@@ -113,7 +113,6 @@ HOLD = {   # defects seen in the visual check: re-render (or re-encode) before p
     'hunter',      # 23 Dec: map data ends with straight edges (top/bottom), subtitle across the map edge; logo faint on the storm sky
     'inghilterra', # 23 Dec: English coastline across the logo and title (maps); map data ends with a straight edge under the subtitle (Kent scene)
     'jumilla',     # 23 Dec: French/Spanish coastline across the logo and title; map data ends with a straight edge (title scene)
-    'gruner',      # 23 Dec: gold sparkles over the closing subtitle ("pizzico")
 }
 LATE = ['rosato', 'lacrime']   # close to reels already published (rosé, tears): keep for the end
 MUSIC = ['folk', 'bossa', 'lofi', 'ukulele', 'cinematic', 'swing', 'pop', 'funk', 'house', 'synthwave']

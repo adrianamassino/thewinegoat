@@ -39,12 +39,12 @@ function schnitzel(x, y, s, k) { if (k <= 0) return; c.save(); c.translate(x, y)
   c.fillStyle = '#f2d84a'; c.beginPath(); c.moveTo(150, 20); c.arc(150, 20, 46, -1.2, 1.2); c.closePath(); c.fill(); c.restore(); }
 /* ---------- shots ---------- */
 function shHook(t) { bgPaper(t, .1); title2(TX.a1, TX.a2, 360, pop(t, .15, .5), false, 96); pie(380, 1120, 230, pop(t, T.aus - .2, .45), 1 / 3 * io(seg(t, T.tre - .5, T.tre + .4)), t); glass(820, 1260, .9, GV[0], GV[1], .6, t * Math.min(1, pop(t, T.vel - .5, .45))); tag(TX.third, 380, 1420, pop(t, T.tre - .2, .45), true, 42); }
-function shPepper(t) { bgPaper(t, .1); glass(330, 1250, 1.05, GV[0], GV[1], .6, t); grinder(780, 860, 1.1, pop(t, T.piz - .5, .45), t); peppercorns(780, 1060, 10, seg(t, T.piz - .2, CE.pepper), t); tag(TX.pepper, 780, 1420 - 20, pop(t, T.bia - .4, .45), true, 46); }
+function shPepper(t) { bgPaper(t, .1); glass(330, 1170, 1.05, GV[0], GV[1], .6, t); grinder(780, 860, 1.1, pop(t, T.piz - .5, .45), t); peppercorns(780, 1060, 10, seg(t, T.piz - .2, CE.pepper), t); tag(TX.pepper, 780, 1420 - 20, pop(t, T.bia - .4, .45), true, 46); }
 function shRot(t) { bgPaper(t, .1); molecule(540, 820, 1.4, pop(t, Math.min(T.mol - .3, S.rot + .05), .45), t); tag(TX.rot, 540, 1060, pop(t, T.rtd - .3, .45), true, 50); const sk = pop(t, T.syr - .6, .45); if (sk > 0) { c.save(); c.translate(320, 1300); c.scale(.6 * Math.min(sk, 1.05), .6 * Math.min(sk, 1.05)); grapes(0, 0, 1, GR.black, 0, 3); c.restore(); }
   tag(TX.syrah, 680, 1300, sk, false, 40); }
 function shPfefferl(t) { bgPaper(t, .12); const k = pop(t, T.pfe - .5, .45); if (k > 0) { c.save(); c.translate(540, 760); const z = Math.min(k, 1.05); c.scale(z, z); txt(TX.pfefferl, 0, 0, 150, { serif: true, w: 800, col: K.wine }); c.restore(); }
   grinder(540, 1220, .9, pop(t, S.pfefferl + .05, .45), t); peppercorns(540, 1380, 8, pop(t, T.pic - .2, .45), t); }
-function shAroma(t) { bgPaper(t, .1); glass(300, 1250, 1.05, GV[0], GV[1], .6, t); citrus(780, 640, 105, pop(t, T.lim - .4, .45), '#7ab040', '#c8e070'); citrus(780, 940, 105, pop(t, T.pom - .4, .45), '#f0a070', '#f8c8a8');
+function shAroma(t) { bgPaper(t, .1); glass(300, 1170, 1.05, GV[0], GV[1], .6, t); citrus(780, 640, 105, pop(t, T.lim - .4, .45), '#7ab040', '#c8e070'); citrus(780, 940, 105, pop(t, T.pom - .4, .45), '#f0a070', '#f8c8a8');
   aromaDisc('herbs', 780, 1240, pop(t, T.erb - .4, .45), null, { r: 105 }); tag(TX.citrus, 300, 560, pop(t, T.pom - .2, .45), true, 40); tag(TX.herbs, 780, 1390, pop(t, T.erb - .2, .45), false, 36); }
 function shAcid(t) { bgPaper(t, .1); glass(540, 980, .95, GV[0], GV[1], .6, t); meterH(540, 1400, 620, .9, pop(t, T.aci - .3, .45), '#5aa84a', TX.acid); tag(TX.dry, 540, 520, pop(t, T.sec - .4, .45), true, 50); }
 function shRegions(t) { bgPaper(t, .1); danube(pop(t, S.regions + .05, .5), t); const N = TX.regions.split(' · ');

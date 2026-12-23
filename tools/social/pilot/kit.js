@@ -44,7 +44,8 @@ function brandX(dark, a = 1) { if (a <= 0) return; const im = IMG.logo; c.save()
 function disc(x, y, r, o = {}) { if (!(r > 0)) return; c.save(); c.shadowColor = 'rgba(40,25,5,.38)'; c.shadowBlur = 34; c.shadowOffsetY = 10; c.fillStyle = o.bg || 'rgba(251,246,232,.97)';
   c.beginPath(); c.arc(x, y, r, 0, 7); c.fill(); c.shadowColor = 'transparent'; c.strokeStyle = o.ring || K.goldL; c.lineWidth = 8; c.beginPath(); c.arc(x, y, Math.max(0, r - 14), 0, 7); c.stroke(); c.restore(); }
 function sparkle(x, y, k, n = 9, r0 = 40, col = '#d9a93a') { if (k <= 0 || k >= 1) return; c.save(); c.fillStyle = col; c.globalAlpha = 1 - k;
-  for (let i = 0; i < n; i++) { const an = i / n * 7 + .3, r = r0 + out(k) * 70; c.beginPath(); c.arc(x + Math.cos(an) * r, y + Math.sin(an) * r, 7 * (1 - k) + 2, 0, 7); c.fill(); } c.restore(); }
+  for (let i = 0; i < n; i++) { const an = i / n * 7 + .3, r = r0 + out(k) * 70, yy = y + Math.sin(an) * r; if (yy > 1500 && yy < 1680) continue;   /* never over the subtitle line */
+    c.beginPath(); c.arc(x + Math.cos(an) * r, yy, 7 * (1 - k) + 2, 0, 7); c.fill(); } c.restore(); }
 function img(im, x, y, w, k, rot = 0) { if (k <= 0 || !im) return; c.save(); c.translate(x, y); c.scale(k, k); c.rotate(rot); c.drawImage(im, -w / 2, -w / 2 * im.height / im.width, w, w * im.height / im.width); c.restore(); }
 /* a label pill: dark (places, the key word) or light (facts) */
 function tag(s, x, y, k, dark, size = 40, fill) { if (k <= 0 || !s) return; c.save(); c.translate(x, y); const z = Math.min(k, 1.05); c.scale(z, z); c.font = `800 ${size}px "DM Sans"`; const w = c.measureText(s).width + size * 1.2, h = size * 1.6;
