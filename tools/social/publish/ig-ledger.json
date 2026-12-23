@@ -1,53 +1,55 @@
 {
-  "it": {
-    "bollicine-metodi": "17868616989696191",
-    "aglianico": "17926689453450540",
-    "albana": "18137092828705241",
-    "asprinio": "18440663167148507",
-    "gelo": "17996380004862314",
-    "gemischter": "18142297474636621"
+ "it": {
+  "bollicine-metodi": "17868616989696191",
+  "aglianico": "17926689453450540",
+  "albana": "18137092828705241",
+  "asprinio": "18440663167148507",
+  "gelo": "17996380004862314",
+  "gemischter": "18142297474636621",
+  "gruner": "17885742897543810"
+ },
+ "other": {
+  "2026-12-12 bollicine-metodi": {
+   "the.winegoat": "18128824528711324",
+   "thewinegoat.fr": "18458438593126953",
+   "thewinegoat.es": "18132773629963823",
+   "thewinegoat.ar": "18113919686571241",
+   "thewinegoat.pl": "18124539511988390"
   },
-  "other": {
-    "2026-12-12 bollicine-metodi": {
-      "the.winegoat": "18128824528711324",
-      "thewinegoat.fr": "18458438593126953",
-      "thewinegoat.es": "18132773629963823",
-      "thewinegoat.ar": "18113919686571241",
-      "thewinegoat.pl": "18124539511988390"
-    },
-    "2026-12-13 lesson-wine-skins-colour-tannin": {
-      "thewinegoat.fr": "18150751693566131",
-      "the.winegoat": "17995934960862842",
-      "the.winegoat story": "18137532643685169"
-    },
-    "2026-12-14 lesson-wine-skins-colour-tannin story": {
-      "thewinegoat.fr": "18125632169020486"
-    },
-    "2026-12-14 lesson-wine-malolactic": {
-      "the.winegoat": "18156381934550822",
-      "the.winegoat story": "18025759610950961"
-    },
-    "2026-12-19 lesson-wine-oak-new-old": {
-      "the.winegoat": "18137280118775460"
-    },
-    "2026-12-20 lesson-wine-climate": {
-      "the.winegoat": "18003184275110201",
-      "the.winegoat story": "17997308268070838"
-    },
-    "2026-12-21 lesson-wine-riesling-acidity": {
-      "the.winegoat": "18075645041790175",
-      "the.winegoat story": "17921205357556285"
-    },
-    "2026-12-22 lesson-wine-systematic-tasting": {
-      "the.winegoat": "18147403294720894",
-      "the.winegoat story": "18138483904809643"
-    }
+  "2026-12-13 lesson-wine-skins-colour-tannin": {
+   "thewinegoat.fr": "18150751693566131",
+   "the.winegoat": "17995934960862842",
+   "the.winegoat story": "18137532643685169"
   },
-  "music": [
-    "folk",
-    "bossa",
-    "lofi",
-    "ukulele",
-    "folk"
-  ]
+  "2026-12-14 lesson-wine-skins-colour-tannin story": {
+   "thewinegoat.fr": "18125632169020486"
+  },
+  "2026-12-14 lesson-wine-malolactic": {
+   "the.winegoat": "18156381934550822",
+   "the.winegoat story": "18025759610950961"
+  },
+  "2026-12-19 lesson-wine-oak-new-old": {
+   "the.winegoat": "18137280118775460"
+  },
+  "2026-12-20 lesson-wine-climate": {
+   "the.winegoat": "18003184275110201",
+   "the.winegoat story": "17997308268070838"
+  },
+  "2026-12-21 lesson-wine-riesling-acidity": {
+   "the.winegoat": "18075645041790175",
+   "the.winegoat story": "17921205357556285"
+  },
+  "2026-12-22 lesson-wine-systematic-tasting": {
+   "the.winegoat": "18147403294720894",
+   "the.winegoat story": "18138483904809643"
+  }
+ },
+ "music": [
+  "folk",
+  "bossa",
+  "lofi",
+  "ukulele",
+  "folk",
+  "bossa"
+ ]
 }
