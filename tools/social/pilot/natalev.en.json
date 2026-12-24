@@ -73,7 +73,8 @@
  "lines": [
   {
    "scene": "hook",
-   "text": "At Christmas, many people open a dry sparkling wine with their panettone. But it isn’t the best match."
+   "text": "At Christmas, many people open a dry sparkling wine with their panettone. But it isn’t the best match.",
+   "say": "At Christmas, many people open a dry sparkling wine with their panna-tonay. But it isn’t the best match."
   },
   {
    "scene": "sugar",
@@ -85,7 +86,8 @@
   },
   {
    "scene": "moscato",
-   "text": "With panettone, try Moscato d’Asti: sweet, lightly sparkling, about five percent alcohol."
+   "text": "With panettone, try Moscato d’Asti: sweet, lightly sparkling, about five percent alcohol.",
+   "say": "With panna-tonay, try Moscato Dassti: sweet, lightly sparkling, about five percent alcohol."
   },
   {
    "scene": "aroma",
@@ -93,11 +95,13 @@
   },
   {
    "scene": "pandoro",
-   "text": "Pandoro was born in Verona, and nearby there’s Recioto di Soave, a sweet white passito."
+   "text": "Pandoro was born in Verona, and nearby there’s Recioto di Soave, a sweet white passito.",
+   "say": "Pandoro was born in Verona, and nearby there’s Retchotto dee Swahveh, a sweet white pass-eeto."
   },
   {
    "scene": "brule",
-   "text": "At Italian Christmas markets, there’s vin brulé: red wine heated with sugar, cinnamon, cloves and orange peel."
+   "text": "At Italian Christmas markets, there’s vin brulé: red wine heated with sugar, cinnamon, cloves and orange peel.",
+   "say": "At Italian Christmas markets, there’s van broolay: red wine heated with sugar, cinnamon, cloves and orange peel."
   },
   {
    "scene": "name",

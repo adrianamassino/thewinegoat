@@ -78,7 +78,7 @@ function stall(t) {   // a Christmas-market night: dark sky, snow, a wooden stal
 function moleculeUp(x, y, k, t) { if (k <= 0) return; c.save(); c.globalAlpha = Math.min(1, k); for (let i = 0; i < 7; i++) { const ph = (t * .4 + i / 7) % 1, xx = x + (rnd(i) - .5) * 260 + Math.sin(t * 2 + i) * 14, yy = y - ph * 360;
   c.globalAlpha = Math.min(1, k) * Math.sin(ph * Math.PI); tag(TX.alc, xx, yy, 1, false, 34); } c.restore(); }
 /* ---------- shots ---------- */
-function shHook(t) { bgPaper(t, .1); title2(TX.a1, TX.a2, 360, pop(t, .15, .5), false, 100); plate(380, 1290, 420); panettone(380, 1140, 1.05, pop(t, T.pan - .3, .45));
+function shHook(t) { bgPaper(t, .1); title2(TX.a1, TX.a2, 360, pop(t, .15, .5), false, 100); plate(380, 1290, 420); panettone(380, 1140, 1.05, pop(t, .4, .45));
   flute(780, 1090, 1.05, pop(t, T.sec - .4, .45), t); tag(TX.brut, 780, 1400, pop(t, T.sec - .2, .45), true, 36); crossX(780, 960, 90, pop(t, T.mig - .3, .4)); }
 function shSugar(t) { bgPaper(t, .1); plate(300, 900, 340); panettone(300, 780, .8, pop(t, S.sugar + .05, .45), 1); glass(760, 900, .8, GOLD[0], GOLD[1], .55, t); sugarCube(300, 520, 110 * Math.min(1, pop(t, S.sugar + .3, .45)));
   arrowLine(450, 760, 620, 760, seg(t, S.sugar + .4, S.sugar + 1));
@@ -95,7 +95,7 @@ function shPandoro(t) { bgPaper(t, .12); plate(320, 1170, 400); pandoro(320, 103
   tag(TX.verona, 540, 470, pop(t, T.ver - .3, .45), false, 50); arrowLine(470, 1000, 610, 1000, seg(t, T.rec - .6, T.rec));
   glass(800, 1050, .82, AMB[0], AMB[1], .5, t); tag(TX.recioto, 800, 1330, pop(t, T.rec - .2, .45), true, 36); tag(TX.passito, 800, 740, pop(t, T.pas - .3, .45), false, 34); }
 function shBrule(t) { stall(t); pot(540, 1160, 1.0, pop(t, S.brule + .05, .45), t); tag(TX.brule, 540, 780, pop(t, T.vbr - .3, .45), true, 56);
-  const it = [[sugarCube, 170, 980, T.zuc, TX.sugar], [cinnamon, 910, 980, T.can2, TX.cinnamon], [clove, 190, 1290, T.chi, TX.cloves], [peel, 890, 1290, T.sco, TX.orange]];
+  const it = [[sugarCube, 210, 980, T.zuc, TX.sugar], [cinnamon, 870, 980, T.can2, TX.cinnamon], [clove, 230, 1290, T.chi, TX.cloves], [peel, 850, 1290, T.sco, TX.orange]];
   it.forEach(([fn, x, y, ta, lab], i) => aromaDisc(fn, x, y, pop(t, ta - .3, .45), '', { r: 92 })); it.forEach(([fn, x, y, ta, lab]) => tag(lab, x, y + 128, pop(t, ta - .2, .45), false, 32)); }
 function shName(t) { stall(t); pot(540, 1230, .9, 1, t, .35); const k = pop(t, S.name + .05, .45); if (k > 0) { c.save(); c.translate(540, 740); const z = Math.min(k, 1.05); c.scale(z, z); c.shadowColor = 'rgba(0,0,0,.6)'; c.shadowBlur = 24; fitTxt('vin brûlé', 0, 0, 130, 900, { serif: true, w: 800, col: K.foam }); c.restore(); }
   tag(TX.fr, 540, 870, pop(t, T.fra - .3, .45), false, 40); flame(540, 1470, .5, pop(t, T.bru - .6, .45), t); tag(TX.burnt, 540, 990, pop(t, T.bru - .3, .45), true, 46); }
