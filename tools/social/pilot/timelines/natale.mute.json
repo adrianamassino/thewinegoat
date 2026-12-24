@@ -1,0 +1,83 @@
+{
+ "id": "natale-mute",
+ "lang": "it",
+ "topic": "natale",
+ "labels": {},
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "",
+   "t": 0.35,
+   "d": 3.55,
+   "wav": null
+  },
+  {
+   "i": 1,
+   "scene": "sugar",
+   "text": "",
+   "t": 4.2,
+   "d": 4.7,
+   "wav": null
+  },
+  {
+   "i": 2,
+   "scene": "rule",
+   "text": "",
+   "t": 9.2,
+   "d": 5.3,
+   "wav": null
+  },
+  {
+   "i": 3,
+   "scene": "sweet",
+   "text": "",
+   "t": 14.8,
+   "d": 5.5,
+   "wav": null
+  },
+  {
+   "i": 4,
+   "scene": "brule",
+   "text": "",
+   "t": 20.6,
+   "d": 6.7,
+   "wav": null
+  },
+  {
+   "i": 5,
+   "scene": "alcohol",
+   "text": "",
+   "t": 27.6,
+   "d": 3.9,
+   "wav": null
+  },
+  {
+   "i": 6,
+   "scene": "toast",
+   "text": "",
+   "t": 31.8,
+   "d": 3.9,
+   "wav": null
+  },
+  {
+   "i": 7,
+   "scene": "pay",
+   "text": "",
+   "t": 36.0,
+   "d": 3.3,
+   "wav": null
+  },
+  {
+   "i": 8,
+   "scene": "end",
+   "text": "",
+   "t": 39.6,
+   "d": 4.1,
+   "wav": null
+  }
+ ],
+ "dur": 44.0,
+ "voiceEnd": 44.0
+}
