@@ -1,0 +1,127 @@
+{
+ "topic": "natalev",
+ "lang": "fr",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "id": "natalev",
+ "labels": {
+  "a1": "Le bon vin",
+  "a2": "pour le panettone",
+  "brut": "mousseux sec",
+  "panettone": "panettone",
+  "sour": "plus acide",
+  "bitter": "plus amer",
+  "fruit": "moins fruité",
+  "rule": "au moins aussi sucré que le dessert",
+  "wine": "vin",
+  "cake": "dessert",
+  "moscato": "Moscato d’Asti",
+  "fizz": "légèrement pétillant",
+  "deg5": "environ 5°",
+  "peach": "pêche",
+  "blossom": "fleur d’oranger",
+  "candied": "fruits confits et raisins secs",
+  "verona": "Vérone",
+  "pandoro": "pandoro",
+  "recioto": "Recioto di Soave",
+  "passito": "blanc liquoreux",
+  "brule": "vin brulé",
+  "sugar": "sucre",
+  "cinnamon": "cannelle",
+  "cloves": "clous de girofle",
+  "orange": "zeste d’orange",
+  "fr": "du français",
+  "burnt": "vin brûlé",
+  "alc": "alcool",
+  "part": "une partie s’évapore",
+  "toast": "trinquer et apéritif",
+  "end1": "Un Noël tout en douceur,",
+  "end2": "jusque dans le verre"
+ },
+ "anchors": {
+  "hook:secco": "sec",
+  "hook:migliore": "meilleur",
+  "sugar:acido": "acide",
+  "sugar:amaro": "amer",
+  "sugar:fruttato": "fruité",
+  "rule:dolce": "sucré",
+  "rule:dolce2": 0.93,
+  "moscato:dolce": "doux",
+  "moscato:frizzante": "pétillant",
+  "aroma:pesca": "pêche",
+  "aroma:arancio": "oranger",
+  "aroma:canditi": "confits",
+  "pandoro:verona": "vérone",
+  "pandoro:passito": "passerillés",
+  "brule:mercatini": "marchés",
+  "brule:rosso": "rouge",
+  "brule:zucchero": "sucre",
+  "brule:cannella": "cannelle",
+  "brule:chiodi": "clous",
+  "brule:scorza": "zeste",
+  "name:francese": "français",
+  "name:bruciato": "brûlé",
+  "alcohol:scaldandolo": "chauffant",
+  "alcohol:alcol": "lalcool",
+  "alcohol:evapora": "sévapore",
+  "alcohol:tutto": "tout",
+  "toast:secco": "sec",
+  "toast:brindisi": "trinquer",
+  "toast:antipasti": "lapéritif",
+  "pay:bicchiere": "verre"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "À Noël, avec le panettone, beaucoup ouvrent un mousseux sec. Mais ce n’est pas le meilleur accord."
+  },
+  {
+   "scene": "sugar",
+   "text": "Le sucre du dessert fait paraître le vin plus acide, plus amer et moins fruité."
+  },
+  {
+   "scene": "rule",
+   "text": "Le vin doit donc être au moins aussi sucré que le dessert."
+  },
+  {
+   "scene": "moscato",
+   "text": "Avec le panettone, il y a le Moscato d’Asti : doux, légèrement pétillant, environ cinq degrés."
+  },
+  {
+   "scene": "aroma",
+   "text": "Il sent la pêche et la fleur d’oranger, et va bien avec les fruits confits et les raisins secs."
+  },
+  {
+   "scene": "pandoro",
+   "text": "Le pandoro est né à Vérone, et tout près, il y a le Recioto di Soave, un blanc liquoreux de raisins passerillés."
+  },
+  {
+   "scene": "brule",
+   "text": "Sur les marchés de Noël italiens, on boit le vin brulé : du vin rouge chauffé avec du sucre, de la cannelle, des clous de girofle et du zeste d’orange."
+  },
+  {
+   "scene": "name",
+   "text": "Son nom vient du français : vin brûlé."
+  },
+  {
+   "scene": "alcohol",
+   "text": "En chauffant, une partie de l’alcool s’évapore, mais pas tout."
+  },
+  {
+   "scene": "toast",
+   "text": "Et le mousseux sec ? Parfait pour trinquer et avec l’apéritif."
+  },
+  {
+   "scene": "pay",
+   "text": "Un Noël tout en douceur, jusque dans le verre."
+  },
+  {
+   "scene": "ask",
+   "text": "Le saviez-vous ?"
+  },
+  {
+   "scene": "end",
+   "text": "Sur The Wine Goat, vous vous entraînez pour l’examen WSET, ou vous découvrez le vin en jouant.",
+   "say": "Sur The Wine Goat, vous vous entraînez pour l’examen <sub alias=\"dabeulyou esse i ti\">WSET</sub>, ou vous découvrez le vin en jouant."
+  }
+ ]
+}

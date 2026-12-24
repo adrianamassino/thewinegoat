@@ -1,0 +1,128 @@
+{
+ "topic": "natalev",
+ "lang": "en",
+ "voice": "bf_emma",
+ "id": "natalev",
+ "labels": {
+  "a1": "The right wine",
+  "a2": "for panettone",
+  "brut": "dry sparkling wine",
+  "panettone": "panettone",
+  "sour": "more acidic",
+  "bitter": "more bitter",
+  "fruit": "less fruity",
+  "rule": "at least as sweet as the dessert",
+  "wine": "wine",
+  "cake": "dessert",
+  "moscato": "Moscato d’Asti",
+  "fizz": "lightly sparkling",
+  "deg5": "about 5% abv",
+  "peach": "peach",
+  "blossom": "orange blossom",
+  "candied": "candied fruit and raisins",
+  "verona": "Verona",
+  "pandoro": "pandoro",
+  "recioto": "Recioto di Soave",
+  "passito": "sweet white passito",
+  "brule": "vin brulé",
+  "sugar": "sugar",
+  "cinnamon": "cinnamon",
+  "cloves": "cloves",
+  "orange": "orange peel",
+  "fr": "from French",
+  "burnt": "burnt wine",
+  "alc": "alcohol",
+  "part": "some of it evaporates",
+  "toast": "toast and starters",
+  "end1": "A sweet Christmas,",
+  "end2": "in your glass too"
+ },
+ "anchors": {
+  "rule:dolce": "sweet",
+  "rule:dolce2": 0.93,
+  "moscato:dolce": "sweet",
+  "moscato:frizzante": "sparkling",
+  "moscato:cinque": "five",
+  "aroma:arancio": "orange",
+  "aroma:canditi": "candied",
+  "pandoro:passito": "passito",
+  "brule:mercatini": "markets",
+  "brule:brulé": "brulé",
+  "brule:chiodi": "cloves",
+  "brule:scorza": "peel",
+  "brule:zucchero": "sugar",
+  "brule:cannella": "cinnamon",
+  "brule:rosso": "red",
+  "name:francese": "french",
+  "name:bruciato": "burnt",
+  "alcohol:scaldandolo": "heating",
+  "alcohol:alcol": "alcohol",
+  "alcohol:evapora": "drives",
+  "alcohol:tutto": "all",
+  "toast:secco": "dry",
+  "toast:brindisi": "toast",
+  "toast:antipasti": "starters",
+  "pay:bicchiere": "glass",
+  "hook:secco": "dry",
+  "hook:migliore": "best",
+  "sugar:acido": "acidic",
+  "sugar:amaro": "bitter",
+  "sugar:fruttato": "fruity",
+  "aroma:pesca": "peach"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "At Christmas, many people open a dry sparkling wine with their panettone. But it isn’t the best match."
+  },
+  {
+   "scene": "sugar",
+   "text": "Sugar in a dessert makes a wine taste more acidic, more bitter and less fruity."
+  },
+  {
+   "scene": "rule",
+   "text": "So the wine should be at least as sweet as the dessert."
+  },
+  {
+   "scene": "moscato",
+   "text": "With panettone, try Moscato d’Asti: sweet, lightly sparkling, about five percent alcohol."
+  },
+  {
+   "scene": "aroma",
+   "text": "It smells of peach and orange blossom, and goes well with candied fruit and raisins."
+  },
+  {
+   "scene": "pandoro",
+   "text": "Pandoro was born in Verona, and nearby there’s Recioto di Soave, a sweet white passito."
+  },
+  {
+   "scene": "brule",
+   "text": "At Italian Christmas markets, there’s vin brulé: red wine heated with sugar, cinnamon, cloves and orange peel."
+  },
+  {
+   "scene": "name",
+   "text": "The name comes from French, and means burnt wine."
+  },
+  {
+   "scene": "alcohol",
+   "text": "Heating it drives off some of the alcohol, but not all of it."
+  },
+  {
+   "scene": "toast",
+   "text": "And dry sparkling wine? Perfect for the toast and with the starters."
+  },
+  {
+   "scene": "pay",
+   "text": "A sweet Christmas, in your glass too."
+  },
+  {
+   "scene": "ask",
+   "text": "Did you know?"
+  },
+  {
+   "scene": "end",
+   "text": "On The Wine Goat you can train for your WSET exam, or simply learn about wine by playing.",
+   "say": "On The Wine Goat you can train for your W S E T exam, or simply learn about wine by playing."
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "topic": "natalev",
+ "lang": "es",
+ "voice": "es-ES-XimenaMultilingualNeural",
+ "id": "natalev",
+ "labels": {
+  "a1": "El vino ideal",
+  "a2": "para el panettone",
+  "brut": "espumoso seco",
+  "panettone": "panettone",
+  "sour": "más ácido",
+  "bitter": "más amargo",
+  "fruit": "menos afrutado",
+  "rule": "al menos tan dulce como el postre",
+  "wine": "vino",
+  "cake": "postre",
+  "moscato": "Moscato d’Asti",
+  "fizz": "ligeramente espumoso",
+  "deg5": "unos 5°",
+  "peach": "melocotón",
+  "blossom": "azahar",
+  "candied": "fruta confitada y pasas",
+  "verona": "Verona",
+  "pandoro": "pandoro",
+  "recioto": "Recioto di Soave",
+  "passito": "blanco dulce",
+  "brule": "vin brulé",
+  "sugar": "azúcar",
+  "cinnamon": "canela",
+  "cloves": "clavo",
+  "orange": "piel de naranja",
+  "fr": "del francés",
+  "burnt": "vino quemado",
+  "alc": "alcohol",
+  "part": "se evapora una parte",
+  "toast": "brindis y entrantes",
+  "end1": "Una Navidad dulce,",
+  "end2": "también en la copa"
+ },
+ "anchors": {
+  "hook:secco": "seco",
+  "hook:migliore": "mejor",
+  "sugar:acido": "ácido",
+  "sugar:amaro": "amargo",
+  "sugar:fruttato": "afrutado",
+  "rule:dolce": "dulce",
+  "rule:dolce2": 0.93,
+  "moscato:dolce": "dulce",
+  "moscato:frizzante": "espumoso",
+  "aroma:pesca": "melocotón",
+  "aroma:arancio": "azahar",
+  "aroma:canditi": "confitada",
+  "pandoro:passito": "pasificadas",
+  "brule:mercatini": "mercadillos",
+  "brule:rosso": "tinto",
+  "brule:zucchero": "azúcar",
+  "brule:cannella": "canela",
+  "brule:chiodi": "clavo",
+  "brule:scorza": "piel",
+  "name:francese": "francés",
+  "name:bruciato": "quemado",
+  "alcohol:scaldandolo": "calentarlo",
+  "alcohol:alcol": "alcohol",
+  "alcohol:evapora": "evapora",
+  "alcohol:tutto": "todo",
+  "toast:secco": "seco",
+  "toast:brindisi": "brindis",
+  "toast:antipasti": "entrantes",
+  "pay:bicchiere": "copa"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "En Navidad, con el panettone, muchos abren un espumoso seco. Pero no es el mejor maridaje."
+  },
+  {
+   "scene": "sugar",
+   "text": "El azúcar del postre hace que el vino parezca más ácido, más amargo y menos afrutado."
+  },
+  {
+   "scene": "rule",
+   "text": "Por eso el vino debe ser al menos tan dulce como el postre."
+  },
+  {
+   "scene": "moscato",
+   "text": "Con el panettone está el Moscato d’Asti: dulce, ligeramente espumoso, con unos cinco grados."
+  },
+  {
+   "scene": "aroma",
+   "text": "Huele a melocotón y a azahar, y acompaña bien la fruta confitada y las pasas."
+  },
+  {
+   "scene": "pandoro",
+   "text": "El pandoro nació en Verona, y muy cerca está el Recioto di Soave, un blanco dulce de uvas pasificadas."
+  },
+  {
+   "scene": "brule",
+   "text": "En los mercadillos navideños de Italia se bebe vin brulé: vino tinto calentado con azúcar, canela, clavo y piel de naranja."
+  },
+  {
+   "scene": "name",
+   "text": "El nombre viene del francés, y significa vino quemado."
+  },
+  {
+   "scene": "alcohol",
+   "text": "Al calentarlo, se evapora una parte del alcohol, pero no todo."
+  },
+  {
+   "scene": "toast",
+   "text": "¿Y el espumoso seco? Perfecto para el brindis y con los entrantes."
+  },
+  {
+   "scene": "pay",
+   "text": "Una Navidad dulce, también en la copa."
+  },
+  {
+   "scene": "ask",
+   "text": "¿Lo sabías?"
+  },
+  {
+   "scene": "end",
+   "text": "En The Wine Goat entrenas para el examen WSET, o descubres el vino jugando.",
+   "say": "En The Wine Goat entrenas para el examen <sub alias=\"dábliu es i ti\">WSET</sub>, o descubres el vino jugando."
+  }
+ ]
+}

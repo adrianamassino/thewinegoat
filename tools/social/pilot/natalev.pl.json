@@ -1,0 +1,128 @@
+{
+ "topic": "natalev",
+ "lang": "pl",
+ "voice": "pl-PL-ZofiaNeural",
+ "id": "natalev",
+ "labels": {
+  "a1": "Jakie wino",
+  "a2": "do panettone?",
+  "brut": "wytrawne musujące",
+  "panettone": "panettone",
+  "sour": "bardziej kwaśne",
+  "bitter": "bardziej gorzkie",
+  "fruit": "mniej owocowe",
+  "rule": "co najmniej tak słodkie jak deser",
+  "wine": "wino",
+  "cake": "deser",
+  "moscato": "Moscato d’Asti",
+  "fizz": "lekko musujące",
+  "deg5": "ok. 5% alk.",
+  "peach": "brzoskwinia",
+  "blossom": "kwiat pomarańczy",
+  "candied": "kandyzowane owoce i rodzynki",
+  "verona": "Werona",
+  "pandoro": "pandoro",
+  "recioto": "Recioto di Soave",
+  "passito": "słodkie białe",
+  "brule": "vin brulé",
+  "sugar": "cukier",
+  "cinnamon": "cynamon",
+  "cloves": "goździki",
+  "orange": "skórka pomarańczy",
+  "fr": "z francuskiego",
+  "burnt": "palone wino",
+  "alc": "alkohol",
+  "part": "część odparowuje",
+  "toast": "toast i przystawki",
+  "end1": "Słodkie święta,",
+  "end2": "także w kieliszku"
+ },
+ "anchors": {
+  "hook:secco": "wytrawne",
+  "hook:migliore": "najlepsze",
+  "sugar:acido": "kwaśne",
+  "sugar:amaro": "gorzkie",
+  "sugar:fruttato": "owocowe",
+  "rule:dolce": "słodkie",
+  "rule:dolce2": 0.93,
+  "moscato:dolce": "słodkie",
+  "moscato:frizzante": "musujące",
+  "moscato:cinque": "pięciu",
+  "aroma:pesca": "brzoskwinią",
+  "aroma:arancio": "pomarańczy",
+  "aroma:canditi": "kandyzowanych",
+  "pandoro:verona": "weronie",
+  "pandoro:passito": "podsuszanych",
+  "brule:mercatini": "jarmarkach",
+  "brule:rosso": "czerwone",
+  "brule:zucchero": "cukrem",
+  "brule:cannella": "cynamonem",
+  "brule:chiodi": "goździkami",
+  "brule:scorza": "skórką",
+  "name:francese": "francuskiego",
+  "name:bruciato": "palone",
+  "alcohol:scaldandolo": "podgrzewania",
+  "alcohol:alcol": "alkoholu",
+  "alcohol:evapora": "odparowuje",
+  "alcohol:tutto": "cały",
+  "toast:secco": "wytrawne",
+  "toast:brindisi": "toastu",
+  "toast:antipasti": "przystawek",
+  "pay:bicchiere": "kieliszku"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Na święta do panettone wiele osób otwiera wytrawne wino musujące. Ale to nie najlepsze połączenie."
+  },
+  {
+   "scene": "sugar",
+   "text": "Cukier w deserze sprawia, że wino wydaje się bardziej kwaśne, bardziej gorzkie i mniej owocowe."
+  },
+  {
+   "scene": "rule",
+   "text": "Dlatego wino powinno być co najmniej tak słodkie jak deser."
+  },
+  {
+   "scene": "moscato",
+   "text": "Do panettone pasuje Moscato d’Asti: słodkie, lekko musujące, około pięciu procent alkoholu."
+  },
+  {
+   "scene": "aroma",
+   "text": "Pachnie brzoskwinią i kwiatem pomarańczy, i dobrze pasuje do kandyzowanych owoców i rodzynek."
+  },
+  {
+   "scene": "pandoro",
+   "text": "Pandoro narodziło się w Weronie, a niedaleko powstaje Recioto di Soave, słodkie białe wino z podsuszanych winogron."
+  },
+  {
+   "scene": "brule",
+   "text": "Na włoskich jarmarkach świątecznych pije się vin brulé: czerwone wino podgrzane z cukrem, cynamonem, goździkami i skórką pomarańczy."
+  },
+  {
+   "scene": "name",
+   "text": "Nazwa pochodzi z francuskiego i znaczy palone wino."
+  },
+  {
+   "scene": "alcohol",
+   "text": "Podczas podgrzewania część alkoholu odparowuje, ale nie cały."
+  },
+  {
+   "scene": "toast",
+   "text": "A wytrawne wino musujące? Idealne do toastu i do przystawek."
+  },
+  {
+   "scene": "pay",
+   "text": "Słodkie święta, także w kieliszku."
+  },
+  {
+   "scene": "ask",
+   "text": "Wiedzieliście?"
+  },
+  {
+   "scene": "end",
+   "text": "W The Wine Goat przygotujesz się do egzaminu WSET albo poznasz wino przez zabawę.",
+   "say": "W <sub alias=\"de łajn gołt\">The Wine Goat</sub> przygotujesz się do egzaminu <sub alias=\"dablju es i ti\">WSET</sub> albo poznasz wino przez zabawę."
+  }
+ ]
+}
