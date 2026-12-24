@@ -27,9 +27,9 @@ function yearRing(t) { const fl = TL.lines.find((x) => x.scene === 'fact'), e = 
   txt(String(m).padStart(2, '0'), 0, 0, 112, { serif: true, w: 800, col: '#fffaf0' }); c.restore(); }
 /* the fact: ≈600 berries → 1 bottle, over the toast */
 function fact(t) { const l = TL.lines.find((x) => x.scene === 'fact'); if (!l) return; const a = Math.min(seg(t, l.t + .2, l.t + .7), 1 - seg(t, l.t + l.d - .3, l.t + l.d + .1)); if (a <= 0) return;
-  const n = Math.round(lerp(0, 600, out(seg(t, l.t + .3, l.t + 1.9)))); c.save(); c.globalAlpha = a; c.fillStyle = 'rgba(14,8,10,.5)'; rr(110, 1120, 860, 330, 60); c.fill();
-  grapeIcon(230, 1285, 1.25); txt('≈' + n, 480, 1295, 118, { serif: true, w: 800, col: '#fffaf0' });
-  const ak = seg(t, l.t + 1.9, l.t + 2.4); if (ak > 0) { c.globalAlpha = a * ak; txt('=', 700, 1290, 110, { serif: true, w: 800, col: '#f3d488' }); bottleIcon(860, 1285, 1.35 * lerp(.6, 1, out(ak))); } c.restore(); }
+  const n = Math.round(lerp(0, 600, out(seg(t, l.t + .3, l.t + 1.9)))); c.save(); c.globalAlpha = a; c.shadowColor = 'rgba(0,0,0,.5)'; c.shadowBlur = 40; c.fillStyle = 'rgba(14,8,10,.62)'; rr(70, 380, 940, 380, 70); c.fill(); c.shadowColor = 'transparent'; c.strokeStyle = 'rgba(243,212,136,.7)'; c.lineWidth = 4; rr(84, 394, 912, 352, 60); c.stroke();
+  grapeIcon(190, 570, 1.7); txt('≈' + n, 478, 585, 146, { serif: true, w: 800, col: '#fffaf0' });
+  const ak = seg(t, l.t + 1.9, l.t + 2.4); if (ak > 0) { c.globalAlpha = a * ak; txt('=', 735, 580, 140, { serif: true, w: 800, col: '#f3d488' }); bottleIcon(870, 570, 1.9 * lerp(.6, 1, out(ak))); } c.restore(); }
 function shEndA(t) { const a = S.end; bgPaper(t, .25);
   const lk = pop(t, a + .05, .5); if (lk > 0) { c.save(); c.translate(540, 700); c.scale(lk, lk); c.fillStyle = K.foam; c.beginPath(); c.arc(0, 11, 330, 0, 7); c.fill(); c.strokeStyle = K.goldL; c.lineWidth = 6; c.stroke(); const im = IMG.logo; c.drawImage(im, -260, -260 * im.height / im.width + 6, 520, 520 * im.height / im.width); c.restore(); }
   const wk = pop(t, a + .35, .4); if (wk > 0) { c.save(); c.translate(540, 1230); c.scale(wk, wk); const wm = IMG.wmd; c.drawImage(wm, -360, -360 * wm.height / wm.width, 720, 720 * wm.height / wm.width); c.restore(); }
