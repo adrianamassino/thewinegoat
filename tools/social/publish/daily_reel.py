@@ -21,6 +21,9 @@ ORDER = os.path.join(ROOT, 'tools/social/publish/it-reel-order.txt')
 # promos, and topics already published on thewinegoat.it in another video (Brut/Extra Dry, Champagne price)
 SKIP = {'academy', 'gplay', 'champcost', 'champcost-a', 'champcost-b', 'dosaggio', 'bollicine-metodi', 'champagne-perche'}
 HOLD = {   # defects seen in the visual check: re-render (or re-encode) before publishing
+    'koshu',       # 24 Dec: file 18.4 MB (limit ~12), 63.7 s
+    'lacrima',     # 24 Dec: gold sparkles touching the subtitle (closing scene)
+    'lacryma',     # 24 Dec: rain cloud over the logo (soil scene); gold sparkles touching the subtitle (closing scene)
     'acidita',     # 13 Dec: subtitle over the glass foot (closing scene)
     'ahr',         # 13 Dec: Rhine line across the logo (maps)
     'alsazia',     # 15 Dec: "Germania" label cut off during the zoom; Switzerland drawn as sea (Grand Cru map)
