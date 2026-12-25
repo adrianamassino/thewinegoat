@@ -1,0 +1,109 @@
+{
+ "topic": "butter2",
+ "lang": "en",
+ "voice": "bf_emma",
+ "id": "wines-butter",
+ "labels": {
+  "q1": "Why do some",
+  "q2": "white wines",
+  "q3": "taste of",
+  "q4": "butter?",
+  "no": "No butter added",
+  "bact": "bacteria",
+  "after": "after fermentation",
+  "malic": "malic acid",
+  "sharp": "sharp",
+  "apple": "green apple",
+  "lactic": "lactic acid",
+  "soft": "softer",
+  "milk": "milk",
+  "mlf2": "conversion",
+  "diac": "diacetyl",
+  "smell": "the smell of butter",
+  "almost": "nearly always",
+  "barely": "barely noticed",
+  "choice": "a choice",
+  "chard": "Chardonnay",
+  "classic": "the classic",
+  "burg": "Burgundy",
+  "cal": "California",
+  "ries": "Riesling",
+  "sauv": "Sauvignon Blanc",
+  "skip": "usually skip it",
+  "fresh": "fresh and fruity",
+  "pay1": "Buttery isn’t",
+  "pay2": "the grape.",
+  "pay3": "It’s a choice",
+  "pay4": "made in the cellar.",
+  "comment": "Send it to that friend",
+  "level": "Wine · Level 2",
+  "work": "It’s the work of",
+  "called": "It’s called",
+  "and": "& Sauvignon Blanc",
+  "know1": "Did you",
+  "know2": "know?",
+  "end1a": "Train for your",
+  "end1b": "WSET exam",
+  "end1s": "exam-style questions",
+  "end2a": "Discover wine",
+  "end2b": "by playing",
+  "end2s": "games and challenges",
+  "reds": "Red wines",
+  "whites": "White wines"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Why do some white wines taste of butter?"
+  },
+  {
+   "scene": "hook2",
+   "text": "Nobody adds butter. It’s the work of bacteria."
+  },
+  {
+   "scene": "malo",
+   "text": "After fermentation, they turn sharp malic acid, as in green apples, into softer lactic acid, as in milk."
+  },
+  {
+   "scene": "name",
+   "text": "It’s called malolactic conversion."
+  },
+  {
+   "scene": "diac",
+   "text": "And it creates diacetyl: the molecule that gives butter its smell."
+  },
+  {
+   "scene": "reds",
+   "text": "In red wines it nearly always happens, and you barely notice it."
+  },
+  {
+   "scene": "whites",
+   "text": "In whites, it’s a choice."
+  },
+  {
+   "scene": "chard",
+   "text": "The classic is Chardonnay, from Burgundy to California."
+  },
+  {
+   "scene": "fresh",
+   "text": "Riesling and Sauvignon Blanc usually skip it, to stay fresh and fruity."
+  },
+  {
+   "scene": "pay",
+   "text": "So buttery isn’t the grape. It’s a choice made in the cellar."
+  },
+  {
+   "scene": "ask",
+   "text": "Did you know?"
+  },
+  {
+   "scene": "ask",
+   "text": "Send this to the friend who always orders Chardonnay."
+  },
+  {
+   "scene": "end",
+   "text": "On The Wine Goat you can train for your WSET exam, or simply learn about wine by playing.",
+   "say": "On The Wine Goat you can train for your W S E T exam, or simply learn about wine by playing."
+  }
+ ]
+}
