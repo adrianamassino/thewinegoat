@@ -1,0 +1,349 @@
+{
+ "id": "wines-butter",
+ "lang": "en",
+ "topic": "butter2",
+ "labels": {
+  "q1": "Why do some",
+  "q2": "white wines",
+  "q3": "taste of",
+  "q4": "butter?",
+  "no": "No butter added",
+  "bact": "bacteria",
+  "after": "after fermentation",
+  "malic": "malic acid",
+  "sharp": "sharp",
+  "apple": "green apple",
+  "lactic": "lactic acid",
+  "soft": "softer",
+  "milk": "milk",
+  "mlf2": "conversion",
+  "diac": "diacetyl",
+  "smell": "the smell of butter",
+  "almost": "nearly always",
+  "barely": "barely noticed",
+  "choice": "a choice",
+  "chard": "Chardonnay",
+  "classic": "the classic",
+  "burg": "Burgundy",
+  "cal": "California",
+  "ries": "Riesling",
+  "sauv": "Sauvignon Blanc",
+  "skip": "usually skip it",
+  "fresh": "fresh and fruity",
+  "pay1": "Buttery isn’t",
+  "pay2": "the grape.",
+  "pay3": "It’s a choice",
+  "pay4": "made in the cellar.",
+  "comment": "Send it to that friend",
+  "level": "Wine · Level 2",
+  "work": "It’s the work of",
+  "called": "It’s called",
+  "and": "& Sauvignon Blanc",
+  "know1": "Did you",
+  "know2": "know?",
+  "end1a": "Train for your",
+  "end1b": "WSET exam",
+  "end2a": "Learn about wine",
+  "end2b": "by playing",
+  "reds": "Red wines",
+  "whites": "White wines"
+ },
+ "anchors": {},
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "Why do some white wines taste of butter?",
+   "t": 0.35,
+   "d": 2.209,
+   "wav": null,
+   "w": [
+    0.375,
+    0.586,
+    0.747,
+    1.008,
+    1.32,
+    1.631,
+    1.942,
+    2.103
+   ]
+  },
+  {
+   "i": 1,
+   "scene": "hook2",
+   "text": "Nobody adds butter. It’s the work of bacteria.",
+   "t": 2.979,
+   "d": 2.721,
+   "wav": null,
+   "w": [
+    3.004,
+    3.439,
+    3.754,
+    4.359,
+    4.56,
+    4.761,
+    5.01,
+    5.163
+   ]
+  },
+  {
+   "i": 2,
+   "scene": "malo",
+   "text": "After fermentation, they turn sharp malic acid, as in green apples, into softer lactic acid, as in milk.",
+   "t": 6.12,
+   "d": 6.406,
+   "wav": null,
+   "w": [
+    6.145,
+    6.481,
+    7.195,
+    7.476,
+    7.758,
+    8.093,
+    8.429,
+    9.11,
+    9.292,
+    9.473,
+    9.825,
+    10.233,
+    10.528,
+    10.937,
+    11.345,
+    11.83,
+    11.998,
+    12.167
+   ],
+   "br": [
+    2,
+    3,
+    2,
+    4,
+    4,
+    3
+   ]
+  },
+  {
+   "i": 3,
+   "scene": "name",
+   "text": "It’s called malolactic conversion.",
+   "t": 12.947,
+   "d": 1.918,
+   "wav": null,
+   "w": [
+    12.967,
+    13.192,
+    13.577,
+    14.177
+   ]
+  },
+  {
+   "i": 4,
+   "scene": "diac",
+   "text": "And it creates diacetyl: the molecule that gives butter its smell.",
+   "t": 15.285,
+   "d": 3.716,
+   "wav": null,
+   "w": [
+    15.31,
+    15.572,
+    15.771,
+    16.282,
+    17.205,
+    17.375,
+    17.747,
+    17.957,
+    18.208,
+    18.499,
+    18.669
+   ],
+   "br": [
+    4,
+    4,
+    3
+   ]
+  },
+  {
+   "i": 5,
+   "scene": "reds",
+   "text": "In red wines it nearly always happens, and you barely notice it.",
+   "t": 19.421,
+   "d": 3.646,
+   "wav": null,
+   "w": [
+    19.441,
+    19.605,
+    19.821,
+    20.14,
+    20.304,
+    20.675,
+    21.045,
+    21.736,
+    21.939,
+    22.141,
+    22.489,
+    22.837
+   ],
+   "br": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "i": 6,
+   "scene": "whites",
+   "text": "In whites, it’s a choice.",
+   "t": 23.487,
+   "d": 1.452,
+   "wav": null,
+   "w": [
+    23.507,
+    23.682,
+    24.077,
+    24.307,
+    24.428
+   ],
+   "br": [
+    2,
+    3
+   ]
+  },
+  {
+   "i": 7,
+   "scene": "chard",
+   "text": "The classic is Chardonnay, from Burgundy to California.",
+   "t": 25.359,
+   "d": 3.197,
+   "wav": null,
+   "w": [
+    25.389,
+    25.596,
+    26.0,
+    26.157,
+    26.984,
+    27.253,
+    27.729,
+    27.895
+   ],
+   "br": [
+    4,
+    4
+   ]
+  },
+  {
+   "i": 8,
+   "scene": "fresh",
+   "text": "Riesling and Sauvignon Blanc usually skip it, to stay fresh and fruity.",
+   "t": 28.975,
+   "d": 4.153,
+   "wav": null,
+   "w": [
+    29.0,
+    29.476,
+    29.693,
+    30.221,
+    30.541,
+    30.966,
+    31.234,
+    31.74,
+    31.9,
+    32.16,
+    32.47,
+    32.68
+   ],
+   "br": [
+    4,
+    3,
+    5
+   ]
+  },
+  {
+   "i": 9,
+   "scene": "pay",
+   "text": "So buttery isn’t the grape. It’s a choice made in the cellar.",
+   "t": 33.548,
+   "d": 3.306,
+   "wav": null,
+   "w": [
+    33.583,
+    33.732,
+    34.115,
+    34.358,
+    34.554,
+    35.298,
+    35.482,
+    35.578,
+    35.892,
+    36.12,
+    36.26,
+    36.443
+   ]
+  },
+  {
+   "i": 10,
+   "scene": "ask",
+   "text": "Did you know?",
+   "t": 37.554,
+   "d": 0.924,
+   "wav": null,
+   "w": [
+    37.574,
+    37.81,
+    38.046
+   ]
+  },
+  {
+   "i": 11,
+   "scene": "ask",
+   "text": "Send this to the friend who always orders Chardonnay.",
+   "t": 38.678,
+   "d": 2.665,
+   "wav": null,
+   "w": [
+    38.713,
+    38.954,
+    39.196,
+    39.345,
+    39.54,
+    39.874,
+    40.069,
+    40.403,
+    40.738
+   ],
+   "br": [
+    5,
+    4
+   ]
+  },
+  {
+   "i": 12,
+   "scene": "end",
+   "text": "On The Wine Goat you can train for your WSET exam, or simply learn about wine by playing.",
+   "t": 42.243,
+   "d": 5.515,
+   "wav": null,
+   "w": [
+    42.263,
+    42.459,
+    42.715,
+    43.033,
+    43.351,
+    43.607,
+    43.864,
+    44.243,
+    44.5,
+    44.817,
+    45.135,
+    45.873,
+    46.02,
+    46.352,
+    46.638,
+    46.923,
+    47.163,
+    47.31
+   ]
+  }
+ ],
+ "dur": 50.96,
+ "voiceEnd": 47.76
+}

@@ -122,7 +122,7 @@ const GX = (() => {
     c.save(); c.translate(x, y); if (o.a != null) c.globalAlpha = o.a;
     if (o.shadow !== false) { const sw = w * .36 * (1 - Math.min(.5, lift / 400)) * Math.min(1, k); const g = c.createRadialGradient(0, 0, 0, 0, 0, sw); g.addColorStop(0, 'rgba(20,6,10,.42)'); g.addColorStop(1, 'rgba(20,6,10,0)'); c.save(); c.scale(1, .2); c.fillStyle = g; c.beginPath(); c.arc(0, 0, sw, 0, TAU); c.fill(); c.restore(); }
     c.translate(0, -lift); c.rotate(o.rot || 0); c.scale((o.flip ? -1 : 1) * k * (1 - sq * .6), k * (1 + sq)); const oy = hgt * (sp.base - 1);
-    const sway = o.sway || 0;
+    const sway = o.a != null && o.a < 1 ? 0 : o.sway || 0;   // no slices while it fades: where two slices overlap the picture would show stripes
     if (!sway) c.drawImage(sp.cv, -w / 2, -hgt - oy, w, hgt);
     else { const N = 30, sh = sp.h / N, dh = hgt / N; for (let i = 0; i < N; i++) { const f = Math.pow(1 - (i + .5) / N, 1.8); c.drawImage(sp.cv, 0, i * sh, sp.w, sh + 1, -w / 2 + sway * f, -hgt - oy + i * dh, w, dh + 1.2); } }
     c.restore();
@@ -141,7 +141,7 @@ const GX = (() => {
       c.fillStyle = dark ? P.gold2 : P.wine; c.fill(); T(s, x + w / 2, y + 43, 34, { sans: true, w: 800, ls: 1, col: dark ? P.plum : '#fff8ee' }); }
     c.restore();
   }
-  function progress(t, dark, a = 1) { if (a <= 0) return; const sc = GX.CO.filter((s) => S[s] < 1e4), n = sc.length, gap = 10, x0 = 56, wAll = W - 112, w = (wAll - gap * (n - 1)) / n, y = 262; c.save(); c.globalAlpha = a;
+  function progress(t, dark, a = 1, y = 262) { if (a <= 0) return; const sc = GX.CO.filter((s) => S[s] < 1e4), n = sc.length, gap = 10, x0 = 56, wAll = W - 112, w = (wAll - gap * (n - 1)) / n; c.save(); c.globalAlpha = a;   // dark = over a dark picture; on a light world pass false and a y under the band
     sc.forEach((s, i) => { const a0 = S[s], a1 = i + 1 < n ? S[sc[i + 1]] : TL.dur, k = seg(t, a0, a1); rr(x0 + i * (w + gap), y, w, 8, 4); c.fillStyle = dark ? 'rgba(255,248,238,.28)' : 'rgba(62,15,34,.16)'; c.fill();
       if (k > 0) { rr(x0 + i * (w + gap), y, Math.max(8, w * k), 8, 4); c.fillStyle = dark ? P.gold2 : P.wine; c.fill(); } }); c.restore(); }
   function caps(t, o = {}) {                // the spoken words, a few at a time, in a pill; the word being said in gold

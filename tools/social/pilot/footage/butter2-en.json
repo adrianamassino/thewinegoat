@@ -1,0 +1,30 @@
+{
+ "name": "butter2-en",
+ "dur": 50.96,
+ "shots": [
+  {
+   "src": "pixabay",
+   "id": 72930,
+   "fx": 0.42,
+   "fy": 0.5,
+   "in": 3.0,
+   "note": "butter melting in a pan on a gas flame (4K): the hook, until the iris has opened",
+   "at": 0,
+   "end": 6.52
+  },
+  {
+   "src": "pixabay",
+   "id": 180354,
+   "fx": 0.42,
+   "fy": 0.5,
+   "in": 1.5,
+   "note": "white grapes on the vine (4K): Chardonnay, between the two waves",
+   "at": 24.86,
+   "end": 29.08
+  }
+ ],
+ "proxies": [
+  1.5,
+  26.56
+ ]
+}

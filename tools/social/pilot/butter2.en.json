@@ -44,10 +44,8 @@
   "know2": "know?",
   "end1a": "Train for your",
   "end1b": "WSET exam",
-  "end1s": "exam-style questions",
-  "end2a": "Discover wine",
+  "end2a": "Learn about wine",
   "end2b": "by playing",
-  "end2s": "games and challenges",
   "reds": "Red wines",
   "whites": "White wines"
  },
@@ -62,7 +60,15 @@
   },
   {
    "scene": "malo",
-   "text": "After fermentation, they turn sharp malic acid, as in green apples, into softer lactic acid, as in milk."
+   "text": "After fermentation, they turn sharp malic acid, as in green apples, into softer lactic acid, as in milk.",
+   "br": [
+    2,
+    3,
+    2,
+    4,
+    4,
+    3
+   ]
   },
   {
    "scene": "name",
@@ -70,23 +76,46 @@
   },
   {
    "scene": "diac",
-   "text": "And it creates diacetyl: the molecule that gives butter its smell."
+   "text": "And it creates diacetyl: the molecule that gives butter its smell.",
+   "br": [
+    4,
+    4,
+    3
+   ]
   },
   {
    "scene": "reds",
-   "text": "In red wines it nearly always happens, and you barely notice it."
+   "text": "In red wines it nearly always happens, and you barely notice it.",
+   "br": [
+    3,
+    4,
+    5
+   ]
   },
   {
    "scene": "whites",
-   "text": "In whites, it’s a choice."
+   "text": "In whites, it’s a choice.",
+   "br": [
+    2,
+    3
+   ]
   },
   {
    "scene": "chard",
-   "text": "The classic is Chardonnay, from Burgundy to California."
+   "text": "The classic is Chardonnay, from Burgundy to California.",
+   "br": [
+    4,
+    4
+   ]
   },
   {
    "scene": "fresh",
-   "text": "Riesling and Sauvignon Blanc usually skip it, to stay fresh and fruity."
+   "text": "Riesling and Sauvignon Blanc usually skip it, to stay fresh and fruity.",
+   "br": [
+    4,
+    3,
+    5
+   ]
   },
   {
    "scene": "pay",
@@ -98,7 +127,11 @@
   },
   {
    "scene": "ask",
-   "text": "Send this to the friend who always orders Chardonnay."
+   "text": "Send this to the friend who always orders Chardonnay.",
+   "br": [
+    5,
+    4
+   ]
   },
   {
    "scene": "end",
