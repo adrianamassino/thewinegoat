@@ -46,7 +46,11 @@ html,body{margin:0;background:${OVER ? 'transparent' : '#000'}}canvas{display:bl
   const p = await b.newPage({ viewport: { width: 1080, height: 1920 } });
   p.on('pageerror', (e) => { console.error('PAGE ERROR', e.message); process.exitCode = 1; });
   await p.goto('file://' + page); await p.evaluate(() => window.ready);
-  const shot = async (t) => { await p.evaluate((x) => window.draw(x), t); return OVER ? p.screenshot({ type: 'png', omitBackground: true }) : p.screenshot({ type: 'jpeg', quality: 93 }); };
+  /* Over footage every frame must keep an alpha channel: Chromium saves a fully opaque screenshot as an RGB PNG and one with
+     transparency as RGBA, and each switch between the two made ffmpeg rebuild its filters and lose up to ten frames (a
+     freeze at every change between a footage scene and a drawn one). One corner pixel left 3% transparent keeps them all RGBA. */
+  const shot = async (t) => { await p.evaluate(([x, over]) => { window.draw(x); if (over) { const g = document.getElementById('c').getContext('2d'); g.save(); g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.globalCompositeOperation = 'destination-out'; g.fillStyle = 'rgba(0,0,0,.03)'; g.fillRect(0, 0, 1, 1); g.restore(); } }, [t, OVER]);
+    return OVER ? p.screenshot({ type: 'png', omitBackground: true }) : p.screenshot({ type: 'jpeg', quality: 93 }); };
   if (mode === 'stills' || mode === 'pngs') { for (const t of arg.split(',').map(Number)) fs.writeFileSync(path.join(wd, `still-${t.toFixed(2)}.${OVER ? 'png' : 'jpg'}`), await shot(t)); }
   else { const fps = 30, n = Math.round(TL.dur * fps);
     const ff = spawn('ffmpeg', OVER

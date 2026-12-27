@@ -114,7 +114,7 @@ function sMalo(t) {
     const go = io(st(t, W_.into - .25 + i * .1, 1.1)), x = lerp(-80, 556 + (i === 1 ? 14 : 0), ez.outQ(kk)) + go * 46 + sin(t * 3 + i * 2) * 5, y = Y - 62 + i * 62 + sin(t * 2.2 + i) * 7;
     GA.bact(x, y, 1.16, t, { n: 3, ph: i * 2, munch: t > W_.malic - .1 && t < W_.into ? .5 + .5 * sin(t * 14 + i) : 0 }); }
   const kl = st(t, W_.sharp - .05, .5), kr = st(t, W_.into, .9);                                                // the taste as a line: jagged, then soft
-  if (kl > 0) { c.save(); c.beginPath(); c.rect(90, 890, kr > 0 ? 446 + 444 * kr : 446 * Math.min(1, kl * 1.2), 140); c.clip(); GA.acidLine(110, 970, 958, 540, t, { amp: 36, lw: 15 }); c.restore(); }
+  if (kl > 0) { c.save(); c.beginPath(); c.rect(90, 890, kr > 0 ? 438 + 452 * kr : 438 * Math.min(1, kl * 1.2), 140); c.clip(); GA.acidLine(110, 970, 958, 540, t, { amp: 36, lw: 15 }); c.restore(); }
   pill(TX.sharp, 262, 1050, spr(t, W_.sharp + .1, .45), { size: 38, kind: 'cream' }); pill(TX.soft, 818, 1050, spr(t, W_.soft, .45), { size: 38, kind: 'cream' });
   sprite('read', 235, 1556, 450, hopIn(t, a - .1, 2, { from: 520 })); GX.bands(false, true); say(t, 455, 1335, { w: 384, size: 50 });
 }
