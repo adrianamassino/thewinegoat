@@ -17,8 +17,10 @@
 
    (2) BLOCCO PER LIVELLO: attivo solo con TWG_CONFIG.paywall.on = true; finché manca, l'app si comporta come prima.
        TWG_CONFIG.paywall = { on:true, free:{q:50,open:1,pods:2,films:2,mock:10},
-         products:{ l2:{months:3,price:{default:"29 €",en:"$29"},link:"https://buy.stripe.com/…"},
-                    l3:{months:6,price:{…},link:"…"}, all:{months:12,price:{…},link:"…"} } }
+         products:{ l2:{months:3,amount:{eur:29,usd:29},price:{default:"29 €",en:"$29"},link:"https://buy.stripe.com/…"},
+                    l3:{months:6,amount:{…},price:{…},link:"…"}, all:{months:12,amount:{…},price:{…},link:"…"} } }
+       · Il prezzo scritto nell'app segue la valuta che mostrerà Stripe: euro nei paesi dell'euro, dollari altrove
+         (amount). Se manca amount, o il fuso orario non si legge, vale l'etichetta per lingua (price).
        · Livello 1 (vini, spirits, sake, birra) e giochi: sempre gratis.
        · Altri livelli: gratis le prime free.q domande del livello (test di livello compreso), free.open domande
          aperte, free.pods podcast, free.films film e le prime free.mock domande di una simulazione; poi il blocco.
@@ -75,7 +77,21 @@
     const pw = k => (TX[lang] && TX[lang][k]) || TX.en[k];
     const E = s => esc(String(s == null ? "" : s));
 
-    const price = k => { if (NAT) return priceNow(); const p = (PROD[k] && PROD[k].price) || {}; return p[lang] || p.default || ""; };
+    /* Il prezzo come lo mostrerà Stripe: i link hanno un prezzo in euro e uno in dollari, e Stripe sceglie dal paese di chi
+       paga (euro nei paesi dell'euro, dollari negli altri). Qui il paese si ricava dal fuso orario del dispositivo: resta
+       sul dispositivo, non viene inviato. La cifra è scritta come si usa nella lingua dell'app (29 €, €29, US$ 29…). */
+    const EUROTZ = /^(Europe\/(Vienna|Brussels|Sofia|Zagreb|Nicosia|Tallinn|Helsinki|Mariehamn|Paris|Berlin|Busingen|Athens|Dublin|Rome|Riga|Vilnius|Luxembourg|Malta|Amsterdam|Lisbon|Bratislava|Ljubljana|Madrid|Andorra|Monaco|San_Marino|Vatican|Podgorica)|Asia\/(Nicosia|Famagusta)|Atlantic\/(Madeira|Azores|Canary)|Africa\/Ceuta|America\/(Guadeloupe|Martinique|Cayenne|St_Barthelemy|Marigot|Miquelon)|Indian\/(Reunion|Mayotte))$/;
+    const CUR = (() => { try { const z = Intl.DateTimeFormat().resolvedOptions().timeZone; if (z) return EUROTZ.test(z) ? "eur" : "usd"; } catch (e) {} return ""; })();
+    const money = (n, cur) => {
+      try { return new Intl.NumberFormat({ pt: "pt-PT", es: "es-ES" }[lang] || lang, { style: "currency", currency: cur.toUpperCase(), minimumFractionDigits: 0, maximumFractionDigits: 0 }).format(n); }
+      catch (e) { return ""; }
+    };
+    const price = k => {
+      if (NAT) return priceNow();
+      const x = PROD[k] || {}, p = x.price || {};
+      if (CUR && x.amount && typeof x.amount[CUR] === "number") { const s = money(x.amount[CUR], CUR); if (s) return s; }
+      return p[lang] || p.default || "";
+    };
     const months = k => (NAT ? 12 : (PROD[k] && PROD[k].months) || 12);
     const terms = k => String(t("wlTerms")).replace("12", String(months(k)));
     const lvLabel = () => ({ "2": t("lvL2"), "3": t("lvL3"), s2: t("lvL2") + " Spirits", s3: t("lvL3") + " Spirits" })[LV] || t("buyT");
@@ -96,7 +112,7 @@
         return doneHere() >= FREE.q;
       } catch (e) { return false; }
     };
-    if (!NAT && sellable(MAIN)) { STR.link = PROD[MAIN].link; STR.price = PROD[MAIN].price || STR.price; }   // #go=buy dal sito
+    if (!NAT && sellable(MAIN)) { STR.link = PROD[MAIN].link; STR.price = { get default() { return price(MAIN); } }; }   // #go=buy dal sito
 
     /* --- a quale livello dà diritto ogni acquisto --- */
     const covers = sc => !sc || sc === "all" || sc === SCOPE;

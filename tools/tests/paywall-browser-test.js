@@ -16,10 +16,15 @@ const PAYWALL = { on: true, free: { q: 50, open: 1, pods: 2, films: 2, mock: 10 
   l3: { months: 6, price: { default: '49 €', en: '$49' }, link: LINK.l3 },
   all: { months: 12, price: { default: '69 €', en: '$69' }, link: LINK.all } } };
 const FUTURE = new Date(Date.now() + 40 * 864e5).toISOString(), PAST = new Date(Date.now() - 864e5).toISOString();
+// la configurazione vera della pagina (interruttore spento): nelle prove «vera» la si accende così com'è
+const REAL = (() => { const h = fs.readFileSync(path.join(__dirname, '../../app/index.html'), 'utf8'); const i = h.indexOf('window.TWG_CONFIG='), j = h.indexOf('</script>', i);
+  return JSON.parse(h.slice(i + 'window.TWG_CONFIG='.length, j).trim().replace(/;$/, '')).paywall || null; })();
+const AMOUNTS = JSON.parse(JSON.stringify(PAYWALL)); for (const [k, n] of [['l2', 29], ['l3', 49], ['all', 69]]) AMOUNTS.products[k].amount = { eur: n, usd: n };
+const plain = s => String(s).replace(/[\u00a0\u202f]/g, ' ');   // gli spazi non separabili dei prezzi letti come spazi normali
 
 let browser;
-async function open({ level = null, lang = 'it', paywall = null, store = {}, hash = '' } = {}) {
-  const ctx = await browser.newContext({ viewport: { width: 420, height: 900 } });
+async function open({ level = null, lang = 'it', paywall = null, store = {}, hash = '', tz = null } = {}) {
+  const ctx = await browser.newContext(Object.assign({ viewport: { width: 420, height: 900 } }, tz ? { timezoneId: tz } : {}));
   const page = await ctx.newPage();
   const errors = [], outside = [];
   page.on('pageerror', e => errors.push(String(e.message || e).slice(0, 300)));
@@ -269,6 +274,48 @@ test('acceso · podcast: due episodi gratis, al terzo il blocco', async () => {
   if (!r.err) { assert.equal(r.wall, true); assert.ok((await s.events()).includes('wall:view_p_3')); assert.equal((await s.events()).includes('use:pod_3'), false, 'un episodio bloccato non conta come ascoltato'); }
   else console.log('     (prova dei podcast saltata: ' + r.err + ')');
   assert.deepEqual(s.errors, []); await s.close();
+});
+test('prezzo · in un paese dell\'euro si legge in euro, anche con l\'app in inglese', async () => {
+  const s = await open({ level: '2', paywall: AMOUNTS, lang: 'en', tz: 'Europe/Rome' }); const c = await seed(s, 55, { inChapter: 5 });
+  await startChapter(s, c); const w = await wall(s);
+  assert.equal(plain(w.main), 'Unlock Level 2 · €29'); assert.equal(plain(w.all), 'Or all levels for 12 months · €69');
+  assert.deepEqual(s.errors, []); await s.close();
+  const f = await open({ level: '3', paywall: AMOUNTS, lang: 'fr', tz: 'Europe/Paris' }); const c2 = await seed(f, 55, { inChapter: 5 });
+  await startChapter(f, c2); assert.match(plain((await wall(f)).main), /· 49 €$/); await f.close();
+  const n = await open({ level: '2', paywall: AMOUNTS, lang: 'nl', tz: 'Europe/Amsterdam' }); const c3 = await seed(n, 55, { inChapter: 5 });
+  await startChapter(n, c3); assert.match(plain((await wall(n)).main), /· € 29$/); await n.close();
+});
+test('prezzo · fuori dall\'euro si legge in dollari, scritti come si usa nella lingua', async () => {
+  for (const [lang, tz, main, all] of [['it', 'America/New_York', 'Sblocca il Livello 2 · 29 USD', '69 USD'], ['en', 'Europe/London', 'Unlock Level 2 · $29', '$69'],
+    ['es-ar', 'America/Argentina/Buenos_Aires', 'Desbloquear el Nivel 2 · US$ 29', 'US$ 69'], ['ja', 'Asia/Tokyo', null, '$69']]) {
+    const s = await open({ level: '2', paywall: AMOUNTS, lang, tz }); const c = await seed(s, 55, { inChapter: 5 });
+    await startChapter(s, c); const w = await wall(s); assert.ok(w, lang);
+    if (main) assert.equal(plain(w.main), main, lang); else assert.match(plain(w.main), /\$29$/, lang);
+    assert.ok(plain(w.all).endsWith('· ' + all), lang + ': ' + w.all);
+    assert.deepEqual(s.errors, [], lang); await s.close();
+  }
+});
+test('prezzo · l\'offerta sul risultato e nel profilo usano la stessa cifra', async () => {
+  const s = await open({ level: '2', paywall: AMOUNTS, lang: 'en', tz: 'Europe/Madrid' });
+  const shown = await s.page.evaluate(() => { quiz = null; view = 'profile'; render(); return { main: (document.querySelector('#main .buygo') || {}).textContent || '', alt: (document.querySelector('#main .pwalt') || {}).textContent || '', all: document.getElementById('main').innerText }; });
+  assert.equal(plain(shown.main), 'Unlock Level 2 · €29'); assert.equal(plain(shown.alt), 'Or all levels for 12 months · €69'); assert.doesNotMatch(plain(shown.all), /\$\s?\d/);
+  assert.equal(plain(await s.page.evaluate(() => (typeof priceNow === 'function' ? priceNow() : ''))), '€29');
+  assert.deepEqual(s.errors, []); await s.close();
+});
+test('vera · la configurazione della pagina, accesa così com\'è: tre link di Stripe, prezzi 29, 49 e 69', async () => {
+  assert.ok(REAL, 'manca TWG_CONFIG.paywall nella pagina'); assert.equal(REAL.on, false, 'nella pagina l\'interruttore deve restare spento finché non si decide di accenderlo');
+  const links = ['l2', 'l3', 'all'].map(k => REAL.products[k].link);
+  for (const l of links) assert.match(l, /^https:\/\/buy\.stripe\.com\/[A-Za-z0-9]{12,}$/); assert.equal(new Set(links).size, 3);
+  assert.deepEqual(['l2', 'l3', 'all'].map(k => [REAL.products[k].months, REAL.products[k].amount.eur, REAL.products[k].amount.usd]), [[3, 29, 29], [6, 49, 49], [12, 69, 69]]);
+  const on = Object.assign({}, REAL, { on: true });
+  const s = await open({ level: '2', paywall: on, tz: 'Europe/Rome' }); const c = await seed(s, 50, { inChapter: 5 }); await startChapter(s, c);
+  const w = await wall(s); assert.equal(plain(w.main), 'Sblocca il Livello 2 · 29 €'); assert.equal(plain(w.all), 'Oppure tutti i livelli per 12 mesi · 69 €'); assert.match(w.small, /accesso per 3 mesi/);
+  await s.page.click('#twgwall [data-wlbuy]'); await s.page.waitForTimeout(500);
+  assert.ok(wentTo(s, REAL.products.l2.link)); assert.equal(wentTo(s, REAL.products.all.link), false); assert.deepEqual(s.errors, []); await s.close();
+  const t3 = await open({ level: '3', paywall: on, lang: 'en', tz: 'America/Chicago' }); const c3 = await seed(t3, 50, { inChapter: 5 }); await startChapter(t3, c3);
+  const w3 = await wall(t3); assert.equal(plain(w3.main), 'Unlock Level 3 · $49'); assert.match(w3.small, /6 months of access/);
+  await t3.page.click('#twgwall [data-wlall]'); await t3.page.waitForTimeout(500);
+  assert.ok(wentTo(t3, REAL.products.all.link)); assert.equal(wentTo(t3, REAL.products.l3.link), false); assert.deepEqual(t3.errors, []); await t3.close();
 });
 test('acceso · senza link validi non cambia niente', async () => {
   const broken = JSON.parse(JSON.stringify(PAYWALL)); broken.products.all.link = '';

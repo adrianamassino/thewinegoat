@@ -7,11 +7,16 @@ dal sito con i link di Stripe e il blocco a pagamento dentro l'app web.
 
 Un solo pagamento, nessun abbonamento. Ogni link di pagamento Stripe porta l'etichetta (metadata) `twg`:
 
-| Prodotto | Etichetta `twg` | Sblocca (`purchases.scope`) | Durata |
-| --- | --- | --- | --- |
-| Livello 2 | `l2_3m` | `l2`: Livello 2 vini e spirits | 3 mesi (92 giorni) |
-| Livello 3 | `l3_6m` | `l3`: Livello 3 vini e spirits | 6 mesi (184 giorni) |
-| Tutti i livelli | `all_12m` | `all`: tutto, Diploma compreso | 12 mesi (365 giorni) |
+| Prodotto | Etichetta `twg` | Sblocca (`purchases.scope`) | Durata | Prezzo | Link di pagamento |
+| --- | --- | --- | --- | --- | --- |
+| Livello 2 | `l2_3m` | `l2`: Livello 2 vini e spirits | 3 mesi (92 giorni) | 29 € / $29 | `https://buy.stripe.com/bJe28saMl1rZ8v4a1J7EQ00` |
+| Livello 3 | `l3_6m` | `l3`: Livello 3 vini e spirits | 6 mesi (184 giorni) | 49 € / $49 | `https://buy.stripe.com/dRmdRa1bL8Ur5iSgq77EQ01` |
+| Tutti i livelli | `all_12m` | `all`: tutto, Diploma compreso | 12 mesi (365 giorni) | 69 € / $69 | `https://buy.stripe.com/3cI9AU7A9eeL4eO3Dl7EQ02` |
+
+Ogni prezzo esiste in due valute: Stripe mostra gli euro a chi paga da un paese dell'euro e i dollari agli altri
+(lo decide dal paese di chi paga). L'app scrive il prezzo allo stesso modo, ricavando il paese dal fuso orario del
+dispositivo. Nessun calcolo automatico delle imposte sui link; si può accendere in seguito (Stripe Tax o Managed
+Payments). Dopo il pagamento Stripe riporta a `https://thewinegoat.com/app/#paid`.
 
 Il Livello 1 (vini, spirits, sake, birra) e i giochi sono sempre gratis. Un acquisto senza `scope` (accessi concessi a
 mano dal pannello, acquisti dagli store delle app, l'etichetta dei primi link `full_12m`) vale per tutti i livelli.
@@ -38,15 +43,21 @@ Casi particolari:
 
 ## Il blocco dentro l'app (`app/paywall.js`)
 
-Finché in `app/index.html` manca `TWG_CONFIG.paywall`, l'app si comporta come prima: un solo prodotto e blocco dopo
-150 domande in 4 giorni diversi. Per accendere il blocco per livello, aggiungere a `window.TWG_CONFIG`:
+In `app/index.html`, dentro `window.TWG_CONFIG`, c'è già il blocco `paywall` con i tre link veri e l'interruttore
+**spento** (`"on": false`): finché resta spento l'app si comporta come prima, un solo prodotto e blocco dopo 150
+domande in 4 giorni diversi.
 
 ```js
-paywall:{on:true, free:{q:50,open:1,pods:2,films:2,mock:10}, products:{
-  l2:{months:3,  price:{default:"29 €",en:"$29"}, link:"https://buy.stripe.com/…"},
-  l3:{months:6,  price:{default:"49 €",en:"$49"}, link:"https://buy.stripe.com/…"},
-  all:{months:12, price:{default:"69 €",en:"$69"}, link:"https://buy.stripe.com/…"}}}
+paywall:{on:false, free:{q:50,open:1,pods:2,films:2,mock:10}, products:{
+  l2:{months:3,  amount:{eur:29,usd:29}, price:{default:"29 €",en:"$29"}, link:"https://buy.stripe.com/…"},
+  l3:{months:6,  amount:{eur:49,usd:49}, price:{default:"49 €",en:"$49"}, link:"https://buy.stripe.com/…"},
+  all:{months:12, amount:{eur:69,usd:69}, price:{default:"69 €",en:"$69"}, link:"https://buy.stripe.com/…"}}}
 ```
+
+**Per accendere**: prima controllare che la funzione risponda `"ready":true` (vedi «Controlli»); poi mettere
+`"on": true` e, nella stessa modifica, sostituire `TWG_CONFIG.stripe.link` con il link «Tutti i livelli» qui sopra.
+`amount` è la cifra nelle due valute (l'app la scrive come si usa nella lingua: 29 €, €29, US$ 29); `price` è
+l'etichetta di riserva per lingua, usata se il fuso orario non si legge.
 
 Con il blocco acceso:
 
@@ -104,12 +115,16 @@ order by ev, volte desc;
 - [ ] **Chiave di firma**: in Stripe → Developers → Webhooks aprire la destinazione, copiare la «signing secret»
       (`whsec_…`) e salvarla in Supabase → Edge Functions → Secrets con il nome `STRIPE_WEBHOOK_SECRET`.
       Finché manca, la funzione rifiuta tutto.
-- [ ] In Stripe → Impostazioni → Dettagli pubblici: nome, sito e descrizione sull'estratto conto di The Wine Goat.
-- [ ] Scelta sulle tasse (Managed Payments, Stripe Tax o nessun calcolo per ora).
-- [ ] I tre prodotti con prezzo e **link di pagamento**, ognuno con la sua etichetta `twg` e ritorno a
-      `https://thewinegoat.com/app/#paid`.
-- [ ] `TWG_CONFIG.paywall` in `app/index.html` con i tre link. Il link presente oggi in `TWG_CONFIG.stripe.link`
-      appartiene a un altro conto Stripe: i suoi pagamenti non arrivano alla funzione.
+- [ ] In Stripe → Impostazioni → Dettagli pubblici: nome («The Wine Goat»), sito e descrizione sull'estratto conto
+      («THE WINE GOAT», abbreviata «WINE GOAT»). Oggi ci sono ancora i dati copiati da un altro progetto. Non si
+      possono cambiare con il collegamento usato per creare prezzi e link: vanno cambiati dalla dashboard.
+- [x] Tasse: nessun calcolo automatico per ora.
+- [x] I tre prodotti con prezzo (euro e dollari) e **link di pagamento**, ognuno con la sua etichetta `twg` e
+      ritorno a `https://thewinegoat.com/app/#paid` (tabella in alto).
+- [x] `TWG_CONFIG.paywall` in `app/index.html` con i tre link, interruttore spento.
+- [ ] **Accendere** il blocco per livello (`"on": true`) e sostituire `TWG_CONFIG.stripe.link`: il link presente
+      oggi appartiene a un altro conto Stripe e i suoi pagamenti non arrivano alla funzione. Da fare solo dopo la
+      chiave di firma.
 - [ ] Acquisto di prova e rimborso, per vedere l'accesso aprirsi e chiudersi.
 
 ## Controlli
