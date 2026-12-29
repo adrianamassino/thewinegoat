@@ -57,6 +57,30 @@ Casi particolari:
 - Nel pannello di amministrazione l'acquisto compare con fonte «Stripe (web)» e, nella nota, importo e valuta.
   Un acquisto in attesa (senza account) non compare finché non viene collegato.
 
+## Se qualcuno ha pagato ma non vede l'accesso
+
+Il caso più comune: ha pagato con un'e-mail e creato l'account con un'altra. L'acquisto è in attesa.
+
+Vedere gli acquisti in attesa (Supabase → SQL Editor):
+
+```sql
+select created_at, email, note, external_id
+from public.purchases
+where user_id is null and not refunded
+order by created_at desc;
+```
+
+Collegarne uno all'account giusto (così anche un eventuale rimborso chiuderà l'accesso):
+
+```sql
+update public.purchases
+set user_id = (select id from auth.users where lower(email) = lower('e-mail-dell-account'))
+where external_id = 'valore-di-external_id-della-riga' and user_id is null;
+```
+
+Meglio questo che concedere l'accesso a mano dal pannello: un accesso concesso a mano non si chiude con il
+rimborso su Stripe.
+
 ## Regole
 
 - La chiave di firma e le chiavi di Stripe stanno solo nei segreti di Supabase: mai nel repository, mai in chat.
