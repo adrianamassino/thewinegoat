@@ -51,8 +51,10 @@ set search_path = ''
 as $$
 begin
   -- 'challenge': click on a Take the Challenge button; 'onb': a step of the app's onboarding (goal, Academy, Wine Detective);
-  -- 'return': back on day 1 / 7 / 30 after the first experience; 'buy_paid': back from a completed Stripe payment.
-  if p_ev is null or p_ev not in ('view', 'quiz_start', 'quiz_done', 'signup', 'buy_click', 'challenge', 'onb', 'return', 'buy_paid') then return; end if;
+  -- 'return': back on day 1 / 7 / 30 after the first experience; 'buy_paid': back from a completed Stripe payment;
+  -- 'bottle': a step of the Bottle Challenge (open, scan-hit / scan-miss, found, solo, table, share; with the wine key);
+  -- 'wall': the paywall shown or clicked; 'use': a study tool opened or completed (both with the level, see app/paywall.js).
+  if p_ev is null or p_ev not in ('view', 'quiz_start', 'quiz_done', 'signup', 'buy_click', 'challenge', 'onb', 'return', 'buy_paid', 'bottle', 'wall', 'use') then return; end if;
   if p_lang is null or p_lang !~ '^[a-z]{2}(-[a-z]{2,4})?$' then return; end if;
   if p_path is null or p_path !~ '^/[A-Za-z0-9/_.%-]{0,200}$' then return; end if;
   if p_src is null or p_src not in ('google', 'bing', 'other-search', 'instagram', 'social', 'ai', 'site', 'direct', 'internal') then return; end if;

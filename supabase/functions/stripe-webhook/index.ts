@@ -11,15 +11,15 @@
 //                charge.refunded, charge.dispute.closed
 //   4. Supabase → Edge Functions → Secrets: STRIPE_WEBHOOK_SECRET = la «signing secret» (whsec_…) di quel webhook.
 //      Va inserita a mano lì: mai in chat, mai nel repository.
-//   5. Il link di pagamento deve avere metadata twg=full_12m (oppure il suo id plink_… va messo nel segreto
-//      STRIPE_PAYMENT_LINKS): gli altri prodotti dello stesso conto Stripe vengono ignorati.
+//   5. Ogni link di pagamento porta metadata twg = il prodotto: l2_3m (Livello 2, 3 mesi), l3_6m (Livello 3, 6 mesi),
+//      all_12m (tutti i livelli, 12 mesi). Gli altri prodotti dello stesso conto Stripe vengono ignorati.
 //
 // Controllo rapido: aprendo l'indirizzo con ?check=1 risponde {"ok":true,"ready":…,"database":…}.
 // Prove automatiche: node supabase/functions/stripe-webhook/test.mjs
 import { handle } from "./handler.ts";
 
 const NAMES = [
-  "STRIPE_WEBHOOK_SECRET", "STRIPE_PAYMENT_LINKS", "STRIPE_ALLOW_TEST", "TWG_STRIPE_TAG",
+  "STRIPE_WEBHOOK_SECRET", "STRIPE_PAYMENT_LINKS", "STRIPE_ALLOW_TEST",
   "SUPABASE_URL", "SUPABASE_SECRET_KEYS", "SUPABASE_SERVICE_ROLE_KEY",
 ];
 

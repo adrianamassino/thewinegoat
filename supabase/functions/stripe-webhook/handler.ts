@@ -2,7 +2,7 @@
 // Gira su Supabase (vedi index.ts) e nelle prove automatiche con Node (vedi test.mjs).
 //
 // Cosa fa, in breve:
-//   pagamento riuscito sul link Stripe  → una riga in public.purchases, accesso completo per 365 giorni
+//   pagamento riuscito su un link Stripe → una riga in public.purchases: cosa sblocca (un livello o tutto) e fino a quando
 //   rimborso totale o contestazione persa → la riga viene segnata «rimborsato», l'accesso si chiude
 // Accetta solo messaggi firmati da Stripe (chiave STRIPE_WEBHOOK_SECRET nei segreti di Supabase).
 
@@ -14,8 +14,15 @@ export interface Deps {
   log: (message: string) => void;
 }
 
-const DAYS = 365; // «accesso per 12 mesi»
-const TAG = "full_12m"; // il link di pagamento porta metadata twg=full_12m
+// I prodotti in vendita. Ogni link di pagamento porta l'etichetta (metadata) twg = una di queste chiavi.
+// I giorni sono arrotondati per eccesso: 3 mesi non sono mai più di 92 giorni, 6 mesi mai più di 184.
+type Product = { scope: "all" | "l2" | "l3"; days: number; label: string };
+const PRODUCTS: Record<string, Product> = {
+  full_12m: { scope: "all", days: 365, label: "Tutti i livelli · 12 mesi" }, // etichetta dei primi link
+  all_12m: { scope: "all", days: 365, label: "Tutti i livelli · 12 mesi" },
+  l2_3m: { scope: "l2", days: 92, label: "Livello 2 · 3 mesi" },
+  l3_6m: { scope: "l3", days: 184, label: "Livello 3 · 6 mesi" },
+};
 const TOLERANCE_S = 300; // un messaggio più vecchio di 5 minuti viene rifiutato
 const MAX_BODY = 512 * 1024;
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
@@ -119,11 +126,21 @@ function money(amount: unknown, currency: unknown): string {
   return `${(n / 10 ** digits).toFixed(digits)} ${cur.toUpperCase()}`;
 }
 
-// È un acquisto dell'accesso completo di The Wine Goat? (sullo stesso conto Stripe possono esserci altri prodotti)
+// Quale prodotto di The Wine Goat è stato comprato? Nessuno = un altro prodotto dello stesso conto Stripe: si ignora.
+// Di norma decide l'etichetta del link; in alternativa il segreto STRIPE_PAYMENT_LINKS elenca gli identificativi dei
+// link, da soli (= tutti i livelli) o seguiti dal prodotto: «plink_abc=l2_3m, plink_def».
 // deno-lint-ignore no-explicit-any
-function isOurs(session: any, env: Env): boolean {
-  if (session.metadata && session.metadata.twg === (env.TWG_STRIPE_TAG || TAG)) return true;
-  return typeof session.payment_link === "string" && list(env.STRIPE_PAYMENT_LINKS).includes(session.payment_link);
+function productOf(session: any, env: Env): Product | null {
+  const tag = session.metadata && session.metadata.twg;
+  if (typeof tag === "string" && Object.prototype.hasOwnProperty.call(PRODUCTS, tag)) return PRODUCTS[tag];
+  if (typeof session.payment_link !== "string") return null;
+  for (const entry of list(env.STRIPE_PAYMENT_LINKS)) {
+    const [id, key] = entry.split("=");
+    if (id !== session.payment_link) continue;
+    const k = key || "all_12m";
+    return Object.prototype.hasOwnProperty.call(PRODUCTS, k) ? PRODUCTS[k] : null;
+  }
+  return null;
 }
 
 export async function handle(req: Request, env: Env, deps: Deps): Promise<Response> {
@@ -181,7 +198,8 @@ export async function handle(req: Request, env: Env, deps: Deps): Promise<Respon
   // 1. Pagamento riuscito ---------------------------------------------------------------------------------
   if (type === "checkout.session.completed" || type === "checkout.session.async_payment_succeeded") {
     if (obj.object !== "checkout.session" || obj.mode !== "payment") return done("ignored: not a one-time payment");
-    if (!isOurs(obj, env)) return done("ignored: another product");
+    const product = productOf(obj, env);
+    if (!product) return done("ignored: another product");
     // bonifici e simili arrivano prima come «in attesa»: l'accesso parte solo quando il denaro è arrivato
     if (obj.payment_status !== "paid" && obj.payment_status !== "no_payment_required") return done("ignored: not paid yet");
 
@@ -190,15 +208,16 @@ export async function handle(req: Request, env: Env, deps: Deps): Promise<Respon
     if (!ID.test(ref)) return done("bad session id", 400);
     const uid = typeof obj.client_reference_id === "string" && UUID.test(obj.client_reference_id) ? obj.client_reference_id.toLowerCase() : null;
     const email = (obj.customer_details && obj.customer_details.email) || obj.customer_email || null;
-    const note = ["Stripe", money(obj.amount_total, obj.currency), idOf(obj), live ? "" : "PROVA"].filter(Boolean).join(" · ");
+    const note = ["Stripe", product.label, money(obj.amount_total, obj.currency), idOf(obj), live ? "" : "PROVA"].filter(Boolean).join(" · ");
 
     const r = await rpc(env, deps, "twg_stripe_record_purchase", {
       p_external_id: `stripe:${ref}`,
       p_user_id: uid,
       p_email: typeof email === "string" ? email : null,
       p_paid_at: when.toISOString(),
-      p_days: DAYS,
+      p_days: product.days,
       p_note: note,
+      p_scope: product.scope, // sempre indicato: nel database esiste anche la prima versione della funzione, senza livello
     });
     if (!r.ok) return done(`database error ${r.status}`, 500); // Stripe riprova da solo
     const row = (r.data || {}) as { linked?: boolean; refunded?: boolean };

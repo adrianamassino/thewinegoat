@@ -136,7 +136,8 @@ test("pagamento riuscito, cliente con account: accesso per 365 giorni", async ()
     p_email: "Buyer@Example.com",
     p_paid_at: new Date((NOW - 2) * 1000).toISOString(),
     p_days: 365,
-    p_note: "Stripe · 69.00 EUR · cs_live_a1B2c3",
+    p_note: "Stripe · Tutti i livelli · 12 mesi · 69.00 EUR · cs_live_a1B2c3",
+    p_scope: "all",
   });
 });
 
@@ -198,7 +199,56 @@ test("acquisto gratuito con codice al 100%: registrato con l'identificativo dell
   const body = event("checkout.session.completed", session({ payment_status: "no_payment_required", payment_intent: null, amount_total: 0 }));
   const r = await post(body);
   assert.equal(r.calls[0].body.p_external_id, "stripe:cs_live_a1B2c3");
-  assert.equal(r.calls[0].body.p_note, "Stripe · 0.00 EUR · cs_live_a1B2c3");
+  assert.equal(r.calls[0].body.p_note, "Stripe · Tutti i livelli · 12 mesi · 0.00 EUR · cs_live_a1B2c3");
+});
+
+test("Livello 2: 3 mesi di accesso al solo Livello 2", async () => {
+  const r = await post(event("checkout.session.completed", session({ metadata: { twg: "l2_3m" }, amount_total: 2900 })));
+  assert.equal(r.json.result, "access granted");
+  assert.equal(r.calls[0].body.p_scope, "l2");
+  assert.equal(r.calls[0].body.p_days, 92);
+  assert.equal(r.calls[0].body.p_note, "Stripe · Livello 2 · 3 mesi · 29.00 EUR · cs_live_a1B2c3");
+});
+
+test("Livello 3: 6 mesi di accesso al solo Livello 3", async () => {
+  const r = await post(event("checkout.session.completed", session({ metadata: { twg: "l3_6m" }, amount_total: 4900 })));
+  assert.equal(r.calls[0].body.p_scope, "l3");
+  assert.equal(r.calls[0].body.p_days, 184);
+  assert.equal(r.calls[0].body.p_note, "Stripe · Livello 3 · 6 mesi · 49.00 EUR · cs_live_a1B2c3");
+});
+
+test("tutti i livelli: 12 mesi, con la nuova etichetta e con quella dei primi link", async () => {
+  for (const twg of ["all_12m", "full_12m"]) {
+    const r = await post(event("checkout.session.completed", session({ metadata: { twg } })));
+    assert.equal(r.calls[0].body.p_days, 365);
+    assert.equal(r.calls[0].body.p_scope, "all");
+  }
+});
+
+test("3 e 6 mesi di calendario non superano mai i giorni concessi", async () => {
+  let max3 = 0, max6 = 0;
+  for (let d = new Date(Date.UTC(2026, 0, 1)); d < new Date(Date.UTC(2031, 0, 1)); d = new Date(d.getTime() + 864e5)) {
+    const plus = (m) => { const x = new Date(d); x.setUTCMonth(x.getUTCMonth() + m); return Math.round((x - d) / 864e5); };
+    max3 = Math.max(max3, plus(3)); max6 = Math.max(max6, plus(6));
+  }
+  assert.ok(max3 <= 92, `3 mesi = fino a ${max3} giorni`);
+  assert.ok(max6 <= 184, `6 mesi = fino a ${max6} giorni`);
+});
+
+test("etichetta sconosciuta: nessun accesso regalato", async () => {
+  for (const twg of ["l9_99m", "constructor", "__proto__", "", "L2_3M"]) {
+    const r = await post(event("checkout.session.completed", session({ metadata: { twg }, payment_link: "plink_other" })));
+    assert.equal(r.json.result, "ignored: another product", twg);
+    assert.equal(r.calls.length, 0);
+  }
+});
+
+test("link elencato con il suo prodotto", async () => {
+  const env = { ...BASE_ENV, STRIPE_PAYMENT_LINKS: "plink_9, plink_2=l2_3m plink_3=nonsense" };
+  const l2 = await post(event("checkout.session.completed", session({ metadata: {}, payment_link: "plink_2" })), { env });
+  assert.equal(l2.calls[0].body.p_scope, "l2");
+  const bad = await post(event("checkout.session.completed", session({ metadata: {}, payment_link: "plink_3" })), { env });
+  assert.equal(bad.calls.length, 0);
 });
 
 test("un altro prodotto dello stesso conto Stripe: ignorato", async () => {
@@ -225,14 +275,14 @@ test("pagamento di prova: ignorato, salvo permesso esplicito", async () => {
   assert.equal(off.json.result, "ignored: test mode");
   assert.equal(off.calls.length, 0);
   const on = await post(body, { env: { ...BASE_ENV, STRIPE_ALLOW_TEST: "1" } });
-  assert.equal(on.calls[0].body.p_note, "Stripe · 69.00 EUR · cs_test_a1B2c3 · PROVA");
+  assert.equal(on.calls[0].body.p_note, "Stripe · Tutti i livelli · 12 mesi · 69.00 EUR · cs_test_a1B2c3 · PROVA");
 });
 
 test("valute senza decimali e con tre decimali", async () => {
   const yen = await post(event("checkout.session.completed", session({ amount_total: 10800, currency: "jpy" })));
-  assert.equal(yen.calls[0].body.p_note, "Stripe · 10800 JPY · cs_live_a1B2c3");
+  assert.equal(yen.calls[0].body.p_note, "Stripe · Tutti i livelli · 12 mesi · 10800 JPY · cs_live_a1B2c3");
   const kwd = await post(event("checkout.session.completed", session({ amount_total: 21500, currency: "kwd" })));
-  assert.equal(kwd.calls[0].body.p_note, "Stripe · 21.500 KWD · cs_live_a1B2c3");
+  assert.equal(kwd.calls[0].body.p_note, "Stripe · Tutti i livelli · 12 mesi · 21.500 KWD · cs_live_a1B2c3");
 });
 
 test("rimborso totale: l'accesso si chiude", async () => {

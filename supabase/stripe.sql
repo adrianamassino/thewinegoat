@@ -4,7 +4,8 @@
 --
 -- Cosa aggiunge:
 --   1. purchases.email: l'e-mail usata al pagamento, per chi paga prima di creare l'account;
---   2. twg_stripe_record_purchase(): registra un pagamento (una riga per pagamento, mai doppia);
+--   2. twg_stripe_record_purchase(): registra un pagamento (una riga per pagamento, mai doppia) e
+--      che cosa sblocca (purchases.scope: Livello 2, Livello 3 o tutti i livelli);
 --   3. twg_stripe_mark_refunded(): chiude l'accesso quando il pagamento è rimborsato;
 --   4. il collegamento automatico: quando qualcuno crea e conferma l'account con la stessa e-mail del
 --      pagamento, l'acquisto in attesa diventa suo.
@@ -19,13 +20,25 @@ create index if not exists purchases_email_unlinked_idx
 -- p_user_id: l'account che ha avviato l'acquisto (l'app lo passa a Stripe); può mancare.
 -- Se manca o non esiste, si cerca l'account con la stessa e-mail già confermata; altrimenti la riga
 -- resta in attesa (user_id vuoto) finché quell'account non viene creato.
+-- p_scope: che cosa sblocca l'acquisto. 'l2' = Livello 2, 'l3' = Livello 3, 'all' = tutti i livelli.
+-- Nella tabella, scope vuoto vale come 'all' (accessi concessi a mano, acquisti dagli store delle app).
+alter table public.purchases add column if not exists scope text;
+do $$
+begin
+  if not exists (select 1 from pg_constraint where conname = 'purchases_scope_check' and conrelid = 'public.purchases'::regclass) then
+    alter table public.purchases add constraint purchases_scope_check
+      check (scope is null or scope in ('all', 'l2', 'l3'));
+  end if;
+end $$;
+
 create or replace function public.twg_stripe_record_purchase(
   p_external_id text,
   p_user_id     uuid,
   p_email       text,
   p_paid_at     timestamptz,
-  p_days        integer default 365,
-  p_note        text default null
+  p_days        integer,
+  p_note        text,
+  p_scope       text
 ) returns jsonb
 language plpgsql security definer set search_path = '' as $$
 declare
@@ -33,6 +46,7 @@ declare
   v_email text := nullif(lower(btrim(coalesce(p_email, ''))), '');
   v_paid  timestamptz := coalesce(p_paid_at, now());
   v_days  integer := coalesce(p_days, 365);
+  v_scope text := coalesce(nullif(btrim(coalesce(p_scope, '')), ''), 'all');
   v_row   public.purchases%rowtype;
 begin
   if p_external_id is null or p_external_id !~ '^stripe:[A-Za-z0-9_]{6,200}$' then
@@ -40,6 +54,9 @@ begin
   end if;
   if v_days < 1 or v_days > 3660 then
     raise exception 'invalid number of days';
+  end if;
+  if v_scope not in ('all', 'l2', 'l3') then
+    raise exception 'invalid scope';
   end if;
 
   if p_user_id is not null then
@@ -51,17 +68,31 @@ begin
      order by u.created_at limit 1;
   end if;
 
-  insert into public.purchases as p (user_id, expires_at, refunded, source, external_id, note, email)
+  insert into public.purchases as p (user_id, expires_at, refunded, source, external_id, note, email, scope)
   values (v_uid, v_paid + make_interval(days => v_days), false, 'stripe', p_external_id,
-          nullif(left(coalesce(p_note, ''), 500), ''), v_email)
+          nullif(left(coalesce(p_note, ''), 500), ''), v_email, v_scope)
   on conflict (external_id) do update
     set user_id = coalesce(p.user_id, excluded.user_id),
         email   = coalesce(p.email, excluded.email)
   returning p.* into v_row;
 
   return jsonb_build_object('id', v_row.id, 'linked', v_row.user_id is not null,
-                            'expires_at', v_row.expires_at, 'refunded', v_row.refunded);
+                            'expires_at', v_row.expires_at, 'refunded', v_row.refunded, 'scope', v_row.scope);
 end $$;
+
+-- La prima versione della funzione, senza livello: resta e chiama quella nuova (tutti i livelli).
+-- La funzione stripe-webhook indica sempre il livello, quindi usa quella a sette argomenti.
+create or replace function public.twg_stripe_record_purchase(
+  p_external_id text,
+  p_user_id     uuid,
+  p_email       text,
+  p_paid_at     timestamptz,
+  p_days        integer default 365,
+  p_note        text default null
+) returns jsonb
+language sql security definer set search_path = '' as $$
+  select public.twg_stripe_record_purchase(p_external_id, p_user_id, p_email, p_paid_at, p_days, p_note, 'all'::text);
+$$;
 
 -- 3. Rimborso: l'accesso si chiude (la riga resta, segnata «rimborsato») ---------------------------------
 create or replace function public.twg_stripe_mark_refunded(
@@ -117,10 +148,14 @@ create trigger twg_link_purchases_on_confirm
   execute function public.twg_link_purchases_to_user();
 
 -- 5. Permessi: solo il server ---------------------------------------------------------------------------
+revoke all on function public.twg_stripe_record_purchase(text, uuid, text, timestamptz, integer, text, text)
+  from public, anon, authenticated;
 revoke all on function public.twg_stripe_record_purchase(text, uuid, text, timestamptz, integer, text)
   from public, anon, authenticated;
 revoke all on function public.twg_stripe_mark_refunded(text, text) from public, anon, authenticated;
 revoke all on function public.twg_link_purchases_to_user() from public, anon, authenticated;
+grant execute on function public.twg_stripe_record_purchase(text, uuid, text, timestamptz, integer, text, text)
+  to service_role;
 grant execute on function public.twg_stripe_record_purchase(text, uuid, text, timestamptz, integer, text)
   to service_role;
 grant execute on function public.twg_stripe_mark_refunded(text, text) to service_role;
