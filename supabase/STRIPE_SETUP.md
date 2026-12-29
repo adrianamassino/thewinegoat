@@ -16,7 +16,8 @@ Un solo pagamento, nessun abbonamento. Ogni link di pagamento Stripe porta l'eti
 Ogni prezzo esiste in due valute: Stripe mostra gli euro a chi paga da un paese dell'euro e i dollari agli altri
 (lo decide dal paese di chi paga). L'app scrive il prezzo allo stesso modo, ricavando il paese dal fuso orario del
 dispositivo. Nessun calcolo automatico delle imposte sui link; si può accendere in seguito (Stripe Tax o Managed
-Payments). Dopo il pagamento Stripe riporta a `https://thewinegoat.com/app/#paid`.
+Payments). Dopo il pagamento Stripe riporta a `https://thewinegoat.com/app/?cs={CHECKOUT_SESSION_ID}#paid`: `cs` è il
+numero della sessione di pagamento e vale come ricevuta (vedi «Come funziona»).
 
 Il Livello 1 (vini, spirits, sake, birra) e i giochi sono sempre gratis. Un acquisto senza `scope` (accessi concessi a
 mano dal pannello, acquisti dagli store delle app, l'etichetta dei primi link `full_12m`) vale per tutti i livelli.
@@ -28,12 +29,22 @@ mano dal pannello, acquisti dagli store delle app, l'etichetta dei primi link `f
 2. Stripe incassa e avvisa la funzione **`stripe-webhook`** su Supabase.
 3. La funzione controlla che il messaggio sia davvero firmato da Stripe e scrive l'acquisto in
    `public.purchases`: che cosa sblocca e fino a quando.
-4. Al ritorno da Stripe (`…/app/#paid`) l'app legge `purchases` e apre il livello comprato.
+4. Al ritorno da Stripe (`…/app/?cs=cs_…#paid`) l'app presenta la ricevuta a `twg_claim_purchase` e apre subito il
+   livello comprato, **senza chiedere di creare un profilo**:
+   - chi è entrato con il suo account se lo trova legato all'account (anche se ha pagato con un'altra e-mail);
+   - chi non ha un account lo trova aperto su quel dispositivo; nel profilo compare solo un invito, non una
+     finestra, a creare il profilo con l'e-mail del pagamento per ritrovarlo sugli altri dispositivi.
+   La ricevuta apre l'accesso senza account tre volte, nelle 48 ore dal pagamento; il dispositivo la conserva per
+   ricontrollare ogni sei ore che l'acquisto non sia stato rimborsato.
 
 Casi particolari:
 
-- **Chi paga senza account**: l'acquisto resta in attesa con l'e-mail del pagamento e diventa suo appena crea e
-  conferma un account con la stessa e-mail. Senza e-mail confermata non si collega niente.
+- **Chi paga senza account**: l'accesso si apre sul dispositivo (punto 4). L'acquisto resta anche in attesa con
+  l'e-mail del pagamento e diventa suo appena crea e conferma un account con la stessa e-mail.
+- **Chi paga e chiude la pagina prima di tornare all'app**, o torna con un altro browser: entra o crea il profilo
+  con l'e-mail del pagamento e l'accesso si apre.
+- **La conferma di Stripe arriva in ritardo**: l'app aspetta un minuto; se non basta, alla riapertura riprova da
+  sola (per due giorni).
 - **Chi ha già l'account ma paga senza essere entrato**: collegato subito tramite l'e-mail.
 - **Rimborso totale** o **contestazione persa**: la riga viene segnata «rimborsato» e l'accesso si chiude.
 - **Rimborso parziale**: l'accesso resta.
@@ -43,20 +54,18 @@ Casi particolari:
 
 ## Il blocco dentro l'app (`app/paywall.js`)
 
-In `app/index.html`, dentro `window.TWG_CONFIG`, c'è già il blocco `paywall` con i tre link veri e l'interruttore
-**spento** (`"on": false`): finché resta spento l'app si comporta come prima, un solo prodotto e blocco dopo 150
-domande in 4 giorni diversi.
+In `app/index.html`, dentro `window.TWG_CONFIG`, c'è il blocco `paywall` con i tre link veri. L'interruttore è
+**acceso dal 29 dicembre 2026** (`"on": true`). Per tornare al comportamento di prima (un solo prodotto, blocco dopo
+150 domande in 4 giorni diversi) basta rimetterlo a `false`.
 
 ```js
-paywall:{on:false, free:{q:50,open:1,pods:2,films:2,mock:10}, products:{
+paywall:{on:true, free:{q:50,open:1,pods:2,films:2,mock:10}, products:{
   l2:{months:3,  amount:{eur:29,usd:29}, price:{default:"29 €",en:"$29"}, link:"https://buy.stripe.com/…"},
   l3:{months:6,  amount:{eur:49,usd:49}, price:{default:"49 €",en:"$49"}, link:"https://buy.stripe.com/…"},
   all:{months:12, amount:{eur:69,usd:69}, price:{default:"69 €",en:"$69"}, link:"https://buy.stripe.com/…"}}}
 ```
 
-**Per accendere**: prima controllare che la funzione risponda `"ready":true` (vedi «Controlli»); poi mettere
-`"on": true` e, nella stessa modifica, sostituire `TWG_CONFIG.stripe.link` con il link «Tutti i livelli» qui sopra.
-`amount` è la cifra nelle due valute (l'app la scrive come si usa nella lingua: 29 €, €29, US$ 29); `price` è
+`TWG_CONFIG.stripe.link` porta al link «Tutti i livelli» dello stesso conto. `amount` è la cifra nelle due valute (l'app la scrive come si usa nella lingua: 29 €, €29, US$ 29); `price` è
 l'etichetta di riserva per lingua, usata se il fuso orario non si legge.
 
 Con il blocco acceso:
@@ -97,35 +106,31 @@ order by ev, volte desc;
 
 | File | A cosa serve |
 | --- | --- |
-| `supabase/stripe.sql` | `purchases.email` e `purchases.scope`, registrazione del pagamento, rimborso, collegamento automatico all'account. |
+| `supabase/stripe.sql` | `purchases.email`, `scope` e `checkout_session`, registrazione del pagamento, rimborso, collegamento automatico all'account, apertura dell'accesso con la ricevuta (`twg_claim_purchase`). |
 | `supabase/functions/stripe-webhook/index.ts` | Punto d'ingresso della funzione. |
 | `supabase/functions/stripe-webhook/handler.ts` | La logica: firma, prodotti, pagamento, rimborso. |
 | `supabase/functions/stripe-webhook/test.mjs` | Prove automatiche della funzione: `node supabase/functions/stripe-webhook/test.mjs` |
 | `app/paywall.js` | Misure d'uso e blocco per livello dentro l'app. |
-| `tools/tests/paywall-browser-test.js` | Prove dell'app in un browser vero (istruzioni in testa al file). |
+| `tools/tests/paywall-browser-test.js` | Prove del blocco in un browser vero (istruzioni in testa al file). |
+| `tools/tests/paid-return-test.js` | Prove del ritorno dal pagamento: accesso aperto senza profilo, ricevuta, rimborso. |
 
 ## Stato al 29 dicembre 2026
 
-- [x] Database aggiornato (`stripe.sql`, con il livello di ogni acquisto).
+- [x] Database aggiornato (`stripe.sql`: livello di ogni acquisto, ricevuta del pagamento).
 - [x] Funzione `stripe-webhook` online, senza controllo JWT: la protezione è la firma di Stripe.
-- [x] In Stripe: destinazione degli eventi creata verso la funzione, con quattro eventi
-      (`checkout.session.completed`, `checkout.session.async_payment_succeeded`, `charge.refunded`,
-      `charge.dispute.closed`).
-- [x] Misure d'uso online (`app/paywall.js`); blocco per livello pronto ma spento.
-- [ ] **Chiave di firma**: in Stripe → Developers → Webhooks aprire la destinazione, copiare la «signing secret»
-      (`whsec_…`) e salvarla in Supabase → Edge Functions → Secrets con il nome `STRIPE_WEBHOOK_SECRET`.
-      Finché manca, la funzione rifiuta tutto.
+- [x] In Stripe: destinazione degli eventi verso la funzione, con quattro eventi (`checkout.session.completed`,
+      `checkout.session.async_payment_succeeded`, `charge.refunded`, `charge.dispute.closed`).
+- [x] Chiave di firma nei segreti di Supabase (`STRIPE_WEBHOOK_SECRET`); la funzione risponde `"ready":true`.
+- [x] Tasse: nessun calcolo automatico per ora.
+- [x] I tre prodotti con prezzo (euro e dollari) e link di pagamento (tabella in alto).
+- [x] Prova dal vivo senza denaro (codice sconto del 100%): avviso ricevuto, firma valida, acquisto registrato e
+      collegato all'account.
+- [x] Accesso aperto subito al ritorno dal pagamento, senza chiedere il profilo.
+- [x] Blocco per livello **acceso**; misure d'uso online.
 - [ ] In Stripe → Impostazioni → Dettagli pubblici: nome («The Wine Goat»), sito e descrizione sull'estratto conto
       («THE WINE GOAT», abbreviata «WINE GOAT»). Oggi ci sono ancora i dati copiati da un altro progetto. Non si
       possono cambiare con il collegamento usato per creare prezzi e link: vanno cambiati dalla dashboard.
-- [x] Tasse: nessun calcolo automatico per ora.
-- [x] I tre prodotti con prezzo (euro e dollari) e **link di pagamento**, ognuno con la sua etichetta `twg` e
-      ritorno a `https://thewinegoat.com/app/#paid` (tabella in alto).
-- [x] `TWG_CONFIG.paywall` in `app/index.html` con i tre link, interruttore spento.
-- [ ] **Accendere** il blocco per livello (`"on": true`) e sostituire `TWG_CONFIG.stripe.link`: il link presente
-      oggi appartiene a un altro conto Stripe e i suoi pagamenti non arrivano alla funzione. Da fare solo dopo la
-      chiave di firma.
-- [ ] Acquisto di prova e rimborso, per vedere l'accesso aprirsi e chiudersi.
+- [ ] Pagina con condizioni di vendita e rimborsi sul sito.
 
 ## Controlli
 

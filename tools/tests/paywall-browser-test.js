@@ -16,9 +16,10 @@ const PAYWALL = { on: true, free: { q: 50, open: 1, pods: 2, films: 2, mock: 10 
   l3: { months: 6, price: { default: '49 €', en: '$49' }, link: LINK.l3 },
   all: { months: 12, price: { default: '69 €', en: '$69' }, link: LINK.all } } };
 const FUTURE = new Date(Date.now() + 40 * 864e5).toISOString(), PAST = new Date(Date.now() - 864e5).toISOString();
-// la configurazione vera della pagina (interruttore spento): nelle prove «vera» la si accende così com'è
-const REAL = (() => { const h = fs.readFileSync(path.join(__dirname, '../../app/index.html'), 'utf8'); const i = h.indexOf('window.TWG_CONFIG='), j = h.indexOf('</script>', i);
-  return JSON.parse(h.slice(i + 'window.TWG_CONFIG='.length, j).trim().replace(/;$/, '')).paywall || null; })();
+// la configurazione vera della pagina: le prove «vera» la usano così com'è (le altre usano una configurazione di prova)
+const CONFIG = (() => { const h = fs.readFileSync(path.join(__dirname, '../../app/index.html'), 'utf8'); const i = h.indexOf('window.TWG_CONFIG='), j = h.indexOf('</script>', i);
+  return JSON.parse(h.slice(i + 'window.TWG_CONFIG='.length, j).trim().replace(/;$/, '')); })();
+const REAL = CONFIG.paywall || null;
 const AMOUNTS = JSON.parse(JSON.stringify(PAYWALL)); for (const [k, n] of [['l2', 29], ['l3', 49], ['all', 69]]) AMOUNTS.products[k].amount = { eur: n, usd: n };
 const plain = s => String(s).replace(/[\u00a0\u202f]/g, ' ');   // gli spazi non separabili dei prezzi letti come spazi normali
 
@@ -30,7 +31,7 @@ async function open({ level = null, lang = 'it', paywall = null, store = {}, has
   page.on('pageerror', e => errors.push(String(e.message || e).slice(0, 300)));
   await page.route('**/*', route => {
     const u = route.request().url();
-    if (/\/app\/paywall\.js/.test(u)) return route.fulfill({ contentType: 'application/javascript', body: (paywall ? 'window.TWG_CONFIG.paywall=' + JSON.stringify(paywall) + ';\n' : '') + SRC });
+    if (/\/app\/paywall\.js/.test(u)) return route.fulfill({ contentType: 'application/javascript', body: 'window.TWG_CONFIG.paywall=' + JSON.stringify(paywall || { on: false }) + ';\n' + SRC });   // senza indicazione: interruttore spento
     if (u.startsWith(BASE + '/')) return route.continue();
     outside.push(u);
     if (u.startsWith('https://buy.stripe.com/')) return route.fulfill({ status: 204, body: '' });   // la pagina resta dov'è: si possono leggere le misure
@@ -303,11 +304,12 @@ test('prezzo · l\'offerta sul risultato e nel profilo usano la stessa cifra', a
   assert.deepEqual(s.errors, []); await s.close();
 });
 test('vera · la configurazione della pagina, accesa così com\'è: tre link di Stripe, prezzi 29, 49 e 69', async () => {
-  assert.ok(REAL, 'manca TWG_CONFIG.paywall nella pagina'); assert.equal(REAL.on, false, 'nella pagina l\'interruttore deve restare spento finché non si decide di accenderlo');
+  assert.ok(REAL, 'manca TWG_CONFIG.paywall nella pagina'); assert.equal(REAL.on, true, 'il blocco per livello è acceso dal 29 dicembre 2026');
+  assert.equal(CONFIG.stripe.link, REAL.products.all.link, 'anche il link unico di prima deve portare al conto giusto');
   const links = ['l2', 'l3', 'all'].map(k => REAL.products[k].link);
   for (const l of links) assert.match(l, /^https:\/\/buy\.stripe\.com\/[A-Za-z0-9]{12,}$/); assert.equal(new Set(links).size, 3);
   assert.deepEqual(['l2', 'l3', 'all'].map(k => [REAL.products[k].months, REAL.products[k].amount.eur, REAL.products[k].amount.usd]), [[3, 29, 29], [6, 49, 49], [12, 69, 69]]);
-  const on = Object.assign({}, REAL, { on: true });
+  const on = REAL;
   const s = await open({ level: '2', paywall: on, tz: 'Europe/Rome' }); const c = await seed(s, 50, { inChapter: 5 }); await startChapter(s, c);
   const w = await wall(s); assert.equal(plain(w.main), 'Sblocca il Livello 2 · 29 €'); assert.equal(plain(w.all), 'Oppure tutti i livelli per 12 mesi · 69 €'); assert.match(w.small, /accesso per 3 mesi/);
   await s.page.click('#twgwall [data-wlbuy]'); await s.page.waitForTimeout(500);

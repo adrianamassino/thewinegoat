@@ -68,10 +68,10 @@
 
     /* --- testi nuovi: italiano, francese, inglese, spagnolo (le altre lingue leggono l'inglese, come il resto del blocco) --- */
     const TX = {
-      it: { pwUnlock: "Sblocca il {l} · {p}", pwAll: "Oppure tutti i livelli per 12 mesi · {p}", pwList: "Tutte le {n} domande · simulazioni d'esame complete con punteggio", pwLock: "Hai finito le domande gratuite del {l}.", pwOn: "Attivo fino al {d}" },
-      fr: { pwUnlock: "Débloquer le {l} · {p}", pwAll: "Ou tous les niveaux pendant 12 mois · {p}", pwList: "Les {n} questions · examens blancs complets avec score", pwLock: "Vous avez terminé les questions gratuites du {l}.", pwOn: "Actif jusqu'au {d}" },
-      en: { pwUnlock: "Unlock {l} · {p}", pwAll: "Or all levels for 12 months · {p}", pwList: "All {n} questions · full mock exams with your score", pwLock: "You've finished the free questions for {l}.", pwOn: "Active until {d}" },
-      es: { pwUnlock: "Desbloquear el {l} · {p}", pwAll: "O todos los niveles durante 12 meses · {p}", pwList: "Las {n} preguntas · simulacros completos con puntuación", pwLock: "Has terminado las preguntas gratuitas del {l}.", pwOn: "Activo hasta el {d}" },
+      it: { pwUnlock: "Sblocca il {l} · {p}", pwAll: "Oppure tutti i livelli per 12 mesi · {p}", pwList: "Tutte le {n} domande · simulazioni d'esame complete con punteggio", pwLock: "Hai finito le domande gratuite del {l}.", pwOn: "Attivo fino al {d}", pwKeep: "Per ritrovarlo su altri dispositivi, crea il profilo con l'e-mail del pagamento.", pwDone: "{l} sbloccato 🎉 Buono studio!" },
+      fr: { pwUnlock: "Débloquer le {l} · {p}", pwAll: "Ou tous les niveaux pendant 12 mois · {p}", pwList: "Les {n} questions · examens blancs complets avec score", pwLock: "Vous avez terminé les questions gratuites du {l}.", pwOn: "Actif jusqu'au {d}", pwKeep: "Pour le retrouver sur vos autres appareils, créez votre profil avec l'e-mail du paiement.", pwDone: "{l} débloqué 🎉 Bonnes révisions !" },
+      en: { pwUnlock: "Unlock {l} · {p}", pwAll: "Or all levels for 12 months · {p}", pwList: "All {n} questions · full mock exams with your score", pwLock: "You've finished the free questions for {l}.", pwOn: "Active until {d}", pwKeep: "To have it on your other devices too, create your profile with the email you paid with.", pwDone: "{l} unlocked 🎉 Happy studying!" },
+      es: { pwUnlock: "Desbloquear el {l} · {p}", pwAll: "O todos los niveles durante 12 meses · {p}", pwList: "Las {n} preguntas · simulacros completos con puntuación", pwLock: "Has terminado las preguntas gratuitas del {l}.", pwOn: "Activo hasta el {d}", pwKeep: "Para tenerlo también en tus otros dispositivos, crea tu perfil con el correo del pago.", pwDone: "{l} desbloqueado 🎉 ¡Buen estudio!" },
     };
     TX["es-ar"] = TX.es;
     const pw = k => (TX[lang] && TX[lang][k]) || TX.en[k];
@@ -125,6 +125,15 @@
       } catch (e) {}
     }
     applyScopes();
+    /* l'app chiama questo quando apre l'accesso con la ricevuta del pagamento (buyClaim, in index.html) */
+    window.twgPaid = function () { try { applyScopes(); lsSet(PROK, JSON.stringify(PRO)); render(); } catch (e) {} };
+    /* il messaggio dopo il pagamento: «Livello 2 sbloccato» per chi ha comprato un livello, «Accesso completo» per tutti i livelli */
+    window.twgPaidText = function () {
+      try { const full = !PRO.sc || (PRO.sc.all && new Date(PRO.sc.all) > new Date()); if (!full && gPro()) return pw("pwDone").replace("{l}", lvLabel()); } catch (e) {}
+      return t("paidOk");
+    };
+    /* un accesso salvato sul dispositivo prima dei livelli: lo si rilegge dall'account, così vale per il livello giusto */
+    if (PRO && PRO.until && !PRO.sc) setTimeout(() => { try { proRefresh(); } catch (e) {} }, 1800);
     proRefresh = async function () {
       const A = window.twgAccount; let ok = false;
       if (A && A.enabled() && A.signedIn()) {
@@ -210,9 +219,12 @@
         try {
           if (gPro()) {
             const full = !PRO.sc || Object.keys(PRO.sc).some(k => (k === "all") && new Date(PRO.sc[k]) > new Date());
-            if (full) return _bc.apply(this, arguments);
+            // accesso aperto con la ricevuta, senza account: nessuna finestra, solo una riga dentro la scheda
+            const A = window.twgAccount, note = PRO.dev && A && A.enabled() && !A.signedIn() ? `<small class="pwkeep">${E(pw("pwKeep"))}</small>` : "";
+            const withNote = h => (note && typeof h === "string" ? h.replace(/<\/p><\/div><\/div>\s*$/, `</p>${note}</div></div>`) : h);
+            if (full) return withNote(_bc.apply(this, arguments));
             let d = PRO.until; try { d = new Date(PRO.until).toLocaleDateString(lang, { day: "numeric", month: "long", year: "numeric" }); } catch (e) {}
-            return `<div class="buyc on"><span class="buyic">🏆</span><div><b>${E(lvLabel())}</b><p>${E(pw("pwOn").replace("{d}", d))}</p></div></div>`;
+            return withNote(`<div class="buyc on"><span class="buyic">🏆</span><div><b>${E(lvLabel())}</b><p>${E(pw("pwOn").replace("{d}", d))}</p></div></div>`);
           }
           if (FREELV) return "";
           shown("c"); return offerHTML("c");
@@ -231,6 +243,7 @@
     });
 
     try { const st = document.createElement("style"); st.textContent = `
+.buyc.on .pwkeep{display:block;margin-top:8px;font-size:13.5px;line-height:1.4;opacity:.92}
 .pwoffer{text-align:left}.pwoffer .pwexam{margin:10px 0 0;font-weight:700;color:#fff}
 .pwoffer .pwdate{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:10px 0 0;font-weight:600;color:#fff}
 .pwoffer .pwdate input{flex:1 1 150px;min-height:44px;padding:8px 12px;border:0;border-radius:12px;font:inherit;color:#2b1a20;background:#fff}

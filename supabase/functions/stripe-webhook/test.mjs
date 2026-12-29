@@ -138,7 +138,26 @@ test("pagamento riuscito, cliente con account: accesso per 365 giorni", async ()
     p_days: 365,
     p_note: "Stripe · Tutti i livelli · 12 mesi · 69.00 EUR · cs_live_a1B2c3",
     p_scope: "all",
+    p_session: "cs_live_a1B2c3",
   });
+});
+
+test("la sessione di pagamento viaggia con l'acquisto, anche quando non c'è niente da pagare", async () => {
+  // acquisto a costo zero (codice sconto del 100%): nessun pagamento, vale il numero della sessione
+  const free = await post(event("checkout.session.completed", session({ id: "cs_live_b0ZMayEGqpVfigS0Joqp", payment_intent: null, payment_status: "no_payment_required", amount_total: 0, metadata: { twg: "l2_3m" } })));
+  assert.equal(free.status, 200);
+  assert.equal(free.calls[0].body.p_external_id, "stripe:cs_live_b0ZMayEGqpVfigS0Joqp");
+  assert.equal(free.calls[0].body.p_session, "cs_live_b0ZMayEGqpVfigS0Joqp");
+  assert.equal(free.calls[0].body.p_scope, "l2");
+  assert.equal(free.calls[0].body.p_note, "Stripe · Livello 2 · 3 mesi · 0.00 EUR · cs_live_b0ZMayEGqpVfigS0Joqp");
+  // pagamento vero: l'acquisto resta identificato dal pagamento, la sessione viaggia a parte
+  const paid = await post(event("checkout.session.completed", session({ id: "cs_live_Zx81kQ0000000000aaaa" })));
+  assert.equal(paid.calls[0].body.p_external_id, "stripe:pi_3Abc123");
+  assert.equal(paid.calls[0].body.p_session, "cs_live_Zx81kQ0000000000aaaa");
+  // un identificativo che non è una sessione di pagamento non viene passato
+  const odd = await post(event("checkout.session.completed", session({ id: "sess_1234567890abcdef" })));
+  assert.equal(odd.status, 200);
+  assert.equal(odd.calls[0].body.p_session, null);
 });
 
 test("chiave nuova del database: solo intestazione apikey", async () => {

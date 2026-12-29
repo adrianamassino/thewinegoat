@@ -27,6 +27,7 @@ const TOLERANCE_S = 300; // un messaggio più vecchio di 5 minuti viene rifiutat
 const MAX_BODY = 512 * 1024;
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 const ID = /^[A-Za-z0-9_]{6,200}$/;
+const SESSION = /^cs_[A-Za-z0-9_]{10,250}$/;
 const ZERO_DECIMAL = new Set(["bif", "clp", "djf", "gnf", "jpy", "kmf", "krw", "mga", "pyg", "rwf", "ugx", "vnd", "vuv", "xaf", "xof", "xpf"]);
 const THREE_DECIMAL = new Set(["bhd", "jod", "kwd", "omr", "tnd"]);
 
@@ -217,7 +218,9 @@ export async function handle(req: Request, env: Env, deps: Deps): Promise<Respon
       p_paid_at: when.toISOString(),
       p_days: product.days,
       p_note: note,
-      p_scope: product.scope, // sempre indicato: nel database esiste anche la prima versione della funzione, senza livello
+      p_scope: product.scope, // sempre indicato: nel database restano anche le versioni precedenti della funzione
+      // la sessione di pagamento: al ritorno da Stripe l'app la presenta per aprire subito l'accesso (twg_claim_purchase)
+      p_session: SESSION.test(idOf(obj)) ? idOf(obj) : null,
     });
     if (!r.ok) return done(`database error ${r.status}`, 500); // Stripe riprova da solo
     const row = (r.data || {}) as { linked?: boolean; refunded?: boolean };
